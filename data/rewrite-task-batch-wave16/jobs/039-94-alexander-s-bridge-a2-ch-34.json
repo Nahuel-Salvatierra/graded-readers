@@ -1,0 +1,20 @@
+{
+  "id": "039-94-alexander-s-bridge-a2-ch-34",
+  "slug": "94-alexander-s-bridge",
+  "gutenbergId": 94,
+  "bookTitle": "94-alexander-s-bridge",
+  "author": "Unknown",
+  "level": "a2",
+  "chapterIndex": 33,
+  "chapterId": "ch-34",
+  "chapterTitle": "Chapter X (9/9)",
+  "originalText": "The music moves through the happy times of the city and through the pain. The music is loud around the organ. The organ plays loudly. It never stops. People praise the music again. The music is part of the show. It lives in the big song. You hear it in the day and at night.\n\nThe music changes, and the song starts again. It goes through joy and pain. It shows a party. People are happy, but they also remember sad things. The world remembers everything. But the song does not remember.\n\nOnce more the opera La Traviata plays a sadder song. Once more Il Trovatore tells a sad story. It is about a big mistake. Once more the knights go to battle with sword, shield, and long spear. Then the enemy who lost becomes a dance again.\n\nCome down to Kew when the lilac flowers are open. It is not far from London. You will walk with your love in the beautiful summer. Come down to Kew in lilac time. It is not far from London.",
+  "outFile": "data/out/94-alexander-s-bridge/a2/ch-34.json",
+  "promptFile": "prompts/simplify-a2-fix.txt",
+  "wordlistSample": "a, about, above, across, act, afraid, after, again, against, age, ago, agree, air, all, allow, almost, alone, along, already, also, always, among, an, and, angry, animal, another, answer, any, anyone, anything, appear, apple, arm, around, arrive, art, as, ask, at, away, baby, back, bad, bag, ball, bank, base, basket, bath, be, beach, bear, beautiful, because, become, bed, before, begin, behind, believe, bell, belong, below, beside, best, better, between, big, bird, black, blood, blow, blue, board, boat, body, bone, book, born",
+  "sourceMode": "fix-current",
+  "judgeSummary": "The text is mostly readable at A2, but several sentences are abstract or poetic and hard for A2 learners (\"The music moves through the happy times...\", \"It lives in the big song\", \"the enemy who lost becomes a dance again\"). The opera references (La Traviata, Il Trovatore) are fine as names but need simpler surrounding sentences. The Kew/lilac ending is clear and simple; leave it mostly alone. Fix the abstract metaphors and unclear sentences, keep sentences short, and do not add new plot content",
+  "fixNotes": "- [#0] quote: \"The music moves through the happy times of the city and through the pain\" problem: abstract and poetic; 'moves through the happy times' is unclear at A2 fix: The music plays in happy times and in sad times in the city.\n- [#5] quote: \"It lives in the big song\" problem: 'It lives in the big song' is abstract and unclear fix: It is part of the big song.\n- [#8] quote: \"It goes through joy and pain\" problem: 'goes through joy and pain' is abstract fix: It tells about happy times and sad times.\n- [#11] quote: \"The world remembers everything\" problem: 'The world remembers everything' is vague and abstract fix: People remember many things.\n- [#17] quote: \"the enemy who lost becomes a dance again\" problem: 'the enemy who lost becomes a dance again' is confusing fix: Then the enemies who lost come back and dance.",
+  "mustKeep": "- the music\n- the organ\n- the song\n- La Traviata\n- Il Trovatore\n- the knights and battle\n- the party and happy people\n- sad memories\n- Kew and the lilac flowers\n- London",
+  "doNot": "- do not lengthen sentences that are already clear\n- no poetic metaphors\n- no idioms\n- keep sentences short and concrete\n- do not add new characters or plot\n- keep opera titles unchanged"
+}

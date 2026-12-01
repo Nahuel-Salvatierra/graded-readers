@@ -1,0 +1,20 @@
+{
+  "id": "052-94-alexander-s-bridge-a2-ch-34",
+  "slug": "94-alexander-s-bridge",
+  "gutenbergId": 94,
+  "bookTitle": "94-alexander-s-bridge",
+  "author": "Unknown",
+  "level": "a2",
+  "chapterIndex": 33,
+  "chapterId": "ch-34",
+  "chapterTitle": "Chapter X (9/9)",
+  "originalText": "The music moves through the happy times of the city and through the pain. The music shines around the singing organ. It never stops. People praise the music again. The music is part of the show. It lives in the big song. You hear it in the day and at night.\n\nThe music changes, and the song runs around again. It goes through joy and pain. It shows a normal party with strong feelings and sad memories. The world remembers everything. The song forgets.\n\nOnce more the opera La Traviata sighs a sadder song. Once more Il Trovatore tells a sad story about a big mistake. Once more the knights go to battle with sword, shield, and long spear. Then the enemy who lost becomes a dance again.\n\nCome down to Kew when the lilac flowers are open. It is not far from London. You will walk with your love in the beautiful summer. Come down to Kew in lilac time. It is not far from London.",
+  "outFile": "data/out/94-alexander-s-bridge/a2/ch-34.json",
+  "promptFile": "prompts/simplify-a2-fix.txt",
+  "wordlistSample": "a, about, above, across, act, afraid, after, again, against, age, ago, agree, air, all, allow, almost, alone, along, already, also, always, among, an, and, angry, animal, another, answer, any, anyone, anything, appear, apple, arm, around, arrive, art, as, ask, at, away, baby, back, bad, bag, ball, bank, base, basket, bath, be, beach, bear, beautiful, because, become, bed, before, begin, behind, believe, bell, belong, below, beside, best, better, between, big, bird, black, blood, blow, blue, board, boat, body, bone, book, born",
+  "sourceMode": "fix-current",
+  "judgeSummary": "The text is mostly readable at A2, but several sentences are too abstract or poetic for A2 learners (e.g. 'the song forgets', 'the music shines around the singing organ', 'sighs a sadder song'). Simplify abstract metaphors into concrete, literal statements. Keep the opera names (La Traviata, Il Trovatore), the knights/battle imagery, and the Kew/lilac ending. Do not lengthen sentences that are already clear.",
+  "fixNotes": "- [#1] quote: \"The music shines around the singing organ\" problem: 'shines around the singing organ' is abstract and unclear for A2 fix: The music fills the church with sound. The organ plays loudly.\n- [#7] quote: \"the song runs around again\" problem: 'the song runs around again' is vague fix: the song starts again\n- [#9] quote: \"It shows a normal party with strong feelings and sad memories\" problem: 'a normal party with strong feelings and sad memories' is abstract fix: It shows a party. People are happy, but they also remember sad things.\n- [#11] quote: \"The song forgets\" problem: 'The song forgets' is personification, too abstract for A2 fix: But the song does not remember.\n- [#12] quote: \"sighs a sadder song\" problem: 'sighs a sadder song' is poetic and unclear fix: plays a sadder song\n- [#13] quote: \"tells a sad story about a big mistake\" problem: 'tells a sad story about a big mistake' is acceptable but long; simplify fix: tells a sad story about a big mistake (keep, but split if needed)",
+  "mustKeep": "- La Traviata\n- Il Trovatore\n- the music never stops\n- people praise the music\n- knights go to battle with sword, shield, and spear\n- the enemy who lost becomes a dance\n- Kew\n- lilac flowers\n- London\n- walk with your love in summer",
+  "doNot": "- no poetic metaphors\n- no idioms\n- do not lengthen OK sentences\n- keep sentences short and literal\n- avoid abstract personification of music/song"
+}

@@ -1,0 +1,36 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+
+# Cached open dictionary downloads
+data/cache/
+data/locks/
+data/logs/
+data/cdn-staging/
+
+# Large Gutenberg dumps and generated content
+data/catalog-raw/*
+!data/catalog-raw/.gitkeep
+data/sources/*
+!data/sources/.gitkeep
+data/out/*
+!data/out/.gitkeep
+!data/out/pilot/
+!data/out/pilot/**
+!data/out/catalog.json
+data/manifest.json
+data/filtered-catalog.json
+
+# App copies of books (synced from data/out)
+app/public/books/*
+!app/public/books/.gitkeep
+!app/public/books/catalog.json
+!app/public/books/pilot/
+!app/public/books/pilot/**
+
+# Keep a pilot-only catalog committed for smoke tests
+# (regenerate with: npm run pilot:prepare && npm run sync:books)

@@ -1,0 +1,43 @@
+{
+  "name": "graded-readers",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "ingest:catalog": "tsx scripts/ingest-catalog.ts",
+    "download:texts": "tsx scripts/download-texts.ts",
+    "convert:chapters": "tsx scripts/convert-chapters.ts",
+    "convert:worker": "tsx scripts/convert-worker.ts",
+    "convert:ready10": "tsx scripts/convert-ready-batch.ts",
+    "convert:night": "tsx scripts/convert-night.ts",
+    "night:install": "powershell -ExecutionPolicy Bypass -File scripts/install-night-task.ps1",
+    "night:uninstall": "powershell -ExecutionPolicy Bypass -File scripts/uninstall-night-task.ps1",
+    "catalog:rebuild": "tsx -e \"import { rebuildCatalog } from './scripts/lib/catalog.ts'; await rebuildCatalog(70);\"",
+    "cefr:judge": "tsx scripts/cefr-judge.ts",
+    "cefr:judge:cursor": "tsx scripts/cefr-judge.ts",
+    "rewrite:needs": "tsx scripts/rewrite-needs.ts",
+    "dict:build": "tsx scripts/build-app-dictionary.ts",
+    "dict:import": "tsx scripts/import-open-dicts.ts",
+    "dict:coverage": "tsx scripts/dict-coverage.ts",
+    "covers:fetch": "tsx scripts/fetch-covers.ts",
+    "sync:books": "tsx scripts/sync-books-to-app.ts",
+    "sync:shell": "tsx scripts/sync-shell-to-app.ts",
+    "publish:cdn": "tsx scripts/publish-cdn.ts",
+    "pilot:prepare": "tsx scripts/prepare-pilot.ts",
+    "dev": "npm run sync:books && npm run dev --prefix app",
+    "build": "npm run sync:books && npm run build --prefix app",
+    "preview": "npm run preview --prefix app",
+    "cap:sync": "npm run sync:shell && npm run cap:sync --prefix app",
+    "android": "npm run sync:shell && npm run android --prefix app",
+    "build:apk": "npm run sync:shell && npm run build:apk --prefix app"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "zod": "^3.24.2"
+  },
+  "dependencies": {
+    "@cursor/sdk": "^1.2.0"
+  }
+}

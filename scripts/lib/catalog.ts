@@ -1,0 +1,112 @@
+import fs from "node:fs/promises";
+import path from "node:path";
+import type { BookMeta, Catalog, CatalogEntry } from "../../schemas/content.js";
+import {
+  bookIsDistributionReady,
+  getPublishableLevels,
+} from "./distribution-ready.js";
+import { readJson, writeJson } from "./fs.js";
+import { mapBookGenres, type GenreId } from "./genres.js";
+import { APP_COVERS, FILTERED_CATALOG_PATH, OUT } from "./paths.js";
+
+type FilteredBook = {
+  gutenbergId: number;
+  subjects?: string[];
+  bookshelves?: string[];
+};
+
+type FilteredCatalog = {
+  books: FilteredBook[];
+};
+
+async function coverPathForId(gutenbergId: number): Promise<string | undefined> {
+  const file = path.join(APP_COVERS, `${gutenbergId}.jpg`);
+  try {
+    await fs.access(file);
+    return `/covers/${gutenbergId}.jpg`;
+  } catch {
+    return undefined;
+  }
+}
+
+async function bookAddedAt(bookDir: string): Promise<string> {
+  try {
+    const st = await fs.stat(path.join(bookDir, "meta.json"));
+    return st.mtime.toISOString();
+  } catch {
+    try {
+      const st = await fs.stat(bookDir);
+      return st.mtime.toISOString();
+    } catch {
+      return new Date(0).toISOString();
+    }
+  }
+}
+
+async function loadGenreIndex(): Promise<Map<number, GenreId[]>> {
+  const index = new Map<number, GenreId[]>();
+  const filtered = await readJson<FilteredCatalog>(FILTERED_CATALOG_PATH);
+  if (!filtered?.books) return index;
+  for (const book of filtered.books) {
+    index.set(
+      book.gutenbergId,
+      mapBookGenres(book.subjects ?? [], book.bookshelves ?? []),
+    );
+  }
+  return index;
+}
+
+/**
+ * Public catalog: books with at least one complete level (A2 and/or B2 ≥ threshold).
+ * Excludes pilot. Catalog entry lists only ready levels.
+ */
+export async function rebuildCatalog(threshold = 70): Promise<number> {
+  const genreIndex = await loadGenreIndex();
+  const entries = await fs.readdir(OUT, { withFileTypes: true });
+  const books: CatalogEntry[] = [];
+  for (const ent of entries) {
+    if (!ent.isDirectory()) continue;
+    if (ent.name === "pilot") continue;
+    const bookDir = path.join(OUT, ent.name);
+    const meta = await readJson<BookMeta>(path.join(bookDir, "meta.json"));
+    if (!meta) continue;
+    const { ready } = await bookIsDistributionReady(bookDir, threshold);
+    if (!ready) continue;
+    const { levels, chapterCounts } = await getPublishableLevels(
+      bookDir,
+      threshold,
+    );
+    if (levels.length === 0) continue;
+
+    const gutenbergId = meta.gutenbergId;
+    const coverPath =
+      gutenbergId != null ? await coverPathForId(gutenbergId) : undefined;
+    const genres =
+      gutenbergId != null
+        ? (genreIndex.get(gutenbergId) ?? ["other"])
+        : ["other"];
+
+    books.push({
+      slug: meta.slug,
+      title: meta.title,
+      author: meta.author,
+      levels,
+      chapterCounts: Object.fromEntries(
+        levels.map((l) => [l, chapterCounts[l] ?? 0]),
+      ),
+      gutenbergId,
+      addedAt: await bookAddedAt(bookDir),
+      coverPath,
+      genres,
+    });
+  }
+  books.sort((a, b) => a.title.localeCompare(b.title));
+  await writeJson(path.join(OUT, "catalog.json"), {
+    generatedAt: new Date().toISOString(),
+    books,
+  } satisfies Catalog);
+  console.log(
+    `Catalog: ${books.length} book(s) with ≥1 ready level (threshold ${threshold}%)`,
+  );
+  return books.length;
+}
