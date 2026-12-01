@@ -12,25 +12,13 @@ data/locks/
 data/logs/
 data/cdn-staging/
 
-# Large Gutenberg dumps and generated content
-data/catalog-raw/*
-!data/catalog-raw/.gitkeep
-data/sources/*
-!data/sources/.gitkeep
-data/out/*
-!data/out/.gitkeep
-!data/out/pilot/
-!data/out/pilot/**
-!data/out/catalog.json
-data/manifest.json
-data/filtered-catalog.json
+# Pre-release: track graded books + sources in git until we ship CDN/release.
+# Re-ignore these after launch (keep only pilot + catalog.json).
+data/catalog-raw/pg_catalog.csv
 
-# App copies of books (synced from data/out)
+# App copies of books (synced from data/out via npm run sync:books)
 app/public/books/*
 !app/public/books/.gitkeep
 !app/public/books/catalog.json
 !app/public/books/pilot/
 !app/public/books/pilot/**
-
-# Keep a pilot-only catalog committed for smoke tests
-# (regenerate with: npm run pilot:prepare && npm run sync:books)
