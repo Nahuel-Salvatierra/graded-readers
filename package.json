@@ -23,6 +23,7 @@
     "sync:books": "tsx scripts/sync-books-to-app.ts",
     "sync:shell": "tsx scripts/sync-shell-to-app.ts",
     "publish:cdn": "tsx scripts/publish-cdn.ts",
+    "export:pdf": "tsx scripts/export-book-pdf.ts",
     "pilot:prepare": "tsx scripts/prepare-pilot.ts",
     "dev": "npm run sync:books && npm run dev --prefix app",
     "build": "npm run sync:books && npm run build --prefix app",
@@ -33,11 +34,13 @@
   },
   "devDependencies": {
     "@types/node": "^22.13.10",
+    "@types/pdfkit": "^0.17.7",
     "tsx": "^4.19.3",
     "typescript": "^5.8.2",
     "zod": "^3.24.2"
   },
   "dependencies": {
-    "@cursor/sdk": "^1.2.0"
+    "@cursor/sdk": "^1.2.0",
+    "pdfkit": "^0.21.0"
   }
 }

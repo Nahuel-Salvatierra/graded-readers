@@ -14,11 +14,107 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-04T20:53:01.715Z",
-    "judgeModel": "provisional"
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Idiomatic expression may be unclear at A2",
+        "quote": "tears rushed to her eyes",
+        "rewriteHint": "she began to cry"
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Abstract and slightly literary for A2",
+        "quote": "I want to feel young again. I was never young.",
+        "rewriteHint": "I want to feel young again. I never felt young before."
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'untidy' may be less familiar; sentence is fine but could be clearer",
+        "quote": "the room was untidy",
+        "rewriteHint": "the room was not clean and things were out of place"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'at daybreak' is a low-frequency idiom for A2",
+        "quote": "left London at daybreak",
+        "rewriteHint": "left London very early in the morning"
+      }
+    ],
+    "mustKeep": [
+      "Clara",
+      "Mrs. Waldeaux",
+      "Lucy",
+      "the speaker wants to be alone and feel young again",
+      "the speaker may travel to churches, mountains, or the Holy Land",
+      "the speaker may write again",
+      "Mrs. Waldeaux leaves London at daybreak",
+      "Lucy brings coffee to her old friend's room"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms",
+      "no poetic metaphors",
+      "keep dialogue as direct speech",
+      "keep vocabulary high-frequency and concrete",
+      "do not add new characters or plot events"
+    ],
+    "summary": "The text is mostly A2-friendly: short sentences, common vocabulary, clear plot. A few sentences are slightly abstract or idiomatic ('I was never young', 'tears rushed to her eyes', 'at daybreak') and could be simplified for A2 readers. Leave the dialogue structure and emotional beats intact; do not lengthen sentences that already work.",
+    "checkedAt": "2026-12-04T21:43:38.667Z",
+    "judgeModel": "deepseek-chat"
   }
 }
