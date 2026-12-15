@@ -18,11 +18,115 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T08:14:47.344Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "The phrase 'perfumed offerings' may be unfamiliar at A2.",
+        "quote": "perfumed offerings",
+        "rewriteHint": "Change to 'sweet-smelling gifts' or 'gifts that smell sweet'."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'Look down on me with kindness' is a bit abstract and could be misread.",
+        "quote": "Look down on me with kindness",
+        "rewriteHint": "Simplify to 'Please be kind to me' or 'Please look at me kindly'."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'pours out his heart' is an idiom and may confuse A2 learners.",
+        "quote": "pours out his heart",
+        "rewriteHint": "Change to 'shows all his feelings' or 'gives all his love'."
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'He is the sacrifice' is abstract; learners may not understand.",
+        "quote": "He is the sacrifice",
+        "rewriteHint": "Add a simple explanation: 'He gives himself as the gift.'"
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'dies from happiness' is unusual and may be confusing.",
+        "quote": "dies from happiness",
+        "rewriteHint": "Keep the idea but simplify: 'dies because it is so happy' or 'dies of joy' with a note."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "The sentence is long and has a relative clause; still understandable but could be simpler.",
+        "quote": "The book has a song that is even more beautiful than the bird's.",
+        "rewriteHint": "Split: 'The book has a song. The song is more beautiful than the bird's song.'"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "'out of reach' is an idiom; may need simplification.",
+        "quote": "always out of reach",
+        "rewriteHint": "Change to 'always too far to reach' or 'always too high to get'."
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "The simile 'like a dream' is abstract; A2 learners may need support.",
+        "quote": "The apples are like a dream",
+        "rewriteHint": "Add a simple comparison: 'The apples are like a dream—beautiful but not real.'"
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "'a gift from the gods' may be culturally specific but is understandable; consider simplifying.",
+        "quote": "like a gift from the gods",
+        "rewriteHint": "Change to 'like a special gift' or 'like a gift from heaven'."
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 27,
+        "ok": true
+      },
+      {
+        "index": 36,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The poet stands before the altar with no gifts.",
+      "The poet offers his life to the goddess.",
+      "The poet kneels and pours out his heart; he is the sacrifice.",
+      "A bird sings a beautiful song in a quiet forest.",
+      "The bird may sing only once and die from happiness.",
+      "People put the bird on a book with an even more beautiful song.",
+      "The poet who wrote the song was sad and died from happiness.",
+      "Golden apples shine in the trees at night.",
+      "The apples are far away and hard to reach, like a dream or treasure.",
+      "April brings flowers, pink and red trees, and busy bees."
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear and short.",
+      "Do not add new characters or plot events.",
+      "Do not use idioms or complex metaphors without simple explanation.",
+      "Do not change the order of the four sections.",
+      "Do not replace common A2 words with rarer synonyms."
+    ],
+    "summary": "The text is mostly simple and clear for A2, with short sentences and common vocabulary. A few phrases are abstract or poetic (e.g., 'pours out his heart', 'out of reach', 'dies from happiness') and may need simpler wording or brief explanation. Leave the clear descriptive sentences and the main images (poet, bird, apples, April) as they are; do not lengthen or complicate them.",
+    "checkedAt": "2026-12-15T13:43:09.354Z",
+    "judgeModel": "deepseek-chat"
   }
 }

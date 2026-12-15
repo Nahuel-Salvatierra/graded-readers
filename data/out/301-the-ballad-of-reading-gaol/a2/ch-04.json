@@ -14,11 +14,153 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T01:49:13.138Z",
-    "judgeModel": "provisional"
+    "approvalPct": 58,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "abstract and confusing idea about playing games and winning",
+        "quote": "Some people play games, but they don't win if they play with bad things.",
+        "rewriteHint": "Make it concrete, e.g. 'Some people do bad things. In the end, they lose.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "poetic metaphor, hard for A2",
+        "quote": "They were like living wounds.",
+        "rewriteHint": "Replace with a simple feeling, e.g. 'They were very hurt and very sad.'"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "poetic simile with abstract noun",
+        "quote": "The darkness grew and grew, like a big web.",
+        "rewriteHint": "Use plain words, e.g. 'It got darker and darker. It was very dark.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "abstract idea about time moving slowly",
+        "quote": "made the prisoners feel like time was moving very slowly",
+        "rewriteHint": "Simplify, e.g. 'The prisoners felt that time was very slow.'"
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "abstract metaphor, unclear meaning",
+        "quote": "We were like people walking in a dark and dirty place.",
+        "rewriteHint": "Make it direct, e.g. 'We felt lost and afraid.'"
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "abstract idea about hope being dead",
+        "quote": "Something was dead inside each of us, and it was hope.",
+        "rewriteHint": "Simplify, e.g. 'We had no hope inside us.'"
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "personification and unclear phrase 'big step'",
+        "quote": "It has a big step and doesn't stop.",
+        "rewriteHint": "Use plain words, e.g. 'The law is strong. It never stops.'"
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the prisoners watching people dance and laugh",
+      "the prisoners' fear of the law",
+      "the narrator seeing the bars of his cell move at morning",
+      "cleaning the cells at six o'clock",
+      "the Lord of Death coming with a rope and a board",
+      "the prisoners staying quiet and afraid",
+      "the clock striking eight",
+      "the rope used to hang someone",
+      "the sad man who will be hanged thinking about his life"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already simple",
+      "no idioms",
+      "no poetic metaphors or similes",
+      "keep sentences short, one idea per sentence",
+      "use only common everyday words",
+      "do not add new characters or events"
+    ],
+    "summary": "The text is mostly simple, but several sentences use abstract or poetic metaphors (\"living wounds\", \"darkness grew like a big web\", \"the law has a big step\", \"the deaths he had died\") and a few complex ideas that are too hard for A2. Rewrite those into short, concrete sentences with everyday words. Keep the prison setting, the prisoners' fear, the Lord of Death, the clock striking eight, and the hanging rope. Leave the already-simple sentences alone; do not lengthen them.",
+    "checkedAt": "2026-12-15T13:39:48.957Z",
+    "judgeModel": "deepseek-chat"
   }
 }

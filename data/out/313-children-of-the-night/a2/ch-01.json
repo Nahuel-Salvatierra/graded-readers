@@ -18,11 +18,140 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T05:04:46.989Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Abstract and slightly confusing logic for A2",
+        "quote": "If God is God, He is love.",
+        "rewriteHint": "Rewrite as: 'God is love. We should believe this.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'false ideas' is a bit abstract for A2",
+        "quote": "We should not believe in false ideas about God.",
+        "rewriteHint": "Rewrite as: 'We should not believe wrong things about God.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'Time will always find a way' is slightly idiomatic/personified",
+        "quote": "Time will always find a way to make things old and weak.",
+        "rewriteHint": "Rewrite as: 'Time makes things old and weak.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The Children of the Night",
+      "God",
+      "faith",
+      "Three Quatrains",
+      "The World",
+      "An Old Story",
+      "the narrator's friend",
+      "jealousy of praise"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms",
+      "no poetic metaphors",
+      "keep religious references simple and direct",
+      "do not add new characters or plot events",
+      "keep sentence length short"
+    ],
+    "summary": "The text is mostly simple and readable at A2, with short sentences and common vocabulary. A few sentences are abstract or slightly awkward (e.g., 'If God is God, He is love' and 'Time will always find a way to make things old and weak'), and some lines feel like fragments rather than full ideas. Rewriters should simplify those abstract lines and clarify vague references, but leave the short, clear sentences and the overall structure alone.",
+    "checkedAt": "2026-12-15T13:40:38.659Z",
+    "judgeModel": "deepseek-chat"
   }
 }

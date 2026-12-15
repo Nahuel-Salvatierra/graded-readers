@@ -9,11 +9,80 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T10:16:52.746Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The simile 'like a snake that was twisting and turning' is confusing and not clearly connected to the jars.",
+        "quote": "They looked like a snake that was twisting and turning.",
+        "rewriteHint": "Say simply: 'The light from the jars moved slowly. It looked like a snake.'"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'The jar was wrapped in brass' is unclear for A2 readers.",
+        "quote": "The jar was wrapped in brass.",
+        "rewriteHint": "Say: 'The jar had a brass cover.' or 'The jar was covered with brass.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "The genie's reward is vague and the next sentence jumps to singing.",
+        "quote": "You can have a reward.",
+        "rewriteHint": "Make the reward clear and simple: 'I will give you a reward. Sing for me.'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the fisherman",
+      "the tangled net",
+      "the jar wrapped in brass",
+      "the smoke and fire",
+      "the genie with a turban and sword",
+      "the genie's offer of a reward",
+      "the fisherman singing",
+      "the genie letting the fisherman go free"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep vocabulary at A2 level",
+      "keep the story's simple past tense",
+      "do not add new characters or subplots"
+    ],
+    "summary": "The text is simple and mostly suitable for A2 readers: short sentences, common vocabulary, and a clear story. Fix a few unclear or slightly odd spots: the opening simile about the jars is confusing, the phrase 'wrapped in brass' is unclear, and the genie's reward/singing logic is a bit abrupt. Keep the simple sentence style and the main plot beats; do not lengthen sentences that already work.",
+    "checkedAt": "2026-12-15T13:46:03.266Z",
+    "judgeModel": "deepseek-chat"
   }
 }

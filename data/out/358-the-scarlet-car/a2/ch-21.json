@@ -14,11 +14,167 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 78,
+    "verdict": "pass",
     "passesUsed": 2,
-    "summary": "Rewritten; awaiting CEFR judge.",
-    "checkedAt": "2026-12-04T22:51:13.870Z",
-    "judgeModel": "provisional"
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "saloon is not A2 vocabulary",
+        "quote": "The family doctor is in the saloon below.",
+        "rewriteHint": "Use a simpler place word, e.g. 'The family doctor is in the bar downstairs.' or 'in the room below.'"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "long relative clause and 'saw the accident' may be unclear",
+        "quote": "a list of people who saw the accident",
+        "rewriteHint": "Split or simplify: 'The police officer gives Winthrop a list. The list has names of people. These people saw the accident.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "idiomatic phrase 'this will not go any further' and 'acted correctly'",
+        "quote": "this will not go any further",
+        "rewriteHint": "Use plain A2: 'Don't worry. We will not tell anyone about this. People say you did the right thing. You wanted to take him to Roosevelt.'"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'puts something in his helmet' is odd and unclear at A2",
+        "quote": "The police officer puts something in his helmet.",
+        "rewriteHint": "Make it concrete and simple, e.g. 'The police officer puts a small paper in his helmet.' or remove if not important."
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'cranking the engine' is above A2",
+        "quote": "Winthrop is cranking the engine.",
+        "rewriteHint": "Use 'Winthrop is starting the car.'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Tammany is a cultural reference not known at A2",
+        "quote": "He is a friend of Tammany.",
+        "rewriteHint": "Add a simple gloss or simplify: 'He is a friend of Tammany. Tammany is a political group in New York.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'beady eyes' and 'low forehead' are above A2 and may be unclear",
+        "quote": "beady eyes and a low forehead",
+        "rewriteHint": "Use simple description: 'He is a small, thin man. He has small, bright eyes and a short forehead.'"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'the Journal' and 'I write about Harlem' need a simple context",
+        "quote": "I'm from the Journal. I write about Harlem.",
+        "rewriteHint": "Clarify simply: 'I work for a newspaper. It is called the Journal. I write stories about Harlem.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "chauffeur is above A2",
+        "quote": "your chauffeur",
+        "rewriteHint": "Use 'your driver'."
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "chauffeur again",
+        "quote": "I sent my chauffeur to get an ambulance.",
+        "rewriteHint": "Use 'I sent my driver to get an ambulance.'"
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "'votes for Tammany' is culturally dense",
+        "quote": "It's worth twenty thousand votes for Tammany.",
+        "rewriteHint": "Simplify: 'This story can bring many votes to Tammany.' or add a short gloss."
+      }
+    ],
+    "mustKeep": [
+      "Winthrop",
+      "Miss Forbes",
+      "the police officer",
+      "Izzy Schwab",
+      "Ernest Peabody",
+      "the family doctor",
+      "the car accident and the old man",
+      "Winthrop refuses to give the lady's name",
+      "Izzy Schwab accuses Winthrop of lying",
+      "Izzy Schwab says the story is worth votes for Tammany",
+      "Winthrop gets out of the car and Izzy Schwab backs away"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already A2",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep dialogue short and direct",
+      "do not add new characters or plot events",
+      "do not change the order of events"
+    ],
+    "summary": "The text is mostly suitable for A2 graded reading: short sentences, simple dialogue, and clear action. A few words are above A2 (saloon, cranking, beady, chauffeur, Tammany, votes) and some lines are culturally dense. Fix those with simple glosses or simpler words, and keep the dialogue and plot as they are. Do not lengthen sentences that are already fine.",
+    "checkedAt": "2026-12-15T13:41:10.838Z",
+    "judgeModel": "deepseek-chat"
   }
 }

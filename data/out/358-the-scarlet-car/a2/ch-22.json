@@ -14,11 +14,103 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 78,
+    "verdict": "pass",
     "passesUsed": 2,
-    "summary": "Rewritten; awaiting CEFR judge.",
-    "checkedAt": "2026-12-04T22:35:02.092Z",
-    "judgeModel": "provisional"
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'worth more to you than twenty thousand votes' is an abstract comparison that may confuse A2 readers",
+        "quote": "worth more to you than twenty thousand votes",
+        "rewriteHint": "Say: 'This story can get you more than twenty thousand votes.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'Every minute is money' is an idiom",
+        "quote": "Every minute is money.",
+        "rewriteHint": "Say: 'Every minute costs me money.' or 'Time is money for me.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'mysteriously' is above A2 vocabulary",
+        "quote": "smiles mysteriously",
+        "rewriteHint": "Say: 'smiles in a strange way' or 'smiles and says nothing.'"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'make it worth your while' is an idiom",
+        "quote": "I will make it worth your while not to tell the truth.",
+        "rewriteHint": "Say: 'I will give you money if you do not tell the truth.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'That's all!' is unclear out of context",
+        "quote": "That's all! Stop the car!",
+        "rewriteHint": "Say: 'That is enough! Stop the car!'"
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'you have me where you want me' is an idiom",
+        "quote": "you have me where you want me",
+        "rewriteHint": "Say: 'You have trapped me.' or 'I cannot escape now.'"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'take on Izzy Schwab and get away with it' is an idiom",
+        "quote": "don't think you can take on Izzy Schwab and get away with it",
+        "rewriteHint": "Say: 'do not think you can trick Izzy Schwab and win.'"
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Winthrop",
+      "Mr. Schwab (Izzy Schwab)",
+      "the Journal",
+      "Peabody",
+      "the car ride on Riverside Drive",
+      "Winthrop's offer to pay Schwab not to tell the truth",
+      "Schwab's threat to call the police"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep dialogue short and direct",
+      "do not add new characters or plot events",
+      "keep the chapter's simple past and present tense style"
+    ],
+    "summary": "The text is mostly readable at A2: short sentences, simple dialogue, clear plot. Fix a few idioms and abstract phrases that are above A2 ('worth your while', 'have me where you want me', 'take on ... and get away with it', 'mysteriously', 'Every minute is money'). Keep the dialogue structure, the names, and the plot beats as they are; do not lengthen sentences that already work.",
+    "checkedAt": "2026-12-15T13:46:36.586Z",
+    "judgeModel": "deepseek-chat"
   }
 }

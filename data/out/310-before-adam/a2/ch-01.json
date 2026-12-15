@@ -10,5 +10,61 @@
       "word": "adventure",
       "glossEs": "aventura"
     }
-  ]
+  ],
+  "cefrCheck": {
+    "targetLevel": "a2",
+    "approvalPct": 45,
+    "verdict": "needs_rewrite",
+    "passesUsed": 1,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Long, abstract sentence with parallel structure and low-frequency words ('surely', 'upright', 'achieve'); too complex for A2.",
+        "quote": "These are our ancestors, and their history is our history.",
+        "rewriteHint": "Split into short sentences: 'These are our ancestors. Their history is our history.'"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Very long sentence with 'as surely as... just as surely' parallel clauses and words like 'upright', 'achieve', 'adventure' that are above A2.",
+        "quote": "as surely as we one day swung down out of the trees and walked upright",
+        "rewriteHint": "Use simple past and common words: 'Long ago, our ancestors lived in trees. Later, they walked on two legs.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Abstract and complex; 'crawl up out of the sea' and 'achieve our first adventure on land' are not A2-friendly.",
+        "quote": "did we crawl up out of the sea and achieve our first adventure on land",
+        "rewriteHint": "Simplify: 'Even earlier, life came out of the sea. Then it lived on land for the first time.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Title 'Before Adam'",
+      "Author Jack London",
+      "Year 1906",
+      "The idea that our ancestors' history is our history",
+      "The idea that life first came from the sea and then moved onto land",
+      "The 'Contents' heading"
+    ],
+    "doNot": [
+      "Do not lengthen or complicate the title, author, year, or 'Contents' heading",
+      "No idioms or poetic metaphors",
+      "Keep sentences short (about 8-12 words)",
+      "Use only common A2 vocabulary",
+      "Do not add new characters, plot, or explanation",
+      "Do not use abstract parallel structures like 'as surely as... just as surely'"
+    ],
+    "summary": "The passage is a short epigraph plus a contents heading, but the epigraph is far above A2: it uses long parallel clauses, abstract phrasing ('their history is our history'), and low-frequency words like 'surely', 'upright', 'achieve', and 'adventure'. Rewrite the quotation into 2-3 short, simple sentences with common words, keeping the idea that our ancestors' history is our history and that life moved from the sea to the land. Keep the title, author, year, and the 'Contents' heading as they are",
+    "checkedAt": "2026-12-15T13:40:21.441Z",
+    "judgeModel": "deepseek-chat"
+  }
 }

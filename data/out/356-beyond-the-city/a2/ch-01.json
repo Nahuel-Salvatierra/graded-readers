@@ -18,11 +18,134 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 78,
+    "verdict": "pass",
     "passesUsed": 2,
-    "summary": "Rewritten; awaiting CEFR judge.",
-    "checkedAt": "2026-12-04T22:41:17.230Z",
-    "judgeModel": "provisional"
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'domestic' is unclear for A2; it is a job word but not common.",
+        "quote": "The voice of a domestic said",
+        "rewriteHint": "Use a clear job word: 'A servant's voice said' or 'A maid said'."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'boxing thing' is vague and may confuse A2 readers.",
+        "quote": "It's a boxing thing",
+        "rewriteHint": "Say 'It's boxing equipment' or 'They are things for boxing'."
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'dumb-bells' is an uncommon word for A2.",
+        "quote": "There were dumb-bells, a cricket bag, and golf clubs.",
+        "rewriteHint": "Use 'weights' instead of 'dumb-bells': 'There were weights, a cricket bag, and golf clubs.'"
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "The young man 'came out of the cab' again; this repeats and confuses the sequence.",
+        "quote": "The young man came out of the cab with a dog and a newspaper.",
+        "rewriteHint": "Clarify: 'The young man got out of the cab with his dog and newspaper.' or remove the repeat."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'the someone else' is not natural A2 English.",
+        "quote": "he helped someone else out of the cab. But the someone else hit him",
+        "rewriteHint": "Use 'another person': 'He helped another person out of the cab. But that person hit him...'"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'kicking her foot against the wall' is odd and unclear.",
+        "quote": "kicking her foot against the wall",
+        "rewriteHint": "Say 'tapping her foot' or 'hitting the wall with her foot'."
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Monica (old lady)",
+      "two old ladies watching from a window",
+      "Number three house is empty and messy",
+      "four-wheeler/cab arrives with cabman and passengers",
+      "young man with a dog and newspaper",
+      "old ladies confused by the things (cakes/boxing thing)",
+      "lady with grey hair, man's hat, short skirt",
+      "lady is angry with the cabman and hits/pushes him",
+      "young man offers help and is refused"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep past tense simple",
+      "keep dialogue short and direct",
+      "do not add new characters or subplots"
+    ],
+    "summary": "The text is mostly suitable for A2 readers: short sentences, simple past tense, and clear action. Fix a few unclear or odd phrases: 'The voice of a domestic' (unclear job word), 'a boxing thing' (vague), 'dumb-bells' (uncommon), and the confusing sequence where the young man 'came out of the cab' twice. Also clarify 'the someone else' and 'kicking her foot against the wall'. Leave the clear sentences and plot beats alone; do not lengthen them.",
+    "checkedAt": "2026-12-15T13:41:01.826Z",
+    "judgeModel": "deepseek-chat"
   }
 }

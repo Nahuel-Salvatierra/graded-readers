@@ -14,11 +14,91 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 82,
+    "verdict": "pass",
     "passesUsed": 2,
-    "summary": "Rewritten; awaiting CEFR judge.",
-    "checkedAt": "2026-12-04T22:46:23.222Z",
-    "judgeModel": "provisional"
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'stopped moving without any problems' is slightly odd; 'tide' may be above A2.",
+        "quote": "stopped moving without any problems",
+        "rewriteHint": "Change to 'stopped moving' or 'stopped quietly'. Explain 'tide' simply, e.g., 'the water level'."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'barges' is likely above A2.",
+        "quote": "sails of the barges",
+        "rewriteHint": "Use 'boats' or 'big boats' instead of 'barges'."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'lighthouse' and 'metal thing' may be unclear; 'flat piece of land' is a bit vague.",
+        "quote": "Chapman lighthouse, which was a tall metal thing on a flat piece of land",
+        "rewriteHint": "Simplify: 'We could see the Chapman lighthouse. It was a tall tower on a flat piece of land.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The Nellie (sailing boat)",
+      "River Thames",
+      "Gravesend",
+      "The Director of Companies (captain)",
+      "Marlow",
+      "The Chapman lighthouse",
+      "The calm water and sunset",
+      "Marlow's line: 'This place is one of the dark places of the earth.'"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already short and clear.",
+      "Do not add new characters or events.",
+      "Do not use idioms or poetic metaphors.",
+      "Do not change the order of events.",
+      "Do not replace simple words with more difficult ones."
+    ],
+    "summary": "The text is mostly simple and clear for A2 readers, with short sentences and common vocabulary. A few sentences are slightly awkward or use words that may be above A2 (e.g., 'barges', 'tide', 'lighthouse', 'metal thing'). Fix those by simplifying or explaining. Leave the clear, short sentences alone. Preserve the setting, characters, and the final line by Marlow.",
+    "checkedAt": "2026-12-15T13:37:20.162Z",
+    "judgeModel": "deepseek-chat"
   }
 }

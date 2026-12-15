@@ -22,11 +22,91 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T10:15:54.850Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'old-fashioned' may be above A2 level",
+        "quote": "old-fashioned and boring",
+        "rewriteHint": "Use 'not modern' or 'from the past' instead of 'old-fashioned'."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'meaningful' is slightly advanced for A2",
+        "quote": "beautiful and meaningful",
+        "rewriteHint": "Use 'beautiful and full of meaning' or 'beautiful and important'."
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'the power of the human spirit' is abstract and advanced",
+        "quote": "the power of the human spirit",
+        "rewriteHint": "Simplify to 'how strong people can be' or 'the strength of people'."
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'appreciate' and 'see its value' are above A2",
+        "quote": "appreciate poetry again and see its value",
+        "rewriteHint": "Use 'like poetry again and understand why it is important'."
+      }
+    ],
+    "mustKeep": [
+      "the poet",
+      "poetry is still alive",
+      "poetry brings joy and comfort",
+      "people used to love poetry",
+      "people now prefer new things",
+      "poetry is about feelings and emotions",
+      "poetry helps people understand themselves and the world",
+      "poetry brings people together",
+      "the poet hopes people will like poetry again"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear and short",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "do not add new characters or plot events",
+      "keep the present-tense, simple style"
+    ],
+    "summary": "The text is clear and mostly suitable for A2 readers, with simple sentences and familiar vocabulary. A few phrases are slightly abstract or advanced for A2 (e.g., 'old-fashioned', 'meaningful', 'the power of the human spirit', 'appreciate', 'see its value'). Simplify these without changing the main ideas. Leave the short, clear sentences and the overall structure alone.",
+    "checkedAt": "2026-12-15T13:40:35.937Z",
+    "judgeModel": "deepseek-chat"
   }
 }

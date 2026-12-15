@@ -18,11 +18,128 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 2,
-    "summary": "Rewritten; awaiting CEFR judge.",
-    "checkedAt": "2026-12-04T22:34:50.382Z",
-    "judgeModel": "provisional"
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'taking George's rights away from him' is abstract and B1+",
+        "quote": "taking George's rights away from him",
+        "rewriteHint": "She thinks Frances is trying to control George. / She thinks Frances is taking George's home from him."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'royal blood' and 'Czar' may be unfamiliar; 'take me home' is ambiguous",
+        "quote": "I have royal blood. My father was the brother of the Czar",
+        "rewriteHint": "My family is royal. My father was the brother of the Czar (the king of Russia)."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'It is not necessary' and the dash interruption are slightly complex",
+        "quote": "It is not necessary. You forget----",
+        "rewriteHint": "George stops Lisa. He says, \"You don't need to say that. You forget—\""
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'get rid of her' is an idiom; 'There is no way' is vague",
+        "quote": "There is no way to get rid of her?",
+        "rewriteHint": "Can you divorce her? / Is there no way to leave her?"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'stand by her' is an idiom; 'birth' is abstract here",
+        "quote": "I will stand by her",
+        "rewriteHint": "I love my wife, and I will stay with her. / I will help and support her."
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'warm heart' is a mild idiom; 'Lisa will forget that' is unclear",
+        "quote": "Lisa will forget that. She has a warm heart.",
+        "rewriteHint": "Lisa will forgive you. She is kind."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'You will come to me always' is confusing and unnatural",
+        "quote": "You will come to me always. But that woman never will come into my house.",
+        "rewriteHint": "You can always come to my house. But that woman can never come into my house."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'Those whom God hath joined together' is archaic B2+",
+        "quote": "Those whom God hath joined together----",
+        "rewriteHint": "But we are married. / But God joined us together."
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'It is the course of nature' and 'cleave to' are archaic/B2+",
+        "quote": "It is the course of nature for a man to leave his parents and cleave to his wife.",
+        "rewriteHint": "It is normal for a man to leave his parents and stay with his wife."
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Frances",
+      "George",
+      "Lisa",
+      "Waldeaux",
+      "Lisa's father was the brother of the Czar",
+      "Lisa's mother was Pauline Felix",
+      "Frances apologizes for speaking badly about Lisa's mother",
+      "Frances says Lisa is not welcome in her house",
+      "George chooses to stay with Lisa",
+      "Frances walks away in the rain"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already A2",
+      "no idioms or archaic phrases like 'hath joined together' or 'cleave to'",
+      "no poetic metaphors",
+      "keep dialogue in simple direct speech",
+      "do not add new characters or plot events",
+      "keep the family conflict clear and concrete"
+    ],
+    "summary": "The plot is clear and most sentences are short, but several lines use B1+ or archaic vocabulary (\"royal blood,\" \"get rid of,\" \"stand by,\" \"cleave to,\" \"hath joined together,\" \"course of nature\") and a few sentences are confusing or ambiguous (e.g., \"You will come to me always,\" \"You don't understand\" after George's line). Simplify these into plain A2 English, keep the dialogue structure and the emotional conflict, and do not lengthen sentences that are already fine.",
+    "checkedAt": "2026-12-15T13:46:20.114Z",
+    "judgeModel": "deepseek-chat"
   }
 }

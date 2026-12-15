@@ -9,11 +9,88 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T03:37:19.383Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Simile is culturally specific and slightly abstract for A2.",
+        "quote": "It is like a newspaper office on election night.",
+        "rewriteHint": "It is very busy and noisy, like a big office on a special day."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'dodges' may be above A2 and the action is unclear.",
+        "quote": "Van Bibber dodges the stage hands",
+        "rewriteHint": "Van Bibber moves quickly past the stage hands"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'the dresser' is not explained; A2 readers may not know the job.",
+        "quote": "says Van Bibber to the dresser",
+        "rewriteHint": "says Van Bibber to John, the man who helps the star with his clothes"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Van Bibber",
+      "the theater",
+      "first night of 'The Sultana'",
+      "Kripps the stage-manager",
+      "the star's dressing-room",
+      "the worried star",
+      "John the dresser",
+      "Van Bibber sitting in an arm-chair and lighting his cigar"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep present tense narration",
+      "keep dialogue short and direct",
+      "do not add new characters or plot events"
+    ],
+    "summary": "The text is short, clear, and mostly fits A2: simple present-tense narration, concrete vocabulary, and short sentences. A few phrases are slightly above A2 or unclear (e.g., 'like a newspaper office on election night,' 'dodges the stage hands,' 'the dresser' without explanation). Simplify those and clarify who 'the dresser' is, but leave the rest alone.",
+    "checkedAt": "2026-12-15T13:40:44.516Z",
+    "judgeModel": "deepseek-chat"
   }
 }

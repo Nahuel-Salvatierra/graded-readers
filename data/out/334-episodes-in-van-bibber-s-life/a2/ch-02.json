@@ -18,11 +18,122 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 72,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T03:38:43.656Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Two clauses joined with 'because' and 'and'; 'knowledge of the world' is abstract for A2.",
+        "quote": "Lester likes Van Bibber's quiet voice and his knowledge of the world.",
+        "rewriteHint": "Split into two short sentences: 'Lester likes Van Bibber's quiet voice. Van Bibber knows a lot about life.'"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'scold him and remind him of his mistakes' is a bit complex and abstract.",
+        "quote": "He allows Van Bibber to scold him and remind him of his mistakes.",
+        "rewriteHint": "Simplify: 'He lets Van Bibber tell him when he is wrong.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'point of view' is above A2 level.",
+        "quote": "can see things from a different point of view",
+        "rewriteHint": "Use: 'can see things in a different way'."
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "The sentence is confusing and does not make sense at A2.",
+        "quote": "He can even make a red light turn purple clothes black.",
+        "rewriteHint": "Rewrite clearly, e.g. 'He can even change the colour of things. He can make a red light look purple and make black clothes look different.' Or simply: 'He can even change colours with light.'"
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Two clauses with 'but then' and 'and' make the sentence long for A2.",
+        "quote": "The men are shy of him at first, but then they trust him and tell him their problems.",
+        "rewriteHint": "Split: 'The men are shy of him at first. Then they trust him. They tell him their problems.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Van Bibber",
+      "Lester",
+      "the theatre",
+      "the dressing-room",
+      "the dresser",
+      "the second comedian",
+      "Van Bibber and Lester are old friends from university",
+      "Lester was a good singer and Van Bibber was a good listener",
+      "the actors respect Van Bibber because he is wise",
+      "the women are polite to Van Bibber",
+      "the men trust Van Bibber and tell him their problems",
+      "Van Bibber likes the theatre because it is fun and exciting"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms",
+      "no poetic metaphors",
+      "keep sentences short and in simple present tense",
+      "do not add new characters or plot events",
+      "do not use abstract nouns without a simple explanation"
+    ],
+    "summary": "The text is mostly suitable for A2: short sentences, simple vocabulary, and a clear story about Van Bibber and Lester. Fix the confusing sentence about the red light and purple clothes, and simplify a few abstract phrases ('knowledge of the world', 'point of view', 'scold him and remind him of his mistakes'). Leave the rest of the sentences as they are; do not lengthen them.",
+    "checkedAt": "2026-12-15T13:46:15.570Z",
+    "judgeModel": "deepseek-chat"
   }
 }

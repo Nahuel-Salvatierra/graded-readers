@@ -14,11 +14,66 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T12:38:09.134Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Abstract idea may be hard for A2 readers.",
+        "quote": "Time is only a number. It's not real.",
+        "rewriteHint": "Simplify to: 'Time is just a number. It is not real.' or 'Time is only a number. It is not a real thing.'"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Slightly complex conditional and abstract reasoning.",
+        "quote": "then we should never start anything important. We might die before we finish.",
+        "rewriteHint": "Simplify to: 'Then we should never start anything important. We might die before we finish it.'"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses; 'at any moment' and 'break a bone' may be slightly advanced.",
+        "quote": "We might die at any moment. We might break a bone or be hit by lightning. But we still eat and save money.",
+        "rewriteHint": "Split and simplify: 'We might die at any time. We might break a bone. We might be hit by lightning. But we still eat and save money.'"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'to the philosophic eye' is literary and not A2.",
+        "quote": "And to the philosophic eye",
+        "rewriteHint": "Change to: 'And if you think about it,' or 'And in a philosophical way,'"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Abstract comparison and 'as if' clause may be difficult.",
+        "quote": "Life is always a little bit like a sinking ship. We do things every day as if we might live forever.",
+        "rewriteHint": "Simplify to: 'Life is always a little like a sinking ship. We do things every day and think we will live forever.'"
+      }
+    ],
+    "mustKeep": [
+      "The first lieutenant",
+      "Captain",
+      "Mr. Spoker",
+      "The ship is sinking",
+      "The captain's calm, philosophical attitude",
+      "The men drinking from the spirit-room",
+      "The old sailor smoking a pipe in the powder magazine",
+      "The captain asks for a cigar",
+      "The ship explodes two minutes later"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear at A2",
+      "Do not add new plot events",
+      "Do not use idioms or poetic metaphors",
+      "Do not change character names",
+      "Do not make the dialogue more formal or complex"
+    ],
+    "summary": "The text is mostly suitable for A2: short sentences, simple dialogue, and clear plot. A few lines use abstract or slightly literary phrasing ('Time is only a number. It's not real.', 'to the philosophic eye', 'as if we might live forever') that may challenge A2 readers. Simplify those lines without changing the story. Leave the clear dialogue and action sentences as they are; do not lengthen them.",
+    "checkedAt": "2026-12-15T13:46:28.101Z",
+    "judgeModel": "deepseek-chat"
   }
 }

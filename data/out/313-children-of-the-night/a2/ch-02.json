@@ -14,11 +14,126 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 72,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T05:05:59.222Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Abstract phrase \"the value of life\" is hard for A2.",
+        "quote": "I never knew the value of life until my friend died.",
+        "rewriteHint": "I did not understand how important life is until my friend died."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "\"Phantoms\" is above A2 vocabulary.",
+        "quote": "They are like phantoms, and they go away.",
+        "rewriteHint": "They are like ghosts, and they go away."
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "\"Near to understanding the truth\" is abstract and awkward for A2.",
+        "quote": "I am near to understanding the truth about death.",
+        "rewriteHint": "I am starting to understand the truth about death."
+      }
+    ],
+    "mustKeep": [
+      "the speaker's sadness about death and pride in life",
+      "the friend who died",
+      "the king's son and king's daughter",
+      "their three hundred friends",
+      "the ship, the storm, the rock, and the drowning",
+      "the poet's questions about the prince, waves, birds, and love",
+      "the speaker by the fire thinking about past and future",
+      "the dream of a dead land with broken flutes",
+      "the dead friends compared to withered ferns",
+      "the stars and the idea that death is part of life"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or slang",
+      "no new poetic metaphors",
+      "keep the simple past and present tenses",
+      "do not add new characters or events",
+      "keep sentences short and concrete"
+    ],
+    "summary": "The text is mostly readable at A2: short sentences, simple past and present tenses, and clear vocabulary. A few sentences use abstract or poetic ideas (\"the value of life,\" \"phantoms,\" \"near to understanding the truth\") that are harder for A2 learners. Simplify those phrases with concrete words, but leave the clear narrative sentences and the main plot unchanged.",
+    "checkedAt": "2026-12-15T13:46:06.103Z",
+    "judgeModel": "deepseek-chat"
   }
 }

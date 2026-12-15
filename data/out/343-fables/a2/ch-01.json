@@ -14,11 +14,129 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T12:37:00.835Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "\"I don't really exist\" is a little abstract for A2.",
+        "quote": "I don't really exist.",
+        "rewriteHint": "Use simpler wording such as: \"I am not a real person.\""
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "\"the author who writes us\" is slightly abstract.",
+        "quote": "the author who writes us is real",
+        "rewriteHint": "Simplify to: \"the writer of our story is real.\""
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "\"He's on the side of good\" is a bit abstract.",
+        "quote": "He's on the side of good.",
+        "rewriteHint": "Simplify to: \"He is a good person.\" or \"He is good.\""
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Cap'n Smollett",
+      "Long John Silver",
+      "the meeting in an open place",
+      "Silver says he is a character in a story and does not really exist",
+      "the Captain says the author is real and on the side of good",
+      "Silver thinks the author likes him and makes him do exciting things",
+      "Silver says he is a good villain and the Captain is a good hero",
+      "the Captain says the author will decide what happens next",
+      "Silver hopes to be the hero",
+      "they go back to work"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep the dialogue format and speaker names",
+      "do not add new characters or plot events"
+    ],
+    "summary": "The text is short, clear, and mostly well suited to A2 readers. Dialogue is simple and the vocabulary is accessible. A few lines use slightly abstract ideas (\"the author who writes us\", \"I don't really exist\", \"on the side of good\") that may need light simplification for A2, but the overall text should be kept as is. Do not lengthen or rewrite the already simple sentences.",
+    "checkedAt": "2026-12-15T13:40:55.385Z",
+    "judgeModel": "deepseek-chat"
   }
 }

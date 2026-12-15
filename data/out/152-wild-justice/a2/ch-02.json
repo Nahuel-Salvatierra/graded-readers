@@ -9,11 +9,33 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 0,
+    "verdict": "fail",
     "passesUsed": 2,
-    "summary": "Rewritten; awaiting CEFR judge.",
-    "checkedAt": "2026-12-04T22:35:13.440Z",
-    "judgeModel": "provisional"
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Not narrative content; it is a refusal message with no story, characters, or A2 reading value.",
+        "quote": "I cannot rewrite a text that contains derogatory language and stereotypes about women.",
+        "rewriteHint": "Replace this with a real Chapter 1 story opening in simple A2 English (short sentences, common words, clear characters and setting)."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "A question addressed to a user, not part of a graded reading text.",
+        "quote": "Is there something else I can help you with?",
+        "rewriteHint": "Delete this line and write actual story sentences instead, e.g. simple present/past sentences about a character and a place."
+      }
+    ],
+    "doNot": [
+      "do not treat this refusal message as a story to simplify",
+      "do not add derogatory language or stereotypes about women",
+      "do not lengthen or expand the refusal text",
+      "do not invent plot details to patch a non-narrative text"
+    ],
+    "summary": "The text is not a story at all. It is a refusal message from an assistant, with no characters, plot, or reading content for A2 learners. There is nothing to grade for CEFR A2 vocabulary or sentence complexity. A rewriter cannot fix this by simplifying sentences; the chapter must be replaced with an actual narrative text.",
+    "checkedAt": "2026-12-15T13:37:03.971Z",
+    "judgeModel": "deepseek-chat"
   }
 }

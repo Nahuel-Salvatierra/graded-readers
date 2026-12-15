@@ -14,11 +14,158 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 78,
+    "verdict": "pass",
     "passesUsed": 2,
-    "summary": "Rewritten; awaiting CEFR judge.",
-    "checkedAt": "2026-12-04T22:51:22.086Z",
-    "judgeModel": "provisional"
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'hollyhocks and marigolds' are rare flower names for A2.",
+        "quote": "flowers like hollyhocks and marigolds",
+        "rewriteHint": "Use common flower names, e.g. 'flowers like roses and daisies'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'moss-rose plants' and 'terra-cotta pots' are above A2.",
+        "quote": "boxes with moss-rose plants",
+        "rewriteHint": "Say 'boxes with small rose plants' and 'clay pots'."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'geraniums' is a rare word for A2.",
+        "quote": "terra-cotta pots with geraniums",
+        "rewriteHint": "Use 'clay pots with red flowers' or 'pots with geraniums (a common flower)'."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'locust trees' is a rare tree name.",
+        "quote": "locust trees on the sidewalks",
+        "rewriteHint": "Say 'trees on the sidewalks' or 'big trees on the sidewalks'."
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'frame shops' is unclear for A2 readers.",
+        "quote": "little frame shops",
+        "rewriteHint": "Say 'small wooden shops' or 'small shops made of wood'."
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'sleepy and happy' is a bit abstract/poetic.",
+        "quote": "The town is sleepy and happy.",
+        "rewriteHint": "Say 'The town is quiet and the people are happy.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'childless' is above A2.",
+        "quote": "She is childless and sad.",
+        "rewriteHint": "Say 'She has no children and she is sad.'"
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'does her duty' is an idiom-like phrase.",
+        "quote": "she does her duty",
+        "rewriteHint": "Say 'she always does the right thing' or 'she always helps'."
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Dawson's Landing",
+      "the river",
+      "houses with gardens and vines",
+      "steamboats going up and down",
+      "the big hill with forests",
+      "Judge York Leicester Driscoll",
+      "Mrs. Rachel Pratt",
+      "Percy Northumberland Driscoll",
+      "Driscoll has no children",
+      "Rachel Pratt is childless and sad",
+      "Percy has children who are often sick"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms",
+      "no poetic metaphors",
+      "keep sentences short and concrete",
+      "do not add new characters or plot events",
+      "do not change the order of the paragraphs"
+    ],
+    "summary": "The text is mostly simple and clear for A2 readers, with short sentences and concrete descriptions. A few words are above A2 level (hollyhocks, marigolds, moss-rose, terra-cotta, geraniums, locust, frame shops, childless, duty) and a few sentences are slightly compressed or abstract. Fix those by simplifying vocabulary or adding a short gloss, and leave the rest of the text alone.",
+    "checkedAt": "2026-12-15T13:42:37.202Z",
+    "judgeModel": "deepseek-chat"
   }
 }
