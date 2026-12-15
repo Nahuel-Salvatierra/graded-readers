@@ -1,0 +1,20 @@
+{
+  "id": "058-55-the-wonderful-wizard-of-oz-a2-ch-25",
+  "slug": "55-the-wonderful-wizard-of-oz",
+  "gutenbergId": 55,
+  "bookTitle": "55-the-wonderful-wizard-of-oz",
+  "author": "Unknown",
+  "level": "a2",
+  "chapterIndex": 24,
+  "chapterId": "ch-25",
+  "chapterTitle": "Chapter XXIV: Home Again",
+  "originalText": "Aunt Em had just come out of the house to water the cabbages when she looked up and saw Dorothy running toward her. “My darling child!” she cried, folding the little girl in her arms and covering her face with kisses. “Where in the world did you come from?” “From the Land of Oz,” said Dorothy gravely. “And here is Toto, too. And oh, Aunt Em! I’m so glad to be at home again!”",
+  "outFile": "data/out/55-the-wonderful-wizard-of-oz/a2/ch-25.json",
+  "promptFile": "prompts/simplify-a2-fix.txt",
+  "wordlistSample": "a, about, above, across, act, afraid, after, again, against, age, ago, agree, air, all, allow, almost, alone, along, already, also, always, among, an, and, angry, animal, another, answer, any, anyone, anything, appear, apple, arm, around, arrive, art, as, ask, at, away, baby, back, bad, bag, ball, bank, base, basket, bath, be, beach, bear, beautiful, because, become, bed, before, begin, behind, believe, bell, belong, below, beside, best, better, between, big, bird, black, blood, blow, blue, board, boat, body, bone, book, born",
+  "sourceMode": "fix-current",
+  "judgeSummary": "The plot is simple and clear, but several sentences are above A2: 'folding the little girl in her arms', 'covering her face with kisses', 'Where in the world did you come from?', and 'gravely' are too literary or idiomatic. Rewrite those into short, plain sentences with common words. Keep the names (Aunt Em, Dorothy, Toto, Land of Oz), the cabbage-watering scene, the hug and kisses, and Dorothy's happy return home. Leave the short dialogue lines that already work alone.",
+  "fixNotes": "- [#0] quote: \"Aunt Em had just come out of the house to water the cabbages\" problem: 'had just come out of the house to water the cabbages' is a long past-perfect clause, above A2 fix: Aunt Em was outside. She was watering the cabbages.\n- [#2] quote: \"folding the little girl in her arms and covering her face with kisses\" problem: 'folding the little girl in her arms' and 'covering her face with kisses' are literary and too complex fix: She held Dorothy in her arms and kissed her face.\n- [#3] quote: \"Where in the world did you come from?\" problem: 'Where in the world did you come from?' is an idiom and a hard question form fix: Where did you come from?\n- [#4] quote: \"said Dorothy gravely\" problem: 'gravely' is a low-frequency adverb, above A2 fix: said Dorothy in a serious voice",
+  "mustKeep": "- Aunt Em\n- Dorothy\n- Toto\n- Land of Oz\n- Aunt Em is watering cabbages outside the house\n- Aunt Em sees Dorothy running to her\n- Aunt Em hugs and kisses Dorothy\n- Dorothy says she came from the Land of Oz\n- Dorothy is glad to be home again",
+  "doNot": "- do not lengthen sentences that are already simple\n- no idioms or poetic phrases\n- no words above A2 level such as 'gravely'\n- keep dialogue short and natural\n- do not add new characters or events"
+}
