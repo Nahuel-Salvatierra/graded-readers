@@ -18,11 +18,135 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T06:38:31.481Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'plumage' is above B2 and 'grant Iktomi's wish' is slightly abstract",
+        "quote": "begged the bird to transform him into a bird with green and purple feathers",
+        "rewriteHint": "Use 'feathers' instead of 'plumage' and 'agreed to do what Iktomi asked' instead of 'grant Iktomi's wish'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The condition clause is tangled and 'keep one condition' is awkward",
+        "quote": "agreed to grant Iktomi's wish, but only if he could keep one condition",
+        "rewriteHint": "Simplify to: 'The peacock agreed, but only on one condition.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'trickster' and 'wingtips' may be unclear; the sentence is long",
+        "quote": "The peacock touched Iktomi with his wingtips, and the trickster vanished, replaced by two handsome peacocks",
+        "rewriteHint": "Split into two sentences and say 'the magic bird' or 'Iktomi' instead of 'the trickster'."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'content to simply sit' and 'admired his own reflection' are slightly literary",
+        "quote": "was not content to simply sit in the tree and admired his own reflection",
+        "rewriteHint": "Rewrite as: 'did not want to sit in the tree and look at himself all day.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'object of desire' is abstract and above B2",
+        "quote": "he soon found a new object of desire: a slender arrow",
+        "rewriteHint": "Say 'he soon wanted something new: a thin arrow'."
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'shooting through the sky' is slightly figurative and the sentence is long",
+        "quote": "just like the ones he had seen shooting through the sky",
+        "rewriteHint": "Simplify to 'like the arrows he had seen flying through the sky' and split the sentence."
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Iktomi",
+      "the peacock",
+      "the arrow magician",
+      "the flock of birds",
+      "the young fawns",
+      "Iktomi's wish to become a bird with green and purple feathers",
+      "the condition that he must not fly",
+      "the condition that he must fly in a straight line",
+      "Iktomi being transformed back into his old self in brown buckskins",
+      "the final cry 'Hin-hin-hin! I wanted to fly!'"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang",
+      "no poetic metaphors beyond the original",
+      "keep the repeated transformation formula consistent",
+      "do not add new characters or plot events",
+      "keep dialogue short and natural"
+    ],
+    "summary": "The text is broadly suitable for B2 graded reading: vocabulary is mostly accessible, sentences are of moderate length, and the plot is clear. A few spots need light simplification: the phrase 'grant Iktomi's wish' and 'object of desire' are slightly abstract, 'plumage' and 'buckskins' may need glossing, and the sentence about the peacock's condition is a bit tangled. Leave the dialogue, the trickster plot beats, and the repeated transformation formula alone.",
+    "checkedAt": "2026-12-15T15:40:26.120Z",
+    "judgeModel": "deepseek-chat"
   }
 }

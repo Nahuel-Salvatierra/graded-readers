@@ -18,11 +18,145 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T11:34:32.557Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'bitter' is above A2 and abstract",
+        "quote": "I feel angry and bitter.",
+        "rewriteHint": "Use a simpler feeling word, e.g. 'I feel angry and sad.' or 'I feel very angry.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'My soul is filled with hatred' is literary and above A2",
+        "quote": "My soul is filled with hatred.",
+        "rewriteHint": "Simplify to 'I hate her very much.' or 'I feel full of hate.'"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Conditional sentence is abstract for A2",
+        "quote": "If I did what was right, you would never leave this room.",
+        "rewriteHint": "Make it more direct, e.g. 'I could stop you from leaving this room.' or 'You should not leave this room.'"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'feverish' is slightly above A2",
+        "quote": "I was tired and feverish.",
+        "rewriteHint": "Use 'I was tired and hot.' or 'I was tired and I had a fever.'"
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the narrator is free and the woman's power is gone",
+      "the narrator's anger and hatred toward the woman",
+      "pouring the brandy on a plant",
+      "tearing the picture",
+      "the woman fainting",
+      "the narrator's bad sleep, fever, headache and shaking hands",
+      "the friend's visit and talk of London and a Paris professor",
+      "thought transference",
+      "the narrator refusing to talk about his work",
+      "the narrator being glad when the friend leaves"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep the first-person past/present narration as written",
+      "do not add new characters or events",
+      "keep vocabulary concrete and everyday"
+    ],
+    "summary": "The text is already well suited to A2: short sentences, common vocabulary, and clear plot. A few words (bitter, hatred, feverish, thought transference) are slightly above A2 and could be glossed or simplified, and one sentence ('If I did what was right...') is a bit abstract. Leave the rest alone; do not lengthen or add detail to sentences that already work.",
+    "checkedAt": "2026-12-15T15:08:35.810Z",
+    "judgeModel": "deepseek-chat"
   }
 }

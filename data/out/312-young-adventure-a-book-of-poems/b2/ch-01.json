@@ -18,11 +18,92 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T10:38:59.489Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'in this pursuit of novelty' is slightly abstract and the sentence is a bit dense for B2.",
+        "quote": "in this pursuit of novelty, we risk losing the very essence of poetry itself",
+        "rewriteHint": "Simplify to: 'but by always chasing novelty, we may lose what poetry really is.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "The list of three heroes may be unfamiliar to learners and the sentence is a little abrupt.",
+        "quote": "You are like the heroes of old, Perseus, D'Artagnan, and Lancelot.",
+        "rewriteHint": "Add a short clue, e.g., 'You are like the heroes of old stories — Perseus, D'Artagnan, and Lancelot.'"
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'a beacon of hope and guidance' is a slightly literary metaphor; acceptable but could be plainer.",
+        "quote": "a beacon of hope and guidance",
+        "rewriteHint": "Consider 'a source of hope and guidance' for plainer B2 wording."
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'a yearning for the divine' is abstract and may be difficult for B2 learners.",
+        "quote": "a yearning for the divine",
+        "rewriteHint": "Rephrase as 'a longing for something divine' or 'a desire for spiritual things'."
+      },
+      {
+        "index": 12,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "W.R.B. as a friend and admirer of poetry",
+      "Perseus, D'Artagnan, and Lancelot as examples of heroes",
+      "Chauncey Brewster Tinker as the critic who wrote the foreword",
+      "Tinker's argument that poetry should console and guide people",
+      "the themes of melody, love of nature, and the divine",
+      "the poet's hope to inspire readers to see poetry in daily life"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid adding new metaphors or poetic imagery",
+      "do not remove the named characters or the critic's name",
+      "keep the reflective, personal tone of the introduction",
+      "do not introduce idioms or slang"
+    ],
+    "summary": "The text is generally well suited to B2: vocabulary is mostly accessible, sentences are of moderate length, and the ideas are clear. A few phrases are slightly abstract or literary (e.g., 'the very essence of poetry itself', 'a yearning for the divine', 'in this pursuit of novelty'), and one sentence uses a list of heroic names that may need brief context. Light simplification of these spots would improve readability, but most of the text should be left unchanged.",
+    "checkedAt": "2026-12-15T15:32:52.250Z",
+    "judgeModel": "deepseek-chat"
   }
 }

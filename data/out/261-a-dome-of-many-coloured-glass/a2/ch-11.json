@@ -18,11 +18,162 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T08:26:36.243Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'soul' is B1+ and abstract for A2",
+        "quote": "The wind blows cold in my soul.",
+        "rewriteHint": "The wind is cold. I feel cold inside."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'clappers' is a rare word",
+        "quote": "The clappers are covered in ice.",
+        "rewriteHint": "The bells are covered in ice."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'sounded' as a verb for bells is less common at A2",
+        "quote": "They have not sounded for a long time.",
+        "rewriteHint": "The bells have not made a sound for a long time."
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Sentence fragment; 'timbers' is rare",
+        "quote": "Only the wind blowing through the old timbers.",
+        "rewriteHint": "I only hear the wind in the old wood."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'sigh' is a less common word and the comparison is poetic",
+        "quote": "It sounds like a sigh.",
+        "rewriteHint": "It sounds like a soft breath."
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'mock' is B1+ and the idea is abstract",
+        "quote": "They seem to mock me.",
+        "rewriteHint": "They seem to laugh at me."
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Metaphor 'father of my ideas' is hard for A2",
+        "quote": "You are the father of my ideas.",
+        "rewriteHint": "You are like a father to my ideas. You help me think."
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'Your power lives in me' is abstract/metaphorical",
+        "quote": "Your power lives in me.",
+        "rewriteHint": "I feel your help inside me."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'I was nothing before. Now I am something.' is abstract for A2",
+        "quote": "I was nothing before. Now I am something.",
+        "rewriteHint": "Before, I had no ideas. Now I have ideas."
+      }
+    ],
+    "mustKeep": [
+      "The speaker stands in a cold, dark church tower while people pray below",
+      "The speaker pulls the bell rope but hears nothing",
+      "The speaker gives a warm thought to the reader",
+      "The speaker thanks a mentor/father figure for helping create ideas and music",
+      "The speaker was lost before and now has an aim",
+      "The speaker is old and afraid the music will not be good",
+      "A man walks through the city at night in wind and snow",
+      "He falls, gets up, and sees sick people and animals on the ground",
+      "He enters a porch with statues and gargoyles that protect him",
+      "He falls asleep, the door opens, and he falls into the church",
+      "He crawls to the altar, sees a cross of light, and prays",
+      "Evening scene: sunset, wet branches, frozen puddles, dying fire, weathercock turning in the wind"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already simple and clear",
+      "No idioms or poetic metaphors",
+      "Keep sentences short (one idea per sentence)",
+      "Use only common A2 vocabulary; replace rare words with everyday words",
+      "Keep the original order of the four sections",
+      "Do not add new characters or plot events"
+    ],
+    "summary": "The text is mostly simple and readable at A2, but several sentences use B1+ or poetic vocabulary (soul, clappers, timbers, sigh, mock, gargoyles, weathercock, creaks, groans, soggy, tangled, hearth, disgusted) and some abstract or metaphorical lines ('You are the father of my ideas', 'I was nothing before. Now I am something') are hard for A2 learners. Fix these by replacing rare words with common ones and turning metaphors into plain statements. Keep the short sentence style, the three-part str",
+    "checkedAt": "2026-12-15T15:00:23.016Z",
+    "judgeModel": "deepseek-chat"
   }
 }

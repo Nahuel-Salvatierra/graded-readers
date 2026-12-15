@@ -22,11 +22,118 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T08:31:34.109Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The first sentence starts with 'He' but the name is only in the title, so the reader does not know who 'he' is.",
+        "quote": "He was a young man from Liverpool.",
+        "rewriteHint": "Start with the name: 'George Augustus Clough was a young man from Liverpool.'"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'Stranger's Fever' is an unusual term and may confuse A2 readers without a short explanation.",
+        "quote": "a sickness called \"Stranger's Fever\"",
+        "rewriteHint": "Add a simple gloss: 'a sickness called \"Stranger's Fever\" (a fever that visitors get).' or 'a bad fever that visitors get in Naples.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'sail' may be unclear without saying he wanted to travel by boat.",
+        "quote": "He wanted to sail and see new places.",
+        "rewriteHint": "'He wanted to travel by boat and see new places.'"
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'feel his spirit' is abstract for A2.",
+        "quote": "feel his spirit",
+        "rewriteHint": "Use a concrete idea: 'and we can still feel his love of nature' or 'and we can still understand his feelings.'"
+      },
+      {
+        "index": 17,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "George Augustus Clough",
+      "Liverpool",
+      "died at 22",
+      "Stranger's Fever",
+      "Naples",
+      "wanted to sail and see new places",
+      "missed home, family and friends",
+      "Francis II, King of Naples",
+      "bad king, lost his kingdom",
+      "John Keats, great poet",
+      "Keats loved nature",
+      "Keats's poems still read today"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear A2",
+      "no idioms or poetic metaphors",
+      "keep sentences short and simple",
+      "do not add new historical facts",
+      "keep common everyday vocabulary"
+    ],
+    "summary": "The text is already close to A2: short sentences, common vocabulary, and clear ideas. A few spots need small fixes: the opening 'He' has no name attached, 'Stranger's Fever' is unclear, 'sail' is slightly vague, and 'feel his spirit' is a bit abstract. Leave the simple sentences and the plot facts alone; do not lengthen them.",
+    "checkedAt": "2026-12-15T15:14:15.343Z",
+    "judgeModel": "deepseek-chat"
   }
 }

@@ -22,11 +22,147 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T06:25:57.860Z",
-    "judgeModel": "provisional"
+    "approvalPct": 68,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Vocabulary too advanced: 'buckskin leggins' is culturally specific and not A2.",
+        "quote": "He wears buckskin leggins and has a long bow.",
+        "rewriteHint": "He wears leather clothes and has a long bow."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Sentence too long and complex: 'with a face in front and one in the back of his head' is hard for A2.",
+        "quote": "He sees Double-Face with a face in front and one in the back of his head.",
+        "rewriteHint": "He sees Double-Face. Double-Face has a face on the front of his head and a face on the back."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Vocabulary too advanced: 'rawhide rope' is not A2.",
+        "quote": "He comes to a brook and sees a rawhide rope.",
+        "rewriteHint": "He comes to a small river and sees a leather rope."
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Vocabulary too advanced: 'willow bark' and 'smoke' as a verb are not A2.",
+        "quote": "Manstin is left blind and has to smoke willow bark and eat from the magic bags.",
+        "rewriteHint": "Manstin is blind now. He has to burn tree bark and eat from the magic bags."
+      }
+    ],
+    "mustKeep": [
+      "Manstin",
+      "Iktomi",
+      "Double-Face",
+      "grandmother",
+      "baby",
+      "family",
+      "blind old man",
+      "magic bags",
+      "eyes",
+      "brook",
+      "rawhide rope",
+      "hut"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear and short",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "do not change the plot order",
+      "do not add new characters or events",
+      "keep dialogue simple and direct"
+    ],
+    "summary": "The story is mostly clear and suitable for A2, with simple sentences and a strong plot. However, several sentences use vocabulary that is too advanced or culturally specific (buckskin, leggins, rawhide, willow bark, stake, worn footpath) and some sentences are too long or complex. Fix these by simplifying words and breaking long sentences. Leave the clear, short sentences and the plot structure alone.",
+    "checkedAt": "2026-12-15T15:23:23.105Z",
+    "judgeModel": "deepseek-chat"
   }
 }

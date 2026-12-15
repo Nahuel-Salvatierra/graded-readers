@@ -18,11 +18,179 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T12:51:26.247Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Vocabulary above A2: 'sinnet', 'Akaanga' (proper noun is fine but context may need simplification). Sentence is long and complex.",
+        "quote": "They warned him about a house of yellow reeds with black sinnet.",
+        "rewriteHint": "They warned him about a house made of yellow reeds and black rope. They said anyone who touched it would be taken by Akaanga and eaten by the dead."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Vocabulary: 'bay' may be new but okay; 'death to bathe there' is awkward.",
+        "quote": "The natives said it was death to bathe there.",
+        "rewriteHint": "The natives said it was dangerous to swim there."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Vocabulary: 'eddy', 'reef' are above A2.",
+        "quote": "An eddy took him towards the reef.",
+        "rewriteHint": "A strong water current took him towards the rocks."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Vocabulary: 'eddy' again.",
+        "quote": "the eddy carried him away",
+        "rewriteHint": "the water current carried him away"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Vocabulary: 'piles', 'sinnet'.",
+        "quote": "He saw a house on piles above the sea. It was made of yellow reeds and black sinnet.",
+        "rewriteHint": "He saw a house on wooden posts above the sea. It was made of yellow reeds and black rope."
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Vocabulary: 'calabashes' is above A2.",
+        "quote": "Calabashes hung all around the house.",
+        "rewriteHint": "Bowls made from fruit hung all around the house."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Vocabulary: 'calabashes' again.",
+        "quote": "The missionary had never seen such a house or calabashes.",
+        "rewriteHint": "The missionary had never seen such a house or such bowls."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Vocabulary: 'eddy'.",
+        "quote": "The eddy took him to the ladder.",
+        "rewriteHint": "The water current took him to the ladder."
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Vocabulary: 'calabash', 'curiosities'.",
+        "quote": "He took a calabash, because he loved curiosities.",
+        "rewriteHint": "He took a bowl, because he loved strange things."
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Vocabulary: 'calabash'.",
+        "quote": "But the house and the calabash disappeared, and night fell.",
+        "rewriteHint": "But the house and the bowl disappeared, and night came."
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Idiomatic expression 'A body would think' is confusing.",
+        "quote": "A body would think there was something in this",
+        "rewriteHint": "A person would think there was something in this"
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Complex structure: 'if these tales are true, I wonder what about my tales!'",
+        "quote": "But if these tales are true, I wonder what about my tales!",
+        "rewriteHint": "But if these stories are true, I wonder about my stories!"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Vocabulary: 'misshapen'.",
+        "quote": "The misshapen hands took the missionary in the net.",
+        "rewriteHint": "The strange hands took the missionary in a net."
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "Vocabulary: 'ovens', 'kava' (kava may be kept but explain).",
+        "quote": "They brought him to the ovens of Miru. Miru was there, with her four daughters making the kava of the dead.",
+        "rewriteHint": "They brought him to the ovens of Miru. Miru was there with her four daughters. They were making the kava of the dead."
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Vocabulary: 'convert' may be above A2.",
+        "quote": "The person next to him was a convert of his own.",
+        "rewriteHint": "The person next to him was a man who had become a Christian because of him."
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The missionary",
+      "Akaanga",
+      "Miru and her four daughters",
+      "The house of yellow reeds and black sinnet",
+      "The bay where natives said it was death to bathe",
+      "The eddy that carries the missionary",
+      "The calabash",
+      "The kava of the dead",
+      "The convert",
+      "The ovens of Miru",
+      "The missionary refuses to drink kava",
+      "The missionary returns to the island and rings the bell"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear and simple.",
+      "Do not add new plot events or characters.",
+      "Do not use idioms or poetic metaphors.",
+      "Do not change the order of events.",
+      "Do not remove the repeated phrase 'there is something in it'."
+    ],
+    "summary": "The story is engaging and mostly clear, but several sentences use vocabulary and structures above A2 (e.g., 'sinnet', 'calabashes', 'eddy', 'misshapen', 'devoured', 'misinformed', 'henceforth'). Some sentences are long or complex. Rewrite these into simpler A2 English while keeping the plot and characters. Leave the simple, clear sentences alone.",
+    "checkedAt": "2026-12-15T15:10:35.933Z",
+    "judgeModel": "deepseek-chat"
   }
 }

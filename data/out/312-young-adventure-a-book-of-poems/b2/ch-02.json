@@ -26,11 +26,114 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T10:40:37.856Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Archaic dialogue (O miserable one, Thy, thee, draggled) is far above B2 and hard to understand.",
+        "quote": "O miserable one! Thy prize awaits thee; come, and hug it close!",
+        "rewriteHint": "Rewrite in modern English, e.g.: 'You miserable man! Your prize is waiting for you. Come and hold it close! Your poor nets have won a noble crown for what you have done. Fools are blessed! A gift remains for those who are foolish!'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Archaic dialogue (owe To thee, canst thou, thy, dost not) and inverted word order are too difficult for B2.",
+        "quote": "Something I owe To thee, thou fool, thou fool. Come, canst thou sing?",
+        "rewriteHint": "Rewrite in modern English, e.g.: 'I owe you something, you fool, you fool. Come, can you sing? Yes? Then sing. If your song is brave, you may go free. Or no! First find me a task, some great thing I cannot do, and find it quickly. If you do not, you will surely die!'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "The phrase 'he steeled himself for the task ahead' repeats the same sentence used later, and 'steeled himself' is a slightly literary idiom.",
+        "quote": "he steeled himself for the task ahead",
+        "rewriteHint": "Replace with a simpler, non-repeated phrase, e.g. 'he prepared himself for what was coming' or 'he got ready for the challenge'."
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'it seemed to capture the very essence of the sea' is a poetic metaphor that may be above B2.",
+        "quote": "it seemed to capture the very essence of the sea and the night sky",
+        "rewriteHint": "Simplify to something like 'it seemed to express the true feeling of the sea and the night sky' or 'it reminded everyone of the sea and the night sky'."
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Archaic dialogue (Thy, hath) is too difficult for B2.",
+        "quote": "Well done, mortal! Thy song has pleased me.",
+        "rewriteHint": "Rewrite in modern English, e.g.: 'Well done, mortal! Your song has pleased me. I will give you your reward, but first you must find something that I cannot do. Can you do it?'"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Repeats the exact sentence from earlier ('he steeled himself for the task ahead'), and the idiom is slightly literary.",
+        "quote": "he steeled himself for the task ahead",
+        "rewriteHint": "Use a different, simpler phrase, e.g. 'he prepared himself for what was coming' or 'he got ready to face the challenge'."
+      }
+    ],
+    "mustKeep": [
+      "Johnny, a fisherman who has had a poor catch",
+      "the small earthen jar bound with brass found in his net",
+      "the jar glowing faintly and releasing smoke and light",
+      "the genie emerging, shining with fierce light",
+      "the genie's challenge: Johnny must sing, then find a task the genie cannot do or die",
+      "Johnny singing a beautiful, haunting song about the sea and night sky",
+      "the genie being moved and pleased by the song",
+      "the genie granting a reward but repeating the challenge to find something it cannot do",
+      "Johnny accepting the challenge"
+    ],
+    "doNot": [
+      "do not use archaic or poetic English in dialogue (no thee/thy/canst/hast/dost)",
+      "do not lengthen sentences that are already clear at B2",
+      "do not add new characters or plot events",
+      "do not remove the genie's threat of death if Johnny fails",
+      "avoid idioms and heavy metaphors",
+      "keep sentences under about 25 words where possible"
+    ],
+    "summary": "The narrative frame and vocabulary are mostly B2-appropriate, but the genie's dialogue is written in archaic Early Modern English (thee, thy, canst, hast, dost) that is far above B2 and will block comprehension. Rewrite the genie's lines into clear modern English while keeping the same meaning and tone. Also fix the repeated sentence 'he steeled himself for the task ahead' and a few slightly literary phrases. Leave the narration, plot beats, and character names alone.",
+    "checkedAt": "2026-12-15T15:35:26.535Z",
+    "judgeModel": "deepseek-chat"
   }
 }

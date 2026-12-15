@@ -34,11 +34,172 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T05:44:39.026Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Abstract poetic phrasing is hard for B2 readers to decode.",
+        "quote": "strange, ghostly figures twisting and turning in a futile pursuit",
+        "rewriteHint": "Simplify to: 'I saw strange, ghostly figures moving around as if they were chasing something they could never catch.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'the infinite joys and sorrows of life unfolding before me' is too abstract and literary.",
+        "quote": "the infinite joys and sorrows of life unfolding before me",
+        "rewriteHint": "Rewrite as: 'I felt I could see all the joy and pain of life at once.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Long, dense sentence with abstract metaphor.",
+        "quote": "his carefree nature was woven with the nameless and eternal tragedies",
+        "rewriteHint": "Split and simplify: 'He was the brother of the man who was branded in Lynn. He seemed carefree, but deep inside he carried a sadness he could not name.'"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'make hope and despair seem alike' is too abstract for B2.",
+        "quote": "that make hope and despair seem alike",
+        "rewriteHint": "Rewrite as: 'that made hope and despair feel almost the same to him.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'the very spirit of joy has died' is a poetic metaphor.",
+        "quote": "it's as if the very spirit of joy has died",
+        "rewriteHint": "Simplify to: 'it feels as if all joy has gone out of the world.'"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'the dreams that Ines took with her to the West' is unclear without context.",
+        "quote": "like the dreams that Ines took with her to the West",
+        "rewriteHint": "Rewrite as: 'like the dreams that Ines carried with her when she went away to the West.'"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'the white life I lost for him' is obscure for B2.",
+        "quote": "the sign of the white life I lost for him",
+        "rewriteHint": "Rewrite as: 'make sure that only red roses mark the pure life I gave up for him.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Proverbial, archaic phrasing.",
+        "quote": "the wine that makes men wise is forgiveness",
+        "rewriteHint": "Rewrite as: 'forgiveness is what makes people wise.'"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'the message of love in the murder of love' is a difficult paradox.",
+        "quote": "I've read the message of love in the murder of love",
+        "rewriteHint": "Rewrite as: 'I have seen love even in the way love was destroyed.'"
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'pry into what the gods may have in store' is archaic and idiomatic.",
+        "quote": "don't pry into what the gods may have in store for you and me",
+        "rewriteHint": "Rewrite as: 'don't try to find out what the gods have planned for you and me.'"
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'Chaldean figures' needs a plain gloss for B2.",
+        "quote": "Don't look at the Chaldean figures anymore",
+        "rewriteHint": "Rewrite as: 'Stop reading the Chaldean star charts.'"
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'Jove decrees' is archaic; 'envious end of life' is poetic.",
+        "quote": "Whether Jove decrees more winters or makes this one the last",
+        "rewriteHint": "Rewrite as: 'Whether Jupiter gives us more winters or this is the last one.'"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'the envious end of life is approaching' is too literary.",
+        "quote": "the envious end of life is approaching",
+        "rewriteHint": "Rewrite as: 'death, which envies us our time, is getting closer.'"
+      }
+    ],
+    "mustKeep": [
+      "Fleming Helphenstine",
+      "the narrator's walk through dark streets and the river",
+      "the cottages in Wessex",
+      "the brother branded in Lynn",
+      "Ines and the red roses / white blossom",
+      "Leuconoe and the advice to seize the day",
+      "Reuben Bright the butcher and his wife's death",
+      "the torn-down slaughterhouse",
+      "the dream of the altar and the flame",
+      "the image of the bewildered insect"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no archaic or Latinate vocabulary where a common word works",
+      "no stacked poetic metaphors in one sentence",
+      "do not remove the named characters or plot beats",
+      "do not add new events or explanations not in the original",
+      "keep sentences under about 25 words where possible"
+    ],
+    "summary": "The text is mostly readable at B2, but several passages are too abstract, poetic, or archaic for B2 learners (e.g., 'the nameless and eternal tragedies that make hope and despair seem alike', 'the wine that makes men wise is forgiveness', 'the envious end of life is approaching', 'an unquenchable fever of unrest'). Fix these by shortening sentences, replacing archaic/literary vocabulary with common B2 words, and making the meaning explicit. Leave the clear narrative parts alone: the meeting with",
+    "checkedAt": "2026-12-15T15:37:58.821Z",
+    "judgeModel": "deepseek-chat"
   }
 }

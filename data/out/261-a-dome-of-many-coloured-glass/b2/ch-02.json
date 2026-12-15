@@ -14,11 +14,143 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T08:38:55.727Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The phrase 'hardened by his poverty' is slightly abstract and may be unclear to B2 learners.",
+        "quote": "The poet's soul is hardened by his poverty",
+        "rewriteHint": "Rewrite as: 'The poet's soul has become hard because of his poverty' or 'Poverty has made the poet's soul hard.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "The phrase 'shredded remnant of a man' is idiomatic and potentially confusing.",
+        "quote": "shredded remnant of a man",
+        "rewriteHint": "Simplify to: 'a broken man' or 'a man who is falling apart'."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "The phrase 'be unmoved by his offering' is a bit abstract; B2 learners might not grasp the irony.",
+        "quote": "asks the goddess to be unmoved by his offering",
+        "rewriteHint": "Clarify: 'asks the goddess not to be moved by his offering' or 'asks the goddess to ignore his offering.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "The quoted phrase 'orbed, and glittering, and pendent' contains archaic vocabulary that may be unfamiliar.",
+        "quote": "orbed, and glittering, and pendent",
+        "rewriteHint": "Add a brief gloss: 'round, shining, and hanging' or explain the words in simpler terms."
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The poet",
+      "The goddess",
+      "The little bird",
+      "The apples of the Hesperides",
+      "The altar",
+      "The beech tree",
+      "April",
+      "The book of poems",
+      "The cover symbol"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear and at B2 level.",
+      "Avoid adding new metaphors or poetic imagery.",
+      "Do not remove the core plot beats or character names.",
+      "Do not simplify the archaic quote without providing context or gloss.",
+      "Do not change the overall narrative structure."
+    ],
+    "summary": "The text is generally appropriate for B2 learners, with clear vocabulary and manageable sentence structures. However, there are several instances of repetitive phrasing (e.g., 'beauty and power', 'symbol of the poet's own creative spirit') and a few slightly abstract or poetic expressions that could be simplified. The archaic quote 'orbed, and glittering, and pendent' may need glossing. Rewriters should focus on varying repeated structures and clarifying any ambiguous references, while preservin",
+    "checkedAt": "2026-12-15T15:32:17.538Z",
+    "judgeModel": "deepseek-chat"
   }
 }

@@ -22,11 +22,136 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T10:31:42.863Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'His heart stops' is unnatural and confusing for A2 readers.",
+        "quote": "His heart stops.",
+        "rewriteHint": "Change to 'His heart beats fast.' or 'He is very afraid.'"
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'sparkling eyes' is a metaphor that may be unclear at A2.",
+        "quote": "She had sparkling eyes.",
+        "rewriteHint": "Change to 'She had bright eyes.' or 'Her eyes were bright.'"
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the man waking at night",
+      "the peacock screaming",
+      "the man's dead wife and their dance",
+      "the man's fear",
+      "the bearded man showing pictures",
+      "the man being a poet",
+      "the shell/whisper/sea idea"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms",
+      "no poetic metaphors beyond the shell image",
+      "keep present tense",
+      "keep vocabulary at A2 level",
+      "do not add new characters or plot events"
+    ],
+    "summary": "The text is short, clear, and mostly A2-appropriate: simple present-tense sentences, common vocabulary, and a clear story. Fix a few spots: 'His heart stops' is odd/unnatural for fear; 'sparkling eyes' and 'shell'/'soft whisper' metaphors may confuse A2 readers; 'A man with a beard' is unclear (who is he?); and the repeated 'He remembers...' lines are fine but could be slightly varied. Leave the simple sentences and the plot structure alone.",
+    "checkedAt": "2026-12-15T15:12:45.767Z",
+    "judgeModel": "deepseek-chat"
   }
 }

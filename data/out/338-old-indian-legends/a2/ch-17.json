@@ -30,11 +30,106 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T06:24:08.645Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'superstitious' is above A2 level",
+        "quote": "A superstitious hunter whispered",
+        "rewriteHint": "Use 'A hunter who believed in bad luck whispered' or 'One hunter was afraid and whispered'."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'smoothed' is less common at A2",
+        "quote": "She smoothed the baby's hair.",
+        "rewriteHint": "Use 'She touched the baby's hair gently.' or 'She put her hand on the baby's hair.'"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'braids' may be unfamiliar at A2",
+        "quote": "made braids in their hair",
+        "rewriteHint": "Use 'made long hair' or 'tied their hair' or explain: 'made braids (long hair tied together)'."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'prepared' is slightly above A2 for some learners",
+        "quote": "The villagers prepared for the feast.",
+        "rewriteHint": "Use 'The villagers got ready for the feast.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "The ending section repeats events already told (feast, dancing, noise, fear), which may confuse readers",
+        "quote": "The villagers were happy when they heard the news about the baby.",
+        "rewriteHint": "Remove the repeated section or keep only one short ending: the daughter hears the noise, the chief hears nothing, and she fears the baby is an evil spirit."
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The hunters find a baby in the tall grass near the river",
+      "The tallest hunter picks up the baby and says 'Hunhe!'",
+      "The hunters call the baby a 'wood-child'",
+      "A hunter thinks the baby may be an evil spirit",
+      "The hunters take the baby to the village chief",
+      "The chief says the baby is his daughter's little son",
+      "The chief's daughter cares for the baby",
+      "The villagers have a feast with dancing and singing",
+      "The baby sleeps in the chief's daughter's lap",
+      "The chief's daughter hears a strange noise from the baby",
+      "The chief hears nothing",
+      "The chief's daughter fears the baby is an evil spirit"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already short and clear",
+      "Do not add idioms or slang",
+      "Do not add poetic metaphors",
+      "Do not add new characters or plot events",
+      "Do not use complex grammar (past perfect, conditionals, passive voice)",
+      "Do not remove the dialogue lines"
+    ],
+    "summary": "The text is mostly simple, clear A2 English with short sentences and common vocabulary. Fix the few harder words ('superstitious', 'smoothed', 'braids', 'prepared') and the repeated ending section, which repeats the same events twice. Leave the simple dialogue and short sentences alone; do not lengthen them.",
+    "checkedAt": "2026-12-15T15:14:50.125Z",
+    "judgeModel": "deepseek-chat"
   }
 }

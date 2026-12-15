@@ -9,11 +9,51 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T12:47:36.485Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "The sentence is grammatically fine but does not connect to the dialogue. The reader does not know who the stranger is or why he is buried, so it does not make sense in this context.",
+        "quote": "They put the stranger's body in the ground at sunset.",
+        "rewriteHint": "Add one simple sentence before it to link the story, for example: 'Later, the traveller died in the town.' Then write: 'They buried him at sunset.'"
+      }
+    ],
+    "mustKeep": [
+      "the citizen",
+      "the traveller",
+      "the stranger",
+      "the big market",
+      "the argument about whether the market is the biggest",
+      "the burial at sunset"
+    ],
+    "doNot": [
+      "do not lengthen the dialogue lines that are already clear",
+      "no idioms",
+      "no poetic metaphors",
+      "keep sentences short and simple",
+      "do not add new characters"
+    ],
+    "summary": "The dialogue is short and mostly A2-friendly, but the final sentence jumps to a burial with no connection to the market talk, so it does not make sense in context. Fix the last sentence so the reader understands who the stranger is and why he is buried, or add one simple linking sentence. Leave the four dialogue lines alone; they are clear and simple.",
+    "checkedAt": "2026-12-15T15:03:48.196Z",
+    "judgeModel": "deepseek-chat"
   }
 }

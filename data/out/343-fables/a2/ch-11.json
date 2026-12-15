@@ -14,11 +14,102 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T12:47:23.495Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'I will be worth less now' is abstract and may confuse A2 readers.",
+        "quote": "I will be worth less now.",
+        "rewriteHint": "Say: 'I will be less valuable now.' or 'People will think I am not a good book now.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'impious' is above A2 level.",
+        "quote": "Who is being impious now?",
+        "rewriteHint": "Use a simpler word: 'Who is not respecting God now?' or 'Who is bad now?'"
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "The final sentence is short but the idea of 'afraid of punishment' and 'afraid of God' may need clearer A2 wording.",
+        "quote": "He is afraid of God.",
+        "rewriteHint": "Keep it simple: 'He is afraid that God will punish him.'"
+      }
+    ],
+    "mustKeep": [
+      "the reader",
+      "the book",
+      "the author",
+      "the writer is happy",
+      "two men on a desert island",
+      "both men die",
+      "everyone else dies too",
+      "God's hands",
+      "the reader throws the book on the fire",
+      "the coward is afraid of punishment and God"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms",
+      "no poetic metaphors",
+      "keep the dialogue format",
+      "do not add new characters or plot events",
+      "do not make the ending more abstract"
+    ],
+    "summary": "The text is mostly simple and readable at A2, with short dialogue sentences and common vocabulary. A few lines are abstract or slightly confusing for A2 learners, especially 'I will be worth less now,' 'Who is being impious now?,' and the final two sentences about punishment and God. Rewriters should simplify those ideas without changing the dialogue structure, the book-and-reader exchange, the desert island story, or the ending where the reader burns the book. Leave the many already-simple sent",
+    "checkedAt": "2026-12-15T15:01:04.426Z",
+    "judgeModel": "deepseek-chat"
   }
 }

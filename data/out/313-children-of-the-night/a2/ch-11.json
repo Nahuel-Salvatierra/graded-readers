@@ -18,11 +18,167 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T05:17:28.262Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Metaphor ('the music stopped') is abstract for A2.",
+        "quote": "But then the music stopped.",
+        "rewriteHint": "Say it plainly: 'But then my happy time ended.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Metaphor repeated; 'in people's lives' is abstract.",
+        "quote": "Sometimes, in people's lives, the music stops too.",
+        "rewriteHint": "Rewrite as: 'Sometimes happy times end for people too.'"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Metaphor 'comes back stronger' is unclear at A2.",
+        "quote": "It seems to stop, but then it comes back stronger.",
+        "rewriteHint": "Rewrite as: 'It stops for a time, but then it comes back.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'A beautiful picture in my mind' is a metaphor.",
+        "quote": "I was watching a beautiful picture in my mind.",
+        "rewriteHint": "Rewrite as: 'I was thinking about a happy time.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Simile with 'knife cutting through me' is too dramatic/abstract.",
+        "quote": "It was like a knife cutting through me.",
+        "rewriteHint": "Rewrite as: 'It hurt me very much.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Simile 'like a dark cloud' is poetic.",
+        "quote": "The truth came to me like a dark cloud.",
+        "rewriteHint": "Rewrite as: 'Then I learned the truth, and I felt very sad.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Simile with 'frightened animal' is too complex for A2.",
+        "quote": "it was like a frightened animal that ran away from me",
+        "rewriteHint": "Rewrite as: 'I tried to keep hope, but I could not.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'A desire for something I couldn't have' is abstract.",
+        "quote": "a desire for something I couldn't have",
+        "rewriteHint": "Rewrite as: 'I felt bad, and I wanted something I could not have.'"
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Simile 'like a fool' is a bit idiomatic.",
+        "quote": "I was like a fool who kept believing her promises.",
+        "rewriteHint": "Rewrite as: 'I was stupid, and I kept believing her promises.'"
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'Used me for her own pleasure' is abstract and adult.",
+        "quote": "She just used me for her own pleasure.",
+        "rewriteHint": "Rewrite as: 'She only used me for herself.'"
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "Simile 'bird in a cage' is poetic.",
+        "quote": "I was like a bird in a cage, trapped by my own love.",
+        "rewriteHint": "Rewrite as: 'I felt trapped by my own love.'"
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Simile 'a lost game' is abstract.",
+        "quote": "it was a lost game",
+        "rewriteHint": "Rewrite as: 'but I could not win her love back.'"
+      }
+    ],
+    "mustKeep": [
+      "The narrator thought life was happy and that God was happy with their love",
+      "Then the narrator's happiness stopped suddenly",
+      "The narrator felt alone and lost when the truth came",
+      "The narrator tried to forgive her, but she kept lying and hurting him",
+      "She said she would love him forever but she did not",
+      "The narrator felt trapped by his own love",
+      "The narrator decided he had to move on and start a new life",
+      "It is hard to forget someone you still love"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear and short",
+      "No idioms or poetic metaphors",
+      "No similes that compare feelings to animals, knives, cages, or slaves",
+      "Keep vocabulary at A2 level (common everyday words)",
+      "Keep the first-person narrator and past tense",
+      "Do not add new plot events or characters"
+    ],
+    "summary": "The text is mostly understandable at A2, but it relies on many similes and metaphors (music stopping, knife, dark cloud, frightened animal, bird in a cage, slave/master, lost game) that are too abstract or poetic for A2 readers. Fix these by turning them into plain, literal statements with simple words. Also simplify a few longer or more abstract sentences (e.g., 'a desire for something I couldn't have', 'used me for her own pleasure'). Keep the short, clear sentences and the emotional storyline",
+    "checkedAt": "2026-12-15T15:00:55.582Z",
+    "judgeModel": "deepseek-chat"
   }
 }

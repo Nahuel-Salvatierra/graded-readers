@@ -14,11 +14,98 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T06:28:49.026Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'mischievous streak' and 'fringed leggins' are slightly low-frequency/archaic for B2",
+        "quote": "a mischievous streak",
+        "rewriteHint": "Use 'a playful, tricky side' and 'fringed leggings' or add a short gloss."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Long sentence with several clauses and 'marshy river bottom' may be dense",
+        "quote": "With a willow stick in hand, he set off towards the marshy river bottom, where he spotted a group of wild ducks dancing and feasting.",
+        "rewriteHint": "Split into two sentences: 'He took a willow stick and set off towards the marshy river bottom. There he saw a group of wild ducks dancing and feasting.'"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'brush them off' is an idiom that may confuse B2 learners",
+        "quote": "Iktomi tried to brush them off",
+        "rewriteHint": "Replace with 'Iktomi tried to send them away' or 'tried to avoid their questions'."
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Iktomi",
+      "Iktomi is a spider fairy who plays tricks",
+      "Iktomi goes hunting with a blanket and dry grass bundle",
+      "the wild ducks dancing and feasting at the marshy river bottom",
+      "the curious old duck who notices Iktomi",
+      "Iktomi builds a straw hut and sings inside it",
+      "the ducks enter the hut suspiciously"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep the simple past narrative tense",
+      "do not add new characters or plot events"
+    ],
+    "summary": "The text is well suited to CEFR B2: clear narrative, mostly simple-to-moderate sentences, and accessible vocabulary. A few words (e.g., 'mischievous streak', 'fringed leggins', 'brush them off') may need brief glossing or slight simplification, and one sentence is a bit long. Leave the plot, names, and overall style intact; only light vocabulary support is needed.",
+    "checkedAt": "2026-12-15T15:27:59.793Z",
+    "judgeModel": "deepseek-chat"
   }
 }

@@ -14,11 +14,165 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T05:46:36.350Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "\"ghost of old Ham Amory, the murdered host\" is dense and the appositive is hard to parse",
+        "quote": "the ghost of old Ham Amory, the murdered host",
+        "rewriteHint": "Split it: \"It's as if I see the ghost of old Ham Amory. He was the host who was murdered.\""
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "\"A beacon to shine through the grey\" and \"bring back the Muses\" are too metaphorical and literary for B2",
+        "quote": "A beacon to shine through the grey and bring back the Muses",
+        "rewriteHint": "Say it plainly: \"A poet who could bring back inspiration and hope to our grey world.\""
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "\"Parnassus\" and \"sonnet-writers be driven out\" are obscure classical references",
+        "quote": "let the sonnet-writers be driven out by the power of true poetry",
+        "rewriteHint": "Simplify: \"Let true poetry replace the weak sonnets of today.\" Keep Parnassus only if briefly glossed as the home of poetry."
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "\"his poetry still pulses with life\" and \"unshakeable\" are slightly literary but acceptable; the real issue is \"science may try to dismiss him\" which is vague",
+        "quote": "Even though science may try to dismiss him, his excellence and skill remain",
+        "rewriteHint": "Make the contrast concrete: \"Even though science may ignore him, his skill and greatness remain.\""
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "\"like a finger pointing to our own emptiness\" is an abstract metaphor",
+        "quote": "like a finger pointing to our own emptiness",
+        "rewriteHint": "Rewrite as: \"it reminds us of what we are missing.\""
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "\"imperial music\" and \"angelic fingers playing a forgotten melody\" are too poetic and vague",
+        "quote": "the faint sound of a distant, imperial music, like the sound of angelic fingers playing a forgotten melody",
+        "rewriteHint": "Simplify: \"I can hear faint, grand music far away, like an old melody played by angels.\""
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "\"everything feels off-kilter\" and \"the mirage of my own identity\" are idiomatic/metaphorical and hard for B2",
+        "quote": "everything feels off-kilter, like the mirage of my own identity is about to disappear",
+        "rewriteHint": "Say: \"everything feels wrong tonight, as if I am about to lose who I am.\""
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "\"let the grass grow and the worms do their work\" is a grim idiom that may confuse learners",
+        "quote": "let the grass grow and the worms do their work",
+        "rewriteHint": "Keep the image but clarify: \"let the grass grow over it and let time do its work.\""
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "\"The laurel that crowns the poet's brow\" and \"the Muse's touch\" are classical references without support",
+        "quote": "The laurel that crowns the poet's brow is a reminder of the Muse's touch",
+        "rewriteHint": "Simplify: \"The poet's crown of laurel reminds us that inspiration touched him.\" Add a short gloss for 'laurel' if kept."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "\"give love's wisdom with a single blow\" and \"shun to know\" are awkward and archaic",
+        "quote": "When we can give love's wisdom with a single blow, why can't we receive it the same way?",
+        "rewriteHint": "Rewrite: \"If we can teach love's wisdom in one moment, why can't we accept it just as easily?\""
+      }
+    ],
+    "mustKeep": [
+      "Ham Amory, the murdered host",
+      "the Tavern and its mysterious story",
+      "the stranger from Tilbury Town",
+      "John Evereldown",
+      "George Crabbe and his poetry",
+      "the speaker's sense of being lost in darkness",
+      "the coming glory of the Light",
+      "the poet as slave and the master-slave bond",
+      "the sonnet as a crown of thought and emotion",
+      "Verlaine and the grave of the past",
+      "the star that shines on Paris",
+      "love's wisdom and love's light"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no new idioms or slang",
+      "avoid adding new poetic metaphors",
+      "do not remove the named literary figures",
+      "keep the short declarative lines short",
+      "do not add explanatory footnotes inside the text"
+    ],
+    "summary": "The text is mostly readable at B2, but several sentences rely on poetic metaphors, archaic or literary vocabulary (\"Muses,\" \"Parnassus,\" \"laurel,\" \"imperial music,\" \"off-kilter\"), and abstract phrasing that will confuse B2 learners. Fix those by simplifying vocabulary and making the meaning explicit, while keeping the literary references that carry the plot. Do not lengthen sentences that are already clear, and keep the short, punchy lines as they are.",
+    "checkedAt": "2026-12-15T15:40:15.376Z",
+    "judgeModel": "deepseek-chat"
   }
 }

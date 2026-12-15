@@ -22,11 +22,95 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T11:44:55.907Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Three short sentences are choppy and the link between anger and 'must do something' is unclear.",
+        "quote": "I must do something for you. I have no choice. I am very angry.",
+        "rewriteHint": "Combine and clarify: 'I have to do something for you. I have no choice. I am very angry.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'My dear' and the jump to 'My friend is in danger' are a little unclear for A2.",
+        "quote": "I must help you, my dear. My friend is in danger.",
+        "rewriteHint": "Make the connection clear: 'I must help you, my dear. My friend is in danger.' or 'I must help my friend. He is in danger.'"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'in the opposite direction' may be above A2.",
+        "quote": "Professor Wilson was running in the opposite direction.",
+        "rewriteHint": "Use simpler words: 'Professor Wilson was running the other way.'"
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Austin",
+      "Professor Wilson",
+      "Miss Penclosa",
+      "the maid",
+      "Miss Penclosa's death this afternoon",
+      "the narrator's promise to love Austin",
+      "the narrator's anger and need to act fast",
+      "the house and the bell"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or poetic metaphors",
+      "keep vocabulary common and concrete",
+      "keep the past tense simple",
+      "do not add new characters or plot events"
+    ],
+    "summary": "The text is short, clear, and mostly fits A2: simple past, common vocabulary, and short sentences. A few sentences are slightly choppy or unclear in meaning (e.g., 'I must do something for you. I have no choice. I am very angry.'), and one phrase ('in the opposite direction') may be a bit hard for A2. Fix only those small spots; leave the rest alone.",
+    "checkedAt": "2026-12-15T15:30:38.293Z",
+    "judgeModel": "deepseek-chat"
   }
 }

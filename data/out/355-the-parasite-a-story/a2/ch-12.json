@@ -14,11 +14,162 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T11:32:16.579Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Long sentence with 'determined' and 'experiments' may be slightly above A2.",
+        "quote": "how determined you were to finish your experiments",
+        "rewriteHint": "Split into two short sentences: 'You said it was interesting. You said you wanted to finish your experiments.'"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'worried about leaving you when you were so weak' is a bit complex.",
+        "quote": "We were worried about leaving you when you were so weak.",
+        "rewriteHint": "Simplify: 'We were worried. You were very weak, and we had to leave you.'"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'behavior' and 'nerves' may be less familiar at A2.",
+        "quote": "Your behavior has been strange sometimes. I think these experiments are bad for your nerves.",
+        "rewriteHint": "Use simpler words: 'Sometimes you acted strangely. I think these experiments are bad for your mind.'"
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'nervous fever' is a less common term.",
+        "quote": "She said it was a nervous fever.",
+        "rewriteHint": "Keep but explain simply: 'She said it was a fever that makes you very nervous.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Long sentence with 'so he can do his experiments'.",
+        "quote": "Professor Wilson is coming back soon, and Mrs. Wilson wants Miss Penclosa to be well again so he can do his experiments.",
+        "rewriteHint": "Split: 'Professor Wilson is coming back soon. Mrs. Wilson wants Miss Penclosa to be well again. Then he can do his experiments.'"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'precautions' is above A2.",
+        "quote": "I will take the same precautions tonight and see what happens.",
+        "rewriteHint": "Replace with: 'I will do the same safe things tonight and see what happens.'"
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'amused' and 'reputation' may be less common.",
+        "quote": "I was amused by the gardener's face when I had to ask him to throw away my key again this morning. I will get a reputation among the servants if this keeps happening.",
+        "rewriteHint": "Simplify: 'The gardener's face was funny when I asked him to throw away my key again this morning. The servants will think I am strange if this keeps happening.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'society doesn't understand it' is slightly abstract.",
+        "quote": "It's just that society doesn't understand it.",
+        "rewriteHint": "Simplify: 'It's just that people don't understand it.'"
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'presence will make her behave better' is a bit complex.",
+        "quote": "his presence will make her behave better",
+        "rewriteHint": "Simplify: 'he will be there, and she will act better.'"
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'lectured' may be unfamiliar.",
+        "quote": "I lectured with a lot of energy.",
+        "rewriteHint": "Use: 'I gave a talk with a lot of energy.' or 'I taught with a lot of energy.'"
+      }
+    ],
+    "mustKeep": [
+      "Austin",
+      "Agatha",
+      "Miss Penclosa",
+      "Mrs. Wilson",
+      "Professor Wilson",
+      "The Mardens",
+      "Austin's experiments and his decision to stop",
+      "Miss Penclosa's illness (nervous fever)",
+      "Austin's fear of Miss Penclosa and his precautions (key, staying in room)",
+      "Austin's growing sense of freedom and happiness"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear and short.",
+      "Do not add new plot events or characters.",
+      "Do not use idioms or poetic metaphors.",
+      "Do not change the diary format or dates.",
+      "Do not replace simple words with more advanced synonyms."
+    ],
+    "summary": "The text is mostly suitable for A2 readers: short sentences, common vocabulary, and clear diary-style narration. A few sentences are slightly complex or use less common words (e.g., 'precautions', 'reputation', 'presence', 'lectured', 'nervous fever'). Simplify these without changing the plot or character names. Leave the many already-simple sentences alone.",
+    "checkedAt": "2026-12-15T15:03:52.656Z",
+    "judgeModel": "deepseek-chat"
   }
 }

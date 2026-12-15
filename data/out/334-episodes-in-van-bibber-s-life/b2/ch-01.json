@@ -9,11 +9,67 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T04:08:35.158Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true,
+        "issue": "'on edge' is idiomatic but common enough at B2; 'palpable' is slightly advanced",
+        "quote": "the tension is palpable",
+        "rewriteHint": "Optionally replace 'palpable' with 'you could feel it' if you want to lower difficulty."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true,
+        "issue": "'gets behind here' is idiomatic and may confuse learners",
+        "quote": "You're the only man in New York who gets behind here tonight",
+        "rewriteHint": "Consider 'who gets backstage here tonight' for clarity."
+      },
+      {
+        "index": 5,
+        "ok": true,
+        "issue": "'Are we in it or are we not?' is an idiom meaning 'are we succeeding?'",
+        "quote": "are we in it or are we not?",
+        "rewriteHint": "Optionally add a short gloss or rephrase as 'Are we doing well or not?'"
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Van Bibber",
+      "Kripps the stage-manager",
+      "John the star",
+      "Lester Comic Opera Company",
+      "the first performance of 'The Sultana'",
+      "Van Bibber entering the star's dressing-room",
+      "Kripps telling Van Bibber he cannot stay tonight",
+      "John asking whether the audience is still seated"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no new idioms or slang",
+      "do not add poetic metaphors",
+      "keep the theatrical backstage vocabulary as is",
+      "do not change character names or the order of events"
+    ],
+    "summary": "The text is well suited to B2: vocabulary is mostly accessible (anxiety, hesitant, resignation, dodged), sentences are varied but not overly complex, and the theatrical setting is clear from context. A few phrases are slightly idiomatic or dense ('on edge', 'in it or are we not', 'gets behind here') and could be lightly clarified, but no major rewriting is needed. Leave the plot, names, and overall sentence structure intact.",
+    "checkedAt": "2026-12-15T15:14:46.671Z",
+    "judgeModel": "deepseek-chat"
   }
 }

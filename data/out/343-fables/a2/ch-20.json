@@ -22,11 +22,134 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T13:00:11.400Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Complex sentence structure with 'when the sea spray hit him'",
+        "quote": "The seagulls heard him laugh when the sea spray hit him.",
+        "rewriteHint": "Split into two sentences: 'The seagulls heard him laugh. The sea spray hit him.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Unfamiliar phrase 'in the name of God'",
+        "quote": "I greet you in the name of God.",
+        "rewriteHint": "Simplify to 'I greet you in God's name.' or 'Hello, and God bless you.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Complex sentence with multiple clauses",
+        "quote": "I am not a living thing. I am like the wind and lighter than a sound. The wind goes through me, and I am broken by a sound.",
+        "rewriteHint": "Break into shorter sentences: 'I am not a living thing. I am like the wind. I am lighter than a sound. The wind goes through me. A sound can break me.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Word 'ancestors' may be unfamiliar",
+        "quote": "the island where our ancestors are buried",
+        "rewriteHint": "Replace 'ancestors' with 'family from long ago' or 'our dead family'."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Word 'Earl's Hall' may be unfamiliar",
+        "quote": "the Earl's Hall",
+        "rewriteHint": "Keep as is but add a short explanation: 'the Earl's Hall (a big house)'."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Word 'dead-cairn' is unfamiliar",
+        "quote": "the dead-cairn",
+        "rewriteHint": "Explain: 'the dead-cairn (a pile of stones for the dead)'."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Complex sentence with 'complained, saying they were broken and their thoughts were in the dust'",
+        "quote": "The dead complained, saying they were broken and their thoughts were in the dust.",
+        "rewriteHint": "Simplify: 'The dead complained. They said they were broken. Their thoughts were in the dust.'"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Phrase 'held onto his hand like ants' may be confusing",
+        "quote": "the dead held onto his hand like ants",
+        "rewriteHint": "Simplify: 'the dead held his hand. It felt like ants.'"
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The man",
+      "The Poor Thing",
+      "the islands",
+      "the Earl's Hall",
+      "the dead-cairn",
+      "the rusty shoe",
+      "the man's poverty and ugliness",
+      "the Poor Thing's plan to find a wife"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "no poetic metaphors",
+      "do not change character names",
+      "do not remove key plot points"
+    ],
+    "summary": "The text is mostly suitable for A2 learners, with simple sentences and clear vocabulary. However, some sentences are slightly complex or contain words that may be unfamiliar (e.g., 'dead-cairn', 'ancestors', 'Earl's Hall'). These should be simplified or explained. The overall plot and character names should be preserved. Do not lengthen sentences that are already clear.",
+    "checkedAt": "2026-12-15T15:28:03.432Z",
+    "judgeModel": "deepseek-chat"
   }
 }

@@ -22,11 +22,159 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T08:32:48.474Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Simile 'the books are like friends' is metaphorical and not ideal for A2.",
+        "quote": "the books are like friends",
+        "rewriteHint": "Rewrite literally: 'I feel happy when I am with these books.' or 'The books make me feel calm.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Metaphor 'The room is like a garden' is poetic and unclear for A2.",
+        "quote": "The room is like a garden",
+        "rewriteHint": "Rewrite literally: 'The room is bright and pleasant.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Metaphor 'books are like flowers that give off a sweet scent' is too poetic for A2.",
+        "quote": "The books are like flowers that give off a sweet scent",
+        "rewriteHint": "Rewrite literally: 'The books are beautiful and interesting.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Abstract metaphor about scent and reading with love and respect is too complex for A2.",
+        "quote": "they only give off their scent when someone reads them with love and respect",
+        "rewriteHint": "Rewrite simply: 'The books become more interesting when someone reads them carefully.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Metaphor 'like a bridge between the past and the present' is abstract for A2.",
+        "quote": "They are like a bridge between the past and the present",
+        "rewriteHint": "Rewrite literally: 'They help us learn about the past.'"
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Metaphor 'like a window into the past' is poetic for A2.",
+        "quote": "The books are like a window into the past",
+        "rewriteHint": "Rewrite literally: 'The books show us life in the past.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Metaphor 'like a treasure house of memories and thoughts' is too poetic for A2.",
+        "quote": "The books are like a treasure house of memories and thoughts",
+        "rewriteHint": "Rewrite literally: 'The books hold many memories and ideas.'"
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Metaphor 'The room is like a friend to me' is poetic for A2.",
+        "quote": "The room is like a friend to me",
+        "rewriteHint": "Rewrite literally: 'I feel comfortable in this room.'"
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Metaphor 'It's like a part of me' is abstract for A2.",
+        "quote": "It's like a part of me",
+        "rewriteHint": "Rewrite literally: 'It is very important to me.'"
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Boston Athenaeum",
+      "narrator sits on the floor in a quiet corner surrounded by books",
+      "books are old and some are hard to read",
+      "books are special because they are from a long time ago",
+      "room is peaceful and warm",
+      "books connect us with people from the past",
+      "narrator loves the place and does not want to lose it",
+      "building holds many memories",
+      "we should take care of it for future generations"
+    ],
+    "doNot": [
+      "do not add new plot events or characters",
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms",
+      "no poetic metaphors or similes",
+      "keep vocabulary at A2 level",
+      "keep the first-person narrator voice"
+    ],
+    "summary": "The text is mostly simple and clear, but it relies heavily on similes and metaphors (books like friends, room like a garden, books like flowers, bridge, window, treasure house, room like a friend, building like part of our history) that are not ideal for A2 graded reading. Rewrite these into plain, literal statements. Keep the simple sentences, the first-person voice, and the core message about the Boston Athenaeum being a quiet, special place with old books that connect us to the past. Do not l",
+    "checkedAt": "2026-12-15T15:22:47.869Z",
+    "judgeModel": "deepseek-chat"
   }
 }

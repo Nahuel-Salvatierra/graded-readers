@@ -14,11 +14,112 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 2,
-    "summary": "Rewritten; awaiting CEFR judge.",
-    "checkedAt": "2026-12-04T22:49:50.082Z",
-    "judgeModel": "provisional"
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'lilac time' is not explained and may be unclear to A2 learners.",
+        "quote": "Come down to Kew in lilac time.",
+        "rewriteHint": "Add a short explanation: 'Lilac time means the time when lilac flowers open.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'troubadour' is a low-frequency word for A2.",
+        "quote": "A troubadour is singing in the city.",
+        "rewriteHint": "Use 'A singer is singing in the city.' or 'A traveling singer is singing in the city.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'the organ, the monkey, and the river on the street' is confusing and unclear.",
+        "quote": "the organ, the monkey, and the river on the street",
+        "rewriteHint": "Simplify to clear A2 items, for example: 'He wrote about music, animals, and the river in the city.'"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'hansom cab' is a rare term for A2.",
+        "quote": "She is riding in a hansom cab.",
+        "rewriteHint": "Use 'She is riding in a horse carriage.' or 'She is riding in a taxi.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'the voices of the dead' is abstract and 'loafer' is low-frequency.",
+        "quote": "He is listening to the voices of the dead.",
+        "rewriteHint": "Use 'He is listening to voices from the past.' and change 'loafer' to 'a lazy man'."
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'the voices of the dead' is abstract for A2.",
+        "quote": "She hears the voices of the dead.",
+        "rewriteHint": "Use 'She hears voices from the past.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Noah",
+      "Kew",
+      "London",
+      "the nightingale",
+      "the troubadour singing in the city",
+      "Verdi and Il Trovatore",
+      "the thief, businessman, clerk, and butcher going home",
+      "the fashionable woman in a hansom cab",
+      "the Oxford man thinking about his boat and friends",
+      "the laborer and the old woman hearing voices",
+      "Jeremiah asking the girls to sing",
+      "the wreath of roses and the loved one coming home"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep the present-tense narration",
+      "do not add new characters or plot events",
+      "keep repeated simple sentences if they are clear"
+    ],
+    "summary": "The text is mostly simple present-tense sentences with short clauses, which suits A2. Fix a few unclear or odd phrases: 'the organ, the monkey, and the river on the street' is confusing; 'the voices of the dead' is abstract and may need a simpler explanation; 'loafer' and 'troubadour' are low-frequency words; 'lilac time' should be explained once. Leave the repeated simple sentences and the list of city characters alone.",
+    "checkedAt": "2026-12-15T15:02:20.588Z",
+    "judgeModel": "deepseek-chat"
   }
 }

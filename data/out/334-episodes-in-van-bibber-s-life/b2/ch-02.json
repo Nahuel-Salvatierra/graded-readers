@@ -9,11 +9,113 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T04:10:55.388Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'seclusion' and 'formal evening attire' are slightly above B2 and the sentence is long",
+        "quote": "His seclusion and formal evening attire led the second comedian",
+        "rewriteHint": "Split into two sentences and simplify: 'He stayed alone in the dressing room and wore formal evening clothes. Because of this, the second comedian called him...'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'wary' is upper-B2 and may need support",
+        "quote": "the men were initially wary of him",
+        "rewriteHint": "Replace with 'the men were at first suspicious of him' or 'a little nervous about him'."
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'confide in' is idiomatic and slightly advanced",
+        "quote": "they began to confide in him",
+        "rewriteHint": "Use 'they began to trust him and tell him their problems'."
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'camaraderie' is above B2",
+        "quote": "the company's camaraderie and enthusiasm",
+        "rewriteHint": "Replace with 'the company's friendly feeling and enthusiasm' or 'the warm, friendly atmosphere'."
+      }
+    ],
+    "mustKeep": [
+      "Van Bibber",
+      "Lester",
+      "Lester Comic Opera Company",
+      "Kripps",
+      "the 'Angel' theory and its dismissal",
+      "Van Bibber's university friendship with Lester",
+      "the 'father confessor' nickname from the second comedian",
+      "Kripps's respect after the red-light costume idea",
+      "the company warming to Van Bibber and confiding in him",
+      "Van Bibber's preference for the theatre over his club"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "do not change character names or plot order",
+      "do not add new characters or events",
+      "keep the third-person past-tense narration"
+    ],
+    "summary": "The text is well suited to B2: vocabulary is mostly accessible, sentences are varied but clear, and the narrative flows logically. A few words (seclusion, camaraderie, wary, confide, puzzlement) sit at the upper B2 edge and could be glossed or simplified slightly, and one or two sentences are a bit long. Leave the plot, character names, and overall structure intact; only light lexical simplification is needed.",
+    "checkedAt": "2026-12-15T15:23:19.710Z",
+    "judgeModel": "deepseek-chat"
   }
 }

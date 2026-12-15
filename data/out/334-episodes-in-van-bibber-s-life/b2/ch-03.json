@@ -14,11 +14,139 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T04:13:45.339Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Long sentence with several parallel participial phrases; 'fancy-work' may be unfamiliar.",
+        "quote": "working on their fancy-work as if they were in their own home",
+        "rewriteHint": "Split into shorter sentences and replace 'fancy-work' with 'needlework' or 'sewing'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Three parallel 'or' phrases plus 'clinging desperately' make the sentence dense.",
+        "quote": "clinging desperately to the curtain wire, or teasing the scene-shifters",
+        "rewriteHint": "Break into two sentences, e.g. 'Some clung to the curtain wire. Others teased the scene-shifters...' and simplify 'desperately' to 'tightly'."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'courtesied' is a rare verb form; 'stumbled into one' is slightly unclear.",
+        "quote": "When the prima donna courtesied, she stumbled into one",
+        "rewriteHint": "Use 'bowed' instead of 'courtesied' and clarify: 'she stumbled while trying to copy the bow'."
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'rapturous' and 'absurdly extravagant titles of endearment' are above B2.",
+        "quote": "rapturous in their enthusiasm, calling her absurdly extravagant titles of endearment",
+        "rewriteHint": "Simplify to 'very excited and called her many silly, loving names'."
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'jubilant' is slightly literary for B2.",
+        "quote": "came off stage jubilant and happy",
+        "rewriteHint": "Replace 'jubilant and happy' with 'very happy and excited'."
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Van Bibber",
+      "Lester",
+      "Kripps",
+      "Miss Broughten",
+      "the prima donna",
+      "the Littlest Girl with long auburn hair and black eyes",
+      "the children's stage performance",
+      "the audience's enthusiastic reaction",
+      "Miss Broughten's joking question about who is the leading woman"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid adding new idioms or slang",
+      "do not remove character names or plot beats",
+      "do not over-simplify into A2-level prose",
+      "keep the theatrical setting and tone",
+      "do not add poetic metaphors"
+    ],
+    "summary": "The text is generally well suited to B2: clear narrative, manageable vocabulary, and varied but not overly complex sentences. A few sentences are long with stacked participial phrases or slightly literary vocabulary (e.g., 'rapturous', 'jubilant', 'courtesied', 'absurdly extravagant titles of endearment') that may need light simplification. Leave the plot, character names, and most descriptive sentences unchanged; only break up or simplify the densest sentences.",
+    "checkedAt": "2026-12-15T15:25:42.876Z",
+    "judgeModel": "deepseek-chat"
   }
 }

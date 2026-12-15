@@ -9,11 +9,85 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T08:36:47.932Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The quoted Shelley phrase 'stains the white radiance of eternity' is abstract and slightly literary for B2.",
+        "quote": "stains the white radiance of eternity",
+        "rewriteHint": "Keep the quotation but add a short plain gloss, e.g., 'that colours the pure white light of eternity.'"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'A testament to Lowell's skill and artistry' is a slightly elevated collocation; 'artistry' may be unfamiliar.",
+        "quote": "a testament to Lowell's skill and artistry",
+        "rewriteHint": "Simplify to 'shows Lowell's great skill as a poet' or 'is clear proof of Lowell's skill as a poet.'"
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Percy Bysshe Shelley",
+      "poem 'Adonais'",
+      "title 'A Dome of Many-Coloured Glass'",
+      "Amy Lowell",
+      "sections: lyrical poems, sonnets, verses for children",
+      "Atlantic Monthly",
+      "G. Schirmer, Inc.",
+      "Boston Athenaeum",
+      "public domain"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no idioms or slang",
+      "avoid adding new biographical facts not in the text",
+      "keep the formal, polite tone of the acknowledgements",
+      "do not remove the Shelley/Adonais reference"
+    ],
+    "summary": "The text is well suited to B2 readers: vocabulary is mostly accessible, sentences are clear and moderately complex, and the introduction gives useful context about the title, the collection's structure, and acknowledgements. Only minor issues need attention: a few abstract or slightly elevated phrases (e.g., 'stains the white radiance of eternity,' 'testament to Lowell's skill and artistry') could be simplified or briefly glossed, and the final paragraph repeats ideas already stated earlier. Lea",
+    "checkedAt": "2026-12-15T15:29:55.457Z",
+    "judgeModel": "deepseek-chat"
   }
 }

@@ -18,11 +18,158 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T10:44:06.451Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The phrase 'drink-horns' is archaic and may confuse B2 learners.",
+        "quote": "the drink-horns were soon empty",
+        "rewriteHint": "Replace with 'the drinking horns' or 'the cups' to keep it clear."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "The metaphor 'strangle the last rays of the moon' is too poetic for B2.",
+        "quote": "seemed to strangle the last rays of the moon",
+        "rewriteHint": "Simplify to 'covered the last light of the moon' or 'hid the moon completely'."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'Revelry' is a low-frequency literary word not suitable for B2.",
+        "quote": "I left them to their revelry",
+        "rewriteHint": "Replace with 'I left them to their party' or 'I left them celebrating'."
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "The metaphor 'a hard, gemmed cup' is too literary and unclear for B2.",
+        "quote": "which seemed to be a hard, gemmed cup",
+        "rewriteHint": "Simplify to 'which looked like a dark, jeweled cup' or remove the metaphor and say 'He looked up at the dark sky.'"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "The genie's speech uses archaic and poetic language ('O love', 'O hidden beauty', 'O dawn-wind') that is too complex for B2.",
+        "quote": "O love, whom I have sought by many paths. O hidden beauty, shining like a star.",
+        "rewriteHint": "Rewrite in simpler, direct English: 'My love, I have looked for you in many places. You are like a hidden beauty, shining like a star.' Keep the gentle tone but avoid archaic forms."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "The phrase 'lamps of praise' is an obscure metaphor.",
+        "quote": "making them shine like lamps of praise",
+        "rewriteHint": "Simplify to 'making them shine like bright lamps' or 'making my days bright and full of praise'."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'Dawn-wind' and 'scent of Arabia' are poetic and may be unclear.",
+        "quote": "O dawn-wind, blowing from the east, carrying the scent of Arabia!",
+        "rewriteHint": "Rewrite as 'You are like the morning wind from the east, carrying the smell of Arabia.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'Lament' is a literary word not common at B2.",
+        "quote": "a lament that echoed through the night",
+        "rewriteHint": "Replace with 'a sad song that echoed through the night'."
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "The phrase 'a clear, golden horn of light' is confusing and metaphorical.",
+        "quote": "a clear, golden horn of light",
+        "rewriteHint": "Simplify to 'a clear, golden light' or 'a bright golden beam'."
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The fisherman and his love leaving the warm hall into the storm",
+      "The genie telling the fisherman his task remains and he will face hardships",
+      "The fisherman's prayer asking for a task he can complete",
+      "The genie's gentle reply about love and beauty",
+      "The fisherman's longing for his lost love",
+      "The golden boat appearing on the horizon",
+      "The fisherman and genie sailing into the sunrise",
+      "The genie vanishing after saying the task is done"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear and at B2 level",
+      "Do not add new plot events or characters",
+      "Do not use archaic or poetic vocabulary such as 'revelry', 'lament', 'gemmed cup', 'dawn-wind'",
+      "Do not use complex metaphors that obscure meaning",
+      "Do not change the order of events",
+      "Do not remove the emotional tone entirely; keep it simple but warm"
+    ],
+    "summary": "The text is mostly readable at B2, but several sentences use poetic or archaic vocabulary (e.g., 'revelry', 'lament', 'gemmed cup', 'dawn-wind') and metaphorical constructions that are too literary for B2 graded reading. The genie's speech is especially ornate and should be simplified into clear, direct English while keeping the emotional tone. The narrative flow and plot are fine; do not lengthen or rewrite sentences that are already clear and simple.",
+    "checkedAt": "2026-12-15T15:40:10.076Z",
+    "judgeModel": "deepseek-chat"
   }
 }

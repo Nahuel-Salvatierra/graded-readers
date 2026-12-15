@@ -18,11 +18,155 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T05:41:56.725Z",
-    "judgeModel": "provisional"
+    "approvalPct": 22,
+    "verdict": "fail",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Inverted syntax and abstract metaphor ('Thought's eternal seed', 'Love-rooted') are far above B2.",
+        "quote": "Outrolled itself from Thought's eternal seed, Love-rooted in God's garden of the mind",
+        "rewriteHint": "Rewrite as plain prose: 'Each life seemed to grow from one idea, rooted in God's love.'"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Archaic verb 'quaffed' and inverted phrasing.",
+        "quote": "he took the draught Of bitterness himself, and lightly quaffed It off",
+        "rewriteHint": "'He drank the bitter glass himself, quickly and easily.'"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Idiomatic 'what the deuce' and long suspended clause.",
+        "quote": "what the deuce he meant By doing that",
+        "rewriteHint": "'I asked him what on earth he meant by doing that.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Inverted adjective order and 'redeemed' used abstractly.",
+        "quote": "his mouth redeemed His insufficient eyes, forever sad",
+        "rewriteHint": "'His mouth made up for his dull, always sad eyes.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'life-glimpse' and 'gleamed' are poetic and unclear at B2.",
+        "quote": "Nor joy nor passion in them ever gleamed",
+        "rewriteHint": "'There was no joy or passion in them at all.'"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Long sentence with 'whims', 'theories' and delayed main clause.",
+        "quote": "we were out of touch With all his whims and all his theories Till he was dead",
+        "rewriteHint": "Split into two sentences: 'We never understood his ideas. Only after he died did his eyes seem to speak.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'desolate', 'glimmer', 'Sardis' create a dense literary image.",
+        "quote": "As desolate as ever the dead moon Did glimmer on dead Sardis",
+        "rewriteHint": "'as empty as the moon shining on the ruins of Sardis.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'keep in tune the strings that stretch from heaven' is a complex metaphor.",
+        "quote": "small soft hands that once did keep in tune The strings that stretch from heaven",
+        "rewriteHint": "'small hands that once made heavenly music.'"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'unrememberable' is not a standard B2 word; sentence is abstract.",
+        "quote": "The strange and unrememberable light That is in dreams",
+        "rewriteHint": "'the strange light you see in dreams but cannot remember.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'uprears', 'charmed antiquity' are archaic and abstract.",
+        "quote": "a town my memory uprears",
+        "rewriteHint": "'a town that my memory keeps raising up.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'twofold screen of twisted innocence', 'uncourageously await' are opaque.",
+        "quote": "the twofold screen Of twisted innocence that you would plait",
+        "rewriteHint": "Simplify to: 'the double layer of false innocence you weave.'"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'estimate the purpose and the consequent estate' is legalistic and abstract.",
+        "quote": "estimate The purpose and the consequent estate Of one short shuddering step",
+        "rewriteHint": "'judge the purpose and result of one brief, fearful step.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'recreance', 'lone-faring' are archaic; syntax inverted.",
+        "quote": "Nor your ingenious recreance to think",
+        "rewriteHint": "'Nor do I share your clever way of pretending to believe.'"
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'crater of the Scheme', 'handsel', 'slough', 'cerements' are far beyond B2.",
+        "quote": "plunge into the crater of the Scheme -- Triumphant in the flash there to redeem Love's handsel",
+        "rewriteHint": "Rewrite as: 'until our souls are strong enough to enter God's plan and accept love's gift.'"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'beneficence divine', 'sin's frail distress' are abstract and archaic.",
+        "quote": "the cursed waste Of life in the beneficence divine",
+        "rewriteHint": "'how much life we waste despite God's goodness.'"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'mead of Thought's prophetic endlessness' is a dense metaphor.",
+        "quote": "The mead of Thought's prophetic endlessness",
+        "rewriteHint": "'the sweet drink of thought that sees into the endless future.'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'shop-worn brotherhood', 'ancient air' are idiomatic and unclear.",
+        "quote": "there was a shop-worn brotherhood About them",
+        "rewriteHint": "'they looked worn out by life, but they were still good men.'"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'sublime', 'your descent', 'alnage' are archaic or obscure.",
+        "quote": "Clipping the same sad alnage of the years",
+        "rewriteHint": "'measuring out the same sad length of years.'"
+      }
+    ],
+    "mustKeep": [
+      "Cliff Klingenhagen and the two glasses (wine and wormwood)",
+      "Charles Carville's sad eyes and cheerful mouth",
+      "the dead village where children once played",
+      "the speaker's northern pines and the town by the sea",
+      "the speaker's refusal of a 'backward faith'",
+      "the return to the old shop-worn brotherhood of men",
+      "the idea that poets and kings are 'clerks of Time'"
+    ],
+    "doNot": [
+      "do not keep inverted poetic word order",
+      "no archaic or literary vocabulary (quaff, cerements, alnage, handsel, recreance)",
+      "no abstract metaphysical metaphors",
+      "do not lengthen sentences that are already clear",
+      "do not attempt to preserve rhyme or meter"
+    ],
+    "summary": "This is 19th-century verse (Edwin Arlington Robinson) with inverted syntax, archaic diction, and dense abstractions, so it is far above CEFR B2 as graded reading. A rewriter would have to convert nearly every stanza into plain modern prose, which would destroy the text's identity. Recommend replacing this section with a B2-level prose adaptation or a different text rather than editing line by line.",
+    "checkedAt": "2026-12-15T15:35:37.924Z",
+    "judgeModel": "deepseek-chat"
   }
 }

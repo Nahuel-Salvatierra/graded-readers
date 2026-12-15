@@ -9,11 +9,135 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T04:06:07.422Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The opening line is confusing: it starts mid-conversation with no clear speaker or context, and 'he has good blood' is unclear for A2 readers.",
+        "quote": "He has a dog, yes? Well, he has good blood, and he must be strong to live.",
+        "rewriteHint": "Make it clear who is speaking and what 'good blood' means, e.g. 'The dog is strong. It has good blood. It can live in the cold.'"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Van Bibber",
+      "the black dog",
+      "Miss Arnett",
+      "Duncan",
+      "the bet about finding the dog",
+      "Van Bibber going out into the snow to catch the dog",
+      "the women hugging the dog",
+      "the men saying Van Bibber won",
+      "Van Bibber saying the dog's location is a secret"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep the simple past tense",
+      "keep the short, direct dialogue",
+      "do not add new characters or plot events"
+    ],
+    "summary": "The text is already well suited to A2: short sentences, simple past and present tenses, clear vocabulary, and a simple plot. Only a few small fixes are needed: the opening line is confusing because it starts mid-conversation with no clear speaker, and a couple of sentences can be made slightly clearer. Leave the rest of the text as it is; do not lengthen or complicate the already simple sentences.",
+    "checkedAt": "2026-12-15T15:12:52.449Z",
+    "judgeModel": "deepseek-chat"
   }
 }

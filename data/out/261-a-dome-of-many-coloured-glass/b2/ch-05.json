@@ -14,11 +14,136 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T08:44:00.165Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'Fool Errant' and 'highway of life' are archaic/metaphorical and unclear at B2",
+        "quote": "gazing up and down the highway of life",
+        "rewriteHint": "Replace with plain wording, e.g. 'looking up and down the road' and explain 'the Fool Errant' as 'the wandering Fool' or keep the name but simplify the image."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'ecstasy' is above B2 and slightly overstated",
+        "quote": "feeling a sense of ecstasy",
+        "rewriteHint": "Use 'feeling very happy' or 'feeling excited'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'rose-red gown', 'kerchief', 'catching the Fool's eye' are literary",
+        "quote": "her rose-red gown and blue kerchief catching the Fool's eye",
+        "rewriteHint": "Simplify to 'her red dress and blue scarf caught his eye'."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'swaggered' and 'bridle-rein' are low-frequency/archaic",
+        "quote": "He swaggered towards her, putting out his hand to the bridle-rein",
+        "rewriteHint": "Use 'He walked over confidently and reached for the reins'."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'pelted him with eggs' and 'commotion' are slightly advanced",
+        "quote": "pelted him with eggs",
+        "rewriteHint": "Use 'threw eggs at him' and 'the noise' for commotion."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'swearing at the maiden's treatment of him' is awkward",
+        "quote": "swearing at the maiden's treatment of him",
+        "rewriteHint": "Use 'cursing the way the maiden had treated him'."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'burly abbot', 'reading his office' are archaic/technical",
+        "quote": "a burly abbot appeared on horseback, reading his office",
+        "rewriteHint": "Use 'a big, strong abbot appeared on horseback, reading his prayer book'."
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Inverted, archaic construction",
+        "quote": "A worthier transport never was found",
+        "rewriteHint": "Use 'I have never seen a better way to travel'."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'palfrey' is archaic; 'mount' as a verb is fine but the noun is not B2",
+        "quote": "mount the abbot's palfrey",
+        "rewriteHint": "Use 'ride the abbot's horse'."
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'saucy varlet' is archaic insult language",
+        "quote": "Get out of my way, you saucy varlet",
+        "rewriteHint": "Use 'Get out of my way, you rude boy' or 'you cheeky fellow'."
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'folly', 'friar', 'upbraids' are archaic/advanced",
+        "quote": "a woman fears, and a friar upbraids",
+        "rewriteHint": "Use 'a woman is afraid, and a monk scolds me' and replace 'folly' with 'foolishness'."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'knights-at-arms' and 'steel glinting' are literary",
+        "quote": "a group of knights-at-arms approaching, their steel glinting in the sunlight",
+        "rewriteHint": "Use 'a group of soldiers on horseback, their armour shining in the sun'."
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'take his part' is an idiom",
+        "quote": "willing to take his part",
+        "rewriteHint": "Use 'willing to help him' or 'willing to be on his side'."
+      }
+    ],
+    "mustKeep": [
+      "the Fool Errant",
+      "the maiden on the mule with a basket of eggs",
+      "the maiden striking him with eggs and riding off",
+      "the burly abbot on horseback reading his office",
+      "the abbot's whip and refusal",
+      "the Fool's complaint about monks and maids",
+      "the group of knights-at-arms approaching at the end"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no archaic or literary vocabulary (errant, palfrey, varlet, upbraids, friar)",
+      "no inverted or poetic word order",
+      "no idioms or metaphorical phrases like 'highway of life'",
+      "keep the simple past narrative tense"
+    ],
+    "summary": "The narrative arc is clear and the plot is easy to follow, but the text leans on archaic and literary vocabulary (errant, swaggered, bridle-rein, palfrey, saucy varlet, upbraids, friar, knights-at-arms) and a few inverted or poetic constructions that push it above B2. Fix the vocabulary and the inverted/poetic sentences; leave the simple, well-formed sentences and the plot structure alone.",
+    "checkedAt": "2026-12-15T15:39:30.259Z",
+    "judgeModel": "deepseek-chat"
   }
 }

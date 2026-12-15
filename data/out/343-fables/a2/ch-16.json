@@ -26,11 +26,152 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 72,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T12:53:03.842Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'proof' and 'religion' may be slightly above A2; 'hit his chest' is a bit odd.",
+        "quote": "We find proof of our religion in nature",
+        "rewriteHint": "Use simpler words: 'We can see signs of our religion in nature.' Or 'Nature shows us that our religion is true.'"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'It's written in our books' is unclear for A2 readers.",
+        "quote": "It's written in our books",
+        "rewriteHint": "Say: 'Our books say this.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'How nice! How comforting!' does not clearly connect to the sad tone.",
+        "quote": "How nice! How comforting!",
+        "rewriteHint": "Make the feeling clear: 'That is a nice idea. It makes me feel better.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'The right is great' is abstract and unclear at A2.",
+        "quote": "The right is great",
+        "rewriteHint": "Explain it simply: 'Good is strong. Good will win!'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'loyalty' is above A2.",
+        "quote": "I have loyalty in my heart",
+        "rewriteHint": "Use 'I am loyal' or 'I am true to Odin in my heart.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'The peacock is nothing' is unclear.",
+        "quote": "The peacock is nothing",
+        "rewriteHint": "Say: 'The peacock is not important.'"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "A peacock singing like a nightingale is confusing without explanation.",
+        "quote": "sang like a nightingale",
+        "rewriteHint": "Keep it simple: 'made a beautiful sound, like a nightingale.' Or 'sang a beautiful song.'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'What's happening now?' is repeated and a bit unclear.",
+        "quote": "What's happening now?",
+        "rewriteHint": "Say: 'What is this?' or 'What is happening?'"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'This is the real proof of our faith' is slightly abstract.",
+        "quote": "the real proof of our faith",
+        "rewriteHint": "Say: 'This shows that our faith is true.'"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'I believe in the right because it's true' is abstract.",
+        "quote": "I believe in the right because it's true",
+        "rewriteHint": "Say: 'I believe in good because good is true.'"
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "'He lost his cards from his sleeve' is unclear.",
+        "quote": "He lost his cards from his sleeve",
+        "rewriteHint": "Say: 'His cards fell out of his sleeve.'"
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "Repeated line; check clarity.",
+        "quote": "What's happening now?",
+        "rewriteHint": "Use the same simple line as before: 'What is happening?'"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "'I don't see the point of continuing our journey' is a little long.",
+        "quote": "I don't see the point of continuing our journey",
+        "rewriteHint": "Say: 'I do not want to continue our journey.'"
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "'with a better heart' is a mild metaphor.",
+        "quote": "with a better heart",
+        "rewriteHint": "Say: 'He felt better and started walking again.'"
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "'The bad people are fighting against the good people' is clear but can be simpler.",
+        "quote": "The bad people are fighting against the good people",
+        "rewriteHint": "Say: 'Bad people are fighting good people.'"
+      },
+      {
+        "index": 40,
+        "ok": true
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "'make friends with the bad people' may be confusing in context.",
+        "quote": "make friends with the bad people",
+        "rewriteHint": "Say: 'Maybe we can talk to the bad people and make peace.'"
+      },
+      {
+        "index": 46,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the priest",
+      "the good person",
+      "the old man with an axe",
+      "Odin",
+      "the peacock on the fence",
+      "the man who does magic",
+      "the journey",
+      "the final bad news that Odin will die and evil will win",
+      "the old man's last line about dying with Odin"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already short and clear",
+      "no idioms or poetic metaphors",
+      "do not add new characters or events",
+      "keep dialogue simple and direct",
+      "do not replace character names",
+      "avoid abstract nouns without a simple explanation"
+    ],
+    "summary": "The text is mostly simple and readable at A2, with short sentences and clear dialogue. Fix a few unclear or odd spots: the peacock 'singing like a nightingale' is confusing, 'the right' is abstract and needs a simple gloss, 'loyalty' and 'proof' are slightly high, and some lines like 'The peacock is nothing' and 'He lost his cards from his sleeve' are unclear. Leave the short dialogue and the plot structure alone; do not lengthen sentences that already work.",
+    "checkedAt": "2026-12-15T15:12:58.989Z",
+    "judgeModel": "deepseek-chat"
   }
 }

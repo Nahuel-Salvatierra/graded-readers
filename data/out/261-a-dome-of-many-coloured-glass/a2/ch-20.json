@@ -18,11 +18,133 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T08:35:56.837Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'touch the heart' is an idiom and slightly abstract for A2.",
+        "quote": "touch the heart",
+        "rewriteHint": "Change to 'make people feel strong emotions' or 'make readers feel happy or sad'."
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'vers libre' is unfamiliar and not explained simply.",
+        "quote": "a new kind of poetry called \"vers libre\"",
+        "rewriteHint": "Add a short gloss: 'a new kind of poetry called \"vers libre\" (free verse), which does not follow fixed rules'."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'full of surprises' is idiomatic and a bit vague for A2.",
+        "quote": "full of surprises",
+        "rewriteHint": "Change to 'her poems are exciting and not always what you expect'."
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'decorations' is an uncommon word and the comparison is abstract.",
+        "quote": "her poems are like decorations",
+        "rewriteHint": "Change to 'her poems are beautiful, like art you put on a wall' or simply 'her poems are beautiful'."
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'finding inspiration' is abstract for A2.",
+        "quote": "finding inspiration in many things",
+        "rewriteHint": "Change to 'she gets new ideas from many things, like poetry and nature'."
+      },
+      {
+        "index": 21,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Miss Lowell",
+      "the three poem groups: Lyrical Poems, Sonnets, Verses for Children",
+      "Josephine Preston Peabody",
+      "Richard Le Gallienne",
+      "Ferris Greenslet",
+      "Harriet Monroe",
+      "the idea that critics praise her poems",
+      "the mention of 'vers libre'"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep vocabulary concrete and common",
+      "do not add new critics or new plot details",
+      "keep the same paragraph order"
+    ],
+    "summary": "The text is mostly suitable for A2: short sentences, simple vocabulary, and clear ideas about a poet and her reviews. A few phrases are slightly abstract or idiomatic for A2 (e.g., 'touch the heart', 'full of surprises', 'finding inspiration', 'decorations', 'vers libre' without a simple gloss). Simplify those lightly, but leave the clear sentences and the overall structure alone.",
+    "checkedAt": "2026-12-15T15:27:18.977Z",
+    "judgeModel": "deepseek-chat"
   }
 }

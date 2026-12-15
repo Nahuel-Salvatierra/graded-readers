@@ -14,11 +14,128 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T06:30:37.197Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'I shall sit no more hungry within my dwelling' is awkward and slightly archaic for B2.",
+        "quote": "I shall sit no more hungry within my dwelling",
+        "rewriteHint": "Rewrite as: 'I will not sit hungry in my home again.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'nicely browned fat ducks' is a slightly odd adjective stack; 'leaving the little straw hut to be destroyed' is a bit heavy.",
+        "quote": "He gathered his nicely browned fat ducks and headed home, leaving the little straw hut to be destroyed by the rains and winds.",
+        "rewriteHint": "Simplify to: 'He picked up his nicely browned, fat ducks and went home. He left the little straw hut behind, and the rain and wind would destroy it.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'kindled' is low-frequency for B2.",
+        "quote": "he kindled a large fire",
+        "rewriteHint": "Use 'he lit a large fire' or 'he made a large fire'."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'savory odor' is slightly literary; 'eyes were fixed on' is fine but can be simpler.",
+        "quote": "The savory odor filled the air, and Iktomi's eyes were fixed on the browning ducks.",
+        "rewriteHint": "Rewrite as: 'The good smell filled the air, and Iktomi could not stop looking at the browning ducks.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'with such rude haste that a cloud of ashes rose like gray smoke over them' is a bit dense and literary.",
+        "quote": "ate them with such rude haste that a cloud of ashes rose like gray smoke over them",
+        "rewriteHint": "Simplify to: 'ate them so quickly and rudely that gray ashes rose in a cloud over them.'"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'sturdy breeze' is an unusual collocation; 'all too late' and 'alas' are slightly literary.",
+        "quote": "all too late, the sturdy breeze returned, releasing him from the tree. But alas! he had no duck feast.",
+        "rewriteHint": "Rewrite as: 'Too late, a strong wind came back and freed him from the tree. But he had no duck feast left.'"
+      }
+    ],
+    "mustKeep": [
+      "Iktomi",
+      "the ducks",
+      "the Skiska",
+      "the magic song and dance",
+      "the Skiska's warning",
+      "the ducks flying away with red eyes",
+      "Iktomi roasting the ducks at his teepee",
+      "the squeaky old tree",
+      "the tree trapping Iktomi's foot",
+      "the gray wolves eating the ducks",
+      "Iktomi left with nothing"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid rare or archaic words such as 'kindled', 'dwelling', 'alas'",
+      "do not add new plot events or characters",
+      "do not remove the humor or the trickster tone",
+      "keep dialogue short and natural",
+      "do not over-explain cultural terms like teepee or wigwam"
+    ],
+    "summary": "The text is well suited to B2: clear narrative, mostly simple-to-moderate sentences, and vivid but accessible vocabulary. A few words and phrases are slightly literary or low-frequency (e.g., 'kindled', 'savory odor', 'rude haste', 'sturdy breeze', 'dwelling'), and one sentence ('I shall sit no more hungry within my dwelling') is awkward. Rewriters should simplify only those spots and leave the rest of the story, its rhythm, and its plot intact.",
+    "checkedAt": "2026-12-15T15:30:32.561Z",
+    "judgeModel": "deepseek-chat"
   }
 }

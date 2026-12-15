@@ -18,11 +18,207 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T05:38:45.645Z",
-    "judgeModel": "provisional"
+    "approvalPct": 22,
+    "verdict": "fail",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Inverted syntax plus a compressed metaphor ('laughter of the moon for baffled lovers') that B2 readers cannot decode.",
+        "quote": "with penitent scared eyes that had in them the laughter of the moon for baffled lovers",
+        "rewriteHint": "Rewrite as plain prose: 'She always came back soon to win him over again. Her eyes looked sorry and frightened, but they also seemed to laugh at him, as if he were a lover she had confused.'"
+      },
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'sin's kisses were the keys to Paradise' is a dense religious metaphor with no context.",
+        "quote": "that sin's kisses were the keys to Paradise",
+        "rewriteHint": "Simplify to: 'She made him believe that kissing her, even though it was a sin, would lead him to paradise.'"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Poetic inversion and abstract phrasing ('sweeps the chords of ancient Greece', 'crystal cadence').",
+        "quote": "He sweeps the chords of ancient Greece with a firm hand, waking lost echoes from the shore of song",
+        "rewriteHint": "Rewrite: 'He plays the old songs of Greece with confidence. He brings back forgotten music that touches the clouds and the sorrows of a land where God's truth is held back by strict beliefs.'"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'wrought the romance of ages yet unscanned' is archaic and unclear.",
+        "quote": "wrought the romance of ages yet unscanned",
+        "rewriteHint": "Rewrite: 'He cheers the heroes and men of long ago who created stories that people still have not fully explored.'"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Allusion and archaic phrasing ('Lok's unhappy spray', 'Frea's charms') with no explanation.",
+        "quote": "pierced by Lok's unhappy spray",
+        "rewriteHint": "Rewrite: 'A cry still echoes through the sad halls of Valhalla for Balder, who was killed by Loki's weapon, and whom Frea's magic could not save.'"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'art's imperial vista' and 'hushed sands of Oxus' are too literary for B2.",
+        "quote": "art's imperial vista shows, on the hushed sands of Oxus",
+        "rewriteHint": "Rewrite: 'And art still shows us, far away on the quiet sands of the river Oxus, young Sohrab dying in his father's arms.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'tottered up to me' and 'such a quaver and such a moan' are acceptable, but the sentence is long and the complaint is vague.",
+        "quote": "There was in the tone of his complaint such a quaver and such a moan that I took pity on him and obeyed",
+        "rewriteHint": "Split and simplify: 'His voice shook and he moaned as he complained. I felt sorry for him, so I went with him.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'an ancient woman, shrunk to skin and bone' is compressed and slightly confusing after 'his hands had laid'.",
+        "quote": "I long stood looking where his hands had laid an ancient woman, shrunk to skin and bone",
+        "rewriteHint": "Rewrite: 'I stood for a long time looking at the grave where he had buried an old woman who was now only skin and bone.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'the bold, incessant scream of commerce' is personification that needs unpacking.",
+        "quote": "the bold, incessant scream of commerce ringing clear",
+        "rewriteHint": "Rewrite: 'Far beyond the forest, I could hear the loud call of progress and the constant noise of business.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Rhetorical questions with archaic inversion ('what were the days we live') and abstract 'half a struggle to forgive'.",
+        "quote": "what were the days we live, where life is half a struggle to forgive",
+        "rewriteHint": "Rewrite: 'What are our days for, if life is only half a struggle to forgive others, except for the love that finds us when we die?'"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'branded wretches', 'sweat and strive', 'vague end that never shall arrive' are too literary and inverted.",
+        "quote": "Does he laugh and throw poor, branded wretches here to sweat and strive for some vague end that never shall arrive?",
+        "rewriteHint": "Rewrite: 'Does he laugh and throw poor, suffering people here to work hard for a vague goal they will never reach?'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'all ye millions', 'largess of hard youth', 'builders on the sand' are archaic and allusive.",
+        "quote": "all ye millions who have planned and only planned the largess of hard youth",
+        "rewriteHint": "Rewrite: 'Think about it, all you millions who have only made plans for your difficult youth! Think about it, all you who build on sand, whose work has fallen down!'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'Is love so small, forsooth?' uses archaic 'forsooth'.",
+        "quote": "Is love so small, forsooth?",
+        "rewriteHint": "Rewrite: 'Is love really so small?'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'compromising chart of hell', 'squeamish and emasculate crusade', 'grim dominion of his art' are far beyond B2.",
+        "quote": "your squeamish and emasculate crusade against the grim dominion of his art",
+        "rewriteHint": "Rewrite: 'Because he shows you a map of hell, you are afraid. Because he counts the price you paid for innocence from the very beginning, you hate him. But he sees the human heart of God, and in God's hand he has weighed your weak and fearful fight against the dark power of his art.'"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'uncouth connivings of our shamed indifference' and 'racked and shrieking hideousness' are unreadable at B2.",
+        "quote": "the uncouth connivings of our shamed indifference (we call it Christian faith!)",
+        "rewriteHint": "Rewrite: 'We will never face the terrible truth until we overcome the strange excuses of our ashamed indifference, which we call Christian faith.'"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'hate's polluted self-defence, throbbing the pulse, the divine heart of man' is a compressed metaphor.",
+        "quote": "in hate's polluted self-defence, throbbing the pulse, the divine heart of man",
+        "rewriteHint": "Rewrite: 'Then, even in the dirty self-defence of hate, we can find the beating pulse, the divine heart of man.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Inverted syntax and personified wind ('Vengeful across the cold November moors').",
+        "quote": "Vengeful across the cold November moors, loud with ancestral shame, there came the bleak, sad wind",
+        "rewriteHint": "Rewrite: 'A cold, sad wind blew across the November moors, full of anger and old family shame. It screamed and answered itself with a scream through the lonely corridors.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'perforce' is archaic; 'words out of lips that were no more to speak' is inverted.",
+        "quote": "he heard, perforce, words out of lips that were no more to speak",
+        "rewriteHint": "Rewrite: 'He had to hear words from lips that could no longer speak — words of the past that made his cheek shake like dead, remembered footsteps on old floors.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'plagued him so', 'skipped with a freezing whisper', 'withered souls of men' are poetic and compressed.",
+        "quote": "they fluttered off like withered souls of men",
+        "rewriteHint": "Rewrite: 'The brown, thin leaves outside skipped over the stones with a cold whisper. Sometimes they stopped and stayed there, as if to remind him how dead they were. But when the old man cried, they flew away like the dry souls of dead men.'"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'Withal', 'meagre', 'morose', 'a miser's nose', 'chary of its bark' are archaic or obscure.",
+        "quote": "Withal, a meagre man was Aaron Stark – cursed and unkempt, shrewd, shrivelled, and morose",
+        "rewriteHint": "Rewrite: 'Aaron Stark was a thin, small man — cursed and untidy, clever, wrinkled, and bad-tempered. He was a miser, with a miser's nose and eyes like little dollars in the dark.'"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'through scattered fangs a few snarled words and close, as if a cur were chary of its bark' is inverted and archaic.",
+        "quote": "there came like sullen blows through scattered fangs a few snarled words and close, as if a cur were chary of its bark",
+        "rewriteHint": "Rewrite: 'His thin, pinched mouth was just a line. When he spoke, a few angry words came out through his few teeth, and then he stopped, as if a dog were afraid to bark.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'Glad for the murmur of his hard renown', 'shambled', 'loveless exile' are too literary for B2.",
+        "quote": "Glad for the murmur of his hard renown, year after year he shambled through the town",
+        "rewriteHint": "Rewrite: 'He was glad when people whispered about his bad reputation. Year after year he walked slowly through the town with a stick, a lonely man without love.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'fenceless garden overgrown', 'the sheaves', 'the fennel of my days on wasted ground', 'fruitage' are archaic and metaphorical.",
+        "quote": "the fennel of my days on wasted ground",
+        "rewriteHint": "Rewrite: 'There is a garden with no fence, full of buds, flowers, and all kinds of leaves. Once, among the roses and the bundles of grain, the Gardener and I were there alone. He led me to the place where I had thrown away the best days of my life on wasted ground, and there, among the wild weeds, I"
+      }
+    ],
+    "mustKeep": [
+      "the woman who returns to the speaker with penitent, frightened eyes and a mocking laugh",
+      "the poet/singer who revives the songs of ancient Greece and cheers old heroes",
+      "Balder mourned in Valhalla after being struck by Loki's weapon",
+      "young Sohrab dying in his father's arms by the river Oxus",
+      "the speaker meeting an old man in the woods who shows him Amaryllis's grave",
+      "the speaker's loneliness at hearing the busy, commercial world outside the forest",
+      "the speaker's questions about God, suffering, and whether life has a purpose",
+      "the idea that people who build on sand will only understand tomorrow",
+      "the figure who shows the 'chart of hell' and weighs the speaker's innocence",
+      "the claim that people must face the ugliness of truth to find the human heart",
+      "Aaron Stark, the miser: cursed, unkempt, shrewd, morose, with a thin mouth and few snarled words",
+      "Aaron Stark's loveless wandering through town and his rare laugh at others' pity",
+      "the fenceless overgrown garden where the Gardener shows the speaker the fruit of his own wasted life"
+    ],
+    "doNot": [
+      "do not keep the verse form, rhyme, or line breaks",
+      "no archaic or poetic diction (forsooth, withal, perforce, chary, largess, cadence)",
+      "no inverted syntax such as 'There she was always coming' or 'A miser was he'",
+      "no compressed metaphors or personification that need literary interpretation",
+      "do not lengthen sentences that are already clear",
+      "keep sentences to roughly 15-25 words with one main idea each",
+      "no allusions left unexplained; name and briefly identify Balder, Loki, Sohrab, Amaryllis",
+      "do not add new plot events or characters"
+    ],
+    "summary": "This text is far above CEFR B2: it is late-19th-century American verse (Edwin Arlington Robinson) built on inverted syntax, archaic diction, dense metaphor, and allusions to Greek, Norse, and biblical material. Sentences like 'sin's kisses were the keys to Paradise' or 'the uncouth connivings of our shamed indifference' cannot be parsed by a B2 reader without heavy glossing. Fixing this requires more than sentence-level simplification: the whole passage must be rewritten as plain B2 prose (or re",
+    "checkedAt": "2026-12-15T15:33:04.504Z",
+    "judgeModel": "deepseek-chat"
   }
 }

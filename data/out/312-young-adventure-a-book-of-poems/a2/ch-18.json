@@ -30,11 +30,133 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T10:33:55.317Z",
-    "judgeModel": "provisional"
+    "approvalPct": 58,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'though the end is sad' and 'rising high' are poetic and abstract for A2.",
+        "quote": "though the end is sad, we will always remember you rising high",
+        "rewriteHint": "Use simple words: 'Icarus, your story ends sadly. But we will always remember you. You flew high in the sky.'"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'impossible things' and 'soar' are above A2.",
+        "quote": "a man who dreamed of impossible things. You wanted to fly, to soar through the sky.",
+        "rewriteHint": "Say: 'He wanted to do things that are very hard. He wanted to fly high in the sky.'"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'the highest places in space' and 'his breath will make a mist' are abstract and unclear.",
+        "quote": "He will live in the highest places in space, where it is cold and dark.",
+        "rewriteHint": "Make it concrete: 'He will live high in the sky. It is cold and dark there.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'the sound of his song will still be heard' is passive and poetic.",
+        "quote": "the sound of his song will still be heard",
+        "rewriteHint": "Say: 'He will fly down. But people will still hear his song.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'the music was like a strong army' is a metaphor that may confuse A2 readers.",
+        "quote": "the music was like a strong army",
+        "rewriteHint": "Say: 'The music was very loud and strong. It was like a big storm.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Repeats the army metaphor and adds 'flags and drums', which is too complex.",
+        "quote": "The music was like a brave army, marching together, with flags and drums.",
+        "rewriteHint": "Simplify: 'The music was loud. It sounded like many people walking together.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'Let the top be hidden, and the bottom be on top' is confusing and passive.",
+        "quote": "Let the top be hidden, and the bottom be on top.",
+        "rewriteHint": "Say: 'Let's turn the pyramid upside down. Put the top at the bottom.'"
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'There is darkness behind the light, and the light is cold' is abstract and poetic.",
+        "quote": "There is darkness behind the light, and the light is cold.",
+        "rewriteHint": "Make it concrete: 'It is dark and cold. The fire is burning, and the shadows are moving.'"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'It looks like danger' is abstract; A2 readers need a concrete description.",
+        "quote": "It is red, and it looks like danger.",
+        "rewriteHint": "Say: 'It is red. It looks dangerous.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'the trees start to make a soft noise' is unclear and poetic.",
+        "quote": "the trees start to make a soft noise",
+        "rewriteHint": "Say: 'The trees make a soft sound.'"
+      }
+    ],
+    "mustKeep": [
+      "Icarus",
+      "the friend who plays the piano",
+      "the pyramid that is changed and then falls",
+      "the friend lying on the floor being held",
+      "the dark stormy day in the forest",
+      "the strange red log",
+      "the stranger who appears"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear and simple",
+      "no idioms",
+      "no poetic metaphors",
+      "no abstract phrases like 'impossible things'",
+      "keep sentences short and concrete",
+      "use simple present or past tense consistently",
+      "do not add new characters or events"
+    ],
+    "summary": "The text is mostly simple, but several sentences use poetic or abstract language that is too hard for A2 (e.g. 'impossible things', 'the sound of his song will still be heard', 'the music was like a strong army', 'the light is cold', 'the trees start to make a soft noise'). Some sentences also jump between ideas without clear links, which makes the story hard to follow. Rewrite these into short, concrete A2 sentences with clear subjects and simple verbs. Keep the names, the piano scene, the pyra",
+    "checkedAt": "2026-12-15T15:23:13.842Z",
+    "judgeModel": "deepseek-chat"
   }
 }

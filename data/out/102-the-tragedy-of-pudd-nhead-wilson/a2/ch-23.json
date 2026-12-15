@@ -8,12 +8,47 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 82,
+    "verdict": "pass",
     "passesUsed": 2,
-    "summary": "Rewritten; awaiting CEFR judge.",
-    "checkedAt": "2026-12-04T22:34:37.227Z",
-    "judgeModel": "provisional"
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'written between two lines' is unclear for A2 readers; it is not obvious what it means.",
+        "quote": "written between two lines on page 19",
+        "rewriteHint": "Use plain words, e.g. 'It is written in the space between two lines on page 19.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the word \"barber-shop\"",
+      "the book",
+      "page 19",
+      "the other version of the book from 1899",
+      "the spelling \"barber shop\""
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or figurative language",
+      "keep the simple past and present tenses",
+      "do not add new characters or plot details",
+      "keep the quoted spellings exactly as written"
+    ],
+    "summary": "The text is short and mostly A2-friendly: simple present and past tenses, common vocabulary, and clear sentences. The only weak spot is the phrase 'written between two lines', which is a little unclear for A2 readers. Rewrite that phrase in plain words (for example, 'written in the space between two lines'). Leave the rest of the sentences as they are; do not add length or new details.",
+    "checkedAt": "2026-12-15T15:34:53.810Z",
+    "judgeModel": "deepseek-chat"
   },
   "originalText": "On Page 19, barber-shop was hyphenated between two lines for spacing. The 1899 Harper & Brothers version used \"barber shop\" in this spot. Even though barber-shop cannot be transcribed as such, the assumption is that the 1894 version put in the hyphen by mistake. We transcribed the word barber shop."
 }

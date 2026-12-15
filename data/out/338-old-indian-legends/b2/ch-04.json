@@ -18,11 +18,126 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T06:34:33.362Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'to last a while' is slightly idiomatic and vague for B2 learners.",
+        "quote": "to eat as much as he could to last a while",
+        "rewriteHint": "Rewrite as 'to eat as much as he could, so he would not be hungry for a long time.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'How, my friend!' is a culture-specific greeting that may confuse learners.",
+        "quote": "\"How, my friend!\"",
+        "rewriteHint": "Keep the greeting but clarify it, e.g. '\"Hello, my friend!\"' or add a short gloss such as 'a traditional greeting'."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'running low under the wild rice' is ambiguous; 'low' could mean quietly or near the ground.",
+        "quote": "running low under the wild rice",
+        "rewriteHint": "Rewrite as 'running quietly under the wild rice' or 'hiding under the wild rice'."
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Iktomi",
+      "the muskrat",
+      "the white lake and willow tree",
+      "the pot of soup/fish",
+      "Iktomi's refusal to share food",
+      "the race challenge",
+      "Iktomi carrying the heavy stone",
+      "the muskrat winning by swimming",
+      "the bone in Iktomi's throat",
+      "the muskrat's final lesson about sharing"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid idioms and culture-specific interjections unless explained",
+      "do not add new plot events",
+      "do not change character names",
+      "keep the simple past narrative tense",
+      "do not over-explain the moral"
+    ],
+    "summary": "The text is well suited to CEFR B2: clear narrative, mostly simple-to-moderate sentences, and accessible vocabulary. A few phrases are slightly idiomatic or ambiguous (e.g., 'How, my friend!', 'to last a while', 'running low under the wild rice') and could be clarified for learners. Leave the plot, characters, and most sentences unchanged; only lightly simplify the flagged phrases.",
+    "checkedAt": "2026-12-15T15:35:44.350Z",
+    "judgeModel": "deepseek-chat"
   }
 }

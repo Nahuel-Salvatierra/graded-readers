@@ -18,11 +18,144 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T11:53:56.053Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Idiomatic phrase 'on edge' may be unfamiliar at B2.",
+        "quote": "nervous and on edge",
+        "rewriteHint": "Replace with a plain phrase such as 'nervous and worried' or 'nervous and unable to relax'."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'I think I literally stumbled' is slightly awkward and 'literally' is used loosely.",
+        "quote": "I think I literally stumbled.",
+        "rewriteHint": "Simplify to 'I think I actually stumbled' or 'I almost fell over.'"
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'Like a punch to the gut' is an idiom that may be unclear at B2.",
+        "quote": "Her voice was like a punch to the gut.",
+        "rewriteHint": "Rewrite as 'Her voice hit me hard' or 'Her voice hurt me deeply.'"
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'Like a bombshell' is an idiom; the sentence is also long and dramatic.",
+        "quote": "It's like a bombshell, destroying all my hopes and ruining my life!",
+        "rewriteHint": "Simplify to 'It is a terrible shock. It destroys all my hopes and ruins my life!'"
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Austin (narrator)",
+      "Agatha",
+      "Wilson",
+      "Miss Penclosa",
+      "Mrs. Marden",
+      "Miss Penclosa's note to be opened at 10 a.m.",
+      "Agatha breaking off the engagement",
+      "Austin's plan to visit Mrs. Marden",
+      "the clock striking 10 and Austin opening the note"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid idioms and slang",
+      "avoid poetic or dramatic metaphors",
+      "keep dialogue short and natural",
+      "do not add new plot events",
+      "keep the diary-style first-person narration"
+    ],
+    "summary": "The text is well suited to B2: clear narrative, mostly common vocabulary, and manageable sentence structures. A few idiomatic or dramatic expressions (\"on edge,\" \"like a punch to the gut,\" \"like a bombshell,\" \"like an eternity\") and one slightly awkward sentence (\"I think I literally stumbled\") could be simplified for smoother B2 reading. Leave the plot, dialogue, and character names intact; do not lengthen sentences that already read well.",
+    "checkedAt": "2026-12-15T15:40:31.967Z",
+    "judgeModel": "deepseek-chat"
   }
 }

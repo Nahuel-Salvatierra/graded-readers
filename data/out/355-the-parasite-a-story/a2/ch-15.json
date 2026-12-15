@@ -18,11 +18,147 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T11:36:13.330Z",
-    "judgeModel": "provisional"
+    "approvalPct": 68,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Unclear time shift: 'April 12 was a quiet day' then 'I was happy yesterday' is confusing in a diary.",
+        "quote": "April 12 was a quiet day. I was happy yesterday.",
+        "rewriteHint": "Make the time clear, e.g. 'April 12 was a quiet day. I was happy that day.'"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Vague question with no clear referent for 'the woman' or 'now'.",
+        "quote": "What can the woman do now?",
+        "rewriteHint": "Say who she is and what the worry is, e.g. 'What will the woman do next?'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'My nerves are better now' is an idiom and abstract for A2.",
+        "quote": "My nerves are better now.",
+        "rewriteHint": "Use simple feeling words: 'I feel calmer now.' or 'I am not so nervous now.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'when the school ends' is unclear (which school?).",
+        "quote": "when the school ends",
+        "rewriteHint": "Clarify: 'when the school year ends' or 'when the school closes for the holiday'."
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'My nerves were shaking' is an idiom and odd for A2.",
+        "quote": "My nerves were shaking.",
+        "rewriteHint": "Use simple body feelings: 'I felt very nervous.' or 'My hands were shaking.'"
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Professor Gilroy (narrator)",
+      "Wilson and Mrs. Wilson",
+      "Agatha",
+      "Murray the servant",
+      "the woman with a crutch",
+      "the woman visits Gilroy in his study",
+      "the argument about love and anger",
+      "the woman's threat to use fear",
+      "the woman leaves quickly"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already A2-appropriate",
+      "no idioms or figurative language",
+      "no poetic metaphors",
+      "keep dialogue short and direct",
+      "do not change character names or plot order",
+      "do not add new events or characters"
+    ],
+    "summary": "The text is mostly simple and readable at A2, with short sentences and clear dialogue. Fix the confusing opening paragraph (unclear time shifts and vague 'What can the woman do now?'), simplify a few idioms and abstract phrases ('nerves are better', 'nerves were shaking', 'play with', 'in a bad position', 'power I have over you', 'curse the day'), and clarify 'when the school ends'. Leave the dialogue structure, character names, and plot beats unchanged; do not lengthen sentences that are alread",
+    "checkedAt": "2026-12-15T15:10:39.955Z",
+    "judgeModel": "deepseek-chat"
   }
 }

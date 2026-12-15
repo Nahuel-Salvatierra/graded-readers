@@ -9,11 +9,129 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 72,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T10:29:36.708Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'the broad Atlantic track' is not clear A2 vocabulary",
+        "quote": "He sails in the broad Atlantic track.",
+        "rewriteHint": "He sails across the Atlantic Ocean."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'near a dead man's throat' is confusing and dark for A2",
+        "quote": "It is near a dead man's throat.",
+        "rewriteHint": "It is near a dead man."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'I wanted to be quiet and dark' is abstract and unclear",
+        "quote": "I wanted to be quiet and dark.",
+        "rewriteHint": "I wanted silence and darkness."
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'a place with empty eyes' is a poetic metaphor, not A2",
+        "quote": "I am in a place with empty eyes.",
+        "rewriteHint": "I am in a place with many strange people."
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "The sentence repeats 'asylum' and is confusing",
+        "quote": "They are like the mad people who live in the asylum.",
+        "rewriteHint": "They are mad people. They live in this asylum."
+      }
+    ],
+    "mustKeep": [
+      "Hawk",
+      "Sir Henry",
+      "the hemp/rope prophecy",
+      "Hawk as a pirate",
+      "the merchant ship fight",
+      "Hawk's cutlass breaking",
+      "Sir Henry defeating Hawk",
+      "the ship sinking",
+      "the narrator's suicide attempt",
+      "the narrator still being alive",
+      "the lunatic asylum"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep sentences short and direct",
+      "do not add new plot events",
+      "do not change character names",
+      "avoid abstract or literary vocabulary"
+    ],
+    "summary": "The text is mostly simple A2 English with short sentences and clear plot. A few phrases are too literary or abstract for A2 ('the broad Atlantic track', 'near a dead man's throat', 'I wanted to be quiet and dark', 'a place with empty eyes', 'like the mad people who live in the asylum'). Rewriters should simplify those phrases only, keep the short sentence style, and not lengthen sentences that already work.",
+    "checkedAt": "2026-12-15T15:05:49.380Z",
+    "judgeModel": "deepseek-chat"
   }
 }

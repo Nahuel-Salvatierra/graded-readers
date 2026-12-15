@@ -14,11 +14,166 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 72,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T13:10:14.712Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Idiomatic/archaic phrase 'give me Pew' is unclear at B2",
+        "quote": "then give me Pew!",
+        "rewriteHint": "Replace with a clearer phrase such as 'then I'd rather be Pew!' or 'then Pew is the one I'd choose!'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and 'what there is of him' is awkward",
+        "quote": "And he created Flint, what there is of him; and he created this mutiny",
+        "rewriteHint": "Split into shorter sentences and simplify: 'He created Flint too, as much as Flint exists. He also created this mutiny...'"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'He does me much better than he does you' is ambiguous",
+        "quote": "He does me much better than he does you",
+        "rewriteHint": "Clarify as 'He writes me much better than he writes you' or 'He makes me a better character than you.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'I feel it in my bones' is an idiom",
+        "quote": "I feel it in my bones",
+        "rewriteHint": "Replace with 'I am sure of it' or 'I feel it strongly.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'talking down my mutiny' is unclear",
+        "quote": "talking down my mutiny",
+        "rewriteHint": "Use 'arguing against my own mutiny' or 'talking the others out of the mutiny.'"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'by thunder' is an archaic oath",
+        "quote": "by thunder",
+        "rewriteHint": "Replace with a neutral exclamation such as 'I swear' or remove it."
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Long, complex sentence with multiple embedded clauses",
+        "quote": "I don't see how you and I, who don't exist, should be having this conversation, and smoking our pipes like it's real life.",
+        "rewriteHint": "Split into two sentences: 'You and I don't exist. So how can we be having this conversation and smoking our pipes as if it were real life?'"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'a gentleman of fortune' is an archaic euphemism",
+        "quote": "I've been a gentleman of fortune",
+        "rewriteHint": "Use 'I've been a pirate' or 'I've lived as a pirate.'"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'never bat an eyelid' is an idiom",
+        "quote": "never bat an eyelid",
+        "rewriteHint": "Replace with 'without hesitating' or 'without any doubt.'"
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'you mind your eye' is an archaic idiom",
+        "quote": "you mind your eye!",
+        "rewriteHint": "Replace with 'watch out!' or 'be careful!'"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'I thank my stars upon my knees' is archaic and idiomatic",
+        "quote": "I thank my stars upon my knees",
+        "rewriteHint": "Simplify to 'I thank God on my knees' or 'I am deeply grateful.'"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'To quarters!' is a nautical command likely unfamiliar at B2",
+        "quote": "To quarters!",
+        "rewriteHint": "Add a brief gloss or replace with 'Everyone to your posts!'"
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Long John Silver",
+      "Captain Smollett",
+      "the Author as a character",
+      "the mutiny",
+      "George Merry",
+      "Pew",
+      "Hands",
+      "Flint",
+      "Tom Redruth",
+      "the argument about good versus bad characters",
+      "the ending where the Author begins to write"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid adding new idioms or poetic metaphors",
+      "do not change character names or plot beats",
+      "do not simplify the philosophical debate into a summary",
+      "keep the dialogue format and speaker turns",
+      "do not remove the metafictional 'Author' device"
+    ],
+    "summary": "The text is broadly suitable for B2: dialogue-driven, clear plot, and mostly manageable vocabulary. A few sentences are long or contain slightly archaic/idiomatic phrasing (e.g., 'give me Pew', 'you mind your eye', 'I thank my stars upon my knees', 'to quarters') that may need light glossing or simplification. Leave the core dialogue and character voices intact; do not lengthen sentences that already work.",
+    "checkedAt": "2026-12-15T15:38:09.216Z",
+    "judgeModel": "deepseek-chat"
   }
 }

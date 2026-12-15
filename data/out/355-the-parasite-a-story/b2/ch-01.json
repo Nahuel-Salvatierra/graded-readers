@@ -14,11 +14,140 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T11:46:59.072Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Low-frequency adjective 'resinous' may be unfamiliar at B2.",
+        "quote": "a faintly resinous scent",
+        "rewriteHint": "Replace with 'a faint smell of resin' or 'a faintly sticky, tree-like scent'."
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Technical term 'somnambulism' is likely above B2.",
+        "quote": "prone to somnambulism",
+        "rewriteHint": "Use 'prone to sleepwalking' or add a short gloss: 'somnambulism (sleepwalking)'."
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Professor Gilroy (narrator)",
+      "Charles Sadler",
+      "Wilson",
+      "Agatha",
+      "Spring renewal outside and inside the body",
+      "Gilroy's admiration for Wilson's dedication",
+      "Gilroy's refusal to join Wilson's research for now",
+      "Gilroy's materialist self-description",
+      "Gilroy's engagement to Agatha and his comment about ending it",
+      "Gilroy's childhood sensitivity and somnambulism",
+      "Gilroy's training to rely on facts and proof"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear at B2",
+      "Do not add new plot events or characters",
+      "Do not change the first-person narrative voice",
+      "Avoid idioms and poetic metaphors not already present",
+      "Do not simplify technical terms that are essential to the plot without a brief gloss",
+      "Keep the contrast between physiology and psychology clear"
+    ],
+    "summary": "The text is well suited to CEFR B2: vocabulary is mostly accessible, sentences are varied but clear, and the first-person narrative is engaging. A few low-frequency or technical terms (somnambulism, resinous, surmises, fancies, discordant) may need brief glossing or simplification, and one or two sentences are slightly dense. Leave the overall structure, voice, and plot beats intact; do not lengthen sentences that already work.",
+    "checkedAt": "2026-12-15T15:33:23.219Z",
+    "judgeModel": "deepseek-chat"
   }
 }

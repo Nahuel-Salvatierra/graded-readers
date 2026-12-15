@@ -14,11 +14,145 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T08:35:00.590Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "tropical heat is B1 vocabulary",
+        "quote": "parrots and trees in the tropical heat",
+        "rewriteHint": "parrots and trees in hot, faraway places"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "fringed gentians is a rare plant name; may block understanding",
+        "quote": "Fringed Gentians",
+        "rewriteHint": "Blue Gentians (or just Gentians)"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "die of sadness is unclear and poetic",
+        "quote": "they will die of sadness",
+        "rewriteHint": "they will die if we pick them"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "fill my lap with roses from the stars is poetic and unclear",
+        "quote": "I'll fill my lap with roses from the stars",
+        "rewriteHint": "I will bring you roses from the stars"
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "spire, turret, dome are B1+ vocabulary",
+        "quote": "I see a spire, a turret, a dome shining bright",
+        "rewriteHint": "I see a tall tower, a round roof, and a big dome"
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Sea Shell song about ships, sailors, parrots, trees, hidden islands",
+      "Fringed Gentians: lake, mother says flowers are ours to pick but not gentians",
+      "Painted Ceiling: grandfather's big old house, green dining room, round hole, apples and pears fall through",
+      "Crescent Moon: little moon, come down and play, fill lap with roses from stars",
+      "Climbing: apple tree, branches like staircase, see town, spire, turret, dome, reach top",
+      "The Trout: little trout, swim, hide in lilies, chase fish eggs, play tag, too fast to catch",
+      "Wind: blows sails, takes honey, makes trees sing, flies kite, turns windmills, hides hills",
+      "The Pleiades: stars at night, dipper, Cassiopeia, Orion's belt, Milky Way, too far away"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already A2",
+      "no idioms or poetic metaphors",
+      "keep line breaks and short lines",
+      "do not add new characters or plot events",
+      "do not replace simple words with harder synonyms"
+    ],
+    "summary": "The text is mostly suitable for A2 learners: short lines, simple vocabulary, and clear images. Fix a few spots where meaning is unclear or vocabulary is too hard: 'they will die of sadness' (unclear), 'fringed gentians' (rare word), 'tropical heat' (B1), 'spire, turret, dome' (B1+), 'Cassiopeia, Orion's belt, Milky Way' (proper nouns, hard), 'toss their cones' (idiomatic), and 'The sky is very high, you can't see it' (confusing). Leave the rest alone; do not lengthen lines that already work.",
+    "checkedAt": "2026-12-15T15:24:53.086Z",
+    "judgeModel": "deepseek-chat"
   }
 }

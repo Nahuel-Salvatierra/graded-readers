@@ -8,12 +8,59 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 88,
+    "verdict": "pass",
     "passesUsed": 2,
-    "summary": "Rewritten; awaiting CEFR judge.",
-    "checkedAt": "2026-12-04T22:35:15.796Z",
-    "judgeModel": "provisional"
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "The quoted dialect sentence is hard for A2 readers to decode on their own.",
+        "quote": "but dat's ca'se it's mine",
+        "rewriteHint": "Keep the quote, but add a short plain explanation after it, e.g. \"This means: 'but that is because it is mine.'\""
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "\"in this way\" is a bit abstract for A2.",
+        "quote": "in this way",
+        "rewriteHint": "Say \"like this\" or \"to mean 'because'\" instead."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the word \"case\" changed to 'ca'se",
+      "page 34",
+      "'ca'se means \"because\"",
+      "the quoted sentence \"but dat's ca'se it's mine\"",
+      "used eighteen times",
+      "not used again after that"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or metaphors",
+      "keep the quoted dialect sentence as a quote, but explain it simply",
+      "keep sentences short, one idea per sentence",
+      "do not add new plot details"
+    ],
+    "summary": "The text is short and mostly A2-friendly: simple past sentences, common vocabulary, and clear meaning. The only rough spots are the quoted dialect sentence \"but dat's ca'se it's mine\" (hard for A2 readers) and the slightly abstract phrase \"in this way.\" A rewriter should keep the explanation of the spelling change and the count of eighteen, and should not lengthen the sentences that already work.",
+    "checkedAt": "2026-12-15T15:37:25.410Z",
+    "judgeModel": "deepseek-chat"
   },
   "originalText": "On Page 34, changed ca'se to 'ca'se, used as dialect for because, in the clause: \"but dat's ca'se it's mine.\" The author used 'ca'se eighteen other times as dialect for because, and did not use ca'se again."
 }

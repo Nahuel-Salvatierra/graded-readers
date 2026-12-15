@@ -18,11 +18,137 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T05:25:25.418Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "The phrase 'use him for good things' is vague and slightly unnatural for A2.",
+        "quote": "We tried to use him for good things.",
+        "rewriteHint": "Change to: 'We tried to help him do good things.' or 'We wanted him to do good things.'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "The phrase 'make the river's water go away' is awkward and unclear for A2.",
+        "quote": "They would make the river's water go away.",
+        "rewriteHint": "Change to: 'They would take away the river's water.' or 'The river would have no water.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "The sentence is long and the phrase 'the sound of the saws cutting down the trees' is complex for A2.",
+        "quote": "I wanted to hear the sound of the saws cutting down the trees.",
+        "rewriteHint": "Split into two short sentences: 'I wanted to hear the saws. They were cutting down the trees.'"
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Three boys who are like brothers",
+      "James Wetherell is a good person and is now gone",
+      "The narrator finds a river in a valley",
+      "The narrator feels sad about men cutting down trees",
+      "The narrator then feels happy about the music of the river and the saws",
+      "The narrator hears special music from God"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear and short",
+      "Do not add new characters or plot events",
+      "Do not use idioms or poetic metaphors",
+      "Do not change the order of events",
+      "Do not introduce complex grammar (e.g., past perfect, conditionals)"
+    ],
+    "summary": "The text is mostly simple and clear for A2 learners, with short sentences and common vocabulary. A few sentences are slightly abstract or awkward (e.g., 'We tried to use him for good things', 'the river's water go away', 'I wanted to hear the sound of the saws cutting down the trees'). Rewriters should simplify these specific sentences without changing the plot or lengthening the already clear ones.",
+    "checkedAt": "2026-12-15T15:14:43.946Z",
+    "judgeModel": "deepseek-chat"
   }
 }

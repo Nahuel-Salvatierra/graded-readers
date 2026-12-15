@@ -18,11 +18,142 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T11:42:09.800Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Complex conditional structure and phrase 'make a problem' may be unclear.",
+        "quote": "If I didn't want to make a problem, you would be in trouble.",
+        "rewriteHint": "Change to: 'I don't want trouble. But you are in trouble.' or 'If I wanted trouble, you would be in trouble.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Word 'rash' may be unfamiliar at A2.",
+        "quote": "Don't do anything rash",
+        "rewriteHint": "Change to: 'Don't do anything stupid.' or 'Don't do anything too fast.'"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Word 'rash' repeated and sentence structure a bit complex.",
+        "quote": "The only rash thing is to wait another hour.",
+        "rewriteHint": "Change to: 'Waiting another hour is the only stupid thing.' or 'The only stupid thing is to wait.'"
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Sadler",
+      "Miss Penclosa",
+      "Wilson",
+      "Professor Gilroy",
+      "Miss Marden",
+      "Sadler is sick in bed after being hit",
+      "Gilroy's hand is swollen",
+      "Gilroy tells Sadler about Miss Penclosa",
+      "Gilroy goes to Wilson's house and confronts Miss Penclosa",
+      "Miss Penclosa threatens Gilroy with her hate",
+      "Gilroy threatens Miss Penclosa"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear and simple.",
+      "Do not add new plot details or characters.",
+      "Do not use idioms or poetic metaphors.",
+      "Do not change the order of events.",
+      "Do not simplify dialogue that is already understandable at A2."
+    ],
+    "summary": "The text is mostly suitable for A2 learners, with clear plot and simple sentences. However, some vocabulary (e.g., 'rash', 'fiend', 'protector', 'swollen') and a few complex structures (e.g., 'If I didn't want to make a problem, you would be in trouble') may be challenging. Rewriters should simplify these without changing the story. Leave the clear sentences and dialogue as they are.",
+    "checkedAt": "2026-12-15T15:25:53.131Z",
+    "judgeModel": "deepseek-chat"
   }
 }

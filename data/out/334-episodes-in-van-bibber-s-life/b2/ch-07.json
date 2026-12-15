@@ -9,11 +9,111 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T04:29:23.417Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Opening sentence is a fragment with unclear speaker attribution and awkward punctuation.",
+        "quote": "It seems to me that it's a great pity, he said.",
+        "rewriteHint": "Make it a clear quoted line: \"It seems to me that it's a great pity,\" he said."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Long sentence with several clauses and a slightly abstract phrase ('let it slip away').",
+        "quote": "I wouldn't want to think that I had the chance to stop it and let it slip away.",
+        "rewriteHint": "Split or simplify: \"I wouldn't want to think I had the chance to stop it and did nothing.\""
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Long sentence with a simile that may be slightly literary for B2.",
+        "quote": "as if he were about to withstand a physical shock",
+        "rewriteHint": "Simplify: \"as if he were about to be hit.\""
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Abstract expression 'show me the error of my ways' is idiomatic.",
+        "quote": "you want to show me the error of my ways",
+        "rewriteHint": "Use plainer wording: \"you want to show me where I am wrong.\""
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Long sentence with a double negative structure that may confuse B2 readers.",
+        "quote": "it's not the people who do wrong that we should fear",
+        "rewriteHint": "Rephrase more directly: \"we should not fear people who do wrong.\""
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'demonstrated my theory perfectly' is slightly abstract for B2.",
+        "quote": "you've demonstrated my theory perfectly",
+        "rewriteHint": "Simplify: \"you have proved my point perfectly.\""
+      },
+      {
+        "index": 15,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Van Bibber",
+      "Mr. Caruthers",
+      "Van Bibber's concern about a child being allowed to continue in a harmful business",
+      "Caruthers's angry questioning of Van Bibber's motives",
+      "Caruthers's unexpected polite response",
+      "Caruthers's speech about well-meaning but foolish people causing trouble",
+      "Caruthers ending the conversation and saying goodnight"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no idioms or slang beyond what is already present",
+      "no poetic metaphors",
+      "do not change character names or the plot order",
+      "keep dialogue in direct speech as written"
+    ],
+    "summary": "The text is broadly suitable for B2: vocabulary is mostly accessible and the dialogue-driven plot is clear. The main issues are a few long, multi-clause sentences (especially the opening paragraph and Caruthers's final speech) that could be split for readability, and some slightly abstract phrasing ('demonstrated my theory perfectly', 'show me the error of my ways'). Leave the character names, the confrontation plot, and the already-clear short dialogue lines alone; only break up the longest sen",
+    "checkedAt": "2026-12-15T15:35:41.384Z",
+    "judgeModel": "deepseek-chat"
   }
 }

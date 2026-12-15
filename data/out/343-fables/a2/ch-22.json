@@ -14,11 +14,65 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T13:03:03.898Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'it' has no clear referent, and 'make a church and a mill from it' is unclear for A2 readers.",
+        "quote": "I will give it to your father. He can make a church and a mill from it.",
+        "rewriteHint": "Name what 'it' is, e.g.: 'The man said, \"I will give this wood to your father. He can build a church and a mill with it.\"'"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the man's promise to give 'it' to the father",
+      "the father can make a church and a mill",
+      "the Poor Thing is born",
+      "the Poor Thing does not remember what happened",
+      "he belongs to the eldest son's family",
+      "he is happy to sail the boat into the sea",
+      "he is good at steering the boat",
+      "he is strong when he fights"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or poetic metaphors",
+      "keep simple past tense",
+      "keep vocabulary at A2 level",
+      "do not add new characters or plot events"
+    ],
+    "summary": "The text is short and mostly A2-friendly: simple past tense, short sentences, and clear vocabulary. The main fix is the opening line, where 'make a church and a mill from it' is confusing without context (what is 'it'?). Clarify that the man gives the father something (e.g., a piece of wood or money) so the sentence makes sense on its own. Leave the rest of the sentences alone; they are already at A2 level.",
+    "checkedAt": "2026-12-15T15:33:17.023Z",
+    "judgeModel": "deepseek-chat"
   }
 }

@@ -14,11 +14,88 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T08:31:02.858Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'It is full of shadows' is vague and slightly contradicts the bright sun; unclear for A2 readers.",
+        "quote": "It is full of shadows.",
+        "rewriteHint": "Make it concrete, e.g. 'The stalls make dark shadows on the ground.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'loud and noisy' repeats the same meaning; redundant.",
+        "quote": "The market is loud and noisy.",
+        "rewriteHint": "Use one word or add a different detail, e.g. 'The market is very noisy. People shout and laugh.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'spires' is likely above A2 vocabulary.",
+        "quote": "It has two tall spires.",
+        "rewriteHint": "Simplify or gloss, e.g. 'It has two tall, thin towers on top.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the sunny market",
+      "stalls selling fruit (apples, plums, grapes)",
+      "the open basket of blue plums",
+      "the busy, loud market with people buying and selling",
+      "the old, beautiful church with two tall spires near the market"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep present tense throughout",
+      "keep vocabulary concrete and everyday",
+      "do not add new characters or plot events"
+    ],
+    "summary": "The text is short, concrete, and mostly A2-appropriate: simple present tense, everyday vocabulary (market, stalls, fruit, church, spires), and short sentences. Fix only a few small issues: 'It is full of shadows' is vague and slightly odd after 'The sun shines brightly'; 'The market is loud and noisy' repeats the same idea; and 'spires' may be above A2, so add a simple gloss or replace it. Leave the rest alone; do not lengthen or complicate the already-fine sentences.",
+    "checkedAt": "2026-12-15T15:12:20.724Z",
+    "judgeModel": "deepseek-chat"
   }
 }

@@ -14,11 +14,174 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T05:18:28.299Z",
-    "judgeModel": "provisional"
+    "approvalPct": 58,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Idiom 'felt like a joke' is unclear at A2.",
+        "quote": "I felt like a joke to everyone.",
+        "rewriteHint": "I felt that everyone laughed at me."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Metaphor 'carried a heavy burden' is abstract.",
+        "quote": "I carried a heavy burden.",
+        "rewriteHint": "I felt very sad and tired inside."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Long sentence with two ideas and 'situation' is abstract.",
+        "quote": "I felt like all the people were laughing at me and my situation.",
+        "rewriteHint": "I felt that all the people laughed at me. I felt bad about my life."
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Simile 'like a dog that had been hit' is violent and unclear.",
+        "quote": "I felt like a dog that had been hit.",
+        "rewriteHint": "I felt very hurt and small."
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Repeats earlier idea and is long.",
+        "quote": "I saw the man who had hurt the woman and felt like all the people were laughing at me again.",
+        "rewriteHint": "I saw the man again. I felt that people laughed at me again."
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Abstract 'power of hate' and 'things we love' may be hard.",
+        "quote": "But when we lose the things we love, we know the power of hate.",
+        "rewriteHint": "But when we lose what we love, we feel hate."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Abstract 'evil becomes strong' and 'disappear'.",
+        "quote": "Good things disappear, and evil becomes strong.",
+        "rewriteHint": "Good things go away, and bad things become strong."
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Metaphor 'path of evil' and 'bad end'.",
+        "quote": "We follow the path of evil, and it leads us to a bad end.",
+        "rewriteHint": "We do bad things, and this brings bad results."
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'Mercy' is B1+ vocabulary.",
+        "quote": "They need God's mercy.",
+        "rewriteHint": "They need God's help and kindness."
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "Long and abstract 'born to suffer', 'go to heaven'.",
+        "quote": "Our society believes that people who are born to suffer will go to heaven.",
+        "rewriteHint": "Our society believes that people who suffer a lot will go to heaven."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Metaphor 'carry the scars of their actions on their faces'.",
+        "quote": "But people who have done bad things will carry the scars of their actions on their faces.",
+        "rewriteHint": "But people who do bad things will show it on their faces."
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Abstract 'science cannot fix problems'.",
+        "quote": "Science cannot fix the problems of people who have done bad things.",
+        "rewriteHint": "Science cannot help people who do bad things."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'Virtue' and 'prove' are B1+.",
+        "quote": "Virtue can grow in a person, but it is hard to prove.",
+        "rewriteHint": "A person can become good, but it is hard to show."
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "Metaphor 'passions are like demons' and 'slaves to our desires'.",
+        "quote": "Our passions are like demons that control us. We are slaves to our desires.",
+        "rewriteHint": "Our strong feelings can control us. We cannot stop our desires."
+      }
+    ],
+    "mustKeep": [
+      "Narrator is sad after a loved person left",
+      "Narrator feels people laugh at him",
+      "Narrator sees people on the street and wants to help them",
+      "People whisper and look at narrator strangely",
+      "Narrator sees a man who hurt a woman",
+      "Children laugh at narrator",
+      "Narrator feels afraid and like a victim",
+      "Narrator thinks about love, hate, and bad actions",
+      "Narrator says men and women are different",
+      "Narrator trusts in something but does not know what"
+    ],
+    "doNot": [
+      "Do not add new plot events",
+      "Do not use idioms or poetic metaphors",
+      "Do not lengthen sentences that are already simple",
+      "Do not change the first-person narrator",
+      "Do not remove the religious references (God, heaven) but keep them simple"
+    ],
+    "summary": "The text is understandable but too abstract and metaphorical for A2. Fix idioms and metaphors ('felt like a joke', 'carried a heavy burden', 'felt like a dog that had been hit', 'passions are like demons', 'slaves to our desires'), long complex sentences, and abstract vocabulary ('virtue', 'mercy', 'scars of their actions', 'prove'). Keep the narrator's sadness, the street scene, the man who hurt a woman, the children laughing, and the final honest reflection. Do not lengthen sentences that are ",
+    "checkedAt": "2026-12-15T15:03:40.914Z",
+    "judgeModel": "deepseek-chat"
   }
 }

@@ -14,11 +14,143 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T10:42:26.874Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Archaic/poetic compounds are above B2 and unclear without context",
+        "quote": "To the swan's-bath and the wolf-ships!",
+        "rewriteHint": "Replace with plain B2 phrases, e.g. 'To the ships and the sea!' or 'To the ships of the north!'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'white raiment' is archaic and 'beacon' is metaphorical",
+        "quote": "her white raiment a beacon in the dim light",
+        "rewriteHint": "Use 'her white dress shone in the dim light' or 'her white clothes glowed in the dark room'."
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Poetic list with 'tissue fine' is unclear at B2",
+        "quote": "Green robes of tissue fine, peacocks and apes and ivory",
+        "rewriteHint": "Simplify to 'Green robes, peacocks, apes and ivory' or 'Fine green robes, peacocks and ivory'."
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'slit lips' and 'white limbs' are odd/poetic and may confuse",
+        "quote": "with slit lips and a cruel smile",
+        "rewriteHint": "Use 'with thin lips and a cruel smile' and 'white arms' instead of 'white limbs'."
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'The air a steam of scents' is elliptical and poetic",
+        "quote": "The air a steam of scents!",
+        "rewriteHint": "Rewrite as 'The air full of sweet smells!' or 'The air thick with perfume!'"
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'thrice fools of lust' and 'horns of war' are archaic and unclear",
+        "quote": "Fools, thrice fools of lust!",
+        "rewriteHint": "Use 'Fools! You are fools of lust!' and replace 'horns of war' with 'weapons of war' or 'sounds of war'."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'eternal beauty, moving far, more glorious than...' is abstract and grammatically loose",
+        "quote": "Your eyes are blind to see eternal beauty, moving far, more glorious than horns of war!",
+        "rewriteHint": "Simplify to 'Your eyes cannot see true beauty, which is greater than any war!'"
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the narrator",
+      "his young love",
+      "Harald, king of the world",
+      "the Greek man who praises wine and kings",
+      "the Hun who speaks of women",
+      "the young love's single word 'Fools'",
+      "the narrator standing up to defend her",
+      "the party setting with cups and borage glow"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no archaic or poetic vocabulary without simplification",
+      "no idioms or metaphors that need cultural knowledge",
+      "do not change the plot order or character roles",
+      "do not add new characters or events"
+    ],
+    "summary": "The text is broadly suitable for B2 graded reading: clear narrative, manageable sentence length, and a coherent plot. Fix a few items: the archaic/poetic phrases ('swan's-bath', 'wolf-ships', 'white raiment', 'thrice fools of lust', 'horns of war') and the abstract 'eternal beauty' line are above B2 and should be simplified or glossed. Also reduce repeated 'felt a sense of...' constructions and clarify the narrator's sudden speech. Leave the plot, names, and the party structure intact.",
+    "checkedAt": "2026-12-15T15:37:52.729Z",
+    "judgeModel": "deepseek-chat"
   }
 }

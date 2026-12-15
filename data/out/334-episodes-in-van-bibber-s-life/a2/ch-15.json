@@ -9,11 +9,124 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T04:04:19.540Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "The phrase 'make me catch the dog' is slightly unnatural and 'play billiards' may be unfamiliar.",
+        "quote": "I think the young men want to make me catch the dog.",
+        "rewriteHint": "Change to: 'I think the young men want me to catch the dog.' You can also add a short note that billiards is a table game."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'dog-cart' and 'brandy' may be unfamiliar to A2 learners.",
+        "quote": "told the man to bring the dog-cart",
+        "rewriteHint": "Keep 'dog-cart' but add a simple gloss like 'a small cart pulled by a horse'. You can also say 'a bottle of brandy (a strong drink)'."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Passive structure 'They were given long ropes' and 'They were cheered by the girls and smiled at by Miss Arnett' is a bit complex for A2.",
+        "quote": "They were cheered by the girls and smiled at by Miss Arnett.",
+        "rewriteHint": "Use active voice: 'The girls cheered them, and Miss Arnett smiled at them.' Also change 'They were given long ropes' to 'Someone gave them long ropes.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'pulled with a rope' is a little unclear in context.",
+        "quote": "next time I'll be pulled with a rope",
+        "rewriteHint": "Simplify to: 'next time I will pull the dog with a rope' or 'next time I will use a rope.'"
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'refreshing' may be above A2 level.",
+        "quote": "It's very refreshing.",
+        "rewriteHint": "Replace with 'It's very nice and cold.' or 'It feels good.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'unharnessed' is a difficult word for A2.",
+        "quote": "unharnessed the horse",
+        "rewriteHint": "Replace with 'took the horse out of the cart' or 'freed the horse from the cart.'"
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Van Bibber",
+      "Miss Arnett",
+      "the bet of one hundred dollars to bring the dog back by eight o'clock",
+      "the dog-cart",
+      "the cold snowy weather",
+      "Van Bibber giving up at four o'clock",
+      "Van Bibber returning to the stable and his room",
+      "the other men coming back at seven o'clock without the dog"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep the dialogue simple and direct",
+      "do not change the plot order"
+    ],
+    "summary": "The text is mostly suitable for A2 readers: short sentences, simple vocabulary, and clear plot. A few words (billiards, unharnessed, refreshing, brandy) may need glossing or simplifying, and one sentence has a slightly awkward passive structure. Keep the story and characters as they are; only simplify the flagged sentences and add brief vocabulary support if needed.",
+    "checkedAt": "2026-12-15T15:10:28.704Z",
+    "judgeModel": "deepseek-chat"
   }
 }
