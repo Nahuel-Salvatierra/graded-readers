@@ -9,11 +9,113 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T12:38:39.513Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The title 'Iii--The Two Matches' is confusing and not clear A2 English.",
+        "quote": "Iii--The Two Matches",
+        "rewriteHint": "Use a simple title such as 'The Two Matches' or 'Two Matches in the Woods'."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'poison oak' and 'moss' may be unfamiliar to A2 learners.",
+        "quote": "the bush of poison oak",
+        "rewriteHint": "Keep the idea simple, e.g. 'a bad plant' or add a short gloss like 'poison oak (a plant that hurts your skin)'."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "The chain of 'would' sentences is grammatically fine but a little dense for A2.",
+        "quote": "The wind would blow the flames everywhere. The forest would burn.",
+        "rewriteHint": "Keep the short sentences but make the cause clear, e.g. 'The wind could blow the fire everywhere. Then the forest could burn.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the traveller",
+      "California woods",
+      "he is tired and hungry",
+      "he stops to smoke a pipe",
+      "he finds only two matches",
+      "the first match does not light",
+      "he worries the fire could spread and hurt the farmer",
+      "the second match also does not light",
+      "he says 'Thank goodness!'",
+      "he puts his pipe in his pocket"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "do not add new plot events",
+      "do not use idioms or poetic metaphors",
+      "do not make the ending more dramatic",
+      "do not replace simple words with harder synonyms"
+    ],
+    "summary": "The text is short, clear, and mostly suitable for A2 readers. The main story is easy to follow: a tired traveller has two matches, both fail to light, and he is relieved. Fix only a few small points: the title is confusing, the long chain of 'would' sentences in the middle is a bit dense for A2, and a few words like 'poison oak' and 'moss' may need brief support. Do not lengthen the simple sentences or change the plot.",
+    "checkedAt": "2026-12-15T14:11:17.654Z",
+    "judgeModel": "deepseek-chat"
   }
 }

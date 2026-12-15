@@ -22,11 +22,150 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 2,
-    "summary": "Rewritten; awaiting CEFR judge.",
-    "checkedAt": "2026-12-04T22:45:07.643Z",
-    "judgeModel": "provisional"
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'The afternoon had turned to sunset' is an abstract, literary way to say time passed.",
+        "quote": "The afternoon had turned to sunset.",
+        "rewriteHint": "It was late in the afternoon. The sun was going down."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'He felt the train on the bridge and was glad when it got to the solid road' is confusing: 'felt the train on the bridge' and 'solid road' are unclear.",
+        "quote": "Alexander felt the train on the bridge and was glad when it got to the solid road.",
+        "rewriteHint": "The train went over a bridge. Alexander was happy when the train was on the road again."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'coming and going on that bridge' is an idiom-like phrase.",
+        "quote": "He did not like coming and going on that bridge.",
+        "rewriteHint": "He did not like to travel over that bridge."
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'the same man' is unclear because the text does not say who the man is.",
+        "quote": "He wondered if he was the same man who used to walk on the bridge at night.",
+        "rewriteHint": "He wondered: was this the man who walked on the bridge at night?"
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'He did not know why he was going to London' is fine, but 'his past and his love' is abstract for A2.",
+        "quote": "He thought about his past and his love.",
+        "rewriteHint": "He thought about his old life and about Winifred."
+      }
+    ],
+    "mustKeep": [
+      "Alexander",
+      "Winifred",
+      "Allway",
+      "Allway Mills",
+      "Moorlock",
+      "the train journey",
+      "the boys by the fire under the bridge",
+      "the marsh",
+      "the bridge at night",
+      "Alexander's memories of London",
+      "Alexander falling asleep",
+      "the childhood sorrow"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep sentences short, one idea per sentence",
+      "use common everyday vocabulary only",
+      "do not add new characters or plot events",
+      "keep the past-tense narrative"
+    ],
+    "summary": "The text is mostly simple, but several sentences are too abstract or compressed for A2 (e.g. 'the afternoon had turned to sunset', 'the red foggy darkness', 'a long-forgotten sorrow'). Fix those by using concrete, everyday words and short clauses. Also clarify the confusing bridge/road sentence and the unclear 'same man' reference. Leave the simple action sentences (waking up, seeing the boys, the train stopping at Allway Mills) as they are; do not lengthen them.",
+    "checkedAt": "2026-12-15T14:19:31.529Z",
+    "judgeModel": "deepseek-chat"
   }
 }

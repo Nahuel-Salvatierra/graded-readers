@@ -14,11 +14,137 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T10:23:20.953Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'tiny things moved in his brain' is vague and slightly abstract for A2.",
+        "quote": "tiny things moved in his brain",
+        "rewriteHint": "Use a concrete feeling, e.g. 'his head felt strange and full of small noises'."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'bad air from wine' is an odd, abstract phrase.",
+        "quote": "bad air from wine",
+        "rewriteHint": "Say 'the room smelled of wine' or 'the air smelled bad, like wine'."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'withered arms' is a literary metaphor that may be hard for A2.",
+        "quote": "They looked like withered arms.",
+        "rewriteHint": "Say 'They looked like thin, dry arms.'"
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'bitter' about air is slightly abstract.",
+        "quote": "The air was cold and bitter.",
+        "rewriteHint": "Say 'The air was cold and sharp.'"
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the man waking up with a bad taste and heavy feeling",
+      "the memory of a room full of wine and shouting people",
+      "friends making him drink before his marriage",
+      "his wish to be clean for a woman he likes",
+      "finding an old, ugly woman beside him in bed",
+      "the black trees against an orange sky",
+      "his torn shoes and pain in his feet"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep sentences short and concrete",
+      "do not change the plot order"
+    ],
+    "summary": "The text is mostly simple and clear for A2, with short sentences and everyday vocabulary. A few phrases are slightly abstract or literary ('tiny things moved in his brain', 'withered arms', 'bad air from wine') and could be made more concrete. Leave the plot and most sentences as they are; only simplify the noted phrases.",
+    "checkedAt": "2026-12-15T14:29:19.833Z",
+    "judgeModel": "deepseek-chat"
   }
 }

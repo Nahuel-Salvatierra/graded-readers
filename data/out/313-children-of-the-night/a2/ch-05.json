@@ -22,11 +22,133 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T05:10:20.365Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'a little bit of happiness in them' is slightly awkward and abstract for A2",
+        "quote": "they also have a little bit of happiness in them",
+        "rewriteHint": "She has sad eyes, but she also looks a little happy."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'sin is not bad' is an abstract religious idea that may confuse A2 learners",
+        "quote": "sin is not bad",
+        "rewriteHint": "She wants the man to think that bad things are not always bad. OR keep 'sin' but add: Sin means bad things people do."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'making the people remember' is awkward; 'used to live' is fine but the sentence is long",
+        "quote": "He is making the people remember the old songs and stories",
+        "rewriteHint": "He helps people remember old songs and stories."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'making money' and 'feel lonely and sad' in one sentence is a bit dense",
+        "quote": "It is the sound of people working and making money",
+        "rewriteHint": "It is the sound of people working. They are making money."
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'consequences of their actions' is B1+ vocabulary",
+        "quote": "think about the consequences of their actions",
+        "rewriteHint": "think about what happens after they do bad things"
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'miser' is not A2 vocabulary; 'feeling sorry for him' is slightly abstract",
+        "quote": "He is a miser and he likes to be alone",
+        "rewriteHint": "He is a miser. A miser is a person who does not like to spend money. He likes to be alone."
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'hears people feeling sorry for him' is awkward",
+        "quote": "he hears people feeling sorry for him",
+        "rewriteHint": "he hears people say they feel sorry for him"
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the woman with sad eyes who wants the man to think sin is not bad",
+      "the man walking where ancient Greeks lived and telling old songs and stories",
+      "Sohrab dying in his father's arms",
+      "the old man showing a friend Amaryllis's grave",
+      "the loud noise of people working and making money",
+      "the idea that love makes life worth living",
+      "the writer showing bad things and saying God loves people",
+      "the old man sad because of the wind",
+      "Aaron Stark the miser",
+      "the garden with flowers and weeds and the special place"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep sentences short and direct",
+      "do not add new characters or plot events",
+      "avoid abstract nouns when a simple verb phrase works"
+    ],
+    "summary": "The text is mostly simple and readable at A2, with short sentences and common vocabulary. A few sentences are abstract or unclear (e.g., 'sin is not bad', 'consequences of their actions', 'making the people remember the old songs'), and some phrases are slightly awkward. Rewriters should simplify those specific sentences, keep the short sentence style, and leave the clear sentences unchanged.",
+    "checkedAt": "2026-12-15T14:17:39.353Z",
+    "judgeModel": "deepseek-chat"
   }
 }

@@ -9,11 +9,145 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T03:45:58.164Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'Berkeley Flats' may be unfamiliar, but it is a place name; the sentence is otherwise fine.",
+        "quote": "To the Berkeley Flats, on Fifth Avenue",
+        "rewriteHint": "Keep the place name, but you may add a short clue: 'To the Berkeley Flats, a building on Fifth Avenue.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'dressing gown' is a less common word for A2.",
+        "quote": "Mr. Caruthers was in his dressing gown.",
+        "rewriteHint": "Use a simpler word: 'Mr. Caruthers was in his robe.' or 'Mr. Caruthers was wearing a long coat for the house.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'Excuse my costume' sounds odd and may confuse A2 readers.",
+        "quote": "Excuse my costume",
+        "rewriteHint": "Say: 'Sorry for my clothes' or 'Excuse my clothes.'"
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'I didn't see it well' is unclear; it likely means he could not see the stage well.",
+        "quote": "I didn't see it well.",
+        "rewriteHint": "Say: 'I could not see the stage well.'"
+      }
+    ],
+    "mustKeep": [
+      "Van Bibber",
+      "the child",
+      "the cab driver",
+      "Mr. Caruthers",
+      "the young woman",
+      "the Berkeley Flats on Fifth Avenue",
+      "the play 'The Sultana'",
+      "Lester's new play",
+      "the children on stage who danced and sang",
+      "Van Bibber hiding the child from Mr. Caruthers"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep dialogue short and direct",
+      "do not add new characters or plot events",
+      "keep the past tense simple and consistent"
+    ],
+    "summary": "The text is mostly simple and clear for A2 readers, with short sentences and common vocabulary. A few spots need small fixes: 'Berkeley Flats' and 'dressing gown' may be unfamiliar, 'Excuse my costume' is slightly odd, and 'I didn't see it well' is unclear. Keep the plot, names, and short sentence style; do not lengthen sentences that already work.",
+    "checkedAt": "2026-12-15T14:20:39.566Z",
+    "judgeModel": "deepseek-chat"
   }
 }

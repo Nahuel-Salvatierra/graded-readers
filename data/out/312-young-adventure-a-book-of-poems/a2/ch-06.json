@@ -22,11 +22,159 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T10:21:24.555Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Metaphor 'looks like fine bones' is unclear for A2 readers.",
+        "quote": "It looks like fine bones.",
+        "rewriteHint": "Say what it looks like in plain words, e.g. 'It is white and looks like small pieces of bone.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Metaphor 'looks like the face of a dead person' is confusing and a bit scary/abstract.",
+        "quote": "It looks like the face of a dead person.",
+        "rewriteHint": "Use a simple colour description, e.g. 'It is green and looks like a dead person's face.' or 'It is a pale green colour.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Metaphor 'like dead insects' plus 'long fangs that can bite and hurt' is too poetic and confusing (medicines do not bite).",
+        "quote": "These medicines are on a shelf like dead insects. They have long fangs that can bite and hurt.",
+        "rewriteHint": "Make it literal: 'The bottles stand in a row on the shelf. They look dangerous. They can hurt you.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Question is long and abstract ('make a lot of noise in the purple flowers').",
+        "quote": "Do the bees still make a lot of noise in the purple flowers?",
+        "rewriteHint": "Split and simplify: 'Do the bees still buzz in the purple flowers?'"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Long question with two clauses and 'when the moon is shining'.",
+        "quote": "Do they still fly around in the dark woods when the moon is shining?",
+        "rewriteHint": "Simplify: 'Do they still fly in the dark woods at night?'"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'Brings magic to the forest' is abstract/poetic for A2.",
+        "quote": "Does the moon still bring magic to the forest?",
+        "rewriteHint": "Make it concrete: 'Does the moon still make the forest strange and quiet?'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'Dark shape' is vague and abstract.",
+        "quote": "Is there still a dark shape in the forest?",
+        "rewriteHint": "Say what it is: 'Is there still something dark in the forest?'"
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "Abstract 'something' with no clear meaning; hard for A2.",
+        "quote": "I waited for something to happen, but I don't know what it was.",
+        "rewriteHint": "Simplify: 'I waited. I did not know what I was waiting for.'"
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'The quiet was so strong that I couldn't move' is abstract.",
+        "quote": "The quiet was so strong that I couldn't move.",
+        "rewriteHint": "Make it concrete: 'It was very quiet. I was afraid and I could not move.'"
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The narrator (a servant/slave) in the medicine room",
+      "The smell of cassia and myrrh",
+      "Green bottles with red labels and skull pictures",
+      "Strychnine (white powder) and arsenic (green powder)",
+      "The old yellow pot of honey from Hybla",
+      "The narrator's memory of a night on a hill",
+      "The narrator shouting and falling, then seeing lights and feeling hands",
+      "The narrator's fear that the master will be angry about expensive incense",
+      "The narrator going home over the moor",
+      "The master's step is heard at the end"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear at A2",
+      "No idioms or poetic metaphors",
+      "Do not add new characters or plot events",
+      "Keep sentences short and use common everyday words",
+      "Do not change the order of events"
+    ],
+    "summary": "The text is mostly simple and readable at A2, but several sentences use poetic metaphors and abstract ideas that are too hard for A2 learners (e.g., medicines 'like dead insects' with 'long fangs', 'the moon still brings magic', 'something big and powerful happened'). Fix those by making the comparisons literal and the events concrete. Also simplify a few long or abstract sentences about waiting and fear. Leave the short, clear sentences alone, and keep the narrator's voice, the medicine shelf, ",
+    "checkedAt": "2026-12-15T14:20:33.069Z",
+    "judgeModel": "deepseek-chat"
   }
 }

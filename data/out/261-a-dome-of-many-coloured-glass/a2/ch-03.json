@@ -26,11 +26,164 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T08:16:00.270Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Complex comparison and abstract word 'exciting'",
+        "quote": "their music is more exciting than words",
+        "rewriteHint": "Their music is better than words. It makes us happy."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Long sentence with 'so bright that it is hard'",
+        "quote": "The light is so bright that it is hard to look at it.",
+        "rewriteHint": "The light is very bright. It is hard to look at it."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Abstract words 'precious' and 'rare'",
+        "quote": "a precious stone, a gem that is rare and beautiful",
+        "rewriteHint": "a beautiful blue stone. It is special and hard to find."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Abstract 'truth' and complex simile",
+        "quote": "The truth is like a bright light that shines in our eyes.",
+        "rewriteHint": "The truth is like a bright light. It helps us see."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Words 'precious' and 'valuable' are above A2",
+        "quote": "a blue stone that is precious and valuable",
+        "rewriteHint": "a blue stone. It is very special and costs a lot."
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Long sentence with 'carries them away' and 'beginning of their journey'",
+        "quote": "But we can see the beginning of their journey, and we can be happy for them.",
+        "rewriteHint": "But we can see where they start. We can be happy for them."
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Phrase 'go into the distance' is a bit abstract",
+        "quote": "they go into the distance",
+        "rewriteHint": "they go far away"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Complex sentence with 'strikes' and 'reminds us'",
+        "quote": "time is like a clock that strikes in the distance",
+        "rewriteHint": "time is like a clock. It rings far away."
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Abstract 'true and just' and 'have been loved'",
+        "quote": "a person who was true and just, and they have been loved",
+        "rewriteHint": "a good and fair person. People loved this person."
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Word 'monotony' is above A2",
+        "quote": "free from the monotony of everyday life",
+        "rewriteHint": "free from the boring same things every day"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Words 'obedient' and 'distracted' are above A2",
+        "quote": "They want to be obedient and to do what is right.",
+        "rewriteHint": "They want to listen and do the right thing."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Abstract phrase 'foolish desires'",
+        "quote": "without being distracted by foolish desires",
+        "rewriteHint": "without silly wants"
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Word 'inspired' is above A2",
+        "quote": "The poet is inspired by its beauty and simplicity.",
+        "rewriteHint": "The poet likes its beauty and simple shape. It gives the poet new ideas."
+      }
+    ],
+    "mustKeep": [
+      "sweet smell of roses and birds singing",
+      "bright blue light on the road",
+      "sky like a big ocean and sun shining",
+      "blue gem/sapphire as a symbol of truth",
+      "life like a river carrying hopes and dreams",
+      "leaves/petals on the river going away",
+      "time like a clock striking in the distance",
+      "poet tired of the world and wanting rest",
+      "poet wanting to be strong and follow rules",
+      "Japanese wood-carving inspiring the poet"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or poetic metaphors beyond simple similes",
+      "do not add new characters or events",
+      "keep comparisons simple with 'like'",
+      "avoid abstract nouns like 'monotony' and 'desires'",
+      "do not change the order of the main images"
+    ],
+    "summary": "The text is mostly understandable at A2, but several sentences use abstract or poetic vocabulary (monotony, obedient, distracted, foolish desires, precious, valuable, inspired) and complex comparisons that are above A2. Simplify these words and shorten long sentences. Keep the main images (light, blue gem, river, clock, tired poet, wood-carving) and the simple plot beats. Do not change sentences that are already clear and short.",
+    "checkedAt": "2026-12-15T14:09:58.635Z",
+    "judgeModel": "deepseek-chat"
   }
 }

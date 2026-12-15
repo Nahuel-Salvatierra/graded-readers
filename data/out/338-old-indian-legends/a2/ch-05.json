@@ -14,11 +14,147 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T06:10:21.643Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'buckskins' is above A2 and may be unclear",
+        "quote": "He wears buckskins",
+        "rewriteHint": "Use 'He wears animal skin clothes' or 'He wears leather clothes'."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'wild sage' is a plant name above A2",
+        "quote": "a big bunch of wild sage",
+        "rewriteHint": "Use 'a big bunch of wild plants' or 'a big bunch of gray-green plants'."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'holds his ear close to its nose' is a little confusing for A2 readers",
+        "quote": "holds his ear close to its nose",
+        "rewriteHint": "Use 'puts his ear near the coyote's nose'."
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'nice fat meat' is odd and may confuse learners",
+        "quote": "He is nice fat meat!",
+        "rewriteHint": "Use 'He is good, fat meat!' or 'He will make good meat!'"
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'blinks blue winks' is unclear and not natural A2 English",
+        "quote": "The coyote blinks blue winks.",
+        "rewriteHint": "Use 'The coyote blinks its eyes.' or 'The coyote winks its eyes slowly.'"
+      }
+    ],
+    "mustKeep": [
+      "Iktomi",
+      "the coyote",
+      "Iktomi walks across the prairie and finds the sleeping coyote",
+      "Iktomi thinks the coyote is dead and carries it home",
+      "the coyote is awake and enjoys the ride",
+      "Iktomi builds a fire and swings the coyote over it",
+      "the coyote jumps out and scatters coals on Iktomi",
+      "the coyote's final warning about making sure the enemy is dead",
+      "the coyote runs away"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep sentences short and mostly one idea per sentence",
+      "keep the simple past tense",
+      "do not add new characters or events"
+    ],
+    "summary": "The text is mostly simple, short-sentence A2 reading with clear action and a fun trickster plot. Fix a few vocabulary items that are above A2 (buckskins, sage, embers, scatters, spirit) and a couple of unclear or odd phrases ('blinks blue winks', 'nice fat meat', 'holds his ear close to its nose'). Keep the short sentence style, the repeated action verbs, and the plot order; do not lengthen sentences that already work.",
+    "checkedAt": "2026-12-15T14:17:54.718Z",
+    "judgeModel": "deepseek-chat"
   }
 }

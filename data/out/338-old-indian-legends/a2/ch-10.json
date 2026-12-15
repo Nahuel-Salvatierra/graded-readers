@@ -18,11 +18,122 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T06:16:00.515Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Three sentences repeat the same sun/sky idea.",
+        "quote": "The sun was shining brightly in the sky. The blue sky was above the green land. A big yellow sun was in the middle of the sky.",
+        "rewriteHint": "Combine into one or two simple sentences, e.g. 'The sun was big and yellow. It was high in the blue sky.'"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "The bird's speech tag is confusing for A2.",
+        "quote": "A yellow bird sang \"Koda Ni Dakota!\" again and again. He wanted to say \"You are a friend!\" to the young man with the magic arrow.",
+        "rewriteHint": "Make it clear the bird is speaking: 'A yellow bird sang again and again: \"Koda Ni Dakota!\" The bird wanted to say \"You are a friend!\" to the young man.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "The reward sentence is unclear about who gets the daughters.",
+        "quote": "The chieftain's daughters would be the reward for the person who killed the eagle.",
+        "rewriteHint": "Say it more simply: 'The chieftain said, \"The man who kills the eagle can marry my daughters.\"'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "The arrow going into 'the next one' is unclear.",
+        "quote": "The arrow went through the buffalo's head and into the next one.",
+        "rewriteHint": "Make it clear: 'The arrow went through one buffalo and then into a second buffalo.'"
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Koda Ni Dakota",
+      "the young man with the magic arrow",
+      "the Indian village",
+      "the big red eagle threat",
+      "the chieftain",
+      "the reward of the chieftain's daughters",
+      "the hunters seeing the magic arrow",
+      "the chieftain sending horsemen to find the young man"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep past tense simple and consistent",
+      "avoid new difficult vocabulary",
+      "do not remove character names or plot beats"
+    ],
+    "summary": "The text is mostly simple past tense with short sentences, which suits A2. Fix the repeated sun/sky sentences at the start, simplify the bird's speech tag, and clarify the reward sentence and the buffalo sentence. Keep the names, the eagle threat, the chieftain's reward, and the magic arrow plot beats. Do not lengthen sentences that are already clear.",
+    "checkedAt": "2026-12-15T14:34:53.394Z",
+    "judgeModel": "deepseek-chat"
   }
 }

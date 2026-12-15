@@ -22,11 +22,102 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 2,
-    "summary": "Rewritten; awaiting CEFR judge.",
-    "checkedAt": "2026-12-04T22:50:28.068Z",
-    "judgeModel": "provisional"
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Archaic negative imperative and unusual word 'carle'",
+        "quote": "Be not angry with me",
+        "rewriteHint": "Use 'Please do not be angry with me.' Keep 'carle' only if it was introduced earlier; otherwise use 'the old man' or 'the servant'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Idiom 'think twice' is not A2",
+        "quote": "think twice",
+        "rewriteHint": "Say 'think carefully before you decide' or 'do not ask us to work harder'."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Confusing: the King says 'This man is the King' about a man in a velvet jacket",
+        "quote": "This man is the King. I am not afraid of him.",
+        "rewriteHint": "Make clear who is speaking and who the man is, e.g. 'The King looks at a man in a black velvet jacket. The man says, \"You are the King. I am not afraid of you.\"'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'sermon' is above A2",
+        "quote": "Tell me your new sermon",
+        "rewriteHint": "Use 'Tell me your new idea' or 'Tell me what you want to say'."
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'preach' is above A2",
+        "quote": "if you preach this",
+        "rewriteHint": "Use 'if you say this to people' or 'if you tell people this idea'."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the carle",
+      "the King",
+      "the captain",
+      "the King's men",
+      "the vine-dressers and the headman",
+      "the King's idea about one job: to work and live happily",
+      "the captain's answer that the job is safe for a long time",
+      "the King and his men going to the palace to eat and sleep"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms like 'think twice'",
+      "no archaic grammar like 'Be not angry'",
+      "no poetic metaphors",
+      "keep dialogue short and direct",
+      "do not add new characters or plot events"
+    ],
+    "summary": "The text is mostly readable at A2: short sentences, simple dialogue, and a clear plot. Fix the few harder spots: the archaic 'Be not angry with me', the idiom 'think twice', the word 'carle' (unusual/archaic), and the abstract 'sermon'/'preach' vocabulary. Also clarify the confusing moment where the King says 'This man is the King' (it reads as if he points to himself). Leave the simple dialogue and the dinner/ride-home scenes alone; do not lengthen sentences that already work.",
+    "checkedAt": "2026-12-15T14:35:16.847Z",
+    "judgeModel": "deepseek-chat"
   }
 }

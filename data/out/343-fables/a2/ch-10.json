@@ -14,11 +14,148 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T12:46:47.494Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'take away property' is abstract and may confuse A2 readers",
+        "quote": "We must take away property",
+        "rewriteHint": "Change to: 'We must take away people's things.' or 'No one can own things.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'change marriage' is vague for A2",
+        "quote": "We must change marriage",
+        "rewriteHint": "Change to: 'We must change how people marry.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'I wish we could not work' is slightly complex",
+        "quote": "I wish we could not work",
+        "rewriteHint": "Change to: 'I do not want to work.' or 'We should not have to work.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'take away the laws' is abstract",
+        "quote": "we must take away the laws",
+        "rewriteHint": "Change to: 'we must not have laws.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'we must not have people' is confusing and unclear",
+        "quote": "we must not have people",
+        "rewriteHint": "Change to: 'we must have no people.' or 'there must be no people.'"
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'made a face' is an idiom",
+        "quote": "made a face",
+        "rewriteHint": "Change to: 'looked angry' or 'made an angry face'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": true
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "'taken away to be tried again' is passive and abstract",
+        "quote": "taken away to be tried again",
+        "rewriteHint": "Change to: 'They took him away to ask him more questions.' or 'They took him away for a new trial.'"
+      }
+    ],
+    "mustKeep": [
+      "Four men under a bush",
+      "They agree the world must change",
+      "Each man's first idea: property, marriage, God, work",
+      "The first man says make everyone equal",
+      "The second man says give freedom to men and women",
+      "The third man says think about how to do it",
+      "The first man says take away the Bible",
+      "The second man says take away the laws",
+      "The third man says 'we must not have people'",
+      "A man argues with his friend and says 'I was wrong to trust you'",
+      "Both men die and stand before a wise judge",
+      "The judge punishes the man and the friend is taken away to be tried again"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already short and clear",
+      "Do not add new plot events or characters",
+      "Do not use idioms or poetic metaphors",
+      "Do not change the chapter title",
+      "Do not make the dialogue more complex",
+      "Do not remove the repeated 'First' structure in the dialogue"
+    ],
+    "summary": "The text is mostly simple and clear for A2 readers, with short sentences and common vocabulary. A few phrases are slightly abstract or unclear (e.g., 'take away property', 'take away the laws', 'we must not have people', 'made a face', 'taken away to be tried again'). Rewriters should simplify these specific spots without changing the overall structure or lengthening sentences that are already fine.",
+    "checkedAt": "2026-12-15T14:34:57.326Z",
+    "judgeModel": "deepseek-chat"
   }
 }

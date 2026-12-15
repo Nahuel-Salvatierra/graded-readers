@@ -9,11 +9,142 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T03:42:11.207Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'made a big hit' is an idiom above A2",
+        "quote": "She made a big hit.",
+        "rewriteHint": "She was very famous. Her show was a big success."
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'is not used to talking to gentlemen' is a difficult structure",
+        "quote": "Madeline is not used to talking to gentlemen.",
+        "rewriteHint": "Madeline does not often talk to men. She is shy with men."
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'come to life' is an idiom; 'dead dolls' may confuse A2 readers",
+        "quote": "But dead dolls can come to life.",
+        "rewriteHint": "But a broken doll can be like new again. Or: But a doll can be your friend again."
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Van Bibber",
+      "Madeline",
+      "the wardrobe woman",
+      "the young woman",
+      "Madeline sits on a throne in the dressing room",
+      "Van Bibber gives Madeline a flower from his buttonhole",
+      "Madeline's doll is dead",
+      "Madeline yawns and closes her eyes",
+      "Van Bibber feels happy and sad at the same time",
+      "Van Bibber thinks about Madeline's future"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or slang",
+      "no poetic or abstract metaphors",
+      "keep sentences short and in simple past or present tense",
+      "keep character names unchanged",
+      "do not add new characters or events"
+    ],
+    "summary": "The text is short, clear, and mostly A2-friendly: simple sentences, everyday vocabulary, and a clear story line. Fix a few idioms and abstract phrases that are above A2 ('made a big hit', 'not used to', 'come to life', 'leans on his arm', 'what it means', 'the things that might hurt her'). Leave the rest alone; do not lengthen sentences that already work.",
+    "checkedAt": "2026-12-15T14:14:31.293Z",
+    "judgeModel": "deepseek-chat"
   }
 }

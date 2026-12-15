@@ -14,11 +14,157 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T10:24:28.570Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Unclear what 'It' is; snow compared to a dark rock is confusing.",
+        "quote": "It looked like a big, dark rock.",
+        "rewriteHint": "Say what 'It' is and use a clear comparison, e.g. 'The snow was white and hard. It looked like a big white stone.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Abstract metaphor, hard for A2 readers.",
+        "quote": "I was like fire and ice together.",
+        "rewriteHint": "Make it literal: 'I felt hot and cold at the same time.'"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'looked at people' is vague and the link to swords is unclear.",
+        "quote": "I saw old swords and looked at people.",
+        "rewriteHint": "Use a clear action: 'I saw old swords. I saw people too.'"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Abstract and unclear at A2.",
+        "quote": "It was like two people becoming one.",
+        "rewriteHint": "Replace with a simple literal image, e.g. 'Two people stood very close together.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Comparison has no clear meaning here.",
+        "quote": "It was like a big drop of water.",
+        "rewriteHint": "Cut it or make it concrete: 'A big drop of water fell.'"
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Idiomatic metaphor; A2 readers may take it literally.",
+        "quote": "It was like a sword to my heart.",
+        "rewriteHint": "Say the feeling plainly: 'It hurt me very much.' or 'I felt very sad.'"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'thought I saw' is a bit complex and unclear.",
+        "quote": "I fell down and thought I saw a light.",
+        "rewriteHint": "'I fell down. I saw a light.'"
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'melting' with water is odd; meaning unclear.",
+        "quote": "I didn't feel the cold water melting on my face.",
+        "rewriteHint": "'I did not feel the cold water on my face.'"
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Personified abstract nouns may confuse A2 readers.",
+        "quote": "Sleep and Death came to me.",
+        "rewriteHint": "Keep the names but add a simple cue: 'Two figures came to me. Their names were Sleep and Death.'"
+      }
+    ],
+    "mustKeep": [
+      "the cold land with snow and ice",
+      "the narrator wanting warmth, green fields, sunshine, friends, wine and good food",
+      "the narrator lying on the ice, hands cold and sore",
+      "Sleep and Death as tall black figures",
+      "the narrator thinking his way was wrong and wanting rest",
+      "the girl far away holding a lamp, light shining on the snow",
+      "the narrator cannot see her face or hear her voice but sees her dress"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep similes concrete and logical (compare like with like)",
+      "keep sentences short, one idea per sentence",
+      "do not add new characters or plot events",
+      "keep the first-person past-tense narration"
+    ],
+    "summary": "The text is mostly simple, but several similes are confusing or illogical at A2 (snow 'looked like a big, dark rock', a face 'like a sword to my heart', a body 'like a fire or a shining tree'), and a few sentences are abstract or unclear ('It was like two people becoming one', 'God was taking care of her', 'Sleep and Death came to me'). Fix those similes and unclear sentences with concrete, literal A2 wording. Leave the short 'I wanted...' sentences, the simple action sentences, and the overall ",
+    "checkedAt": "2026-12-15T14:32:16.043Z",
+    "judgeModel": "deepseek-chat"
   }
 }

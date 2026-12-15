@@ -14,11 +14,72 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T11:23:38.255Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'a product of the body' is abstract and slightly academic for A2",
+        "quote": "the mind is just a product of the body",
+        "rewriteHint": "Say: 'the mind is only part of the body' or 'the mind comes only from the body'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'work from a distance and affect the body' is a little abstract",
+        "quote": "work from a distance and affect the body",
+        "rewriteHint": "Say: 'the mind can work from far away and change the body'."
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'on the edge of this subject' is an idiom",
+        "quote": "You are on the edge of this subject",
+        "rewriteHint": "Say: 'You are close to understanding this subject' or 'You are starting to understand this subject'."
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'strong-willed' may be unfamiliar at A2",
+        "quote": "if she was strong-willed",
+        "rewriteHint": "Say: 'if she had a strong will' or 'if she was a strong person'."
+      },
+      {
+        "index": 17,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the narrator's changed ideas about the mind and body",
+      "the narrator's plan to talk to Wilson and Miss Penclosa",
+      "Miss Penclosa's power to make people do things without knowing",
+      "Miss Penclosa saying she can make people do good or bad things",
+      "the narrator saying this power is bad and unfair",
+      "Miss Penclosa saying her will is not always strong but she has learned to use her power"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or poetic metaphors",
+      "keep dialogue short and direct",
+      "do not add new characters or plot events",
+      "keep vocabulary at A2 level"
+    ],
+    "summary": "The text is mostly simple and clear for A2 readers, with short sentences and everyday vocabulary. A few phrases are slightly abstract or idiomatic ('on the edge of this subject', 'strong-willed', 'a product of the body') and could be simplified. Leave the dialogue structure, character names, and the main idea about Miss Penclosa's power unchanged.",
+    "checkedAt": "2026-12-15T14:20:53.515Z",
+    "judgeModel": "deepseek-chat"
   }
 }

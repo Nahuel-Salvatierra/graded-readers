@@ -14,11 +14,162 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 85,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T12:40:54.414Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Passive 'was supposed to be' is above A2.",
+        "quote": "I was supposed to be safe from danger.",
+        "rewriteHint": "Use 'I thought I was safe from danger.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'sin' and 'guilty' may be new, but context helps; sentence is okay but could be clearer.",
+        "quote": "When you do something bad, you will feel less guilty because of the paint.",
+        "rewriteHint": "Keep as is or simplify to 'When you do something bad, the paint makes you feel less bad.'"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'I didn't understand that' is slightly vague; 'broken leg' is fine.",
+        "quote": "I didn't understand that.",
+        "rewriteHint": "Use 'I don't understand.'"
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Passive 'was supposed to be' again.",
+        "quote": "I was supposed to be safe from sin.",
+        "rewriteHint": "Use 'I thought I was safe from sin.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'committed a crime' is B1+.",
+        "quote": "But I committed a crime.",
+        "rewriteHint": "Use 'But I did a bad thing.' or 'But I broke the law.'"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'What's the point of' is idiomatic.",
+        "quote": "What's the point of the paint?",
+        "rewriteHint": "Use 'What is the paint for?'"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'next world' and 'when you die, not when you live' are slightly abstract but manageable; sentence is long.",
+        "quote": "It helps you when you die, not when you live.",
+        "rewriteHint": "Split into two short sentences: 'It helps you when you die. It does not help you when you live.'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'I'm sorry I didn't understand' is a bit complex.",
+        "quote": "I'm sorry I didn't understand.",
+        "rewriteHint": "Use 'I'm sorry. I don't understand.'"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'the problems I caused' is slightly abstract.",
+        "quote": "Can you help me fix the problems I caused?",
+        "rewriteHint": "Use 'Can you help me fix the bad things I did?'"
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "Passive 'was supposed to be' again.",
+        "quote": "I was supposed to be safe from danger.",
+        "rewriteHint": "Use 'I thought I was safe from danger.'"
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'I'm going to be hanged' uses passive and 'hanged' may be unfamiliar; but context is clear.",
+        "quote": "I'm going to be hanged tomorrow.",
+        "rewriteHint": "Keep as is or simplify to 'They will kill me tomorrow.'"
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Conditional 'if you weren't painted, you would be even more scared' is B1.",
+        "quote": "Maybe if you weren't painted, you would be even more scared.",
+        "rewriteHint": "Use 'Maybe the paint helps. Without it, you would be more scared.'"
+      }
+    ],
+    "mustKeep": [
+      "young man",
+      "physician",
+      "yellow paint",
+      "stretcher",
+      "broken leg",
+      "sin",
+      "guilt",
+      "doctor's house across the street",
+      "police office",
+      "jail",
+      "hanged tomorrow",
+      "physician's repeated 'That's not my job'"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already short and clear",
+      "do not add new plot events or characters",
+      "do not use idioms or poetic metaphors",
+      "do not change the dialogue's simple question-answer pattern",
+      "do not replace concrete words with abstract synonyms"
+    ],
+    "summary": "The text is mostly suitable for A2 learners: short sentences, simple vocabulary, and clear dialogue. A few sentences use slightly abstract or complex phrasing (e.g., 'I was supposed to be safe from danger', 'What's the point of the paint?', 'I committed a crime', 'I'm sorry I didn't understand'). These can be simplified without changing the plot. Leave the rest as is; do not lengthen or add complexity.",
+    "checkedAt": "2026-12-15T14:20:50.996Z",
+    "judgeModel": "deepseek-chat"
   }
 }

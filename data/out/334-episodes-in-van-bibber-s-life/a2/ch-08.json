@@ -14,11 +14,127 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T03:49:29.459Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "The quoted saying is abstract and uses passive 'to be called a fool', which is hard for A2.",
+        "quote": "It's easy to call someone a fool, but hard to be called a fool and not be angry.",
+        "rewriteHint": "Make it concrete: \"It is easy to call someone a fool. But it is hard to hear it and stay calm.\""
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'explain my position' is a bit abstract for A2.",
+        "quote": "I want to explain my position.",
+        "rewriteHint": "Use a simpler phrase: \"I want to tell you my side of the story.\" or \"I want to explain my problem.\""
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'I wouldn't say that if I were you' uses the second conditional, which is above A2.",
+        "quote": "I wouldn't say that if I were you.",
+        "rewriteHint": "Use a simple warning: \"Be careful. Don't say that.\" or \"You should not say that.\""
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'leaned against it' may be unfamiliar; the action can be shown more simply.",
+        "quote": "leaned against it",
+        "rewriteHint": "Say \"stood close to the fireplace\" or \"put his hand on the fireplace and stood there.\""
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Mr. Caruthers",
+      "Mr. Van Bibber",
+      "Mr. Caruthers is angry at the start",
+      "Mr. Van Bibber says he wants to help, not make trouble",
+      "Mr. Van Bibber puts on his hat to leave and Mr. Caruthers stops him",
+      "Mr. Caruthers apologizes and says he was wrong",
+      "Mr. Caruthers married an actress because he loved her",
+      "Mr. Van Bibber looks out the window and does not see Mr. Caruthers's sad face"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or fixed expressions above A2",
+      "no poetic metaphors",
+      "keep the dialogue in simple direct speech",
+      "do not add new characters or events",
+      "keep names exactly as written"
+    ],
+    "summary": "The text is mostly simple and clear for A2, with short sentences and everyday vocabulary. A few spots need small fixes: the opening quotation is a bit abstract and hard to follow, the conditional 'I wouldn't say that if I were you' is above A2, and 'explain my position' and 'leaned against it' can be simplified. Keep the dialogue, the two characters, and the plot beats as they are; do not lengthen sentences that already work.",
+    "checkedAt": "2026-12-15T14:29:39.391Z",
+    "judgeModel": "deepseek-chat"
   }
 }

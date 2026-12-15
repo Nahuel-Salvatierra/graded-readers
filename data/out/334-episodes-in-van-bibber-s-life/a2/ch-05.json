@@ -14,11 +14,144 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T03:43:59.109Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'relieved' may be above A2; 'divorce' is also a harder word.",
+        "quote": "The woman is relieved. \"I do,\" she says. \"Ida came to me after her divorce.",
+        "rewriteHint": "Use simpler words: 'The woman looks happy. \"I do,\" she says. \"Ida came to me after she left her husband.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'trains children for the stage' is not clear A2 vocabulary.",
+        "quote": "The woman trains children for the stage.",
+        "rewriteHint": "Say: 'The woman teaches children to act in plays.'"
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'third act' and 'dresses the other children' may be slightly unclear at A2.",
+        "quote": "The woman dresses the other children for the third act.",
+        "rewriteHint": "Say: 'The woman helps the other children get ready for the last part of the play.'"
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Van Bibber",
+      "Madie",
+      "Ida Clare",
+      "Ada Dyer",
+      "Ida Clare was Madie's mother",
+      "Ida came to the woman after her divorce",
+      "the woman and Ada Dyer take care of Madie",
+      "Madie's father takes care of himself and they do not ask him for help",
+      "Madie will not be in the last act",
+      "Van Bibber takes Madie home",
+      "the other children wake Madie with kisses and noise",
+      "Van Bibber says she was asleep"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep dialogue short and direct",
+      "do not add new characters or plot events",
+      "keep the simple past tense",
+      "do not change character names"
+    ],
+    "summary": "The text is already well suited to A2: short sentences, simple dialogue, and clear plot. Only a few vocabulary items may be slightly hard for A2 (e.g., 'relieved', 'divorce', 'trains children for the stage', 'third act'). Simplify those lightly and leave the rest alone. Do not add detail or lengthen sentences that already work.",
+    "checkedAt": "2026-12-15T14:17:42.498Z",
+    "judgeModel": "deepseek-chat"
   }
 }

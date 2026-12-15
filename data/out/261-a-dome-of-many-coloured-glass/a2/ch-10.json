@@ -18,11 +18,151 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T08:24:58.597Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Abstract nouns 'greed' and 'selfishness' are above A2.",
+        "quote": "a place of greed and selfishness",
+        "rewriteHint": "The city is a place where people are greedy and selfish."
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Abstract phrase 'beauty of nature and the joy of life' is too complex.",
+        "quote": "the beauty of nature and the joy of life",
+        "rewriteHint": "They forget how beautiful nature is and how good life can be."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Simile 'like beggars' may be unclear for A2.",
+        "quote": "They are like beggars, always wanting more.",
+        "rewriteHint": "They always want more, like a beggar who wants money."
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Metaphor 'hides the scars' is too poetic for A2.",
+        "quote": "The darkness hides the scars of the city.",
+        "rewriteHint": "The darkness hides the bad parts of the city."
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'Kaleidoscope' is a rare word, and the simile is hard to understand.",
+        "quote": "like a person who looks at a kaleidoscope, but it is broken",
+        "rewriteHint": "He is like a person with a broken toy. It cannot be fixed."
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'Thorns were bitter' is a metaphor; 'bitter' is abstract here.",
+        "quote": "the thorns were bitter",
+        "rewriteHint": "the thorns were sharp and hurt him."
+      }
+    ],
+    "mustKeep": [
+      "The city is ugly, sad, and full of hard work.",
+      "At night the city is quiet and the stars shine.",
+      "The speaker reads a fairy tale to a child.",
+      "The child imagines a wonderful world, but it is not real.",
+      "The speaker's own life is not a fairy tale.",
+      "The speaker is alone and cannot find love.",
+      "Someone gave the speaker roses and a crown.",
+      "The roses were beautiful but had thorns.",
+      "The gift brought both love and pain.",
+      "The speaker writes a poem to his friend Elizabeth.",
+      "He wants to bring happiness to others but cannot."
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already simple and clear.",
+      "Do not use idioms or poetic metaphors.",
+      "Do not add new characters or plot events.",
+      "Do not use words above A2 level (e.g., 'kaleidoscope', 'selfishness', 'greed').",
+      "Do not change the order of the paragraphs."
+    ],
+    "summary": "The text is mostly simple and clear, but several sentences use abstract or metaphorical language that is too hard for A2 (e.g., 'greed and selfishness', 'hides the scars', 'kaleidoscope', 'thorns were bitter', 'not what it seemed'). Rewrite these into concrete, everyday words and short sentences. Keep the simple sentences and the plot beats (city at night, fairy tale to a child, speaker's unhappy life, gift of roses and crown, poem for Elizabeth). Do not lengthen sentences that are already fine.",
+    "checkedAt": "2026-12-15T14:34:18.473Z",
+    "judgeModel": "deepseek-chat"
   }
 }

@@ -22,11 +22,142 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T06:11:46.447Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'keep one condition' is vague; A2 readers may not know what the condition is",
+        "quote": "But you must keep one condition.",
+        "rewriteHint": "Say what the condition is, e.g. 'But you must follow one rule. You must not try to fly.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'vain' is above A2 level",
+        "quote": "But the new bird was vain.",
+        "rewriteHint": "Use a simpler word, e.g. 'But the new bird was proud.' or 'But the new bird liked himself too much.'"
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'elder bird' may be unclear; the bird was not introduced as old",
+        "quote": "The elder bird said",
+        "rewriteHint": "Use 'the big bird' or 'the old bird' and make clear it is the same bird from before."
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "An arrow does not have a beak; this is confusing",
+        "quote": "The arrow touched Iktomi with his beak.",
+        "rewriteHint": "Change to 'The arrow touched Iktomi with its point.' or 'The arrow touched Iktomi.'"
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": true
+      },
+      {
+        "index": 26,
+        "ok": true
+      },
+      {
+        "index": 27,
+        "ok": true
+      },
+      {
+        "index": 28,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Iktomi",
+      "the bird with beautiful feathers",
+      "the condition Iktomi must keep",
+      "Iktomi becoming a bird and changing back",
+      "the elder bird's warning not to fly",
+      "Iktomi becoming an arrow",
+      "the fawns running away from the talking arrow",
+      "Iktomi changing back and being sad"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear A2",
+      "no idioms or poetic metaphors",
+      "keep the repeated 'I can change you... but you must keep one condition' pattern",
+      "keep short simple sentences and the two-part story structure",
+      "do not add new characters or new plot events"
+    ],
+    "summary": "The text is simple, short-sentence A2 reading with clear repeated patterns and a simple plot. Most sentences are fine and should be left alone. A few small fixes would help: clarify the bird's 'condition' (the text never says what it is), make 'vain' and 'elder bird' easier or clearer, and fix the odd detail that an arrow has a beak. Keep the repeated 'I can change you... but you must keep one condition' pattern and the two-part structure.",
+    "checkedAt": "2026-12-15T14:20:46.283Z",
+    "judgeModel": "deepseek-chat"
   }
 }

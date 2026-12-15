@@ -18,11 +18,148 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 2,
-    "summary": "Rewritten; awaiting CEFR judge.",
-    "checkedAt": "2026-12-04T22:47:46.922Z",
-    "judgeModel": "provisional"
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Inverted word order ('Many strange things you have told me') is hard for A2 and the sentence is long.",
+        "quote": "Many strange things you have told me, but I don't understand them.",
+        "rewriteHint": "You have told me many strange things. But I do not understand them."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'make an end of the lords' power' is an idiom and 'power' is abstract for A2.",
+        "quote": "make an end of the lords' power",
+        "rewriteHint": "Then the slaves will be able to stop the lords. The lords will not be strong any more."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'Mastership' is not an A2 word and 'keep itself alive' is figurative.",
+        "quote": "Mastership has many tricks",
+        "rewriteHint": "The lords have many tricks. They will find a way to stay strong."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'one man can only do one man's work' is confusing and the logic is unclear.",
+        "quote": "if one man can only do one man's work",
+        "rewriteHint": "if one man can only do the work of one man"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'weaver' and 'loom' are not explained; A2 readers may not know these words.",
+        "quote": "have you ever seen a weaver at his loom?",
+        "rewriteHint": "have you ever seen a man who makes cloth? He works at a big machine called a loom."
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'warp threads' is too technical for A2.",
+        "quote": "The shuttle used to go in and out of the warp threads one by one.",
+        "rewriteHint": "The shuttle used to go in and out of the threads slowly, one by one."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'multiply the workers' is abstract and unclear at A2.",
+        "quote": "This is how the lords will multiply the workers",
+        "rewriteHint": "This is how the lords will get more workers"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'They have been for many hundred years' is elliptical and hard to follow.",
+        "quote": "They have been for many hundred years.",
+        "rewriteHint": "They have done this for many hundred years."
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'multiply the workers more' repeats the unclear phrase.",
+        "quote": "Why did the lords need to multiply the workers more?",
+        "rewriteHint": "Why did the lords need more workers?"
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'the shed opened by itself' uses a technical weaving term ('shed') that A2 readers will not know.",
+        "quote": "Imagine if the shed opened by itself",
+        "rewriteHint": "Imagine if the machine opened by itself"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'looking on while machines do the work' is slightly formal; 'looking on' is not A2.",
+        "quote": "looking on while machines do the work",
+        "rewriteHint": "watching while machines do the work"
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "John Ball",
+      "the narrator (first-person 'I')",
+      "the question about lords and slaves in the future",
+      "the idea that slaves will become many and lords few",
+      "the idea that lords will use tricks to keep power",
+      "the weaver at his loom example",
+      "the shuttle going in and out quickly like a machine",
+      "the idea that workers are being multiplied",
+      "the idea that workers used to be slaves and are now free",
+      "the idea that in the future men will watch machines do the work",
+      "John Ball's silence and anger at the end"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or proverbs",
+      "no abstract nouns like 'mastership' or 'power' without a simple explanation",
+      "keep sentences short, one idea per sentence",
+      "do not add new characters or plot events",
+      "do not change the first-person narrator voice",
+      "keep the dialogue format with quotation marks"
+    ],
+    "summary": "The dialogue is mostly simple and clear, but several sentences are too abstract or grammatically tangled for A2 (e.g. 'Mastership has many tricks', 'make an end of the lords' power', 'multiply the workers'). Fix those by using plain words and short sentences. Also, the weaver/loom passage is confusing because the reader is not told what a loom or shuttle is, and the order of the exchange is muddled (John Ball answers before the weaver question is asked). Keep the names, the question-and-answer s",
+    "checkedAt": "2026-12-15T14:27:02.425Z",
+    "judgeModel": "deepseek-chat"
   }
 }

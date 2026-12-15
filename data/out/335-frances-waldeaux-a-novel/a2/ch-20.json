@@ -14,11 +14,82 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 88,
+    "verdict": "pass",
     "passesUsed": 2,
-    "summary": "Rewritten; awaiting CEFR judge.",
-    "checkedAt": "2026-12-04T22:38:34.965Z",
-    "judgeModel": "provisional"
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'It is not like the way people think in America' is abstract and hard for A2 readers.",
+        "quote": "It is not like the way people think in America.",
+        "rewriteHint": "In America, people think about marriage in a different way."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'delicate' is above A2 level.",
+        "quote": "They do not care about feelings or being delicate.",
+        "rewriteHint": "They do not care about feelings or being soft and gentle."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'self-made man' and 'accomplished' are above A2.",
+        "quote": "He is a self-made man. He is proud of what he has accomplished.",
+        "rewriteHint": "He made his money by himself. He is proud of what he did."
+      },
+      {
+        "index": 9,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Lucy",
+      "Jean",
+      "Miss Hassard",
+      "George",
+      "Miss Vance",
+      "Mr. Perry",
+      "George was a hero but is married",
+      "Miss Vance is angry about Lucy talking about George",
+      "Jean says marriage is an old idea",
+      "Mr. Perry worked on a canal and became successful",
+      "Lucy is thinking about marrying Mr. Perry"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep the short, simple sentence style",
+      "do not add new characters or plot events",
+      "do not change the order of the scenes"
+    ],
+    "summary": "The text is already well suited to A2: short sentences, simple vocabulary, and clear plot. A few words are slightly above A2 (honorable, accomplished, self-made, delicate) and one sentence is a bit abstract ('It is not like the way people think in America'). Simplify those few spots only; leave the rest of the sentences and the plot order unchanged.",
+    "checkedAt": "2026-12-15T14:26:47.383Z",
+    "judgeModel": "deepseek-chat"
   }
 }

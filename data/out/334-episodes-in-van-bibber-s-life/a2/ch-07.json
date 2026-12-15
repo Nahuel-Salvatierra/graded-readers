@@ -14,11 +14,104 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T03:47:40.788Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'in that business' is vague and slightly abstract for A2",
+        "quote": "should not be in that business",
+        "rewriteHint": "Use a concrete phrase, e.g. 'should not work in a place like that' or 'should not do that kind of work'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'She gets used to it' is a phrasal pattern that may be hard at A2",
+        "quote": "She gets used to it and likes it.",
+        "rewriteHint": "Say 'She learns to like it.' or 'After some time, she likes it.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'You have shown me that I'm wrong' is a bit complex in tense and structure",
+        "quote": "You have shown me that I'm wrong",
+        "rewriteHint": "Simplify to 'You showed me that I am wrong' or 'Now I know I was wrong.'"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'done some harm' is abstract for A2",
+        "quote": "you have also done some harm",
+        "rewriteHint": "Use a simpler phrase, e.g. 'you also made some trouble' or 'you also caused a problem'."
+      },
+      {
+        "index": 15,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Van Bibber",
+      "Mr. Caruthers",
+      "the child",
+      "Van Bibber came to talk about Mr. Caruthers's child",
+      "Mr. Caruthers gets angry and stands up",
+      "Mr. Caruthers says Van Bibber should be more careful"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or poetic metaphors",
+      "keep dialogue short and direct",
+      "do not add new characters or events",
+      "keep the ending as it is"
+    ],
+    "summary": "The text is already close to A2: short sentences, simple dialogue, and clear plot. A few phrases are slightly abstract or advanced ('in that business', 'gets used to it', 'done some harm', 'shown me that I'm wrong'). Simplify those lightly and keep the rest as is. Do not lengthen the dialogue or add new events.",
+    "checkedAt": "2026-12-15T14:26:45.066Z",
+    "judgeModel": "deepseek-chat"
   }
 }

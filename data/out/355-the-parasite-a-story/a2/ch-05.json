@@ -9,11 +9,139 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T11:22:37.890Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'relieved' is above A2 and the sentence is very short and vague.",
+        "quote": "He was relieved.",
+        "rewriteHint": "Use a simple word: 'He felt better after he read the note.' or 'He was happy and calm.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'liberty' (in this sense) and 'challenged' are not A2; the sentence does not make sense alone.",
+        "quote": "He thought it was a liberty, but he had challenged Helen.",
+        "rewriteHint": "Split and simplify: 'He thought it was not polite. But he had asked Helen to test him. So he agreed.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'skeptical' is B2.",
+        "quote": "He was skeptical.",
+        "rewriteHint": "Use A2 words: 'He was not sure about it.' or 'He did not believe it yet.'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'convinced' is above A2 and the sentence is too compressed.",
+        "quote": "Austin was convinced.",
+        "rewriteHint": "Use: 'Now Austin was sure.' or 'Now Austin believed it.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'hypnotic suggestion' is a difficult compound noun for A2.",
+        "quote": "He believed in hypnotic suggestion.",
+        "rewriteHint": "Explain simply: 'He believed that one person can control another person's mind.'"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'lecture' is B1 and may be unknown at A2.",
+        "quote": "He left to give his lecture.",
+        "rewriteHint": "Use: 'He left to teach his class.' or 'He left to talk to his students.'"
+      }
+    ],
+    "mustKeep": [
+      "Professor Wilson",
+      "Helen",
+      "Austin",
+      "Miss Marden / Agatha",
+      "Helen writes a note to Austin",
+      "Austin must meet Agatha at 9:30 tomorrow morning",
+      "The meeting is a test for Agatha",
+      "Austin believes in hypnotic suggestion",
+      "Agatha says she stayed inside that morning",
+      "Agatha's shoes are dusty",
+      "Austin says nothing more and leaves to give his lecture"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep the original plot order",
+      "do not add new characters or events",
+      "keep sentences short (one idea per sentence)"
+    ],
+    "summary": "The plot is clear and the sentences are short, but several words are above A2 (relieved, liberty, skeptical, convinced, hypnotic suggestion, lecture) and some sentences are too compressed to make sense on their own (e.g. 'He thought it was a liberty, but he had challenged Helen.'). Rewrite those words into simple everyday English and add a few linking words so each sentence stands alone. Leave the short, clear sentences and the plot order alone.",
+    "checkedAt": "2026-12-15T14:18:01.060Z",
+    "judgeModel": "deepseek-chat"
   }
 }

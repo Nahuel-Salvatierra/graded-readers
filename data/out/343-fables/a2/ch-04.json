@@ -14,11 +14,125 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T12:39:19.854Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'hit the bed' is confusing; A2 readers will not understand why hitting the bed saves the man.",
+        "quote": "He picked up his axe and hit the bed.",
+        "rewriteHint": "Make the action clear, e.g. 'He picked up his axe and broke the wall. Then he carried the sick man out.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'naughty' is a children's word and slightly odd here; 'was being naughty' is also a bit vague.",
+        "quote": "He was being naughty.",
+        "rewriteHint": "Use simpler, clearer wording: 'He was doing bad things.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'I do wrong things' is understandable but 'do wrong' is a bit abstract for A2.",
+        "quote": "I do wrong things.",
+        "rewriteHint": "Say 'I do bad things.'"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'You can't help doing wrong?' uses the idiom 'can't help doing', which is above A2.",
+        "quote": "You can't help doing wrong?",
+        "rewriteHint": "Rephrase as a simple question: 'You cannot stop doing bad things?'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'It's my nature' is slightly abstract for A2.",
+        "quote": "It's my nature.",
+        "rewriteHint": "Say 'It is what I am.' or 'That is how I am.'"
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the sick man in the burning house",
+      "the fireman who comes to save him",
+      "the sick man's argument that the strong should be saved",
+      "the fireman deciding to save him anyway",
+      "the devil staying at an inn",
+      "the innkeeper not knowing he is the devil",
+      "the devil saying doing wrong is his nature",
+      "the innkeeper hanging the devil"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep dialogue short and direct",
+      "do not add new characters or plot events",
+      "keep the simple past tense"
+    ],
+    "summary": "The text is short, clear, and mostly A2-friendly, with simple dialogue and a straightforward plot. Fix a few spots: the fireman's 'hit the bed' action is confusing (why hit the bed to save the man?), 'naughty' and 'nature' are slightly above A2 and need simpler wording, and 'I do wrong things' / 'You can't help doing wrong?' can be simplified. Leave the short dialogue sentences and the plot beats alone; do not lengthen sentences that already work.",
+    "checkedAt": "2026-12-15T14:14:44.093Z",
+    "judgeModel": "deepseek-chat"
   }
 }

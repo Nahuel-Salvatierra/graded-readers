@@ -22,11 +22,141 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T03:52:36.301Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'dignified' is above A2 and may be unclear.",
+        "quote": "He is old and dignified.",
+        "rewriteHint": "He is old and looks important. He is calm and serious."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'marquis' and 'lord' are rare, above-A2 words.",
+        "quote": "He has worked for a marquis and a lord.",
+        "rewriteHint": "He worked for a rich man and a lord. Or: He worked for important rich men."
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'head waiter' may be unclear for A2 readers.",
+        "quote": "The head waiter said no.",
+        "rewriteHint": "The top waiter said no. Or: The boss of the waiters said no."
+      }
+    ],
+    "mustKeep": [
+      "Van Bibber",
+      "the father",
+      "the daughter",
+      "Walters",
+      "Delmonico's",
+      "Van Bibber gives the daughter to the father",
+      "Walters worked for a marquis and a lord",
+      "Van Bibber sent Walters to keep a table",
+      "the head waiter said no"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "do not add new plot events",
+      "keep sentences short and direct",
+      "do not change character names"
+    ],
+    "summary": "The text is mostly simple and clear for A2, with short sentences and common vocabulary. A few words are above A2 (dignified, marquis, lord, head waiter) and some sentences are a bit vague or abrupt. Rewrite only those spots with simpler words or a short explanation; leave the rest of the short, clear sentences alone.",
+    "checkedAt": "2026-12-15T14:34:50.035Z",
+    "judgeModel": "deepseek-chat"
   }
 }

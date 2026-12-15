@@ -18,11 +18,139 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T05:11:36.127Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Phrase 'what he meant by doing that' is slightly abstract for A2.",
+        "quote": "what he meant by doing that",
+        "rewriteHint": "Change to 'why he did that' or 'what he wanted to say'."
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'a strange light' is vague and may confuse A2 readers.",
+        "quote": "a strange light",
+        "rewriteHint": "Use a concrete description, e.g., 'a strange bright light' or 'a light that looks strange'."
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Cliff Klingenhagen",
+      "Cliff gives the narrator wine and drinks wormwood himself",
+      "Charles Carville",
+      "Charles's sad face but happy mouth",
+      "Charles's ideas heard after his death",
+      "the dead village",
+      "the town by the sea",
+      "the narrator's questions about fear of God and death",
+      "old friends working in a shop",
+      "poets and kings are ordinary people"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep vocabulary at A2 level",
+      "do not add new plot details",
+      "keep the first-person narrator voice"
+    ],
+    "summary": "The text is mostly simple and clear for A2 readers, with short sentences and common vocabulary. A few sentences use abstract or slightly odd phrasing (e.g., 'what he meant by doing that', 'a strange light', 'step into something new') that could confuse learners. Rewrite only those sentences into more concrete, everyday English. Leave the rest as is; do not lengthen or simplify sentences that are already fine.",
+    "checkedAt": "2026-12-15T14:20:36.406Z",
+    "judgeModel": "deepseek-chat"
   }
 }

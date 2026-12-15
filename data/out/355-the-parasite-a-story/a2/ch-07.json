@@ -26,11 +26,144 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T11:25:10.311Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "\"on the edge of something very important\" is an idiom and \"phenomena\" is above A2.",
+        "quote": "I think I am on the edge of something very important. I can study these phenomena from inside",
+        "rewriteHint": "Say: \"I think something very important is going to happen. I can study these strange things from inside.\""
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "\"criticize\" is above A2 level.",
+        "quote": "a brain that can understand and criticize",
+        "rewriteHint": "Say: \"a brain that can understand and ask questions.\""
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "\"long strokes\" and \"a warm current of air\" are not common A2 words.",
+        "quote": "She used long strokes to touch me, and I felt a warm current of air.",
+        "rewriteHint": "Say: \"She moved her hands slowly over me, and I felt warm air.\""
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "\"shuddered\" is above A2.",
+        "quote": "I shuddered, and I felt a strange feeling in my head.",
+        "rewriteHint": "Say: \"I shook a little, and I felt something strange in my head.\""
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "\"animal magnetism\" is a hard term for A2 readers.",
+        "quote": "I started reading a book about animal magnetism.",
+        "rewriteHint": "Keep the term but add a simple explanation, e.g. \"a book about animal magnetism, a kind of magic power.\""
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the narrator is a scientist",
+      "Miss Penclosa says she can send her soul into another person's body",
+      "her own body feels tired and she must keep a connection to it",
+      "she will try to mesmerize the narrator tonight",
+      "Wilson and his wife are in the room",
+      "the narrator sees Miss Penclosa's gray, deep eyes and feels like falling into them",
+      "the underwater vision and the word \"Awake!\"",
+      "the narrator feels awake and ready to work",
+      "the dates March 27, 28, and 29",
+      "the narrator reads a book about animal magnetism"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep the diary format and dates",
+      "do not add new plot events",
+      "keep sentences short and use common everyday words",
+      "do not change character names"
+    ],
+    "summary": "The text is mostly suitable for A2: short sentences, clear diary-style narration, and a simple plot. A few sentences use harder or more abstract vocabulary (\"phenomena\", \"criticize\", \"mesmerize\", \"animal magnetism\", \"strokes\", \"current of air\", \"shuddered\") and some phrasing is slightly literary. Rewriters should simplify those words and keep the rest as it is. Do not lengthen sentences that are already clear, and keep the diary format and dates.",
+    "checkedAt": "2026-12-15T14:26:57.566Z",
+    "judgeModel": "deepseek-chat"
   }
 }

@@ -26,11 +26,139 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 72,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T08:23:00.235Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "The simile 'like a special place where people offer prayers' is abstract and may confuse A2 readers.",
+        "quote": "The garden is like a special place where people offer prayers.",
+        "rewriteHint": "The garden feels like a quiet, special place."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'You are all things that make life good' is abstract and grammatically awkward for A2.",
+        "quote": "You are all things that make life good.",
+        "rewriteHint": "You make my life good."
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the moon shining at night",
+      "the garden and night-blooming flowers",
+      "the speaker asking to hear 'I love you'",
+      "the speaker wanting love freely given, not forced",
+      "holding the loved one and feeling strong",
+      "the country with many roads",
+      "roads going over hills and crossing streams",
+      "the cow's bell, brooks, leaves, rabbit, and horse",
+      "the roads compared to music and light",
+      "the speaker's love for the roads and the country"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear A2 English",
+      "no idioms or slang",
+      "no new poetic metaphors beyond the original",
+      "keep sentences short and direct",
+      "do not add new characters or plot events",
+      "do not change the two-part structure of love section then country section"
+    ],
+    "summary": "The text is mostly simple and readable at A2, with short sentences and common vocabulary. The main problems are repeated similes ('like a special path', 'like a song'), a few abstract or poetic phrases ('weaves between fields', 'shimmering', 'all things that make life good'), and some repetition that makes the reading feel longer than needed. Keep the love/garden section and the country/roads section as they are in meaning. Simplify the poetic comparisons and abstract phrases, but do not rewrite",
+    "checkedAt": "2026-12-15T14:28:47.783Z",
+    "judgeModel": "deepseek-chat"
   }
 }

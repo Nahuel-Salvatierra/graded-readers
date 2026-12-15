@@ -9,11 +9,75 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T12:39:35.959Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'did bad things' is vague and slightly unnatural for A2 learners",
+        "quote": "I did bad things",
+        "rewriteHint": "Use a concrete, simple phrase such as 'I did something bad' or 'I did a bad thing.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'You must have little time for fun' is abstract and uses 'must' for deduction, which is above A2",
+        "quote": "You must have little time for fun",
+        "rewriteHint": "Make it direct and simple, e.g. 'Then you have no time for fun.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the man",
+      "the boy",
+      "the boy crying because he did bad things",
+      "the man's comment about little time for fun",
+      "the second meeting the next day",
+      "the boy crying because he is hungry",
+      "the man's final line about expecting the boy to be hungry"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or poetic metaphors",
+      "keep the simple present tense",
+      "keep the dialogue format with short quoted lines",
+      "do not add new characters or events"
+    ],
+    "summary": "The text is short, clear, and well suited to A2 readers: simple present tense, short sentences, and everyday vocabulary. Only a few small fixes are needed: 'did bad things' is vague and slightly unnatural, and 'You must have little time for fun' is a bit abstract for A2. Keep the dialogue structure, the two meetings, and the ending line as they are.",
+    "checkedAt": "2026-12-15T14:17:57.112Z",
+    "judgeModel": "deepseek-chat"
   }
 }

@@ -9,11 +9,145 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T11:26:04.619Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Passive 'you are being experimented on by' is above A2",
+        "quote": "you are being experimented on by Miss Penclosa",
+        "rewriteHint": "Miss Penclosa is doing experiments on you."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'They part with a little coldness' is a literary phrase, not A2",
+        "quote": "They part with a little coldness.",
+        "rewriteHint": "They say goodbye, but they are a little cold to each other."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Passive 'is now being mesmerized by' is above A2",
+        "quote": "Gilroy is now being mesmerized by Miss Penclosa.",
+        "rewriteHint": "Miss Penclosa is now mesmerizing Gilroy."
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Passive 'is still being mesmerized by' is above A2",
+        "quote": "Gilroy is still being mesmerized by Miss Penclosa.",
+        "rewriteHint": "Miss Penclosa is still mesmerizing Gilroy."
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Gilroy",
+      "Charles Sadler",
+      "Miss Penclosa",
+      "Agatha",
+      "Wilson",
+      "Charles warns Gilroy to stop the experiments",
+      "Gilroy thinks Charles may be jealous",
+      "Gilroy feels tired and nervous",
+      "Gilroy keeps writing in his notebook",
+      "Miss Penclosa seems to like Gilroy",
+      "Gilroy keeps this secret"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or poetic metaphors",
+      "keep sentences short and simple",
+      "do not add new characters or events",
+      "keep the same plot order"
+    ],
+    "summary": "The text is clear and mostly fits A2: short sentences, common vocabulary, and a simple plot. A few passive constructions ('is being experimented on', 'is being mesmerized') and the phrase 'They part with a little coldness' are slightly above A2 and should be simplified. Leave the rest alone; do not lengthen sentences or add new plot details.",
+    "checkedAt": "2026-12-15T14:30:05.395Z",
+    "judgeModel": "deepseek-chat"
   }
 }

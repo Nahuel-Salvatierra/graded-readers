@@ -14,11 +14,88 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T10:18:43.544Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The first four paragraphs repeat the same sentences, which is confusing for learners.",
+        "quote": "The fisherman's love is a beautiful woman. She has bright hair and a slender body.",
+        "rewriteHint": "Keep this sentence only once, at the start of the chapter, and remove the repeated copies."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'slender' is above A2 level.",
+        "quote": "a slender body",
+        "rewriteHint": "Use 'a thin body' or 'a slim body'."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'Your task is done!' is a little abstract for A2.",
+        "quote": "Your task is done!",
+        "rewriteHint": "Use 'You finished your job!' or 'Your work is finished!'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the fisherman",
+      "his love (a beautiful woman with bright hair)",
+      "the genie",
+      "the golden boat",
+      "the fisherman searching for her everywhere",
+      "the fisherman singing a song",
+      "the genie saying the task is done",
+      "the fisherman and his love rowing away from the shore",
+      "the sun rising and the sea becoming calm"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already simple",
+      "no idioms or poetic metaphors",
+      "do not add new characters or plot events",
+      "keep the happy ending",
+      "do not make the vocabulary harder than A2"
+    ],
+    "summary": "The text is mostly simple and clear for A2, with short sentences and basic vocabulary. The main problem is that the first four paragraphs repeat the same sentences, which looks like a copy-paste error and should be fixed by keeping only one version of the repeated lines. Also simplify a few words like 'slender' and 'task is done' if possible. Leave the simple plot sentences and the happy ending alone.",
+    "checkedAt": "2026-12-15T14:14:10.846Z",
+    "judgeModel": "deepseek-chat"
   }
 }

@@ -14,11 +14,77 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 78,
+    "verdict": "pass",
     "passesUsed": 2,
-    "summary": "Rewritten; awaiting CEFR judge.",
-    "checkedAt": "2026-12-04T22:46:57.468Z",
-    "judgeModel": "provisional"
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Simile 'bending like a bent elbow' is awkward and may confuse A2 readers.",
+        "quote": "bending like a bent elbow",
+        "rewriteHint": "The lower part of the bridge was bending. It looked like a bent arm."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Past perfect 'had been in a situation like this before' is above A2.",
+        "quote": "He thought he had been in a situation like this before.",
+        "rewriteHint": "He thought, 'This happened to me before.'"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'fell on top of Alexander' is a bit unclear; 'drowning' may be new but is key.",
+        "quote": "A group of French Canadians fell on top of Alexander.",
+        "rewriteHint": "A group of French Canadians fell onto Alexander."
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Conditional 'would drown and let him go' is complex and ambiguous.",
+        "quote": "The workers would drown and let him go.",
+        "rewriteHint": "She said, 'The workers will drown. They will let you go.'"
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Alexander",
+      "the superintendent",
+      "the foreman",
+      "workers",
+      "the bridge",
+      "the bridge falling down",
+      "Alexander jumping into the water",
+      "workers drowning",
+      "French Canadians",
+      "Alexander's wife appearing in the water",
+      "Alexander remembering something to tell his wife"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or poetic metaphors",
+      "keep vocabulary at A2 level",
+      "do not add new characters or events",
+      "do not change the order of events"
+    ],
+    "summary": "The text is mostly suitable for A2 learners: short sentences, simple vocabulary, and a clear narrative. A few sentences use slightly abstract or complex phrasing (e.g., 'bending like a bent elbow', 'He thought he had been in a situation like this before', 'The workers would drown and let him go') that could be simplified. Leave the clear action sentences and dialogue-like thoughts as they are; do not lengthen or add detail.",
+    "checkedAt": "2026-12-15T14:28:16.621Z",
+    "judgeModel": "deepseek-chat"
   }
 }

@@ -14,11 +14,141 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T10:17:55.881Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'borage' is a rare plant word, not A2 vocabulary",
+        "quote": "cups with blue borage",
+        "rewriteHint": "Use a simpler word, e.g. 'cups with blue flowers' or 'cups with a blue drink'."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'warrior' is above A2",
+        "quote": "a hero and a great warrior",
+        "rewriteHint": "Say 'a hero and a great fighter' or 'a hero and a strong soldier'."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'peacocks' and 'ivory' are above A2",
+        "quote": "beautiful things like peacocks and ivory",
+        "rewriteHint": "Use simpler examples, e.g. 'beautiful things like big birds and white stone'."
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'sex' and 'women are for men to use' may be too blunt for a young-learner A2 text",
+        "quote": "He talks about women and sex.",
+        "rewriteHint": "Soften it, e.g. 'He talks about women in a bad way. He says men can use women.'"
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the men drinking and cheering",
+      "Harald as a great king and hero",
+      "the narrator's young love in white clothes",
+      "Thrasyllos from Greece",
+      "the evil man who talks about women",
+      "the narrator's angry speech about love",
+      "the men not listening to the narrator"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already simple",
+      "no idioms or slang",
+      "no poetic metaphors beyond simple comparisons",
+      "keep the repeated 'shout and cheer' pattern",
+      "keep the first-person narrator voice"
+    ],
+    "summary": "The text is mostly simple and clear for A2 readers, with short sentences and repeated structures. A few words are above A2 (borage, ivory, peacocks, warrior, softly) and one sentence about sex is a bit blunt for a young-learner context. Fix those small points and leave the rest alone; do not lengthen the already simple sentences.",
+    "checkedAt": "2026-12-15T14:10:43.533Z",
+    "judgeModel": "deepseek-chat"
   }
 }

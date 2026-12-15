@@ -30,11 +30,154 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T05:12:49.225Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'winding' is not A2 vocabulary.",
+        "quote": "a dark and winding path",
+        "rewriteHint": "Use 'a dark path that turned left and right' or simply 'a dark path'."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'ghostly figures' is poetic and above A2.",
+        "quote": "ghostly figures",
+        "rewriteHint": "Say 'I saw many strange shapes around me' or 'I saw many white shapes like ghosts'."
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Personification ('singing a sad song') is poetic for A2.",
+        "quote": "It was singing a sad song.",
+        "rewriteHint": "Say 'The river made a sad sound.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Abstract idea ('hiding his sadness') is a bit hard for A2.",
+        "quote": "was hiding his sadness",
+        "rewriteHint": "Say 'was very sad inside' or 'did not show his sad feelings'."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'the world's problems with his own eyes' is abstract and idiomatic.",
+        "quote": "He never saw the world's problems with his own eyes.",
+        "rewriteHint": "Say 'He did not see the bad things in the world.'"
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'mixed with' is a bit abstract here.",
+        "quote": "The man's jokes were mixed with sad stories.",
+        "rewriteHint": "Say 'The man told funny jokes and also sad stories.'"
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'as if the joy of life is gone' is poetic and abstract.",
+        "quote": "as if the joy of life is gone",
+        "rewriteHint": "Say 'It feels like all the happy times are gone.'"
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'what the gods have planned for you' is abstract and may confuse A2 readers.",
+        "quote": "Don't look at what the gods have planned for you.",
+        "rewriteHint": "Say 'Don't think about what will happen in the future.'"
+      },
+      {
+        "index": 25,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The man looked happy at first, then strange, and left; the narrator never saw him again.",
+      "The narrator walked on a dark path and saw moving figures, then heard a river.",
+      "The smiling, joking man was hiding sadness; his brother was a sad man from Lynn.",
+      "People laugh and celebrate him, then feel sad.",
+      "The woman asked for red roses on her grave and said to forgive and pity him; white flowers grew later.",
+      "Advice: look at what you have now, enjoy the present, don't be too hopeful or too sad.",
+      "Reuben Bright was a butcher, not a bad man; he cried when his wife was sick and packed her things after she died.",
+      "The narrator found an altar in a dream, felt a desire to go to the flame, then woke up still the same person."
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already simple and clear.",
+      "No idioms or poetic metaphors.",
+      "Do not add new characters or plot events.",
+      "Keep sentences short (one idea per sentence).",
+      "Use common A2 vocabulary; avoid abstract nouns like 'certainty' or 'desire' unless explained simply."
+    ],
+    "summary": "The text is mostly simple and clear, but several sentences use poetic or abstract language that is above A2 (e.g., 'ghostly figures', 'the world's problems with his own eyes', 'the joy of life is gone', 'the future is not certain'). Some sentences are also a bit long or vague. Rewrite these into short, concrete A2 sentences. Leave the simple narrative sentences (e.g., about Reuben Bright, the woman and the roses, the man who left) mostly as they are; do not lengthen them or add new details.",
+    "checkedAt": "2026-12-15T14:26:42.347Z",
+    "judgeModel": "deepseek-chat"
   }
 }

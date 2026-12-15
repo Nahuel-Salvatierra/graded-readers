@@ -14,11 +14,89 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T06:12:58.351Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "wild game is a low-frequency phrase for A2",
+        "quote": "wild game on his back",
+        "rewriteHint": "Use 'wild animals' or 'meat from the forest' instead of 'wild game'."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "rack may be unfamiliar at A2",
+        "quote": "hung meat on a rack",
+        "rewriteHint": "Say 'hung meat on a wooden frame' or 'hung meat on a stick' to keep it simple."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "The sentence is slightly unclear: 'wanted to eat more' after seeing bags is odd.",
+        "quote": "wanted to eat more",
+        "rewriteHint": "Say 'He saw the bags of dried meat and wanted to eat them.'"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "entrance may be slightly above A2",
+        "quote": "sat by the entrance",
+        "rewriteHint": "Use 'sat by the door' or 'sat at the front of the home'."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "greedy and belongings are above A2",
+        "quote": "became greedy",
+        "rewriteHint": "Say 'wanted too much' instead of 'became greedy', and 'things' instead of 'belongings'."
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "badger family",
+      "old father badger",
+      "mother badger",
+      "children",
+      "big black bear",
+      "home in the ground with rocks and straw",
+      "dried meat in a colorful bag",
+      "father badger making arrows",
+      "bear invited to eat",
+      "bear returns every day",
+      "bear becomes greedy and throws the badgers out"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already A2",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep dialogue simple and direct",
+      "do not add new characters or plot events",
+      "keep vocabulary high-frequency or gloss difficult words"
+    ],
+    "summary": "The text is well suited to CEFR A2: short sentences, common vocabulary, and a clear story. A few words (wild game, rack, belongings, entrance, greedy) may need brief glossing or simplification, and one sentence about the bear wanting to eat more is slightly unclear. Leave the rest of the text as is; do not lengthen or complicate sentences that already work.",
+    "checkedAt": "2026-12-15T14:26:50.470Z",
+    "judgeModel": "deepseek-chat"
   }
 }

@@ -26,11 +26,131 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
+    "approvalPct": 42,
     "verdict": "needs_rewrite",
     "passesUsed": 2,
-    "summary": "Rewritten; awaiting CEFR judge.",
-    "checkedAt": "2026-12-04T22:49:37.739Z",
-    "judgeModel": "provisional"
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Long, abstract sentence with unclear logic for A2 readers",
+        "quote": "the world was happy because it knew the little light was from the day, not the night",
+        "rewriteHint": "Split into short sentences: 'The moon was bright. Then the moon went away. A little light came. It was the light of day, not night. The world was happy.'"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Abstract comparison, hard to follow",
+        "quote": "maybe the bright day we have now is not like the day that will come",
+        "rewriteHint": "Simplify: 'Today is bright. But the future day may be different. It may be cold and grey.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'fooled' and the metaphor are above A2",
+        "quote": "They will not be fooled by the moon's light and their dreams",
+        "rewriteHint": "Use simple words: 'People will see the truth. The moon's light and dreams will not trick them.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'handled' is abstract here",
+        "quote": "It is a real thing that can be touched and handled",
+        "rewriteHint": "Say: 'It is a real thing. You can touch it and use it.'"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Idiomatic phrase 'fruits of the earth' and 'without money or price'",
+        "quote": "They will have the fruits of the earth and their work without money or price",
+        "rewriteHint": "Say: 'They will have food from the earth. They will have the things they make. They will not need money.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Long relative clause, hard for A2",
+        "quote": "The time will come when people will talk about this as something that will happen soon",
+        "rewriteHint": "Split: 'One day, people will talk about this. They will say it will happen soon.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Complex structure and abstract meaning",
+        "quote": "how this will happen to a man who is going to die",
+        "rewriteHint": "Say: 'Tell me, how will this happen? I am a man who will die soon.'"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Abstract 'ways of the future'",
+        "quote": "the ways of the future seemed foolish",
+        "rewriteHint": "Say: 'the ideas about the future seemed strange'."
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'threat of ruin' is above A2",
+        "quote": "The complaint of the poor will not be a serious problem, but a threat of ruin and fear",
+        "rewriteHint": "Say: 'The poor will complain. The rich will listen a little. But the poor will be afraid. They will fear losing everything.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'cling to' is not A2",
+        "quote": "people will cling to them because they are blind and afraid",
+        "rewriteHint": "Say: 'people will hold on to them because they are blind and afraid'."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'mocked' is above A2",
+        "quote": "The wise and brave will be mocked and hurt by the blind and fearful",
+        "rewriteHint": "Say: 'The blind and fearful people will laugh at the wise and brave. They will hurt them.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Very literary and abstract phrase",
+        "quote": "I wish you hopeful struggle and blameless peace, which is life",
+        "rewriteHint": "Say: 'I wish you hope in hard times. I wish you peace with no shame. That is life.'"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'like stories of old' is poetic",
+        "quote": "We have made each other happy and sad, like stories of old",
+        "rewriteHint": "Say: 'We made each other happy and sad. It was like an old story.'"
+      }
+    ],
+    "mustKeep": [
+      "John Ball",
+      "the narrator ('I')",
+      "the Fellowship of Men",
+      "the idea of hope for the future",
+      "the moon light vs. day light comparison",
+      "the coming 'Day'",
+      "the wise and brave vs. the blind and fearful",
+      "the farewell between John Ball and the narrator"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already simple",
+      "no idioms or proverbs",
+      "no poetic or literary metaphors",
+      "keep dialogue format with 'said'",
+      "use only common A2 vocabulary",
+      "do not add new characters or plot events",
+      "keep each sentence short (one idea per sentence)"
+    ],
+    "summary": "The text is a dialogue-heavy, abstract passage about hope, the future, and the Fellowship of Men. Many sentences are too long and use abstract or literary vocabulary (e.g. 'blameless peace', 'threat of ruin', 'fruits of the earth without money or price', 'hopeful struggle'), which is above A2. Fix by splitting long sentences, replacing abstract nouns and literary phrases with simple everyday words, and making each line clearly understandable on its own. Keep the dialogue structure, the speaker n",
+    "checkedAt": "2026-12-15T14:32:39.832Z",
+    "judgeModel": "deepseek-chat"
   }
 }

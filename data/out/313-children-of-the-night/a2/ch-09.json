@@ -9,11 +9,153 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T05:15:42.063Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Poetic metaphor 'Read their beauty like a message on a wall' is too abstract for A2.",
+        "quote": "Read their beauty like a message on a wall.",
+        "rewriteHint": "Change to: 'Look at how beautiful they are. It is like a message for you.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'flat, unhappy land with shadows' is slightly abstract; 'shadows' may confuse.",
+        "quote": "It's a flat, unhappy land with shadows.",
+        "rewriteHint": "Change to: 'It is a flat, sad land. It is dark there.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'like a bright light, I saw the truth' is a metaphor; 'pride and glory' are abstract.",
+        "quote": "Then, like a bright light, I saw the truth. My pride and glory were gone.",
+        "rewriteHint": "Change to: 'Then I understood the truth. I was not proud or great anymore.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'voices of the dead men singing in the sun' is poetic and may confuse A2 readers.",
+        "quote": "I heard the voices of the dead men singing in the sun.",
+        "rewriteHint": "Change to: 'I heard the dead men singing in the sun.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'A person's nose shows their spirit' is abstract; 'spirit' is not A2 vocabulary.",
+        "quote": "A person's nose shows their spirit.",
+        "rewriteHint": "Change to: 'A person's nose shows what kind of person they are.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'kept me from going to hell' may be culturally/religiously complex for some A2 learners; 'hell' is not common A2 vocabulary.",
+        "quote": "Something that's kept me from going to hell?",
+        "rewriteHint": "Change to: 'Something that saved me from a bad place?' or 'Something that kept me safe?'"
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The speaker (narrator) and the Minister",
+      "The speaker has eyes and can see nature (tree, bird, child, flower)",
+      "A sad, flat land far away with shadows",
+      "The people there were men the speaker hurt on purpose",
+      "The men disappeared one by one",
+      "The speaker saw the truth: pride and glory were gone",
+      "Voices of dead men singing in the sun",
+      "The speaker asks the Minister to look at his face and eyes",
+      "The speaker asks about the Minister's smile and pity",
+      "The Minister is the speaker's only friend",
+      "The speaker will be hanged tomorrow at six o'clock",
+      "The speaker is scared but said he wouldn't be"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear and simple",
+      "No idioms or poetic metaphors",
+      "Do not change the first-person dialogue style",
+      "Do not add new characters or plot events",
+      "Do not use abstract nouns without concrete explanation",
+      "Keep vocabulary at A2 level (common everyday words)"
+    ],
+    "summary": "The text is mostly simple and readable at A2, but several sentences use abstract or poetic language (e.g., 'Read their beauty like a message on a wall', 'My pride and glory were gone', 'shows their spirit') and some phrases are vague or confusing for A2 learners. Fix these by using concrete, everyday words and shorter sentences. Keep the dialogue style, the Minister character, the sad land, the dead men, and the hanging at six o'clock. Do not lengthen sentences that are already clear.",
+    "checkedAt": "2026-12-15T14:32:20.425Z",
+    "judgeModel": "deepseek-chat"
   }
 }

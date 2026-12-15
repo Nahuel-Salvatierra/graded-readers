@@ -9,11 +9,138 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T06:07:37.361Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Two actions in one sentence with 'remembering' may be hard for A2.",
+        "quote": "He rocked back and forth, remembering the wolves.",
+        "rewriteHint": "He rocked back and forth. He remembered the wolves."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'great-grandfather' as a title for a rock may confuse A2 readers; also 'He will give me food' is fine but the title needs clarity.",
+        "quote": "I'll go to Inyan, the great-grandfather",
+        "rewriteHint": "I'll go to Inyan, the old grandfather rock."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Repeats 'ran' and 'blanket' in a slightly confusing way; two actions in one sentence.",
+        "quote": "He put his blanket over his shoulder and ran to the rock.",
+        "rewriteHint": "He put his blanket on his shoulder. Then he ran to the rock."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'stroked' is above A2; 'The Great Spirit can hear people pray' is abstract and grammatically complex.",
+        "quote": "Iktomi stroked the rock's face. The Great Spirit can hear people pray.",
+        "rewriteHint": "Iktomi touched the rock's face. The Great Spirit hears prayers."
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'had sat ... for many seasons' and 'had seen ... change many times' use past perfect and are too complex.",
+        "quote": "Inyan, the great-grandfather, had sat on the hill for many seasons. He had seen the prairie change many times.",
+        "rewriteHint": "Inyan was on the hill for many years. He saw the prairie change many times."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'wept' and 'its light shone' are above A2.",
+        "quote": "Iktomi prayed and wept. The sun set, and its light shone on the rock and Iktomi.",
+        "rewriteHint": "Iktomi prayed and cried. The sun went down. Its light was on the rock and on Iktomi."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'The prayer was heard' is passive and abstract for A2.",
+        "quote": "The prayer was heard. Iktomi knew it.",
+        "rewriteHint": "The Great Spirit heard his prayer. Iktomi knew this."
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'thicketed ravine' is far above A2.",
+        "quote": "He followed a path to a thicketed ravine.",
+        "rewriteHint": "He followed a path to a small valley with many bushes."
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'This is the answer from the sky' is a metaphor and may confuse A2 readers.",
+        "quote": "This is the answer from the sky",
+        "rewriteHint": "This is the answer to my prayer."
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'The great-grandfather doesn't feel the cold' is abstract; 'take my blanket back' is fine but the sentence is long.",
+        "quote": "The great-grandfather doesn't feel the cold. I'll take my blanket back.",
+        "rewriteHint": "The old grandfather rock does not feel cold. I will take my blanket back."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'old grandfather' as a direct address is a bit odd; 'Give my blanket back' is fine but the sentence is long.",
+        "quote": "Give my blanket back, old grandfather",
+        "rewriteHint": "Give me my blanket back, old grandfather rock."
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'thicketed ravine' again; 'Only its bones were left' is passive and a bit hard.",
+        "quote": "In the thicketed ravine, he saw the deer was gone. Only its bones were left.",
+        "rewriteHint": "In the valley with bushes, he saw the deer was gone. Only bones were there."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'troubled', 'rattled', 'sprang back', 'amazed' are above A2.",
+        "quote": "Iktomi was troubled. He shook the bones, and they rattled. He sprang back, amazed.",
+        "rewriteHint": "Iktomi was worried. He shook the bones. They made a noise. He jumped back, surprised."
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'venison' is above A2; 'If only I had eaten' is past perfect and too complex.",
+        "quote": "If only I had eaten the venison before going for my blanket!",
+        "rewriteHint": "I should have eaten the deer meat before I went for my blanket!"
+      }
+    ],
+    "mustKeep": [
+      "Iktomi",
+      "Inyan, the great-grandfather rock",
+      "Iktomi is hungry because wolves ate his ducks",
+      "Iktomi prays to the rock for food",
+      "Iktomi puts his blanket on the rock as an offering",
+      "Iktomi finds and roasts a deer",
+      "Iktomi takes his blanket back from the rock",
+      "The deer is gone; only bones are left",
+      "Iktomi regrets not eating the meat first"
+    ],
+    "doNot": [
+      "Do not change character names or the plot order",
+      "Do not add new events or characters",
+      "Do not use idioms or poetic metaphors",
+      "Do not make sentences longer or more complex",
+      "Do not remove the simple dialogue",
+      "Do not use words above A2 level"
+    ],
+    "summary": "The story is mostly clear and suitable for A2, but several sentences use vocabulary and grammar that are too hard for A2 (e.g., 'thicketed ravine', 'venison', 'stroked', 'wept', 'sprang back', 'The Great Spirit can hear people pray'). Simplify these words and sentences. Keep the plot, character names, and the simple sentences that already work. Do not lengthen sentences that are already fine.",
+    "checkedAt": "2026-12-15T14:11:14.658Z",
+    "judgeModel": "deepseek-chat"
   }
 }

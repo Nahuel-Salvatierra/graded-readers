@@ -18,11 +18,129 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 72,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T12:45:59.567Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "The turkey noise is odd and may confuse A2 readers without context.",
+        "quote": "made a strange noise like a turkey",
+        "rewriteHint": "Say: 'The enchanter made a strange sound, like a bird.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'His shirt was bleeding' is unclear; shirts do not bleed.",
+        "quote": "His shirt was bleeding",
+        "rewriteHint": "Say: 'The chain hurt his leg, and blood came through his shirt.'"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'The new way. The old way was not good' is vague for A2 readers.",
+        "quote": "It's the new way. The old way was not good.",
+        "rewriteHint": "Say: 'This is the new rule. The old rule was bad.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'Hurt in the middle' is unclear.",
+        "quote": "His mother was hurt in the middle.",
+        "rewriteHint": "Say: 'His mother was hurt in her body.' or 'His mother was hurt in her stomach.'"
+      },
+      {
+        "index": 21,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Jack",
+      "the enchanter",
+      "the chain on Jack's leg",
+      "the enchanter's cries in Jack's heart",
+      "people on the road with chains on their left legs",
+      "Jack's uncle, father, and mother",
+      "Jack crying beside their bodies"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep vocabulary common and concrete",
+      "do not add new plot events",
+      "do not change character names"
+    ],
+    "summary": "The text is mostly simple and readable at A2, with short sentences and clear plot. Fix a few unclear or awkward spots: the turkey noise line, the chain/shirt bleeding line, the 'new way/old way' explanation, and the final 'hurt in the middle' phrase. Keep the names, the enchanter's death, the chain, and the family deaths unchanged. Do not lengthen sentences that are already clear.",
+    "checkedAt": "2026-12-15T14:32:32.507Z",
+    "judgeModel": "deepseek-chat"
   }
 }

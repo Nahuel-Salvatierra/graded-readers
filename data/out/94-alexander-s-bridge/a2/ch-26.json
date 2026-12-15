@@ -22,11 +22,147 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 78,
+    "verdict": "pass",
     "passesUsed": 2,
-    "summary": "Rewritten; awaiting CEFR judge.",
-    "checkedAt": "2026-12-04T22:44:16.341Z",
-    "judgeModel": "provisional"
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'siding' is not A2 vocabulary",
+        "quote": "standing on the siding",
+        "rewriteHint": "Use 'standing by the train tracks' or 'standing near the railway line'."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'day-coach' may be unfamiliar at A2",
+        "quote": "in the day-coach",
+        "rewriteHint": "Say 'in a cheap train car' or 'in a simple train car'."
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'received a telegram' is slightly above A2",
+        "quote": "received a telegram from Moorlock",
+        "rewriteHint": "Say 'got a message from Moorlock' or 'got a short message from Moorlock'."
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'demanded a lot from herself' is abstract for A2",
+        "quote": "She demanded a lot from herself",
+        "rewriteHint": "Say 'She wanted a lot from herself and from the people she loved.'"
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'valued most' is slightly above A2",
+        "quote": "the thing he valued most in the world",
+        "rewriteHint": "Say 'the thing he loved most in the world' or 'the most important thing in his life'."
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Boston lawyer",
+      "White River Junction",
+      "Alexander",
+      "Winifred",
+      "Moorlock",
+      "the telegram",
+      "the letter to his wife",
+      "the day-coach",
+      "the lawyer seeing Alexander on the train"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms",
+      "no poetic metaphors",
+      "keep the story order",
+      "keep names unchanged",
+      "use short, simple sentences"
+    ],
+    "summary": "The text is mostly simple and readable at A2, with short sentences and clear plot. A few words are above A2 (siding, day-coach, telegram, Moorlock, demanded, valued) and some sentences are repetitive or slightly abstract. Fix those by adding short context or simplifying wording, but keep the story order, names, and the lawyer's observation. Do not lengthen sentences that are already clear.",
+    "checkedAt": "2026-12-15T14:16:40.085Z",
+    "judgeModel": "deepseek-chat"
   }
 }

@@ -14,11 +14,133 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T10:25:12.434Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'I fell down and was blind' is unclear; A2 readers cannot tell what happened.",
+        "quote": "I fell down and was blind",
+        "rewriteHint": "Make the event plain, e.g. 'I fell down. Then I could not see.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'My honor is good' is an odd phrase and its meaning is unclear.",
+        "quote": "My honor is good",
+        "rewriteHint": "Use a simple, clear idea, e.g. 'I am happy now.' or 'I am a good man.'"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the narrator",
+      "the woman he is looking for",
+      "the road",
+      "the narrator's death and waking up",
+      "the journey to find her",
+      "heaven",
+      "the people talking about sports and the future",
+      "the sunny, cool, flower-filled scene"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep sentences short and in simple present or simple past",
+      "use only common everyday vocabulary",
+      "do not add new characters or new plot events",
+      "keep the repeated 'I will...' pattern"
+    ],
+    "summary": "The text is short, simple, and mostly A2-appropriate: short sentences, common vocabulary, clear present and past tense. A few lines are confusing because the plot jumps (he dies, wakes up, dies again) and some phrases are odd in English ('My honor is good', 'I fell down and was blind'). Fix only those unclear lines by making the meaning plain and simple. Leave the short, clear sentences alone; do not lengthen them or add new vocabulary.",
+    "checkedAt": "2026-12-15T14:34:44.766Z",
+    "judgeModel": "deepseek-chat"
   }
 }

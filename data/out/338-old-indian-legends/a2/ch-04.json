@@ -18,11 +18,90 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T06:08:57.631Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'went without food' is a bit abstract for A2",
+        "quote": "He often went without food.",
+        "rewriteHint": "He often had no food to eat."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'How, my friend?' is an unfamiliar greeting",
+        "quote": "How, my friend?",
+        "rewriteHint": "Hello, my friend?"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'If I win, you don't get any food' is a bit compressed; make the race rules clearer",
+        "quote": "If I win, you don't get any food.",
+        "rewriteHint": "If I win the race, you get no food."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'running low under the wild rice' is unclear/idiomatic",
+        "quote": "He must be running low under the wild rice.",
+        "rewriteHint": "He must be hiding under the rice plants."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'He reached the ashes' is unexplained; A2 readers won't know what ashes mean here",
+        "quote": "He reached the ashes",
+        "rewriteHint": "He reached the end of the race, near the old fire ashes."
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Iktomi",
+      "the muskrat",
+      "the white lake and willow tree",
+      "Iktomi's pot of fish",
+      "the race with the heavy stone on Iktomi's back",
+      "the muskrat eating the fish while Iktomi runs",
+      "the bone thrown to Iktomi",
+      "the lesson: be kind to your friends"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear A2",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep dialogue short and simple",
+      "keep the trick/race plot clear and in order",
+      "do not add new characters or events"
+    ],
+    "summary": "The text is mostly simple A2 English with short sentences and clear plot. Fix a few unclear spots: 'How, my friend?' (a greeting that A2 learners won't know), 'He reached the ashes' (unexplained), 'running low under the wild rice' (idiomatic/unclear), and 'went without food' (slightly abstract). Also clarify the race rules and the ending so the trick is easy to follow. Leave the simple sentences and dialogue mostly as they are; do not lengthen them.",
+    "checkedAt": "2026-12-15T14:14:40.597Z",
+    "judgeModel": "deepseek-chat"
   }
 }

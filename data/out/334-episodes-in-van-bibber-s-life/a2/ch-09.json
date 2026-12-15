@@ -9,11 +9,83 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T03:51:14.696Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'ex-wife' and 'appreciate' are above A2",
+        "quote": "I gave my ex-wife everything when we were married",
+        "rewriteHint": "Use 'my wife from before' or 'my first wife' and 'she did not thank me for it' or 'she was not grateful'."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'divorce' and 'deceived' are above A2",
+        "quote": "I did not see her again after the divorce",
+        "rewriteHint": "Say 'after we stopped being married' and 'she lied to me' instead of 'deceived me'."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'on impulse' is an idiom above A2",
+        "quote": "I came here on impulse",
+        "rewriteHint": "Say 'I came here suddenly' or 'I did not plan to come here'."
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Van Bibber",
+      "the older man",
+      "the ex-wife",
+      "the little girl / child",
+      "the older man gave his wife everything and loved her",
+      "the wife deceived and hurt him",
+      "he never saw her or her child again, even when she died",
+      "he does not want to love the child",
+      "Van Bibber says he came on impulse and is glad he came",
+      "Van Bibber says he can take care of the girl",
+      "Van Bibber suggests Long Island with nice people",
+      "Van Bibber brings the child in and says 'This is your child.'"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear at A2",
+      "Do not add new plot events or characters",
+      "Do not use idioms or poetic metaphors",
+      "Do not change the ending line 'This is your child.'",
+      "Do not make the dialogue more formal or complex"
+    ],
+    "summary": "The text is mostly suitable for A2 readers: short sentences, simple dialogue, and a clear emotional plot. Fix a few vocabulary items that are above A2 (ex-wife, divorce, deceived, on impulse, appreciate) by simplifying or adding short context. Leave the sentence structure and plot beats alone; do not lengthen sentences that already work.",
+    "checkedAt": "2026-12-15T14:32:23.331Z",
+    "judgeModel": "deepseek-chat"
   }
 }

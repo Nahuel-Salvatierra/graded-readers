@@ -9,11 +9,157 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T12:42:33.297Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'gyve' is an archaic word not known at A2",
+        "quote": "tied with a gyve",
+        "rewriteHint": "Use 'tied with a rope' or 'tied with a chain'."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'fetters' is uncommon; may need a gloss",
+        "quote": "We must wear our fetters",
+        "rewriteHint": "Keep 'fetters' but add a short gloss once, e.g. 'fetters (heavy chains on the legs)'."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "abstract phrase 'makes life worth living' is above A2",
+        "quote": "It makes life worth living.",
+        "rewriteHint": "Say 'It makes life good.' or 'Life is good with a fetter.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'respectable' is above A2",
+        "quote": "happy, good, or respectable",
+        "rewriteHint": "Use 'happy, good, or good people' or 'happy, good, or respected'."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'thunderbolts' and 'Jupiter' need context",
+        "quote": "Are there no thunderbolts for these strangers?",
+        "rewriteHint": "Say 'Does Jupiter not throw thunder at these strangers?' and keep Jupiter as a god's name."
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'heathen' is rare and unclear at A2",
+        "quote": "Don't envy the heathen!",
+        "rewriteHint": "Use 'Don't envy the strangers!' or 'Don't envy those people!'"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "rhetorical abstract question is hard at A2",
+        "quote": "What is a man without a fetter?",
+        "rewriteHint": "Say 'A man without a fetter is not a real man.'"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "word order is awkward",
+        "quote": "spat at and called names the people",
+        "rewriteHint": "Say 'spat at the people who did not wear fetters and called them names'."
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'sorcerer' and 'white-faced thing' may be unclear",
+        "quote": "a sorcerer made them",
+        "rewriteHint": "Use 'a magic man made them' or keep 'sorcerer' with a gloss 'a man with magic'."
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Jack",
+      "Jack's uncle",
+      "the village where children wear fetters",
+      "the strangers who walk freely",
+      "the boy in the woods who dances without a fetter",
+      "the idea that the thunderbolt is just a story for children",
+      "the sorcerer who made the fetters and has three lives",
+      "Jack's wish to free his village"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep sentences short and in simple past/present",
+      "do not add new characters or plot events",
+      "do not use rare or archaic words without a simple gloss"
+    ],
+    "summary": "The text is mostly readable at A2: short sentences, simple past, clear plot. Fix the difficult vocabulary (gyve, fetters, thunderbolts, heathen, sorcerer, respectable) by using simpler words or adding a short gloss, and simplify a few abstract lines (e.g., 'It makes life worth living', 'What is a man without a fetter?'). Keep the plot, names, and the short sentence style; do not lengthen sentences that already work.",
+    "checkedAt": "2026-12-15T14:26:54.246Z",
+    "judgeModel": "deepseek-chat"
   }
 }
