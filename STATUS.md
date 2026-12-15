@@ -35,6 +35,7 @@ Alice en Gutenberg tiene **12 capítulos** (+ intro). Solo se veían 3 porque la
 - [ ] Regenerar corpus completo con Ollama + DeepSeek
 - [x] Deploy path S3 / CloudFront (`infra/` + `npm run publish:cdn`); app uses `VITE_CONTENT_BASE_URL`
 - [x] Client search (title/author/slug) + chapter LRU cache; thin APK via `sync:shell`
+- [x] Cover Studio local (`npm run covers:studio`) con OpenAI Images API `gpt-image-2`
 - [ ] Cuentas, audio, quizzes
 
 ## Regenerar / juzgar
@@ -63,3 +64,5 @@ npm run sync:books && npm run dev
 ```
 
 Requiere `CURSOR_API_KEY` y/o `DEEPSEEK_API_KEY` en `.env` (ver `.env.example`). Modelo Cursor juez por defecto: `claude-opus-5` (`CURSOR_JUDGE_MODEL`). Rewrite Grok: `REWRITE_PROVIDER=grok` + `REWRITE_CURSOR_MODEL=grok-4.7`.
+
+Tapas: `OPENAI_API_KEY` + modelo **`gpt-image-2`** (`OPENAI_IMAGE_MODEL`, default `gpt-image-2`). `npm run covers:studio`.

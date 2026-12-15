@@ -10,7 +10,9 @@
     "preview": "vite preview",
     "cap:sync": "tsc -b && vite build && npx cap sync android",
     "android": "tsc -b && vite build && npx cap sync android && npx cap open android",
-    "build:apk": "tsx scripts/assert-content-base.ts && tsc -b && vite build && npx cap sync android && tsx scripts/build-apk.ts"
+    "build:apk": "npm run build:apk:staging",
+    "build:apk:staging": "tsx scripts/assert-content-base.ts staging && tsc -b && vite build --mode staging && npx cap sync android && tsx scripts/build-apk.ts",
+    "build:apk:production": "tsx scripts/assert-content-base.ts production && tsc -b && vite build --mode production && npx cap sync android && tsx scripts/build-apk.ts"
   },
   "dependencies": {
     "@capacitor/android": "^8.5.2",

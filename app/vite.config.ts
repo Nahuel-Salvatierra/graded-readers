@@ -9,5 +9,13 @@ export default defineConfig({
     host: true,
     port: 5173,
     strictPort: true,
+    proxy: {
+      // Local Cover Studio (npm run covers:studio on :5177)
+      "/cover-studio": {
+        target: "http://127.0.0.1:5177",
+        changeOrigin: true,
+        ws: true,
+      },
+    },
   },
 });

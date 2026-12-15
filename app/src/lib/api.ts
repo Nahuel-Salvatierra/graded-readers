@@ -73,4 +73,40 @@ export function chapterDisplayName(chapterId: string): string {
   return chapterId;
 }
 
+export type ChapterIndexItem = {
+  id: string;
+  title: string;
+  summary?: string;
+  index: number;
+};
+
+/** Lightweight TOC: loads each chapter JSON for title/summary (CDN-cached). */
+export async function fetchChapterIndex(
+  slug: string,
+  level: CefrLevel,
+  count: number,
+): Promise<ChapterIndexItem[]> {
+  const ids = chapterIdsFor(count);
+  const results = await Promise.all(
+    ids.map(async (id, index) => {
+      try {
+        const chapter = await fetchChapter(slug, level, id);
+        return {
+          id,
+          title: chapter.title?.trim() || chapterDisplayName(id),
+          summary: chapter.summary?.trim() || undefined,
+          index: chapter.index ?? index,
+        } satisfies ChapterIndexItem;
+      } catch {
+        return {
+          id,
+          title: chapterDisplayName(id),
+          index,
+        } satisfies ChapterIndexItem;
+      }
+    }),
+  );
+  return results;
+}
+
 export { contentUrl, isRemoteContent };

@@ -25,21 +25,22 @@ function readEnvFile(filePath: string): Record<string, string> {
   return out;
 }
 
+const appEnv = (process.argv[2] ?? process.env.APP_ENV ?? "staging").trim();
 const fromProcess = (process.env.VITE_CONTENT_BASE_URL ?? "").trim();
-const fromProd = readEnvFile(path.join(appRoot, ".env.production"));
+const fromMode = readEnvFile(path.join(appRoot, `.env.${appEnv}`));
 const fromEnv = readEnvFile(path.join(appRoot, ".env"));
 const value = (
   fromProcess ||
-  fromProd.VITE_CONTENT_BASE_URL ||
+  fromMode.VITE_CONTENT_BASE_URL ||
   fromEnv.VITE_CONTENT_BASE_URL ||
   ""
 ).trim();
 
 if (!value) {
   console.error(
-    "VITE_CONTENT_BASE_URL is required for APK builds (thin shell, remote books).\n" +
-      "Set it in app/.env.production — see app/.env.production.example\n" +
-      "Use the ContentBaseUrl output from: cd infra && npx cdk deploy",
+    `VITE_CONTENT_BASE_URL is required for APK builds (thin shell, remote books).\n` +
+      `Set it in app/.env.${appEnv} — see app/.env.${appEnv}.example\n` +
+      `Staging uses the S3 content bucket; production CloudFront comes later.`,
   );
   process.exit(1);
 }
@@ -51,4 +52,4 @@ if (!/^https?:\/\//i.test(value)) {
   process.exit(1);
 }
 
-console.log(`Content CDN: ${value.replace(/\/+$/, "")}`);
+console.log(`Content CDN (${appEnv}): ${value.replace(/\/+$/, "")}`);

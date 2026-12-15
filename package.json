@@ -20,6 +20,7 @@
     "dict:import": "tsx scripts/import-open-dicts.ts",
     "dict:coverage": "tsx scripts/dict-coverage.ts",
     "covers:fetch": "tsx scripts/fetch-covers.ts",
+    "covers:studio": "npm run dev --prefix tools/cover-studio",
     "sync:books": "tsx scripts/sync-books-to-app.ts",
     "sync:shell": "tsx scripts/sync-shell-to-app.ts",
     "publish:cdn": "tsx scripts/publish-cdn.ts",
@@ -30,7 +31,9 @@
     "preview": "npm run preview --prefix app",
     "cap:sync": "npm run sync:shell && npm run cap:sync --prefix app",
     "android": "npm run sync:shell && npm run android --prefix app",
-    "build:apk": "npm run sync:shell && npm run build:apk --prefix app"
+    "build:apk": "npm run build:apk:staging",
+    "build:apk:staging": "npm run sync:shell && npm run build:apk:staging --prefix app",
+    "build:apk:production": "npm run sync:shell && npm run build:apk:production --prefix app"
   },
   "devDependencies": {
     "@types/node": "^22.13.10",

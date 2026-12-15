@@ -1,3 +1,4 @@
+import { setBrowseChrome } from "../lib/native";
 import {
   THEME_LABELS,
   type ReaderTheme,
@@ -39,7 +40,10 @@ export function AppNav({ onHome, backLabel, onBack }: Props) {
             className={
               prefs.theme === theme ? "ctrl-btn is-on" : "ctrl-btn"
             }
-            onClick={() => updatePrefs({ theme })}
+            onClick={() => {
+              updatePrefs({ theme });
+              void setBrowseChrome();
+            }}
           >
             {THEME_LABELS[theme]}
           </button>

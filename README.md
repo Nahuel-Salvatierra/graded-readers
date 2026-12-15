@@ -84,6 +84,32 @@ Open bilingual sources: [FreeDict eng-spa](https://freedict.org/) (GPL), [Aperti
 
 Only use Project Gutenberg texts that are public domain in your jurisdiction. Store the source URL in each book `meta.json`. Graded rewrites are new derivatives for language learning; do not redistribute copyrighted editions. FreeDict and Apertium dictionary data are GPL; keep attribution if you redistribute the bundled `en-es.json`.
 
+## AI providers (what we use)
+
+| Use case | Provider / model | Env |
+|---|---|---|
+| Chapter rewrite (local default) | Ollama (`llama3.1`) | `OLLAMA_HOST`, `OLLAMA_MODEL`, `REWRITE_PROVIDER=ollama` |
+| Chapter rewrite (cloud agents) | Cursor Grok (`grok-4.7`) | `CURSOR_API_KEY`, `REWRITE_PROVIDER=grok`, `REWRITE_CURSOR_MODEL` |
+| CEFR judge (preferred) | Cursor (`claude-opus-5`) | `CURSOR_API_KEY`, `JUDGE_PROVIDER=cursor`, `CURSOR_JUDGE_MODEL` |
+| CEFR judge (fallback) | DeepSeek chat | `DEEPSEEK_API_KEY`, `JUDGE_PROVIDER=deepseek` |
+| Dictionary gap-fill | DeepSeek if set, else Ollama | `DEEPSEEK_API_KEY` / Ollama |
+| Book covers (Cover Studio, local) | OpenAI Images API **`gpt-image-2`** | `OPENAI_API_KEY`, `OPENAI_IMAGE_MODEL=gpt-image-2`, `OPENAI_IMAGE_QUALITY=medium` (low/medium/high) |
+
+Cover Studio (local only):
+
+```bash
+# Terminal A — Cover Studio
+npm run covers:studio
+# → http://localhost:5177/cover-studio/
+# (also proxied at http://localhost:5173/cover-studio/ when the reader is running)
+
+# Terminal B — reader app
+npm run dev
+# → http://localhost:5173/
+```
+
+Generations are stored under `data/cover-studio/` (gitignored). Selecting a tapa copies JPG to `app/public/covers/{gutenbergId}.jpg`. Prompt rules live in `.cursor/skills/book-cover-art/`.
+
 ## CDN (remote books)
 
 Content lives on S3 + CloudFront. The APK does **not** bundle the library; it fetches on demand and caches opened chapters locally (LRU).

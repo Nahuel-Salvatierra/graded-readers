@@ -1,6 +1,10 @@
 import { useEffect, useState } from "react";
 import { AppNav } from "./components/AppNav";
-import { subscribeHardwareBack } from "./lib/native";
+import {
+  setBrowseChrome,
+  setReaderChrome,
+  subscribeHardwareBack,
+} from "./lib/native";
 import {
   hashToRoute,
   routeToHash,
@@ -58,6 +62,14 @@ export default function App() {
       return false;
     });
   }, []);
+
+  useEffect(() => {
+    if (route.name === "reader") {
+      void setReaderChrome();
+      return;
+    }
+    void setBrowseChrome();
+  }, [route.name]);
 
   const goHome = () => setRoute({ name: "catalog" });
 
