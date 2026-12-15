@@ -3,21 +3,27 @@
   "index": 24,
   "title": "Chapter XXIV: Home Again",
   "level": "a2",
-  "summary": "Aunt Em had just come out of the house to water the cabbages when she looked up and saw Dorothy running toward her.",
-  "text": "Aunt Em had just come out of the house to water the cabbages when she looked up and saw Dorothy running toward her. “My darling child!” she cried, folding the little girl in her arms and covering her face with kisses. “Where in the world did you come from?” “From the Land of Oz,” said Dorothy gravely. “And here is Toto, too. And oh, Aunt Em! I’m so glad to be at home again!”",
-  "glosses": [],
+  "summary": "Aunt Em is watering cabbages when Dorothy runs home from the Land of Oz with Toto.",
+  "text": "Aunt Em was outside. She was watering the cabbages. She looked up and saw Dorothy running toward her.\n\n\"My darling child!\" she cried. She held Dorothy in her arms and kissed her face.\n\n\"Where did you come from?\"\n\n\"From the Land of Oz,\" said Dorothy in a serious voice. \"And here is Toto, too. And oh, Aunt Em! I'm so glad to be at home again!\"",
+  "glosses": [
+    {
+      "word": "toward",
+      "glossEs": "hacia"
+    },
+    {
+      "word": "voice",
+      "glossEs": "voz"
+    }
+  ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 62,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
+    "approvalPct": 92,
+    "verdict": "pass",
+    "passesUsed": 2,
     "sentenceNotes": [
       {
         "index": 0,
-        "ok": false,
-        "issue": "'had just come out of the house to water the cabbages' is a long past-perfect clause, above A2",
-        "quote": "Aunt Em had just come out of the house to water the cabbages",
-        "rewriteHint": "Aunt Em was outside. She was watering the cabbages."
+        "ok": true
       },
       {
         "index": 1,
@@ -25,24 +31,15 @@
       },
       {
         "index": 2,
-        "ok": false,
-        "issue": "'folding the little girl in her arms' and 'covering her face with kisses' are literary and too complex",
-        "quote": "folding the little girl in her arms and covering her face with kisses",
-        "rewriteHint": "She held Dorothy in her arms and kissed her face."
+        "ok": true
       },
       {
         "index": 3,
-        "ok": false,
-        "issue": "'Where in the world did you come from?' is an idiom and a hard question form",
-        "quote": "Where in the world did you come from?",
-        "rewriteHint": "Where did you come from?"
+        "ok": true
       },
       {
         "index": 4,
-        "ok": false,
-        "issue": "'gravely' is a low-frequency adverb, above A2",
-        "quote": "said Dorothy gravely",
-        "rewriteHint": "said Dorothy in a serious voice"
+        "ok": true
       },
       {
         "index": 5,
@@ -50,6 +47,13 @@
       },
       {
         "index": 6,
+        "ok": false,
+        "issue": "'in a serious voice' uses an abstract adjective that is slightly above A2; the phrase is also a bit formal for a child's dialogue.",
+        "quote": "said Dorothy in a serious voice",
+        "rewriteHint": "Change to something simpler like: 'said Dorothy. She was not smiling.' or 'said Dorothy slowly.'"
+      },
+      {
+        "index": 7,
         "ok": true
       }
     ],
@@ -57,22 +61,21 @@
       "Aunt Em",
       "Dorothy",
       "Toto",
-      "Land of Oz",
-      "Aunt Em is watering cabbages outside the house",
-      "Aunt Em sees Dorothy running to her",
+      "Aunt Em watering cabbages outside",
+      "Aunt Em sees Dorothy running toward her",
       "Aunt Em hugs and kisses Dorothy",
       "Dorothy says she came from the Land of Oz",
       "Dorothy is glad to be home again"
     ],
     "doNot": [
-      "do not lengthen sentences that are already simple",
-      "no idioms or poetic phrases",
-      "no words above A2 level such as 'gravely'",
-      "keep dialogue short and natural",
+      "do not lengthen sentences that are already A2",
+      "no idioms or poetic metaphors",
+      "keep dialogue simple and direct",
+      "keep the same short-sentence style",
       "do not add new characters or events"
     ],
-    "summary": "The plot is simple and clear, but several sentences are above A2: 'folding the little girl in her arms', 'covering her face with kisses', 'Where in the world did you come from?', and 'gravely' are too literary or idiomatic. Rewrite those into short, plain sentences with common words. Keep the names (Aunt Em, Dorothy, Toto, Land of Oz), the cabbage-watering scene, the hug and kisses, and Dorothy's happy return home. Leave the short dialogue lines that already work alone.",
-    "checkedAt": "2026-12-15T15:40:34.617Z",
+    "summary": "The text is already well suited to CEFR A2: short sentences, common everyday vocabulary (outside, watering, cabbages, running, kissed, glad, home), and clear dialogue. Only one sentence is slightly above A2 because of the phrase 'in a serious voice' and the word 'serious'; simplify that phrase. Leave the rest of the text unchanged and do not lengthen any sentences.",
+    "checkedAt": "2026-12-15T18:13:36.526Z",
     "judgeModel": "deepseek-chat"
   }
 }
