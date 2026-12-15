@@ -69,12 +69,26 @@ async function main(): Promise<void> {
         existing.cefrCheck.judgeModel !== "provisional"
           ? 1
           : 0);
+      const priorRewriteCount =
+        typeof existing?.cefrCheck?.rewriteCount === "number" &&
+        existing.cefrCheck.rewriteCount >= 0
+          ? existing.cefrCheck.rewriteCount
+          : 0;
+      const rewriteCount = sameText
+        ? priorRewriteCount
+        : priorRewriteCount + 1;
       const priorCritical = Boolean(existing?.cefrCheck?.critical);
+      const critical =
+        priorCritical || priorFailCount >= 2 || rewriteCount >= 3;
       const keepJudge =
         sameText &&
         existing?.cefrCheck &&
         existing.cefrCheck.judgeModel !== "provisional"
-          ? existing.cefrCheck
+          ? {
+              ...existing.cefrCheck,
+              ...(rewriteCount > 0 ? { rewriteCount } : {}),
+              ...(critical ? { critical: true } : {}),
+            }
           : {
               targetLevel: job.level,
               approvalPct: 50,
@@ -84,7 +98,8 @@ async function main(): Promise<void> {
               checkedAt: new Date().toISOString(),
               judgeModel: "provisional",
               ...(priorFailCount > 0 ? { failCount: priorFailCount } : {}),
-              ...(priorCritical ? { critical: true } : {}),
+              ...(rewriteCount > 0 ? { rewriteCount } : {}),
+              ...(critical ? { critical: true } : {}),
             };
       const chapter: Chapter = {
         id: job.chapterId,

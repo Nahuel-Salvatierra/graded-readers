@@ -126,6 +126,7 @@ async function main(): Promise<void> {
       const previousCheck = chapter.cefrCheck
         ? {
             failCount: chapter.cefrCheck.failCount,
+            rewriteCount: chapter.cefrCheck.rewriteCount,
             critical: chapter.cefrCheck.critical,
             verdict: chapter.cefrCheck.verdict,
             judgeModel: chapter.cefrCheck.judgeModel,
@@ -150,7 +151,7 @@ async function main(): Promise<void> {
       else if (judgedResult.result.verdict === "fail") fail += 1;
       else needs += 1;
       const criticalNote = judgedResult.check.critical
-        ? ` critical=true failCount=${judgedResult.check.failCount ?? 0}`
+        ? ` critical=true failCount=${judgedResult.check.failCount ?? 0} rewriteCount=${judgedResult.check.rewriteCount ?? 0}`
         : "";
       console.log(
         `  ${judgedResult.result.approvalPct}% ${judgedResult.result.verdict} (passesUsed=${passesUsed})${criticalNote}`,

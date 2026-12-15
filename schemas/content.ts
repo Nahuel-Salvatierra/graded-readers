@@ -32,7 +32,12 @@ export const CefrCheckSchema = z.object({
   judgeModel: z.string().min(1),
   /** Cumulative real-judge fail verdicts for this chapter. */
   failCount: z.number().int().nonnegative().optional(),
-  /** Set when failCount reaches 2; needs a stronger model / manual review. */
+  /** Cumulative applied rewrite passes (Grok Task / rewrite pipeline). */
+  rewriteCount: z.number().int().nonnegative().optional(),
+  /**
+   * Set when failCount reaches 2 or rewriteCount reaches 3;
+   * needs a stronger model / manual review.
+   */
   critical: z.boolean().optional(),
 });
 export type CefrCheck = z.infer<typeof CefrCheckSchema>;

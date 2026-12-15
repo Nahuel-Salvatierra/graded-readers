@@ -136,6 +136,7 @@ export function parseJudgeJson(
 
 export type PreviousFailState = {
   failCount?: number;
+  rewriteCount?: number;
   critical?: boolean;
   verdict?: CefrCheck["verdict"];
   judgeModel?: string;
@@ -156,6 +157,21 @@ export function resolvePriorFailCount(previous?: PreviousFailState): number {
   return 0;
 }
 
+export function resolvePriorRewriteCount(previous?: PreviousFailState): number {
+  if (typeof previous?.rewriteCount === "number" && previous.rewriteCount >= 0) {
+    return previous.rewriteCount;
+  }
+  return 0;
+}
+
+export function isCriticalFromCounts(
+  failCount: number,
+  rewriteCount: number,
+  alreadyCritical?: boolean,
+): boolean {
+  return Boolean(alreadyCritical) || failCount >= 2 || rewriteCount >= 3;
+}
+
 export function toCefrCheck(
   level: CefrLevel,
   result: CefrJudgeResult,
@@ -164,12 +180,16 @@ export function toCefrCheck(
   previous?: PreviousFailState,
 ): CefrCheck {
   const priorFailCount = resolvePriorFailCount(previous);
+  const rewriteCount = resolvePriorRewriteCount(previous);
   let failCount = priorFailCount;
-  let critical = Boolean(previous?.critical);
   if (result.verdict === "fail") {
     failCount = priorFailCount + 1;
-    if (failCount >= 2) critical = true;
   }
+  const critical = isCriticalFromCounts(
+    failCount,
+    rewriteCount,
+    previous?.critical,
+  );
   return {
     targetLevel: level,
     approvalPct: result.approvalPct,
@@ -182,6 +202,7 @@ export function toCefrCheck(
     checkedAt: new Date().toISOString(),
     judgeModel,
     ...(failCount > 0 ? { failCount } : {}),
+    ...(rewriteCount > 0 ? { rewriteCount } : {}),
     ...(critical ? { critical: true } : {}),
   };
 }
