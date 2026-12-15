@@ -123,12 +123,21 @@ async function main(): Promise<void> {
     try {
       const prevPasses = chapter.cefrCheck?.passesUsed ?? 0;
       const passesUsed: 1 | 2 = prevPasses >= 1 ? 2 : 1;
+      const previousCheck = chapter.cefrCheck
+        ? {
+            failCount: chapter.cefrCheck.failCount,
+            critical: chapter.cefrCheck.critical,
+            verdict: chapter.cefrCheck.verdict,
+            judgeModel: chapter.cefrCheck.judgeModel,
+          }
+        : undefined;
       const judgedResult = await judgeChapter({
         level,
         title: chapter.title,
         text: chapter.text,
         threshold: THRESHOLD,
         passesUsed,
+        previousCheck,
       });
       if (!judgedResult) {
         throw new Error("Judge provider returned no result");
@@ -140,8 +149,11 @@ async function main(): Promise<void> {
       if (judgedResult.result.verdict === "pass") pass += 1;
       else if (judgedResult.result.verdict === "fail") fail += 1;
       else needs += 1;
+      const criticalNote = judgedResult.check.critical
+        ? ` critical=true failCount=${judgedResult.check.failCount ?? 0}`
+        : "";
       console.log(
-        `  ${judgedResult.result.approvalPct}% ${judgedResult.result.verdict} (passesUsed=${passesUsed})`,
+        `  ${judgedResult.result.approvalPct}% ${judgedResult.result.verdict} (passesUsed=${passesUsed})${criticalNote}`,
       );
     } catch (err) {
       console.error(

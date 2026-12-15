@@ -30,6 +30,9 @@ const VERDICTS = new Set(
 );
 const LIMIT = Number(process.env.REWRITE_LIMIT ?? "0");
 const PART_SIZE = Number(process.env.REWRITE_PART_SIZE ?? "10");
+/** full = regenerate from source with simplify-{level}.txt; fix = surgical fix-current. */
+const REWRITE_MODE = (process.env.REWRITE_MODE ?? "fix").trim().toLowerCase();
+const IS_FULL = REWRITE_MODE === "full" || REWRITE_MODE === "regen";
 
 async function loadWordlistSample(level: CefrLevel): Promise<string> {
   const raw = await fs.readFile(path.join(WORDLISTS, `${level}.txt`), "utf8");
@@ -95,7 +98,10 @@ async function main(): Promise<void> {
 
     const currentText = chapter.text?.trim() || "";
     const fallbackOriginal = chapter.originalText?.trim() || "";
-    const sourceText = currentText || fallbackOriginal;
+    // Full regen prefers originalText when present; otherwise rewrite the failed graded text.
+    const sourceText = IS_FULL
+      ? fallbackOriginal || currentText
+      : currentText || fallbackOriginal;
     if (!sourceText) continue;
 
     const relOut = path.relative(ROOT, file).replace(/\\/g, "/");
@@ -105,9 +111,20 @@ async function main(): Promise<void> {
     const level = chapter.level;
     const chapterId = chapter.id;
     const id = `${String(jobs.length + 1).padStart(3, "0")}-${slug}-${level}-${chapterId}`;
+    const maxChars = IS_FULL ? 8000 : 6000;
     const clipped =
-      sourceText.length > 6000 ? `${sourceText.slice(0, 6000)}\n…` : sourceText;
+      sourceText.length > maxChars
+        ? `${sourceText.slice(0, maxChars)}\n…`
+        : sourceText;
     const check = chapter.cefrCheck;
+    const promptName = IS_FULL
+      ? `simplify-${level}.txt`
+      : `simplify-${level}-fix.txt`;
+    const sourceMode = IS_FULL
+      ? ("original" as const)
+      : currentText
+        ? ("fix-current" as const)
+        : ("original" as const);
 
     const job: GrokTaskJob = {
       id,
@@ -122,21 +139,31 @@ async function main(): Promise<void> {
       originalText: clipped,
       outFile: relOut,
       promptFile: path
-        .relative(ROOT, path.join(PROMPTS, `simplify-${level}-fix.txt`))
+        .relative(ROOT, path.join(PROMPTS, promptName))
         .replace(/\\/g, "/"),
       wordlistSample: samples[level],
-      sourceMode: currentText ? "fix-current" : "original",
+      sourceMode,
       judgeSummary:
         check?.summary?.trim() ||
-        "Fix vocabulary and sentence complexity for the target CEFR level.",
-      fixNotes: formatFixNotes(check),
+        (IS_FULL
+          ? "Fully regenerate at target CEFR level; previous version failed the judge."
+          : "Fix vocabulary and sentence complexity for the target CEFR level."),
+      fixNotes: IS_FULL
+        ? formatList(
+            undefined,
+            check?.summary?.trim() ||
+              "Previous graded text failed CEFR. Rewrite the whole chapter clearly at the target level.",
+          )
+        : formatFixNotes(check),
       mustKeep: formatList(
         check?.mustKeep,
         "Keep character names and the core plot beats.",
       ),
       doNot: formatList(
         check?.doNot,
-        "Do not rewrite sentences that are already fine; no idioms; no poetic metaphors.",
+        IS_FULL
+          ? "No idioms; no poetic metaphors; do not invent plot."
+          : "Do not rewrite sentences that are already fine; no idioms; no poetic metaphors.",
       ),
     };
     jobs.push(job);
@@ -161,8 +188,11 @@ async function main(): Promise<void> {
     jobCount: jobs.length,
     partCount: partNames.length,
     partSize: PART_SIZE,
-    modelHint: "grok-4.7 via Cursor chat Task agent (judge-guided fix)",
-    sourceMode: "fix-current",
+    modelHint: IS_FULL
+      ? "grok-4.7 via Cursor chat Task agent (full CEFR regeneration)"
+      : "grok-4.7 via Cursor chat Task agent (judge-guided fix)",
+    rewriteMode: IS_FULL ? "full" : "fix",
+    sourceMode: IS_FULL ? "original" : "fix-current",
     jobs: jobs.map((j) => ({
       id: j.id,
       slug: j.slug,
@@ -174,7 +204,7 @@ async function main(): Promise<void> {
   });
 
   console.log(
-    `Prepared ${jobs.length} rewrite jobs in ${partNames.length} parts under ${path.relative(ROOT, BATCH_DIR).replace(/\\/g, "/")}`,
+    `Prepared ${jobs.length} ${IS_FULL ? "full-regen" : "rewrite"} jobs in ${partNames.length} parts under ${path.relative(ROOT, BATCH_DIR).replace(/\\/g, "/")}`,
   );
 }
 

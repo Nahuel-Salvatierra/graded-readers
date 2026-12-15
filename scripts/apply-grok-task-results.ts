@@ -63,6 +63,13 @@ async function main(): Promise<void> {
           : job.originalText?.trim()) ||
         undefined;
       const sameText = existing?.text?.trim() === parsed.text.trim();
+      const priorFailCount =
+        existing?.cefrCheck?.failCount ??
+        (existing?.cefrCheck?.verdict === "fail" &&
+        existing.cefrCheck.judgeModel !== "provisional"
+          ? 1
+          : 0);
+      const priorCritical = Boolean(existing?.cefrCheck?.critical);
       const keepJudge =
         sameText &&
         existing?.cefrCheck &&
@@ -76,6 +83,8 @@ async function main(): Promise<void> {
               summary: "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
               checkedAt: new Date().toISOString(),
               judgeModel: "provisional",
+              ...(priorFailCount > 0 ? { failCount: priorFailCount } : {}),
+              ...(priorCritical ? { critical: true } : {}),
             };
       const chapter: Chapter = {
         id: job.chapterId,

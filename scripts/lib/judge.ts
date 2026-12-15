@@ -76,6 +76,10 @@ export async function judgeChapter(options: {
   text: string;
   threshold: number;
   passesUsed?: 1 | 2;
+  previousCheck?: Pick<
+    CefrCheck,
+    "failCount" | "critical" | "verdict" | "judgeModel"
+  >;
 }): Promise<{ result: CefrJudgeResult; check: CefrCheck } | undefined> {
   const resolved = resolveJudgeProvider();
   if (resolved.provider === "none" || !resolved.modelId) return undefined;
@@ -111,6 +115,7 @@ export async function judgeChapter(options: {
       result,
       passesUsed,
       resolved.modelId,
+      options.previousCheck,
     ),
   };
 }

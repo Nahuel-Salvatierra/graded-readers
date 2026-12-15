@@ -30,6 +30,10 @@ export const CefrCheckSchema = z.object({
   summary: z.string(),
   checkedAt: z.string(),
   judgeModel: z.string().min(1),
+  /** Cumulative real-judge fail verdicts for this chapter. */
+  failCount: z.number().int().nonnegative().optional(),
+  /** Set when failCount reaches 2; needs a stronger model / manual review. */
+  critical: z.boolean().optional(),
 });
 export type CefrCheck = z.infer<typeof CefrCheckSchema>;
 

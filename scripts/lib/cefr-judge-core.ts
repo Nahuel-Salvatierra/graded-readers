@@ -134,12 +134,42 @@ export function parseJudgeJson(
   };
 }
 
+export type PreviousFailState = {
+  failCount?: number;
+  critical?: boolean;
+  verdict?: CefrCheck["verdict"];
+  judgeModel?: string;
+};
+
+/** Prior fail tallies survive provisional rewrites so a second fail can go critical. */
+export function resolvePriorFailCount(previous?: PreviousFailState): number {
+  if (typeof previous?.failCount === "number" && previous.failCount >= 0) {
+    return previous.failCount;
+  }
+  if (
+    previous?.verdict === "fail" &&
+    previous.judgeModel &&
+    previous.judgeModel !== "provisional"
+  ) {
+    return 1;
+  }
+  return 0;
+}
+
 export function toCefrCheck(
   level: CefrLevel,
   result: CefrJudgeResult,
   passesUsed: 1 | 2,
   judgeModel: string,
+  previous?: PreviousFailState,
 ): CefrCheck {
+  const priorFailCount = resolvePriorFailCount(previous);
+  let failCount = priorFailCount;
+  let critical = Boolean(previous?.critical);
+  if (result.verdict === "fail") {
+    failCount = priorFailCount + 1;
+    if (failCount >= 2) critical = true;
+  }
   return {
     targetLevel: level,
     approvalPct: result.approvalPct,
@@ -151,5 +181,7 @@ export function toCefrCheck(
     summary: result.summary,
     checkedAt: new Date().toISOString(),
     judgeModel,
+    ...(failCount > 0 ? { failCount } : {}),
+    ...(critical ? { critical: true } : {}),
   };
 }
