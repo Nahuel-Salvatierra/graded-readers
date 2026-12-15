@@ -62,6 +62,21 @@ async function main(): Promise<void> {
           ? undefined
           : job.originalText?.trim()) ||
         undefined;
+      const sameText = existing?.text?.trim() === parsed.text.trim();
+      const keepJudge =
+        sameText &&
+        existing?.cefrCheck &&
+        existing.cefrCheck.judgeModel !== "provisional"
+          ? existing.cefrCheck
+          : {
+              targetLevel: job.level,
+              approvalPct: 50,
+              verdict: "needs_rewrite" as const,
+              passesUsed: 1 as const,
+              summary: "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
+              checkedAt: new Date().toISOString(),
+              judgeModel: "provisional",
+            };
       const chapter: Chapter = {
         id: job.chapterId,
         index: job.chapterIndex,
@@ -71,15 +86,7 @@ async function main(): Promise<void> {
         text: parsed.text,
         originalText: preservedOriginal,
         glosses,
-        cefrCheck: {
-          targetLevel: job.level,
-          approvalPct: 50,
-          verdict: "needs_rewrite",
-          passesUsed: 1,
-          summary: "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-          checkedAt: new Date().toISOString(),
-          judgeModel: "provisional",
-        },
+        cefrCheck: keepJudge,
       };
       await writeJson(outAbs, chapter);
       touchedSlugs.add(job.slug);

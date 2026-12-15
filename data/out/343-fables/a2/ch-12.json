@@ -3,19 +3,22 @@
   "index": 11,
   "title": "Xii.--The Citizen And The Traveller.",
   "level": "a2",
-  "summary": "A citizen and a traveller disagree about the size and quality of a big market.",
-  "text": "The citizen said, \"Look around you. This is a big market.\"\n\nThe traveller said, \"No, it's not the biggest.\"\n\nThe citizen said, \"Maybe not the biggest, but it's very good.\"\n\nThe traveller said, \"You're wrong. I know about big markets.\"\n\n \n\nThey put the stranger's body in the ground at sunset.",
+  "summary": "A citizen and a traveller argue about the market, and later the town buries the stranger.",
+  "text": "The citizen said, \"Look around you. This is a big market.\"\n\nThe traveller said, \"No, it's not the biggest.\"\n\nThe citizen said, \"Maybe not the biggest, but it's very good.\"\n\nThe traveller said, \"You're wrong. I know about big markets.\"\n\nThe traveller was a stranger in the town. Later, he died. They buried him at sunset.",
   "originalText": "\"Look round you,\" said the citizen. \"This is the largest market in the world.\"\n\n\"Oh, surely not,\" said the traveller.\n\n\"Well, perhaps not the largest,\" said the citizen, \"but much the best.\"\n\n\"You are certainly wrong there,\" said the traveller. \"I can tell you . . .\"\n\nThey buried the stranger at the dusk.",
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 62,
-    "verdict": "needs_rewrite",
+    "approvalPct": 88,
+    "verdict": "pass",
     "passesUsed": 2,
     "sentenceNotes": [
       {
         "index": 0,
-        "ok": true
+        "ok": false,
+        "issue": "Chapter title uses 'Citizen' and 'Traveller' with a formal, literary style that is above A2.",
+        "quote": "The Citizen And The Traveller",
+        "rewriteHint": "Use a simpler title, e.g. 'The Man from the Town and the Stranger' or 'Two Men Talk About the Market'."
       },
       {
         "index": 1,
@@ -23,7 +26,10 @@
       },
       {
         "index": 2,
-        "ok": true
+        "ok": false,
+        "issue": "'the biggest' has no clear noun after it, which can confuse A2 readers.",
+        "quote": "it's not the biggest",
+        "rewriteHint": "Say 'it's not the biggest market' so the noun is clear."
       },
       {
         "index": 3,
@@ -31,29 +37,41 @@
       },
       {
         "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
         "ok": false,
-        "issue": "The sentence is grammatically fine but does not connect to the dialogue. The reader does not know who the stranger is or why he is buried, so it does not make sense in this context.",
-        "quote": "They put the stranger's body in the ground at sunset.",
-        "rewriteHint": "Add one simple sentence before it to link the story, for example: 'Later, the traveller died in the town.' Then write: 'They buried him at sunset.'"
+        "issue": "The jump from the argument to the traveller's death is very sudden and may confuse readers.",
+        "quote": "Later, he died.",
+        "rewriteHint": "Add a small, simple link, e.g. 'Later, the traveller got sick and died.'"
+      },
+      {
+        "index": 7,
+        "ok": true
       }
     ],
     "mustKeep": [
       "the citizen",
       "the traveller",
-      "the stranger",
-      "the big market",
-      "the argument about whether the market is the biggest",
-      "the burial at sunset"
+      "the big market in the town",
+      "the traveller is a stranger in the town",
+      "the traveller dies",
+      "he is buried at sunset"
     ],
     "doNot": [
-      "do not lengthen the dialogue lines that are already clear",
-      "no idioms",
-      "no poetic metaphors",
-      "keep sentences short and simple",
-      "do not add new characters"
+      "do not lengthen sentences that are already clear",
+      "no idioms or poetic metaphors",
+      "keep vocabulary to common everyday words",
+      "keep the dialogue format simple",
+      "do not add new characters or subplots"
     ],
-    "summary": "The dialogue is short and mostly A2-friendly, but the final sentence jumps to a burial with no connection to the market talk, so it does not make sense in context. Fix the last sentence so the reader understands who the stranger is and why he is buried, or add one simple linking sentence. Leave the four dialogue lines alone; they are clear and simple.",
-    "checkedAt": "2026-12-15T15:03:48.196Z",
+    "summary": "The text is short, clear, and mostly well suited to A2: simple dialogue, common vocabulary, and short sentences. The main things to fix are the chapter title (it is too hard for A2) and a few small clarity points: 'the biggest' is used without a clear noun, and the jump from the argument to the traveller's death is very sudden. Leave the simple dialogue structure and the short sentences alone; do not add detail or lengthen them.",
+    "checkedAt": "2026-12-15T17:26:39.084Z",
     "judgeModel": "deepseek-chat"
   }
 }

@@ -1,0 +1,20 @@
+{
+  "id": "057-355-the-parasite-a-story-a2-ch-05",
+  "slug": "355-the-parasite-a-story",
+  "gutenbergId": 355,
+  "bookTitle": "355-the-parasite-a-story",
+  "author": "Unknown",
+  "level": "a2",
+  "chapterIndex": 4,
+  "chapterId": "ch-05",
+  "chapterTitle": "Section 5",
+  "originalText": "Professor Wilson told Helen about Austin and his subject. She wrote a note to Austin. She wanted him to meet Miss Marden at 9:30 tomorrow morning. This would be a test for Miss Marden. Austin was surprised, but happy.\n\nAustin read the note. He was relieved. He thought it was a liberty, but he had challenged Helen. He was skeptical.\n\nHelen had done a good job. Austin was convinced. He believed in hypnotic suggestion. Agatha was like a machine. Someone else was in control.\n\nAustin went to see Agatha. She was at home. He asked her what she had done that morning. She said she had stayed inside. Austin asked her about her shoes. They were dusty.\n\nAgatha was confused. Austin said nothing more. He left to give his lecture.",
+  "outFile": "data/out/355-the-parasite-a-story/a2/ch-05.json",
+  "promptFile": "prompts/simplify-a2-fix.txt",
+  "wordlistSample": "a, about, above, across, act, afraid, after, again, against, age, ago, agree, air, all, allow, almost, alone, along, already, also, always, among, an, and, angry, animal, another, answer, any, anyone, anything, appear, apple, arm, around, arrive, art, as, ask, at, away, baby, back, bad, bag, ball, bank, base, basket, bath, be, beach, bear, beautiful, because, become, bed, before, begin, behind, believe, bell, belong, below, beside, best, better, between, big, bird, black, blood, blow, blue, board, boat, body, bone, book, born",
+  "sourceMode": "fix-current",
+  "judgeSummary": "The plot is clear and the sentences are short, but several words are above A2 (relieved, liberty, skeptical, convinced, hypnotic suggestion, lecture) and some sentences are too compressed to make sense on their own (e.g. 'He thought it was a liberty, but he had challenged Helen.'). Rewrite those words into simple everyday English and add a few linking words so each sentence stands alone. Leave the short, clear sentences and the plot order alone.",
+  "fixNotes": "- [#5] quote: \"He was relieved.\" problem: 'relieved' is above A2 and the sentence is very short and vague. fix: Use a simple word: 'He felt better after he read the note.' or 'He was happy and calm.'\n- [#6] quote: \"He thought it was a liberty, but he had challenged Helen.\" problem: 'liberty' (in this sense) and 'challenged' are not A2; the sentence does not make sense alone. fix: Split and simplify: 'He thought it was not polite. But he had asked Helen to test him. So he agreed.'\n- [#7] quote: \"He was skeptical.\" problem: 'skeptical' is B2. fix: Use A2 words: 'He was not sure about it.' or 'He did not believe it yet.'\n- [#9] quote: \"Austin was convinced.\" problem: 'convinced' is above A2 and the sentence is too compressed. fix: Use: 'Now Austin was sure.' or 'Now Austin believed it.'\n- [#10] quote: \"He believed in hypnotic suggestion.\" problem: 'hypnotic suggestion' is a difficult compound noun for A2. fix: Explain simply: 'He believed that one person can control another person's mind.'\n- [#21] quote: \"He left to give his lecture.\" problem: 'lecture' is B1 and may be unknown at A2. fix: Use: 'He left to teach his class.' or 'He left to talk to his students.'",
+  "mustKeep": "- Professor Wilson\n- Helen\n- Austin\n- Miss Marden / Agatha\n- Helen writes a note to Austin\n- Austin must meet Agatha at 9:30 tomorrow morning\n- The meeting is a test for Agatha\n- Austin believes in hypnotic suggestion\n- Agatha says she stayed inside that morning\n- Agatha's shoes are dusty\n- Austin says nothing more and leaves to give his lecture",
+  "doNot": "- do not lengthen sentences that are already clear at A2\n- no idioms or poetic metaphors\n- keep the original plot order\n- do not add new characters or events\n- keep sentences short (one idea per sentence)"
+}
