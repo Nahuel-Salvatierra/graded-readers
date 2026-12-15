@@ -13,12 +13,51 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 88,
+    "verdict": "pass",
     "passesUsed": 2,
-    "summary": "Rewritten; awaiting CEFR judge.",
-    "checkedAt": "2026-12-04T22:38:28.175Z",
-    "judgeModel": "provisional"
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "\"good gracious me\" is an old-fashioned idiom, not typical A2 vocabulary.",
+        "quote": "good gracious me",
+        "rewriteHint": "Use a simple exclamation, e.g. She says, \"Oh no!\" or She shouts, \"Wow!\" because she sees a big ship."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Roxy",
+      "river",
+      "floating on the water",
+      "big ship",
+      "the ship's name: Grand Mogul"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or old-fashioned expressions",
+      "no poetic metaphors",
+      "keep present tense",
+      "do not add new characters or events"
+    ],
+    "summary": "The text is short, clear, and mostly fits A2: simple present-tense sentences, concrete nouns, and a clear picture of the scene. The only fix needed is the expression \"good gracious me,\" which is an old-fashioned idiom that A2 learners may not know. Replace it with a simple exclamation like \"Oh no!\" or \"Wow!\" Keep everything else as it is: do not lengthen the sentences or add new plot details.",
+    "checkedAt": "2026-12-15T15:54:12.944Z",
+    "judgeModel": "deepseek-chat"
   },
   "originalText": "On Page 229, Changed 'against to against in the clause: with fury 'against the planter's wife. On Page 233, Changed de to den in the clause \"en de good gracious me.\" The author always used den for then, except in this case. De is dialect for the. Twain did not correct this in the 1899 Harper & Brothers version of the novel, but den makes more sense then de. Roxy was floating on the river, and then she cried good gracious me, because she spotted the Grand Mogul. Changed day to dey in two places. The novel used dey as dialect for they regularly, and almost consistently, except in two cases. Both cases were presumed errata: • On Page 232, en day warn't gwine to hurry • On Page 229, en day knows how to whale 'em, too."
 }

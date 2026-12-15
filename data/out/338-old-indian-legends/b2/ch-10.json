@@ -18,11 +18,113 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T06:44:05.755Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'roughly translates to' is slightly awkward and the quoted phrase is unclear in context",
+        "quote": "which roughly translates to",
+        "rewriteHint": "Use 'which means' or 'which is said to mean' and keep the translation simple."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'take on the challenge' is a mild idiom",
+        "quote": "eager to take on the challenge",
+        "rewriteHint": "Change to 'eager to try' or 'eager to accept the challenge'."
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'impervious to' is above B2",
+        "quote": "seemingly impervious to the arrows",
+        "rewriteHint": "Change to 'seemingly unharmed by the arrows' or 'not hurt by the arrows'."
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'invaluable' can be misread as 'not valuable' by learners",
+        "quote": "would be invaluable in killing the red eagle",
+        "rewriteHint": "Change to 'would be very useful for killing the red eagle'."
+      }
+    ],
+    "mustKeep": [
+      "the young man with a bow and quiver",
+      "the red eagle terrorizing the village",
+      "the chieftain's reward of one of his daughters",
+      "the magic arrow",
+      "the hunters' story about the buffalo",
+      "the chieftain sending messengers to find the young man",
+      "the bird's call 'Koda Ni Dakota'"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid idioms and poetic metaphors",
+      "keep vocabulary at B2 level, not C1",
+      "do not change plot order or character roles",
+      "do not add new characters or events"
+    ],
+    "summary": "The text is well suited to B2: clear narrative, mostly simple-to-moderate sentence structures, and accessible vocabulary. A few phrases are slightly advanced or awkward ('impervious to', 'invaluable', 'casting a warm glow', 'take on the challenge') and can be simplified for smoother B2 reading. Leave the plot, names, and most sentences unchanged; do not lengthen sentences that already work.",
+    "checkedAt": "2026-12-15T16:06:39.151Z",
+    "judgeModel": "deepseek-chat"
   }
 }

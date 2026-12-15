@@ -26,11 +26,137 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T07:00:49.729Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Idiomatic phrase 'eating up the distance' may be unclear to B2 learners.",
+        "quote": "his long strides eating up the distance",
+        "rewriteHint": "Replace with a plain phrase such as 'his long strides quickly covered the distance'."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'bade the chieftain' is archaic and inverted.",
+        "quote": "bade the chieftain",
+        "rewriteHint": "Rewrite as 'the chieftain ordered' or 'the chieftain said'."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Inverted poetic clause 'where prowl the hungry wolves' is difficult at B2.",
+        "quote": "where prowl the hungry wolves",
+        "rewriteHint": "Rewrite as 'where hungry wolves roam' or 'where hungry wolves are looking for food'."
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'sent the hunters to their dwellings half running with joy' is compressed and slightly awkward.",
+        "quote": "sent the hunters to their dwellings half running with joy",
+        "rewriteHint": "Rewrite as 'sent the hunters back to their homes, half running with joy'."
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "'subsided' and 'faintly marked the rhythm' are slightly abstract for B2.",
+        "quote": "the drumbeats subsided and faintly marked the rhythm of the singing",
+        "rewriteHint": "Rewrite as 'the drumbeats became softer and kept a faint rhythm for the singing'."
+      },
+      {
+        "index": 28,
+        "ok": true
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "'a deep quiet stole over the camp ground' uses a poetic metaphor.",
+        "quote": "a deep quiet stole over the camp ground",
+        "rewriteHint": "Rewrite as 'a deep silence fell over the camp ground'."
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "'Yet there was no sign to tell her of their nearness' is slightly abstract.",
+        "quote": "no sign to tell her of their nearness",
+        "rewriteHint": "Rewrite as 'but she saw no sign that they were near'."
+      },
+      {
+        "index": 36,
+        "ok": true
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "'evil nigh' is archaic.",
+        "quote": "see no sign of evil nigh",
+        "rewriteHint": "Rewrite as 'see no sign of evil nearby'."
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "'gave ear to the ground' is an archaic idiom.",
+        "quote": "she gave ear to the ground",
+        "rewriteHint": "Rewrite as 'she listened closely to the ground'."
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "Inverted structure 'Horrified was she to find' is unnatural for B2.",
+        "quote": "Horrified was she to find",
+        "rewriteHint": "Rewrite as 'She was horrified to find'."
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "'whispered loud' is awkward collocation.",
+        "quote": "she whispered loud",
+        "rewriteHint": "Rewrite as 'she whispered loudly' or 'she said in a loud whisper'."
+      }
+    ],
+    "mustKeep": [
+      "Iya, The Camp-Eater (chapter title)",
+      "the hunters finding the baby in the tall grass",
+      "the baby's strong voice and the superstition about an evil spirit",
+      "the wise chieftain and his daughter adopting the baby",
+      "the naming feast and dance",
+      "the baby's name Chaske",
+      "the young mother hearing mysterious voices at night",
+      "the discovery that the sound comes from the sleeping baby's mouth",
+      "the final question about whether the child is an evil spirit"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid archaic or inverted phrasing such as 'bade' and 'evil nigh'",
+      "no idioms or poetic metaphors that obscure meaning",
+      "keep dialogue natural and simple",
+      "preserve the story's suspense and folk-tale tone",
+      "do not add new characters or plot events"
+    ],
+    "summary": "The text is largely appropriate for B2: clear narrative, mostly manageable vocabulary, and good sentence variety. A few sentences use archaic or poetic phrasing (e.g., 'bade the chieftain', 'where prowl the hungry wolves', 'evil nigh', 'gave ear to the ground') that may slow B2 readers. Rewriters should simplify only those marked sentences, keep the plot and names intact, and avoid lengthening sentences that already work.",
+    "checkedAt": "2026-12-15T16:07:03.703Z",
+    "judgeModel": "deepseek-chat"
   }
 }

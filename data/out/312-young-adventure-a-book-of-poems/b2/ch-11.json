@@ -14,11 +14,173 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T10:57:36.591Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Vocabulary too advanced/abstract for B2 ('rejuvenated') and slightly poetic phrasing.",
+        "quote": "I felt refreshed and rejuvenated, like I was a young person again.",
+        "rewriteHint": "Replace 'rejuvenated' with 'young again' or 'full of energy'; e.g., 'I felt refreshed and full of energy, as if I were young again.'"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Idiomatic and fragmented; 'cut it short' and 'doze' may confuse B2 readers.",
+        "quote": "I've cut it short now, and he's... Oh, hello, Fred!",
+        "rewriteHint": "Simplify to: 'I stopped dreaming now, and he is... Oh, hello, Fred!' or 'I woke up now, and he's... Oh, hello, Fred!'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'Opulent' is above B2; sentence is otherwise fine.",
+        "quote": "surrounded by opulent decorations",
+        "rewriteHint": "Use 'rich' or 'luxurious' instead of 'opulent': 'surrounded by rich decorations'."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and 'exquisite' may be slightly high, but mainly the sentence is dense.",
+        "quote": "You like the glassware? It's exquisite, isn't it? The artist who created it was a master.",
+        "rewriteHint": "Split into shorter sentences: 'You like the glassware? It's beautiful, isn't it? The artist who made it was a master.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Latin phrase 'Ave Maria stella' may need context; sentence is otherwise okay but 'goblet' could be 'glass'.",
+        "quote": "The Cardinal's goblet broke, and the Pope laughed, saying it was a sign that the Cardinal was alone in his thoughts.",
+        "rewriteHint": "Replace 'goblet' with 'glass' and simplify: 'The Cardinal's glass broke, and the Pope laughed, saying it was a sign that the Cardinal was alone in his thoughts.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'Epitaph' is above B2; sentence is long and complex.",
+        "quote": "The Pope laughed, saying he would eat it himself, and then he would be poisoned, leaving the Cardinal with a 'fool' as an epitaph.",
+        "rewriteHint": "Simplify: 'The Pope laughed and said he would eat it himself. Then he would be poisoned, and people would write \"fool\" on his grave.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'Bergamot' is unfamiliar; sentence is otherwise okay.",
+        "quote": "The Cardinal looked pale, and the Pope told him to take a silver cup and some bergamot to purify his blood.",
+        "rewriteHint": "Keep 'bergamot' but add a simple gloss or replace with 'a special fruit': '...take a silver cup and some bergamot (a kind of fruit) to clean his blood.'"
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Poetic and abstract; 'Fiend' and 'age-old wars' may be unclear.",
+        "quote": "It was not when I stood up for my age-old wars and faced the Fiend.",
+        "rewriteHint": "Simplify: 'It was not when I fought my old battles and faced the Devil.'"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Complex metaphor and 'blusterings' is above B2.",
+        "quote": "For all the blusterings of Hell, I kept my soul intact.",
+        "rewriteHint": "Rewrite: 'Even with all Hell's noise and threats, I kept my soul safe.'"
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Poetic and abstract; 'counsels' is archaic.",
+        "quote": "But then the grass began to whisper things to me, and every tree became an elf, grinning and chuckling with counsels.",
+        "rewriteHint": "Simplify: 'But then the grass began to whisper to me, and every tree became an elf, grinning and laughing with advice.'"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Repetitive and confusing phrase 'beating and dinning at my head'.",
+        "quote": "Birds and beasts all said the same thing, beating and dinning at my head: \"Beating and dinning at my head.\"",
+        "rewriteHint": "Rewrite: 'Birds and animals all said the same thing, over and over in my head: \"What if you had done it?\"'"
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'Gutter-searcher' is an unusual compound and may confuse B2 readers.",
+        "quote": "Or you, you gutter-searcher, tell me where you found me yesterday!",
+        "rewriteHint": "Replace with a simpler insult: 'Or you, you street rat, tell me where you found me yesterday!'"
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'Opulent' again; sentence is fine otherwise.",
+        "quote": "surrounded by the opulent decorations",
+        "rewriteHint": "Use 'rich' or 'luxurious': 'surrounded by the rich decorations'."
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Abstract phrase 'fragility of life' may be slightly high but acceptable; sentence is okay.",
+        "quote": "The Pope's words hung in the air, a reminder of the fragility of life.",
+        "rewriteHint": "Simplify: 'The Pope's words stayed in the air, reminding them how fragile life is.'"
+      }
+    ],
+    "mustKeep": [
+      "Narrator's dream of being thrown sideways and lying against an elm tree",
+      "Narrator waking from a doze waiting for Bill",
+      "Fred's arrival and the line 'YOU ARE DEAD'",
+      "The Pope and the Cardinal of Capua at a table with opulent decorations",
+      "The Cardinal's peacock with vibrant feathers",
+      "The Pope praising the Cardinal's glassware from Venice and statue of a dancing faun",
+      "The goblet breaking after 'Ave Maria stella'",
+      "The Pope offering a silver cup and bergamot",
+      "The Pope joking about being poisoned and the epitaph 'fool'",
+      "The narrator's reflection on temptation, the Fiend, and the Beast within",
+      "The whispering grass, trees as elves, and the repeating question 'WHAT IF YOU'D DONE IT?'",
+      "The final scene of the Pope and Cardinal sitting in silence at sunset"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear and B2-appropriate",
+      "Avoid archaic or highly poetic vocabulary unless essential to plot",
+      "Do not add new plot events or characters",
+      "Do not remove the dreamlike or reflective tone entirely",
+      "Keep dialogue lines as direct speech",
+      "Do not simplify proper names or titles (Pope, Cardinal of Capua, Bill, Fred)"
+    ],
+    "summary": "The text has strong B2-level narrative content and clear plot beats, but several sentences are too complex or poetic for B2 (e.g., 'blusterings of Hell', 'gutter-searcher', 'beating and dinning at my head', 'counsels'). Some archaic or abstract vocabulary ('epitaph', 'bergamot', 'rejuvenated', 'opulent') may need simplification or glossing. The Pope/Cardinal scene is mostly accessible but has a few dense sentences. Rewrite only the flagged sentences to simpler B2 English; keep the plot, characte",
+    "checkedAt": "2026-12-15T16:04:10.138Z",
+    "judgeModel": "deepseek-chat"
   }
 }

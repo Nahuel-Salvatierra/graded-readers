@@ -14,11 +14,141 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T04:46:24.606Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and abstract nouns; may be dense for B2.",
+        "quote": "having the respect of his fellow servants and the satisfaction of being mistaken for a member of the elite was not enough",
+        "rewriteHint": "Split into two sentences: 'Walters had the respect of his fellow servants. He was often mistaken for a member of the elite, but this was not enough for him.'"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Very long sentence with three parallel 'of' phrases; complex for B2.",
+        "quote": "He wanted to experience the pleasure of enjoying the delicious meal he had ordered, of sitting among the people he had served, and of completing the deception he had been practicing.",
+        "rewriteHint": "Break into shorter sentences: 'He wanted to enjoy the delicious meal he had ordered. He wanted to sit among the people he had served. He also wanted to complete the deception he had been practicing.'"
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Very long list of dishes with some low-frequency food terms (caviare, Johannisberger Cabinet, oyster crabs) that may be unfamiliar.",
+        "quote": "Little Neck clams and Chablis, followed by pea-soup, caviare on toast, oyster crabs with Johannisberger Cabinet, calves' brains and rice, cold asparagus with French dressing, Camembert cheese, and Turkish coffee",
+        "rewriteHint": "Keep the list but simplify or gloss unfamiliar items: e.g., 'caviare (fish eggs)', 'oyster crabs (a seafood dish)', and 'Johannisberger Cabinet (a type of white wine)'. Consider breaking the list into two sentences."
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Telegram-style note is intentionally fragmented; B2 learners may need a brief explanation.",
+        "quote": "Dinner off called out town send clothes and things after me to Young's Boston.",
+        "rewriteHint": "Keep the note as is, but add a short introductory sentence like 'The note was written in a hurry, so it was not in full sentences.'"
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": true
+      },
+      {
+        "index": 26,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Walters",
+      "Delmonico's",
+      "Mr. Van Bibber",
+      "the note cancelling dinner",
+      "Walters deciding to dine alone as a gentleman",
+      "the detailed dinner order",
+      "the theme of Walters being mistaken for an elite"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or poetic metaphors beyond the original",
+      "do not change the telegram note's fragmented style",
+      "keep the formal, slightly old-fashioned tone",
+      "do not add new plot events"
+    ],
+    "summary": "The text is well-suited to B2 learners overall: vocabulary is mostly accessible, sentence structures are varied but clear, and the narrative is engaging. A few sentences are long or contain slightly advanced/archaic phrasing (e.g., 'well-versed', 'caviare', 'Johannisberger Cabinet', 'Vain and idle thoughts came to him and went again') that may need simplification or glossing. The telegram-style note is intentionally fragmented and should be kept as is, perhaps with a brief explanation. Leave mos",
+    "checkedAt": "2026-12-15T16:06:07.589Z",
+    "judgeModel": "deepseek-chat"
   }
 }

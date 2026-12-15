@@ -9,11 +9,152 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T04:57:58.045Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Long sentence with slightly complex phrasing ('turn me into a dog catcher,' 'entirely selfless') and multiple clauses.",
+        "quote": "I think there's a tendency among the young men here to turn me into a dog catcher. I'm not sure if this is entirely selfless.",
+        "rewriteHint": "Split into shorter sentences and clarify: 'The young men here seem to want to make me their dog catcher. I am not sure their reasons are completely unselfish.'"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Very long sentence with several clauses and a slightly formal structure.",
+        "quote": "I appreciate their reasons for not wanting to stay indoors and teach the girls how to play billiards, but I'm willing to take the risk of catching pneumonia to oblige the mistress of the house.",
+        "rewriteHint": "Break into two sentences: 'I understand why they do not want to stay indoors and teach the girls billiards. But I am willing to risk catching pneumonia to please the mistress of the house.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'Sporting spirit' is idiomatic and may be unclear at B2.",
+        "quote": "If any of you have some sporting spirit, you can name the amount.",
+        "rewriteHint": "Replace with simpler wording: 'If any of you are willing to take a risk, you can name the amount.'"
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'Chip in' is an idiom; sentence is otherwise fine.",
+        "quote": "each of them would chip in fifty dollars",
+        "rewriteHint": "Use 'each of them would contribute fifty dollars' or 'each of them would pay fifty dollars.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'Equestrian statue in ice' is a slightly literary metaphor; 'collie dog' may need context.",
+        "quote": "I'm not going to turn into an equestrian statue in ice for anybody's collie dog.",
+        "rewriteHint": "Simplify: 'I am not going to freeze like a statue in ice for anyone's dog.'"
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'Soliloquized' is a low-frequency literary verb.",
+        "quote": "he soliloquized",
+        "rewriteHint": "Replace with 'he said to himself.'"
+      }
+    ],
+    "mustKeep": [
+      "Van Bibber",
+      "Miss Arnett",
+      "the Arnetts",
+      "the bet of one hundred dollars",
+      "the pool of fifty dollars each",
+      "the dog cart and horse",
+      "the search through snow and downs",
+      "Van Bibber giving up at four o'clock",
+      "Van Bibber hiding in his room",
+      "the four riders returning without the dog",
+      "the servant's report that Van Bibber went out on foot"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid idioms and poetic metaphors",
+      "do not change the plot or character names",
+      "do not add new events or dialogue",
+      "keep the humorous, ironic tone",
+      "do not simplify basic vocabulary unnecessarily"
+    ],
+    "summary": "The text is largely appropriate for B2: clear narrative, manageable vocabulary, and mostly straightforward sentence structure. A few sentences are long or contain slightly literary/idiomatic phrasing (e.g., 'sporting spirit,' 'equestrian statue in ice,' 'soliloquized') that may need light simplification. Keep the plot, character names, and humorous tone; do not rewrite sentences that are already clear at B2.",
+    "checkedAt": "2026-12-15T16:06:23.206Z",
+    "judgeModel": "deepseek-chat"
   }
 }

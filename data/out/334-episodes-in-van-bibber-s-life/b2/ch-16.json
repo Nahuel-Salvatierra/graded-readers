@@ -14,11 +14,123 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T05:03:33.080Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Opening dialogue is unattributed and 'sporting blood' is an idiom that may confuse B2 readers.",
+        "quote": "Well, he's got sporting blood",
+        "rewriteHint": "Make the speaker clear and replace the idiom, e.g., 'Well, he has courage in him, and he'll need to keep it strong if he wants to survive.'"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'like a sculpture made of marble' is a slightly literary simile; acceptable but could be simpler.",
+        "quote": "like a sculpture made of marble",
+        "rewriteHint": "Consider 'like a white marble statue' or 'as still as a statue.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Long sentence with several participial phrases; slightly dense for B2.",
+        "quote": "came a black, bedraggled animal on four legs, limping painfully, and lifting its feet as if they were heavy",
+        "rewriteHint": "Split or simplify, e.g., 'a black, wet animal came across the lawn on four legs. It was limping painfully and lifting its feet as if they were heavy.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and 'sympathetic tones'; can be split for clarity.",
+        "quote": "He heard the murmurs of voices in the drawing-room and the sympathetic tones of the women",
+        "rewriteHint": "Split into two sentences: 'He heard voices in the drawing-room. The women sounded sorry for the men.'"
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Long sentence with several clauses; 'snarled and snapped' is fine but the sentence is dense.",
+        "quote": "The collie sprang first to one side and then to the other, and snarled and snapped; but Van Bibber was excited by the chase",
+        "rewriteHint": "Split into two sentences: 'The collie sprang from side to side and snarled and snapped. But Van Bibber was excited by the chase, so he plunged forward recklessly and tackled the dog.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Very long sentence with a confusing time clause at the end.",
+        "quote": "while the minute-hand was at a minute to eight o'clock",
+        "rewriteHint": "Simplify the ending, e.g., '...just as the people were lining up for dinner. It was one minute to eight.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'If I did, you'd say I was trying to show off, and I never boast' is slightly convoluted.",
+        "quote": "If I did, you'd say I was trying to show off, and I never boast about the things I do.",
+        "rewriteHint": "Simplify, e.g., 'If I told you, you would say I was showing off. And I never boast about what I do.'"
+      }
+    ],
+    "mustKeep": [
+      "Van Bibber",
+      "the collie dog",
+      "Miss Arnett",
+      "Duncan",
+      "the bet about catching the dog before eight o'clock",
+      "the snowy lawn and moonlight setting",
+      "Van Bibber tackling the dog and returning just in time",
+      "Van Bibber refusing to reveal where he found the dog"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid idioms and poetic metaphors",
+      "do not change character names or plot order",
+      "do not add new events or dialogue",
+      "keep dialogue punctuation simple and clear"
+    ],
+    "summary": "The text is generally well suited to B2 readers: clear narrative, manageable vocabulary, and mostly straightforward sentence structure. A few sentences are long or contain slightly literary or ambiguous phrasing (e.g., 'sporting blood,' 'like a sculpture made of marble,' the final boast line, and the opening dialogue attribution). Light simplification of those spots would improve clarity without changing the story. Leave the majority of sentences as they are.",
+    "checkedAt": "2026-12-15T16:06:27.352Z",
+    "judgeModel": "deepseek-chat"
   }
 }

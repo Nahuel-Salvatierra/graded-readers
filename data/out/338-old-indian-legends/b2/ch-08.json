@@ -14,11 +14,127 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T06:41:18.677Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'sent him sprawling to the ground' uses an advanced verb/adverb combination that may be unclear at B2.",
+        "quote": "sent him sprawling to the ground",
+        "rewriteHint": "Replace with 'knocked him to the ground' or 'pushed him down hard'."
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'buffalo blood' is culturally specific and may need a brief gloss for B2 learners.",
+        "quote": "a piece of buffalo blood",
+        "rewriteHint": "Keep the term but add a short gloss, e.g. 'a piece of dried buffalo blood (a sacred food)'."
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'Dakota brave' is culturally specific; 'brave' as a noun may confuse B2 readers.",
+        "quote": "a Dakota brave appeared",
+        "rewriteHint": "Add a brief gloss, e.g. 'a Dakota brave (a Native American warrior)'."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'avenger' is a low-frequency word for B2.",
+        "quote": "his avenger",
+        "rewriteHint": "Replace with 'the one who would help him' or 'his rescuer'."
+      }
+    ],
+    "mustKeep": [
+      "father badger",
+      "mother badger",
+      "badger babies",
+      "big black bear",
+      "bear's youngest cub",
+      "buffalo blood",
+      "sacred stones",
+      "Great Spirit",
+      "Dakota brave",
+      "magic arrow and quiver",
+      "the badger's hut",
+      "the bear's refusal to share food"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep the simple past narrative tense",
+      "do not add new characters or events",
+      "keep cultural terms but allow a short gloss if needed"
+    ],
+    "summary": "The text is well suited to B2: clear narrative, mostly simple-to-moderate sentences, and accessible vocabulary. A few phrases are slightly advanced or culturally specific ('sent him sprawling', 'buffalo blood', 'Dakota brave', 'avenger') and could use brief glossing or light simplification, but the story flows well. Leave the plot and sentence structure largely intact; only soften a handful of dense phrases.",
+    "checkedAt": "2026-12-15T16:06:33.265Z",
+    "judgeModel": "deepseek-chat"
   }
 }

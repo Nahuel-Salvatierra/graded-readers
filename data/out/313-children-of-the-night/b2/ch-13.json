@@ -18,11 +18,138 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T05:54:34.978Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'one of the popular sort' is vague and slightly dated; B2 readers may not grasp the meaning.",
+        "quote": "one of the popular sort",
+        "rewriteHint": "Rewrite as 'a popular man' or 'a man who was well liked'."
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'things were not what they seemed' is idiomatic and abstract; the referent is unclear.",
+        "quote": "things were not what they seemed",
+        "rewriteHint": "Make it concrete, e.g. 'I realized that I had misunderstood what was happening'."
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the narrator's shame and anger after betraying self-respect for a traitor",
+      "the devil's voice and the narrator following it",
+      "the narrator's plan to conquer death",
+      "the night city scene with flashing windows and pulsing pavements",
+      "the popular, deceptive man in the bar",
+      "the narrator's memory of shooting the man in the back",
+      "the man found dead on the floor",
+      "the reflection that heaven and hell mix and people may follow desire over conscience",
+      "the uncertain, open ending about tomorrow"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid idioms and poetic metaphors",
+      "do not add new plot events or characters",
+      "do not change the first-person reflective voice",
+      "do not raise vocabulary above B2 with rare or literary words",
+      "keep the elliptical ending but make it understandable"
+    ],
+    "summary": "The text is broadly suitable for B2: vocabulary is mostly accessible and the reflective, first-person narration is clear. Main weaknesses are repetitive emotion stacking ('a sense of X and Y' appears many times), a few slightly vague or abstract sentences, and the elliptical ending ('Tomorrow... tomorrow...'). A rewriter should vary the repeated 'sense of' phrasing, clarify vague references (e.g., 'the popular sort', 'things were not what they seemed'), and keep the plot and voice intact. Do not",
+    "checkedAt": "2026-12-15T16:05:22.232Z",
+    "judgeModel": "deepseek-chat"
   }
 }

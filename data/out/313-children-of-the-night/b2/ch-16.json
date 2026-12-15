@@ -14,11 +14,160 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T06:03:09.776Z",
-    "judgeModel": "provisional"
+    "approvalPct": 58,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Abstract and slightly poetic phrasing ('searching rays of wisdom', 'pierce through this mist') may be unclear for B2.",
+        "quote": "the searching rays of wisdom can pierce through this mist",
+        "rewriteHint": "Use plainer wording, e.g. 'wisdom can clear away this mist, and we may begin to wonder...'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Long, abstract sentence with 'transcend our own mortality', which is above B2 clarity.",
+        "quote": "our words can transcend our own mortality",
+        "rewriteHint": "Simplify to 'our words can live on after we die' and split the sentence into two shorter ones."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'indissoluble truth' is a rare, advanced word for B2.",
+        "quote": "a deeper, indissoluble truth",
+        "rewriteHint": "Replace with 'a deeper truth that cannot be broken' or 'a lasting truth'."
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'the night will never come, and sorrow is not always' is grammatically odd and unclear.",
+        "quote": "the night will never come, and sorrow is not always",
+        "rewriteHint": "Rewrite clearly, e.g. 'dark times will not last forever, and sorrow does not stay with us always'."
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'The prophet of dead words' is a confusing metaphor for B2 readers.",
+        "quote": "The prophet of dead words",
+        "rewriteHint": "Explain plainly, e.g. 'A person who only repeats old, empty words is trapped in the past'."
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'work with unseen implements' is vague and poetic.",
+        "quote": "we must work with unseen implements",
+        "rewriteHint": "Replace with a concrete idea, e.g. 'we must use tools we cannot see, such as wisdom and intuition'."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'curse the dawn' and 'fundamental blunder' are slightly literary/advanced.",
+        "quote": "We often curse the dawn",
+        "rewriteHint": "Use simpler wording, e.g. 'We often complain about the new day and regret the passing of time. This is a serious mistake...'."
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'Forebodings' and 'the clean seer of ages' are too obscure for B2.",
+        "quote": "the master of the moment, the clean seer of ages",
+        "rewriteHint": "Replace with plain terms, e.g. 'a wise person who sees clearly' and 'bad feelings about the future'."
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'shriek to live' and 'the ghost of human breath' are unclear and poetic.",
+        "quote": "We often shriek to live",
+        "rewriteHint": "Rewrite plainly, e.g. 'We often cry out just to survive, but true living is more than existing...' and replace 'the ghost of human breath' with 'old fears and habits'."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "This paragraph is an exact duplicate of an earlier one.",
+        "quote": "The human experience is one of constant flux and change",
+        "rewriteHint": "Delete the repeated paragraph or replace it with a short, new concluding sentence."
+      },
+      {
+        "index": 23,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the idea that shame and doubt cloud our perception of truth",
+      "wisdom piercing through the mist of doubt",
+      "friendship requiring inner strength and resilience",
+      "the 'best friend' within ourselves",
+      "connection to a deeper truth that brings comfort and guidance",
+      "redemption and renewal amid suffering and loss",
+      "the need to be present in the moment instead of clinging to the past",
+      "the speaker standing alone by the windy docks",
+      "the vessel that has sailed away and the wake between the speaker and a friend",
+      "the divine presence underlying ordinary life",
+      "boys growing from romantic idealism toward a sense of reality"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no idioms or archaic expressions",
+      "no poetic metaphors that obscure meaning",
+      "do not add new plot content or characters",
+      "keep the reflective, essay-like tone",
+      "do not repeat the same paragraph twice"
+    ],
+    "summary": "The text is mostly readable at B2, but several sentences use abstract, poetic or archaic phrasing that is above or unclear for B2 learners (e.g. 'indissoluble truth', 'unseen implements', 'the ghost of human breath', 'clean seer of ages', 'shriek to live'). Fix these by replacing them with plain, concrete B2 vocabulary and shorter clauses. Also remove the exact repeated paragraph about 'constant flux and change'. Leave the clear, well-formed sentences about shame, doubt, friendship, courage and ",
+    "checkedAt": "2026-12-15T16:05:53.471Z",
+    "judgeModel": "deepseek-chat"
   }
 }

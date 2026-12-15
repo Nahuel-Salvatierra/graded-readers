@@ -9,11 +9,121 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T04:55:12.890Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Long sentence with abstract phrasing ('general feeling', 'gloom of Miss Arnett') that may be dense for B2.",
+        "quote": "the general feeling among the guests was one of relief, but this was soon replaced by the gloom of Miss Arnett",
+        "rewriteHint": "Split into two shorter sentences: 'At first, the guests felt relieved. But soon Miss Arnett became very sad, and she could think of nothing but finding her dog.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'joint purse' is an idiom/dated expression; 'grief and irritability' is slightly abstract.",
+        "quote": "contribute to a joint purse",
+        "rewriteHint": "Replace with 'give money together to help find the dog' and simplify 'grief and irritability' to 'sadness and bad mood'."
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and 'couldn't have gone' structure; slightly complex for B2.",
+        "quote": "I'm sure he can't have gone far, or if he's been stolen, the people who took him couldn't have gone very far away either.",
+        "rewriteHint": "Simplify to: 'He can't have gone far. And if someone stole him, they can't have gone far either.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'rise to the occasion' is an idiom; 'full of ideas' is fine but the idiom may confuse B2 learners.",
+        "quote": "show how full of ideas you are and rise to the occasion",
+        "rewriteHint": "Replace with 'show how clever you are and take on the challenge'."
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'nettled' is a low-frequency literary word; 'posed as being clever' is slightly idiomatic.",
+        "quote": "The suggestion of scorn in her speech nettled Van Bibber.",
+        "rewriteHint": "Use 'The scorn in her voice annoyed Van Bibber.' and change 'posed as being clever' to 'pretended to be clever'."
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Long sentence with 'isn't a particularly easy thing to do successfully' — wordy and slightly awkward.",
+        "quote": "finding a lost dog with all Long Island to search isn't a particularly easy thing to do successfully",
+        "rewriteHint": "Simplify to: 'finding a lost dog when you have all of Long Island to search is not easy.'"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'take a dare like that' is an idiom; 'back you' in next sentence is also idiomatic but common.",
+        "quote": "I didn't suppose you'd take a dare like that",
+        "rewriteHint": "Change to 'I didn't think you would accept a challenge like that.'"
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'I'll back you to find him' uses 'back' as a verb meaning 'support', which may be unclear.",
+        "quote": "I'll back you to find him if you try.",
+        "rewriteHint": "Change to 'I'll support you if you try to find him.'"
+      }
+    ],
+    "mustKeep": [
+      "Van Bibber",
+      "Travers",
+      "Southampton, Long Island",
+      "Miss Arnett",
+      "Duncan the Scotch collie",
+      "the dog disappears",
+      "guests feel relief then gloom",
+      "house-party proposes a joint purse",
+      "Miss Arnett challenges Van Bibber to find the dog",
+      "Van Bibber feels scorned and responds cautiously",
+      "other men dare/back Van Bibber"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid idioms and slang where possible",
+      "no poetic metaphors",
+      "keep dialogue natural and direct",
+      "do not change character names or plot order"
+    ],
+    "summary": "The text is generally suitable for B2 readers: vocabulary is mostly accessible and the plot is clear. A few sentences are long or contain slightly literary/idiomatic phrasing (e.g., 'nettled', 'rise to the occasion', 'take a dare', 'joint purse') that may need light simplification. Leave the clear narrative sentences and dialogue mostly unchanged; only break up or simplify the noted sentences.",
+    "checkedAt": "2026-12-15T16:06:19.078Z",
+    "judgeModel": "deepseek-chat"
   }
 }

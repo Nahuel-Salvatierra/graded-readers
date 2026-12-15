@@ -14,11 +14,111 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T06:39:47.778Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'parched' is low-frequency and slightly literary for B2",
+        "quote": "The bear's black nose was dry and parched",
+        "rewriteHint": "Replace 'parched' with a simpler word, e.g. 'dry and cracked' or 'very dry'."
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'How, how, friend!' is an archaic greeting that may confuse learners",
+        "quote": "How, how, friend!",
+        "rewriteHint": "Use a plain greeting such as 'Hello, hello, friend!' or 'Welcome, friend!'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'hither' is archaic and not B2 vocabulary",
+        "quote": "I came hither",
+        "rewriteHint": "Replace 'I came hither' with 'I came here'."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'broiled' is uncommon; 'bed of coals' is slightly idiomatic",
+        "quote": "broiled it over a bed of coals",
+        "rewriteHint": "Use 'cooked it over the hot coals' or 'roasted it over the coals'."
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'hurled' is literary and less common at B2",
+        "quote": "He then hurled the badgers out",
+        "rewriteHint": "Replace 'hurled' with 'threw' or 'pushed'."
+      },
+      {
+        "index": 15,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Old father badger",
+      "Mother badger",
+      "the badger children",
+      "the large black bear",
+      "the painted food bag",
+      "the underground dwelling",
+      "the racks of red meat in the yard",
+      "the bear's daily visits and hospitality",
+      "the bear turning aggressive and throwing the badgers out"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid archaic words like 'hither'",
+      "avoid rare or literary verbs like 'hurled'",
+      "no idioms or poetic metaphors",
+      "keep the simple past narrative tense",
+      "do not add new characters or events"
+    ],
+    "summary": "The text is broadly suitable for B2 graded reading: vocabulary is mostly accessible, sentences are clear, and the plot is easy to follow. A few items need light simplification: archaic or unusual words ('hither', 'How, how', 'broiled', 'hurled', 'parched'), and one or two slightly dense sentences. Leave the plot, names, and most sentences unchanged; only soften the marked items.",
+    "checkedAt": "2026-12-15T16:06:30.381Z",
+    "judgeModel": "deepseek-chat"
   }
 }

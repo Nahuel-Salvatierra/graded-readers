@@ -18,11 +18,115 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T09:07:39.808Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'proud resolve' is slightly abstract and less common at B2",
+        "quote": "Despite his proud resolve",
+        "rewriteHint": "Replace with simpler wording such as 'Despite his strong determination' or 'Although he was determined'."
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Simile 'like a window into' is slightly literary but acceptable; could be simplified",
+        "quote": "His poetry was like a window into the beauty and wonder of the world",
+        "rewriteHint": "Consider 'His poetry showed the beauty and wonder of the world' for a more direct B2 sentence."
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Repetition of 'continues to' across nearby sentences reduces variety",
+        "quote": "his work continues to be celebrated and admired",
+        "rewriteHint": "Vary with 'his work is still celebrated and admired' or 'people still celebrate and admire his work'."
+      },
+      {
+        "index": 18,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "George Augustus Clough",
+      "Liverpool",
+      "November 5th, 1843",
+      "age 22",
+      "Stranger's Fever",
+      "his brother's epitaph",
+      "Francis II, King of Naples",
+      "John Keats"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid idioms and poetic metaphors",
+      "do not add new historical details",
+      "keep vocabulary within B2 range",
+      "do not change names or dates"
+    ],
+    "summary": "The text is generally well suited to B2: clear vocabulary, moderate sentence length, and accessible ideas. A few phrases are slightly abstract or repetitive (e.g., 'proud resolve', 'plotting of others', repeated 'continues to'), and some sentences could be tightened. Leave the main content and names unchanged; make only light edits for clarity and variety.",
+    "checkedAt": "2026-12-15T15:55:31.499Z",
+    "judgeModel": "deepseek-chat"
   }
 }

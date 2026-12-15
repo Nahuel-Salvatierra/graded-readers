@@ -14,11 +14,128 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T10:46:53.104Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The comparison 'their \"fangs\" carved with tiny channels' is confusing because the antecedent (the vials/poisons) is unclear and the metaphor is strained.",
+        "quote": "their \"fangs\" carved with tiny channels that allow the blood to flow easily",
+        "rewriteHint": "Clarify the subject and simplify: 'The vials seem to move slowly, like deadly insects, and their narrow necks look like fangs that let the poison flow out easily.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Awkward punctuation and phrasing: 'a strange, stillness' has an unnecessary comma and reads unnaturally.",
+        "quote": "I felt a strange, stillness",
+        "rewriteHint": "Change to 'I felt a strange stillness' or 'I felt strangely calm'."
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "The simile 'like silk flowing over the universe' is abstract and slightly poetic for B2.",
+        "quote": "like silk flowing over the universe",
+        "rewriteHint": "Simplify to a concrete comparison: 'The light was cold and clear, like soft silk spread across the sky.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'Under the influence of that night' is an idiom-like phrase that may confuse B2 learners.",
+        "quote": "as if I'm still under the influence of that night on the hill",
+        "rewriteHint": "Rephrase plainly: 'as if that night on the hill is still affecting me'."
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the narrator (unnamed first-person voice)",
+      "the master",
+      "the shelf of poisons (strychnine, arsenic)",
+      "the yellow pot of honey from Mount Hybla",
+      "the memory of the night on the hill",
+      "the narrator waiting for the master's return",
+      "the pastilles and rising smoke",
+      "the walk home over the moor",
+      "the master's approaching footsteps"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang",
+      "no poetic metaphors beyond simple comparisons",
+      "keep first-person present-tense narration",
+      "do not add new characters or events",
+      "keep vocabulary at B2 level, not C1"
+    ],
+    "summary": "The text is mostly well-suited to B2: vocabulary is largely accessible, sentences are clear, and the narrative is coherent. A few sentences contain awkward or slightly abstract phrasing ('a strange, stillness', 'like silk flowing over the universe', 'under the influence of that night') that could be simplified for smoother B2 reading. Leave the vivid but clear imagery and the plot beats intact; only fix the noted sentences.",
+    "checkedAt": "2026-12-15T16:03:42.493Z",
+    "judgeModel": "deepseek-chat"
   }
 }

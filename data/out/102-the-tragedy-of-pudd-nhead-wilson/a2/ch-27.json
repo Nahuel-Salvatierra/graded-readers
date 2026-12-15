@@ -8,12 +8,84 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 2,
-    "summary": "Rewritten; awaiting CEFR judge.",
-    "checkedAt": "2026-12-04T22:37:49.355Z",
-    "judgeModel": "provisional"
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "\"hyphenated\" is above A2 and is not explained",
+        "quote": "They make the word \"low-down\" hyphenated.",
+        "rewriteHint": "Use simpler words: They put a hyphen in the word \"low-down\". A hyphen is a short line (-)."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "\"ornery\" and \"hound\" are low-frequency words for A2",
+        "quote": "like an ornery low-down hound",
+        "rewriteHint": "Keep the quote but add a short gloss, e.g. \"ornery\" means bad-tempered, and a hound is a dog."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "\"sha'n't\" and \"let on\" are old-fashioned and hard for A2",
+        "quote": "but if he doesn't I sha'n't let on",
+        "rewriteHint": "Keep the quote, then add: \"sha'n't\" means \"will not\", and \"let on\" means \"tell anyone\"."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "This paragraph repeats the page 189 paragraph almost word for word",
+        "quote": "The editor looks at page 188.",
+        "rewriteHint": "Delete the duplicate, or change it to a short new fact, e.g. The editor also checks page 188. The word \"low-down\" is the same there."
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "\"hyphenated\" again, and the sentence is a bit long",
+        "quote": "They see that the word \"low-downest\" is also hyphenated on pages 241 and 243.",
+        "rewriteHint": "Split it: They see the word \"low-downest\" on pages 241 and 243. It also has a hyphen."
+      }
+    ],
+    "mustKeep": [
+      "the editor",
+      "page 182",
+      "page 184",
+      "page 189",
+      "page 188",
+      "pages 241 and 243",
+      "the word \"low-down\"",
+      "the word \"low-downest\"",
+      "the word \"hatching\"",
+      "the word \"sha'n't\""
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang explanations beyond a short gloss",
+      "do not add new plot events",
+      "keep the simple present tense",
+      "do not merge the page 189 and page 188 paragraphs into one long sentence"
+    ],
+    "summary": "The text is short, repetitive, and mostly A2-friendly: simple present tense, short sentences, clear actions. The main problems are a few hard words (\"hyphenated\", \"ornery\", \"sha'n't\", \"let on\") and a repeated paragraph about page 188 that duplicates page 189. Fix those small points and leave the rest alone.",
+    "checkedAt": "2026-12-15T15:54:10.215Z",
+    "judgeModel": "deepseek-chat"
   },
   "originalText": "On Page 182, changed period after hatching to question mark in the sentence: What could be hatching. On Page 184, remove comma after sha'n't, in the clause: but if he doesn't, I sha'n't, let on. On Page 189, low-down is hyphenated and split between two lines for spacing. On Page 188, low-down is spelled with a hyphen, and on pages 241 and 243 low-downest is also hyphenated. There is no occurrence of lowdown. We transcribed low-down with a hyphen: like a ornery low-down hound!"
 }

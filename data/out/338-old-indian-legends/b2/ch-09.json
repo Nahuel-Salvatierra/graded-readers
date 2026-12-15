@@ -14,11 +14,118 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T06:42:23.592Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'holding his hand on his thigh' is an odd, unclear posture for B2 readers",
+        "quote": "holding his hand on his thigh",
+        "rewriteHint": "Replace with a clearer action, e.g. 'with one hand resting on his leg' or 'standing with his hands on his hips'."
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'burned with a steady fire' is a poetic metaphor that may confuse B2 learners",
+        "quote": "his black eyes burned with a steady fire",
+        "rewriteHint": "Simplify to 'his black eyes were bright and steady' or 'his black eyes showed strong anger'."
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'Ahow!' is an unusual exclamation and may be unclear",
+        "quote": "\"Ahow!\" he cried",
+        "rewriteHint": "Use a familiar exclamation such as '\"Ah!\"' or '\"Oh no!\"' or explain it as a cry of fear."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "The sentence mixes action and direct speech awkwardly; 'trembling, \"Everyone, come out!\"' is grammatically unclear",
+        "quote": "gasping for breath and trembling, \"Everyone, come out!\"",
+        "rewriteHint": "Split into two sentences: 'He was gasping for breath and trembling. \"Everyone, come out!\" he shouted.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the father badger",
+      "the young avenger",
+      "the bear",
+      "the knife for cutting meat from the deer",
+      "the avenger's demand to return the dwelling",
+      "the bears fleeing to the forest",
+      "the badgers returning home singing and laughing",
+      "the avenger leaving to travel across the earth"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid idioms and poetic metaphors",
+      "do not change character names or plot order",
+      "do not add new characters or events",
+      "keep dialogue simple and direct"
+    ],
+    "summary": "The text is well suited to B2 graded reading: clear narrative, mostly simple-to-moderate sentences, and understandable vocabulary. A few phrases are slightly literary or ambiguous for B2 learners (e.g., 'holding his hand on his thigh', 'burned with a steady fire', 'Ahow!', 'gasping for breath and trembling, \"Everyone, come out!\"'). Fix only those spots by simplifying or clarifying; leave the rest of the plot and the straightforward sentences unchanged.",
+    "checkedAt": "2026-12-15T16:06:36.316Z",
+    "judgeModel": "deepseek-chat"
   }
 }

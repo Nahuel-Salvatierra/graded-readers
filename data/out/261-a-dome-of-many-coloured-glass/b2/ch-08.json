@@ -30,11 +30,155 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T08:49:49.231Z",
-    "judgeModel": "provisional"
+    "approvalPct": 58,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'swinging censer' and 'sanctifying' are rare/religious vocabulary beyond B2.",
+        "quote": "like a swinging censer, filling the air with its fragrance as a way of sanctifying and blessing our night together",
+        "rewriteHint": "Rewrite as: 'The garden you love seems to fill the air with its scent, like a blessing on our night together.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'worship you like a priest before a sacred shrine' is a religious metaphor that may confuse B2 readers.",
+        "quote": "I worship you like a priest before a sacred shrine",
+        "rewriteHint": "Simplify to: 'I love and honour you as if you were something sacred.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'weave through fields like a shuttle' uses an unfamiliar craft term.",
+        "quote": "They weave through fields like a shuttle",
+        "rewriteHint": "Rewrite as: 'They move back and forth through the fields like a thread on a loom' or simply 'They wind through the fields.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'Persian dome, covered with colorful carpets' is a dense, culturally specific image.",
+        "quote": "like a Persian dome, covered with colorful carpets",
+        "rewriteHint": "Simplify to: 'like a beautiful carpet full of colours' or 'like a richly decorated hall.'"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'Every brook is carrying a fleet of leaves, like a rainbow' mixes two images awkwardly.",
+        "quote": "Every brook is carrying a fleet of leaves, like a rainbow",
+        "rewriteHint": "Rewrite as: 'Every stream is carrying a crowd of leaves in many colours, like a rainbow.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'curling their length along' is poetic and unclear for B2.",
+        "quote": "curling their length along",
+        "rewriteHint": "Rewrite as: 'winding along the land' or 'stretching and bending along the land.'"
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'The autumn pageant is passing by' uses 'pageant' in an abstract sense.",
+        "quote": "The autumn pageant is passing by",
+        "rewriteHint": "Rewrite as: 'The autumn show is passing by' or 'Autumn is passing by in all its colour.'"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'I see it as music, I hear it as light' is an abstract paradox hard for B2.",
+        "quote": "I see it as music, I hear it as light",
+        "rewriteHint": "Rewrite as: 'The song and the countryside feel like one thing to me, full of music and light.'"
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'opaline gates' and 'Castles of Dream' use rare vocabulary and a capitalized poetic phrase.",
+        "quote": "to the opaline gates of the Castles of Dream",
+        "rewriteHint": "Rewrite as: 'to the shining gates of the Castles of Dream' or 'to the bright gates of dream castles.'"
+      }
+    ],
+    "mustKeep": [
+      "the speaker and his beloved (dear/love)",
+      "the moonlit garden with night-blooming flowers",
+      "the speaker's need to hear that she loves him",
+      "the image of loving her like a priest before a shrine",
+      "the country of many roads connecting hills and streams",
+      "the roads set in his heart like a tune",
+      "the cow's bell, the brook with leaves, the rabbit",
+      "the autumn sky and the horse and dogs",
+      "the roads leading to the Castles of Dream"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no archaic or religious vocabulary such as 'sanctifying' or 'censer'",
+      "no rare or invented adjectives like 'opaline'",
+      "no abstract paradoxes such as 'I see it as music, I hear it as light'",
+      "keep the romantic, nostalgic tone but make images concrete",
+      "do not add new plot or characters"
+    ],
+    "summary": "The text is a lyrical, poetic piece with several passages that are too abstract, metaphorical, or archaic for B2 learners (e.g., 'swinging censer', 'sanctifying', 'opaline gates', 'I see it as music, I hear it as light'). The core ideas and imagery are fine, but the rewriter should simplify the most difficult metaphors and rare vocabulary into concrete B2-level English while keeping the romantic, nostalgic tone. Leave the clear, well-pitched sentences (the garden scents, the cow and rabbit scene",
+    "checkedAt": "2026-12-15T15:54:30.310Z",
+    "judgeModel": "deepseek-chat"
   }
 }

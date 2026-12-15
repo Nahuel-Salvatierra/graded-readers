@@ -9,11 +9,139 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T04:49:39.129Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'his master' is ambiguous and may confuse learners about who is speaking",
+        "quote": "the soft, careless drawl of his master",
+        "rewriteHint": "Replace 'his master' with a clearer reference, e.g. 'the voice of Walters, his servant' or 'the voice of the man who worked for him'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "The sentence is long and the pronoun references ('He', 'it') are unclear",
+        "quote": "He wondered who it could be, and then he turned to see Walters",
+        "rewriteHint": "Split into shorter sentences and clarify the subject, e.g. 'Van Bibber wondered who had eaten the dinner. Then he turned and saw Walters hiding behind a newspaper, looking guilty.'"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'His one moment of greatness' is slightly abstract and literary",
+        "quote": "His one moment of greatness was over",
+        "rewriteHint": "Simplify to something like 'His brief moment of importance was over' or 'His short moment of pride was over'."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'waistcoats and scarf-pins' may be unfamiliar vocabulary for B2 learners",
+        "quote": "all my waistcoats and scarf-pins",
+        "rewriteHint": "Keep the items but add a brief gloss or simplify, e.g. 'all my waistcoats and scarf-pins (his fine clothes and jewellery)'."
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'south of Washington Square' and 'elevated road' are culturally specific and may need clarification",
+        "quote": "south of Washington Square, except for a quick trip to the ferry on the elevated road",
+        "rewriteHint": "Add a short clarifying phrase, e.g. 'south of Washington Square (the area downtown), except for a quick trip to the ferry on the elevated railway'."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'drays' is an uncommon word for B2 learners",
+        "quote": "carts and drays tried to run him down",
+        "rewriteHint": "Replace 'drays' with a simpler term, e.g. 'carts and heavy wagons'."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'out of place' is fine, but the sentence is slightly long and could be split",
+        "quote": "The young men he knew seemed to be in a hurry and were amused by seeing him, making him feel very out of place.",
+        "rewriteHint": "Split into two sentences: 'The young men he knew seemed to be in a hurry. They were amused to see him, and this made him feel very out of place.'"
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'drew away, as if the man had a contagious disease' is a vivid comparison that may be slightly strong but is understandable; consider simplifying",
+        "quote": "as if the man had a contagious disease",
+        "rewriteHint": "Keep the idea but simplify, e.g. 'as if the man were dangerous' or 'as if the man had a serious illness'."
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Van Bibber",
+      "Walters",
+      "the café scene where Van Bibber orders a green mint and cigar",
+      "Walters hiding behind a newspaper and being sent back to Van Bibber's rooms",
+      "Walters leaving a note and the twenty-eight dollars",
+      "Van Bibber's remark about Walters being worth twenty-eight-dollar dinners",
+      "Van Bibber breaking his rule about not going downtown",
+      "the lawyer's request for a signature",
+      "the walk through City Hall Square and lower Broadway",
+      "the friend's advice to take the elevated from Park Place",
+      "the beggar from Chicago asking for money",
+      "Van Bibber giving the man a quarter"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid idioms and slang that are not explained",
+      "do not add new plot events or characters",
+      "do not change the order of events",
+      "keep dialogue natural and simple",
+      "do not use poetic or overly literary metaphors"
+    ],
+    "summary": "The text is broadly suitable for B2 graded reading: vocabulary is mostly accessible, sentences are of manageable length, and the narrative is clear. A few sentences are slightly dense or ambiguous (e.g., the 'master' reference, the 'elevated road' description, and the 'drays' vocabulary) and could be simplified or clarified. Leave the plot, character names, and most sentences unchanged; only light edits are needed for clarity and vocabulary support.",
+    "checkedAt": "2026-12-15T16:06:12.002Z",
+    "judgeModel": "deepseek-chat"
   }
 }

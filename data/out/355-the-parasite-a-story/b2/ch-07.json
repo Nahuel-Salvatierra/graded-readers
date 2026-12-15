@@ -14,11 +14,145 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T12:00:42.966Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Idiomatic phrase 'wrap my head around' is above B2 and informal for this narrator.",
+        "quote": "trying to wrap my head around what Miss Penclosa has been telling me",
+        "rewriteHint": "Replace with 'trying to understand what Miss Penclosa has been telling me'."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'on the verge of' is a set phrase that may be unfamiliar; sentence is otherwise fine.",
+        "quote": "I think I'm on the verge of something truly significant",
+        "rewriteHint": "Use 'I think I am close to something truly important' or 'I think something truly important is about to happen'."
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'strange and deep waters they explore' is a metaphor that may confuse B2 readers.",
+        "quote": "the strange and deep waters they explore",
+        "rewriteHint": "Rewrite plainly, e.g. 'the strange and difficult ideas they discuss'."
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Idiom 'let my imagination run away with me' is above B2.",
+        "quote": "let my imagination run away with me",
+        "rewriteHint": "Use 'let my imagination take control' or 'imagine too much'."
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Miss Penclosa",
+      "the narrator (a sceptic who values hard reasoning and fact)",
+      "Wilson",
+      "Wilson's wife",
+      "Agatha",
+      "the mesmeric sitting and the narrator being mesmerized",
+      "the vision of Miss Penclosa's eyes becoming mountain lakes",
+      "Note-book A and the recorded measurements",
+      "Binet and Ferre's 'Animal Magnetism'",
+      "the dates March 27-29"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid idioms and colloquial expressions",
+      "avoid poetic or overly literary metaphors",
+      "keep the first-person diary/narration style",
+      "do not add new plot events or characters",
+      "keep scientific terms simple and explained in context"
+    ],
+    "summary": "The text is largely appropriate for B2: clear first-person narration, mostly accessible vocabulary, and a coherent plot. A few sentences use idioms or slightly literary phrasing ('wrap my head around', 'on the verge of', 'let my imagination run away with me', 'strange and deep waters') and one sentence is long and complex. Simplify those lightly without changing the narrator's sceptical, scientific voice or the plot. Leave the many already-clear sentences alone.",
+    "checkedAt": "2026-12-15T16:15:50.285Z",
+    "judgeModel": "deepseek-chat"
   }
 }

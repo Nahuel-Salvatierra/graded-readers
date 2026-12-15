@@ -14,11 +14,177 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T10:55:08.645Z",
-    "judgeModel": "provisional"
+    "approvalPct": 58,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Idiomatic and slightly odd phrasing ('no going back now'; 'Sleep and Death were whispering to me softly') may confuse B2 readers.",
+        "quote": "even Sleep and Death were whispering to me softly",
+        "rewriteHint": "Simplify to: 'It was too late to turn back. It felt as if Sleep and Death were whispering to me.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Abstract metaphor 'Life was like a storm that I had to navigate through' is acceptable but the sentence is long and mixes two ideas.",
+        "quote": "Life was like a storm that I had to navigate through",
+        "rewriteHint": "Split into two shorter sentences: 'Life felt like a storm. I had to find my way through it.'"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "The clause 'at least I wasn't heading towards a terrible fate' is vague and the logic is unclear.",
+        "quote": "at least I wasn't heading towards a terrible fate",
+        "rewriteHint": "Make the contrast explicit: 'I had taken the wrong path, but I was not walking toward something even worse.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Dense, abstract metaphor ('darkness was like a burning flame'; 'make things better by suffering') is above B2.",
+        "quote": "Even if the darkness was like a burning flame, I had to keep going for my own sake",
+        "rewriteHint": "Simplify: 'Even if the darkness burned like a flame, I had to keep going for myself. Maybe my suffering could make things better.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Long sentence with poetic repetition ('maybe, just maybe') and an unclear image ('light that shone on the snow').",
+        "quote": "I would reach the light that shone on the snow, and I would finally be able to touch her dress",
+        "rewriteHint": "Shorten and clarify: 'One day I might reach the light on the snow and finally touch her dress.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Personification and metaphor ('The ice glared at me like a bright, cold flame') plus 'every vein... like a tight wire' is heavy for B2.",
+        "quote": "The ice glared at me like a bright, cold flame",
+        "rewriteHint": "Use a simpler comparison: 'The ice shone at me like a cold, bright flame. Every vein in my body felt tight and painful.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Metaphor 'tree roots were like black claws' is fine, but 'soon it was all stained again' is vague (what is 'it'?).",
+        "quote": "soon it was all stained again",
+        "rewriteHint": "Clarify the referent: 'soon the snow was stained red again.'"
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'the long, bright expanse of ice' is slightly abstract; 'the light was still far away' is clear but the sentence is long.",
+        "quote": "facing the long, bright expanse of ice",
+        "rewriteHint": "Simplify: 'I lay there facing the wide, bright ice. The light was still far away.'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Mixed metaphors ('floating across the sky' and 'fighting in a war') in one long sentence.",
+        "quote": "I felt like I was floating across the sky, surrounded by cold, glittering stars, and I was fighting in a war that seemed endless",
+        "rewriteHint": "Split: 'I felt as if I were floating across the sky among cold, glittering stars. I was fighting in a war that seemed endless.'"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'stretched on a rack' is an unfamiliar historical idiom for many B2 learners.",
+        "quote": "I felt like I was being stretched on a rack",
+        "rewriteHint": "Replace with a plain expression: 'I felt as if my body were being pulled apart.'"
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'like a goad' is an obscure word and the comparison is unclear.",
+        "quote": "I felt rested, like a goad",
+        "rewriteHint": "Remove or replace: 'I felt rested and calm.'"
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Metaphor 'the light broke through, like a million swords' is vivid but may be too poetic; sentence is otherwise clear.",
+        "quote": "the light broke through, like a million swords",
+        "rewriteHint": "Simplify: 'the light came in sharply, like a million swords.'"
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "Abstract paradox ('Heaven is a moment, but it's also forever') may be too philosophical for B2.",
+        "quote": "Heaven is a moment, but it's also forever",
+        "rewriteHint": "Rephrase: 'Heaven lasts a moment, but it also lasts forever.'"
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "Dialogue is clear, but 'a sharp pain closed in around me, like a cloak' is a mixed metaphor.",
+        "quote": "a sharp pain closed in around me, like a cloak",
+        "rewriteHint": "Simplify: 'a sharp pain wrapped around me like a cloak.'"
+      },
+      {
+        "index": 27,
+        "ok": true
+      },
+      {
+        "index": 28,
+        "ok": true
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Highly poetic, archaic address ('Oh, dear and laughing, lost to me, hidden in grey eternity... mercy-seat... ever-living Tree') is far above B2.",
+        "quote": "Oh, dear and laughing, lost to me, hidden in grey eternity",
+        "rewriteHint": "Paraphrase in plain B2 English: 'Oh, my dear, laughing one, lost to me and hidden in grey eternity, I will reach you. I will come to you and to the place of mercy.'"
+      }
+    ],
+    "mustKeep": [
+      "The speaker's decision to keep moving forward despite pain",
+      "Crawling through ice and snow on the second level of hell",
+      "The red stain on the snow and the tree roots like claws",
+      "The speaker dying and living again, then waking without pain",
+      "Seeing 'her' and speaking about his honor",
+      "The refrain about her walking a road in Heaven",
+      "The shift to reading a book and opening the window",
+      "The scene with friends smoking, drawing, and talking",
+      "The speaker dozing on the window-seat at the end"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear at B2",
+      "Do not remove the first-person narrative frame",
+      "Do not add new plot events or characters",
+      "Avoid archaic or poetic inversions in rewritten sentences",
+      "Do not replace concrete images with abstract explanations",
+      "Keep the chapter's shift from hell to the room of friends"
+    ],
+    "summary": "The text is a poetic, literary passage with many similes, metaphors, and archaic or elevated constructions that push it above B2 in places. The narrative core (the speaker crawling through hell, dying and reviving, seeing 'her', then waking to a room of friends) is clear enough, but several sentences are too dense, abstract, or idiomatically odd for B2 learners. Fix the most opaque metaphors and the awkward/incorrect phrases (e.g., 'like a goad', 'in a morris-chair', 'betting that Cornell would ",
+    "checkedAt": "2026-12-15T16:04:02.879Z",
+    "judgeModel": "deepseek-chat"
   }
 }

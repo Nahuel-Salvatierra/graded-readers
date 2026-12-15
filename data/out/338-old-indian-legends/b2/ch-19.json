@@ -18,11 +18,118 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T07:04:51.373Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The opening sentence lists seven names in one long appositive, which is hard to parse at B2.",
+        "quote": "The seven warriors, the Ashes, the Fire, the Bladder, the Grasshopper, the Dragon Fly, the Fish, and the Turtle, set out to make war.",
+        "rewriteHint": "Split into two sentences: 'Seven warriors set out to make war. They were Ashes, Fire, Bladder, Grasshopper, Dragon Fly, Fish, and Turtle.'"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'thorn apple' is an uncommon plant name that may block comprehension.",
+        "quote": "gets poked by a thorn apple",
+        "rewriteHint": "Use 'a thorny plant' or 'a thorn apple (a thorny plant)' so the meaning is clear."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Two events are chained with 'but' and a long cause clause; slightly dense.",
+        "quote": "goes on, but his loud crying and sneezing make his head fall off, and he dies",
+        "rewriteHint": "Split: 'The Dragon Fly goes on alone. He cries and sneezes so loudly that his head falls off, and he dies.'"
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'spokesman' is a less common word; a simpler term helps B2 readers.",
+        "quote": "who is the spokesman",
+        "rewriteHint": "Use 'who speaks for them' or 'the one who speaks for the two of them'."
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Long sentence with three clauses and a relative clause; the Iya/Iktomi action is hard to follow.",
+        "quote": "But Iktomi, who had been swallowed by Iya, uses his knife to cut a hole in the Eater's stomach, and the water pours out, drowning the people of the village.",
+        "rewriteHint": "Split: 'But Iktomi had been swallowed by Iya. He uses his knife to cut a hole in the Eater's stomach. The water pours out and drowns the people of the village.'"
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the seven warriors: Ashes, Fire, Bladder, Grasshopper, Dragon Fly, Fish, Turtle",
+      "the repeated line 'He couldn't fight'",
+      "Ashes blown away by wind",
+      "Fire disappears at the river",
+      "Bladder poked by a thorn apple in the forest",
+      "Grasshopper stuck in mud, loses legs, weeps",
+      "Dragon Fly's head falls off and he dies",
+      "Fish and Turtle reach the village camp",
+      "Iktomi translates the Fish's speech",
+      "Fish burns people with water; Turtle dives into the lake",
+      "Iya the Eater drinks the lake dry",
+      "Iktomi cuts open Iya's stomach, water drowns the village",
+      "Fish and Turtle return home victorious"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no idioms or poetic metaphors",
+      "keep the repeated 'He couldn't fight' refrain unchanged",
+      "do not add new characters or change the ending",
+      "avoid complex subordinate clauses in the Iya/Iktomi sequence"
+    ],
+    "summary": "The text is well suited to B2: clear narrative, mostly simple-to-moderate sentences, and accessible vocabulary. A few spots need light simplification: the opening list of names is dense, 'thorn apple' and 'spokesman' may need glossing or simpler wording, and a couple of sentences (the Dragon Fly death, the Iya/Iktomi sequence) pack too many clauses. Leave the plot, names, and the repeated 'He couldn't fight' refrain intact; do not lengthen sentences that already read well.",
+    "checkedAt": "2026-12-15T16:07:10.238Z",
+    "judgeModel": "deepseek-chat"
   }
 }

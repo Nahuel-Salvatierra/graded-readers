@@ -9,11 +9,162 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T04:42:21.322Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'disinterested observer' is a slightly formal/literary collocation that may confuse B2 learners (disinterested = impartial, not uninterested).",
+        "quote": "He might have been a disinterested observer, watching from a distance.",
+        "rewriteHint": "Replace with simpler wording, e.g. 'He might have been a neutral observer, watching from a distance.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Long sentence with several clauses and a slightly odd construction ('showing her bare forearm to the light').",
+        "quote": "He pulled up the sleeve of her jacket, showing her bare forearm to the light.",
+        "rewriteHint": "Simplify to: 'He pulled up her jacket sleeve and held her bare arm up to the light.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Very long sentence with multiple clauses and a list of names; hard to follow at B2.",
+        "quote": "This red spot on her cheek is where Mary Vane kissed her tonight, and this is where Alma Stantley kissed her, and that Lee girl.",
+        "rewriteHint": "Split into shorter sentences, e.g. 'This red spot on her cheek is where Mary Vane kissed her tonight. This one is from Alma Stantley, and that one from the Lee girl.'"
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Long sentence with several parallel clauses and a slightly literary 'finer-cut lips'.",
+        "quote": "She has her father's auburn hair and straight nose and finer-cut lips and chin.",
+        "rewriteHint": "Simplify to: 'She has her father's auburn hair, straight nose, and delicate lips and chin.'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and a slightly awkward 'or who he is – or was, if he were to die'.",
+        "quote": "She'll grow up without knowing him, or who he is – or was, if he were to die.",
+        "rewriteHint": "Simplify to: 'She will grow up without knowing him, or who he is — or was, if he dies.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Long sentence with several clauses; 'simple, kind-hearted old people' is fine but the sentence is dense.",
+        "quote": "She might pass him on the street one day and not know him, and he won't know her, but she'll grow to be very fond and grateful to the simple, kind-hearted old people who will care for her when she's little.",
+        "rewriteHint": "Split into two sentences: 'She might pass him on the street one day and not know him, and he won't know her. But she will grow very fond of the kind old people who care for her when she is little.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'repellent air' and 'dignified' are slightly advanced/literary; 'conceal his baldness' is fine but the sentence is a bit dense.",
+        "quote": "Walters had a dignified and repellent air about him, and he brushed his hair in such a way as to conceal his baldness.",
+        "rewriteHint": "Simplify to: 'Walters had a proud, unfriendly manner, and he brushed his hair to hide his baldness.'"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'smirking, slavish youth with red checks' contains a typo ('checks' for 'cheeks') and 'slavish' is advanced.",
+        "quote": "a smirking, slavish youth with red checks and awkward gestures",
+        "rewriteHint": "Fix typo and simplify: 'a smiling, servile young man with red cheeks and awkward gestures'."
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Long sentence with several clauses and 'too important to risk keeping his guests standing in the hall'.",
+        "quote": "dinners that weren't formal enough to require a private room, but too important to risk keeping his guests standing in the hall waiting for a vacant table.",
+        "rewriteHint": "Split or simplify: 'The dinners were not formal enough for a private room, but too important to make his guests stand in the hall waiting for a table.'"
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Van Bibber",
+      "the father",
+      "the child (Miss Caruthers, Van Bibber's daughter)",
+      "Mary Vane",
+      "Alma Stantley",
+      "the Lee girl",
+      "Walters",
+      "the Marquis Bendinot",
+      "Lord Upton",
+      "Delmonico's",
+      "the father's jealous reclaiming of the child",
+      "Van Bibber's new young servant in livery"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid adding new idioms or poetic metaphors",
+      "do not change character names or plot outcomes",
+      "do not remove the dialogue lines",
+      "keep the emotional tone but avoid archaic phrasing",
+      "do not add explanatory commentary inside the narrative"
+    ],
+    "summary": "The text is largely appropriate for B2: vocabulary is mostly accessible, sentences are varied but readable, and the emotional plot is clear. A few sentences are long or contain slightly literary/archaic phrasing (e.g., 'disinterested observer', 'repellent air', 'livery', 'valet', 'Marquis') that may need light glossing or simplification. The final paragraph's long conditional sentence about servants and messenger boys is the main comprehension risk and should be split or simplified. Leave the di",
+    "checkedAt": "2026-12-15T16:06:02.391Z",
+    "judgeModel": "deepseek-chat"
   }
 }

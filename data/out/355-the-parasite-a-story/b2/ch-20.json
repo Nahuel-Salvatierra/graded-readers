@@ -14,11 +14,143 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T12:34:59.293Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'microscopic sections' and 'freezing microtome' are technical and may block comprehension",
+        "quote": "cutting some microscopic sections in my freezing microtome",
+        "rewriteHint": "Keep the term but add a short gloss, e.g. 'cutting very thin slices of tissue with my freezing microtome (a lab instrument)'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'lost consciousness' and 'came to' are slightly formal/idiomatic but acceptable; 'in a way that's become all too familiar' is a bit dense",
+        "quote": "I lost consciousness in a way that's become all too familiar to me lately",
+        "rewriteHint": "Simplify to: 'I fainted, as I had done several times lately.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'A wave of panic washed over me' is a clichéd metaphor; B2 readers can handle it but it is slightly literary",
+        "quote": "A wave of panic washed over me",
+        "rewriteHint": "Use plainer wording: 'I suddenly felt very panicked.'"
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'a cold sweat break out on my forehead' is idiomatic and slightly literary",
+        "quote": "I felt a cold sweat break out on my forehead",
+        "rewriteHint": "Simplify to: 'I felt cold sweat on my forehead.'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'feeling a wave of horror wash over me' repeats the earlier metaphor and is slightly literary",
+        "quote": "feeling a wave of horror wash over me",
+        "rewriteHint": "Use plain wording: 'I felt horrified.'"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'drowning in my own guilt and shame' is a metaphor that may be slightly above B2 clarity",
+        "quote": "I felt like I was drowning in my own guilt and shame",
+        "rewriteHint": "Simplify to: 'I felt overwhelmed by guilt and shame.'"
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Austin (narrator)",
+      "Agatha",
+      "Mrs. Marden",
+      "the Mardens",
+      "the freezing microtome and cutting sections",
+      "Austin losing consciousness and waking in Agatha's boudoir",
+      "the cabinet photographs of Austin and Mrs. Marden on the piano",
+      "the bottle of sulphuric acid falling from his knees",
+      "Agatha's suggestion to take Austin to the country for rest",
+      "Austin's guilt and Agatha's concern"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid adding new idioms or poetic metaphors",
+      "keep the first-person past-tense narration",
+      "do not change character names or plot order",
+      "do not simplify dialogue into unnatural speech",
+      "keep the short paragraph structure"
+    ],
+    "summary": "The text is well suited to B2: clear narrative, mostly common vocabulary, and manageable sentence structures. A few phrases are slightly idiomatic or dramatic ('a wave of panic washed over me', 'drowning in my own guilt and shame', 'came to') and one technical term ('microtome') may need a brief gloss. Fix only those spots; leave the rest of the prose, dialogue, and pacing unchanged.",
+    "checkedAt": "2026-12-15T16:16:46.312Z",
+    "judgeModel": "deepseek-chat"
   }
 }

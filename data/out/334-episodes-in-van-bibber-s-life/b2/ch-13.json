@@ -9,11 +9,108 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T04:52:38.143Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'going without dinner all day' is slightly idiomatic and ambiguous (skipping dinner vs. having no food all day).",
+        "quote": "couldn't imagine going without dinner all day",
+        "rewriteHint": "Rewrite as: 'couldn't imagine having no food all day' or 'couldn't imagine skipping dinner for a whole day'."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'it seemed to disagree with him' is an idiom that B2 learners may not understand.",
+        "quote": "it seemed to disagree with him",
+        "rewriteHint": "Rewrite as: 'but it made him feel sick' or 'but his stomach could not handle it'."
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'pay for his fun' is vague and idiomatic; the meaning (paying for Van Bibber's joke/entertainment) is unclear.",
+        "quote": "Van Bibber would have to pay for his fun",
+        "rewriteHint": "Rewrite as: 'Van Bibber would have to pay for his joke' or 'Van Bibber would have to pay for the meal he had ordered'."
+      }
+    ],
+    "mustKeep": [
+      "Van Bibber",
+      "the beggar",
+      "the cheap restaurant",
+      "the waiter's suspicion",
+      "the large meal (two beefsteaks, fried potatoes, hot rolls, omelettes)",
+      "the beggar getting sick and leaving",
+      "the beggar shaking his fist",
+      "the unpaid bill and the final argument"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid idioms and slang",
+      "avoid poetic metaphors",
+      "keep the simple past narrative tense",
+      "do not add new characters or events",
+      "keep vocabulary at B2 level"
+    ],
+    "summary": "The text is well suited to B2: clear narrative, mostly simple past, and manageable vocabulary. A few expressions are slightly idiomatic or ambiguous ('going without dinner all day', 'it seemed to disagree with him', 'pay for his fun') and could be clarified for learners. Leave the plot, names, and sentence structure largely unchanged; only lightly rephrase the flagged sentences.",
+    "checkedAt": "2026-12-15T16:06:14.702Z",
+    "judgeModel": "deepseek-chat"
   }
 }

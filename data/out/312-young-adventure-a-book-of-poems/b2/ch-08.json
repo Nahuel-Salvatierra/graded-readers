@@ -18,11 +18,81 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T10:49:55.848Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Contains C1/obscure vocabulary and a confusing metaphor ('dearth', 'mad prophet', 'land of dearth') that B2 learners will not understand.",
+        "quote": "a tree like a mad prophet in a land of dearth",
+        "rewriteHint": "Replace with a simpler image, e.g., 'a tree standing alone in a dry, empty land' and change 'dearth' to 'dryness' or 'emptiness'."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'a crazy rout of cabs' uses an archaic/rare noun ('rout') that is not B2 vocabulary.",
+        "quote": "a crazy rout of cabs outside",
+        "rewriteHint": "Change to 'a noisy crowd of cabs outside' or 'a lot of cabs outside'."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'sank beneath an intolerable weight' is a poetic metaphor with C1 vocabulary ('intolerable') that may confuse B2 readers.",
+        "quote": "he sank beneath an intolerable weight",
+        "rewriteHint": "Change to 'he felt a heavy, unbearable sadness' or 'he felt crushed by a terrible weight'."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Contains rare/poetic vocabulary: 'spume', 'goad', and 'iron ice' are not B2-level and the simile is unclear.",
+        "quote": "shaken by the wind like a harsh spume along the road",
+        "rewriteHint": "Simplify to 'shaken by the wind like white foam along the road' and replace 'the iron ice stung like a goad' with 'the cold ice stung like a sharp stick'."
+      },
+      {
+        "index": 9,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The narrator arrives at a dock and is grabbed by a big boy who calls him 'Miss Nancy' and 'you rat'",
+      "The narrator's reflection on nature, freedom, and detachment",
+      "The narrator's memory of past happiness and thoughts about death",
+      "The narrator wakes with a sick taste and grey mist, remembering a chaotic night with people, shouting, and cabs",
+      "The narrator feels shame and regret about his behavior and the woman he loves",
+      "The narrator sees a paint-smeared face and open mouth beside him in bed and feels disgust",
+      "The cold, dark trees outside the window and the narrator's fear and anxiety"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear at B2",
+      "Do not add new plot events or characters",
+      "Do not use idioms or poetic metaphors",
+      "Do not replace simple words with more advanced synonyms",
+      "Do not change the first-person emotional tone"
+    ],
+    "summary": "The text is mostly readable at B2, but several sentences contain C1-level or obscure vocabulary and poetic metaphors that will confuse B2 learners (e.g., 'dearth', 'mad prophet', 'rout of cabs', 'spume', 'goad', 'intolerable weight'). The plot and emotional arc are clear and should be preserved. Rewrite only the problematic sentences into simpler, concrete B2 English; leave the clear sentences unchanged.",
+    "checkedAt": "2026-12-15T16:03:52.076Z",
+    "judgeModel": "deepseek-chat"
   }
 }

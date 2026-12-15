@@ -22,11 +22,140 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T08:58:22.598Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'uncontrolled pleasures' is slightly abstract and unnatural for B2 learners",
+        "quote": "days were filled with uncontrolled pleasures",
+        "rewriteHint": "change to 'days were filled with simple pleasures' or 'days were full of free, easy pleasures'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'tearing our lives into tiny pieces of time' is a compressed metaphor that may confuse B2 readers",
+        "quote": "tearing our lives into tiny pieces of time",
+        "rewriteHint": "simplify to 'breaking our lives into many small pieces of time' or 'splitting our lives into short pieces of time'"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'the boundaries of reality are stretched' is abstract and slightly vague",
+        "quote": "the boundaries of reality are stretched",
+        "rewriteHint": "change to 'the limits of reality seem wider' or 'reality feels larger and freer'"
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Leisure as a goddess of a bygone era",
+      "the forest as the place where Leisure can still be found",
+      "Carpaccio's picture of the sleeping St. Ursula",
+      "the lark singing and the morning light",
+      "the idea of escaping a world where time is money",
+      "the forest, sun, blue sky, carp and nectarine in 'The Matrix'",
+      "Monadnock mountain in early spring",
+      "the small hillside garden with snow and blooming flowers",
+      "the early daffodil as herald of spring and symbol of hope"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no idioms or slang",
+      "no new poetic metaphors beyond the original images",
+      "keep the chapter's short, simple descriptive style",
+      "do not add complex subordinate clauses"
+    ],
+    "summary": "The text is broadly suitable for B2 graded reading: vocabulary is mostly accessible, sentences are clear, and the themes are concrete. A few sentences are slightly abstract or poetic ('uncontrolled pleasures', 'tearing our lives into tiny pieces of time', 'the boundaries of reality are stretched') and could be simplified for smoother B2 comprehension. Leave the clear descriptive sentences alone; do not lengthen them or add new imagery.",
+    "checkedAt": "2026-12-15T15:54:47.286Z",
+    "judgeModel": "deepseek-chat"
   }
 }

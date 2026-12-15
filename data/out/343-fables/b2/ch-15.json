@@ -18,11 +18,168 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T13:29:42.456Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'sinnet' is a low-frequency/archaic word unlikely to be known at B2.",
+        "quote": "tied with black sinnet",
+        "rewriteHint": "Replace with a simpler term such as 'black cord' or 'black rope', or add a short gloss."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'calabashes' and 'raised on piles' may be unfamiliar; the sentence is also long.",
+        "quote": "a house raised on piles above the sea, surrounded by calabashes",
+        "rewriteHint": "Split into two shorter sentences and gloss 'calabashes' as 'gourds' or 'gourd containers'."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Very long sentence with two unfamiliar nouns; hard to parse at B2.",
+        "quote": "He had never seen such a house or calabashes before, and the eddy set him down in front of the ladder.",
+        "rewriteHint": "Split: 'He had never seen such a house or such gourds before. Then the eddy carried him to the foot of a ladder.'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'the heaving of the sea' is a slightly literary phrase.",
+        "quote": "only the heaving of the sea",
+        "rewriteHint": "Simplify to 'only the moving sea' or 'only the rolling sea'."
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'one that loved curiosities' is awkward and slightly archaic.",
+        "quote": "for he was one that loved curiosities",
+        "rewriteHint": "Rewrite as 'because he loved strange things' or 'because he was curious about everything'."
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'in the meshes of a net, wallowing like a fish' uses two low-frequency words.",
+        "quote": "in the meshes of a net, wallowing like a fish",
+        "rewriteHint": "Simplify to 'caught in a net, struggling like a fish'."
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'misshapen hands' and 'between the finger and the thumb' are unusual and may confuse.",
+        "quote": "the misshapen hands took the missionary between the finger and the thumb",
+        "rewriteHint": "Rewrite as 'huge, twisted hands picked the missionary up between finger and thumb'."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'the ovens of Miru' and 'kava of the dead' are culturally specific; the sentence is dense.",
+        "quote": "the place of the ovens of Miru, where Miru and her daughters were making the kava of the dead",
+        "rewriteHint": "Keep the names but split the sentence and add a short gloss: 'the ovens of Miru (the underworld ovens), where Miru and her daughters were preparing the kava of the dead'."
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'the most concerned of all who had come there' is ambiguous at B2.",
+        "quote": "the missionary was the most concerned of all who had come there",
+        "rewriteHint": "Rewrite as 'the missionary was more worried than anyone else there'."
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'began to intone in the old manner of singing' uses a low-frequency verb.",
+        "quote": "began to intone in the old manner of singing",
+        "rewriteHint": "Simplify to 'began to sing in the old way'."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "The quoted song is long and poetic; 'Henceforth is no more' is grammatically odd.",
+        "quote": "Henceforth is no more, only to sit in the night and silence",
+        "rewriteHint": "Break the song into shorter lines and fix the grammar: 'From now on there is nothing more — only sitting in night and silence.'"
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the missionary",
+      "the house of yellow reeds tied with black sinnet",
+      "the island and the bay",
+      "the eddy carrying him to the reef",
+      "the house raised on piles above the sea",
+      "the calabash that makes the island disappear",
+      "Akaanga",
+      "Miru and her daughters",
+      "the kava of the dead",
+      "the convert who was once the missionary's own",
+      "the missionary's refusal to drink the kava",
+      "the return to the island and the bell for service"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no idioms or slang without glossing",
+      "no poetic metaphors beyond the original",
+      "keep the ironic tone and the ending unchanged",
+      "do not add new plot events or characters",
+      "avoid archaic or low-frequency words unless briefly explained"
+    ],
+    "summary": "The text is mostly suitable for B2 graded reading: the narrative is clear, the plot is easy to follow, and most vocabulary is accessible. A few sentences are too compressed or contain low-frequency/archaic terms (sinnet, calabashes, meshes, wallowing, intone, blue-ribbon man, sea-lawyer) that may need brief glossing or simplification. The long quoted song and the missionary's final speech are the main comprehension challenges. Leave the plot, names, and the ironic ending intact; do not lengthen ",
+    "checkedAt": "2026-12-15T16:15:34.956Z",
+    "judgeModel": "deepseek-chat"
   }
 }

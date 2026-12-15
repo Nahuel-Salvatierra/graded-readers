@@ -18,11 +18,94 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T06:53:15.395Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Low-frequency adverb 'stealthily' may be above B2 for some learners.",
+        "quote": "The eyes seemed to be moving stealthily, just above the prairie grass.",
+        "rewriteHint": "Replace 'stealthily' with 'quietly and carefully' or 'secretly'."
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "The phrase 'the \"king, king\" of sleepy birds' is awkward and unclear; the sound word is confusing.",
+        "quote": "the \"king, king\" of sleepy birds, disturbed by the unusual fire",
+        "rewriteHint": "Rewrite as: 'the call of sleepy birds, disturbed by the unusual fire' or 'the sound of sleepy birds calling, disturbed by the unusual fire'."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'Yelping' and 'howling' together may be slightly dense, but mainly the sentence is long with two clauses.",
+        "quote": "Nor did they hear the pack of wolves, who stood at a distance, howling and yelping in fear of the night fire.",
+        "rewriteHint": "Split into two shorter sentences: 'Nor did they hear the pack of wolves. The wolves stood at a distance, howling in fear of the night fire.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'Lurking' is slightly literary and may be above B2.",
+        "quote": "completely unaware of the danger lurking outside",
+        "rewriteHint": "Replace 'lurking outside' with 'waiting outside' or 'hiding outside'."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'Menacing' and 'swift' are slightly advanced; 'oblivious to' is above B2.",
+        "quote": "their movement swift and menacing",
+        "rewriteHint": "Simplify to 'moving fast and looking dangerous'. Also replace 'oblivious to the threat approaching them' with 'not noticing the danger coming closer'."
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The setting: a dark night on the prairie with stars and a young moon",
+      "People who gather on the plain at night to dance and hide when they hear noises",
+      "Two glowing orbs emerging from the wooded river valley and moving closer",
+      "A group of mice having a party inside a huge buffalo skull with a small fire",
+      "The mice singing, dancing, and eating dried roots and venison",
+      "Sleepy birds disturbed by the fire and a pack of wolves howling in fear",
+      "The glowing eyes sliding into the eye-sockets of the buffalo skull",
+      "A mouse crying 'A spirit of the buffalo!' and the others crying 'A cat! A cat!' and running away"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear at B2",
+      "Do not remove the story's vivid imagery (stars like diamonds, silver thread moon)",
+      "Do not add new characters or plot events",
+      "Do not use idioms or slang",
+      "Do not replace simple words with more advanced vocabulary",
+      "Do not change the ending or the mice's escape"
+    ],
+    "summary": "The text is largely suitable for B2 graded reading: vocabulary is mostly accessible, sentences are of moderate length, and the story is clear. A few sentences use slightly literary or low-frequency wording (e.g., 'stealthily', 'menacing', 'oblivious to', 'unmistakable') and one sentence has an awkward phrase ('the \"king, king\" of sleepy birds'). Rewriters should simplify those specific spots without changing the plot, characters, or the vivid but clear imagery. Leave the well-written, clear sent",
+    "checkedAt": "2026-12-15T16:06:55.228Z",
+    "judgeModel": "deepseek-chat"
   }
 }

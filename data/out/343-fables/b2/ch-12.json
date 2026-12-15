@@ -9,11 +9,57 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T13:25:14.104Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'unfazed by the traveller's skepticism' uses two slightly advanced words together",
+        "quote": "unfazed by the traveller's skepticism",
+        "rewriteHint": "Simplify to something like 'not bothered by the traveller's doubt' or 'still smiling, even though the traveller doubted him'."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'discuss the merits of the market' is slightly formal/abstract for B2",
+        "quote": "discuss the merits of the market",
+        "rewriteHint": "Use 'talked about how good the market was' or 'argued about the market's good points'."
+      }
+    ],
+    "mustKeep": [
+      "the citizen",
+      "the traveller",
+      "the market claimed to be the largest/best in the world",
+      "the traveller's disagreement about bigger and better markets abroad",
+      "the interruption to bury a stranger who died at dusk"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep the dialogue format and short exchanges",
+      "do not add new characters or plot events"
+    ],
+    "summary": "The text is well suited to B2: vocabulary is mostly accessible, sentences are clear and of moderate length, and the dialogue is easy to follow. A few words ('unfazed', 'skepticism', 'merits', 'abroad') are slightly above B2 but are understandable in context; consider simplifying 'unfazed by the traveller's skepticism' and 'discuss the merits of the market' if you want a safer B2 level. Leave the rest of the sentences and the dialogue structure unchanged.",
+    "checkedAt": "2026-12-15T16:15:24.743Z",
+    "judgeModel": "deepseek-chat"
   }
 }

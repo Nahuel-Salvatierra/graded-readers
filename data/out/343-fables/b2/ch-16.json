@@ -18,11 +18,146 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T13:31:52.052Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'beating his chest' and 'screeching voice is a well-known fact, as it's written in our books' are slightly awkward and abstract for B2.",
+        "quote": "The peacock's screeching voice is a well-known fact, as it's written in our books.",
+        "rewriteHint": "Simplify to: 'Our books say the peacock has a terrible voice. Isn't that reassuring?'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'A bunch of empty phrases are nothing compared to' is a bit clunky and abstract.",
+        "quote": "A bunch of empty phrases are nothing compared to the peacock's voice.",
+        "rewriteHint": "Rewrite as: 'Empty words are nothing next to the peacock's voice.'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'the true grounds of faith' is abstract and slightly formal for B2.",
+        "quote": "Ah, here we have the true grounds of faith",
+        "rewriteHint": "Use: 'Ah, here is the real proof of our faith.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'I pledge my word on that' is slightly formal/idiomatic.",
+        "quote": "I pledge my word on that",
+        "rewriteHint": "Use: 'I give you my word on that.'"
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the priest",
+      "the virtuous person",
+      "the old rover",
+      "the Fakeer",
+      "Odin",
+      "the peacock on the fence",
+      "the shrine with the Fakeer's miracle",
+      "the messenger's news that Odin is about to die",
+      "the virtuous person's doubt and idea of a deal with the devil",
+      "the rover's decision to die with Odin",
+      "the refrain 'The truth is great, and it will prevail!'"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid idioms and poetic metaphors",
+      "do not add new plot events",
+      "keep dialogue short and direct",
+      "do not replace character names or the repeated refrain",
+      "avoid abstract religious vocabulary beyond B2"
+    ],
+    "summary": "The text is generally well suited to B2: short sentences, clear dialogue, and accessible vocabulary. A few phrases are slightly odd or abstract ('the true grounds of faith', 'a well-known fact, as it's written in our books', 'I pledge my word on that') and could be simplified for smoother B2 reading. Keep the dialogue-driven structure, the three characters, and the repeated refrain 'The truth is great, and it will prevail!' Do not lengthen sentences that already read well.",
+    "checkedAt": "2026-12-15T16:15:38.116Z",
+    "judgeModel": "deepseek-chat"
   }
 }

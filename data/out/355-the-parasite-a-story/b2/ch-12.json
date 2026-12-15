@@ -14,11 +14,182 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T12:15:56.366Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and 'determined you were to finish' is slightly complex.",
+        "quote": "Why, it was only the other day that you were saying how interesting it all was, and how determined you were to finish your experiments",
+        "rewriteHint": "Split into two shorter sentences: 'Only the other day you said how interesting it all was. You were determined to finish your experiments.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'pulled down' is an idiom meaning unwell; 'principal objection' is slightly formal.",
+        "quote": "It was really our principal objection to going to London now that we did not wish to leave you when you were so pulled down.",
+        "rewriteHint": "Replace 'pulled down' with 'unwell' and simplify: 'Our main reason for not going to London now was that we did not want to leave you when you were so unwell.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'play dummy' is a card-game idiom not explained; 'convinced' is fine but the sentence is long.",
+        "quote": "especially that night when you left poor Professor Pratt-Haldane to play dummy",
+        "rewriteHint": "Explain or simplify: 'especially that night when you left poor Professor Pratt-Haldane to play cards alone.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'nervous fever' is a dated term; 'anxious that' is slightly formal but acceptable.",
+        "quote": "She described it as a nervous fever.",
+        "rewriteHint": "Use 'a fever caused by nerves' or 'a nervous illness'."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'in her clutch' is a metaphor; 'discounts' is used in a less common sense.",
+        "quote": "it was enough that this woman should have one of us in her clutch",
+        "rewriteHint": "Replace with 'in her power' or 'under her control'."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'discounts the victory' is abstract; 'hold my own' is an idiom.",
+        "quote": "It rather discounts the victory which I appeared to win last night.",
+        "rewriteHint": "Simplify: 'It makes last night's victory seem less important.'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'hold my own' is an idiom.",
+        "quote": "That may be why I was able to hold my own so easily.",
+        "rewriteHint": "Replace with 'resist her so easily' or 'defend myself so easily'."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'childishly frightened' is clear but 'childishly' may be slightly literary; acceptable but could simplify.",
+        "quote": "I am childishly frightened when I think of her.",
+        "rewriteHint": "Consider 'I feel like a frightened child when I think of her.'"
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'hail him' is formal; 'throw up my key' is unclear without context.",
+        "quote": "I was amused at the gardener's face when I had again to hail him this morning and to ask him to throw up my key.",
+        "rewriteHint": "Simplify: 'I was amused by the gardener's face when I called to him again this morning and asked him to throw up my key.'"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'inclination' is B2 but 'shaking myself clear of this incredible bond' is metaphorical.",
+        "quote": "I do believe that I am shaking myself clear of this incredible bond",
+        "rewriteHint": "Replace with 'I believe I am freeing myself from this strange bond' or 'getting free from this strange connection'."
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'in abeyance' is C1/C2 vocabulary.",
+        "quote": "or is it only that the woman's power is in abeyance until she recovers her strength?",
+        "rewriteHint": "Replace 'in abeyance' with 'inactive' or 'not working'."
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'gleams' and 'gayety' (gaiety) are literary; 'lichen-mottled' is descriptive but complex.",
+        "quote": "as it gleams on the green chestnuts opposite my windows, and gives a touch of gayety to the heavy, lichen-mottled walls of the old colleges.",
+        "rewriteHint": "Simplify: 'as it shines on the green chestnut trees outside my windows and brightens the heavy, moss-covered walls of the old colleges.'"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'lurked' and 'odious' are C1; sentence is rhetorical.",
+        "quote": "Who would think that there lurked in her also such vile forces, such odious possibilities!",
+        "rewriteHint": "Simplify: 'Who would think that such evil forces and terrible possibilities also exist in nature?'"
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "'preternatural' is C1/C2; 'sprung out at me' is idiomatic.",
+        "quote": "this dreadful thing which has sprung out at me is neither supernatural nor even preternatural.",
+        "rewriteHint": "Replace 'preternatural' with 'unnatural' and 'sprung out at me' with 'suddenly appeared to me'."
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "'ebbs' is C1; 'probe it to the bottom' and 'lay my hands upon its antidote' are metaphorical.",
+        "quote": "The mere fact that it ebbs with her strength shows how entirely it is subject to physical laws.",
+        "rewriteHint": "Simplify: 'The fact that it weakens when she is weak shows that it follows physical laws.'"
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "Two metaphors: 'tame the tiger' and 'beneath his claws'; 'writhe away' is C1.",
+        "quote": "But you cannot tame the tiger when you are beneath his claws. You can but try to writhe away from him.",
+        "rewriteHint": "Replace with plain language: 'But you cannot control a dangerous force when you are in its power. You can only try to escape from it.'"
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "'vitriol splash' and 'bout of the small-pox' are specific and dated; 'calamity' is B2 but sentence is dramatic.",
+        "quote": "I long for a vitriol splash or a bout of the small-pox.",
+        "rewriteHint": "Simplify: 'I wish I could be splashed with acid or catch smallpox.'"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "'presentiment' is C1.",
+        "quote": "I have a presentiment of trouble to-night",
+        "rewriteHint": "Replace with 'a feeling that there will be trouble tonight'."
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "'in succession' is fine but 'I am surely near the end of my troubles' is slightly dramatic; acceptable but could simplify.",
+        "quote": "Three evenings in succession at home! I am surely near the end of my troubles",
+        "rewriteHint": "Consider: 'Three evenings in a row at home! I must be near the end of my troubles.'"
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "Long sentence with 'gravely discuss', 'deliberate liar', 'weigh it against', 'early stage of lunacy' – complex vocabulary.",
+        "quote": "He would look upon me as an interesting case, and read a paper about me at the next meeting of the Psychical Society, in which he would gravely discuss the possibility of my being a deliberate liar, and weigh it against the chances of my be",
+        "rewriteHint": "Split and simplify: 'He would see me as an interesting case and read a paper about me at the next Psychical Society meeting. He would seriously discuss whether I was a deliberate liar or in the early stages of madness.'"
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "'in the front rank of my profession' is idiomatic; 'fairly wealthy' is fine.",
+        "quote": "Young, fairly wealthy, in the front rank of my profession, engaged to a beautiful and charming girl",
+        "rewriteHint": "Replace 'in the front rank of my profession' with 'at the top of my profession'."
+      }
+    ],
+    "mustKeep": [
+      "Austin",
+      "Professor Pratt-Haldane",
+      "Miss Penclosa",
+      "Mrs. Wilson",
+      "Professor Wilson",
+      "Agatha's promise",
+      "Austin's experiments and changed mind",
+      "Miss Penclosa's illness",
+      "Austin's precautions at night",
+      "The Mardens leaving",
+      "Austin's fear of Miss Penclosa's power",
+      "Austin's engagement to a beautiful girl"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear at B2.",
+      "Avoid idioms and poetic metaphors.",
+      "Do not change the diary format or dates.",
+      "Do not add new plot events.",
+      "Keep character names exactly as written.",
+      "Do not simplify dialogue so much that it loses the formal tone."
+    ],
+    "summary": "The text is mostly readable at B2, but several sentences use C1-level vocabulary and complex syntax that should be simplified. Focus on replacing rare words and clarifying dense metaphors. Keep the plot, character names, and diary structure intact; do not lengthen sentences that are already clear.",
+    "checkedAt": "2026-12-15T16:16:09.660Z",
+    "judgeModel": "deepseek-chat"
   }
 }

@@ -14,11 +14,166 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T11:05:40.649Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'pale and lifeless' plus 'casting a silver glow' is slightly poetic and abstract for B2.",
+        "quote": "The moonlight is pale and lifeless, casting a silver glow over the world.",
+        "rewriteHint": "Simplify to: 'The moonlight is pale and weak, and it gives the world a silver color.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'without any color, movement, or passion' is a bit abstract and list-like.",
+        "quote": "Everything is calm and peaceful, without any color, movement, or passion.",
+        "rewriteHint": "Use: 'Everything is calm and quiet. There is no color and no movement.'"
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'I feel a chill run down my spine' is an idiom; B2 learners may not know it.",
+        "quote": "I feel a chill run down my spine.",
+        "rewriteHint": "Replace with: 'I feel a cold shiver of fear.'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'terror itself is walking through the garden' is a poetic metaphor.",
+        "quote": "It's as if terror itself is walking through the garden",
+        "rewriteHint": "Use: 'It feels as if fear is moving through the garden.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'Dead things start to stir from the ground' is vague and slightly literary.",
+        "quote": "Dead things start to stir from the ground.",
+        "rewriteHint": "Clarify: 'Something dead seems to move in the ground.'"
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'suffocating her' and 'mold is gripping her body' are strong literary verbs.",
+        "quote": "Dust and earth are suffocating her, and mold is gripping her body.",
+        "rewriteHint": "Use: 'Dust and earth cover her, and mold is growing on her body.'"
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'swaying to the music like a lily in the rain' is a poetic simile.",
+        "quote": "her body swaying to the music like a lily in the rain",
+        "rewriteHint": "Simplify: 'her body moving gently to the music.'"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Two similes in one sentence ('like stars', 'like a work of art') is too ornate.",
+        "quote": "Her eyes were like stars, and her beauty was like a work of art.",
+        "rewriteHint": "Use: 'Her eyes were bright, and she was very beautiful.'"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'haunted by the memory' and 'a fantasy come true' are idiomatic/poetic.",
+        "quote": "I'm still haunted by the memory of her kiss, which felt like a fantasy come true.",
+        "rewriteHint": "Use: 'I still cannot forget her kiss. It felt like a dream.'"
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'I'm transported back to' is an idiom.",
+        "quote": "I'm transported back to the night when I last saw my lover",
+        "rewriteHint": "Use: 'I remember the night when I last saw my lover.'"
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'her eyes shining like stars' repeats the earlier star simile.",
+        "quote": "her eyes shining like stars",
+        "rewriteHint": "Use: 'her eyes bright and happy.'"
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'It feels like an eternity' and 'a fresh wound' are idiomatic/poetic.",
+        "quote": "It feels like an eternity since my lover died, and the pain still feels like a fresh wound.",
+        "rewriteHint": "Use: 'It feels like a very long time since my lover died, and the pain is still strong.'"
+      }
+    ],
+    "mustKeep": [
+      "the narrator waking before dawn in the garden/room",
+      "the peacock's scream and the narrator's fear",
+      "the memory of the narrator's dead lover and their dance (the pavon)",
+      "the buhl clock striking and the passage of 30 years",
+      "the peacock with fiery plumage and the shadow in the corner",
+      "the little man with the vague beard and musty smell showing his paints",
+      "the final shell/sea image"
+    ],
+    "doNot": [
+      "do not add new plot events",
+      "do not lengthen sentences that are already clear",
+      "avoid stacked similes and poetic metaphors",
+      "avoid idioms and archaic or literary vocabulary",
+      "keep sentences under about 25 words where possible",
+      "do not repeat the same 'I feel like I'm...' pattern"
+    ],
+    "summary": "The text is mostly readable at B2, but it leans too heavily on stacked similes, dramatic metaphors, and repeated 'I feel like I'm...' constructions that push it toward C1 literary prose. Fix the over-poetic and repetitive sentences by simplifying comparisons and cutting redundant emotional phrasing. Keep the plot, the peacock, the dead lover, the buhl clock, and the little man with the paints. Do not lengthen sentences that already work.",
+    "checkedAt": "2026-12-15T16:04:36.177Z",
+    "judgeModel": "deepseek-chat"
   }
 }

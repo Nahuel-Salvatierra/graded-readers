@@ -18,11 +18,76 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 84,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T11:02:15.535Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'intricacies' and 'courtly' are above B2 and the sentence is long with a list of three items",
+        "quote": "learning the intricacies of courtly behavior, from the proper way to address a duke",
+        "rewriteHint": "Simplify to something like 'learning the details of polite behavior at court, from how to address a duke to the right posture for a lady at a ball.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'stifling' is slightly above B2",
+        "quote": "the often stifling atmosphere of their aristocratic household",
+        "rewriteHint": "Replace 'stifling' with 'tense' or 'oppressive'."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'suffocating' and 'conventions' are above B2, and the sentence has three clauses",
+        "quote": "It was a restrictive and suffocating world",
+        "rewriteHint": "Use 'a restrictive and suffocating world' -> 'a narrow and oppressive world', and 'conventions' -> 'rules'."
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Long sentence with two subordinate clauses; 'conform to' may need support",
+        "quote": "knowing that he would be expected to conform to the strict rules and expectations of the aristocracy",
+        "rewriteHint": "Split into two sentences: 'He knew he would be expected to follow the strict rules of the aristocracy. He felt a sense of dread as he watched his uncle approach.'"
+      }
+    ],
+    "mustKeep": [
+      "the young man (unnamed narrator)",
+      "Emily, his sister",
+      "Lord Marlowe, their uncle",
+      "the aristocratic household and its strict etiquette",
+      "the young man's frustration with restrictions on women of their class",
+      "Lord Marlowe's conservative reputation and the young man's dread at his arrival"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "do not add new characters or plot events",
+      "do not remove the formal, period-appropriate tone",
+      "avoid idioms and poetic metaphors",
+      "do not change character names"
+    ],
+    "summary": "The text is well suited to B2: clear narrative, mostly accessible vocabulary, and manageable sentence length. A few words (intricacies, courtly, stifling, suffocating, conventions) are slightly above B2 and could be glossed or simplified, and one or two sentences are long with multiple clauses. Leave the plot, character names, and the overall formal register alone; only light vocabulary simplification is needed.",
+    "checkedAt": "2026-12-15T16:04:25.622Z",
+    "judgeModel": "deepseek-chat"
   }
 }

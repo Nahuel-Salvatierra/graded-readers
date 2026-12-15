@@ -9,11 +9,146 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T13:18:59.901Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'fetter' and 'ulcers' are low-frequency/technical for B2 without support",
+        "quote": "The child's fetter was put on as soon as he started talking.",
+        "rewriteHint": "Keep 'fetter' but consider a brief gloss such as 'iron ring around the ankle' the first time it appears."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'gyved' is archaic and opaque at B2",
+        "quote": "without being gyved like us",
+        "rewriteHint": "Replace 'gyved' with 'fettered' or 'wearing an iron fetter'."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'heathens' and 'insolent' are low-frequency and culturally loaded",
+        "quote": "Don't envy the heathens!",
+        "rewriteHint": "Consider 'Don't envy the outsiders!' and replace 'insolent' with 'rude'."
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'gyves' is archaic; also sentence is slightly dense",
+        "quote": "the wearing of gyves wasn't a command from the gods",
+        "rewriteHint": "Use 'wearing iron fetters' instead of 'gyves'."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'gobble like a turkey' may need a small clarification",
+        "quote": "he would gobble like a turkey",
+        "rewriteHint": "Keep it but consider 'make a turkey-like noise' for clarity."
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Jack",
+      "Jack's uncle the catechist",
+      "the iron fetters worn by villagers",
+      "the lad who removes his fetter in the woods",
+      "the sorcerer in the Wood of Eld with three lives",
+      "the sorcerer's turkey-like gobble when angry",
+      "the heaven-forged sword kept in the temple",
+      "Jack taking the sword and leaving at night"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid adding new plot details",
+      "do not remove the dialogue structure",
+      "no idioms or poetic metaphors beyond the original",
+      "keep the fairy-tale tone",
+      "do not modernize the setting"
+    ],
+    "summary": "The text is well suited to B2: clear narrative, manageable vocabulary, and mostly simple-to-moderate sentence structures. A few archaic or low-frequency words (fetter, gyve, gyved, catechist, insolent, heathens, gobble) may need brief glossing or simplification for B2 learners, and one or two sentences are slightly dense. Leave the plot, names, and dialogue intact; only light lexical simplification is needed.",
+    "checkedAt": "2026-12-15T16:07:24.246Z",
+    "judgeModel": "deepseek-chat"
   }
 }

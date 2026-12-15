@@ -18,11 +18,142 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T13:14:16.500Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'his curiosity piqued' is a slightly literary idiom above B2.",
+        "quote": "his curiosity piqued",
+        "rewriteHint": "Replace with 'he was curious' or 'he wanted to know why'."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'heaved a sigh' is an idiom and slightly literary.",
+        "quote": "He heaved a sigh",
+        "rewriteHint": "Replace with 'He sighed' or 'He let out a long breath'."
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'struck the sick man to the bed' is unclear and grammatically odd; readers may not understand what happened.",
+        "quote": "struck the sick man to the bed",
+        "rewriteHint": "Clarify the action, e.g., 'brought the axe down on the bed' or 'struck the bed with his axe'."
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'glinting with mischief' is a slightly literary metaphor.",
+        "quote": "his eyes glinting with mischief",
+        "rewriteHint": "Replace with 'his eyes shining with mischief' or 'looking mischievous'."
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the sick man in the burning house",
+      "the fireman who enters the house",
+      "the sick man's request to be left to die so the strong can be saved",
+      "the fireman's disagreement with the sick man's reasoning",
+      "the fireman using his axe on the sick man",
+      "the devil staying at an inn and causing trouble",
+      "the innkeeper trapping the devil",
+      "the innkeeper hanging the devil from the rafters"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid idioms and poetic metaphors",
+      "keep dialogue natural and direct",
+      "do not add new characters or plot events",
+      "do not change the dark, ironic tone of the story"
+    ],
+    "summary": "The text is broadly suitable for B2 graded reading: vocabulary is mostly accessible, sentences are of manageable length, and the dialogue-driven plot is clear. A few phrases are slightly above B2 or awkward (e.g., 'his curiosity piqued', 'heaved a sigh', 'struck the sick man to the bed', 'glinting with mischief'), and the ending of the first scene is confusing because the fireman's action is unclear. Rewriters should simplify those phrases and clarify the axe action, but leave the rest of the di",
+    "checkedAt": "2026-12-15T16:07:16.019Z",
+    "judgeModel": "deepseek-chat"
   }
 }

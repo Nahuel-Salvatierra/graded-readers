@@ -26,11 +26,187 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T09:05:59.349Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Dense metaphor chain and rare words (tuned, vibrate, minor chords, hoards)",
+        "quote": "My heart is tuned to sorrow, and the strings vibrate most readily to minor chords",
+        "rewriteHint": "Simplify to: 'My heart is tuned to sorrow, and it answers most easily to sad, minor notes.'"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Abstract, compressed phrasing",
+        "quote": "illusions beating against the walls of circumstance, and hoards of torn desires, broken joys",
+        "rewriteHint": "Use plainer words: 'dreams that fail against reality, and many broken hopes and joys.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Poetic inversion and unclear 'numb and mute'",
+        "quote": "Your voice has sung across my heart, but I'm numb and mute, with no tones to answer",
+        "rewriteHint": "Rewrite as: 'Your voice has reached my heart, but I feel numb and cannot answer.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'ablaze' and 'dumb' are literary and ambiguous",
+        "quote": "life, ablaze with beauty, is dumb",
+        "rewriteHint": "Use: 'life, full of beauty, has no voice.'"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'gaunt walls hide nothing to desire' is unclear",
+        "quote": "A wilderness of sad streets, where gaunt walls hide nothing to desire",
+        "rewriteHint": "Rewrite as: 'The streets feel like a sad wilderness, and the thin walls hide nothing worth wanting.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'eerily, distorted' and 'tombed' are too literary",
+        "quote": "Sunshine falls eerily, distorted, as it long has shone on white, dead faces tombed in halls of stone",
+        "rewriteHint": "Simplify: 'The sunlight looks strange and distorted, as it has shone for a long time on white, dead faces in stone halls.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'stricken through with' is archaic",
+        "quote": "The whir of motors, stricken through with calls of playing boys",
+        "rewriteHint": "Use: 'The sound of motors, mixed with the calls of playing boys,'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'specter' and 'going through the motions' are advanced",
+        "quote": "A specter of repetition haunts me, as I see them going through the motions without change",
+        "rewriteHint": "Rewrite as: 'The fear of endless repetition haunts me, as I see them repeat the same actions without change.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'still-born' is a difficult image",
+        "quote": "Alone, I know the days are still-born, and the world has stopped, lacking you",
+        "rewriteHint": "Use: 'Alone, I know the days are dead, and the world has stopped without you.'"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'wrestled with', 'gates of my thoughts' are figurative",
+        "quote": "All night, I wrestled with a memory that knocked at the gates of my thoughts",
+        "rewriteHint": "Simplify: 'All night, I struggled with a memory that kept coming back to my mind.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'wreckage' and 'disillusioned' are heavy",
+        "quote": "The wreckage of years past has left me disillusioned",
+        "rewriteHint": "Use: 'The ruins of past years have left me disappointed.'"
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'clinging hands' and 'night's broad wings' are poetic",
+        "quote": "I felt your clinging hands while night's broad wings sheltered our love in darkness",
+        "rewriteHint": "Rewrite as: 'I felt your hands holding mine while the dark night covered our love.'"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'birdnote' and 'taunt' are uncommon",
+        "quote": "From the lawn, a sudden, quivering birdnote, like a taunt",
+        "rewriteHint": "Use: 'From the lawn came a sudden, trembling bird call, like a mockery.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'mosaic of life' and 'newly clipped' are complex",
+        "quote": "every letter was a piece I chipped from my heart, a fragment newly clipped from the mosaic of life",
+        "rewriteHint": "Simplify: 'every letter was a piece cut from my heart, a small part of my life.'"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'stripped my soul' and 'slipped beneath your steps' are unclear",
+        "quote": "I stripped my soul for you to walk upon, and slipped beneath your steps to soften all your ways",
+        "rewriteHint": "Rewrite as: 'I gave you my whole soul to walk on, and I lowered myself to make your path easier.'"
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'strew' and 'frail' are literary",
+        "quote": "my letters are like pale blossoms we strew upon a grave with hopeless tears",
+        "rewriteHint": "Use: 'my letters are like pale flowers we scatter on a grave with hopeless tears.'"
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'mournful cadence', 'passing-bell', 'sundering' are too advanced",
+        "quote": "I hear your words in mournful cadence, like a slow passing-bell that warns the soul of sundering darkness",
+        "rewriteHint": "Simplify: 'I hear your words in a sad rhythm, like a slow bell that warns of coming darkness.'"
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'batter down resistance' and 'hammered into fact' are dense",
+        "quote": "I try to batter down resistance, falling again and again, with each stroke, insistent and bitter, until the whole is hammered into fact",
+        "rewriteHint": "Rewrite as: 'I try to break down my resistance, again and again, until the truth becomes clear.'"
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'impenetrable', 'confines', 'rebellious' are advanced",
+        "quote": "Forever, the impenetrable wall of self confines my poor rebellious soul",
+        "rewriteHint": "Use: 'Forever, the thick wall of myself traps my poor, rebellious soul.'"
+      }
+    ],
+    "mustKeep": [
+      "the speaker's sorrow and numbness after the beloved leaves",
+      "the empty town and the speaker's sense of isolation",
+      "the night of memories and the empty dawn",
+      "the letters written from the speaker's heart",
+      "the divided worlds and the speaker's loss of light",
+      "the starling in the cage and the wish to be someone else for a day",
+      "the dull market scene and the speaker's feeling of being trapped"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no idioms or archaic words",
+      "no stacked metaphors in one sentence",
+      "keep one main image per sentence",
+      "do not add new plot content",
+      "keep the first-person voice"
+    ],
+    "summary": "The text is mostly understandable at B2, but several passages are too dense and poetic for graded reading: heavy metaphor chains, archaic or literary vocabulary (hoards, tombed, specter, cadence, passing-bell, sundering, moulted, worsted), and long noun phrases make meaning hard to access. Fix the flagged sentences by breaking them into shorter clauses, replacing rare words with common B2 equivalents, and keeping one clear image per sentence. Leave the simpler, well-formed sentences alone; do no",
+    "checkedAt": "2026-12-15T15:55:26.131Z",
+    "judgeModel": "deepseek-chat"
   }
 }

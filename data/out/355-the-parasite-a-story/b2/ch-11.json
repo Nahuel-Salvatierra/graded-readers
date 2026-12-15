@@ -9,11 +9,141 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T12:12:18.093Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Two low-frequency animal terms in one simile may overload B2 readers.",
+        "quote": "like a hermit crab in a whelk's shell",
+        "rewriteHint": "Simplify to a familiar comparison, e.g. 'like a crab living inside another creature's shell'."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'forging the links of the chain that binds me' is a compressed metaphor; B2 readers may miss the meaning.",
+        "quote": "forging the links of the chain that binds me",
+        "rewriteHint": "Make the metaphor explicit, e.g. 'helping her build the chain that now holds me'."
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'phlegmatic Saxon temperament' uses a rare adjective and a cultural label.",
+        "quote": "his phlegmatic Saxon temperament",
+        "rewriteHint": "Rephrase as 'his calm, cool northern temperament' or 'his calm English temperament'."
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the narrator (a professor)",
+      "Miss Penclosa and her hypnotic control",
+      "Charles Sadler and his vague warnings",
+      "Agatha",
+      "Mrs. Marden",
+      "the Armstrongs returning from Adelaide on the Aurora",
+      "the narrator locking himself in and throwing the key out of the window",
+      "the narrator's victory on April 9",
+      "the narrator's request that Agatha never let Miss Penclosa hypnotize her again"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no idioms or slang beyond common B2 expressions",
+      "no poetic or archaic metaphors",
+      "keep the diary/dated-entry structure",
+      "keep first-person voice and emotional tone",
+      "do not add new plot events or characters"
+    ],
+    "summary": "The text is well suited to B2: clear first-person narration, mostly manageable vocabulary, and short-to-medium sentences. A few items need light glossing or simplification: 'phlegmatic Saxon temperament', 'whelk's shell', 'hermit crab', 'fortnight', and the slightly compressed 'forging the links of the chain that binds me'. Leave the plot, diary structure, and emotional tone intact; do not lengthen sentences that already read well.",
+    "checkedAt": "2026-12-15T16:16:02.046Z",
+    "judgeModel": "deepseek-chat"
   }
 }

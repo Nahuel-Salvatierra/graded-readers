@@ -14,11 +14,47 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 88,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T13:14:37.632Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Idiom 'a lot of time on your hands' may be unfamiliar at B2 without context.",
+        "quote": "You must have a lot of time on your hands",
+        "rewriteHint": "Replace with a simpler phrase such as 'You must have plenty of free time' or add a short gloss."
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'I expected something like this to happen' is slightly wordy and abstract.",
+        "quote": "I expected something like this to happen",
+        "rewriteHint": "Simplify to 'I thought something like this would happen' or 'I expected this.'"
+      }
+    ],
+    "mustKeep": [
+      "the man",
+      "the young boy",
+      "the boy's first crying over his mistakes",
+      "the man's surprised reaction",
+      "the second meeting the next day",
+      "the boy crying because he is hungry",
+      "the man's final thoughtful response"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid idioms without explanation",
+      "do not add new characters or plot events",
+      "keep dialogue natural and simple",
+      "do not raise vocabulary above B2"
+    ],
+    "summary": "The text is short, clear, and well within B2 range: simple past narrative, common vocabulary, and straightforward dialogue. Only minor issues: the idiom 'a lot of time on your hands' may need a brief gloss or simplification, and 'I expected something like this to happen' is slightly wordy. Leave the rest of the sentences as they are.",
+    "checkedAt": "2026-12-15T16:07:18.129Z",
+    "judgeModel": "deepseek-chat"
   }
 }

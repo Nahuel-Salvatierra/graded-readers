@@ -14,11 +14,200 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T11:13:55.325Z",
-    "judgeModel": "provisional"
+    "approvalPct": 38,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'His stock was black' and 'beaver' are archaic/ambiguous for B2 readers",
+        "quote": "His stock was black. ... He swept his beaver in a rush of wings!",
+        "rewriteHint": "Use plain words: 'His neckcloth was black.' and 'He took off his hat with a quick sweep of his arm.'"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Dense participial chain and odd adverb 'slackly'",
+        "quote": "tightened and tuned the yellowed strings, hung slackly",
+        "rewriteHint": "Split into short sentences: 'He tightened and tuned the old yellow strings. They were loose and hung down.'"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Poetic metaphor and inverted phrasing",
+        "quote": "The clear notes swooped and curved and darted, rising like gulls",
+        "rewriteHint": "'The clear notes rose and fell quickly, like birds flying up into the sky.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'Tchk!' and 'grips hard' are unclear/idiomatic",
+        "quote": "Tchk! -- The cold grips hard on a poor musician's fingers!",
+        "rewriteHint": "'The cold is very hard on a poor musician's fingers!' Remove the sound effect or write it as 'He clicked his tongue.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Very long sentence with abstract poetic list",
+        "quote": "A tortured soul screamed suddenly and loud, from the brown, quivering case!",
+        "rewriteHint": "'Suddenly a terrible scream came from the brown case, which was shaking.' Then describe the music in one or two simple sentences."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Overloaded poetic clause chain, abstract nouns",
+        "quote": "heartbroken murmurs from pale lips once proud, dead, choking moans from hearts once nobly dreaming",
+        "rewriteHint": "Simplify to: 'The music sounded like sad whispers and choking cries, as if from people who had once been proud and full of dreams.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Run-on sentence with dashes and abstract imagery",
+        "quote": "Till all resolved in anguish -- died away upon one minor chord",
+        "rewriteHint": "Break into short sentences: 'Then it all ended in pain. It died away on one sad chord, then started again.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'fumed', 'trampling, reeling', 'legions' too literary",
+        "quote": "where the white fires fumed, terrible, marching, trampling, reeling, gay, hurling mad, broken legions down to die through everlasting hells",
+        "rewriteHint": "'The music rose again, loud and terrible, like an army marching down into hell.'"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Inverted syntax and compressed simile",
+        "quote": "Then, I saw, behind the fury of the player, all the trees crouched like violinists",
+        "rewriteHint": "'Then, behind the angry player, I saw all the trees bent over like violinists.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'grey cheeks to greyer fiddles, withered knees' is too compressed",
+        "quote": "grey cheeks to greyer fiddles, withered knees",
+        "rewriteHint": "'Their grey branches moved like grey violins, and their old trunks bent like knees.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Dashes, ellipses and 'devilish' idiom",
+        "quote": "Gasping, I fled! -- but still that devilish tune stunned ears and brain alike",
+        "rewriteHint": "'I ran away, breathing hard. But that terrible tune still filled my ears and my mind.'"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Inverted poetic ending",
+        "quote": "wind-smitten, dread, against the sky-line's rim, black, dragon branches whipped below a moon!",
+        "rewriteHint": "'I turned to look, frightened. Against the edge of the sky, black branches moved like dragon wings under the moon.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'striped red' and 'scorning' are unclear",
+        "quote": "How funny uncle's hat had looked striped red! ... sweeping a black, frayed rag of tattered cloud before in scorning",
+        "rewriteHint": "'He remembered how funny his uncle's hat had looked with red stripes.' and 'The moon pushed a torn black cloud across the sky, as if in anger.'"
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Dense poetic list, 'blurts' is not standard",
+        "quote": "Blurts of crimson light splashed the white grains like blood",
+        "rewriteHint": "'Sudden flashes of red light fell on the white sand like blood.'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Inverted syntax and 'affronting Mars'",
+        "quote": "here the Cross swung; and there, affronting Mars, the Centaur stormed aside a froth of stars",
+        "rewriteHint": "'Here he saw the Southern Cross, and there the Centaur, facing Mars, pushing through a cloud of stars.'"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'wattled aldermen', 'sighed of' too obscure",
+        "quote": "great casks, like wattled aldermen, sighed of enormous feasts",
+        "rewriteHint": "'Great barrels stood like fat old men and seemed to breathe out the smell of huge feasts.'"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'syenite', 'outrageous names', 'diced' too rare",
+        "quote": "gemmed with syenite, hailing their fellows with outrageous names, the pirates sat and diced",
+        "rewriteHint": "'The pirates sat and played dice. They wore red clothes and shouted strange names at each other.'"
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'The words crashed gold' is a compressed metaphor",
+        "quote": "\"Doubloons!\" they said. The words crashed gold.",
+        "rewriteHint": "'\"Doubloons!\" they said, and the word sounded like gold coins falling.'"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Very long sentence with abstract, inverted phrasing",
+        "quote": "Colors bloomed and fled, maroon and turquoise, saffron, red, wave upon wave that broke and whirled to vanish in the grey-green gloom, perspectiveless and shadowy",
+        "rewriteHint": "'Colors came and went: dark red, blue-green, yellow, red. They moved like waves and disappeared into a grey-green darkness.'"
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'compassing all infinity', 'ebbing room' too abstract",
+        "quote": "compassing all infinity within a shapeless, ebbing room, an endless tide that swells and falls",
+        "rewriteHint": "'It was like the sea, moving in and out forever inside a room with no clear shape.'"
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Inverted syntax and 'bolted fast the gates of sense'",
+        "quote": "As a veil drops, time dropped away; space grew a toy for children's play, sleep bolted fast the gates of sense",
+        "rewriteHint": "'Time disappeared, and space became like a child's toy. Sleep shut off all his senses.'"
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Long simile with 'drenched moth', 'in wreck'",
+        "quote": "like a drenched moth that creeps and crawls heavily up brown, light-baked walls, to fall in wreck, her task undone",
+        "rewriteHint": "'He was like a wet moth crawling slowly up a warm brown wall, falling back, but still trying to reach the sun.'"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Inverted poetic clauses, 'scourged', 'befooled', 'eternal treachery'",
+        "quote": "Deceived, befooled, bereft and torn, he scourged the heavens with his scorn",
+        "rewriteHint": "'He felt cheated and angry. He lifted his voice and cried out against the cruelty of the world.'"
+      }
+    ],
+    "mustKeep": [
+      "Nicolo Paganini as the fiddler",
+      "the boy listening to the violin music",
+      "the boy fleeing the music and reaching the town",
+      "the moon and black branches against the sky",
+      "the boy going to bed after being whipped and dreaming",
+      "the pirate dream with the black chest marked 'Gunpowder!' and doubloons",
+      "the dream of a warm, moving, sea-like world",
+      "the boy waking with a surge of passion and then sleeping again"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no archaic or rare words (e.g. 'beaver', 'syenite', 'aldermen', 'befooled')",
+      "no inverted or poetic word order",
+      "no long chains of participles or dashes/ellipses",
+      "keep sentences to one main idea each",
+      "do not add new plot events"
+    ],
+    "summary": "The text is a highly poetic, archaic literary passage (Paganini's violin, a pirate dream, a feverish sleep) whose vocabulary and syntax are far above B2: inverted word order, dense participial chains, archaic words ('beaver' for hat, 'syenite', 'aldermen', 'doubloons', 'scourged', 'befooled'), and long run-on sentences with dashes and ellipses. A rewriter should keep the plot beats and images but convert them into clear, shorter B2 sentences with common vocabulary, explicit subjects, and normal ",
+    "checkedAt": "2026-12-15T16:04:59.323Z",
+    "judgeModel": "deepseek-chat"
   }
 }

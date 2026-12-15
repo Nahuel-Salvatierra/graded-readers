@@ -14,11 +14,79 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T09:06:36.810Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'in a bid to' is a slightly formal idiom; 'flaunting' is C1-level",
+        "quote": "flaunting their most attractive offerings in a bid to attract customers",
+        "rewriteHint": "Use simpler wording: 'showing off their best goods to attract customers'."
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'a testament to' is a formal C1 expression",
+        "quote": "a testament to the town's rich history",
+        "rewriteHint": "Replace with 'a sign of the town's long history' or 'showing the town's long history'."
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'peals out' is literary and less familiar at B2",
+        "quote": "the sound of the organ peals out through the wide, arched doorway",
+        "rewriteHint": "Use 'the sound of the organ rings out through the wide, arched doorway'."
+      }
+    ],
+    "mustKeep": [
+      "the market square setting",
+      "the sun and shadows over the cobblestones",
+      "market stalls with colorful fruits and vegetables",
+      "the wicker basket of blue plums",
+      "merchants calling out and coins clinking",
+      "the church at the northern end of the square",
+      "the church's twin spires and carvings",
+      "the organ music filling the square"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid poetic metaphors and idioms",
+      "do not remove the sensory details of the market",
+      "keep sentence variety; do not flatten all sentences to simple structures",
+      "do not add new characters or plot events"
+    ],
+    "summary": "The text is generally appropriate for B2: rich but accessible vocabulary, varied sentence structures, and clear imagery. A few sentences lean toward C1 or poetic phrasing (e.g., 'a testament to', 'flaunting', 'peals out', 'in a bid to') and could be simplified slightly for smoother B2 reading. Leave the vivid market and church descriptions intact; only soften the most literary expressions.",
+    "checkedAt": "2026-12-15T15:55:28.783Z",
+    "judgeModel": "deepseek-chat"
   }
 }

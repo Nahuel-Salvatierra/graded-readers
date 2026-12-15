@@ -22,11 +22,146 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T05:50:55.846Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Metaphor 'curtain of life' may be unclear.",
+        "quote": "The curtain of life opens and closes",
+        "rewriteHint": "Replace with 'Life brings new joys and sorrows, or sometimes nothing at all.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Poetic phrase 'golden picture' and 'dream world' may be abstract.",
+        "quote": "I was lost in a golden picture, a dream world",
+        "rewriteHint": "Simplify to 'I was lost in a happy dream.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Idiom 'chill run down my spine' and 'eerie silence' might be advanced.",
+        "quote": "I felt a chill run down my spine",
+        "rewriteHint": "Use 'I felt a sudden fear' and 'a strange silence'."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Simile 'like a dark cloud over a forest' is poetic.",
+        "quote": "The truth hit me like a dark cloud over a forest",
+        "rewriteHint": "Simplify to 'The truth hit me hard, and I felt isolated.'"
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Phrase 'bitter taste of a poisoned love' is metaphorical.",
+        "quote": "the bitter taste of a poisoned love",
+        "rewriteHint": "Change to 'the pain of a love that had turned bad.'"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Idiom 'out of my league' may be unfamiliar.",
+        "quote": "out of my league and out of my nature",
+        "rewriteHint": "Replace with 'too good for me and not right for me.'"
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "narrator's lost love and forgiveness",
+      "partner's deception and manipulation",
+      "narrator's realization of being blinded by love",
+      "ending the relationship",
+      "meeting the person who won the partner's heart",
+      "battle with pride after love"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid idioms and poetic metaphors",
+      "keep vocabulary at B2 level",
+      "do not change the first-person narrative",
+      "preserve the emotional arc"
+    ],
+    "summary": "The text is generally suitable for B2 learners, with clear narrative and mostly accessible vocabulary. However, several sentences use overly poetic or idiomatic language (e.g., 'curtain of life', 'golden picture', 'out of my league') that may be challenging. Rewriters should simplify these expressions while preserving the emotional tone and key plot points. Leave the straightforward sentences unchanged.",
+    "checkedAt": "2026-12-15T16:05:15.238Z",
+    "judgeModel": "deepseek-chat"
   }
 }

@@ -9,11 +9,151 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T11:01:31.444Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Idiom 'a force to be reckoned with' is above B2 and vague.",
+        "quote": "His ship was a force to be reckoned with",
+        "rewriteHint": "Replace with plain meaning, e.g. 'His ship was strong, and no one dared to challenge him.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "The proverb is archaic and hard for B2 learners to decode.",
+        "quote": "The hemp that shall hang me is not grown!",
+        "rewriteHint": "Keep the line but add a short plain gloss, e.g. 'The hemp that shall hang me is not grown! (He meant: no rope has been made for me yet.)'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Rhetorical question is fine, but 'at what cost?' may need a clearer link to the next sentence.",
+        "quote": "He had won the battle, but at what cost?",
+        "rewriteHint": "Keep it, but make the cost explicit in the next sentence, e.g. 'He had won, but the victory had cost him much.'"
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'Beneath the surface, a different story was unfolding' is a metaphor that hides the literal event.",
+        "quote": "beneath the surface, a different story was unfolding",
+        "rewriteHint": "State it plainly: 'But under the deck, something worse was happening.'"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Confusing image: the ship is sinking, yet Hawk's body is dragged toward the gallows.",
+        "quote": "Hawk's body was being dragged towards the gallows",
+        "rewriteHint": "Clarify the literal action, e.g. 'The ship was sinking, and Hawk's body was sliding across the deck.'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'A grim reminder of his fate' is abstract and slightly literary.",
+        "quote": "a grim reminder of his fate",
+        "rewriteHint": "Simplify: 'The hemp was still around his throat, a sign of how he had died.'"
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'Where the fever breeds' is compressed and unclear.",
+        "quote": "where the fever breeds",
+        "rewriteHint": "Make it literal: 'in the marsh, where fever spreads'."
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'Its seeds being gathered by the wind' is a passive participial phrase that is awkward at B2.",
+        "quote": "its seeds being gathered by the wind",
+        "rewriteHint": "Use a simple clause: 'and the wind carried its seeds away.'"
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'Fate had other plans' is an idiom; also 'bound to the world of the living' is abstract.",
+        "quote": "fate had other plans",
+        "rewriteHint": "Replace with plain wording, e.g. 'but he could not escape. He was trapped in his own mind.'"
+      }
+    ],
+    "mustKeep": [
+      "Captain Hawk",
+      "Sir Henry",
+      "the merchant ship that refuses to stop and fires ten guns",
+      "Hawk's crew overwhelmed, Hawk left alone",
+      "the duel between Hawk and Sir Henry",
+      "Sir Henry kills Hawk with one swift stroke",
+      "the ship sinking",
+      "the hemp growing in the marsh",
+      "the young man in the asylum"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no idioms or proverbs without explanation",
+      "no poetic metaphors that hide the literal meaning",
+      "do not add new characters or plot events",
+      "keep the past-tense narrative style",
+      "keep sentences under about 25 words"
+    ],
+    "summary": "The text is mostly readable at B2, but several sentences are too compressed, metaphorical, or ambiguous for a B2 learner: the 'hemp' proverb, 'a force to be reckoned with', 'the fever breeds', 'fate had other plans', and the confusing image of Hawk's body being dragged toward the gallows while the ship sinks. Fix those by making the meaning explicit in plain B2 English. Leave the clear action sentences (the merchant ship firing, the duel, the calm sea) mostly as they are; do not lengthen them or",
+    "checkedAt": "2026-12-15T16:04:22.788Z",
+    "judgeModel": "deepseek-chat"
   }
 }

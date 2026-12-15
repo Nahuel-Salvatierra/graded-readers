@@ -14,11 +14,170 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T08:56:23.883Z",
-    "judgeModel": "provisional"
+    "approvalPct": 58,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Dense metaphor plus rare word 'belfry'",
+        "quote": "in my soul's high belfry, a chill wind blows",
+        "rewriteHint": "Use a simpler image, e.g. 'deep in my soul, a cold wind blows, bringing doubt and uncertainty.'"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'clappers' is a rare technical word; sentence is compressed",
+        "quote": "the clappers hang frozen, their usual clang unheard for ages",
+        "rewriteHint": "Say 'the bells hang frozen and silent, and their sound has not been heard for a long time.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'strain to detect' and 'sighing through the old timbers' are slightly literary",
+        "quote": "my ears strain to detect any sound",
+        "rewriteHint": "Simplify to 'I listen carefully for any sound, but I only hear the wind in the old wood.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'kaleidoscope' is above B2 and the sentence is long",
+        "quote": "a kaleidoscope of red, blue, and green",
+        "rewriteHint": "Replace with 'a bright mix of red, blue, and green' and split the sentence in two."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'haunting spectre' is literary and abstract",
+        "quote": "a haunting spectre that seems to mock me with its silence",
+        "rewriteHint": "Use 'a strange presence that seems to mock me with its silence.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Abstract contrast 'beautiful and cruel' plus long clause",
+        "quote": "a light that is both beautiful and cruel, reminding me of the suffering",
+        "rewriteHint": "Split: 'The stars above shine beautifully but cruelly. They remind me of the suffering I have endured.'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'conceived of it' is abstract and slightly formal",
+        "quote": "I have conceived of it, knowing that it is your work",
+        "rewriteHint": "Say 'I have shaped it, knowing that it is your work.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'trembling with fear that I may not be able to' is a long, heavy clause",
+        "quote": "trembling with fear that I may not be able to bring it to life",
+        "rewriteHint": "Split: 'I dedicate myself to it. I tremble with fear that I cannot bring it to life.'"
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'weaves a path through the blown walls of sleet' is unclear and poetic",
+        "quote": "It weaves a path through the blown walls of sleet",
+        "rewriteHint": "Say 'It shines through the blowing sleet and across wet, dirty pavements into the mist.'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'hurled against walls, cursed and reeled against by drunken brawlers' is confusing",
+        "quote": "cursed and reeled against by drunken brawlers",
+        "rewriteHint": "Simplify to 'Drunken men push him against the walls and curse him, but he keeps going.'"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'debauchery' and 'stench of vice' are above B2",
+        "quote": "a scene of chaos and debauchery",
+        "rewriteHint": "Use 'a scene of chaos and bad behaviour' and 'the smell of vice' or 'a bad smell'."
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'oblivious to it' and 'senses numbed by the horrors' are dense",
+        "quote": "his senses numbed by the horrors he has seen",
+        "rewriteHint": "Say 'but he does not notice the rain, because he is numb from the horrors he has seen.'"
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'entwined like a dark, glistening web' is a compressed metaphor",
+        "quote": "entwined like a dark, glistening web",
+        "rewriteHint": "Say 'twisted together like a dark, shining web.'"
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The speaker in the bell tower, frozen and unable to sing carols",
+      "The church below, warm and bright with candles and prayers",
+      "The dedication to the 'father of my creative spirit' and the gift of art",
+      "The speaker as a 'fading youth' who must still try to create music",
+      "The man stumbling through the storm, cursed by brawlers",
+      "The man collapsing into the church and crawling toward the altar",
+      "The March evening scene: blue twilight, south wind, puddles, fading fire, weathercock",
+      "The poem titles: 'The Promise of the Morning Star' and 'March Evening'"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear at B2",
+      "No rare or archaic words (e.g. 'centuried', 'clappers', 'debauchery')",
+      "No stacked poetic metaphors in a single sentence",
+      "Do not add new imagery or plot details",
+      "Do not change the first-person lyrical voice",
+      "Keep sentence length mostly under about 25 words"
+    ],
+    "summary": "The text is atmospheric and mostly readable, but several passages are too dense and poetic for B2: heavy metaphors (\"soul's high belfry\", \"kaleidoscope\", \"haunting spectre\"), archaic or rare words (\"clappers\", \"centuried\", \"debauchery\", \"sleets\", \"reeled against\"), and long, clause-stacked sentences. Fix these by splitting long sentences, replacing rare words with common B2 vocabulary, and reducing metaphor density. Leave the clear, well-formed sentences alone; do not lengthen them or add new im",
+    "checkedAt": "2026-12-15T15:54:44.349Z",
+    "judgeModel": "deepseek-chat"
   }
 }

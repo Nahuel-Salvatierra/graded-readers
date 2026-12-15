@@ -14,11 +14,102 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T06:03:58.128Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "The phrase 'boom, foam, and flashes of light' is a compressed list that may be unclear to B2 readers.",
+        "quote": "with its boom, foam, and flashes of light",
+        "rewriteHint": "Rewrite as: 'with its loud rush, white foam, and flashes of light' or 'with its booming sound, foam, and flashes of light'."
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'Eternal melody' and 'mournful' may be slightly above B2 for some learners; 'mournful' is less common.",
+        "quote": "a distant, eternal melody. It's not a mournful tune",
+        "rewriteHint": "Consider 'a distant, timeless melody' and 'not a sad tune' to keep meaning clear at B2."
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'even after time and place have passed' is abstract and slightly poetic; B2 readers may need a clearer paraphrase.",
+        "quote": "even after time and place have passed",
+        "rewriteHint": "Rewrite as: 'even after this time and place are gone' or 'even when this time and place no longer exist'."
+      }
+    ],
+    "mustKeep": [
+      "the narrator and his two close friends (three boys who felt like brothers)",
+      "James Wetherell, distrusted and never fully accepted, now vanished",
+      "the discovery of a torrent in a valley with sunlight through leaves",
+      "the narrator's mixed feelings about men cutting down ancient trees",
+      "the recurring distant melody that is joyful and serene",
+      "the idea that the melody will outlast time and place"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid adding new idioms or slang",
+      "do not remove the reflective, slightly poetic tone entirely",
+      "do not change character names or plot facts",
+      "do not introduce complex subordinate clauses",
+      "keep vocabulary within B2 range; avoid C1+ abstractions"
+    ],
+    "summary": "The text is generally suitable for B2 readers: vocabulary is mostly accessible and sentence structures are varied but manageable. A few sentences use slightly abstract or poetic phrasing ('eternal melody', 'time and place have passed') and one sentence is a bit dense ('boom, foam, and flashes of light'). Light simplification of these would improve clarity without changing the tone. Leave the clear narrative sentences and character references as they are.",
+    "checkedAt": "2026-12-15T16:05:56.784Z",
+    "judgeModel": "deepseek-chat"
   }
 }

@@ -14,11 +14,182 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
-    "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T09:14:12.836Z",
-    "judgeModel": "provisional"
+    "approvalPct": 62,
+    "verdict": "needs_rewrite",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'stabled in great green caves' uses an unusual verb and compressed image",
+        "quote": "seahorses stabled in great green caves",
+        "rewriteHint": "Rewrite as 'seahorses resting in great green caves' or 'seahorses living in great green caves'."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'curtseys' is archaic and may be unclear",
+        "quote": "I think it curtseys to the sky",
+        "rewriteHint": "Use 'I think it bows to the sky' or 'I think it bends toward the sky'."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'four o'clocks' and 'evening stocks' are unfamiliar flower names",
+        "quote": "Roses, and pinks, and four o'clocks And hollyhocks, and evening stocks",
+        "rewriteHint": "Keep 'roses' and 'hollyhocks' but replace the obscure names with simpler ones like 'daisies' and 'tulips', or add a short gloss."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'homesickness' is abstract and the line is compressed",
+        "quote": "They'd die of homesickness that day",
+        "rewriteHint": "Rewrite as 'They would die of sadness that same day' or 'They would miss their home and die that day'."
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'purply' is informal/poetic and 'pile' is unclear",
+        "quote": "There's a big bunch of grapes all purply and sweet",
+        "rewriteHint": "Use 'a big bunch of purple grapes, sweet and ripe' and clarify 'the pile' as 'the pile of fruit'."
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Long, complex sentence with abstract 'accomplished the deed'",
+        "quote": "I've given up hope, and I feel I shall die Without having accomplished the deed.",
+        "rewriteHint": "Split and simplify: 'I have given up hope. I feel I will die without ever doing it.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'things of that sort' and 'you are short' are vague/compressed",
+        "quote": "To adventures and things of that sort, Which nearly begin, and then don't; and you know It is only because you are short.",
+        "rewriteHint": "Rewrite as 'to adventures that almost begin but never do. And you know it is only because you are too short.'"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'stay your steady flight' is archaic and unclear",
+        "quote": "Will you stay your steady flight?",
+        "rewriteHint": "Rewrite as 'Will you stop your steady flight?' or 'Will you pause in your flight?'"
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'milky way' as a place to gather roses is confusing without context",
+        "quote": "Gathered in the milky way",
+        "rewriteHint": "Clarify: 'Gathered from the Milky Way' and keep it as a starry place."
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'pinacles' is a misspelling and 'marvelous stair' is compressed",
+        "quote": "Where those glittering pinacles flash in the air!",
+        "rewriteHint": "Correct to 'pinnacles' and simplify: 'where those shining pinnacles flash in the air'."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'Naiads' is a classical reference likely unknown at B2",
+        "quote": "Do you pull the Naiads' hair",
+        "rewriteHint": "Replace with 'Do you pull the water fairies' hair' or 'Do you pull the water spirits' hair'."
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'purple flag' is an unclear flower reference",
+        "quote": "Round that bed of purple flag?",
+        "rewriteHint": "Rewrite as 'around that bed of purple flowers?'"
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'weathercocks' and 'the rover' are unfamiliar/archaic",
+        "quote": "The weathercocks love him and turn to discover His whereabouts -- but he's gone, the rover!",
+        "rewriteHint": "Use 'weather vanes' and 'the wanderer': 'The weather vanes turn to find where he is, but he is gone, the wanderer!'"
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'in courtesy' is abstract and compressed",
+        "quote": "The flowers bend low in courtesy",
+        "rewriteHint": "Rewrite as 'The flowers bend low as if to greet him'."
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'jackstones' is an unfamiliar game term",
+        "quote": "Perhaps his jackstones which to-day He has forgot to put away",
+        "rewriteHint": "Replace with 'Perhaps his toys, which today he has forgotten to put away'."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'bye and bye' is archaic spelling",
+        "quote": "Where he will find them bye and bye.",
+        "rewriteHint": "Use 'by and by' or 'later'."
+      }
+    ],
+    "mustKeep": [
+      "Sea Shell song about ships, sailors, parrots, tropical trees, islands, fish, corals, seahorses",
+      "The lake near the speaker's home and the flowers in it",
+      "Mamma's rule: never pick gentians",
+      "Grandpapa's house with the green dining-room and magical falling fruit",
+      "The child's wish to reach the fruit but being too short",
+      "The moon poem: moon, nursery window, stars, Jupiter/Mars, roses from the Milky Way",
+      "Climbing the apple tree toward the shining town",
+      "The speckled trout poem and the child's failed attempts to catch it",
+      "The wind poem: sunny and rainy wind, ships, bees, trees, kite, windmills, waves",
+      "The night-sky poem: Dipper, Cassiopeia, Orion's belt, Milky Way, Pleiades",
+      "The angel boy's stars as toys"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear at B2",
+      "No idioms or archaic expressions without explanation",
+      "No poetic metaphors that obscure literal meaning",
+      "Keep the playful, childlike tone",
+      "Do not add new plot content",
+      "Do not remove rhyme/rhythm entirely where it aids reading"
+    ],
+    "summary": "The text is a collection of children's poems with charming imagery, but several lines are too compressed, archaic, or idiom-heavy for B2 readers (e.g., 'curtseys to the sky', 'stabled in great green caves', 'four o'clocks', 'evening stocks', 'homesickness', 'Naiads', 'purple flag', 'weathercocks', 'jackstones', 'bye and bye', 'pinacles'). Rewrite only the flagged lines into clear, natural B2 English with simpler vocabulary and explicit meaning, while keeping the rhyme/rhythm feel where possible.",
+    "checkedAt": "2026-12-15T15:55:40.611Z",
+    "judgeModel": "deepseek-chat"
   }
 }

@@ -9,11 +9,100 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T13:24:52.667Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'impious' is a low-frequency, somewhat literary word for B2 learners",
+        "quote": "such an impious book",
+        "rewriteHint": "Use a more common word, e.g. 'such a disrespectful book' or 'such a bad book about religion'."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'stranded on a desert island' is idiomatic and 'desert' may confuse learners",
+        "quote": "stranded on a desert island",
+        "rewriteHint": "Say 'stuck on a lonely island' or 'left alone on an island with no way to leave'."
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'by your account' is an idiom that may be unclear",
+        "quote": "by your account",
+        "rewriteHint": "Replace with 'according to you' or 'in your opinion'."
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'shot back' is an idiom for replying quickly and angrily",
+        "quote": "shot back",
+        "rewriteHint": "Use a plain verb, e.g. 'answered quickly' or 'replied sharply'."
+      },
+      {
+        "index": 13,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the reader",
+      "the book that speaks",
+      "the reader throwing the book on the floor",
+      "the reader's complaint that the book is impious",
+      "the book's argument about second-hand value and not writing itself",
+      "the reader's distinction between author and book",
+      "the book's fable about two men stranded on a desert island",
+      "the story's ending that everyone dies eventually",
+      "the reader throwing the book onto the fire"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid idioms such as 'shot back' or replace them with plain verbs",
+      "avoid ambiguous phrases like 'by your account'",
+      "do not add new characters or plot events",
+      "keep the dialogue format and short turns",
+      "do not make the vocabulary more advanced than B2"
+    ],
+    "summary": "The text is well suited to B2: short dialogue, clear vocabulary, and simple sentence structures. A few phrases are slightly idiomatic or ambiguous ('shot back', 'by your account', 'stranded on a desert island', 'impious') and could be simplified or glossed for learners. Leave the dialogue structure, the book's and reader's personalities, and the plot beats unchanged; do not lengthen sentences that already read clearly.",
+    "checkedAt": "2026-12-15T16:15:22.453Z",
+    "judgeModel": "deepseek-chat"
   }
 }

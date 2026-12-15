@@ -18,11 +18,151 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 82,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T06:56:27.950Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Complex sentence with multiple unfamiliar terms ('porcupine quills', 'buckskin cushion') and a long relative clause.",
+        "quote": "wrapping red porcupine quills around a buckskin cushion",
+        "rewriteHint": "Simplify to: 'sewing red porcupine quills onto a soft leather cushion' and break the sentence if needed."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Long sentence with several clauses and 'heavy-beaded bonnet' may be unclear.",
+        "quote": "played with the dangling strings of his heavy-beaded bonnet, which hung from a tent pole above him",
+        "rewriteHint": "Split into two sentences: 'Beside her, her black-eyed baby boy played with the strings of his beaded bonnet. The bonnet hung from a tent pole above him.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Unfamiliar terms 'quills' and 'sinew-threads' may hinder comprehension.",
+        "quote": "laid aside her quills and sinew-threads",
+        "rewriteHint": "Replace with 'put aside her sewing tools' or gloss: 'quills (for sewing) and sinew-threads (thread made from animal tendon)'."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Long sentence with multiple actions and 'short-handled ax' and 'belt' may be confusing.",
+        "quote": "quickly tied her blanket around her waist and grabbed a short-handled ax from her belt",
+        "rewriteHint": "Simplify: 'she tied her blanket around her waist and took a small ax from her belt.'"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'loose buckskin dress allowing for ease of movement' is a bit complex.",
+        "quote": "her loose buckskin dress allowing for ease of movement",
+        "rewriteHint": "Rewrite: 'Her loose leather dress made it easy to move.'"
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Long sentence with 'hoarse' and 'slender figure' may be slightly advanced.",
+        "quote": "As the voice grew hoarse and only sobs shook the woman's slender figure",
+        "rewriteHint": "Simplify: 'When her voice became rough and only sobs shook her thin body'."
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'ran like a nymph' is a cultural reference that may be unfamiliar.",
+        "quote": "ran like a nymph",
+        "rewriteHint": "Replace with 'ran quickly' or 'ran like a wild animal'."
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The mother",
+      "The baby boy",
+      "The toad mother (Han)",
+      "The Dakota woman",
+      "The stolen boy",
+      "The search for the missing child",
+      "The toad's attempt to imitate the mother's cry",
+      "The boy's desire to hear the human voice"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear and at B2 level.",
+      "Do not introduce idioms or poetic metaphors.",
+      "Do not change the plot or character names.",
+      "Do not simplify cultural terms that are essential to the story; gloss them instead if needed.",
+      "Do not alter the sequence of events."
+    ],
+    "summary": "The text is generally well-suited to B2 learners, with clear narrative and mostly accessible vocabulary. A few sentences contain complex or culturally specific terms (e.g., 'buckskin', 'sinew-threads', 'porcupine quills') that may need brief glossing, and some sentences are long with multiple clauses. The overall plot and character names should be preserved. Rewriters should simplify only the noted sentences, avoiding lengthening or adding idioms.",
+    "checkedAt": "2026-12-15T16:06:59.787Z",
+    "judgeModel": "deepseek-chat"
   }
 }

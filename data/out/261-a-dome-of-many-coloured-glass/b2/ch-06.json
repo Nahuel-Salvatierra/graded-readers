@@ -18,11 +18,145 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T08:46:18.671Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'dogtooth violets' is a rare plant name that B2 readers will not know.",
+        "quote": "where dogtooth violets grow under the trees",
+        "rewriteHint": "Replace with a common plant, e.g. 'where small wild flowers grow under the trees'."
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'chalice' is a low-frequency, literary word.",
+        "quote": "it looks like a chalice for the small flowers",
+        "rewriteHint": "Use a simpler word, e.g. 'it looks like a cup for the small flowers of the forest'."
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'eaves' is uncommon for B2 learners.",
+        "quote": "the swallow singing in the eaves",
+        "rewriteHint": "Use 'under the roof' or 'near the roof of the house'."
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'mosaic' and 'significance' are abstract/low-frequency here.",
+        "quote": "Is it a mosaic of colored stones",
+        "rewriteHint": "Simplify, e.g. 'Is it a picture made of colored stones' and replace 'significance' with 'meaning'."
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the beggar",
+      "the group of knights",
+      "the beggar's request for a spare horse",
+      "the knights' refusal and mockery",
+      "the beggar's realization that he must change his ways",
+      "the bowl shaped in winter with green leaves",
+      "the moonlit night and the apple tree",
+      "the swallow singing in the eaves",
+      "the canoe, birch trees and moonlit water",
+      "the moon writing legends on the sand"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no idioms or slang",
+      "avoid rare botanical or archaic words",
+      "keep the lyrical, image-based tone of the poems",
+      "do not add new characters or plot events",
+      "do not merge the narrative and poem sections"
+    ],
+    "summary": "The text is broadly suitable for B2 graded reading: vocabulary is mostly accessible and sentence length is manageable. The narrative section is clear and well-pitched. The lyrical poems are harder because of abstract imagery and a few low-frequency or awkward words ('dogtooth violets', 'eaves', 'sheaf', 'mosaic', 'chalice', 'significance'). Fix only those spots by simplifying vocabulary and clarifying a few comparisons; do not flatten the poetic tone or lengthen sentences that already work.",
+    "checkedAt": "2026-12-15T15:54:20.852Z",
+    "judgeModel": "deepseek-chat"
   }
 }

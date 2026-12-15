@@ -26,11 +26,97 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T13:23:08.751Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'The appearance' is unclear as a subject; readers may not know what is gobbling.",
+        "quote": "The appearance suddenly let out a strange, turkey-like gobble.",
+        "rewriteHint": "Name the subject clearly, e.g. 'The enchanter's appearance suddenly made a strange, turkey-like sound.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'it' is ambiguous (the enchanter is a person, not a thing), and the sentence is long.",
+        "quote": "As it fell, the house above him disappeared",
+        "rewriteHint": "Split and clarify: 'As the enchanter fell, the house above him disappeared. Jack found himself alone in the woods, and the chain on his leg grew loose.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "The mandrake simile is culturally specific and may confuse B2 readers; the moral is compressed.",
+        "quote": "just like the mandrake root that grows with a loud, mournful cry",
+        "rewriteHint": "Simplify: 'Our actions can deeply affect the people we love, even when we do not see it at the time.' Or keep the mandrake but add a short gloss: 'like the mandrake plant, which people say cries out when it is pulled from the ground.'"
+      }
+    ],
+    "mustKeep": [
+      "Jack",
+      "the enchanter",
+      "the iron chain on Jack's leg",
+      "the enchanter disguised as Jack's family",
+      "the house disappearing",
+      "the chain loosening",
+      "people wearing chains on the left leg",
+      "Jack's uncle, father and mother dead at home",
+      "the moral about flawed traditions and the consequences of actions"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no idioms or slang",
+      "no poetic metaphors beyond the existing mandrake image",
+      "do not change the plot order",
+      "do not add new characters or events",
+      "keep vocabulary at B2, not C1/C2"
+    ],
+    "summary": "The text is broadly suitable for B2: vocabulary is mostly accessible and the plot is clear. A few sentences are awkward or slightly confusing (the 'appearance' gobbling, the pronoun 'it' for the enchanter, the 'mandrake root' simile, and the compressed moral). Fix these for clarity without lengthening the rest. Keep the plot beats and names intact.",
+    "checkedAt": "2026-12-15T16:07:30.563Z",
+    "judgeModel": "deepseek-chat"
   }
 }

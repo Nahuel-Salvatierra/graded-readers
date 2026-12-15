@@ -18,11 +18,119 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 70,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 1,
-    "summary": "Provisional pass: Ollama rewrite without CEFR judge (DeepSeek skipped). Re-run cefr:judge when API credit is available.",
-    "checkedAt": "2026-10-21T11:07:08.006Z",
-    "judgeModel": "provisional"
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'a twisted and evil visage' is slightly literary for B2",
+        "quote": "a twisted and evil visage",
+        "rewriteHint": "change to 'a twisted, evil face' or 'a cruel, twisted face'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'a picture of serenity and calm' is idiomatic and abstract",
+        "quote": "she's a picture of serenity and calm",
+        "rewriteHint": "change to 'she looks calm and peaceful' or 'she seems completely peaceful'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'robed in scarlet' is poetic and may be unclear at B2",
+        "quote": "The cliffs are robed in scarlet",
+        "rewriteHint": "change to 'The cliffs are covered in red light' or 'The cliffs glow red'"
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the narrator",
+      "Bel and his stolen pitchfork",
+      "Nero being tormented",
+      "the goddess of peace and rest",
+      "the narrator's mistaken pride and the splatter of oil",
+      "Daedalus",
+      "Icarus",
+      "Icarus's reckless flight and ignored warnings"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid poetic metaphors and archaic wording",
+      "do not add new characters or plot events",
+      "keep sentence length mostly under 25 words",
+      "do not replace simple words with rarer synonyms"
+    ],
+    "summary": "The text is broadly suitable for B2: vocabulary is mostly accessible, sentences are of manageable length, and the plot is clear. A few phrases are slightly literary or idiomatic ('a picture of serenity', 'robed in scarlet', 'a twisted and evil visage') and could be simplified for smoother B2 reading. Leave the clear narrative sentences and the core plot beats alone; only soften the more poetic or abstract expressions.",
+    "checkedAt": "2026-12-15T16:04:38.711Z",
+    "judgeModel": "deepseek-chat"
   }
 }
