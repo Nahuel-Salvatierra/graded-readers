@@ -169,7 +169,7 @@ export function BookPage({ slug, onOpenChapter }: Props) {
                 `ch-${String(i + 1).padStart(2, "0")}`,
               ),
               index: i,
-            }))
+            })) as ChapterIndexItem[]
         ).map((chapter, i) => {
           const isCurrent = progress?.chapterId === chapter.id;
           const number = i + 1;
