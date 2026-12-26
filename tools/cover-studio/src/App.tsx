@@ -9,7 +9,10 @@ type BookListItem = {
   gutenbergId?: number;
   hasCover: boolean;
   generationCount: number;
+  hasSelectedCover: boolean;
 };
+
+type TriFilter = "all" | "yes" | "no";
 
 type Generation = {
   id: string;
@@ -39,6 +42,9 @@ type BookDetail = {
 export function App() {
   const [books, setBooks] = useState<BookListItem[]>([]);
   const [query, setQuery] = useState("");
+  const [coverFilter, setCoverFilter] = useState<TriFilter>("all");
+  const [generatedFilter, setGeneratedFilter] = useState<TriFilter>("all");
+  const [selectedFilter, setSelectedFilter] = useState<TriFilter>("all");
   const [selectedSlug, setSelectedSlug] = useState<string | null>(null);
   const [detail, setDetail] = useState<BookDetail | null>(null);
   const [notes, setNotes] = useState("");
@@ -88,16 +94,32 @@ export function App() {
     return () => URL.revokeObjectURL(url);
   }, [reference]);
 
+  const hasActiveFilters =
+    coverFilter !== "all" ||
+    generatedFilter !== "all" ||
+    selectedFilter !== "all";
+
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    if (!q) return books;
-    return books.filter(
-      (b) =>
-        b.title.toLowerCase().includes(q) ||
-        b.author.toLowerCase().includes(q) ||
-        b.slug.toLowerCase().includes(q),
-    );
-  }, [books, query]);
+    return books.filter((b) => {
+      if (
+        q &&
+        !b.title.toLowerCase().includes(q) &&
+        !b.author.toLowerCase().includes(q) &&
+        !b.slug.toLowerCase().includes(q)
+      ) {
+        return false;
+      }
+      if (coverFilter === "yes" && !b.hasCover) return false;
+      if (coverFilter === "no" && b.hasCover) return false;
+      const hasGenerated = b.generationCount > 0;
+      if (generatedFilter === "yes" && !hasGenerated) return false;
+      if (generatedFilter === "no" && hasGenerated) return false;
+      if (selectedFilter === "yes" && !b.hasSelectedCover) return false;
+      if (selectedFilter === "no" && b.hasSelectedCover) return false;
+      return true;
+    });
+  }, [books, query, coverFilter, generatedFilter, selectedFilter]);
 
   async function generate() {
     if (!selectedSlug) return;
@@ -190,6 +212,68 @@ export function App() {
           value={query}
           onChange={(e) => setQuery(e.target.value)}
         />
+        <div className="filters">
+          <div className="filter-grid">
+            <div className="filter-field">
+              <label htmlFor="filter-cover">Tapa</label>
+              <select
+                id="filter-cover"
+                value={coverFilter}
+                onChange={(e) => setCoverFilter(e.target.value as TriFilter)}
+              >
+                <option value="all">Todas</option>
+                <option value="yes">Con tapa</option>
+                <option value="no">Sin tapa</option>
+              </select>
+            </div>
+            <div className="filter-field">
+              <label htmlFor="filter-generated">Generada</label>
+              <select
+                id="filter-generated"
+                value={generatedFilter}
+                onChange={(e) =>
+                  setGeneratedFilter(e.target.value as TriFilter)
+                }
+              >
+                <option value="all">Todas</option>
+                <option value="yes">Con gens</option>
+                <option value="no">Sin gens</option>
+              </select>
+            </div>
+            <div className="filter-field">
+              <label htmlFor="filter-selected">Elegida</label>
+              <select
+                id="filter-selected"
+                value={selectedFilter}
+                onChange={(e) =>
+                  setSelectedFilter(e.target.value as TriFilter)
+                }
+              >
+                <option value="all">Todas</option>
+                <option value="yes">Sí</option>
+                <option value="no">No</option>
+              </select>
+            </div>
+          </div>
+          <div className="filter-summary">
+            <span>
+              {filtered.length} de {books.length} libros
+            </span>
+            {hasActiveFilters ? (
+              <button
+                type="button"
+                className="filter-reset"
+                onClick={() => {
+                  setCoverFilter("all");
+                  setGeneratedFilter("all");
+                  setSelectedFilter("all");
+                }}
+              >
+                Limpiar
+              </button>
+            ) : null}
+          </div>
+        </div>
         <div className="book-list">
           {filtered.map((book) => (
             <button
@@ -210,6 +294,9 @@ export function App() {
                 )}
                 {book.generationCount > 0 ? (
                   <span className="badge">{book.generationCount} gens</span>
+                ) : null}
+                {book.hasSelectedCover ? (
+                  <span className="badge is-ok">seleccionada</span>
                 ) : null}
               </div>
             </button>

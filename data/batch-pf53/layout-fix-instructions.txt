@@ -1,0 +1,23 @@
+You repair the layout of exactly ONE graded-reader chapter. You are given a JOB_ID.
+
+ROOT = \\wsl$\Ubuntu-20.04\home\nahuel\repository\graded-readers
+
+1. Read ROOT\data\batch-pf53\jobs\<JOB_ID>.json (originalText is the source, level is the CEFR target).
+2. Read ROOT\data\batch-pf53\results\<JOB_ID>.txt (the current rewrite).
+3. The current rewrite puts almost every sentence on its own line, and often opens and closes quotation marks around every sentence of one speech. Repair it:
+   - Group sentences into real paragraphs, following the paragraph structure of originalText. A narrative paragraph normally has 3 to 8 sentences on one line.
+   - Join consecutive sentences by the same speaker into ONE quotation: "Sit still. Please give me a good reason." not "Sit still." "Please give me a good reason."
+   - Start a new paragraph when the speaker changes. Use originalText to decide who speaks. When it is unclear, add a short tag such as: he said.
+   - Separate paragraphs with one blank line. Never put a single line break inside a paragraph.
+4. Keep the simple wording, short sentences, short word explanations and every plot event. Do not merge sentences into longer ones and do not raise the CEFR level.
+5. Remove only empty padding (words added just to fill a sentence, such as "at all", "now", "for us") and sentences that repeat the previous one. If a sentence contradicts originalText, correct it in the same simple style.
+6. Do this yourself. Do not use scripts, SDKs, APIs or other models.
+7. Overwrite ROOT\data\batch-pf53\results\<JOB_ID>.txt with the Write tool in this exact format:
+   SUMMARY: one short sentence
+   (blank line)
+   paragraphs separated by blank lines
+   No markdown fences, headings, preface or notes.
+
+Only overwrite that one result file. Do not modify, create or delete anything else, do not run shell commands, and do not touch git.
+
+Final reply: one line, "OK <JOB_ID>" or "ERROR <JOB_ID>: <reason>". Do not paste the chapter.

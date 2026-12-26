@@ -11,8 +11,16 @@ import type { CefrLevel, Manifest } from "../schemas/content.js";
 import { splitIntoChapters } from "./lib/chapter-split.js";
 import { loadEnvFile } from "./lib/env.js";
 import { ensureDir, readJson, slugify, writeJson } from "./lib/fs.js";
+import { isPoetryBook } from "./lib/genres.js";
 import { preserveParagraphs } from "./lib/paragraphs.js";
-import { MANIFEST_PATH, OUT, PROMPTS, ROOT, WORDLISTS } from "./lib/paths.js";
+import {
+  MANIFEST_PATH,
+  OUT,
+  PROMPTS,
+  ROOT,
+  SOURCES,
+  WORDLISTS,
+} from "./lib/paths.js";
 
 loadEnvFile();
 
@@ -77,7 +85,10 @@ async function main(): Promise<void> {
 
   const jobs: GrokTaskJob[] = [];
   const downloaded = manifest.entries.filter(
-    (e) => e.status === "downloaded" && e.localPath,
+    (e) =>
+      e.status === "downloaded" &&
+      e.localPath &&
+      !isPoetryBook(e.subjects ?? []),
   );
 
   type Ranked = {
@@ -89,7 +100,10 @@ async function main(): Promise<void> {
 
   for (const entry of downloaded) {
     if (!entry.localPath) continue;
-    const raw = await fs.readFile(entry.localPath, "utf8");
+    const raw = await fs.readFile(
+      path.join(SOURCES, String(entry.gutenbergId), "text.txt"),
+      "utf8",
+    );
     const chapters = splitIntoChapters(raw);
     if (chapters.length < MIN_SOURCE_CHAPTERS) continue;
     const slug = `${entry.gutenbergId}-${slugify(entry.title)}`;

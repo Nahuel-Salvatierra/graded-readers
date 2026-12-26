@@ -11,6 +11,7 @@ import {
   SOURCES,
 } from "./lib/paths.js";
 import { ensureDir, readJson, sleep, writeJson } from "./lib/fs.js";
+import { isPoetryBook } from "./lib/genres.js";
 
 const DELAY_MS = Number(process.env.DOWNLOAD_DELAY_MS ?? "1500");
 const MAX_BOOKS = Number(process.env.DOWNLOAD_LIMIT ?? "20");
@@ -33,6 +34,7 @@ type FilteredBook = {
   author: string;
   language: string;
   subjects: string[];
+  bookshelves?: string[];
 };
 
 async function loadFiltered(): Promise<FilteredBook[]> {
@@ -154,6 +156,10 @@ async function main(): Promise<void> {
       existing?.status === "converted" ||
       existing?.status === "skipped"
     ) {
+      continue;
+    }
+    if (isPoetryBook(book.subjects ?? [], book.bookshelves ?? [])) {
+      console.log(`Skipping poetry #${book.gutenbergId} — ${book.title}`);
       continue;
     }
 

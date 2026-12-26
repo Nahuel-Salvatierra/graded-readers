@@ -73,6 +73,7 @@ type BookMetaLite = {
 type BookListItem = BookMetaLite & {
   hasCover: boolean;
   generationCount: number;
+  hasSelectedCover: boolean;
 };
 
 async function listBooks(): Promise<BookListItem[]> {
@@ -87,6 +88,9 @@ async function listBooks(): Promise<BookListItem[]> {
       const hasCover =
         meta.gutenbergId != null &&
         existsSync(path.join(APP_COVERS, `${meta.gutenbergId}.jpg`));
+      const hasSelectedCover = Boolean(
+        manifest?.generations.some((g) => g.selectedAsCover),
+      );
       books.push({
         slug: meta.slug,
         title: meta.title,
@@ -94,6 +98,7 @@ async function listBooks(): Promise<BookListItem[]> {
         gutenbergId: meta.gutenbergId,
         hasCover,
         generationCount: manifest?.generations.length ?? 0,
+        hasSelectedCover,
       });
     } catch {
       // skip broken metas

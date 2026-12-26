@@ -24,6 +24,7 @@ import { buildChapterGlosses, loadStaticGlossDict } from "./lib/build-glosses.js
 import { rebuildCatalog } from "./lib/catalog.js";
 import { splitIntoChapters } from "./lib/chapter-split.js";
 import { loadEnvFile } from "./lib/env.js";
+import { isPoetryBook } from "./lib/genres.js";
 import { judgeChapter, resolveJudgeProvider } from "./lib/judge.js";
 import {
   bookIsDistributionReady,
@@ -207,7 +208,8 @@ export async function runConvert(): Promise<ConvertRunResult> {
       e.localPath &&
       (e.status === "downloaded" ||
         e.status === "converted" ||
-        e.status === "failed"),
+        e.status === "failed") &&
+      (e.status === "converted" || !isPoetryBook(e.subjects ?? [])),
   );
 
   const rewriteInfo = await resolveRewriteProvider();

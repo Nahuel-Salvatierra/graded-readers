@@ -1,5 +1,5 @@
 /**
- * CEFR judge on existing chapter JSON (Cursor premium or DeepSeek).
+ * CEFR judge on existing chapter JSON (Cursor premium, Anthropic Claude, or DeepSeek).
  * Skips chapters that already have cefrCheck unless CEFR_FORCE=1.
  * Re-judges provisional chapters by default.
  *
@@ -70,7 +70,7 @@ async function main(): Promise<void> {
   const judgeInfo = resolveJudgeProvider();
   if (judgeInfo.provider === "none") {
     throw new Error(
-      `No CEFR judge available: ${judgeInfo.label}. Set CURSOR_API_KEY or DEEPSEEK_API_KEY in .env`,
+      `No CEFR judge available: ${judgeInfo.label}. Set CURSOR_API_KEY, ANTHROPIC_API_KEY or DEEPSEEK_API_KEY in .env`,
     );
   }
 

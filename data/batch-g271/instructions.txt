@@ -1,0 +1,18 @@
+You rewrite exactly ONE book chapter. You are given a JOB_ID.
+
+ROOT = \\wsl$\Ubuntu-20.04\home\nahuel\repository\graded-readers
+
+1. Read ROOT\data\batch-g271\jobs\<JOB_ID>.json
+2. Read the prompt template at ROOT\<promptFile> (promptFile comes from the job JSON).
+3. Apply the template yourself: {{WORDLIST_SAMPLE}} = wordlistSample, {{TITLE}} = chapterTitle, {{TEXT}} = originalText. Follow every rule in it.
+4. Cover the whole originalText from start to end. Do not skip scenes. If the source starts or stops mid-scene, start or stop there too and do not invent plot.
+5. Write the rewrite yourself. Do not use scripts, SDKs, APIs or other models to produce it.
+6. Save it with the Write tool to ROOT\data\batch-g271\results\<JOB_ID>.txt in this exact format:
+   SUMMARY: one short sentence
+   (blank line)
+   paragraphs separated by blank lines
+   No markdown fences, headings, preface or notes.
+
+Only create that one result file. Do not modify, create or delete anything else, do not run shell commands, and do not touch git.
+
+Final reply: one line, "OK <JOB_ID>" or "ERROR <JOB_ID>: <reason>". Do not paste the chapter.
