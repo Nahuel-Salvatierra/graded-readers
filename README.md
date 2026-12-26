@@ -113,7 +113,7 @@ Generations are stored under `data/cover-studio/` (gitignored). Selecting a tapa
 
 ## CDN (remote books)
 
-Content lives on S3 + CloudFront. The APK does **not** bundle the library; it fetches on demand and caches opened chapters locally (LRU).
+Content lives on S3 + CloudFront. The APK does **not** bundle the library; it fetches on demand and caches opened chapters locally (LRU). Builds with `VITE_CONTENT_BASE_URL` set also leave out `public/covers`, because covers load from the CDN.
 
 ```bash
 # 1) Deploy infra (bucket + CloudFront)
