@@ -163,7 +163,7 @@ export function BookPage({ slug, onOpenChapter }: Props) {
       <ol className="chapter-list">
         {(chapters.length > 0
           ? chapters
-          : Array.from({ length: count }, (_, i) => ({
+          : Array.from({ length: count }, (_, i): ChapterIndexItem => ({
               id: `ch-${String(i + 1).padStart(2, "0")}`,
               title: chapterDisplayName(
                 `ch-${String(i + 1).padStart(2, "0")}`,
