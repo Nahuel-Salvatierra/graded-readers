@@ -1,6 +1,10 @@
 export type Level = "a2" | "b2";
 
+export const LEVELS: Level[] = ["a2", "b2"];
+
 export type ReviewStatus = "pending" | "approved" | "rejected";
+
+export type LevelStatus = "complete" | "incomplete" | "missing";
 
 export type ReviewBook = {
   slug: string;
@@ -9,6 +13,7 @@ export type ReviewBook = {
   gutenbergId?: number;
   hasCover: boolean;
   levels: Level[];
+  levelStatus: Record<Level, LevelStatus>;
   chapterCounts: Partial<Record<Level, number>>;
   minApprovalPct: Partial<Record<Level, number>>;
   status: ReviewStatus;

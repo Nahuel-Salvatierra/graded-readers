@@ -1,7 +1,12 @@
 import { useEffect, useMemo, useState } from "react";
 import { ChapterCompare } from "./ChapterCompare";
 import { StudioNav } from "./StudioNav";
-import type { ReviewBook, ReviewStatus } from "./reviewTypes";
+import {
+  LEVELS,
+  type LevelStatus,
+  type ReviewBook,
+  type ReviewStatus,
+} from "./reviewTypes";
 
 const STUDIO_API = "/cover-studio/api";
 const REVIEW_API = `${STUDIO_API}/review`;
@@ -12,9 +17,30 @@ const STATUS_LABELS: Record<ReviewStatus, string> = {
   rejected: "Descartado",
 };
 
+const LEVEL_STATUS_LABELS: Record<LevelStatus, string> = {
+  complete: "completo",
+  incomplete: "incompleto · no se publica",
+  missing: "sin adaptar",
+};
+
 function StatusBadge({ status }: { status: ReviewStatus }) {
   return (
     <span className={`badge is-${status}`}>{STATUS_LABELS[status]}</span>
+  );
+}
+
+function LevelBadges({ book }: { book: ReviewBook }) {
+  return (
+    <>
+      {LEVELS.map((level) => (
+        <span
+          key={level}
+          className={`badge is-level-${book.levelStatus[level]}`}
+        >
+          {level.toUpperCase()} {LEVEL_STATUS_LABELS[book.levelStatus[level]]}
+        </span>
+      ))}
+    </>
   );
 }
 
@@ -161,6 +187,7 @@ export function ReviewPage() {
               <span>{book.author}</span>
               <div className="badges">
                 <StatusBadge status={book.status} />
+                <LevelBadges book={book} />
                 {book.changedSinceDecision ? (
                   <span className="badge is-warning">cambió</span>
                 ) : null}
@@ -198,6 +225,7 @@ export function ReviewPage() {
                 <div className="field">
                   <div className="badges">
                     <StatusBadge status={selected.status} />
+                    <LevelBadges book={selected} />
                   </div>
                   {selected.levels.map((level) => (
                     <p key={level} className="meta">

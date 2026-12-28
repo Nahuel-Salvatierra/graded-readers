@@ -41,6 +41,31 @@ async function readChapters(slug: string, level: CefrLevel): Promise<Chapter[]> 
   return chapters.filter((chapter) => chapter !== null);
 }
 
+async function hasChapterFiles(slug: string, level: CefrLevel): Promise<boolean> {
+  try {
+    const files = await fs.readdir(path.join(OUT, slug, level));
+    return files.some((file) => /^ch-\d+\.json$/.test(file));
+  } catch {
+    return false;
+  }
+}
+
+async function toLevelStatus(
+  entry: CatalogEntry,
+): Promise<ReviewBook["levelStatus"]> {
+  const result = {} as ReviewBook["levelStatus"];
+  for (const level of CefrLevelSchema.options) {
+    if (entry.levels.includes(level)) {
+      result[level] = "complete";
+    } else {
+      result[level] = (await hasChapterFiles(entry.slug, level))
+        ? "incomplete"
+        : "missing";
+    }
+  }
+  return result;
+}
+
 async function toReviewBook(
   entry: CatalogEntry,
   approvals: Approvals,
@@ -65,6 +90,7 @@ async function toReviewBook(
     gutenbergId: entry.gutenbergId,
     hasCover: Boolean(entry.coverPath),
     levels: entry.levels,
+    levelStatus: await toLevelStatus(entry),
     chapterCounts: entry.chapterCounts,
     minApprovalPct,
     status: decision?.status ?? "pending",
