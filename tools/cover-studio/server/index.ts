@@ -8,12 +8,14 @@ import OpenAI, { toFile } from "openai";
 import sharp from "sharp";
 import { createServer as createViteServer } from "vite";
 import { buildCoverPrompt } from "./prompt.js";
+import { createReviewRouter } from "./review.js";
 import {
   ensureStudioDir,
   newGenerationId,
   readManifest,
   studioDir,
   writeManifest,
+  type BookStudioManifest,
   type Generation,
 } from "./store.js";
 
@@ -134,6 +136,41 @@ const upload = multer({
 });
 
 const STUDIO_BASE = "/cover-studio";
+const UPLOAD_WIDTH = 1024;
+const UPLOAD_HEIGHT = 1536;
+
+async function readBookMeta(slug: string): Promise<BookMetaLite> {
+  const raw = await fs.readFile(path.join(OUT, slug, "meta.json"), "utf8");
+  return JSON.parse(raw) as BookMetaLite;
+}
+
+async function readOrCreateManifest(
+  meta: BookMetaLite,
+): Promise<BookStudioManifest> {
+  const manifest = await readManifest(REPO_ROOT, meta.slug);
+  return (
+    manifest ?? {
+      slug: meta.slug,
+      gutenbergId: meta.gutenbergId,
+      title: meta.title,
+      author: meta.author,
+      generations: [],
+    }
+  );
+}
+
+async function normalizeUploadedCover(buffer: Buffer): Promise<Buffer | null> {
+  try {
+    return await sharp(buffer)
+      .rotate()
+      .resize(UPLOAD_WIDTH, UPLOAD_HEIGHT, { fit: "cover" })
+      .flatten({ background: "#ffffff" })
+      .png()
+      .toBuffer();
+  } catch {
+    return null;
+  }
+}
 
 async function createApp() {
   const app = express();
@@ -158,6 +195,8 @@ async function createApp() {
     });
   });
 
+  app.use("/api/review", createReviewRouter());
+
   app.get("/api/books", async (_req, res) => {
     try {
       res.json({ books: await listBooks() });
@@ -168,22 +207,8 @@ async function createApp() {
 
   app.get("/api/books/:slug", async (req, res) => {
     try {
-      const slug = req.params.slug;
-      const metaRaw = await fs.readFile(
-        path.join(OUT, slug, "meta.json"),
-        "utf8",
-      );
-      const meta = JSON.parse(metaRaw) as BookMetaLite;
-      let manifest = await readManifest(REPO_ROOT, slug);
-      if (!manifest) {
-        manifest = {
-          slug: meta.slug,
-          gutenbergId: meta.gutenbergId,
-          title: meta.title,
-          author: meta.author,
-          generations: [],
-        };
-      }
+      const meta = await readBookMeta(req.params.slug);
+      const manifest = await readOrCreateManifest(meta);
       const currentCover =
         meta.gutenbergId != null &&
         existsSync(path.join(APP_COVERS, `${meta.gutenbergId}.jpg`))
@@ -236,14 +261,10 @@ async function createApp() {
           return;
         }
 
-        const slug = req.params.slug;
+        const slug = String(req.params.slug);
         const notes = String(req.body.notes ?? "");
         const quality = parseImageQuality(req.body.quality);
-        const metaRaw = await fs.readFile(
-          path.join(OUT, slug, "meta.json"),
-          "utf8",
-        );
-        const meta = JSON.parse(metaRaw) as BookMetaLite;
+        const meta = await readBookMeta(slug);
         const dir = await ensureStudioDir(REPO_ROOT, slug);
         const id = newGenerationId();
         const hasReference = Boolean(req.file?.buffer?.length);
@@ -291,16 +312,7 @@ async function createApp() {
           await fs.writeFile(outputPath, Buffer.from(b64, "base64"));
         }
 
-        let manifest = await readManifest(REPO_ROOT, slug);
-        if (!manifest) {
-          manifest = {
-            slug: meta.slug,
-            gutenbergId: meta.gutenbergId,
-            title: meta.title,
-            author: meta.author,
-            generations: [],
-          };
-        }
+        const manifest = await readOrCreateManifest(meta);
 
         const generation: Generation = {
           id,
@@ -310,6 +322,52 @@ async function createApp() {
           quality,
           size: IMAGE_SIZE,
           referenceFile,
+          outputFile,
+          selectedAsCover: false,
+        };
+        manifest.generations.unshift(generation);
+        await writeManifest(REPO_ROOT, manifest);
+
+        res.json({ generation, manifest });
+      } catch (err) {
+        const message = err instanceof Error ? err.message : String(err);
+        res.status(500).json({ error: message });
+      }
+    },
+  );
+
+  app.post(
+    "/api/books/:slug/upload",
+    upload.single("image"),
+    async (req, res) => {
+      try {
+        if (!req.file?.buffer?.length) {
+          res.status(400).json({ error: "Falta la imagen" });
+          return;
+        }
+        const cover = await normalizeUploadedCover(req.file.buffer);
+        if (!cover) {
+          res.status(400).json({
+            error: "No se pudo leer la imagen. Usá un archivo JPG, PNG o WebP.",
+          });
+          return;
+        }
+
+        const meta = await readBookMeta(String(req.params.slug));
+        const dir = await ensureStudioDir(REPO_ROOT, meta.slug);
+        const id = newGenerationId();
+        const outputFile = `upload-${id}.png`;
+        await fs.writeFile(path.join(dir, outputFile), cover);
+
+        const manifest = await readOrCreateManifest(meta);
+        const generation: Generation = {
+          id,
+          createdAt: new Date().toISOString(),
+          prompt: "",
+          notes: "",
+          source: "upload",
+          size: `${UPLOAD_WIDTH}x${UPLOAD_HEIGHT}`,
+          referenceFile: null,
           outputFile,
           selectedAsCover: false,
         };

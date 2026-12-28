@@ -111,11 +111,6 @@ async function main(): Promise<void> {
     const level = chapter.level;
     const chapterId = chapter.id;
     const id = `${String(jobs.length + 1).padStart(3, "0")}-${slug}-${level}-${chapterId}`;
-    const maxChars = IS_FULL ? 8000 : 6000;
-    const clipped =
-      sourceText.length > maxChars
-        ? `${sourceText.slice(0, maxChars)}\n…`
-        : sourceText;
     const check = chapter.cefrCheck;
     const promptName = IS_FULL
       ? `simplify-${level}.txt`
@@ -136,7 +131,7 @@ async function main(): Promise<void> {
       chapterIndex: chapter.index,
       chapterId,
       chapterTitle: chapter.title,
-      originalText: clipped,
+      originalText: sourceText,
       outFile: relOut,
       promptFile: path
         .relative(ROOT, path.join(PROMPTS, promptName))

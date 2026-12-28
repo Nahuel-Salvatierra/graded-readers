@@ -60,7 +60,9 @@ async function loadGenreIndex(): Promise<Map<number, GenreId[]>> {
  * Public catalog: books with at least one complete level (A2 and/or B2 ≥ threshold).
  * Excludes pilot. Catalog entry lists only ready levels.
  */
-export async function rebuildCatalog(threshold = 70): Promise<number> {
+export async function buildCatalogEntries(
+  threshold = 70,
+): Promise<CatalogEntry[]> {
   const genreIndex = await loadGenreIndex();
   const entries = await fs.readdir(OUT, { withFileTypes: true });
   const books: CatalogEntry[] = [];
@@ -101,6 +103,11 @@ export async function rebuildCatalog(threshold = 70): Promise<number> {
     });
   }
   books.sort((a, b) => a.title.localeCompare(b.title));
+  return books;
+}
+
+export async function rebuildCatalog(threshold = 70): Promise<number> {
+  const books = await buildCatalogEntries(threshold);
   await writeJson(path.join(OUT, "catalog.json"), {
     generatedAt: new Date().toISOString(),
     books,

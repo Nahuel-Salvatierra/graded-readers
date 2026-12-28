@@ -117,10 +117,6 @@ async function main(): Promise<void> {
     for (const ch of chapters) {
       if (jobs.length >= BUDGET) break;
       const originalText = preserveParagraphs(ch.text);
-      const clipped =
-        originalText.length > 6000
-          ? `${originalText.slice(0, 6000)}\n…`
-          : originalText;
       const chapterId = `ch-${String(ch.index + 1).padStart(2, "0")}`;
 
       for (const level of LEVELS) {
@@ -145,7 +141,7 @@ async function main(): Promise<void> {
           chapterIndex: ch.index,
           chapterId,
           chapterTitle: ch.title,
-          originalText: clipped,
+          originalText,
           outFile: path.relative(ROOT, outFile).replace(/\\/g, "/"),
           promptFile: path.relative(ROOT, promptPaths[level]).replace(/\\/g, "/"),
           wordlistSample: samples[level],

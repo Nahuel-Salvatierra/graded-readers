@@ -44,14 +44,10 @@ export function parseLlmRewriteOutput(raw: string): {
 
 function buildSimplifyPrompt(input: RewriteInput): string {
   const sample = [...input.wordlist].slice(0, 80).join(", ");
-  const clipped =
-    input.originalText.length > 6000
-      ? `${input.originalText.slice(0, 6000)}\n…`
-      : input.originalText;
   return input.promptTemplate
     .replace("{{WORDLIST_SAMPLE}}", sample)
     .replace("{{TITLE}}", input.title)
-    .replace("{{TEXT}}", clipped);
+    .replace("{{TEXT}}", input.originalText);
 }
 
 export async function resolveRewriteProvider(): Promise<ResolvedRewrite> {

@@ -42,7 +42,7 @@ const NUMERAL_HEADING_RE = /^([IVXLCDM]+|\d+)\.\s*$/i;
 
 /** All-caps section titles (e.g. Jekyll: "STORY OF THE DOOR") */
 const ALL_CAPS_TITLE_RE =
-  /^[A-Z][A-Z0-9][A-Z0-9 ,.'’‘"":—–-]*[A-Z0-9.]$/;
+  /^(?:A |[A-Z][A-Z0-9])[A-Z0-9 ,.'’‘"":—–-]*[A-Z0-9.]$/;
 
 function normalizeHeadingNum(raw: string): string {
   const key = raw.toLowerCase();
@@ -93,7 +93,7 @@ function matchHeading(trimmed: string): HeadingHit | null {
   ) {
     const label = trimmed
       .toLowerCase()
-      .replace(/\b\w/g, (c) => c.toUpperCase());
+      .replace(/(?<![\w'’])\w/g, (c) => c.toUpperCase());
     return { label, takeNextLineAsTitle: false };
   }
 

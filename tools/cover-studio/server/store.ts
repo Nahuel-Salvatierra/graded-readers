@@ -7,7 +7,8 @@ export type Generation = {
   createdAt: string;
   prompt: string;
   notes: string;
-  quality: "low" | "medium" | "high";
+  source?: "openai" | "upload";
+  quality?: "low" | "medium" | "high";
   size: string;
   referenceFile: string | null;
   outputFile: string;

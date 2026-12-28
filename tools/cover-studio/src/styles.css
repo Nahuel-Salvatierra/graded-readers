@@ -332,7 +332,79 @@ select {
   background: #efe8db;
 }
 
+.studio-nav {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.studio-nav a {
+  flex: 1;
+  padding: 0.45rem 0.6rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 0.85rem;
+  text-align: center;
+  text-decoration: none;
+}
+
+.studio-nav a.is-active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: white;
+}
+
+.badge.is-approved {
+  background: var(--accent-soft);
+  color: var(--ok);
+}
+
+.badge.is-rejected {
+  background: #f6dddd;
+  color: var(--danger);
+}
+
+.badge.is-warning {
+  background: #fbe8c4;
+  color: #7a4b00;
+}
+
+.chapter-select {
+  flex: 1;
+  min-width: 200px;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: white;
+}
+
+.judge-note {
+  margin-top: 1rem;
+}
+
+.compare {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.compare h3 {
+  margin: 0 0 0.6rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.chapter-text {
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
 @media (max-width: 900px) {
+  .compare {
+    grid-template-columns: 1fr;
+  }
+
   .layout {
     grid-template-columns: 1fr;
     grid-template-rows: minmax(0, 40vh) minmax(0, 1fr);

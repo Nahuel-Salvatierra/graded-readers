@@ -1,6 +1,11 @@
 /**
  * Publish ready books + covers + dictionary to S3 (CloudFront optional invalidate).
  *
+ * Targets (first CLI argument):
+ *   staging (default) — every ready book, at the bucket root
+ *   production        — only complete levels of books approved in Cover Studio,
+ *                       under production/
+ *
  * Env:
  *   CDN_BUCKET (required)
  *   CDN_PREFIX (optional, e.g. "" or "content")
@@ -18,12 +23,10 @@
 import { spawnSync } from "node:child_process";
 import fs from "node:fs/promises";
 import path from "node:path";
-import type { BookMeta } from "../schemas/content.js";
+import type { BookMeta, Catalog, CatalogEntry } from "../schemas/content.js";
+import { readApprovals } from "./lib/approvals.js";
 import { rebuildCatalog } from "./lib/catalog.js";
-import {
-  bookIsDistributionReady,
-  getPublishableLevels,
-} from "./lib/distribution-ready.js";
+import { keepCompleteLevels } from "./lib/completeness.js";
 import { loadEnvFile } from "./lib/env.js";
 import { ensureDir, readJson, writeJson } from "./lib/fs.js";
 import {
@@ -38,7 +41,15 @@ loadEnvFile();
 
 const THRESHOLD = Number(process.env.CEFR_PASS_THRESHOLD ?? "70");
 const BUCKET = (process.env.CDN_BUCKET ?? "").trim();
-const PREFIX = (process.env.CDN_PREFIX ?? "").replace(/^\/+|\/+$/g, "");
+const TARGET = process.argv[2] ?? "staging";
+const IS_PRODUCTION = TARGET === "production";
+const PRODUCTION_DIR = "production";
+const PREFIX = [
+  (process.env.CDN_PREFIX ?? "").replace(/^\/+|\/+$/g, ""),
+  IS_PRODUCTION ? PRODUCTION_DIR : "",
+]
+  .filter(Boolean)
+  .join("/");
 const DISTRIBUTION_ID = (process.env.CLOUDFRONT_DISTRIBUTION_ID ?? "").trim();
 const STAGING = path.join(DATA, "cdn-staging");
 
@@ -57,20 +68,12 @@ async function copyDirJson(src: string, dest: string): Promise<void> {
 }
 
 async function publishBook(
-  slug: string,
+  { slug, levels, chapterCounts }: CatalogEntry,
   booksDest: string,
-): Promise<boolean> {
-  if (slug === "pilot") return false;
+): Promise<void> {
   const from = path.join(OUT, slug);
-  const { ready } = await bookIsDistributionReady(from, THRESHOLD);
-  if (!ready) return false;
   const meta = await readJson<BookMeta>(path.join(from, "meta.json"));
-  if (!meta) return false;
-  const { levels, chapterCounts } = await getPublishableLevels(
-    from,
-    THRESHOLD,
-  );
-  if (levels.length === 0) return false;
+  if (!meta) throw new Error(`Missing meta.json for ${slug}`);
 
   const dest = path.join(booksDest, slug);
   await ensureDir(dest);
@@ -85,7 +88,6 @@ async function publishBook(
   for (const level of levels) {
     await copyDirJson(path.join(from, level), path.join(dest, level));
   }
-  return true;
 }
 
 async function clearDir(dir: string): Promise<void> {
@@ -105,6 +107,19 @@ function runAws(args: string[]): void {
   }
 }
 
+function cdnPath(extra: string): string {
+  return `/${[PREFIX, extra].filter(Boolean).join("/")}`;
+}
+
+async function keepProductionBooks(
+  books: CatalogEntry[],
+): Promise<CatalogEntry[]> {
+  const approvals = await readApprovals();
+  return keepCompleteLevels(
+    books.filter((book) => approvals[book.slug]?.status === "approved"),
+  );
+}
+
 async function buildStaging(): Promise<number> {
   await clearDir(STAGING);
   const booksDest = path.join(STAGING, "books");
@@ -114,31 +129,28 @@ async function buildStaging(): Promise<number> {
   await ensureDir(coversDest);
   await ensureDir(dictDest);
 
-  await rebuildCatalog(THRESHOLD);
-  let published = 0;
   try {
     await fs.access(OUT);
   } catch {
     throw new Error(`Missing ${OUT}. Convert books first.`);
   }
 
-  const entries = await fs.readdir(OUT, { withFileTypes: true });
-  for (const entry of entries) {
-    if (!entry.isDirectory()) continue;
-    if (await publishBook(entry.name, booksDest)) published += 1;
-  }
-
   await rebuildCatalog(THRESHOLD);
-  await fs.copyFile(
-    path.join(OUT, "catalog.json"),
-    path.join(booksDest, "catalog.json"),
-  );
+  const catalog = await readJson<Catalog>(path.join(OUT, "catalog.json"));
+  if (!catalog) throw new Error("Missing data/out/catalog.json");
+  const books = IS_PRODUCTION
+    ? await keepProductionBooks(catalog.books)
+    : catalog.books;
+  for (const book of books) await publishBook(book, booksDest);
+  await writeJson(path.join(booksDest, "catalog.json"), { ...catalog, books });
+  const coverNames = new Set(books.map((book) => `${book.gutenbergId}.jpg`));
 
   try {
     await fs.access(APP_COVERS);
     const covers = await fs.readdir(APP_COVERS);
     for (const name of covers) {
       if (!/\.(jpe?g|png|webp)$/i.test(name)) continue;
+      if (IS_PRODUCTION && !coverNames.has(name)) continue;
       await fs.copyFile(
         path.join(APP_COVERS, name),
         path.join(coversDest, name),
@@ -164,18 +176,26 @@ async function buildStaging(): Promise<number> {
     }
   }
 
-  console.log(`Staging ready: ${published} book(s) → ${STAGING}`);
-  return published;
+  console.log(`Staging ready: ${books.length} book(s) → ${STAGING}`);
+  return books.length;
 }
 
 async function main(): Promise<void> {
+  if (TARGET !== "staging" && TARGET !== "production") {
+    throw new Error(`Unknown target "${TARGET}". Use staging or production.`);
+  }
   if (!BUCKET) {
     throw new Error(
       "CDN_BUCKET is required. Example: CDN_BUCKET=my-bucket npm run publish:cdn",
     );
   }
 
-  await buildStaging();
+  const published = await buildStaging();
+  if (IS_PRODUCTION && published === 0) {
+    throw new Error(
+      "No approved books to publish. Approve them first with npm run covers:studio.",
+    );
+  }
 
   console.log(`Uploading to ${s3Uri("")} …`);
   runAws([
@@ -184,6 +204,7 @@ async function main(): Promise<void> {
     STAGING,
     s3Uri(""),
     "--delete",
+    ...(IS_PRODUCTION ? [] : ["--exclude", `${PRODUCTION_DIR}/*`]),
     "--cache-control",
     "public,max-age=86400",
   ]);
@@ -208,10 +229,10 @@ async function main(): Promise<void> {
       "--distribution-id",
       DISTRIBUTION_ID,
       "--paths",
-      "/books/catalog.json",
-      "/books/*",
-      "/covers/*",
-      "/dictionaries/*",
+      cdnPath("books/catalog.json"),
+      cdnPath("books/*"),
+      cdnPath("covers/*"),
+      cdnPath("dictionaries/*"),
     ]);
   } else {
     console.log(

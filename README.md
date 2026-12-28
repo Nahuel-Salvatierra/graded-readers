@@ -32,7 +32,8 @@ Open the URL Vite prints (usually `http://localhost:5173`).
 | `npm run pilot:prepare` | Write committed pilot (*Alice*) without network/LLM |
 | `npm run sync:books` | Copy `data/out` → `app/public/books` (local/dev) |
 | `npm run sync:shell` | Thin shell: empty catalog + dictionary (CDN/APK) |
-| `npm run publish:cdn` | Upload ready books/covers/dict to S3 (+ CloudFront invalidate) |
+| `npm run publish:cdn` | Staging: upload every ready book + covers/dict to S3 (+ CloudFront invalidate) |
+| `npm run publish:production` | Production: same upload, only approved books, under `production/` |
 | `npm run build:apk` | Thin APK; requires `VITE_CONTENT_BASE_URL` in `app/.env.production` |
 | `npm run dev` | Sync books + Vite dev server |
 
@@ -128,5 +129,12 @@ CDN_BUCKET=... CLOUDFRONT_DISTRIBUTION_ID=... npm run publish:cdn
 # app/.env.production → VITE_CONTENT_BASE_URL=https://xxxx.cloudfront.net
 npm run build:apk
 ```
+
+### Approving books for production
+
+1. Run `npm run covers:studio` and open the "Aprobar libros" tab (`/cover-studio/#/review`). It is a local tool and is never part of the app build.
+2. Approve or reject each book. Only complete levels are listed and published: nothing cut, missing or repeated against `data/sources`, and no chapter under 15% of its original length (`scripts/lib/completeness.ts`). Decisions are saved in `data/publish-approvals.json` (commit it).
+3. Run `npm run publish:production`. Books that are not approved are left out, and removed from `production/` if they were there.
+4. Production builds must use `VITE_CONTENT_BASE_URL=https://xxxx.cloudfront.net/production`.
 
 Local web dev still uses `npm run sync:books` + empty `VITE_CONTENT_BASE_URL`. Search is client-side over `catalog.json` (title / author / slug).

@@ -1,6 +1,9 @@
 import { useEffect, useMemo, useState } from "react";
+import { ImagePicker } from "./ImagePicker";
+import { StudioNav } from "./StudioNav";
 
 const API = "/cover-studio/api";
+const MAX_UPLOAD_MB = 12;
 
 type BookListItem = {
   slug: string;
@@ -19,6 +22,7 @@ type Generation = {
   createdAt: string;
   prompt: string;
   notes: string;
+  source?: "openai" | "upload";
   quality?: "low" | "medium" | "high";
   size?: string;
   referenceFile: string | null;
@@ -50,7 +54,7 @@ export function App() {
   const [notes, setNotes] = useState("");
   const [quality, setQuality] = useState<"low" | "medium" | "high">("medium");
   const [reference, setReference] = useState<File | null>(null);
-  const [referencePreview, setReferencePreview] = useState<string | null>(null);
+  const [ownImage, setOwnImage] = useState<File | null>(null);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [hasKey, setHasKey] = useState(false);
@@ -71,6 +75,7 @@ export function App() {
       return;
     }
     const data = (await res.json()) as BookDetail;
+    if (slug !== selectedSlug) setOwnImage(null);
     setDetail(data);
     setSelectedSlug(slug);
   }
@@ -83,16 +88,6 @@ export function App() {
       await refreshBooks();
     })();
   }, []);
-
-  useEffect(() => {
-    if (!reference) {
-      setReferencePreview(null);
-      return;
-    }
-    const url = URL.createObjectURL(reference);
-    setReferencePreview(url);
-    return () => URL.revokeObjectURL(url);
-  }, [reference]);
 
   const hasActiveFilters =
     coverFilter !== "all" ||
@@ -194,6 +189,49 @@ export function App() {
     }
   }
 
+  function chooseOwnImage(file: File | null) {
+    setError(null);
+    if (file && file.size > MAX_UPLOAD_MB * 1024 * 1024) {
+      setOwnImage(null);
+      setError(`La imagen supera los ${MAX_UPLOAD_MB} MB.`);
+      return;
+    }
+    setOwnImage(file);
+  }
+
+  async function applyOwnImage() {
+    if (!selectedSlug || !ownImage) return;
+    setBusy(true);
+    setError(null);
+    setStatus("Subiendo tu imagen…");
+    try {
+      const form = new FormData();
+      form.append("image", ownImage);
+      const res = await fetch(
+        `${API}/books/${encodeURIComponent(selectedSlug)}/upload`,
+        { method: "POST", body: form },
+      );
+      const data = (await res.json()) as {
+        error?: string;
+        generation?: Generation;
+        manifest?: BookDetail["manifest"];
+      };
+      if (!res.ok || !data.generation) {
+        throw new Error(data.error ?? "No se pudo subir la imagen");
+      }
+      if (data.manifest && detail) {
+        setDetail({ ...detail, manifest: data.manifest });
+      }
+      setOwnImage(null);
+      await selectAsCover(data.generation.id);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : String(err));
+      setStatus(null);
+    } finally {
+      setBusy(false);
+    }
+  }
+
   return (
     <div className="layout">
       <aside className="sidebar">
@@ -201,6 +239,7 @@ export function App() {
           <h1>Cover Studio</h1>
           <p>Solo local · OpenAI · tapas planas (no mockup 3D)</p>
         </div>
+        <StudioNav active="covers" />
         <p className={hasKey ? "status" : "error"}>
           {hasKey
             ? "OPENAI_API_KEY detectada en .env"
@@ -325,39 +364,16 @@ export function App() {
                     alt="Tapa actual"
                   />
                 ) : null}
-                <div className="field">
-                  <label htmlFor="reference">
-                    Imagen de referencia (opcional)
-                  </label>
-                  <p className="hint">
-                    Si no subís nada, se genera solo con título, autor y notas.
-                  </p>
-                  <input
-                    id="reference"
-                    type="file"
-                    accept="image/*"
-                    onChange={(e) =>
-                      setReference(e.target.files?.[0] ?? null)
-                    }
-                  />
-                  {referencePreview ? (
-                    <div className="actions">
-                      <img
-                        className="preview"
-                        src={referencePreview}
-                        alt="Referencia"
-                      />
-                      <button
-                        type="button"
-                        className="btn secondary"
-                        disabled={busy}
-                        onClick={() => setReference(null)}
-                      >
-                        Quitar referencia
-                      </button>
-                    </div>
-                  ) : null}
-                </div>
+                <ImagePicker
+                  id="reference"
+                  label="Imagen de referencia (opcional)"
+                  hint="Si no subís nada, se genera solo con título, autor y notas."
+                  previewAlt="Referencia"
+                  removeLabel="Quitar referencia"
+                  file={reference}
+                  disabled={busy}
+                  onChange={setReference}
+                />
                 <div className="field">
                   <label htmlFor="notes">Notas extra para el prompt</label>
                   <textarea
@@ -422,9 +438,34 @@ export function App() {
             </section>
 
             <section className="panel">
-              <h2>Generaciones locales</h2>
+              <h2>Usar mi propia imagen</h2>
+              <ImagePicker
+                id="own-image"
+                label="Imagen para la tapa (JPG, PNG o WebP)"
+                hint="Se usa tal cual, sin IA ni costo. Si no es vertical 2:3, se recorta centrada como en la vista previa."
+                previewAlt="Mi imagen"
+                removeLabel="Quitar imagen"
+                accept="image/jpeg,image/png,image/webp"
+                file={ownImage}
+                disabled={busy}
+                onChange={chooseOwnImage}
+              />
+              <div className="actions" style={{ marginTop: "1rem" }}>
+                <button
+                  type="button"
+                  className="btn"
+                  disabled={busy || !ownImage}
+                  onClick={() => void applyOwnImage()}
+                >
+                  Usar mi imagen como tapa
+                </button>
+              </div>
+            </section>
+
+            <section className="panel">
+              <h2>Imágenes guardadas</h2>
               {detail.manifest.generations.length === 0 ? (
-                <p className="empty">Todavía no hay generaciones para este libro.</p>
+                <p className="empty">Todavía no hay imágenes para este libro.</p>
               ) : (
                 <div className="gallery">
                   {detail.manifest.generations.map((gen) => (
@@ -436,6 +477,7 @@ export function App() {
                       <div className="card-body">
                         <p className="meta">
                           {new Date(gen.createdAt).toLocaleString()}
+                          {gen.source === "upload" ? " · mi imagen" : ""}
                           {gen.quality ? ` · ${gen.quality}` : ""}
                           {gen.selectedAsCover ? " · seleccionada" : ""}
                         </p>
