@@ -114,7 +114,14 @@ function stripGutenbergBoilerplate(text: string): string {
       break;
     }
   }
-  return body.trim();
+  return body
+    .replace(
+      /\*{10,}\s*THIS EBOOK WAS ONE OF PROJECT GUTENBERG'S EARLY FILES[\s\S]*?\*{10,}\s*/gi,
+      "",
+    )
+    .replace(/^[^\S\n]*End of (the )?Project Gutenberg.*(\n|$)/gim, "")
+    .replace(/^[^\S\n]*Presented by Project Gutenberg.*(\n|$)/gim, "")
+    .trim();
 }
 
 async function saveManifest(manifest: Manifest): Promise<void> {
