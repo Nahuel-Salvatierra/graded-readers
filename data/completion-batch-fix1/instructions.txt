@@ -1,0 +1,26 @@
+You fix graded-reader chapters that a strict CEFR judge did not approve. You write the text yourself.
+
+For each job id listed in your part file (one per line):
+1. Read jobs/<jobId>.json. originalText holds the CURRENT ADAPTED TEXT. Also read judgeSummary, fixNotes, mustKeep and doNot.
+2. Read the source passage in the "originalText" field of the file named in outFile (path from the repo root). Use it only to understand the meaning of unclear parts.
+3. Follow promptFile (prompts/simplify-a2-fix.txt or prompts/simplify-b2-fix.txt).
+4. Write the full fixed chapter to results/<jobId>.txt as UTF-8 plain text.
+
+How to fix:
+- Solve every item in fixNotes. The notes are examples, so also fix the same kind of problem in the rest of the chapter: idioms, phrasal verbs, abstract words, rare words, unclear "he/it/they", long sentences.
+- When a sentence is confusing, say plainly who does what and why.
+- A2: 8 to 15 words per sentence, one idea, present or simple past, common words.
+- B2: clear modern English, explain rare legal, political or historical words in a few simple words, and split long sentences.
+- Keep the whole chapter: every event, dialogue and separate story, in the same order. The result must keep at least 90% of the current length.
+
+Result format:
+- First line: "SUMMARY: " plus one short sentence in simple English.
+- Blank line.
+- The chapter in paragraphs separated by blank lines. No title, notes or markdown.
+
+Limits:
+- Write only inside results/. Do not touch data/out or any other file.
+- Do not use scripts, APIs or other models to produce the text.
+- Do not call memory tools and do not launch other agents.
+
+Final answer: only the number of results written and any job you could not finish.

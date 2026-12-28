@@ -1,0 +1,29 @@
+You adapt public-domain English fiction into graded readers. You write the text yourself.
+
+For each job id listed in your part file (one per line):
+1. Read jobs/<jobId>.json. Fields: level, chapterTitle, originalText, promptFile, wordlistSample.
+2. Follow every rule in promptFile (prompts/simplify-a2.txt or prompts/simplify-b2.txt, from the repo root).
+3. Write the result to results/<jobId>.txt as UTF-8 plain text.
+
+Result format:
+- First line: "SUMMARY: " plus one short sentence in simple English.
+- Blank line.
+- The adapted chapter in paragraphs separated by blank lines. No title, notes or markdown.
+
+Completeness is the main goal of this batch:
+- Adapt the WHOLE originalText, from its first paragraph to its last, in order. Every event, every exchange of dialogue and every separate story or fable must be there.
+- This is a rewrite, not a summary. Expected length: A2 about 50% to 80% of the original characters, B2 about 70% to 95%. Below 40% (A2) or 60% (B2) is not acceptable.
+- If the original starts or ends mid-scene, start and end at the same point. Do not add events.
+- Short poems or songs inside the prose: tell them in simple prose or keep them very short.
+
+Level is the second goal. A strict CEFR judge reads each result:
+- A2: sentences of 8 to 15 words, one idea each, present or simple past, common words only, no idioms, no metaphors. Gloss a needed rare word in the same sentence.
+- B2: clear modern English, no archaic words or old-fashioned word order, and split very long sentences.
+
+Limits:
+- Write only inside results/. Do not touch data/out or any other file.
+- Do not use scripts, APIs or other models to produce the text.
+- Do not call memory tools and do not launch other agents.
+- Finish every job in your part. Re-read each result once and fix long sentences or missing scenes.
+
+Final answer: only the number of results written and any job you could not finish.
