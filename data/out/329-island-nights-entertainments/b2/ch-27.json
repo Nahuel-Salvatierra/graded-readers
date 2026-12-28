@@ -9,12 +9,72 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.222Z",
-    "judgeModel": "provisional",
+    "approvalPct": 88,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'the place is nonsense' is slightly odd and abstract for B2 readers",
+        "quote": "the place is nonsense",
+        "rewriteHint": "Change to something concrete like 'the place is a fraud too' or 'there is nothing real up there'."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'my blood will be on his hands' is an idiom that may need support",
+        "quote": "my blood will be on his hands",
+        "rewriteHint": "Keep the meaning but make it plainer, e.g. 'then he will be responsible for my death'."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'I will send that man to his death' is a compressed threat that may confuse readers",
+        "quote": "I will send that man to his death",
+        "rewriteHint": "Clarify the meaning, e.g. 'But as for Case, I will make sure that man is ruined' or 'I will be the cause of that man's death'."
+      },
+      {
+        "index": 7,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the narrator (first-person speaker)",
+      "Uma",
+      "Case",
+      "Maea",
+      "the plan to go up the mountain tomorrow",
+      "the warning that talking will reach Case and endanger the narrator",
+      "the narrator's refusal to be called a friend",
+      "Maea leaving pleased"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "do not remove the dialogue format",
+      "do not add new characters or plot events",
+      "do not simplify the narrator's blunt, threatening tone into neutral narration",
+      "no poetic metaphors or extra idioms"
+    ],
+    "summary": "The text is well suited to B2: short sentences, clear dialogue, and mostly accessible vocabulary. A few phrases are slightly idiomatic or compressed ('the place is nonsense', 'my blood will be on his hands', 'as for Case, I will send that man to his death'), but they are understandable in context and add useful reading challenge. Leave the dialogue rhythm and the narrator's blunt tone intact; only lightly clarify the two or three compressed phrases if a rewrite is needed.",
+    "checkedAt": "2026-12-28T02:21:55.985Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

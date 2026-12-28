@@ -18,12 +18,152 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.777Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and a slightly awkward 'after yesterday was cool and pleasant' construction.",
+        "quote": "And it's such a beautiful day, after yesterday was cool and pleasant for working and getting ready, I wouldn't be surprised if everybody was there, even slow people like Phebe Ann Brock.",
+        "rewriteHint": "Split into two sentences: 'It's such a beautiful day. Yesterday was cool and pleasant for working and getting ready, so I wouldn't be surprised if everybody was there, even slow people like Phebe Ann Brock.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Abstract and slightly convoluted; 'turns out to be less than great' is a bit awkward.",
+        "quote": "In country life, where special days and holidays are few, it is very rare that any occasion of general interest turns out to be less than great.",
+        "rewriteHint": "Simplify: 'In the countryside, special days and holidays are rare. So when something of general interest happens, it is almost always a great occasion.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Metaphorical language ('hidden fire of enthusiasm') may be too literary for B2.",
+        "quote": "There is a hidden fire of enthusiasm in the New England character, and once it finds an outlet, it shines out with almost volcanic light and heat.",
+        "rewriteHint": "Use plainer language: 'People in New England have a strong enthusiasm hidden inside them. When it finds an outlet, it shines out with great energy.'"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Abstract contrast with cities; 'waste itself on the small daily excitements' is idiomatic.",
+        "quote": "In quiet neighborhoods that inner force does not waste itself on the small daily excitements of cities.",
+        "rewriteHint": "Simplify: 'In quiet neighborhoods, that inner energy is not used up on the small daily excitements of city life.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and abstract ideas.",
+        "quote": "But when, at long intervals, people gather in familiar fields to honor patriotism, friendship, or family ties, then the fires glow.",
+        "rewriteHint": "Break up: 'But sometimes, after a long time, people gather in familiar fields to honor patriotism, friendship, or family ties. Then the fires glow.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Highly poetic metaphor ('endless burning heart of the earth', 'hard stone in which our souls seem set') is beyond B2.",
+        "quote": "The flames rise as if from the endless burning heart of the earth, and the oldest fires break through the hard stone in which our souls seem set.",
+        "rewriteHint": "Replace with simpler imagery: 'The flames rise as if from the deep heart of the earth. Old fires break through the hard stone that seems to cover our souls.'"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Mrs. Blackett",
+      "Mrs. Todd (Almira)",
+      "Phebe Ann Brock",
+      "the Depfords",
+      "Mrs. Alva Tilley",
+      "the Bowdens",
+      "Green Island",
+      "the church story about the servant girl and the baby's fit",
+      "the gathering on the hill and the boats heading for the Bowden place",
+      "Mrs. Blackett's excitement and her request to hurry the horse"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang beyond common B2 expressions",
+      "no poetic metaphors or abstract imagery",
+      "keep dialogue natural and conversational",
+      "do not change character names or plot events",
+      "avoid complex subordinate clauses with multiple embedded ideas"
+    ],
+    "summary": "The text is generally well suited to B2 learners: vocabulary is mostly accessible, dialogue is clear, and the narrative is engaging. The main issue is the long, metaphor-heavy paragraph about 'country life' and 'hidden fire,' which is more literary and abstract than B2 reading typically requires. Rewriters should simplify that paragraph's imagery and break up its longest sentences, while leaving the dialogue, character names, and plot details intact. Do not lengthen sentences that are already cl",
+    "checkedAt": "2026-12-28T02:22:11.630Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

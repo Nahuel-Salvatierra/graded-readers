@@ -14,12 +14,146 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.791Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Long sentence with abstract, slightly literary phrasing about anniversaries and reunions",
+        "quote": "Perhaps the great national anniversaries that our country has recently celebrated",
+        "rewriteHint": "Split into two shorter sentences, e.g. 'Our country has recently celebrated great national anniversaries, and soldiers' meetings take place everywhere. Perhaps this has made all kinds of reunions fashionable.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Abstract and slightly literary reflection on family loyalty",
+        "quote": "Family loyalty is an instinct of the heart; it is more than a birthright or a custom",
+        "rewriteHint": "Simplify to plain B2 wording, e.g. 'Family loyalty is a natural feeling. It is more than a right by birth or a custom, and smaller claims were forgotten in the shared right to a common inheritance.'"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Metaphorical phrase 'rich with the treasure of a new memory'",
+        "quote": "We were rich with the treasure of a new memory.",
+        "rewriteHint": "Use a simpler expression, e.g. 'We felt rich because we had a new memory to keep.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Very long sentence with several clauses and a slightly awkward phrase",
+        "quote": "Mrs. Todd said once that she really hoped her front door had been shut because of the dust blowing in",
+        "rewriteHint": "Break into two sentences and simplify, e.g. 'Mrs. Todd said she hoped her front door had been shut because of the dust blowing in. She added that nothing worried her except remembering to turn a few late mullein leaves drying on a newspaper in the little loft.'"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Final sentence is a slightly literary general reflection",
+        "quote": "So we always keep the same hearts, though our bodies fail and show the marks of time.",
+        "rewriteHint": "Simplify to plain B2 English, e.g. 'So our hearts stay the same, even when our bodies grow old and show the marks of time.'"
+      }
+    ],
+    "mustKeep": [
+      "Mrs. Todd",
+      "Mrs. Blackett",
+      "the old white horse and high wagon",
+      "the Bowden family reunion",
+      "the woman who married a Bowden (Dennett)",
+      "Mrs. Blackett's wish that William had been there",
+      "the hymn sung with many men's voices",
+      "the return journey home"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid adding new idioms or poetic metaphors",
+      "keep dialogue natural and conversational",
+      "do not change character names or family relationships",
+      "do not remove the gentle humor in Mrs. Todd's remarks"
+    ],
+    "summary": "The text is generally well suited to B2: clear narrative, manageable vocabulary, and mostly natural sentence length. A few sentences are long or abstract (the reflections on family loyalty and the closing line about hearts and bodies), and a couple of phrases are slightly literary or idiomatic. Light simplification of those spots would help, but most of the text should be left as it is.",
+    "checkedAt": "2026-12-28T02:22:34.217Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

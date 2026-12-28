@@ -18,12 +18,142 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.772Z",
-    "judgeModel": "provisional",
+    "approvalPct": 88,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The phrase 'poor spells' is slightly idiomatic and may be unclear to B2 learners.",
+        "quote": "Ash trees often have poor spells",
+        "rewriteHint": "Replace with 'Ash trees often have bad periods' or 'Ash trees sometimes struggle for a while'."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "This sentence is very long and contains multiple clauses, which may challenge B2 readers.",
+        "quote": "When I thought we were in the heart of the inland country, we reached the top of a hill, and suddenly a wonderful great view lay spread out before us: well-cleared fields that swept down to the wide water of a bay.",
+        "rewriteHint": "Split into two sentences: 'When I thought we were in the heart of the inland country, we reached the top of a hill. Suddenly a wonderful view lay spread out before us: well-cleared fields that swept down to the wide water of a bay.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'Noble landscape' is slightly literary; B2 learners may understand but it's less common.",
+        "quote": "It was a noble landscape",
+        "rewriteHint": "Change to 'It was a magnificent landscape' or 'It was a beautiful, impressive landscape'."
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Mrs. Todd",
+      "Mrs. Blackett",
+      "the ash tree",
+      "the view of the upper bay",
+      "Fessenden",
+      "Green Island",
+      "Cold Spring Light",
+      "Mrs. Blackett's sister",
+      "the schooner and sailboats",
+      "the contrast between shore and inland farms"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid adding new idioms or metaphors",
+      "keep the gentle, reflective tone",
+      "do not change character names or place names",
+      "do not simplify dialogue so much that it loses Mrs. Todd's practical voice"
+    ],
+    "summary": "The text is well suited to CEFR B2: vocabulary is mostly accessible, sentences are varied but clear, and the narrative is engaging. A few sentences are long or contain slightly literary phrasing (e.g., 'poor spells', 'noble landscape') that could be simplified for smoother B2 reading. Leave most sentences unchanged; focus on breaking up the longest sentence and clarifying a couple of idiomatic expressions.",
+    "checkedAt": "2026-12-28T02:22:07.010Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

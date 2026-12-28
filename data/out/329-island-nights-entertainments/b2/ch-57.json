@@ -9,12 +9,64 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.396Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Very long sentence with nested clauses and an appositive definition, which is hard to follow at B2.",
+        "quote": "if you think this money of your father’s was ill gotten, that is, gained in a dishonest way, my advice to you would be to give some of it to the lepers",
+        "rewriteHint": "Split into two or three shorter sentences, e.g. 'If you think your father's money was ill gotten, that is, gained in a dishonest way, then my advice is this. Give some of it to the lepers and some to the missionary fund.'"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Long sentence with 'And no doubt the advice must have been good, for...' — the 'for' clause and the double question make it dense.",
+        "quote": "And no doubt the advice must have been good, for from that day to this, Kalamake has never been heard of again.",
+        "rewriteHint": "Split into shorter sentences: 'The advice must have been good. From that day to this, Kalamake has never been heard of again.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The final sentence is a long either/or question with two subordinate clauses; also 'with nothing to do' is slightly odd.",
+        "quote": "But whether he was killed in the battle among the trees, or whether he is still waiting with nothing to do on the Isle of Voices, who can say?",
+        "rewriteHint": "Simplify to: 'Was he killed in the battle among the trees? Or is he still waiting on the Isle of Voices? Who can say?'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "The notes are confusing: they refer to words without naming them, so the reader cannot tell which word is meant.",
+        "quote": "One expression means alas. Another word means Aeolian, that is, belonging to the wind.",
+        "rewriteHint": "Name each word explicitly, e.g. 'The word X means alas. The word Y means Aeolian, that is, belonging to the wind.' Keep the definitions short and simple."
+      }
+    ],
+    "mustKeep": [
+      "Kalamake",
+      "Keola",
+      "Lehua",
+      "the lepers",
+      "the missionary fund",
+      "the police at Honolulu",
+      "the Isle of Voices",
+      "the advice to give money to the lepers and the fund",
+      "Kalamake never heard of again"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or poetic metaphors",
+      "do not change character names or plot outcomes",
+      "keep the ending's open question about Kalamake's fate",
+      "do not add new plot events"
+    ],
+    "summary": "The text is mostly suitable for B2 graded reading: vocabulary is accessible and the plot resolution is clear. The main issues are a few long, clause-heavy sentences (especially the opening sentence and the final question sentence) and the closing notes, which are vague and confusing because they refer to words without naming them. A rewriter should split the longest sentences into shorter ones, clarify the notes by naming the words they refer to, and leave the rest of the narrative unchanged.",
+    "checkedAt": "2026-12-28T02:23:56.736Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

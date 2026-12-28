@@ -9,12 +9,83 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:29:38.600Z",
-    "judgeModel": "provisional",
+    "approvalPct": 88,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Nautical idiom 'half hitch' may be unfamiliar at B2.",
+        "quote": "a morning-glory vine that had taken what fishermen would call a half hitch around the doorknob",
+        "rewriteHint": "Simplify to: 'a morning-glory vine that had wrapped itself around the doorknob like a fisherman's knot' or add a brief gloss."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Slightly abstract phrasing 'something delightful in the grasp of his hand' may be less clear.",
+        "quote": "There was something delightful in the grasp of his hand.",
+        "rewriteHint": "Rewrite as: 'His handshake felt warm and pleasant.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Idiomatic 'for nothing' may be unclear.",
+        "quote": "You did not spend those years at sea for nothing",
+        "rewriteHint": "Rewrite as: 'Your years at sea taught you something useful.'"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Idiomatic 'put everything to rights' may need simplification.",
+        "quote": "she is very quick to put everything to rights",
+        "rewriteHint": "Rewrite as: 'she is very quick to fix everything' or 'to set everything in order'."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Dialectal/idiomatic 'no way and no how' may be confusing.",
+        "quote": "I cannot get over losing her, no way and no how.",
+        "rewriteHint": "Rewrite as: 'I cannot get over losing her, not in any way.'"
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 27,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Elijah Tilley",
+      "the narrator visiting Elijah's side door",
+      "the painted stakes in the field as buoys marking hidden rocks",
+      "Elijah's fishing background",
+      "Elijah's wife died eight years ago",
+      "Elijah's sister who visits and helps",
+      "Elijah's grief and keeping the house as his wife left it",
+      "the rocking chair",
+      "Mrs. Todd mentioned Elijah's wife"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid adding new idioms or metaphors",
+      "keep dialogue natural and conversational",
+      "do not change character names or plot facts",
+      "do not simplify the emotional tone into flat statements"
+    ],
+    "summary": "The text is well suited to CEFR B2: vocabulary is mostly accessible, sentences are varied but clear, and the emotional content is easy to follow. A few nautical/idiomatic phrases (e.g., 'half hitch', 'put everything to rights', 'no way and no how') may need light glossing or simplification for B2 learners, but the narrative and dialogue are appropriate. Leave most sentences unchanged; only adjust the noted items.",
+    "checkedAt": "2026-12-28T02:22:43.308Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

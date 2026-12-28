@@ -18,12 +18,145 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.261Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The note is long and contains a complex relative clause ('which was not a very literary kind of writing') that may distract B2 readers.",
+        "quote": "Anyone who has studied the English drama of the early part of the century, which was not a very literary kind of writing, will recognise here the name and the central idea of a play that the well-known actor O. Smith once made popular.",
+        "rewriteHint": "Split into shorter sentences: 'The English drama of the early part of the century was not very literary. Anyone who has studied it will recognise the name and central idea of a play that the actor O. Smith once made popular.'"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "The phrase 'the edges of the garden bloomed like garlands' is slightly poetic and may be unclear to B2 learners.",
+        "quote": "the edges of the garden bloomed like garlands",
+        "rewriteHint": "Simplify to: 'flowers grew along the edges of the garden like decorations' or 'the garden edges were full of flowers'."
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "The phrase 'the glass was hardened in the flames of hell' is a bit metaphorical and may need clarification for B2.",
+        "quote": "the glass was hardened in the flames of hell",
+        "rewriteHint": "Rephrase as: 'the glass was made strong in the fires of hell' or 'the glass was hardened by hell's fire'."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "The sentence 'unless a man remains content with what he has, bad things will happen to him' is slightly abstract and could be clearer.",
+        "quote": "unless a man remains content with what he has, bad things will happen to him",
+        "rewriteHint": "Simplify to: 'if a man is not happy with what he has, bad things will happen to him'."
+      }
+    ],
+    "mustKeep": [
+      "Keawe",
+      "Honaunau",
+      "Keawe the Great",
+      "San Francisco",
+      "the elderly man with bald head and black beard",
+      "the bottle with an imp inside",
+      "fifty dollars",
+      "Napoleon",
+      "Captain Cook",
+      "the rule that selling the bottle removes power and protection"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "do not remove the frame note by R. L. S.",
+      "do not add new plot details",
+      "do not replace simple words with more advanced vocabulary",
+      "do not change the order of events"
+    ],
+    "summary": "The text is largely appropriate for B2 learners: vocabulary is mostly accessible, sentences are clear, and the story is engaging. A few sentences are slightly complex or contain minor awkwardness (e.g., 'the edges of the garden bloomed like garlands', 'the glass was hardened in the flames of hell', 'unless a man remains content with what he has'). These can be simplified or clarified without losing the plot. Leave the majority of sentences unchanged; do not lengthen or over-simplify them.",
+    "checkedAt": "2026-12-28T02:22:19.515Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

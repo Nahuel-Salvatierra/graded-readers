@@ -9,12 +9,140 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.380Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Long sentence with a slightly literary final clause ('his bones rolling there with the others') that may be hard for B2 learners.",
+        "quote": "he would have been better at the bottom of the sea, his bones rolling there with the others",
+        "rewriteHint": "Simplify to: 'he often thought he would have been better off at the bottom of the sea, with his bones rolling there with the others.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'went strongly against what he wanted' is slightly abstract and idiomatic.",
+        "quote": "went strongly against what he wanted",
+        "rewriteHint": "Rewrite as: 'made him feel very uncomfortable' or 'went against everything he wanted.'"
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'the most terrified man in the four oceans' is a slightly literary exaggeration; still understandable but could be clearer.",
+        "quote": "the most terrified man in the four oceans",
+        "rewriteHint": "Rewrite as: 'the most frightened man in the whole world' or 'the most terrified man anywhere.'"
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Long sentence with several clauses and a slightly complex structure ('of which he had heard so little when he came there with the wizard on the mat').",
+        "quote": "he might have been in doubt about the language, of which he had heard so little when he came there with the wizard on the mat",
+        "rewriteHint": "Split or simplify: 'He was not sure about the island, and he was not sure about the language either. He had heard very little of it when he came there with the wizard on the mat.'"
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "Very long sentence with multiple clauses and a slightly complex final phrase ('the shore where the wizard walked invisible').",
+        "quote": "he had left home and wife and all his friends for no other reason than to escape his enemy, and the place he had come to was that wizard’s hunting ground",
+        "rewriteHint": "Split into shorter sentences: 'He had left home, wife and friends only to escape his enemy. But the place he had come to was the wizard's hunting ground, the shore where the wizard walked invisible.'"
+      },
+      {
+        "index": 22,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Keola",
+      "the wizard",
+      "Molokai",
+      "Hawaii",
+      "the girl who ran from him crying in the wood",
+      "the tribe arriving in six great boats",
+      "Keola being given a wife",
+      "Keola's three periods of mood",
+      "the wizard's hunting ground and invisible walking",
+      "the lagoon side and the outer beach"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid idioms and poetic metaphors",
+      "do not change character names or plot order",
+      "do not add new events or explanations",
+      "keep the narrator's simple past tense"
+    ],
+    "summary": "The text is broadly suitable for B2 graded reading: vocabulary is mostly accessible, sentences are varied but manageable, and the narrative is clear. A few sentences are long or contain slightly literary/idiomatic phrasing that could be simplified for B2 learners. Leave the plot, names, and most sentences unchanged; only lightly simplify the flagged sentences.",
+    "checkedAt": "2026-12-28T02:23:31.276Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

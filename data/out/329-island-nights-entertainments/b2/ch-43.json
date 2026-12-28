@@ -14,12 +14,151 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.314Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and descriptive list; may be hard to follow.",
+        "quote": "They saw the reef with the surf breaking, and Motuiti with its palms, and the schooner riding inside the reef, and the white houses of the town low along the shore among green trees, and above them the mountains and the clouds of Tahiti, th",
+        "rewriteHint": "Break into shorter sentences: 'They saw the reef with breaking surf and Motuiti with its palms. A schooner rode inside the reef. The white houses of the town lay low along the shore among green trees. Above them were the mountains and clouds of Tahiti, the wise island.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Complex sentence with multiple clauses and a metaphor ('endless source of health and riches').",
+        "quote": "It was not easy to persuade people that you were serious when you offered to sell them, for four centimes, the endless source of health and riches.",
+        "rewriteHint": "Simplify: 'It was hard to persuade people that you were serious when you offered to sell them the endless source of health and riches for only four centimes.'"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and a simile ('as from people who had dealings with the devil').",
+        "quote": "Either people did not believe the whole story and laughed, or they thought more about the darker part, grew serious and silent, and drew away from Keawe and Kokua as from people who had dealings with the devil.",
+        "rewriteHint": "Split into two sentences: 'Some people did not believe the story and laughed. Others thought about the darker part, became serious and silent, and moved away from Keawe and Kokua as if they had dealings with the devil.'"
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and a slightly complex structure.",
+        "quote": "At night they would sit in their new house after a tiring day and not exchange a word, or the silence would be broken when Kokua suddenly burst into sobs.",
+        "rewriteHint": "Break into shorter sentences: 'At night they would sit in their new house after a tiring day without exchanging a word. Sometimes Kokua would suddenly burst into sobs, breaking the silence.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and a metaphor ('cut her to the soul').",
+        "quote": "She could hardly tell whether it came from an animal or a man, but it was as sad as death and cut her to the soul.",
+        "rewriteHint": "Simplify: 'She could hardly tell if it came from an animal or a man. It was as sad as death and deeply upset her.'"
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Complex sentence with multiple clauses and a metaphor ('stands in this endless danger').",
+        "quote": "It is he, not I, who stands in this endless danger.",
+        "rewriteHint": "Simplify: 'He is the one in endless danger, not me.'"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and a metaphor ('sees the flames of hell so close to him').",
+        "quote": "It is for my sake, and for the love of a creature of so little worth and such poor help, that he now sees the flames of hell so close to him—yes, and smells the smoke of it, lying out there in the wind and moonlight.",
+        "rewriteHint": "Break into shorter sentences: 'It is for my sake, and for the love of someone so worthless and helpless, that he now sees the flames of hell so close. Yes, he even smells the smoke, lying out there in the wind and moonlight.'"
+      }
+    ],
+    "mustKeep": [
+      "Keawe",
+      "Kokua",
+      "the bottle imp",
+      "Honolulu",
+      "San Francisco",
+      "Tahiti",
+      "the bottle's curse",
+      "Kokua's decision to sacrifice herself"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid archaic or overly formal expressions",
+      "do not add new plot details",
+      "keep the emotional tone but simplify complex metaphors"
+    ],
+    "summary": "The text is generally suitable for B2 readers, with clear narrative and manageable vocabulary. Some sentences are long and contain complex structures or slightly archaic phrasing that could be simplified. The emotional intensity and dialogue are appropriate. Rewriters should focus on breaking up long sentences and clarifying a few dense expressions, while preserving the plot and character names.",
+    "checkedAt": "2026-12-28T02:22:58.202Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

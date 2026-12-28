@@ -14,12 +14,95 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.945Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Idiomatic phrase 'thrilled to the core' is above B2 and slightly literary.",
+        "quote": "I was thrilled to the core",
+        "rewriteHint": "Replace with 'I was extremely excited' or 'I was thrilled'."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'to my dying day' is an idiom; the sentence is also long and abstract.",
+        "quote": "I maintain, and will to my dying day, that such love is different",
+        "rewriteHint": "Simplify to 'I still believe, and will always believe, that this kind of love is different...' and split the sentence."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'I am no spoil-sport' is an idiom and slightly dated.",
+        "quote": "I am no spoil-sport",
+        "rewriteHint": "Use 'I do not like to ruin a joke' or 'I did not want to spoil the fun'."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'paralyzed with emotion' and 'trance of grief' are literary metaphors that may confuse B2 readers.",
+        "quote": "paralyzed with emotion ... trance of grief",
+        "rewriteHint": "Use 'I was so shocked I could not move' and 'my sad thoughts'."
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Long, complex sentence with 'under the circumstances' and 'as one may say' repeated.",
+        "quote": "It was hardly a police matter, being between friends, as one may say",
+        "rewriteHint": "Split into two shorter sentences and drop 'as one may say': 'It was not really a matter for the police, since they were friends. But I could not bear to leave my ideal there...'."
+      }
+    ],
+    "mustKeep": [
+      "Bab (narrator)",
+      "Mr. Beecher",
+      "Mr. Patten",
+      "Leila",
+      "Sis",
+      "Carter Brooks",
+      "Hannah",
+      "the new girl in the one-piece swimsuit",
+      "Mr. Patten locking Mr. Beecher in the bath-house",
+      "the demand for the third act of the script",
+      "the champagne promised when the work is finished",
+      "Bab's refusal to eat and her worry about her 'ideal'"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang that B2 learners would not know",
+      "do not remove the humorous, ironic tone",
+      "do not change character names or the plot order",
+      "do not add new events or characters",
+      "keep dialogue short and natural"
+    ],
+    "summary": "The text is broadly suitable for B2: the narration is clear, the plot (Mr. Patten locking Mr. Beecher in the bath-house to force him to finish the script) is easy to follow, and most vocabulary is accessible. A few sentences use slightly literary or dated phrasing ('thrilled to the core', 'to my dying day', 'trance of grief', 'spoil-sport') and one or two long sentences could be split for clarity. Leave the dialogue and the comic tone intact; only simplify the handful of flagged sentences.",
+    "checkedAt": "2026-12-28T02:22:32.023Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

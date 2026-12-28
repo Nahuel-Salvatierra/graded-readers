@@ -14,12 +14,150 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.709Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Elevated/abstract phrasing ('tribute to society') may be unclear at B2",
+        "quote": "It was a real tribute to society to find a room set apart for formal visits",
+        "rewriteHint": "Simplify to: 'It was impressive to find a room kept for formal visits on such a lonely, remote island.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Long and slightly convoluted sentence",
+        "quote": "Afternoon visits and evening parties must be few in such a harsh place at certain seasons of the year, but Mrs. Blackett was one of those people who do not live only for themselves.",
+        "rewriteHint": "Split into two shorter sentences: 'In such a harsh place, there must be few afternoon visits or evening parties at certain times of year. But Mrs. Blackett was not the kind of person who lived only for herself.'"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Abstract phrasing ('valued her share in whatever society can give and take')",
+        "quote": "valued her share in whatever society can give and take",
+        "rewriteHint": "Rewrite as: 'she valued her part in the give-and-take of social life.'"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'room appointed for formality' is awkward and formal",
+        "quote": "after we had been properly received in the room appointed for formality",
+        "rewriteHint": "Change to: 'after we had been properly welcomed in the formal room.'"
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": true
+      },
+      {
+        "index": 26,
+        "ok": true
+      },
+      {
+        "index": 27,
+        "ok": true
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "'counteract Almira's teasing spirit' is slightly abstract",
+        "quote": "I found it necessary to counteract Almira's teasing spirit",
+        "rewriteHint": "Simplify to: 'I felt I had to soften Almira's teasing.'"
+      },
+      {
+        "index": 29,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Mrs. Blackett",
+      "Mrs. Todd (Almira)",
+      "William",
+      "Johnny Bowden",
+      "the best room/parlor",
+      "the old kitchen",
+      "the chowder",
+      "the fish brought from the shore",
+      "the forty-two cents owed to William",
+      "the potato field and hoe by the well-house",
+      "the narrator digging potatoes",
+      "the voice behind the narrator at the end"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or poetic metaphors",
+      "keep dialogue natural and conversational",
+      "do not change character names or plot order",
+      "do not add new events or characters"
+    ],
+    "summary": "The text is generally well suited to B2: vocabulary is mostly accessible, sentences are of moderate length, and the narrative is clear. A few sentences are slightly convoluted or use elevated phrasing (e.g., 'tribute to society,' 'appointed for formality,' 'counteract Almira's teasing spirit,' 'thrifty') that could be simplified for smoother B2 reading. Leave the dialogue, character names, and plot beats intact; only lightly simplify the noted sentences.",
+    "checkedAt": "2026-12-28T02:20:59.906Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

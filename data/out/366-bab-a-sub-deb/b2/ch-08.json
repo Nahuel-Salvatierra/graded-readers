@@ -14,12 +14,157 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.829Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Idiomatic/literary phrase may be unclear at B2",
+        "quote": "I had created my own fate, and now I had to live with it.",
+        "rewriteHint": "Keep the meaning but make it plainer: 'I had made my own problem, and now I had to deal with it.'"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Long sentence with two clauses and a slightly awkward structure",
+        "quote": "She picked the thing up, but of course my mother had to come in just then, and they met in the doorway.",
+        "rewriteHint": "Split into shorter sentences: 'She picked the box up. But just then my mother came in, and they met in the doorway.'"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Simile is a bit literary and abstract for B2",
+        "quote": "She looked as gentle as a hard stone road.",
+        "rewriteHint": "Simplify to a clearer comparison: 'Her face looked cold and hard, like stone.'"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Abstract statement about personality; slightly formal",
+        "quote": "I am a person who has to be treated with gentleness.",
+        "rewriteHint": "Make it more direct: 'I need people to treat me gently.'"
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Idiomatic contrast may need simplification",
+        "quote": "A kind word can do anything with me, but harsh treatment only makes me more determined.",
+        "rewriteHint": "Rephrase plainly: 'A kind word can change my mind, but harsh treatment only makes me more stubborn.'"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Simile 'as unyielding as iron' is slightly literary",
+        "quote": "Then I become as unyielding as iron.",
+        "rewriteHint": "Use simpler wording: 'Then I become completely stubborn.'"
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": true
+      },
+      {
+        "index": 26,
+        "ok": true
+      },
+      {
+        "index": 27,
+        "ok": true
+      },
+      {
+        "index": 28,
+        "ok": true
+      },
+      {
+        "index": 29,
+        "ok": true
+      },
+      {
+        "index": 30,
+        "ok": true
+      },
+      {
+        "index": 31,
+        "ok": true
+      },
+      {
+        "index": 32,
+        "ok": true
+      },
+      {
+        "index": 33,
+        "ok": true
+      },
+      {
+        "index": 34,
+        "ok": true
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Very long, convoluted sentence with multiple clauses and a mixed metaphor",
+        "quote": "It is rather surprising when about six feet of black trouser legs and a white shirt front come and ask you to dance, and then you raise your eyes as far as the top of what looks like a particularly thin pair of tree trunks and see a little ",
+        "rewriteHint": "Break into two or three shorter sentences and simplify the image: 'It is surprising when a tall boy in black trousers and a white shirt asks you to dance. You look up and up, and at the top you see a little boy's face.'"
+      },
+      {
+        "index": 36,
+        "ok": true
+      },
+      {
+        "index": 37,
+        "ok": true
+      },
+      {
+        "index": 38,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Carter",
+      "Grosvenor/Ted Grosvenor",
+      "Miss Bab/Barbara",
+      "Hannah",
+      "Mother",
+      "Sis",
+      "Jane",
+      "Father",
+      "the box and card 'from H—'",
+      "Mother's threat to send Barbara back to school",
+      "the party and the ballroom description",
+      "the ball falling down a girl's dress"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no new idioms or slang",
+      "avoid poetic metaphors beyond the original",
+      "keep first-person past-tense narration",
+      "do not change character names or plot order",
+      "do not add new events"
+    ],
+    "summary": "The text is largely suitable for B2: first-person narration, clear past-tense storytelling, and mostly accessible vocabulary. A few sentences are long or contain slightly literary/idiomatic phrasing (e.g., 'as gentle as a hard stone road', 'as unyielding as iron', 'my heart was breaking', 'as far as possible') that could be simplified or clarified for B2 learners. The party description is fine but one sentence about the boys' height is convoluted and should be broken up. Leave the dialogue, plot",
+    "checkedAt": "2026-12-28T02:20:48.889Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

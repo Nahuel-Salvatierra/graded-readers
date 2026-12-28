@@ -18,12 +18,122 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.205Z",
-    "judgeModel": "provisional",
+    "approvalPct": 88,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Idiomatic expression 'try her with a charge of duck shot' may be unclear to B2 learners.",
+        "quote": "to try her with a charge of duck shot",
+        "rewriteHint": "Rewrite as 'to shoot her with duck shot' or 'to fire duck shot at her'."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Phrase 'made up my mind' is idiomatic but common; however, 'aitu' may need a brief gloss. The sentence is otherwise fine.",
+        "quote": "I had made up my mind to see an aitu, a local spirit",
+        "rewriteHint": "Consider 'I had decided I would see an aitu (a local spirit)' to clarify."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Idiom 'I am finished anyway' might be ambiguous.",
+        "quote": "I am finished anyway",
+        "rewriteHint": "Rewrite as 'I am doomed anyway' or 'I will die anyway'."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Idiom 'take the small chance' and 'do some good' are slightly colloquial.",
+        "quote": "take the small chance that a prayer might do some good",
+        "rewriteHint": "Simplify to 'try a prayer, hoping it might help'."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Idiom 'my heart was like ice' is metaphorical.",
+        "quote": "my heart was like ice",
+        "rewriteHint": "Rewrite as 'my heart was cold with fear' or 'I was terrified'."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Phrase 'whatever that may mean' is a bit abstract but acceptable; 'Tyrolean harp' may need context.",
+        "quote": "I believe they call the thing a Tyrolean harp, whatever that may mean.",
+        "rewriteHint": "Consider 'I think people call it a Tyrolean harp, though I don't know what that means.'"
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Idiom 'set out again' is fine, but 'my enemy's headquarters' might be slightly advanced; however, it's clear from context.",
+        "quote": "set out again to find my enemy’s headquarters",
+        "rewriteHint": "No change needed; but if simplifying, use 'look for my enemy's base'."
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "Phrase 'cutting the ropes of the climbing vines' is a bit descriptive but clear; 'slashing down whole trees at a blow' is vivid but may be slightly complex.",
+        "quote": "cutting the ropes of the climbing vines and slashing down whole trees at a blow",
+        "rewriteHint": "Simplify to 'cutting through vines and cutting down small trees with one strike'."
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Phrase 'Heaven knows' is idiomatic; 'lain undisturbed' is slightly formal.",
+        "quote": "Heaven knows when it was made or when it was abandoned, because this part of the island has lain undisturbed since long before the white people came.",
+        "rewriteHint": "Rewrite as 'Nobody knows when it was made or abandoned, because this part of the island has been untouched since long before white people came.'"
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "Phrase 'fashionable act of courage' and 'hardly considered himself grown' are slightly complex; 'got his backside tattooed' is colloquial but clear.",
+        "quote": "it was a fashionable act of courage to come up here with the trader, and a young man hardly considered himself grown until he had got his backside tattooed, for one thing, and seen Case’s devils for another.",
+        "rewriteHint": "Simplify to 'it was a popular way to show courage to come up here with the trader, and a young man did not think he was an adult until he had his backside tattooed and had seen Case's devils.'"
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "Phrase 'brought to a complete stop' is fine, but 'rub my eyes' is idiomatic (meaning to make sure he wasn't dreaming).",
+        "quote": "I was brought to a complete stop and had to rub my eyes",
+        "rewriteHint": "Rewrite as 'I stopped completely and rubbed my eyes in surprise'."
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Phrase 'as fresh as toys out of a shop' is a simile that may be slightly poetic but is clear.",
+        "quote": "all these figures were as fresh as toys out of a shop",
+        "rewriteHint": "Consider 'all these figures looked as new as toys from a shop'."
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "Phrase 'a trade by which so many traders make a living' is slightly formal but acceptable.",
+        "quote": "a trade by which so many traders make a living",
+        "rewriteHint": "Simplify to 'a business that many traders use to make a living'."
+      }
+    ],
+    "mustKeep": [
+      "narrator's fear and determination",
+      "the square singing object in the tree",
+      "the discovery that it is a candle box with banjo strings (Tyrolean harp)",
+      "the narrator's challenge to Mr. Case",
+      "the thick undergrowth and the old stone wall",
+      "the carved figures/idols on the wall",
+      "Case's trade in fake island souvenirs",
+      "the double purpose of the display (aging souvenirs and frightening visitors)"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid idioms and poetic metaphors",
+      "do not add new plot details",
+      "keep the first-person narrative style",
+      "do not simplify technical terms like 'Tyrolean harp' unless necessary"
+    ],
+    "summary": "The text is well-suited to CEFR B2: vocabulary is mostly accessible, sentence structures are varied but not overly complex, and the narrative is clear. A few sentences use slightly advanced or idiomatic phrasing (e.g., 'charge of duck shot', 'heart was like ice', 'fashionable act of courage') that could be simplified for B2 learners. Leave the majority of the text unchanged; only adjust the flagged sentences to ensure clarity and avoid unnecessary difficulty.",
+    "checkedAt": "2026-12-28T02:21:43.193Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

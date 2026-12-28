@@ -14,12 +14,145 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.967Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and a metaphor ('sharp tongue') that may be slightly challenging.",
+        "quote": "They said that we thought we were the whole summer colony, although everyone was afraid of Mother's sharp tongue, and that nobody would marry Leila except Carter Brooks, and he was poor and had no prospects.",
+        "rewriteHint": "Split into two or three shorter sentences. Replace 'sharp tongue' with 'her sharp way of speaking' or 'her critical words'."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Idiomatic expression 'No such luck' may be unfamiliar to some B2 learners.",
+        "quote": "No such luck",
+        "rewriteHint": "Replace with 'Unfortunately not' or 'I wish, but no'."
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Poetic reference 'as the poet says' and complex structure may be confusing.",
+        "quote": "he had left me believing that he was free to love whoever he chose, as the poet says",
+        "rewriteHint": "Simplify to: 'he had made me believe he was free to love anyone he wanted.' Remove 'as the poet says' or explain it."
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Mother",
+      "Leila",
+      "Carter Brooks",
+      "Mr. Patten",
+      "Mrs. Beecher",
+      "Mrs. Patten",
+      "Barbara (the girl next door)",
+      "Reginald Beecher",
+      "the closet hiding",
+      "the escape using a wire hairpin",
+      "the missing manuscript",
+      "the bath towel with initials B.P.A."
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear and at B2 level",
+      "do not remove the ironic or sarcastic tone",
+      "do not add new plot details",
+      "do not simplify dialogue that is already natural and clear",
+      "do not change character names or relationships",
+      "avoid poetic metaphors and idioms in rewritten sentences"
+    ],
+    "summary": "The text is generally well-suited to CEFR B2: vocabulary and sentence structures are mostly accessible, and the narrative is clear. A few sentences are overly complex or contain idiomatic/poetic language that may challenge B2 readers. Rewriters should simplify those specific sentences without altering the plot, character names, or the ironic tone. Leave the majority of the text unchanged.",
+    "checkedAt": "2026-12-28T02:22:48.778Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

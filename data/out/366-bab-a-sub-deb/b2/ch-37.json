@@ -18,12 +18,98 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.977Z",
-    "judgeModel": "provisional",
+    "approvalPct": 88,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The sentence is grammatically incomplete and the quotation is not closed, which may confuse learners.",
+        "quote": "\"Ah,\" my heart seemed to say, \"now you will hear his dear words again, although they will be spoken by other people.",
+        "rewriteHint": "Close the quotation and make the thought a complete sentence, e.g.: \"Ah,\" my heart seemed to say, \"now you will hear his dear words again, even though other people will speak them.\""
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'forever out of my reach' is slightly idiomatic and abstract for B2.",
+        "quote": "forever out of my reach",
+        "rewriteHint": "Use a simpler phrase such as 'impossible for me to have' or 'beyond my reach forever'."
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'in a shaking voice' is understandable but slightly literary; 'with a shaky voice' is more natural B2.",
+        "quote": "in a shaking voice",
+        "rewriteHint": "Change to 'in a shaky voice' or 'with a trembling voice'."
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'the very same one' is emphatic but slightly idiomatic; learners may miss the emphasis.",
+        "quote": "the very same one",
+        "rewriteHint": "Simplify to 'exactly the same one' or 'the same bath-house'."
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Jane Raleigh",
+      "the narrator (Bab)",
+      "the afternoon theater performance in late September",
+      "the new play written by the man she loves",
+      "the bath-house setting on stage",
+      "the girl with keys who resembles the narrator",
+      "the narrator's conflicted feelings about the married man"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid poetic or archaic phrasing",
+      "no idioms or metaphors that obscure meaning",
+      "keep the first-person past-tense narration",
+      "do not add new characters or plot events"
+    ],
+    "summary": "The text is well suited to B2: short sentences, clear emotional narration, and mostly accessible vocabulary. A few phrases are slightly literary or ambiguous (e.g., 'Whatever had come between us', 'the very same one', 'in a shaking voice') and could be clarified for learners. Leave the plot, names, and emotional tone intact; do not lengthen sentences that already read well.",
+    "checkedAt": "2026-12-28T02:22:58.182Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

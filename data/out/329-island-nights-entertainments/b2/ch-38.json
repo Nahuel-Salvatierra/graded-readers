@@ -14,12 +14,143 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.284Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Idiomatic and slightly complex phrasing may slow B2 readers.",
+        "quote": "many a man would take this badly",
+        "rewriteHint": "Rewrite as: 'many men would be upset by this'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'I have not the heart to blame you' is an idiom that may be unclear.",
+        "quote": "I have not the heart to blame you",
+        "rewriteHint": "Rewrite as: 'I cannot bring myself to blame you' or 'I do not have the courage to blame you'."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'gave glory to God' is slightly archaic/religious phrasing.",
+        "quote": "he gave glory to God",
+        "rewriteHint": "Rewrite as: 'he thanked God'."
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Keawe",
+      "Lopaka",
+      "Kokua",
+      "the bottle imp/devil",
+      "Keawe's new house (Ka-Hale Nui / the Bright House)",
+      "Lopaka buying the bottle and riding down the mountain",
+      "Keawe's joy in his house",
+      "Keawe meeting Kokua at the roadside",
+      "Kokua being the daughter of Kiano",
+      "Keawe asking Kokua to marry him"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid adding new idioms or poetic metaphors",
+      "keep dialogue natural and direct",
+      "do not change character names or place names",
+      "do not remove the Hawaiian terms holoku and Ka-Hale Nui",
+      "do not simplify the plot or remove key events"
+    ],
+    "summary": "The text is well suited to B2: clear narrative, mostly manageable vocabulary, and good dialogue. A few sentences are long or contain slightly archaic/idiomatic phrasing (e.g., 'many a man would take this badly', 'I have not the heart to blame you', 'gave glory to God'). These are understandable in context but could be simplified slightly for smoother B2 reading. Leave the plot, names, and most sentences unchanged.",
+    "checkedAt": "2026-12-28T02:22:33.857Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

@@ -18,12 +18,157 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.961Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Long sentence with an idiom ('see them in hell') and a complex clause chain",
+        "quote": "he would see them in hell before he would be the target of their funny remarks",
+        "rewriteHint": "Split into two sentences and replace the idiom: 'He said he would never let them make fun of him when they freed him. He would rather starve first.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Idiomatic comparison ('as nothing compared with') and slightly literary phrasing",
+        "quote": "all the other feelings I had felt before were as nothing compared with this one",
+        "rewriteHint": "Simplify: 'all my earlier feelings seemed small next to this one.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Poetic/archaic phrasing ('the stirring of romantic love', 'Ah, that it should have died')",
+        "quote": "I felt the stirring of romantic love in my heart. Ah, that it should have died almost as soon as it had begun!",
+        "rewriteHint": "Use plain B2 wording: 'I felt the first signs of romantic love. And it died almost as soon as it began!'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Long sentence with a rhetorical question and a dash construction",
+        "quote": "Through the dusk I hurried, toward what? I did not know.",
+        "rewriteHint": "Keep the meaning but simplify: 'I hurried through the dusk. Toward what? I did not know.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Very long sentence with a parenthetical aside about servants' habits",
+        "quote": "much too early, also, and not allowed in the best houses until half past nine, because otherwise the rooms look unfinished and informal",
+        "rewriteHint": "Cut or shorten the aside: 'It was much too early for that. In good houses, maids do not turn down beds before half past nine.'"
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Idiom ('take it out on me') may need support at B2",
+        "quote": "he'll take it out on me, unless I'm prepared",
+        "rewriteHint": "Replace with plain wording: 'he'll be angry with me, unless I'm prepared.'"
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "Idiom ('too funny for words')",
+        "quote": "It's too funny for words.",
+        "rewriteHint": "Use simpler English: 'It's extremely funny.'"
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Hannah",
+      "Mr. Beecher",
+      "Mother",
+      "Father",
+      "the Pattens",
+      "Mrs. Patten",
+      "the one-piece lady",
+      "Reggie",
+      "the key with bathing-suit buttons",
+      "the narrator hiding in the closet all night",
+      "the revelation that the one-piece lady is married to Mr. Beecher",
+      "the plan to feed and praise Beecher"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no idioms or slang that obscure meaning",
+      "no poetic metaphors",
+      "keep dialogue natural and short",
+      "do not change character names or plot order",
+      "do not add new scenes or explanations"
+    ],
+    "summary": "The text is broadly suitable for B2: the plot is clear, the dialogue is natural, and most sentences are within reach. A few sentences are too long or contain idioms and archaic constructions ('see them in hell', 'as nothing compared with', 'stirring of romantic love', 'tortured heart', 'too funny for words') that should be simplified. Leave the dialogue and the main narrative flow alone; do not lengthen sentences that already work.",
+    "checkedAt": "2026-12-28T02:22:44.904Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

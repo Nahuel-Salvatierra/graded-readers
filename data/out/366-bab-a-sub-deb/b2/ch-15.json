@@ -14,12 +14,165 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.869Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Long, loosely connected sentence with an unclear opening clause",
+        "quote": "Well, it seemed he had an apartment at the arcade, and I hung up.",
+        "rewriteHint": "Split into two sentences and clarify: 'It seemed he had an apartment at the arcade. I hung up the phone.'"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Very long sentence with three time clauses",
+        "quote": "by the time I had put on my school raincoat and found a heavy veil of my mother's and put it on, it was almost half past",
+        "rewriteHint": "Break into shorter sentences: 'I put on my school raincoat and found a heavy veil of my mother's. By the time I had put it on, it was almost half past eleven.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Idiomatic phrasal verb 'drawn up at the curb'",
+        "quote": "Smith had drawn up at the curb before I knew him",
+        "rewriteHint": "Use simpler wording: 'Smith had already stopped the car at the curb before I recognized him.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and 'severely'",
+        "quote": "And just as I was about to speak to him severely, and threaten to tell my father, I remembered, and walked away.",
+        "rewriteHint": "Simplify: 'I was about to speak to him angrily and threaten to tell my father. Then I remembered, and walked away.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Long sentence with 'covered with germs and everything'",
+        "quote": "It was terrible to think that Smith could go on renting our car to all sorts of people, covered with germs and everything, and that I could never report it to the family.",
+        "rewriteHint": "Split and simplify: 'It was terrible to think that Smith could go on renting our car to all sorts of people. And I could never report it to my family.'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Long sentence with 'stiff with nervousness' and 'took me for someone'",
+        "quote": "My hands were stiff with nervousness by that time, but the boy was half asleep, and clearly he took me for someone who belonged there",
+        "rewriteHint": "Split: 'By that time my hands were stiff with nervousness. But the boy was half asleep, and he clearly thought I belonged there.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Literary phrase 'without a sinking of the heart'",
+        "quote": "without a sinking of the heart",
+        "rewriteHint": "Use plainer English: 'without feeling a sudden fear in my heart' or 'without my heart sinking'."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Long sentence with 'I regret to confess'",
+        "quote": "In case there was someone present in the apartment I intended to tell a lie, I regret to confess, and to say that I had got off at the wrong floor.",
+        "rewriteHint": "Simplify: 'If someone was in the apartment, I planned to tell a lie. I am sorry to say I would tell them I had got off at the wrong floor.'"
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Idiom 'curled my lip with scorn'",
+        "quote": "I curled my lip with scorn",
+        "rewriteHint": "Use simpler wording: 'I looked at them with scorn' or 'I smiled with contempt'."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Long sentence with dashes and 'flirting probably'",
+        "quote": "And it added to my bitterness to think that at that moment the villain was dancing—and flirting probably—while I was driven to actual theft to get the letter that placed me in his power.",
+        "rewriteHint": "Split and simplify: 'It made me more bitter to think that the villain was dancing at that moment, and probably flirting. Meanwhile I had to steal the letter that put me in his power.'"
+      },
+      {
+        "index": 25,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the narrator (unnamed young woman)",
+      "Patrick",
+      "Smith, the family chauffeur",
+      "the narrator's father and mother",
+      "Mr. Grosvenor",
+      "the arcade apartment on the fourth floor",
+      "the letter that puts the narrator in Grosvenor's power",
+      "the narrator's disguise (school raincoat and mother's heavy veil)",
+      "the taxi driver and the 'price of silence' bribe",
+      "the search of the desk and drawers",
+      "the mysterious arrival of a gentleman in evening dress"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "do not add new plot events or characters",
+      "do not remove the first-person narration style",
+      "avoid idioms and poetic metaphors",
+      "keep the chapter's suspenseful tone",
+      "do not change the chapter title"
+    ],
+    "summary": "The text is largely suitable for B2 graded reading: the narration is clear, the plot is easy to follow, and most sentences are within B2 range. A few sentences are too long or contain slightly literary/idiomatic phrasing (e.g. 'drawn up at the curb', 'a sinking of the heart', 'curled my lip with scorn', 'took a freight car with him on his travels'). A rewriter should split the longest sentences and simplify those few phrases, while leaving the rest of the text, the names, and the plot beats unch",
+    "checkedAt": "2026-12-28T02:21:11.393Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

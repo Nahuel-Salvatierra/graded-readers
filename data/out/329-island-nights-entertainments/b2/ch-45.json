@@ -18,12 +18,155 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.323Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'scoundrel' and 'rogue' are low-frequency; 'smell of burning' is idiomatic",
+        "quote": "Why did that old scoundrel want the bottle?",
+        "rewriteHint": "Replace 'scoundrel' with 'bad man' or 'dishonest man'; later replace 'rogue' with 'dishonest man'."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Long sentence with several clauses and 'for my trouble' idiom",
+        "quote": "I was a fool for my trouble; there will never be found another",
+        "rewriteHint": "Split into two sentences: 'I was a fool. There will never be another bottle like it, and whoever has it now will carry it to hell.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'unspeakable fear' is literary and above B2",
+        "quote": "looked at it with unspeakable fear",
+        "rewriteHint": "Change to 'looked at it with great fear' or 'looked at it in terror'."
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'brooding over' is idiomatic and the sentence is long",
+        "quote": "because he thought she was brooding over the case of the old man",
+        "rewriteHint": "Change to 'because he thought she was still thinking about the old man' and split the sentence."
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'boatswain', 'runaway', 'digger', 'convict' are low-frequency; long list",
+        "quote": "one who had been a boatswain on a whaling ship, a runaway, a digger in gold mines, and a convict in prisons",
+        "rewriteHint": "Simplify to 'a man who had worked on a whaling ship, run away, dug for gold, and been in prison'."
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'foul mouth' and 'pressed the glass on' are idiomatic",
+        "quote": "He had a low mind and a foul mouth",
+        "rewriteHint": "Change to 'He had bad thoughts and used bad language; he loved to drink and to see others drunk, and he kept pushing Keawe to drink.'"
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'as false as water' is an idiom",
+        "quote": "They are all as false as water",
+        "rewriteHint": "Change to 'They are all untrustworthy' or 'They all lie'."
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Keawe",
+      "Kokua",
+      "the bottle imp",
+      "the price dropping to two centimes",
+      "Kokua's sacrifice",
+      "Keawe's anger and suspicion",
+      "the boatswain",
+      "Keawe spying on Kokua",
+      "the bottle seen on the floor",
+      "Keawe pretending to return"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no rare or archaic vocabulary",
+      "no idioms or proverbs",
+      "no poetic metaphors",
+      "keep dialogue natural and short",
+      "do not change the plot order"
+    ],
+    "summary": "The text is largely suitable for B2 graded reading: the plot is clear, the dialogue is natural, and most sentences are within reach. A few sentences are too long or contain low-frequency or archaic vocabulary (e.g. 'boatswain', 'convict', 'scoundrel', 'rogue', 'unspeakable', 'wrung her hands', 'struck dumb', 'as false as water'). Fix these by splitting long sentences and replacing rare words or idioms with simpler B2 equivalents. Leave the dialogue, the plot beats, and the already-clear sentence",
+    "checkedAt": "2026-12-28T02:23:05.591Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

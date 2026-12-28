@@ -14,12 +14,152 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.694Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "awkward and slightly literary phrasing",
+        "quote": "showed itself to our eyes in a powerful way",
+        "rewriteHint": "Replace with 'became clearly visible to us' or 'stood out clearly to our eyes'."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "abstract and poetic comparison",
+        "quote": "a sudden view of the world beyond this one, a world that some people believe is very near",
+        "rewriteHint": "Simplify to 'like a sudden glimpse of another world, a world that some people believe is very close.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "complex simile with 'carved stone figure that holds up a building'",
+        "quote": "like a carved stone figure that holds up a building",
+        "rewriteHint": "Simplify to 'like a statue on a building' or 'like a strong stone statue.'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "slightly convoluted phrasing",
+        "quote": "I have not seen their like anywhere here on the mainland",
+        "rewriteHint": "Rewrite as 'I have not seen any like them anywhere on the mainland.'"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "poetic and unclear metaphor",
+        "quote": "the cobweb shapes of the arctic town",
+        "rewriteHint": "Replace with a simpler image, e.g., 'the gray, web-like shapes of the cold town' or remove the metaphor."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "overly literary and complex clause",
+        "quote": "which came as if directed on purpose to my sleepy ears",
+        "rewriteHint": "Simplify to 'which seemed to be sung just for my sleepy ears' or 'which seemed aimed at me as I lay sleepy.'"
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Mrs. Todd",
+      "Green Island",
+      "Mrs. Todd's mother (86 years old)",
+      "Mrs. Todd's age (67)",
+      "Johnny Bowden (cousin's son)",
+      "the plan to visit Green Island by small boat",
+      "the chamomile beer",
+      "the funeral mentioned",
+      "the schoolhouse",
+      "the northeast wind and southwest change"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang",
+      "no poetic metaphors beyond simple comparisons",
+      "do not change character names or ages",
+      "do not alter the plot sequence",
+      "keep dialogue natural but simple"
+    ],
+    "summary": "The text is generally suitable for B2 graded reading: vocabulary is mostly accessible, sentences are varied but manageable, and the narrative is clear. A few sentences use slightly literary or complex phrasing (e.g., 'showed itself to our eyes in a powerful way', 'cobweb shapes of the arctic town', 'as if directed on purpose to my sleepy ears') that could be simplified for smoother B2 comprehension. Leave the majority of sentences unchanged; only adjust the flagged ones to reduce ambiguity and p",
+    "checkedAt": "2026-12-28T02:20:46.243Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

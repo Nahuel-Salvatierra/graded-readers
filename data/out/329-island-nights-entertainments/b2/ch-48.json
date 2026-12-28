@@ -14,12 +14,112 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.342Z",
-    "judgeModel": "provisional",
+    "approvalPct": 88,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The phrase 'both the living person and the body' is slightly confusing; it may imply the person and their body were carried away separately.",
+        "quote": "some had been carried away, both the living person and the body",
+        "rewriteHint": "Simplify to: 'some had been carried away completely, so that people searched in vain even for a single bone.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'the art or the gift of the old heroes' is a bit abstract and may need clarification for B2 learners.",
+        "quote": "It was said that he had the art or the gift of the old heroes.",
+        "rewriteHint": "Rephrase as: 'People said he had the same magical powers as the ancient heroes.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "The sentence is long and contains multiple clauses; 'pure line of descent' may be unfamiliar.",
+        "quote": "He came from the best families of Molokai and Maui, with a pure line of descent, and yet his skin was whiter than that of any foreigner.",
+        "rewriteHint": "Split into two sentences and simplify: 'He came from the best families of Molokai and Maui, and his family history was pure. Yet his skin was whiter than any foreigner's.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "The sentence is quite long and the phrase 'there was no possible source for so much silver coin' is slightly formal.",
+        "quote": "Yet he did not sell anything, plant crops, or work for wages—only now and then he earned something from his magic—and there was no possible source for so much silver coin.",
+        "rewriteHint": "Break into shorter sentences: 'Yet he did not sell anything, plant crops, or work for wages. He only earned something from his magic now and then. So there was no clear source for so much silver coin.'"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "The sentence is long and contains several clauses; 'the question never left his mind' is idiomatic.",
+        "quote": "When he went to bed he wondered why there were so many, and when he woke in the morning he wondered why they were all new, and the question never left his mind.",
+        "rewriteHint": "Simplify: 'He wondered about the dollars when he went to bed and when he woke up. He could not stop thinking about them.'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "The sentence is long and includes a complex description of the desk's location.",
+        "quote": "He had noticed the place where Kalamake kept his treasure: a locked desk against the sitting-room wall, under a picture of Kamehameha the Fifth and a photograph of Queen Victoria wearing her crown.",
+        "rewriteHint": "Split: 'He had noticed where Kalamake kept his treasure. It was a locked desk against the sitting-room wall, under a picture of Kamehameha the Fifth and a photograph of Queen Victoria wearing her crown.'"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "The phrase 'the Devil's pocket' is idiomatic and may be unclear.",
+        "quote": "the dollars come from the Devil's pocket",
+        "rewriteHint": "Change to: 'the dollars come from the Devil' or 'the dollars are magical'."
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "The sentence is long and lists many items; 'in the European style' may need slight simplification.",
+        "quote": "It was a very fine room, with paper on the walls and pictures hanging there, and it was furnished with a rocking-chair, a table, and a sofa in the European style.",
+        "rewriteHint": "Split: 'It was a very fine room, with paper on the walls and pictures hanging there. It had a rocking-chair, a table, and a sofa in the European style.'"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "The sentence is long and the phrase 'beyond wonder' is slightly literary.",
+        "quote": "What I am about to do is a thing beyond wonder.",
+        "rewriteHint": "Simplify: 'What I am about to do is amazing.'"
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "The sentence is long and contains multiple clauses; 'under the right stars' may be unfamiliar.",
+        "quote": "The men of old were wise. They worked wonders, and this was one of them, but they did it at night, in the dark, under the right stars and in the desert.",
+        "rewriteHint": "Break into shorter sentences: 'The men of old were wise. They worked wonders, and this was one of them. But they did it at night, in the dark, under the right stars, and in the desert.'"
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "The sentence is long and the phrase 'wonderfully fine texture' may be slightly abstract.",
+        "quote": "From the same place he took a mat of wonderfully fine texture, and he piled the herbs and leaves on sand in a tin pan.",
+        "rewriteHint": "Simplify: 'From the same place he took a very fine mat. Then he piled the herbs and leaves on sand in a tin pan.'"
+      }
+    ],
+    "mustKeep": [
+      "Keola",
+      "Lehua",
+      "Kalamake",
+      "Molokai",
+      "Hawaii",
+      "Kona",
+      "Kamehameha",
+      "Kaunakakai",
+      "Kalaupapa",
+      "Pelekunu",
+      "the locked desk with bright new dollars",
+      "Kalamake's magic ritual with necklaces, herbs, and mat"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid adding new idioms or metaphors",
+      "do not change character names or place names",
+      "keep the narrative tense and style consistent",
+      "do not simplify cultural references that are explained in context"
+    ],
+    "summary": "The text is well suited to CEFR B2: vocabulary is mostly accessible, sentence structures are varied but clear, and the narrative is engaging. A few sentences are slightly complex or contain minor ambiguities (e.g., 'both the living person and the body', 'the region of evil spirits'), but they are understandable in context. Rewriters should leave most sentences unchanged and only simplify the few noted for clarity.",
+    "checkedAt": "2026-12-28T02:23:16.454Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

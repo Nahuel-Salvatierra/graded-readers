@@ -9,12 +9,145 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.821Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Very long sentence with multiple clauses and a parenthetical aside; hard to follow at B2.",
+        "quote": "When I think of myself sitting here alone, although I have done NOTHING, while Sis plays around and smokes cigarettes with nothing said, all because of a difference of twenty months, it makes me furious.",
+        "rewriteHint": "Split into two or three shorter sentences, e.g. 'I sit here alone and have done nothing. Sis plays around and smokes cigarettes, and nobody says anything. It is all because of a difference of twenty months. It makes me furious.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Slightly awkward phrasing ('although he thinks he is, or almost') may confuse B2 readers.",
+        "quote": "He is not extremely old, although he thinks he is, or almost.",
+        "rewriteHint": "Rephrase more directly, e.g. 'He is not very old, although he thinks he is, or almost thinks so.'"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Long chain of reported gossip with several clauses; dense for B2.",
+        "quote": "It turned out later that Hannah was engaged to the Adamses' butler. She had told him, and he had told Elaine's governess, who is still there and does the household ordering, and Elaine sends her stockings home for her to mend.",
+        "rewriteHint": "Break into shorter sentences and simplify the last clause, e.g. 'Hannah was engaged to the Adamses' butler. She told him, and he told Elaine's governess. The governess still works there and orders the household supplies. Elaine even sends her stockings home for her to mend.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Barbara (Bab), the narrator",
+      "Sis, Barbara's older sister",
+      "Carter Brooks",
+      "Elaine Adams",
+      "Betty Anderson",
+      "Jane Raleigh",
+      "Hannah, the maid engaged to the Adamses' butler",
+      "Harold, the man in the photograph",
+      "the photograph with writing on it",
+      "Sis burning the photograph in the fire",
+      "Barbara's plan to write a letter to break things off",
+      "the new furs and the muff as Barbara's motive"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "do not remove the narrator's ironic tone",
+      "do not add new plot events",
+      "do not replace character names",
+      "do not simplify dialogue that is already natural for B2",
+      "avoid adding idioms or slang"
+    ],
+    "summary": "The text is largely suitable for B2: the vocabulary is mostly accessible, the plot is clear, and the first-person narration is engaging. A few sentences are overly long or use slightly dated/idiomatic phrasing that may slow B2 readers. Fix only those dense or ambiguous sentences; leave the dialogue, humor, and most narration unchanged.",
+    "checkedAt": "2026-12-28T02:20:27.124Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,152 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.303Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Archaic/formal phrase 'Here is my respects' may confuse B2 learners.",
+        "quote": "Here is my respects",
+        "rewriteHint": "Change to 'Here's to you' or 'Cheers' to sound more natural and simpler."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Idiomatic phrase 'The words died on Keawe's tongue' might be unclear.",
+        "quote": "The words died on Keawe’s tongue",
+        "rewriteHint": "Simplify to 'Keawe stopped speaking' or 'Keawe could not finish his sentence'."
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Phrase 'the red end of hell' is unusual and may be confusing.",
+        "quote": "the red end of hell",
+        "rewriteHint": "Change to 'the deepest part of hell' or 'the fires of hell'."
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and formal vocabulary ('desperate an adventure', 'proper punishment of your own disgrace') may be challenging.",
+        "quote": "you would risk your soul on so desperate an adventure, only to avoid the proper punishment of your own disgrace",
+        "rewriteHint": "Break into shorter sentences: 'You risked your soul on such a desperate adventure just to avoid the proper punishment for your disgrace. And you think I would hesitate, when love is waiting for me?'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Phrase 'bound to the bottle imp for time and for eternity' uses archaic/formal language.",
+        "quote": "bound to the bottle imp for time and for eternity",
+        "rewriteHint": "Simplify to 'tied to the bottle imp forever' or 'connected to the bottle imp for all time'."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Idiom 'In his mind's eye' may not be familiar to all B2 learners.",
+        "quote": "In his mind’s eye",
+        "rewriteHint": "Change to 'In his imagination' or 'In his thoughts'."
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Keawe",
+      "the bottle imp",
+      "the young Haole of Beritania Street",
+      "Kokua",
+      "Berger",
+      "Hiki-ao-ao",
+      "the Bright House",
+      "the price of two cents",
+      "Keawe's wish to be a clean man",
+      "the marriage to Kokua",
+      "the flames of hell"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid archaic or overly formal expressions",
+      "do not remove key plot details",
+      "keep dialogue natural but simple",
+      "do not add new metaphors or idioms"
+    ],
+    "summary": "The text is generally well suited to CEFR B2: vocabulary is mostly accessible, sentences are varied but not overly complex, and the plot is clear. A few sentences use slightly literary or archaic phrasing (e.g., 'Here is my respects', 'the red end of hell', 'bound to the bottle imp for time and for eternity', 'in his mind's eye') that may need simplification for B2 learners. The rewriter should focus on clarifying these expressions and breaking up a few long sentences, while preserving the story",
+    "checkedAt": "2026-12-28T02:22:49.679Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

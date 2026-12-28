@@ -18,12 +18,132 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.972Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and a confusing reference to 'Tanney, the butler'",
+        "quote": "All the lights seemed to be on on the lower floor, which I considered wasteful of Tanney, the butler.",
+        "rewriteHint": "Split into two sentences: 'All the lights seemed to be on on the lower floor. I thought this was wasteful of Tanney, the butler.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Wordplay 'dairy' instead of 'diary' may confuse B2 readers; also 'dairy-keeper' is unclear",
+        "quote": "And so to bed, as the great English dairy-keeper, Pepys, had said in his dairy.",
+        "rewriteHint": "Change to: 'And so to bed, as the great English diary-keeper, Pepys, had said in his diary.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Idiomatic 'burst into tears' is fine, but 'That unfortunate man has been in jail all night' is clear; however, the sentence is fine. Actually this sentence is okay. Let's check others."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Idiom 'I KNOW BETTER' may be unclear; also 'imp' might be unfamiliar",
+        "quote": "You little imp! Don't tell me you've been in that bed all night. I KNOW BETTER.",
+        "rewriteHint": "Simplify: 'You little rascal! Don't tell me you've been in that bed all night. I know you haven't.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and a complex reason",
+        "quote": "Well, I saw then that a part of the truth must be told, especially since she has for some time considered sending me to a convent, although without cause, and has not done so for fear that I would become a nun.",
+        "rewriteHint": "Break into shorter sentences: 'Well, I saw then that I had to tell part of the truth. Mother had considered sending me to a convent for some time, though without reason. She had not done so because she was afraid I would become a nun.'"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Complex sentence with dashes and a metaphor 'last act'",
+        "quote": "you have done enough damage, interfering with careers—not only mine, but another's, which is now in danger because it does not have a last act.",
+        "rewriteHint": "Simplify: 'you have done enough damage by interfering with careers—not only mine, but another person's career, which is now in danger because it has no last act.'"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Cultural reference 'vibrator on your spine' may be unfamiliar and confusing",
+        "quote": "Come, and Hannah can use the vibrator on your spine.",
+        "rewriteHint": "Change to: 'Come, and Hannah can use the vibrator on your back.' or 'Hannah can massage your spine with the vibrator.'"
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Idiom 'live this scandal down' may be unclear",
+        "quote": "give us a chance to live this scandal down",
+        "rewriteHint": "Simplify: 'give us a chance to get over this scandal'"
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "Idiom 'up to some mischief' may be unfamiliar",
+        "quote": "Of course you've been up to some mischief",
+        "rewriteHint": "Change to: 'Of course you've been doing something wrong'"
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Idiom 'total loss' and 'patent hair curlers' may be unclear",
+        "quote": "Personally, I think she is a total loss. She wears patent hair curlers at night and sleeps with her mouth open.",
+        "rewriteHint": "Simplify: 'Personally, I think she is a complete mess. She wears hair curlers at night and sleeps with her mouth open.'"
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and a complex explanation",
+        "quote": "Whatever the papers may say, it is not true, except for the fact that he was recognized by Jane Raleigh, who knew the suit he wore, when he was pawning his ring to get money to escape from his captors—that is, the Pattens.",
+        "rewriteHint": "Break into shorter sentences: 'Whatever the papers may say, it is not true. The only true part is that Jane Raleigh recognized him. She knew the suit he wore when he was pawning his ring to get money to escape from his captors—the Pattens.'"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "Idiom 'put two and two together' may be unfamiliar",
+        "quote": "Jane put two and two together and decided it was an elopement.",
+        "rewriteHint": "Change to: 'Jane added things up and decided it was an elopement.'"
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Long sentence with a metaphor 'ivory keys of the typewriter' and a complex clause",
+        "quote": "Sometimes I sit and think things over, my fingers wandering over the ivory keys of the typewriter they gave me in return for my promise not to elope with anybody—although such a thing is far from my mind—and the world seems a cruel and unju",
+        "rewriteHint": "Split into shorter sentences: 'Sometimes I sit and think things over. My fingers wander over the ivory keys of the typewriter they gave me in return for my promise not to elope with anybody—although such a thing is far from my mind. The world seems a cruel and unjust place, especially to those with "
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "Phrase 'night of the pen' is unclear and may be a pun",
+        "quote": "For Reginald Beecher is no longer my ideal, my night of the pen.",
+        "rewriteHint": "Simplify: 'For Reginald Beecher is no longer my ideal, my knight of the pen.' or 'my hero of the pen.'"
+      }
+    ],
+    "mustKeep": [
+      "Barbara",
+      "Leila",
+      "Sis",
+      "mother",
+      "Reginald Beecher",
+      "Jane Raleigh",
+      "the Pattens",
+      "the butler Tanney",
+      "the clothes closet secret",
+      "the elopement misunderstanding",
+      "the typewriter gift",
+      "the promise not to elope"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang that are not explained",
+      "no poetic metaphors",
+      "do not change the first-person narrative voice",
+      "do not add new plot details",
+      "keep dialogue natural but simple"
+    ],
+    "summary": "The text is largely appropriate for B2 readers: vocabulary is mostly accessible, sentences are of manageable length, and the plot is clear. A few sentences are overly long or contain confusing wordplay (e.g., 'dairy' for 'diary', 'night of the pen'), and some idiomatic or archaic expressions may need simplification. Rewriters should preserve the narrative voice and key plot points, but break up long sentences and clarify confusing references. Do not rewrite sentences that are already clear and a",
+    "checkedAt": "2026-12-28T02:22:55.201Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

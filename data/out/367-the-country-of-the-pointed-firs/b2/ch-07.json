@@ -9,12 +9,111 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.657Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and nautical terms ('full-rigged ship', 'leaky') that may challenge B2 readers.",
+        "quote": "She was a full-rigged ship, called the Minerva, but she was getting old and leaky.",
+        "rewriteHint": "Split into shorter sentences: 'She was a full-rigged ship called the Minerva. But she was getting old and leaky.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Idiomatic phrase 'annoyed to death' and complex sentence structure.",
+        "quote": "I had been annoyed to death by the slow official rules",
+        "rewriteHint": "Simplify to 'I had been very annoyed by the slow official rules' and break the sentence into two."
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Idiom 'any which way' may be unclear to B2 learners.",
+        "quote": "being blown along any which way",
+        "rewriteHint": "Replace with 'being blown in all directions' or 'being blown off course'."
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Idiom 'a dog's life' and long sentence with multiple clauses.",
+        "quote": "It was a dog's life",
+        "rewriteHint": "Explain or simplify: 'It was a very hard life' and split the sentence after 'reassured'."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Very long sentence with multiple ideas and complex vocabulary ('forecastle', 'community narrows down').",
+        "quote": "I believe, in addition, that a community narrows down and grows dreadfully ignorant",
+        "rewriteHint": "Break into two or three shorter sentences and explain 'forecastle' as 'the crew's quarters at the front of the ship'."
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Captain Littlepage",
+      "the narrator (ma'am)",
+      "the Minerva (ship)",
+      "Fort Churchill",
+      "Hudson's Bay",
+      "Hudson's Straits",
+      "the captain's fever and forced stay below deck",
+      "the ship being old and leaky",
+      "the captain's criticism of lazy idlers and loss of shipping",
+      "Dunnet",
+      "New England",
+      "the swallow flying into the schoolhouse"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid nautical jargon not explained by context",
+      "no poetic metaphors or idioms that obscure meaning",
+      "keep dialogue natural but not overly colloquial",
+      "do not change the order of events",
+      "do not add new plot details"
+    ],
+    "summary": "The text is largely appropriate for B2 readers: the narrative is clear, the dialogue is engaging, and most vocabulary is accessible with context. A few sentences are overly long or contain nautical/idiomatic expressions that may need light simplification (e.g., 'any which way', 'dog's life', 'caught unprepared by any fault of mine', and the long sentence about the community). Preserve the plot, character names, and the captain's reflective tone. Do not rewrite sentences that are already clear an",
+    "checkedAt": "2026-12-28T02:20:30.258Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

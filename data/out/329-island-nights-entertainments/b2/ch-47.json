@@ -14,12 +14,47 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.335Z",
-    "judgeModel": "provisional",
+    "approvalPct": 88,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'as light as the wind' is a poetic simile that is slightly above plain B2 style",
+        "quote": "as light as the wind",
+        "rewriteHint": "Replace with a plain B2 phrase, e.g. 'ran to Kokua very quickly' or 'ran to Kokua as fast as he could'."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'deep peace through all their days' is slightly literary and abstract",
+        "quote": "deep peace through all their days",
+        "rewriteHint": "Use simpler wording, e.g. 'they have lived in peace for the rest of their lives'."
+      }
+    ],
+    "mustKeep": [
+      "Keawe",
+      "Kokua",
+      "the Bright House",
+      "Keawe running to Kokua",
+      "their joy that night",
+      "their lasting peace in the Bright House"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms",
+      "no poetic metaphors or similes",
+      "keep the past-to-present tense shift",
+      "do not add new characters or events"
+    ],
+    "summary": "The text is short and well within B2 range: simple past and present perfect, clear vocabulary, and a satisfying ending. Only two small issues: the simile 'as light as the wind' is slightly poetic, and 'deep peace through all their days' is a bit literary. Leave the rest unchanged; do not expand or add detail.",
+    "checkedAt": "2026-12-28T02:23:11.033Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

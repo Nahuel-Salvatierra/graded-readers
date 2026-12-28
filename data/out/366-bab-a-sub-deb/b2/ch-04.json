@@ -14,12 +14,143 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.813Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Long sentence with a complex clause chain and slightly abstract phrasing ('a great wave of bitterness shook me').",
+        "quote": "When I looked back and saw how little there had been in it except learning, playing basketball and tennis, and typhoid fever when I was fourteen, when they almost had to shave my head, a great wave of bitterness shook me.",
+        "rewriteHint": "Split into two sentences and simplify: 'When I looked back, I saw how little there had been in my past except learning, playing basketball and tennis, and typhoid fever at fourteen. They almost had to shave my head then, and a great wave of bitterness shook me.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Slightly complex sentence with a dash and abstract phrasing ('understand the point').",
+        "quote": "If I was old enough to have a lover—especially a jealous one with those eyes—I was old enough to have the necks of my dresses cut lower.",
+        "rewriteHint": "Simplify the dash clause: 'If I was old enough to have a lover, especially a jealous one with those eyes, then I was old enough to have the necks of my dresses cut lower.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Long, abstract sentence with a literary reference (Emerson) and complex syntax.",
+        "quote": "I did not know that destiny, which, as Emerson wrote, never turns aside or gives people control, was following close behind me.",
+        "rewriteHint": "Simplify and remove the Emerson clause: 'I did not know that destiny was following close behind me.'"
+      }
+    ],
+    "mustKeep": [
+      "Barbara (narrator)",
+      "Hannah",
+      "Mother",
+      "Harold Valentine (invented lover)",
+      "the love letter/poem",
+      "the thirteen dollars",
+      "the malted milk tablet",
+      "the seed pearl necklace",
+      "the plan to mail the letter",
+      "the school setting"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang",
+      "no poetic metaphors beyond the original poem",
+      "do not change the poem's content",
+      "do not add new characters or plot events",
+      "keep dialogue natural and short"
+    ],
+    "summary": "The text is largely appropriate for B2 learners: clear narrative, manageable vocabulary, and mostly simple-to-moderate sentence structures. A few sentences are overly long or contain slightly literary/abstract phrasing (e.g., the Emerson reference, the 'destiny' sentence, and the final 'sure sign' sentence) that could be simplified for smoother B2 reading. Leave the dialogue, the poem, and the core plot intact; only lightly simplify the noted sentences.",
+    "checkedAt": "2026-12-28T02:20:18.463Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

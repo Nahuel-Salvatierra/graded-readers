@@ -14,12 +14,139 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.990Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Long sentence with a parenthetical clause and slightly literary phrasing ('soft, although cold, night air').",
+        "quote": "As I sit here with the soft, although cold, night air blowing on my hot forehead",
+        "rewriteHint": "Split or simplify: 'I am sitting here. The night air is soft but cold on my hot forehead. I now know that this feeling is Love.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Barbara (the narrator)",
+      "Mr. Adrian Egleston",
+      "Leila (Sis)",
+      "Mother",
+      "Mademoiselle",
+      "Hannah",
+      "Page Beresford",
+      "Barbara's love for Mr. Egleston",
+      "The measles quarantine",
+      "The dinner-dance and Barbara being kept upstairs",
+      "Leila's wish to send Barbara to Switzerland",
+      "The 11:45 train departure"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear at B2",
+      "Do not remove the diary format or first-person voice",
+      "Do not add new idioms or poetic metaphors",
+      "Do not change character names or plot events",
+      "Do not simplify all dialogue into flat modern speech",
+      "Do not add explanations of cultural references unless needed for clarity"
+    ],
+    "summary": "The text is largely appropriate for B2: diary-style narration, clear plot, and mostly manageable vocabulary. A few sentences are overly long, use slightly literary or dated phrasing, or contain idioms/metaphors that may need simplification. Leave the voice, humor, and most dialogue intact; only lightly simplify the noted sentences and avoid adding new complexity.",
+    "checkedAt": "2026-12-28T02:23:07.823Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

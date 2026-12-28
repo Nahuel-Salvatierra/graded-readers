@@ -9,12 +9,71 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.981Z",
-    "judgeModel": "provisional",
+    "approvalPct": 72,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'bent with misery' is slightly literary and abstract for B2.",
+        "quote": "My body was bent with misery.",
+        "rewriteHint": "Use a simpler physical description, e.g. 'I was bent over with sadness' or 'I was so unhappy that I could hardly stand straight.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'the stuff that plays are made of' is an unusual metaphor that may confuse B2 readers.",
+        "quote": "the stuff that plays are made of",
+        "rewriteHint": "Simplify to something like 'only material for a play' or 'only something to be used in a play.'"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'gathered up the scattered threads of my life' is an idiom/metaphor that is above B2.",
+        "quote": "gathered up the scattered threads of my life",
+        "rewriteHint": "Replace with a plain expression, e.g. 'pulled myself together' or 'tried to put my life back in order.'"
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the narrator",
+      "Jane",
+      "Mother",
+      "the narrator leaving after Jane's protests",
+      "the narrator's realization that 'he' never understood them",
+      "the Kipling quotation",
+      "the detail that the tickets cost two dollars each"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid adding new idioms or poetic metaphors",
+      "keep the Kipling quotation unchanged",
+      "do not change character names or plot order",
+      "do not add extra backstory or explanation"
+    ],
+    "summary": "The text is mostly suitable for B2: short sentences, clear narrative, and manageable vocabulary. A few phrases are slightly literary or idiomatic ('bent with misery', 'gathered up the scattered threads of my life', 'the stuff that plays are made of') and may need light simplification for B2 learners. The Kipling quotation is fine as a short epigraph but should be kept as-is. Do not lengthen or rewrite the already-clear sentences; focus only on the noted phrases.",
+    "checkedAt": "2026-12-28T02:23:00.958Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

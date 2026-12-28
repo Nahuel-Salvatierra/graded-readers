@@ -9,12 +9,157 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:29:38.541Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and slightly formal phrasing ('Full of cares', 'brighten the fire')",
+        "quote": "Full of cares, I fled to the kitchen to brighten the fire and to be sure the lobster, our only hope of a late supper, was well out of the cat's reach.",
+        "rewriteHint": "Split into two sentences: 'I was worried, so I hurried to the kitchen to brighten the fire. I also wanted to make sure the lobster, our only hope for a late supper, was out of the cat's reach.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Complex sentence with abstract phrasing ('instant sense of high festivity')",
+        "quote": "From the moment our guest so frankly demanded the Oolong tea, the evening air had an instant sense of high festivity.",
+        "rewriteHint": "Simplify: 'As soon as our guest openly asked for Oolong tea, the evening felt festive.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and slightly formal vocabulary ('hospitable clink of crockery', 'brisk stirring')",
+        "quote": "Soon I heard a hospitable clink of crockery and the brisk stirring of a teacup.",
+        "rewriteHint": "Simplify: 'Soon I heard the friendly clink of dishes and the quick stirring of a teacup.'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Complex sentence with abstract phrasing ('best hand in the world at making a visit', 'highest of callings')",
+        "quote": "I had often been told that she was the best hand in the world at making a visit, as if visiting were the highest of callings.",
+        "rewriteHint": "Simplify: 'People often told me she was the best visitor in the world, as if visiting were the most important thing a person could do.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and formal vocabulary ('comfortable sense of distinction', 'eminent person')",
+        "quote": "I saw that Mrs. Todd felt a comfortable sense of distinction in being favored with this eminent person, who knew exactly how to behave.",
+        "rewriteHint": "Split and simplify: 'I saw that Mrs. Todd felt proud to have such an important guest. Mrs. Fosdick knew exactly how to behave.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Abstract phrasing ('power of social suggestion')",
+        "quote": "She seemed to have the power of social suggestion for everyone nearby.",
+        "rewriteHint": "Simplify: 'She seemed to make everyone around her feel more sociable.'"
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and slightly formal phrasing ('public topics to confidential ones')",
+        "quote": "I could hear their busy voices, loud and low by turns, as they moved from public topics to confidential ones.",
+        "rewriteHint": "Simplify: 'I could hear their busy voices, sometimes loud and sometimes low, as they talked about general things and then private matters.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Complex sentence with multiple clauses and formal vocabulary ('ceremonious knock')",
+        "quote": "She gave my door a ceremonious knock before she stepped in, with the small visitor behind her.",
+        "rewriteHint": "Simplify: 'She knocked formally on my door before stepping in, with the small visitor behind her.'"
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Mrs. Todd",
+      "Mrs. Fosdick",
+      "Almiry",
+      "Louisa",
+      "Green Island",
+      "the lobster supper",
+      "the visit setting in like a tide",
+      "Mrs. Fosdick's family history",
+      "the kitchen setting",
+      "the narrator's feeling of being left out"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid poetic metaphors",
+      "do not add new characters or events",
+      "keep the narrative in past tense",
+      "do not simplify cultural references like Hans Christian Andersen"
+    ],
+    "summary": "The text is generally suitable for B2 learners, with rich but accessible vocabulary and clear sentence structure. A few sentences are overly complex or contain slightly awkward phrasing that could be simplified for smoother reading. Preserve the character names and key plot points; do not lengthen sentences that are already clear.",
+    "checkedAt": "2026-12-28T02:21:22.622Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

@@ -22,12 +22,102 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.146Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The opening line is a bit tangled with nested quotes and 'sneering', which may slow B2 readers.",
+        "quote": "sneering, “and I suppose you thought Case was ‘very pretty’",
+        "rewriteHint": "Simplify to something like: 'Well,' I said with a sneer, 'I suppose you thought Case was very pretty and that you liked him too much?'"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'no wonder!' is an idiom and 'troubled was too weak a word' is slightly literary.",
+        "quote": "and no wonder! But “troubled” was too weak a word",
+        "rewriteHint": "Rewrite as: 'and that was understandable. But \"troubled\" was not a strong enough word for what I felt.'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the narrator (first-person speaker)",
+      "Uma",
+      "Case",
+      "the missionary called 'Misi'",
+      "the narrator's guilt over his past with Uma",
+      "Uma's speech about island marriage vs. white marriage",
+      "the singing from the sea announcing the missionary's arrival",
+      "the narrator telling Uma to stay in the room"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no idioms or slang beyond what is already present",
+      "no poetic or literary metaphors",
+      "do not change character names or the plot order",
+      "do not add new dialogue or events",
+      "keep the first-person past-tense narration"
+    ],
+    "summary": "The text is largely suitable for B2 readers: vocabulary is mostly accessible, sentences are of manageable length, and the emotional conflict is clear. A few spots need light simplification: the opening sneering line is a bit convoluted, the phrase 'no wonder!' is idiomatic, and 'troubled was too weak a word' is slightly literary. Leave the rest of the dialogue and narration intact; do not lengthen or over-explain sentences that already work.",
+    "checkedAt": "2026-12-28T02:21:07.668Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

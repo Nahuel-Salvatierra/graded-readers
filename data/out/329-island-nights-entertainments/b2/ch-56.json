@@ -18,12 +18,143 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.393Z",
-    "judgeModel": "provisional",
+    "approvalPct": 85,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "The sentence is long and contains multiple clauses that may be hard to follow.",
+        "quote": "the high chief had agreed; the men of the tribe had started cutting down these trees; the news had gone around the island from sorcerer to sorcerer; and all of them were now gathering to defend their trees.",
+        "rewriteHint": "Break into shorter sentences: 'The high chief had agreed. The men of the tribe had started cutting down the trees. The news had gone around the island from sorcerer to sorcerer. Now all of them were gathering to defend their trees.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "The phrase 'bodies lay on the ground' is abrupt and may confuse readers about whose bodies.",
+        "quote": "bodies lay on the ground, and blood flowed among their feet.",
+        "rewriteHint": "Clarify: 'some men lay dead on the ground, and blood flowed around their feet.'"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "The phrase 'the shock followed' is vague and may not be clear to B2 readers.",
+        "quote": "the last leaf was burned, the flame fell, the shock followed, and there were Keola and Lehua in the room at home.",
+        "rewriteHint": "Replace 'the shock followed' with 'then came a sudden shock' or 'then everything shook' to clarify the magical transition."
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Keola",
+      "Lehua",
+      "Kalamake",
+      "Isle of Voices",
+      "Molokai",
+      "man-eaters",
+      "wizard trees",
+      "invisible axes",
+      "mat and fire ritual",
+      "escape to home",
+      "missionary advice"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang",
+      "no poetic metaphors beyond the original",
+      "do not change plot order",
+      "do not add new characters or events"
+    ],
+    "summary": "The text is well-suited for B2 readers: vocabulary and sentence structures are generally accessible, and the narrative is clear. A few sentences are slightly complex or contain minor ambiguities (e.g., 'the shock followed', 'the wizard trees had been growing together in large numbers in a wood'). These can be simplified or clarified without changing the plot. Leave most sentences as they are; do not lengthen or over-explain.",
+    "checkedAt": "2026-12-28T02:23:53.552Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

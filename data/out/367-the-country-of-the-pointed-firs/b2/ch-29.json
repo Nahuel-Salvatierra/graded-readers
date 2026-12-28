@@ -18,12 +18,112 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:29:38.551Z",
-    "judgeModel": "provisional",
+    "approvalPct": 88,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Idiomatic phrasal verb 'held people off' may be slightly opaque for B2.",
+        "quote": "she still held people off",
+        "rewriteHint": "she still kept people at a distance"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'put on his authority' is a slightly literary collocation.",
+        "quote": "when he put on his authority",
+        "rewriteHint": "when he spoke as a minister with authority"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'provoked' here means annoyed, which may be less familiar to B2 learners in this context.",
+        "quote": "I was so provoked",
+        "rewriteHint": "I was so annoyed"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'stone gouges' is a technical term; a brief gloss or simpler phrase helps B2 readers.",
+        "quote": "some strange stone gouges and hammers",
+        "rewriteHint": "some strange stone tools and hammers"
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'dull back' is a slightly literary description; clarify that it means his back looked dull or uninteresting.",
+        "quote": "that man's dull back going away",
+        "rewriteHint": "that man's stiff back as he walked away"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "'made a child of me' is a poetic metaphor that may confuse B2 readers.",
+        "quote": "as if she had turned and made a child of me",
+        "rewriteHint": "as if she had become the older one and I were the child"
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "'above everything ordinary' is abstract and slightly literary.",
+        "quote": "She seemed above everything ordinary",
+        "rewriteHint": "She seemed different from ordinary people"
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": true
+      },
+      {
+        "index": 33,
+        "ok": true
+      },
+      {
+        "index": 42,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Mrs. Todd",
+      "Joanna",
+      "the minister",
+      "Mrs. Fosdick",
+      "Shell-heap Island",
+      "the Landing",
+      "Green Island",
+      "Nathan",
+      "Almiry",
+      "Joanna's refusal to answer the minister",
+      "Joanna's belief that she has committed an unforgivable sin",
+      "the coral pin"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid adding new idioms or poetic metaphors",
+      "do not change the plot or character names",
+      "keep the narrative tense and point of view",
+      "do not simplify dialogue so much that it loses its formal, old-fashioned tone"
+    ],
+    "summary": "The text is well suited to CEFR B2: vocabulary is mostly accessible, sentences are varied but clear, and the narrative is coherent. A few sentences use slightly literary or complex phrasing (e.g., 'held people off', 'provoked', 'above everything ordinary') that could be simplified for smoother B2 reading, but they are understandable in context. Leave the majority of the text unchanged; only lightly adjust the flagged sentences if desired.",
+    "checkedAt": "2026-12-28T02:21:44.586Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

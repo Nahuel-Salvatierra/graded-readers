@@ -18,12 +18,148 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.687Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Long and slightly convoluted with abstract 'condition of the light and magnetic currents'.",
+        "quote": "some condition of the light and the magnetic currents that let them see those people",
+        "rewriteHint": "Split into two shorter sentences: 'The ship's surgeon once told the captain that the light and magnetic currents there let them see those people. He said it was some kind of condition.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Slightly complex phrasing 'conditions were unusually favorable for seeing them'.",
+        "quote": "the conditions were unusually favorable for seeing them",
+        "rewriteHint": "Simplify to: 'but the conditions were unusually good for seeing them.'"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and slightly abstract 'alert, determined look and the seafaring, ready appearance'.",
+        "quote": "my companion's alert, determined look and the seafaring, ready appearance that had come to his face",
+        "rewriteHint": "Break into two sentences: 'Just then I was thinking more about my companion's alert, determined look. His face had taken on a seafaring, ready appearance.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Very long sentence with multiple items and a complex relative clause.",
+        "quote": "Gaffett with his good bunk and the bird skins, the story of the wreck of the Minerva, the human-shaped creatures of fog and cobweb, the great words of Milton with which he described their attack on the crew—all this moving tale had such an ",
+        "rewriteHint": "Split into two sentences: 'Gaffett with his good bunk and the bird skins, the story of the wreck of the Minerva, the human-shaped creatures of fog and cobweb, and the great words of Milton describing their attack on the crew—all this moving tale seemed so true. I could not argue with Captain Littlep"
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Captain Littlepage",
+      "Gaffett",
+      "Mrs. Begg",
+      "Mrs. Todd",
+      "Mari' Harris",
+      "Dunnet",
+      "the wreck of the Minerva",
+      "the human-shaped creatures of fog and cobweb",
+      "Milton's Paradise Lost",
+      "the decline of shipping",
+      "the map of North America",
+      "the pointed firs by the harbor"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "do not remove dialogue or character names",
+      "do not add new plot details",
+      "avoid poetic metaphors in rewritten sentences",
+      "keep the narrative past tense",
+      "do not simplify the atmospheric descriptions into flat statements"
+    ],
+    "summary": "The text is generally well-suited to CEFR B2: vocabulary is mostly accessible, and sentence structures are varied but manageable. A few sentences are overly long or contain slightly abstract or poetic phrasing that could be simplified for smoother B2 reading. Preserve the dialogue-driven plot, character names, and the atmospheric descriptions; only lightly adjust the flagged sentences.",
+    "checkedAt": "2026-12-28T02:20:41.744Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

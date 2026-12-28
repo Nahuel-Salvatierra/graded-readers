@@ -14,12 +14,147 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.330Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Overly literary, complex simile chain in one long sentence",
+        "quote": "the chest seemed to rise and fall on the floor like a wave at sea, and the house spun around him like a cloud of smoke",
+        "rewriteHint": "Split into two shorter sentences and simplify: 'At that moment the chest seemed to move like a wave, and the house spun around him. He saw that he was lost and there was no escape.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Slightly awkward compound simile",
+        "quote": "sweat ran down his face as thick as rain and as cold as well-water",
+        "rewriteHint": "Simplify to: 'sweat ran down his face, thick and cold like well-water.'"
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Slightly abstract phrasing",
+        "quote": "No other thought existed in the world for him.",
+        "rewriteHint": "Simplify to: 'He could think of nothing else.'"
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Idiomatic/literary phrase",
+        "quote": "he never weakened in his purpose",
+        "rewriteHint": "Simplify to: 'he did not change his mind.'"
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Slightly complex sentence with 'strange how' construction",
+        "quote": "it was strange how drunk it suddenly sounded",
+        "rewriteHint": "Simplify to: 'but strangely, it suddenly sounded drunk.'"
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Keawe",
+      "Kokua",
+      "the boatswain",
+      "the bottle (the devil's bottle)",
+      "the rule that the bottle must be sold for a smaller sum",
+      "Kokua bought the bottle to save Keawe",
+      "Keawe plans to buy it back for one centime",
+      "the boatswain refuses to sell and keeps the bottle",
+      "the boatswain leaves with the bottle"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang beyond what is already present",
+      "avoid poetic metaphors in new or rewritten text",
+      "do not change the plot order or dialogue meaning",
+      "do not add new characters or events"
+    ],
+    "summary": "The text is well suited to B2: vocabulary is mostly accessible, dialogue carries the plot, and sentence length is manageable. A few sentences use slightly literary or complex constructions (e.g., 'the chest seemed to rise and fall... like a wave at sea', 'he never weakened in his purpose') that could be simplified for smoother B2 reading, but they remain understandable in context. Leave the dialogue and plot intact; only lightly simplify the most ornate descriptive sentences.",
+    "checkedAt": "2026-12-28T02:23:08.837Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

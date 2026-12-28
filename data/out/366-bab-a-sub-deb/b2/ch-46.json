@@ -22,12 +22,145 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.020Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Literary adjective 'smothered' may be unfamiliar at B2.",
+        "quote": "in a low, smothered voice",
+        "rewriteHint": "Change to 'in a low, choked voice' or 'in a quiet, strained voice'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Phrase 'in a deeply moved manner' is slightly formal and abstract.",
+        "quote": "in a deeply moved manner I told him the whole story",
+        "rewriteHint": "Simplify to 'feeling very emotional, I told him the whole story'."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": true
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "Quotation 'Truth crushed to earth will rise again' is a literary allusion that may be opaque.",
+        "quote": "Truth crushed to earth will rise again.",
+        "rewriteHint": "Keep the quotation but add a brief context, e.g., 'As the poet says, truth crushed to earth will rise again.'"
+      }
+    ],
+    "mustKeep": [
+      "Carter",
+      "Bab",
+      "Adrian",
+      "the play must not fail",
+      "Carter works in advertising",
+      "Adrian is a factory worker jailed after a forged paper",
+      "Adrian plans to blow up a millionaire's house",
+      "Bab buys a box seat for ten dollars",
+      "Bab sneaks out through the cellar",
+      "the family unexpectedly attends the theater",
+      "Bab wears a pale yellow evening dress",
+      "Adrian jumps when he sees Bab"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid idioms and poetic metaphors",
+      "do not change character names or core plot events",
+      "do not add new subplots or characters",
+      "keep dialogue natural and direct",
+      "do not simplify sentences that are already at B2 level"
+    ],
+    "summary": "The text is largely appropriate for B2 learners: the narrative is clear, the dialogue is engaging, and most vocabulary and sentence structures are within B2 range. A few sentences contain slightly literary or complex phrasing (e.g., 'smothered voice', 'in a deeply moved manner', 'crushed to the earth') that could be simplified for smoother reading. The plot and character names should be preserved. Overall, only minor adjustments are needed; do not rewrite sentences that are already clear and wel",
+    "checkedAt": "2026-12-28T02:23:46.396Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

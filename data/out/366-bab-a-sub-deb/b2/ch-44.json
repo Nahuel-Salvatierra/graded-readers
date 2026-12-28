@@ -14,12 +14,143 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.010Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Long, syntactically tangled sentence with a dash and nested clauses; hard to follow at B2.",
+        "quote": "If a woman he could not possibly love—because she was standing so close to him in her stage makeup—if a woman who was actually paid to be loved by him, could accept his embraces in public, why should I not do the same",
+        "rewriteHint": "Split into two or three shorter sentences: 'The actress stood close to him in her stage makeup. She was paid to be loved by him, and she accepted his embraces in public. Why should I not do the same?'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'Rags can be royal clothing' is a slightly poetic metaphor; may need a brief plain gloss.",
+        "quote": "rags can be royal clothing when they are worn for the sake of virtue",
+        "rewriteHint": "Keep the idea but make it plainer, e.g. 'even poor, worn clothes can look noble when they are worn for a good cause.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'so to speak' is an idiom and the sentence is slightly awkward.",
+        "quote": "The hat, however, caught his wandering attention, so to speak.",
+        "rewriteHint": "Simplify to: 'The hat, however, caught his attention.' or 'The hat caught his wandering eye.'"
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Barbara (the Sub-Deb narrator)",
+      "Adrian",
+      "Mother",
+      "Sis",
+      "Father",
+      "Beresford",
+      "Maddie Mackenzie",
+      "the pink hat and pink rose scene at the theater",
+      "Adrian's play closing and Barbara's wish to save it",
+      "the church sermon on women's opportunities",
+      "Beresford's 'Little Miss Barbara' exchange"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no idioms or slang that obscure meaning",
+      "no poetic metaphors beyond the original's light irony",
+      "do not remove the diary format or dated entries",
+      "do not change character names or plot order"
+    ],
+    "summary": "The text is largely appropriate for B2: diary-style narration, clear plot, and mostly accessible vocabulary. A few sentences are slightly convoluted or contain mild irony/metaphor that may need light simplification. Leave the diary voice, humor, and character names intact; only clarify the handful of dense or ambiguous sentences.",
+    "checkedAt": "2026-12-28T02:23:37.304Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

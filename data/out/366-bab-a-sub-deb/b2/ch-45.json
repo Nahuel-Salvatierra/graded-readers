@@ -22,12 +22,143 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.015Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Long, convoluted sentence with dated phrasing ('flavoring extracts', 'third son of a baronet') that may distract B2 readers.",
+        "quote": "the man who comes once a year with flavoring extracts and says he is the third son of a baronet",
+        "rewriteHint": "Split into two shorter sentences and simplify: '...except that lady and a salesman who visits once a year. He says he is the third son of a baronet.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'if the arms that held you could be mine' is a slightly poetic/archaic construction.",
+        "quote": "if the arms that held you could be mine",
+        "rewriteHint": "Simplify to: 'if only I could hold you in my arms.'"
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'a bank that has failed and been taken over' is a financial idiom that may need context for B2.",
+        "quote": "you have come to a bank that has failed and been taken over",
+        "rewriteHint": "Clarify: 'you have come to a bank that has no money left and has been taken over by another bank.'"
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Barbara (Bab)",
+      "Mother",
+      "Carter Brooks",
+      "Sis",
+      "Leila",
+      "Jane Raleigh",
+      "the diary format",
+      "Barbara sends for Carter and asks for ten dollars",
+      "Carter thinks Barbara is in love with him",
+      "Barbara says she is in love with someone else",
+      "Carter's grief at the end"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or dated slang without simplification",
+      "do not remove the diary voice",
+      "do not change character names or plot events",
+      "do not add new characters or scenes"
+    ],
+    "summary": "The text is largely appropriate for B2: the vocabulary is mostly accessible, the dialogue is clear, and the diary voice is engaging. A few sentences are slightly convoluted or use dated/idiomatic phrasing that could confuse B2 learners. Fix those by simplifying syntax and replacing obscure expressions, but leave the clear dialogue and plot beats unchanged.",
+    "checkedAt": "2026-12-28T02:23:40.272Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

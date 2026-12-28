@@ -18,12 +18,142 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.878Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "The parenthetical '(He?)' and 'And it WAS' are confusing without context.",
+        "quote": "(He?) And it WAS.",
+        "rewriteHint": "Replace with a clearer line such as: 'I only pretended it was him. And it really was him.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "The sentence is long and the list of crimes is hard to follow at B2.",
+        "quote": "the fact that you are asking me to help hide a crime, steal something, and then help after the crime does not worry you",
+        "rewriteHint": "Simplify to: 'You are asking me to steal something and help you hide it, and that does not worry you.'"
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'the victory tasted of regret and bitterness' is a poetic metaphor above B2.",
+        "quote": "the victory tasted of regret and bitterness",
+        "rewriteHint": "Rewrite plainly: 'I had won, but I felt only regret and sadness.'"
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the narrator (a young girl)",
+      "Mr. Grosvenor",
+      "Harold Valentine (the invented name)",
+      "the letter the narrator wants back",
+      "the narrator being locked in the room",
+      "Grosvenor retrieving the letter via the fire escape",
+      "burning the letter",
+      "the taxi ride home",
+      "the narrator's realization that Grosvenor matches her imagined Harold Valentine"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no idioms or slang beyond common B2 phrases",
+      "no poetic metaphors or abstract emotional language",
+      "keep dialogue contractions and short exchanges as they are",
+      "do not add new plot events or characters",
+      "do not change the first-person past-tense narration"
+    ],
+    "summary": "The text is broadly suitable for B2 graded reading: vocabulary is mostly accessible, sentences are short to medium, and the dialogue-driven plot is clear. A few spots need light simplification: the narrator's name confusion ('Grosvenor... the same as yours'), the slightly tangled 'asking me to help hide a crime' line, and a couple of abstract/emotional phrases ('victory tasted of regret and bitterness', 'the very person seemed to appear'). Leave the dialogue rhythm, the plot beats, and the chara",
+    "checkedAt": "2026-12-28T02:21:20.730Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

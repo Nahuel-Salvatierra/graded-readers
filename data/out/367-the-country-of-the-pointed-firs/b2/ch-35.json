@@ -14,12 +14,142 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.768Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Idiomatic phrase 'wearing well' may be unclear at B2.",
+        "quote": "You're wearing well; good for another ten years at this rate",
+        "rewriteHint": "You're looking well for your age; you'll easily last another ten years at this rate."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'forcing public opinion to agree' is slightly abstract/literary.",
+        "quote": "as if she were forcing public opinion to agree",
+        "rewriteHint": "as if she were trying to make everyone agree with her."
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Long sentence with a slightly literary metaphor.",
+        "quote": "had linked the far island and these scattered farms into a golden chain of love and dependence",
+        "rewriteHint": "had connected the far island and these scattered farms in a close network of love and dependence."
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Mrs. Todd",
+      "Mrs. Blackett",
+      "the narrator",
+      "the doctor",
+      "Almira",
+      "the white horse",
+      "the doughnut-making hostess",
+      "the Bowden reunion",
+      "Cousin Pa'lina Bowden",
+      "the trip by carriage to the reunion"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid new idioms or poetic metaphors",
+      "keep dialogue natural and conversational",
+      "do not change character names or plot order",
+      "do not add new characters or events"
+    ],
+    "summary": "The text is largely appropriate for B2: dialogue-driven, clear narrative, and mostly accessible vocabulary. A few sentences are long or contain slightly literary/idiomatic phrasing (e.g., 'wearing well', 'as fresh as a boy', 'forcing public opinion to agree', 'golden chain of love and dependence') that may need light simplification. Leave most sentences unchanged; only trim or clarify the noted ones.",
+    "checkedAt": "2026-12-28T02:22:03.697Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

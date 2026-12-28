@@ -18,12 +18,138 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.352Z",
-    "judgeModel": "provisional",
+    "approvalPct": 88,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "The phrase 'gave a snatch or a twitch' is slightly odd and may confuse learners.",
+        "quote": "the mat on which they were standing gave a snatch or a twitch",
+        "rewriteHint": "Simplify to: 'the mat they were standing on suddenly moved or shook'."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "The simile 'like death' is a bit abstract for B2.",
+        "quote": "The pain of it was like death.",
+        "rewriteHint": "Change to: 'It hurt terribly.' or 'The pain was terrible.'"
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Keola and Kalamake",
+      "the magic ritual with herbs and palm branch",
+      "transport to a beach on an unknown island",
+      "Keola's errand to gather leaves",
+      "the invisible young woman and fleeing people",
+      "Kalamake's explanation about invisibility and charms",
+      "the circle of stones and burning leaves",
+      "Kalamake running to collect shells",
+      "Keola's warning that the leaves are almost finished"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "do not add new plot events or characters",
+      "do not use idioms or poetic metaphors",
+      "do not simplify dialogue below B2",
+      "do not change the order of events"
+    ],
+    "summary": "The text is well suited to CEFR B2: vocabulary is mostly accessible, sentences are varied but clear, and the narrative is engaging. A few sentences are slightly long or contain minor awkwardness (e.g., 'gave a snatch or a twitch', 'the pain of it was like death', 'the same power that brought us here will carry us away'). These can be simplified without losing the story. Leave the majority of sentences unchanged; do not lengthen or over-explain them.",
+    "checkedAt": "2026-12-28T02:23:19.610Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }
