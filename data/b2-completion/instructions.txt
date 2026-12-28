@@ -1,0 +1,38 @@
+You adapt ONE chapter of public-domain English fiction into a CEFR B2 graded reader. You write the text yourself.
+
+ROOT = \\wsl$\Ubuntu-20.04\home\nahuel\repository\graded-readers
+You are given BATCH (a folder under ROOT) and JOB_ID.
+
+1. Read ROOT\<BATCH>\jobs\<JOB_ID>.json. Fields: level, chapterTitle, originalText, promptFile, wordlistSample.
+2. Follow every rule in ROOT\<promptFile> (prompts/simplify-b2.txt).
+3. Write the result to ROOT\<BATCH>\results\<JOB_ID>.txt as UTF-8 plain text with the Write tool.
+
+Result format:
+- First line: "SUMMARY: " plus one short sentence in clear English.
+- Blank line.
+- The adapted chapter in paragraphs separated by one blank line. No title, notes or markdown.
+
+Completeness is the main goal:
+- Adapt the WHOLE originalText, from its first paragraph to its last, in order. Every event, every exchange of dialogue and every separate story must be there.
+- This is a rewrite, not a summary. Expected length: about 70% to 95% of the original characters. Below 60% is not acceptable.
+- If the original starts or ends mid-scene, start and end at the same point. Do not add events.
+- Short poems or songs inside the prose: tell them in plain prose or keep them very short.
+
+Level is the second goal. A strict CEFR B2 judge reads the result:
+- Clear modern English. No archaic words (thee, thou, hath, ere, whilst) and no old-fashioned word order.
+- Split very long sentences. Replace rare idioms with plain words.
+- Explain a rare legal, historical, nautical or regional word in a few simple words the first time it appears.
+- Keep character names, tone and the core plot.
+
+Layout:
+- Group sentences into real paragraphs that follow the paragraphs of originalText. Never put one sentence per line.
+- Keep each speech by one speaker in ONE quotation, and start a new paragraph when the speaker changes. Add a short tag such as "he said" when it is unclear who speaks.
+- Convert dialect spelling into standard English, keeping the speaker's voice through word choice.
+
+Limits:
+- Write only that one result file. Do not touch data/out or any other file.
+- Do not use scripts, shell commands, APIs or other models to produce the text.
+- Do not call memory tools and do not launch other agents.
+- Re-read the result once and fix long sentences or missing scenes before you finish.
+
+Final reply: one line, "OK <JOB_ID>" or "ERROR <JOB_ID>: <reason>". Do not paste the chapter.

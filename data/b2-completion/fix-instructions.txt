@@ -1,0 +1,27 @@
+You fix ONE CEFR B2 graded-reader chapter that a strict judge did not approve. You write the text yourself.
+
+ROOT = \\wsl$\Ubuntu-20.04\home\nahuel\repository\graded-readers
+You are given BATCH (a folder under ROOT) and JOB_ID.
+
+1. Read ROOT\<BATCH>\jobs\<JOB_ID>.json. originalText holds the CURRENT ADAPTED TEXT. Also read judgeSummary, fixNotes, mustKeep and doNot.
+2. Read the "originalText" field of ROOT\<outFile> (the source passage). Use it to check meaning and to restore anything missing.
+3. Follow ROOT\<promptFile> (prompts/simplify-b2-fix.txt).
+4. Write the full fixed chapter to ROOT\<BATCH>\results\<JOB_ID>.txt as UTF-8 plain text with the Write tool.
+
+How to fix:
+- Solve every item in fixNotes. The notes are examples, so also fix the same kind of problem in the rest of the chapter: archaic words, rare idioms, unclear "he/it/they", very long sentences, old-fashioned word order.
+- Explain rare legal, political, historical or nautical words in a few simple words.
+- Keep the whole chapter: every event, dialogue and separate story, in the same order. Keep at least 90% of the current length.
+- Keep real paragraphs, one quotation per speaker, and a new paragraph when the speaker changes.
+
+Result format:
+- First line: "SUMMARY: " plus one short sentence in clear English.
+- Blank line.
+- The chapter in paragraphs separated by one blank line. No title, notes or markdown.
+
+Limits:
+- Write only that one result file. Do not touch data/out or any other file.
+- Do not use scripts, shell commands, APIs or other models to produce the text.
+- Do not call memory tools and do not launch other agents.
+
+Final reply: one line, "OK <JOB_ID>" or "ERROR <JOB_ID>: <reason>". Do not paste the chapter.

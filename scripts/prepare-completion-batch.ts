@@ -7,11 +7,12 @@
  */
 import fs from "node:fs/promises";
 import path from "node:path";
-import type {
-  CefrLevel,
-  Chapter,
-  Manifest,
-  ManifestEntry,
+import {
+  CefrLevelSchema,
+  type CefrLevel,
+  type Chapter,
+  type Manifest,
+  type ManifestEntry,
 } from "../schemas/content.js";
 import { splitIntoChapters } from "./lib/chapter-split.js";
 import { ensureDir, readJson, slugify, writeJson } from "./lib/fs.js";
@@ -20,7 +21,6 @@ import { preserveParagraphs } from "./lib/paragraphs.js";
 import { MANIFEST_PATH, OUT, ROOT, SOURCES, WORDLISTS } from "./lib/paths.js";
 import type { GrokTaskJob } from "./prepare-grok-task-batch.js";
 
-const LEVELS: CefrLevel[] = ["a2", "b2"];
 const MIN_ADAPTED_RATIO = 0.15;
 const PART_CHARS = 45_000;
 const BATCH_DIR = path.resolve(
@@ -30,6 +30,17 @@ const BATCH_DIR = path.resolve(
 const args = process.argv.slice(2);
 const IS_DRY_RUN = args.includes("--dry-run");
 const bookIds = args.filter((arg) => /^\d+$/.test(arg)).map(Number);
+const LEVELS = parseLevels(args);
+
+function parseLevels(argv: string[]): CefrLevel[] {
+  const flagIndex = argv.indexOf("--levels");
+  if (flagIndex === -1) return CefrLevelSchema.options;
+  const levels = (argv[flagIndex + 1] ?? "")
+    .split(",")
+    .map((level) => CefrLevelSchema.parse(level.trim()));
+  if (levels.length === 0) throw new Error("--levels needs a2, b2 or a2,b2");
+  return levels;
+}
 
 type LevelPlan = {
   dir: string;
