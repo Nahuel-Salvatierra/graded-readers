@@ -14,12 +14,145 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T05:35:45.808Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Abstract/idiomatic phrasing 'reason with the unreasonable crowd' may confuse B2 readers.",
+        "quote": "trying to reason with the unreasonable crowd",
+        "rewriteHint": "Rewrite as: 'trying to calm the angry crowd and make them listen to reason.'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Long sentence with abstract reason 'it would not have been proper' and a complex subordinate clause.",
+        "quote": "Mrs. Prim stayed inside because it would not have been proper.",
+        "rewriteHint": "Simplify to: 'Mrs. Prim stayed inside because she thought it was not proper for a lady to go out.'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Very long sentence with nested relative clauses; hard to parse at B2.",
+        "quote": "Jonas stayed because he did not trust himself to meet his daughter, whom he had thought lost, in front of a possible crowd that might have come home with her.",
+        "rewriteHint": "Split into two sentences: 'Jonas stayed because he did not trust himself to meet his daughter in front of a crowd. He had thought she was lost, and a crowd might have come home with her.'"
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The Kid",
+      "Bridge",
+      "Burton",
+      "Abigail Prim",
+      "Jonas Prim",
+      "Mrs. Prim",
+      "Hettie Penning",
+      "Reginald Paynter",
+      "Oakdale",
+      "Payson",
+      "The Crossroads Inn",
+      "The twist that the girl is not Abigail but Hettie Penning"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep dialogue in direct speech",
+      "do not change character names or place names",
+      "do not add new plot events"
+    ],
+    "summary": "The text is well suited to B2 graded reading: vocabulary is mostly accessible, sentences are varied but clear, and the plot is easy to follow. A few sentences are long or contain slightly literary/abstract phrasing (e.g. 'reason with the unreasonable crowd', 'it would not have been proper', the long final paragraph of Hettie's speech) that could be split or simplified for smoother B2 comprehension. Leave the dialogue, names, and plot beats intact; do not lengthen sentences that already read well",
+    "checkedAt": "2026-12-28T02:28:01.444Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

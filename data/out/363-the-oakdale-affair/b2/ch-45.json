@@ -14,12 +14,106 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T05:35:45.814Z",
-    "judgeModel": "provisional",
+    "approvalPct": 85,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Capitalization of 'The Inn' is inconsistent and may confuse; also 'tried to become too familiar with me' is slightly idiomatic.",
+        "quote": "until after we left The Inn, although one of the men—his companion called him The Oskaloosa Kid once or twice—tried to become too familiar with me.",
+        "rewriteHint": "Use 'the inn' (lowercase) and replace 'tried to become too familiar with me' with 'tried to touch me in an unwanted way' or 'made unwanted advances toward me'."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "The phrase 'a little was better than nothing' is an idiom; B2 learners may understand but it's slightly colloquial.",
+        "quote": "a little was better than nothing",
+        "rewriteHint": "Replace with 'getting something was better than getting nothing'."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Sentence is long and contains multiple clauses; could be split for clarity.",
+        "quote": "They threw the body out while the car was moving fast, but I was so frightened that I cannot say whether it was before or after they turned around the second time.",
+        "rewriteHint": "Split into two sentences: 'They threw the body out while the car was moving fast. I was so frightened that I cannot say whether this happened before or after they turned around the second time.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "The phrase 'All angels, I suppose' is sarcastic and may be unclear without context.",
+        "quote": "All angels, I suppose.",
+        "rewriteHint": "Rephrase to make the sarcasm explicit: 'I suppose they are all innocent angels?' or 'I suppose they are all completely innocent?'"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Sentence is long and contains a dash and multiple clauses; could be simplified.",
+        "quote": "Only Bridge, the boy they called The Oskaloosa Kid—though he is not the same one who murdered poor Mr. Paynter—and the Gypsy girl, Giova, were with me.",
+        "rewriteHint": "Break into shorter sentences: 'Only Bridge and the Gypsy girl, Giova, were with me. Bridge is the boy they called The Oskaloosa Kid, but he is not the same one who murdered Mr. Paynter.'"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "The sentence ends with a dash and hesitation, which is fine, but the phrase 'I am sure they had nothing to do with—with—' may be confusing without context.",
+        "quote": "I am sure they had nothing to do with—with—",
+        "rewriteHint": "Keep the hesitation but make it clearer: 'I am sure they had nothing to do with... with the crimes.'"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "The phrase 'They only happened to meet by accident during the storm' is slightly redundant ('happened to meet by accident').",
+        "quote": "They only happened to meet by accident during the storm",
+        "rewriteHint": "Simplify to 'They met by accident during the storm'."
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Sentence is long and contains multiple clauses; could be split.",
+        "quote": "The Oskaloosa Kid is dying in a hospital there after a car accident. He knew he was going to die and sent for the police.",
+        "rewriteHint": "This is actually two sentences; the first is fine. The second could be combined: 'He knew he was going to die and sent for the police.' is fine. No change needed."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "The sentence is long and contains a relative clause; could be simplified.",
+        "quote": "When they came, he told them he had killed a man named Paynter at Oakdale last night, and the chief called to ask what we knew about it.",
+        "rewriteHint": "Split: 'When they came, he told them he had killed a man named Paynter at Oakdale last night. The chief called to ask what we knew about it.'"
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "The sentence is long and contains multiple clauses; could be split.",
+        "quote": "He also said that after killing Paynter he had shot a girl who had seen the crime and thrown her from the car so that she could not tell the police.",
+        "rewriteHint": "Split: 'He also said that after killing Paynter, he had shot a girl who had seen the crime. Then he threw her from the car so that she could not tell the police.'"
+      }
+    ],
+    "mustKeep": [
+      "Mr. Paynter",
+      "The Oskaloosa Kid",
+      "Oakdale",
+      "Toledo",
+      "Squibbs place",
+      "Payson",
+      "Mr. Prim",
+      "Burton",
+      "Miss Prim's room robbery",
+      "Old Man Baggs murder",
+      "Bridge",
+      "Giova"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "do not change character names or plot facts",
+      "do not add new dialogue or events",
+      "keep sentence order and paragraph structure"
+    ],
+    "summary": "The text is well-suited for B2 learners: vocabulary and sentence structures are generally accessible, and the narrative is clear. A few sentences are slightly complex or contain minor ambiguities (e.g., 'The Inn' capitalization, 'a little was better than nothing' idiom). These can be simplified or clarified without changing the plot. Leave most sentences as they are; do not lengthen or over-explain.",
+    "checkedAt": "2026-12-28T02:28:06.457Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

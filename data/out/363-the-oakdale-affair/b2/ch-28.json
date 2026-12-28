@@ -22,12 +22,145 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T05:35:45.771Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Complex sentence with advanced vocabulary ('hypocrisy', 'sordid') and multiple clauses.",
+        "quote": "In the past he had known more than one other small-town girl who was led into wrongdoing by the deadly boredom and open hypocrisy of her surroundings.",
+        "rewriteHint": "Split into shorter sentences and simplify: 'He had known other small-town girls who got into trouble because they were bored and because people around them were hypocritical.'"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Long sentence with embedded clauses and advanced phrase 'criminal tragedy of the most sordid kind'.",
+        "quote": "He was highly imaginative and very sensitive, so he understood how deeply she dreaded returning to her home and friends after the childish adventure that had ended, even through no fault of hers, in a criminal tragedy of the most sordid kin",
+        "rewriteHint": "Break into two sentences: 'He was imaginative and sensitive. He understood how much she feared going back to her home and friends after the childish adventure. It had ended in a very unpleasant crime, even though she was not to blame.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Idiomatic phrase 'council of war' may be unfamiliar.",
+        "quote": "As the three held a council of war at the back of the deserted house",
+        "rewriteHint": "Replace with 'had a quick meeting' or 'discussed what to do'."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "Very long sentence with multiple clauses and advanced vocabulary ('confidence men', 'hardened criminal').",
+        "quote": "The pictures of famous bank burglars and confidence men did not help him at all, because in none of them could he see the slightest resemblance to the smooth-faced youth of the early morning.",
+        "rewriteHint": "Simplify and split: 'The pictures of famous bank robbers and con men did not help him. He could not see any resemblance to the smooth-faced youth from earlier that morning.'"
+      }
+    ],
+    "mustKeep": [
+      "Bridge",
+      "the girl",
+      "the youth",
+      "Burton",
+      "Willie Case",
+      "detective",
+      "farmhouse",
+      "woods",
+      "footprints",
+      "HOW TO BE A DETECTIVE"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid idioms and metaphors",
+      "do not change character names",
+      "do not alter plot events",
+      "keep sentence structure simple where possible"
+    ],
+    "summary": "The text is generally appropriate for B2 readers, with clear narrative and manageable vocabulary. A few sentences are overly complex or contain advanced vocabulary (e.g., 'sordid', 'hypocrisy', 'council of war') that may challenge B2 learners. Simplify these without losing the plot. Leave the majority of sentences unchanged, as they are well-suited to B2 level.",
+    "checkedAt": "2026-12-28T02:26:35.756Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

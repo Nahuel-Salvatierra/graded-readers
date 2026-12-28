@@ -18,12 +18,139 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T05:35:45.760Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Very long and syntactically complex opening sentence with multiple clauses and a parenthetical correction.",
+        "quote": "The two had reached the porch when Bridge turned and saw a brilliant light flashing through the night above the top of the hill they had just crossed as they came down into the ravine—or, more exactly, the small valley where the crumbling h",
+        "rewriteHint": "Split into two or three shorter sentences, e.g. 'The two had reached the porch. Bridge turned and saw a brilliant light flashing above the hill they had just crossed. Below the hill was a small valley, where Squibbs's crumbling house stood.'"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Long sentence with several clauses and a slightly awkward construction ('showed, dimly, the outline').",
+        "quote": "As the car turned onto the straight road in front of the house, a flash of lightning showed, dimly, the outline of a fast-moving open touring car with its top down.",
+        "rewriteHint": "Simplify to: 'The car turned onto the straight road in front of the house. A flash of lightning briefly showed an open touring car with its top down, moving fast.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Dense sentence combining scream, pistol shot, thrown shape, and car movement in one long structure.",
+        "quote": "Just as the machine came opposite the Squibbs gate, a woman's scream mixed with the sound of a pistol shot from the back seat.",
+        "rewriteHint": "Split into shorter sentences: 'The car reached the Squibbs gate. A woman screamed, and a pistol shot came from the back seat. The watchers saw a dark shape thrown from the car.'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Bridge",
+      "The Oskaloosa Kid",
+      "Squibbs house",
+      "the woman thrown from the car",
+      "the dead man on the floor",
+      "the flashlight",
+      "the cellar chain sound"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid poetic or archaic phrasing",
+      "keep dialogue natural and simple",
+      "do not add new plot events",
+      "do not remove the suspense ending"
+    ],
+    "summary": "The text is largely suitable for B2 graded reading: the plot is clear, the dialogue is simple, and the vocabulary is mostly accessible. A few sentences are long and syntactically dense, especially the opening sentence and the description of the car and lightning. Rewriters should split or simplify those long sentences and clarify a few ambiguous phrases, while leaving the dialogue, character names, and core plot beats unchanged.",
+    "checkedAt": "2026-12-28T02:24:51.766Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

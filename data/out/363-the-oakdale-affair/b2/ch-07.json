@@ -14,12 +14,153 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T05:35:45.722Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Long sentence with slightly literary phrasing ('picked their way, half-crouched')",
+        "quote": "picked their way, half-crouched, among the sleepers",
+        "rewriteHint": "Split into two shorter sentences and use simpler wording, e.g., 'They moved quietly, bent low, between the sleeping people.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Complex sentence with abstract phrasing ('easily possible for them to stumble on evidence that even the most experienced investigators might pass over unnoticed')",
+        "quote": "stumble on evidence that even the most experienced investigators might pass over unnoticed",
+        "rewriteHint": "Simplify to something like: 'they could easily find evidence that even experienced investigators might miss.'"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Long list of adjectives and a slightly abstract clause",
+        "quote": "a well-meaning, unimaginative, ambitious, and rather ordinary woman",
+        "rewriteHint": "Keep but consider trimming to two or three adjectives, e.g., 'a well-meaning but ordinary and unimaginative woman.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Simile with 'calculator' may be slightly abstract for B2",
+        "quote": "one might as reasonably have expected a calculator to understand advanced mathematics",
+        "rewriteHint": "Keep the idea but simplify: 'expecting her to understand Abigail was like expecting a calculator to understand advanced mathematics.'"
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Idiomatic simile ('as clumsy as a Texas bull in a cheap shop')",
+        "quote": "as clumsy as a Texas bull in a cheap shop",
+        "rewriteHint": "Replace with a simpler comparison, e.g., 'very clumsy and tactless.'"
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "Very long sentence with multiple clauses and a reference to Orion",
+        "quote": "as if he had lived on one of Orion’s most distant planets",
+        "rewriteHint": "Split into two sentences and simplify the comparison, e.g., 'He was as far from her choice as a man from another planet.'"
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The Oskaloosa Kid",
+      "Dopey Charlie",
+      "Abigail Prim",
+      "Mrs. Prim (second Mrs. Prim, stepmother)",
+      "Jonas Prim",
+      "Samuel Benham",
+      "Oakdale",
+      "Dopey Charlie's knife attack on the sleeping boy",
+      "Abigail's unhappy relationship with her stepmother",
+      "Abigail's forced agreement to the marriage plan",
+      "The planned engagement announcement dinner"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "do not add new plot details",
+      "keep character names unchanged",
+      "do not simplify the plot into a summary"
+    ],
+    "summary": "The text is largely appropriate for B2: clear narrative, manageable vocabulary, and mostly well-formed sentences. A few sentences are long or contain slightly literary/idiomatic phrasing (e.g., 'picked their way, half-crouched,' 'as a matchmaker... as clumsy as a Texas bull in a cheap shop,' 'Nagged, scolded, blamed, bothered, and threatened'). These are understandable but could be simplified slightly for smoother B2 reading. Leave the clear plot sentences and character descriptions alone; do no",
+    "checkedAt": "2026-12-28T02:24:31.566Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

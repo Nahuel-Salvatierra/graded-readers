@@ -30,12 +30,140 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T05:35:45.747Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Long, heavily stacked sentence with multiple abstract nouns and inverted structure; hard to parse at B2.",
+        "quote": "As he stood there with the rain and the wind, the thunder and the lightning, with only the horror of the past and the terror of the future for company",
+        "rewriteHint": "Split into two shorter sentences, e.g. 'He stood there in the rain and wind, with thunder and lightning around him. He felt only the horror of the past and the fear of the future.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Poetic song lines with archaic wording ('swinging heel and toe', 'tramped', 'dim years ago') are above B2 and may confuse learners.",
+        "quote": "as, swinging heel and toe, We tramped the road to Anywhere",
+        "rewriteHint": "Keep it as a short song but simplify: 'We walked the road to Anywhere, the magic road to Anywhere, the sad road to Anywhere, so many years ago.'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'the unseen singer' and 'throw himself on the kindness of' are slightly literary for B2.",
+        "quote": "throw himself on the kindness of this stranger with the fine voice",
+        "rewriteHint": "Use plainer wording: 'ask this kind stranger with the fine voice for help'."
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'ghostly hospitality' is a slightly literary metaphor that may not be clear at B2.",
+        "quote": "accept the ghostly hospitality of the Squibbs once more",
+        "rewriteHint": "Simplify to: 'stay in the Squibbs' empty house again, ghosts or not.'"
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the fugitive/young man at the crossroads",
+      "the choice between the main road and the road to the right",
+      "the approaching voice singing about 'the road to Anywhere'",
+      "the stranger in ragged clothes and a shabby soft hat",
+      "the stranger's cheerful talk about James and the car chains",
+      "the deserted house and the murdered Squibbs family",
+      "the stranger's offer to shelter in the house",
+      "the faint shout from behind that makes the boy agree to go"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang beyond B2",
+      "no poetic metaphors or archaic phrasing",
+      "keep the dialogue casual and natural",
+      "do not add new plot details",
+      "keep the suspense tone but simplify dense descriptions"
+    ],
+    "summary": "The text is broadly suitable for B2 graded reading: the plot is clear, the dialogue is natural, and most vocabulary is accessible. A few sentences are too long or contain slightly literary/archaic phrasing (e.g., 'swinging heel and toe', 'the unseen singer', 'ghostly hospitality') that may slow B2 learners. Fix only those dense or poetic spots; leave the dialogue, the chase tension, and the Squibbs backstory intact.",
+    "checkedAt": "2026-12-28T02:24:45.506Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

@@ -26,12 +26,156 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T05:35:45.802Z",
-    "judgeModel": "provisional",
+    "approvalPct": 85,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Long and complex sentence with multiple clauses, potentially confusing for B2 readers.",
+        "quote": "He told how The Oskaloosa Kid had come to his father's farm that morning, how he had seen some of the stolen goods, and how he had heard the confession of robbery and killing in Oakdale the night before.",
+        "rewriteHint": "Break into shorter sentences: 'He told how The Oskaloosa Kid had come to his father's farm that morning. He also said he had seen some of the stolen goods and heard a confession about a robbery and killing in Oakdale the night before.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Phrase 'in a single stroke' is idiomatic and may be unclear.",
+        "quote": "his decision to win it and become rich and famous in a single stroke",
+        "rewriteHint": "Replace with 'all at once' or 'suddenly'."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Sentence is long and has a complex structure with multiple clauses.",
+        "quote": "As he reached the end of his story he leaned close to the girl, whispering in her ear while his secretive glance wandered toward the place where the three lay hidden.",
+        "rewriteHint": "Simplify: 'At the end of his story, he leaned close to the girl and whispered in her ear. His secretive glance went toward the place where the three were hiding.'"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Word 'cunning' might be above B2, and sentence is somewhat complex.",
+        "quote": "Bridge shrugged his shoulders as the clear meaning of that cunning look became obvious to him.",
+        "rewriteHint": "Simplify: 'Bridge shrugged his shoulders. He understood the meaning of that clever look.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Very long sentence with multiple clauses, hard to follow.",
+        "quote": "The boy's voice had risen despite his efforts to keep it to a low whisper, because the excitement of the adventure and his terror of the girl with the knife had left him with little or no control of himself.",
+        "rewriteHint": "Break into two sentences: 'The boy's voice had risen, even though he tried to whisper. The excitement of the adventure and his fear of the girl with the knife made him lose control.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Complex sentence with abstract phrasing.",
+        "quote": "Yet it was clear that he did not realize that almost every word he had spoken had reached the ears of the three in hiding, and that his final caution as he passed the information to the girl came from too much fear and secrecy.",
+        "rewriteHint": "Simplify: 'But he did not realize that the three hidden people had heard almost every word. His final warning to the girl came from fear and a desire for secrecy.'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Phrase 'as if to call for help' is fine, but sentence is a bit long.",
+        "quote": "She gave a long, searching look in the direction the boy had indicated, and then turned her eyes quickly toward the hut as if to call for help.",
+        "rewriteHint": "Consider splitting: 'She looked for a long time in the direction the boy had shown. Then she turned her eyes quickly toward the hut, as if she wanted to call for help.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Willie Case",
+      "The Oskaloosa Kid",
+      "Bridge",
+      "Oakdale",
+      "Squibbs house",
+      "gypsy girl",
+      "Beppo",
+      "stolen goods",
+      "reward",
+      "murder confession",
+      "grave digging",
+      "bear footprints"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid idioms and slang",
+      "do not add new plot details",
+      "keep dialogue natural but simple",
+      "do not change character names"
+    ],
+    "summary": "The text is generally suitable for B2 learners, with clear narrative and mostly accessible vocabulary. A few sentences are overly complex or contain minor grammatical issues that could be simplified. The plot and character names should be preserved. Rewriters should focus on breaking down long sentences and clarifying ambiguous references without altering the story.",
+    "checkedAt": "2026-12-28T02:27:11.725Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

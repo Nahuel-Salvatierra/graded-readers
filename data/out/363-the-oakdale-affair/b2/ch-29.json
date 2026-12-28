@@ -14,12 +14,163 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T05:35:45.777Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Long quoted passage with dated phrasing and nested clauses; 'street car' and 'carriage' may need brief glossing for B2 learners.",
+        "quote": "If the criminal gets on a street car and then jumps off at the next corner, the good detective will know that his man is aware that he is being followed",
+        "rewriteHint": "Keep the quotation but shorten or split it, and consider adding a short gloss such as 'street car (tram)' and 'carriage (old-fashioned vehicle)'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'How on earth' is idiomatic and the sentence is a complaint embedded in dialogue; acceptable but slightly informal/dated.",
+        "quote": "How on earth can I follow this book?",
+        "rewriteHint": "Simplify to 'How can I possibly follow this book?' or 'How am I supposed to follow this book?'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Very long sentence with multiple clauses and 'on earth' idiom; harder to parse at B2.",
+        "quote": "There is only one of them in Oakdale, and if there were forty, I would like to know how on earth I would hire one when I have no money.",
+        "rewriteHint": "Split into two sentences and replace 'on earth' with 'how I could possibly hire one'."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'False whiskers' is dated vocabulary that may confuse B2 readers.",
+        "quote": "false whiskers, wigs, and things like that",
+        "rewriteHint": "Keep 'wigs' but gloss or simplify 'false whiskers' as 'fake beards'."
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'Touring car' and 'barnyard' are slightly dated/technical; sentence is otherwise fine.",
+        "quote": "the sudden arrival of a touring car that stopped in front of the gate",
+        "rewriteHint": "Consider 'an open car' or add a brief gloss for 'touring car'."
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'I should say we have' is an idiomatic British-style response; may need simplification.",
+        "quote": "I should say we have",
+        "rewriteHint": "Change to 'Yes, we certainly have' or 'We certainly have.'"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Long sentence with 'gang of tramps' and 'hay barn'; vocabulary is acceptable but the sentence is dense.",
+        "quote": "I saw the worst-looking gang of tramps come out of my hay barn this morning that I have ever seen in my life.",
+        "rewriteHint": "Split or simplify: 'This morning I saw the worst-looking group of tramps come out of my hay barn. I have never seen anything like it.'"
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'Unusually early example of the summer camper' is slightly abstract and awkward for B2.",
+        "quote": "an unusually early example of the summer camper",
+        "rewriteHint": "Simplify to 'an unusually early summer camper' or 'a camper who had arrived very early in the season'."
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'With the natural suspicion of someone who knew little of the world' is a complex abstract phrase; sentence is long.",
+        "quote": "With the natural suspicion of someone who knew little of the world",
+        "rewriteHint": "Simplify to 'Because he knew little about the world, he was naturally suspicious' and split the sentence."
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Willie",
+      "The Oskaloosa Kid",
+      "Bridge",
+      "Jeb Case",
+      "Detective Burton",
+      "Jonas Prim",
+      "Oakdale",
+      "Squibbs' house",
+      "HOW TO BE A DETECTIVE",
+      "the fifty-dollar reward",
+      "the touring car and the strangers' search for clues",
+      "Willie's decision to tell Burton what he knows"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "avoid adding new idioms or slang",
+      "do not change character names or plot order",
+      "do not remove the detective-book quotations entirely",
+      "do not add poetic metaphors",
+      "keep dialogue natural and direct"
+    ],
+    "summary": "The text is generally well suited to B2: clear narrative, manageable vocabulary, and a coherent plot. A few sentences are long or contain slightly awkward or dated phrasing (e.g., 'by golly', 'on earth', 'running board', 'low gear', 'false whiskers') that may need light glossing or simplification. Leave the dialogue and plot structure intact; only trim or clarify the densest sentences and check that quoted book passages remain readable.",
+    "checkedAt": "2026-12-28T02:26:41.177Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }
