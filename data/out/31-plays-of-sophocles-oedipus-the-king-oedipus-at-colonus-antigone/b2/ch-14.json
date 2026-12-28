@@ -1,0 +1,98 @@
+{
+  "id": "ch-14",
+  "index": 13,
+  "title": "Second Messenger.",
+  "level": "b2",
+  "summary": "The Second Messenger warns the senators of Thebes that terrible, self-inflicted crimes in the house of Labdacus will soon be revealed.",
+  "text": "The Second Messenger said, \"Most serious and respected senators of Thebes, you will soon hear of terrible deeds and see terrible sights. You will mourn deeply if you are loyal citizens of this city. You will also mourn if you still respect the family of Labdacus, the old royal house of this city. I believe that not even the great rivers, the Ister, also called the Danube, and the Phasis, a distant river, could wash away the blood-stains from this house. Those rivers could not wash away the evils this house hides, or the evils it will soon reveal. Those evils were done with cruel intent, on purpose, and the people who did them knew what they were doing. The wounds that are hardest to bear are the ones people cause to themselves.\"\n\nThe Chorus said, \"Our past disasters were already painful enough for all our tears and groans. What more can you add?\"",
+  "originalText": "Most grave and reverend senators of Thebes, What Deeds ye soon must hear, what sights behold How will ye mourn, if, true-born patriots, Ye reverence still the race of Labdacus! Not Ister nor all Phasis’ flood, I ween, Could wash away the blood-stains from this house, The ills it shrouds or soon will bring to light, Ills wrought of malice, not unwittingly. The worst to bear are self-inflicted wounds.\n\nCHORUS. Grievous enough for all our tears and groans Our past calamities; what canst thou add?",
+  "glosses": [
+    {
+      "word": "believe",
+      "glossEs": "creer"
+    },
+    {
+      "word": "river",
+      "glossEs": "río"
+    }
+  ],
+  "cefrCheck": {
+    "targetLevel": "b2",
+    "approvalPct": 88,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Very long sentence with two appositive river descriptions and stacked relative clauses; hard to parse at B2.",
+        "quote": "not even the great rivers, the Ister, also called the Danube, and the Phasis, a distant river, could wash away the blood-stains from this house",
+        "rewriteHint": "Split into two sentences: 'Not even the great rivers could wash away the blood-stains from this house. These are the Ister (also called the Danube) and the distant Phasis.'"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The Second Messenger",
+      "The Chorus",
+      "Thebes",
+      "senators of Thebes",
+      "Labdacus and the old royal house",
+      "the rivers Ister/Danube and Phasis",
+      "the idea of blood-stains that cannot be washed away",
+      "the evils done on purpose by people who knew what they did",
+      "the line about wounds people cause to themselves",
+      "the Chorus's reply about past disasters"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang",
+      "no poetic metaphors beyond the original blood-stains image",
+      "keep the formal, dramatic register of direct speech",
+      "do not add new characters or plot events",
+      "do not replace the river names with generic wording"
+    ],
+    "summary": "The text is well suited to B2: clear syntax, mostly common vocabulary, and a few elevated but context-supported words (mourn, blood-stains, groans, disasters). The main fixable issue is the long, heavily modified sentence about the rivers, which stacks appositives and relative clauses and could be split for clarity. Leave the short Chorus lines and the direct speech structure alone; do not simplify the dramatic tone or remove the Labdacus/house references.",
+    "checkedAt": "2026-12-28T15:41:36.746Z",
+    "judgeModel": "deepseek-chat",
+    "rewriteCount": 2
+  }
+}
