@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter II: WHAT WE SAW FROM THE RUINED HOUSE. (2/5)
+
+TEXT:
+At first, as I say, the handling-machine did not seem to me to be a machine at all. It seemed to be a creature like a crab with a shining skin. The Martian that controlled it, and whose delicate tentacles directed its movements, seemed to be simply the crab's brain. But then I noticed that its grey-brown, shiny, leathery skin was like that of the other bodies lying beyond it, and I understood what this skilful worker really was. With that discovery, my interest moved to those other creatures, the real Martians. I had already seen them for a moment once before, and the sick feeling I had had then no longer prevented me from observing them. Besides, I was hidden and still, and there was no urgent need for me to act.
+
+They were, I now saw, the strangest creatures that anyone could imagine. They were huge round bodies, or rather heads, about four feet across, and each body had a face in front. This face had no nostrils, and in fact the Martians do not seem to have had any sense of smell. But it had a pair of very large dark eyes, and just below them a kind of fleshy beak. At the back of this head or body (I hardly know what to call it) was a single tight surface like the skin of a drum. We now know that this was an ear, though it must have been almost useless in our thick air.
+
+In a group round the mouth were sixteen thin tentacles, almost like whips, arranged in two bunches of eight. That famous expert on anatomy, Professor Howes, has since named these bunches the "hands", which is quite a suitable name. Even when I saw these Martians for the first time, they seemed to be trying to raise themselves on these hands. But of course, because everything weighs more on Earth than on Mars, this was impossible. There is reason to suppose that on Mars they may have moved about on them fairly easily.
+
+I may say here that the inside of their bodies was almost as simple, as scientists have since found by cutting up dead Martians. The largest part was the brain, which sent enormous nerves to the eyes, the ear and the sensitive tentacles. Besides this there were the large lungs, into which the mouth opened, and the heart and its blood vessels. Our thicker air and the stronger pull of the Earth made breathing very hard for them. This was only too clear from the violent movements of their outer skin.
+
+And those were all the organs the Martians had. It may seem strange to a human being, but the whole complicated system of digestion, which fills most of our bodies, did not exist in the Martians. They were heads, and only heads. They had no stomach and no intestines. They did not eat, and so they had nothing to digest. Instead, they took the fresh, living blood of other creatures and injected it into their own veins. I have seen this being done myself, as I shall mention at the proper time. But I cannot make myself describe something that I could not even bear to go on watching, though I may seem too sensitive. It is enough to say this: the blood was taken from an animal that was still alive, in most cases a human being, and was run directly through a little tube into the Martian's vein.
+
+No doubt the very idea of this is horribly disgusting to us. But at the same time, I think we should remember how disgusting our own habit of eating meat would seem to an intelligent rabbit.
+
+The physical advantages of injection cannot be denied, if we think of the huge amount of human time and energy that is wasted on eating and digestion. Half of our body is made up of glands, tubes and organs whose work is to turn all kinds of food into blood. Digestion and its effects on the nervous system use up our strength and influence our minds. People are happy or miserable according to whether they have a healthy or unhealthy liver, or a good stomach. But the Martians were above all these changes of mood and emotion caused by the body.
+
+They clearly preferred human beings as their food. This is partly explained by the remains of the victims they had brought with them from Mars as supplies. Humans have been able to examine some of these dried-up remains. The creatures walked on two legs, were about six feet high, and had weak muscles and thin, easily broken skeletons, almost like those of certain sponges. They had round heads, which they held upright, and large eyes in hard, stony sockets. Two or three of them seem to have been brought in each cylinder, and all were killed before they reached Earth. It was just as well for them, because simply trying to stand upright on our planet would have broken every bone in their bodies.
+
+While I am giving this description, I may add some further details here. Not all of them were clear to us at the time, but they will help the reader who does not know them to form a clearer picture of these unpleasant creatures.

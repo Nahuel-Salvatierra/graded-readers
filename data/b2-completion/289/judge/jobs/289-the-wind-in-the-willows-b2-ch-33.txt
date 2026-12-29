@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VI: MR. TOAD (4/6)
+
+TEXT:
+"I fear, dear friend," said Toad, with a sad smile, "that 'talk' can do little in a case like this, and nor can doctors. Still, one must hold on to the smallest hope. And, by the way, I hate to give you more trouble, but I happen to remember that you will pass his door. Would you mind asking the lawyer to come up at the same time? It would be a help to me. There are moments, or perhaps I should say there is a moment, when one must face unpleasant tasks, however exhausted one may be!"
+
+"A lawyer! Oh, he must be really bad!" the frightened Rat said to himself, as he hurried from the room. He did not forget, however, to lock the door carefully behind him.
+
+Outside, he stopped to think. The other two were far away, and he had no one to ask for advice.
+
+"It's best to be on the safe side," he decided. "I've known Toad imagine himself terribly ill before, without the slightest reason, but I've never heard him ask for a lawyer! If there's nothing really the matter, the doctor will tell him he's an old fool and cheer him up, and that will be something gained. I'd better please him and go. It won't take very long." So he ran off to the village on his kind errand.
+
+The Toad had hopped lightly out of bed as soon as he heard the key turn in the lock. He watched eagerly from the window till the Rat disappeared down the drive. Then, laughing heartily, he dressed as quickly as possible in the smartest suit he could find, and filled his pockets with cash from a small drawer in the dressing-table. Next, he knotted the sheets from his bed together to make a rope. He tied one end round the central bar of the handsome old window which was such a feature of his bedroom. Then he climbed out, slid lightly to the ground, and marched off cheerfully in the opposite direction to the Rat, whistling a merry tune.
+
+It was a gloomy lunch for Rat when the Badger and the Mole at last returned, and he had to face them at the table with his sad and unconvincing story. The Badger's sharp, even brutal, remarks may be imagined, so we need not repeat them. But it was painful to the Rat that even the Mole, though he took his friend's side as far as possible, could not help saying, "You've been a bit stupid this time, Ratty! And to be tricked by Toad, of all animals!"
+
+"He did it awfully well," said the unhappy Rat.
+
+"He fooled you awfully well!" replied the Badger angrily. "However, talking won't improve matters. He's got clear away for the moment, that's certain. And the worst of it is, he'll be so proud of what he thinks is his cleverness that he may do anything foolish. One comfort is that we're free now, and needn't waste any more of our precious time guarding him. But we'd better continue to sleep at Toad Hall for a while longer. Toad may be brought back at any moment, on a stretcher, or between two policemen."
+
+So the Badger spoke, not knowing what the future held, or how much trouble there would be before Toad could sit in comfort again in the Hall of his family.
+
+Meanwhile, Toad, happy and irresponsible, was walking quickly along the main road, some miles from home. At first he had taken small paths, crossed many fields, and changed direction several times, in case anyone was following him. But by now he felt safe from being caught again. The sun was smiling brightly on him, and all Nature seemed to be joining in the song of praise that his heart was singing to himself. He almost danced along the road, he was so satisfied and so proud.
+
+"That was a clever piece of work!" he said to himself, laughing quietly. "Brain against force, and brain won, as it always must. Poor old Ratty! My! Won't he be in trouble when the Badger gets back! A good fellow, Ratty, with many fine qualities, but very little intelligence and absolutely no education. I must take charge of him some day, and see if I can make something of him."
+
+Full of proud thoughts like these, he marched along with his head in the air till he reached a little town. There the sign of an inn, "The Red Lion", was swinging across the road halfway down the main street. It reminded him that he had not had breakfast that day, and that he was extremely hungry after his long walk. He marched into the inn, ordered the best lunch that they could provide so quickly, and sat down to eat it in the coffee-room.

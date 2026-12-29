@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Like Ducks To Water (4/4)
+
+TEXT:
+He moved a little and held out the paper in the candle-light.
+
+"'It will please Americans to know,'" he read, "'that all of Miss Patricia Jennings' splendid wedding clothes are being made in America, except for the Venetian lace robe sent by the bridegroom's mother.
+
+"'Prince Oskar and his party plan to sail from Naples early in March. The wedding date is not yet definitely fixed, but it will probably be the first week in April. The wedding party will include--'"
+
+He stopped there and looked at me, trying to smile.
+
+"I knew it all before," he said, "but when you see a thing in print, it seems certain. I guess I hadn't realized it."
+
+He had the same miserable, hungry look he'd had the first night I saw him, and I couldn't help it. I went over and patted him on the head like a little boy. I was only the spring-house girl, but I was older than he was, and he needed somebody to comfort him.
+
+"I can't think of anything to say that will help," I said, "unless it's what you wrote yourself on the blackboard down in the hall: 'Keep busy and you'll keep happy.'"
+
+He reached up for my hand. It was rough and red after so many years in the spring, but he kissed it.
+
+"Good for you, Minnie!" he said. "You're sensible, and for a day or so I haven't been. That's right, KEEP BUSY. I'll do it." He got up and put his hands on my shoulders. "Good old friend, when you see me going around as if all the devils of hell were after me, just come up and say that to me, will you?"
+
+I promised, and he opened the door, candle in hand, smiling.
+
+"I'm a thousand per cent better already," he said. "I just needed to tell somebody, I think. I've probably made a lot more fuss than it really deserves."
+
+At the far end of the hall, a girl carrying a candle came out of one room and went across to another. It was Miss Patty, going to say good night to her father. When I left, he was still staring down the hall after her, his candle dripping wax on the floor and his face white. I guess he hadn't made too much fuss after all.

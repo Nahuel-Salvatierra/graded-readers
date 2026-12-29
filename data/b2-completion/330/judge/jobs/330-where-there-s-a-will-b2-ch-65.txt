@@ -1,0 +1,81 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The First Fruits (2/4)
+
+TEXT:
+"And my woolen tights," said Miss Cobb angrily, "with all this cold weather and military walks, and having to sit two hours a day by an open window! And I'll tell you this, Miss Summers. Your dog got into my room that night. I accuse nobody, but this morning the maid found my--er--missing garment in your closet!"
+
+"I don't believe," Miss Julia said, looking hard at me, "that Arabella would steal anything so--er--ugly! Do you mean to say," she added slowly, "that nothing was taken from that room but the--underwear and a bundle of letters?"
+
+"Exactly," said Miss Cobb, "and I'd thank you for the letters."
+
+"The letters!" Miss Julia answered. "I've never been in your room. I haven't got the letters. I've never seen them." Then I saw in her face that she understood. "I--oh, it's the funniest thing ever!"
+
+And with that she threw her head back and laughed until the tears rolled down her cheeks and she had to hold her side.
+
+"Oh, it's too funny!" she gasped. "But, Minnie, to have seen your face!"
+
+Miss Cobb marched to the door and turned in a fury.
+
+"I do not think it is funny," she shouted, "and I shall report to Mr. Carter at once what I have discovered."
+
+She banged the door behind her, and Miss Julia put her head down on a card-table and shook with joy. "To have seen your face, Minnie!" she said, wiping her eyes. "You thought you had Dick Carter's letters, which I keep safe from fire and thieves, and then you opened them and found they were to Miss Cobb!"
+
+"Be as happy as you like," I said sharply, "but you are quite wrong. I don't know anything about any letters. And do you think I've lived here fourteen years to get into the wrong room at night? If I'd wanted to get into your room, I'd have found your room, not Miss Cobb's."
+
+She sat up and pulled her hat straight, looking me right in the eye.
+
+"If you remember," she said, "I came into the spring-house, and Arabella pulled that--garment of Miss Cobb's off a table. It was early, and nobody was out yet. You were alone, Minnie. Or no," she said suddenly, "you were not alone. Minnie, WHO was in the pantry?"
+
+"What has that to do with it?" I managed to say, with my feet as cold as stone.
+
+She got up and buttoned her sweater.
+
+"Don't trouble to lie," she said. "I'm not blind. Whoever got those letters thought they were stealing mine, and only two people would try to do that. One is Dick Carter, and the other is his brother-in-law. It wasn't Sam in the pantry, because he came in just after with his sharp little wife."
+
+"Well?" I managed.
+
+But she was smiling again, not so pleasantly.
+
+"I might have known it!" she said. "What a fool I've been, Minnie, and how clever you are under that red hair of yours! Dicky can't appear as long as I am here, so Pierce takes his place, and I help to keep the secret and play the game! Well, I can enjoy a joke on myself as well as most people, but--Minnie, Minnie, think of that guilty wretch Dicky Carter shaking in the pantry!"
+
+"I don't know what you are talking about," I said, but she only winked and went to the door.
+
+"Don't take it too seriously," she advised. "Too much loyalty is a fault, not a virtue. And another piece of advice, Minnie. When I find Dicky Carter, stand well back, because something will fall."
+
+During the rest hour that afternoon they played charades, a game in which one team acts out words and the other guesses them. The bishop led the overweight team against the underweight team, led by Mr. Moody. They chose their words from one of Horace Fletcher's books on healthy eating. As Mr. Pierce was neither too fat nor too thin, they asked him to be the judge.
+
+Oh, they were crazy about him by that time. It was "Mr. Carter" here and "dear Mr. Carter" there. The women knitted him neckties, and the men let him order them about and asked for more.
+
+And once he had control, he kept it. It was that day, I think, that he sent Senator Biggs up to make his bed again. And nobody will ever forget how he made old Mr. Jennings hang up his gymnasium suit three times before it was done properly. The old man was angry enough at the time, but within twenty minutes he was offering Mr. Pierce the cigar he had won in the wood-chopping contest.
+
+But if Mr. Pierce was a success with the guests, he wasn't so popular with the Van Alstynes or the Carters. The night the cigar stand was closed, Mr. Sam came and leaned over the counter.
+
+"Put the key in a drawer," he said. "I can slip down here after the lights are out and get a smoke."
+
+"Can't do it, Mr. Van Alstyne," I said. "I've got strict orders."
+
+"That doesn't include me." He was still perfectly good-humored.
+
+"Sorry," I said. "I have to have a written order from Mr. Pierce."
+
+He put a silver dollar on the desk between us and looked at me over it.
+
+"Will that open the case?" he asked. But I shook my head.
+
+"Well, I'll be hanged! What the devil sort of order did he give you?"

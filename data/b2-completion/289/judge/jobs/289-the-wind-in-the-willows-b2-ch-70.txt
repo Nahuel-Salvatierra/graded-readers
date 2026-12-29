@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XII: THE RETURN OF ULYSSES (2/4)
+
+TEXT:
+The noise, as they came out of the passage, was deafening. At last, as the cheering and hammering slowly died down, they could hear a voice saying, "Well, I do not intend to keep you much longer" (great applause) "but before I sit down again" (more cheering) "I should like to say one word about our kind host, Mr. Toad. We all know Toad!" (great laughter) "Good Toad, modest Toad, honest Toad!" (screams of amusement).
+
+"Just let me get at him!" whispered Toad, grinding his teeth.
+
+"Wait a minute!" said the Badger, holding him back with difficulty. "Get ready, all of you!"
+
+"Let me sing you a little song," the voice went on, "which I have written on the subject of Toad." (long applause)
+
+Then the Chief Weasel, for it was he, began to sing in a high, squeaky voice about how Toad went out to enjoy himself, gaily down the street.
+
+The Badger stood up tall, took a firm grip of his stick with both paws, looked round at his companions, and cried, "The hour has come! Follow me!"
+
+And he threw the door wide open.
+
+My! What a squealing and a squeaking and a screeching filled the air!
+
+The terrified weasels dived under the tables and jumped madly up at the windows! The ferrets rushed wildly for the fireplace and got hopelessly stuck in the chimney! Tables and chairs were knocked over, and glass and china went crashing to the floor, in the panic of that terrible moment when the four Heroes marched angrily into the room!
+
+There was the mighty Badger, his whiskers standing out stiffly, his great stick whistling through the air. There was the Mole, black and grim, waving his stick and shouting his awful war-cry, "A Mole! A Mole!" There was the Rat, desperate and determined, his belt full of weapons of every age and every kind. And there was Toad, wild with excitement and wounded pride, swollen to twice his ordinary size, leaping into the air and giving Toad-shouts that froze their blood!
+
+"Toad went out to enjoy himself, did he?" he yelled. "I'll give them something to enjoy!" And he went straight for the Chief Weasel.
+
+They were only four in all, but to the frightened weasels the hall seemed full of monstrous animals, grey, black, brown and yellow, shouting and swinging enormous sticks. They broke and ran with squeals of terror, this way and that, through the windows, up the chimney, anywhere to escape from those terrible sticks.
+
+It was soon over. Up and down the whole length of the hall marched the four Friends, hitting with their sticks at every head that showed itself, and in five minutes the room was cleared. Through the broken windows they could faintly hear the cries of terrified weasels escaping across the lawn. On the floor lay about a dozen of the enemy, and the Mole was busy putting handcuffs on them. The Badger, resting from his work, leant on his stick and wiped his honest forehead.
+
+"Mole," he said, "you're the best of fellows! Just run outside and check on those stoat guards of yours, and see what they're doing. I've an idea that, thanks to you, we won't have much trouble from them tonight!"
+
+The Mole quickly disappeared through a window. The Badger told the other two to set a table on its legs again, to pick up knives, forks, plates and glasses from the mess on the floor, and to see if they could find something for supper.
+
+"I want some food, I do," he said, in that rather common way he had of speaking. "Get moving, Toad, and look lively! We've got your house back for you, and you don't offer us so much as a sandwich."
+
+Toad felt rather hurt that the Badger didn't say pleasant things to him, as he had to the Mole, and tell him what a fine fellow he was, and how splendidly he had fought. For he was particularly pleased with himself, and with the way he had attacked the Chief Weasel and sent him flying across the table with one blow of his stick. But he hurried about, and so did the Rat. Soon they found some fruit jelly in a glass dish, a cold chicken, a cooked tongue that had hardly been touched, some trifle (a cold pudding of cake and cream), and quite a lot of lobster salad. In the pantry they found a basketful of French rolls and plenty of cheese, butter and celery. They were just about to sit down when the Mole climbed in through the window, laughing quietly, with an armful of rifles.
+
+"It's all over," he reported. "The stoats were already very nervous, and from what I can see, when they heard the screams and the uproar inside the hall, some of them threw down their rifles and ran. The others stood firm for a bit, but when the weasels came rushing out at them, they thought they had been betrayed. The stoats seized the weasels, and the weasels fought to get away, and they wrestled and punched each other, and rolled over and over, till most of them rolled into the river! They've all disappeared by now, one way or another, and I've got their rifles. So that's all right!"

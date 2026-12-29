@@ -1,0 +1,67 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: One Of The Old Girls (3/5)
+
+TEXT:
+In their quiet corner of the café, Gabe laid one plump, well-kept hand on Effie's smooth arm. "You wouldn't need to stay young for me, Effie. I like you just as you are, without the powder, or the perfumed water, or the hairpins."
+
+His red, good-natured face looked patient and a little sad, in a way that was quite touching, as he gazed at Effie's bright one. "You never looked so good to me as you do this minute, old girl. And if the day comes when you get lonesome, or change your mind, or--"
+
+Effie shook her head and started to put on her long white gloves. "I guess I haven't refused you the way the ladies in the novels do it. Maybe it's because I've had so little practice. But I want to say this, Gabe. Thank God I don't have to die knowing that no man ever wanted me to be his wife. Honestly, I'm so grateful that I'd marry you in a minute if I didn't like you so well."
+
+"I'll be back in three months, like always," was all that Gabe said. "I'm not going to write. When I get here we'll just go to a show, and the younger you look the better I'll like it."
+
+But when Gabe came back in the spring, he found a tall, blonde woman, as cold and still as a statue, in the place where Effie had always ruled.
+
+"Is Miss--er--Bauer out of town?" he asked.
+
+The statue melted a little in the sunshine of Gabe's charming smile.
+
+"Miss Bauer's ill," the statue informed him, in a strong Eastern accent. "Is there anything I can do for you? I'm taking her place."
+
+"Why--ah--not exactly; no," said Gabe. "It's nothing serious, I suppose?"
+
+"Well, you would hardly say that, as she's been sick with typhoid for seven weeks."
+
+"Typhoid!" shouted Gabe, for he knew how dangerous that fever was.
+
+"I'm not in the habit of asking gentlemen their names, but I'd like to know if yours happens to be Marks. Gabe I. Marks?"
+
+"Sure," said Gabe. "That's me."
+
+"Miss Bauer's nurse telephoned last week. She said that if a gentleman named Marks, Gabe I. Marks, comes in and asks for Miss Bauer, I'm to tell him that she's changed her mind."
+
+On the way from Spiegel's corset department to the streetcar, Gabe stopped only to buy a bunch of violets. When he reached Effie's apartment house, he sent up his card, the flowers, and a message that the gentleman was waiting. The reply sent Gabie upstairs before anyone had even begun to unwrap the violets.
+
+Effie was sitting in a deep chair by the window, with a flowered quilt around her shoulders and gray knitted slippers on her feet. She looked every minute of her age, and she knew it, and didn't care. The hand that she held out to Gabe was weak, white and thin. It did not seem to be the same plump, firm hand that Gabe had pressed so many times before.
+
+For a moment Gabe stared in alarm at this pale ghost of a woman. Then he spoke.
+
+"You're looking--great!" he stammered. "Great! Nobody would believe you'd been sick for a minute. I guess you've just been pretending, so that you could get some beauty sleep, right?"
+
+Effie smiled a tired little smile and shook her head slowly.
+
+"You're a good kid, Gabie, to lie like that just to make me feel good. But my nurse left yesterday, and I had my first real look at myself in the mirror. She wouldn't let me look while she was here. After what I saw staring back at me from that glass, a whole ballroom full of French gentlemen whispering compliments in my ear couldn't change my mind. I look like a piece of old blue cheese, green spots included. When I think of how my clothes won't fit, it makes me shiver."
+
+"Oh, you'll soon be back at the store as good as new. People put on weight wonderfully after typhoid. Why, I had a friend--"
+
+"Did you get my message?" interrupted Effie.
+
+"I was only talking to hide my nervousness," said Gabe, and started forward. But Effie waved him away.
+
+"Sit down," she said. "I've got something to say." She looked thoughtfully down at one shining fingernail and bit her lower lip. When she looked up again, her eyes were full of tears. Gabe started forward again. Again Effie waved him away.

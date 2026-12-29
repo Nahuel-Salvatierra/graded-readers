@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: A Bunch Of Letters (3/3)
+
+TEXT:
+Oh, well, everybody knows it now. She called Mr. Dick every bad name she could think of, and then she began to cry. Nobody would ever know what she had suffered, she said. The very dress she had on was one of the wedding clothes she had ordered, and what with the dressmaker's bills--
+
+Suddenly she stopped crying.
+
+"Where is he, anyhow?" she demanded.
+
+"All we are sure of," Mr. Pierce replied quietly, "is that he is not in the sanatorium."
+
+She looked at us all closely, but my face told her nothing.
+
+"Oh, very well," she said with a shrug, "I'll wait until he appears. It doesn't cost anything."
+
+Then her mood changed easily. She laughed and picked up her muff to go.
+
+"Minnie and I will serve the drinks here," she said, "and in our free time we'll pour sulphur water on a bunch of Dicky's letters that I have, to cool them."
+
+She walked to the door and turned around, smiling.
+
+"I keep them insured against fire all the time," she finished, and went out, leaving us staring at one another!

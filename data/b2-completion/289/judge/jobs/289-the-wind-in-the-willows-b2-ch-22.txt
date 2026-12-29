@@ -1,0 +1,35 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IV: MR. BADGER (6/6)
+
+TEXT:
+"Well, well," said the Badger, patting him on the shoulder, "it was your first experience of them, you see. They're not so bad really, and we must all live and let live. But I'll tell everyone about you tomorrow, and I think you'll have no more trouble. Any friend of mine walks where he likes in this country, or I'll want to know the reason why!"
+
+When they got back to the kitchen, they found the Rat walking up and down, very restless. The underground air felt heavy to him and was making him nervous. He really seemed to be afraid that the river would run away if he wasn't there to look after it. So he had his overcoat on, and his pistols were pushed into his belt again. "Come along, Mole," he said anxiously, as soon as he saw them. "We must leave while it's daylight. We don't want to spend another night in the Wild Wood."
+
+"It'll be all right, my good fellow," said the Otter. "I'm coming with you, and I could follow every path with my eyes closed. And if there's a head that needs to be punched, you can trust me to punch it."
+
+"You really needn't worry, Ratty," added the Badger calmly. "My passages run further than you think, and I have secret exits to the edge of the wood in several directions, though I don't want everybody to know about them. When you really have to go, you can leave by one of my short cuts. Until then, relax and sit down again."
+
+But the Rat was still anxious to go and take care of his river. So the Badger picked up his lantern again and led the way along a damp tunnel with very little air. It turned and dipped, partly cut through solid rock, and seemed to last for miles. At last they began to see daylight through the thick plants that hung over the mouth of the passage. The Badger said a quick goodbye and pushed them hurriedly through the opening. Then he covered it again with climbing plants, branches and dead leaves, so that everything looked as natural as possible, and went back inside.
+
+They found themselves standing on the very edge of the Wild Wood. Behind them, rocks, thorny bushes and tree roots lay in confused heaps. In front was a great space of quiet fields, with lines of hedges that looked black against the snow. Far ahead they could see the shine of the familiar old river, while the winter sun hung red and low in the sky. The Otter knew all the paths, so he took charge of the group, and they walked in a straight line towards a distant stile, a set of steps over a fence.
+
+They stopped there for a moment and looked back at the whole mass of the Wild Wood, thick, dark and threatening in the middle of the wide white country. Then, all at the same moment, they turned and hurried towards home. They wanted firelight and familiar things, and the cheerful voice of the river outside their window. They knew and trusted that river in all its moods, and it never frightened them.
+
+As he hurried along, the Mole looked forward eagerly to the moment when he would be at home again among the things he knew and liked. He saw clearly that he was an animal of farmed fields and hedges. He belonged to the ploughed earth, the busy meadow, the garden, and the country lane where people like to walk slowly in the evening. Others could have the hardships, the stubborn struggle and the real battles that were part of wild Nature. He must be wise and stay in his own pleasant places, which held enough adventure, in their way, to last a lifetime.

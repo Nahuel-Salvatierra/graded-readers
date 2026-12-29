@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: And A Way (3/3)
+
+TEXT:
+Senator Biggs brought the mail down to the spring-house at four, but there was nothing for me except a rather shaky note from Mr. Sam. He'd had no news yet, and Mr. Stitt had mixed all the sweet liqueurs in the bar in one beer glass and had had to go to bed.
+
+At half past four Mr. Thoburn came out for a minute. He said there was only one more train that night, and it would probably be stopped by snow.
+
+"Better join the winning side while you still can," he said in a low voice. But I went into my pantry and slammed the door, and when I came out he was gone.
+
+I nearly went crazy that afternoon. I put salt in Miss Cobb's glass, when she always drank the water plain. Once I put the broom in the fire and started to sweep the porch with a burning log. Luckily they were busy with their letters and nobody noticed, since the sulphur in the spring smelled stronger than burning straw.
+
+Senator Biggs went from one table to another, telling everyone how well he felt since he stopped eating, and trying to persuade the other men to starve with him.
+
+It's funny how a man with a theory about his stomach isn't happy until he has made some other man swallow it.
+
+"Well," he said, standing in front of the fire with a glass of water in his hand, "it's worth a lot to feel like this. My head is perfectly clear. I don't care to eat; I don't want to eat. The 'fast' is the solution."
+
+"There are two stages to that solution, Senator," said the bishop. "First, a firm decision; last, death."
+
+Then they all began at once. If you have ever heard twenty people explaining their diets, you know all about it. One shouts for Horace Fletcher and his endless chewing. Another swears by scraped beef, and somebody else never touches anything but raw eggs and milk. Pretty soon there is a riot of calories and carbohydrates. It always ends the same way: the man with the loudest voice wins, and the defeated ones limp over to the spring and tell their theories to me. They know I'm being paid to listen.
+
+On this particular afternoon the bishop stopped the riot by standing up and raising his hand. "Ladies and gentlemen," he said, "let us not be bitter. If each of us has a theory, and that theory works to his satisfaction, then--why are we all here?"
+
+"Merely to tell one another the good news!" Mr. Jennings said sourly from his corner.
+
+Honestly, it was funny. If some people were healthy, they'd be lonely.
+
+But when things had become quiet, except for Mr. Moody dropping nickels into the slot-machine, I happened to look over at Miss Patty, and I saw there was something wrong. She had a letter open in her lap. It was not one of the blue ones with the black and gold seal, which everyone in the house knew came from the prince, but a white one. She was staring at it as if she'd seen a ghost.

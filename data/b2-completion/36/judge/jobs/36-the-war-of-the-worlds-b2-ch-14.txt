@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter X: IN THE STORM. (1/3)
+
+TEXT:
+Leatherhead is about twelve miles from Maybury Hill. The smell of hay was in the air across the rich meadows beyond Pyrford, and the hedges on both sides were sweet and bright with crowds of wild roses. The heavy firing that had started while we were driving down Maybury Hill stopped as suddenly as it had begun, and left the evening very peaceful and still. We got to Leatherhead without trouble at about nine o'clock. The horse had an hour's rest while I had supper with my cousins and asked them to take care of my wife.
+
+My wife was strangely silent during the whole drive, and seemed weighed down by a feeling that something terrible would happen. I tried to reassure her. I pointed out that the Martians were held in the pit by their own weight, and could at most crawl a little way out of it. But she answered with only a word at a time. If I had not made a promise to the innkeeper, I think she would have urged me to stay in Leatherhead that night. How I wish I had! Her face, I remember, was very white when we parted.
+
+As for me, I had been wildly excited all day. Something very like the war fever that sometimes runs through a civilised society had got into my blood. In my heart I was not really sorry that I had to return to Maybury that night. I was even afraid that the last firing I had heard might mean that our invaders from Mars had been completely destroyed. The best way to express my state of mind is to say that I wanted to be there at the end, to see them die.
+
+It was nearly eleven when I set off to return. The night was unexpectedly dark. To me, walking out of the lighted hall of my cousins' house, it seemed completely black, and it was as hot and airless as the day had been. Overhead the clouds were moving fast, although not a breath of wind moved the bushes around us. My cousins' servant lit both lamps. Fortunately, I knew the road very well. My wife stood in the light of the doorway and watched me until I jumped up into the dog cart. Then she turned suddenly and went in, leaving my cousins side by side, wishing me good luck.
+
+I was a little depressed at first, because my wife's fears had affected me too, but very soon my thoughts returned to the Martians. At that time I knew absolutely nothing about how the evening's fighting had gone. I did not even know what had caused the battle to start. I returned through Ockham, and not through Send and Old Woking. As I passed through it, I saw a glow as red as blood along the western horizon. When I came nearer, it crept slowly up the sky. The fast-moving clouds of the coming thunderstorm mixed there with great masses of black and red smoke.
+
+Ripley Street was deserted, and except for one or two lighted windows the village showed no sign of life. However, I only just avoided an accident at the corner of the road to Pyrford, where a small group of people stood with their backs to me. They said nothing to me as I passed. I do not know what they knew of the things that were happening beyond the hill. I also do not know about the silent houses I passed on my way. Perhaps the people in them were sleeping safely, or perhaps the houses were deserted and empty. Or perhaps frightened people were inside, watching against the terror of the night.
+
+From Ripley until I came through Pyrford I was in the valley of the River Wey, and the red glow was hidden from me. As I went up the little hill beyond Pyrford Church, it came into view again, and the trees around me shook with the first sign of the storm that was about to reach me. Then I heard the bells of Pyrford Church behind me ringing midnight. After that I saw the outline of Maybury Hill, with its treetops and roofs black and sharp against the red.
+
+Just as I saw this, a frightening green light lit the road around me and showed the distant woods towards Addlestone. I felt a pull at the reins. I saw that something like a thread of green fire had cut through the racing clouds. It suddenly lit up their confusion and fell into the field to my left. It was the third falling star!
+
+Close behind it came the first lightning of the storm, a blinding violet after the green, and the thunder burst like a rocket overhead. The horse took fright and ran away with me, completely out of control.
+
+A gentle slope runs towards the foot of Maybury Hill, and down this we raced noisily. Once the lightning had begun, the flashes followed each other as fast as any I have ever seen. The claps of thunder came one immediately after another, with a strange crackling sound. They were more like the working of a gigantic electric machine than the usual long, rolling explosions. The flashing light was blinding and confusing, and gusts of thin hail, small balls of ice, struck my face as I drove down the slope.

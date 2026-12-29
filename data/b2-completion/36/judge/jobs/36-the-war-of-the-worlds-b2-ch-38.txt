@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XVI: THE EXODUS FROM LONDON. (2/6)
+
+TEXT:
+It was no time for the polite rules of boxing. My brother kept the man quiet with a kick, and seized the collar of the one who was pulling at the slim lady's arm. He heard the clatter of hooves, the whip stung him across the face, and a third attacker hit him between the eyes. The man he was holding pulled himself free and ran off down the lane in the direction from which he had come.
+
+Half stunned, my brother found himself facing the man who had held the horse's head. He noticed that the carriage was moving away from him down the lane, swaying from side to side, with the women in it looking back. The man in front of him, who was big and rough, tried to seize him, and my brother stopped him with a blow in the face. Then, realising that he had been left alone, he dodged round the man and ran off down the lane after the carriage. The big man was close behind him, and the one who had run away had now turned back and was following at a distance.
+
+Suddenly my brother tripped and fell. The man just behind him fell over him, and when my brother got to his feet he found himself facing two attackers again. He would have had little chance against them if the slim lady had not very bravely stopped the carriage and come back to help him. It seems she had had a revolver all this time, but it had been under the seat when she and her companion were attacked. She fired from a distance of six yards, and the bullet only just missed my brother. The less courageous of the robbers ran off, and his companion followed him, cursing him for being a coward. They both stopped further down the lane, still in sight, where the third man lay unconscious.
+
+"Take this!" said the slim lady, and she gave my brother her revolver.
+
+"Go back to the carriage," said my brother, wiping the blood from his split lip.
+
+She turned without a word. They were both breathing hard, and they went back to where the lady in white was struggling to hold the frightened pony.
+
+The robbers had clearly had enough. When my brother looked again, they were moving away.
+
+"I'll sit here, if I may," said my brother, and he got up on the empty front seat. The lady looked over her shoulder.
+
+"Give me the reins," she said, and touched the pony's side with the whip. A moment later a bend in the road hid the three men from my brother's eyes.
+
+So, quite unexpectedly, my brother found himself driving along an unknown lane with these two women, out of breath, with a cut mouth, a bruised jaw and blood on his knuckles.
+
+He learned that they were the wife and the younger sister of a surgeon who lived at Stanmore. In the early hours of the morning the surgeon had been coming back from a seriously ill patient at Pinner, and at a railway station on his way he had heard that the Martians were advancing. He had hurried home and woken the women, whose servant had left them two days before. He had packed some food, put his revolver under the seat, luckily for my brother, and told them to drive on to Edgware, where he thought they could get a train. He stayed behind to tell the neighbours. He would catch up with them, he said, at about half past four in the morning. Now it was nearly nine and they had seen nothing of him. They could not stop in Edgware because of the growing traffic there, and so they had come into this side lane.
+
+That was the story they told my brother, a piece at a time, when they stopped again a little later, nearer to New Barnet. He promised to stay with them, at least until they could decide what to do, or until the missing man arrived. To give them confidence, he claimed to be an expert shot with a revolver, although he had never used one.
+
+They made a sort of camp by the side of the lane, and the pony was happy eating from the hedge. He told them about his own escape from London, and all that he knew of these Martians and their ways. The sun rose higher in the sky, and after a time their conversation died away and they waited uneasily. Several travellers came along the lane, and my brother gathered what news he could from them. Every broken answer made him feel more deeply how great a disaster had come upon humanity. It also made him more certain that they must continue their flight at once. He urged them to do so.
+
+"We have money," said the slim woman, and hesitated.
+
+Her eyes met my brother's, and her hesitation ended.
+
+"So have I," said my brother.
+
+She explained that they had as much as thirty pounds in gold, as well as a five-pound note, and suggested that with this money they might get on a train at St. Albans or New Barnet. My brother thought that was hopeless, since he had seen how furiously the people of London were fighting to get on the trains. He put forward his own idea, which was to cross Essex towards the port of Harwich and from there escape from the country altogether.

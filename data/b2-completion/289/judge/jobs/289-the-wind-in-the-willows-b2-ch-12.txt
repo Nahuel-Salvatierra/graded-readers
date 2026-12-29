@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter III: THE WILD WOOD (2/5)
+
+TEXT:
+It was a cold, still afternoon with a hard, grey sky when he slipped out of the warm sitting room into the open air. The country lay bare and completely leafless around him. He thought that he had never seen so far and so deeply into the heart of things as on that winter day. Nature was in her yearly sleep and seemed to have kicked off her bedclothes. In summer the little woods and valleys had been mysterious places to explore. Now they sadly showed all their secrets, and seemed to ask him to forgive their poverty until they could put on their rich costumes again.
+
+It was pitiful in a way, but it was also cheering, and even exciting. He was glad that he liked the country hard and plain. He had got down to its bare bones, and they were fine and strong and simple. He did not want the warm clover, the moving grasses or the heavy green curtains of the trees. So he pushed on very cheerfully towards the Wild Wood, which lay in front of him low and threatening, like a black rock in some quiet southern sea.
+
+There was nothing to alarm him when he first went in. Small branches cracked under his feet and logs made him trip. The growths on old tree stumps looked like funny faces, and startled him for a moment because they reminded him of something familiar and far away. But that was all fun, and exciting. It led him on, and he went deeper, to where there was less light. The trees bent nearer and nearer, and holes made ugly mouths at him on both sides.
+
+Everything was very still now. The darkness gathered rapidly behind him and in front of him, and the light seemed to be flowing away like water after a flood.
+
+Then the faces began.
+
+It was over his shoulder, and not clearly, that he first thought he saw a face. It was an evil little face, wide at the top and narrow at the chin, looking out at him from a hole. When he turned to face it, the thing had disappeared.
+
+He walked faster, telling himself cheerfully not to begin imagining things, or there would be no end to it. He passed another hole, and another, and another. And then, yes! No! Yes! Certainly a narrow little face with hard eyes had appeared for a second in a hole, and was gone. He hesitated, then gathered his courage and walked on with long steps. Then suddenly, as if it had been like that all the time, every hole, near and far, seemed to have its own face. There were hundreds of them, coming and going rapidly. They all looked at him with cruelty and hatred, and they were all hard-eyed and evil and sharp.
+
+If he could only get away from the holes in the banks, he thought, there would be no more faces. He turned off the path and rushed into the parts of the wood where nobody walked.
+
+Then the whistling began.
+
+It was very faint and high, and far behind him, when he first heard it, but somehow it made him hurry forward. Then, still very faint and high, it sounded far ahead of him, and made him hesitate and want to go back. As he stopped, unable to decide, it broke out on both sides. It seemed to be picked up and passed on through the whole length of the wood, to its furthest edge. Whoever they were, they were clearly awake, alert and ready! And he was alone, without a weapon, and far from any help, and the night was closing in.
+
+Then the pattering began, the sound of quick, light footsteps.
+
+At first he thought it was only falling leaves, because the sound was so light and delicate. Then, as it grew, it took on a regular rhythm, and he knew that it could only be the pat-pat-pat of little feet, still a very long way off. Was it in front or behind? It seemed to be first one, then the other, then both. It grew and multiplied, while he listened anxiously, leaning this way and that, until it seemed to be closing in on him from every side.
+
+As he stood still to listen, a rabbit came running hard towards him through the trees. He waited, expecting it to slow down, or to turn away from him in a different direction. Instead, the animal almost touched him as it rushed past, its face set and hard, its eyes staring. “Get out of this, you fool, get out!” the Mole heard the rabbit mutter as it ran round a tree stump and disappeared down a friendly hole.

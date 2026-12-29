@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IX: WAYFARERS ALL (2/7)
+
+TEXT:
+"If people would be more careful," said a field-mouse rather coldly, "and look where they're going, people wouldn't hurt themselves, and forget their manners. Mind that travel bag, Rat! You'd better sit down somewhere. In an hour or two we may be more free to attend to you."
+
+"You won't be 'free', as you call it, much before Christmas, I can see that," answered the Rat crossly, as he picked his way out of the field.
+
+He returned rather sadly to his river again. It was his faithful, steady old river, which never packed up, or left, or moved to a winter home.
+
+In the low willow bushes along the bank he noticed a swallow sitting. Soon it was joined by another, and then by a third. The birds moved restlessly on their branch and talked together in low, serious voices.
+
+"What, already?" said the Rat, walking up to them. "What's the hurry? I call it simply ridiculous."
+
+"Oh, we're not leaving yet, if that's what you mean," replied the first swallow. "We're only making plans and arranging things. We're talking it over, you know: what route we're taking this year, and where we'll stop, and so on. That's half the fun!"
+
+"Fun?" said the Rat. "Now that's just what I don't understand. Perhaps you have to leave this pleasant place, and your friends who will miss you, and the cosy homes that you've just settled into. When the time comes, I've no doubt you'll go bravely. You'll face all the trouble and discomfort and change, and pretend that you're not very unhappy. But to want to talk about it, or even think about it, before you really need to..."
+
+"No, you don't understand, naturally," said the second swallow. "First we feel it moving inside us, a sweet restlessness. Then the memories come back one by one, like pigeons flying home. They fly through our dreams at night, and they fly with us as we circle in the sky by day. One by one the smells and sounds and names of long-forgotten places gradually return and call to us. Then we are hungry to ask each other questions and compare our memories, and to be sure that it was all really true."
+
+"Couldn't you stay on for just this year?" suggested the Water Rat hopefully. "We'll all do our best to make you feel at home. You've no idea what good times we have here, while you are far away."
+
+"I tried staying on one year," said the third swallow. "I had grown so fond of the place that when the time came I waited behind and let the others go on without me. For a few weeks it was all well enough, but afterwards, oh, how long and weary the nights were! The shivering days without sun! The air was so damp and cold, and there was not an insect in a whole field of it! No, it was no good. My courage failed, and one cold, stormy night I flew away, keeping well inland because of the strong east winds. It was snowing hard as I fought my way through the passes of the great mountains. But I shall never forget the wonderful feeling of the hot sun on my back again, as I sped down to the lakes that lay so blue and calm below me, and the taste of my first fat insect! The past was like a bad dream, and the future was all happy holiday. I moved south week by week, easily and lazily, stopping as long as I dared, but always listening to the call. No, I had had my warning. I never thought of disobeying again."
+
+"Ah, yes, the call of the South, of the South!" sang the other two dreamily. "Its songs, its colours, its shining air! Oh, do you remember..." And, forgetting the Rat, they began to share their passionate memories, while he listened, fascinated, and his heart burned inside him. He knew that a feeling he had never suspected was waking in him too at last. The simple chatter of these birds, their pale, second-hand reports, had the power to make his whole body thrill with it. What would one moment of the real thing do to him, one touch of the real southern sun, one breath of its true scent?
+
+With closed eyes he dared to dream freely for a moment. When he looked again, the river seemed grey and cold as steel, and the green fields had lost their light. Then his loyal heart seemed to cry out against his weaker self, for being a traitor.
+
+"Why do you ever come back, then, at all?" he asked the swallows jealously. "What do you find to attract you in this poor, dull little country?"
+
+"And do you think," said the first swallow, "that the other call is not for us too, in its proper season? It is the call of rich meadow grass, wet orchards and warm ponds full of insects. It is the call of feeding cattle and haymaking, and of all the farm buildings standing round the House with the perfect roof for our nests."
+
+"Do you suppose," asked the second one, "that you are the only living thing that longs, with a real hunger, to hear the cuckoo's song again?"

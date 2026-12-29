@@ -1,0 +1,79 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Like Ducks To Water (2/4)
+
+TEXT:
+"I'm off to the wood-pile," she called back. "And I've promised to chop two inches off my heels."
+
+As I say, they took to it like ducks to water, except for two of them, von Inwald and Thoburn. I hardly know why Mr. von Inwald stayed. I guess it was because Mr. Jennings still hadn't decided anything final about the marriage money, and with the newspapers marrying him every day it wasn't very comfortable. Next to him, Mr. Thoburn was the unhappiest man I have ever seen. He wouldn't leave, and Doctor Barnes was carrying out his threat to take six inches off his waist. So he stopped measuring the window-frames and began measuring himself.
+
+I met him on Wednesday, the third day, coming home slowly from the military walk. He and Mr. von Inwald limped across the tennis-court and collapsed on the steps of the spring-house, while the others went on. I had been sweeping the porch, and I leaned on my broom and looked at them.
+
+"You're both looking a lot better," I said. "Not so--well, not so full of beer. How do you like it by this time?"
+
+"Fine!" answered Mr. Thoburn. "I wouldn't stay if I didn't like it."
+
+"Wouldn't you?"
+
+"But I'll tell you this, Minnie," he said, turning with a groan to look up at me. "Somebody ought to warn that young man. Human nature can bear a lot, but it can't bear everything. He's going too far!"
+
+"They like it," I said.
+
+"They think they do," he answered. "Remember my words, Minnie. If he adds another mile to the walk tomorrow, they will rebel. Kingdoms may be lost because of one more blister on a heel."
+
+Mr. von Inwald had been sitting with his feet straight out, frowning, but now he looked at me coolly.
+
+"All that keeps me here," he said, "is Minnie's lovely hair. In my mind it takes me back home, Minnie, to a lovely lady. May I have a bit of it to keep?"
+
+"You may not," I answered angrily.
+
+"Oh! The lovely lady--but never mind that. For the sake of my love for you, Minnie, find me a cigarette, like a good girl! I am miserable."
+
+"There's no tobacco on the place," I said firmly, and went on with my sweeping.
+
+"When I was a boy," Mr. Thoburn remarked, looking out thoughtfully over the snow, "we made a sort of cigarette out of corn-silk, the soft threads on an ear of corn. You don't happen to have any, do you, Minnie?"
+
+"No," I said shortly. "If you take my advice, Mr. Thoburn, you'll go back to town. You can get all the tobacco you want there, and you're wasting your time here."
+
+I looked down at him, but he was stretching out his foot and painfully moving his ankle up and down.
+
+"Am I?" he asked, looking at his foot. "Well, don't be too sure of it, Minnie. You always give me ideas, and sitting here I've just thought of something."
+
+He got up and limped off the porch, followed by Mr. von Inwald. I saw him say something to Mr. von Inwald, who threw back his head and laughed. Then they stopped, shook hands and went on again, deep in conversation. I felt uneasy.
+
+Doctor Barnes came out that afternoon with a package in his hand. He sat on the railing of the spring and watched me while I closed the windows.
+
+"You're not dressed warmly enough for this kind of thing," he remarked. "Where's that gray rabbit fur, or whatever it is?"
+
+"If you mean my chinchillas," I said, "they're in their box. Chinchilla fur is as delicate as a baby, and much harder to find. I'm warm enough."
+
+"You look it." He reached over and caught one of my hands. "Look at that! Blue nails! It's freezing in here. The rest have furs and blankets, and hot-water bottles at their feet, and you've got on a shawl. I'll bet you two dollars you aren't wearing any--er--winter underwear."
+
+"I never bet," I answered, and went on folding up the blankets.
+
+"I'd like to help," he said, "but you're so very capable, Miss Minnie--"
+
+"You might see if you can empty the slot-machine," I said. "It wouldn't work, and Mr. Moody thought it was frozen, so he's been pouring boiling water into it all afternoon. If the water stays in there and freezes, the thing will explode."
+
+He wasn't listening. He had been playing nervously with his package, and now he opened it and handed it to me, still in its paper.
+
+"It's a sweater," he said, not looking at me. "I bought it for myself and it was too small-- Oh, Minnie, I wish I could lie! I bought them for you! There's the whole lot: sweater, cap, leggings and mittens. Go on! Throw them at me!"
+
+But I didn't. I looked at them, all white and soft, and suddenly I felt how kind people had been lately, and how much I had been given: the old doctor's waistcoat buttons, Miss Pat's furs, and now this! I just buried my face in them and cried.
+
+Doctor Barnes stood by and said nothing. Some men wouldn't have understood, but he did. After a minute or so he came over and pulled the sweater out of the bundle.

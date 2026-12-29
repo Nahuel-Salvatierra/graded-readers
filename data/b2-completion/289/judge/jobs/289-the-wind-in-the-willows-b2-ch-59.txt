@@ -1,0 +1,59 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter X: THE FURTHER ADVENTURES OF TOAD (6/7)
+
+TEXT:
+Toad stepped confidently out into the road to stop the motor-car, which came along at an easy speed and slowed down as it approached the lane. Suddenly he became very pale. His heart turned to water, his knees shook, and he bent over and collapsed with a sick pain in his stomach. The unhappy animal had good reason, for this was the very car he had stolen from the yard of the Red Lion Hotel on that terrible day when all his troubles began! And the people in it were the very same people he had watched at lunch in the hotel coffee-room!
+
+He sank down in a miserable heap in the road, murmuring to himself in despair, "It's all over now! Chains and policemen again! Prison again! Dry bread and water again! Oh, what a fool I have been! Why did I go marching proudly about the country, singing songs in praise of myself and stopping people on the main road in daylight? I should have hidden until night and slipped home quietly by the back ways! Oh, unlucky Toad! Oh, unhappy animal!"
+
+The terrible motor-car came slowly nearer and nearer, until at last he heard it stop just beside him. Two gentlemen got out and walked round the trembling heap in the road. One of them said, "Oh dear, this is very sad! Here is a poor old woman who has fainted in the road. She seems to be a washerwoman, someone who washes clothes for a living. Perhaps the heat was too much for her, poor creature, or perhaps she has had no food today. Let us lift her into the car and take her to the nearest village, where she surely has friends."
+
+They gently lifted Toad into the car, supported him with soft cushions, and continued on their way.
+
+When Toad heard them talk so kindly, and knew that they had not recognised him, his courage began to return. Carefully he opened first one eye and then the other.
+
+"Look!" said one of the gentlemen. "She is better already. The fresh air is doing her good. How do you feel now, ma'am?"
+
+"Thank you kindly, sir," said Toad in a weak voice. "I'm feeling a great deal better!"
+
+"That's right," said the gentleman. "Now keep quite still and, above all, don't try to talk."
+
+"I won't," said Toad. "I was only thinking that if I could sit on the front seat, beside the driver, I would get the fresh air full in my face. Then I should soon be all right again."
+
+"What a very sensible woman!" said the gentleman. "Of course you shall." So they carefully helped Toad into the front seat beside the driver, and on they went again.
+
+Toad was almost himself again by now. He sat up, looked about him, and tried to fight the excitement and the old desires that were rising inside him. But they soon took complete control of him.
+
+"It is fate!" he said to himself. "Why fight it? Why struggle?" And he turned to the driver at his side.
+
+"Please, sir," he said, "I wish you would kindly let me try to drive the car for a little while. I've been watching you carefully, and it looks so easy and so interesting. I should like to be able to tell my friends that I had once driven a motor-car!"
+
+The driver laughed so loudly at this idea that one of the gentlemen asked what the matter was. When he heard, he said, to Toad's delight, "Well done, ma'am! I like your spirit. Let her try, and look after her. She won't do any harm."
+
+Toad eagerly climbed into the driver's seat and took the steering-wheel in his hands. He pretended to listen humbly to the instructions he was given, and then he set the car moving. At first he drove very slowly and carefully, for he was determined to be sensible.
+
+The gentlemen behind clapped their hands, and Toad heard them saying, "How well she does it! Imagine a washerwoman driving a car as well as that, the first time!"
+
+Toad went a little faster, then faster still, and faster.
+
+He heard the gentlemen call out a warning: "Be careful, washerwoman!" This annoyed him, and he began to lose his head.
+
+The driver tried to stop him, but Toad held him down in his seat with one elbow and drove on at full speed. The rush of air in his face, the hum of the engine and the light jump of the car beneath him went to his weak head like strong drink. "Washerwoman, indeed!" he shouted wildly. "Ho! ho! I am the Toad, the motor-car thief, the prison-breaker, the Toad who always escapes! Sit still, and you shall learn what driving really is, for you are in the hands of the famous, the skilful, the entirely fearless Toad!"
+
+With a cry of horror the whole party rose and threw themselves on him. "Seize him!" they cried. "Seize the Toad, the wicked animal who stole our motor-car! Tie him up, chain him, drag him to the nearest police station! Down with the dangerous Toad!"

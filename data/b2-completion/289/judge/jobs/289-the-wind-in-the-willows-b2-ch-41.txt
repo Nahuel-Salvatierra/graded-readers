@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VIII: TOAD’S ADVENTURES (1/6)
+
+TEXT:
+Toad found himself locked in a damp and evil-smelling dungeon. He knew that all the grim darkness of a medieval castle lay between him and the outer world of sunshine and good, smooth roads. He had been so happy on those roads lately, enjoying himself as if he had bought every one of them in England! Now he threw himself down at full length on the floor, wept bitter tears and gave himself up to dark despair.
+
+"This is the end of everything," he said. "At least, it is the end of the career of Toad, which is the same thing. The popular and handsome Toad, the rich and generous Toad, the Toad so free and careless and charming! How can I ever hope to be set free again? I was put in prison so justly, for stealing such a handsome motor-car in such a bold way! And I was so wildly and cleverly rude to such a number of fat, red-faced policemen!" Here his sobs choked him. "What a stupid animal I was! Now I must waste away in this dungeon, until people who were proud to say they knew me have forgotten the very name of Toad! O wise old Badger! O clever, intelligent Rat and sensible Mole! What good judgement you have, and what a knowledge of the world! O unhappy, abandoned Toad!"
+
+He passed his days and nights for several weeks with complaints like these, and he refused his meals and any snacks between them. The grim old jailer knew that Toad had plenty of money. He often pointed out that many comforts, and even luxuries, could be sent in from outside, at a price.
+
+Now the jailer had a daughter, a pleasant and good-hearted girl, who helped her father with the lighter duties of his job. She was particularly fond of animals. She had a canary, whose cage hung by day on a nail in the thick castle wall. This greatly annoyed the prisoners who liked to sleep after dinner. At night the cage stood on the sitting-room table, covered with a cloth. She also kept several black-and-white mice and a restless squirrel that ran round and round in its wheel.
+
+This kind girl pitied Toad's misery, and one day she said to her father, "Father! I can't bear to see that poor animal so unhappy, and getting so thin! Let me look after him. You know how fond of animals I am. I'll make him eat from my hand, and sit up, and do all sorts of things."
+
+Her father replied that she could do what she liked with him. He was tired of Toad, with his bad moods, his proud manner and his meanness about money. So that day she went on her kind visit and knocked at the door of Toad's cell.
+
+"Now, cheer up, Toad," she said gently as she came in. "Sit up and dry your eyes and be a sensible animal. And do try to eat a bit of dinner. See, I've brought you some of mine, hot from the oven!"
+
+It was fried cabbage and potatoes, kept warm between two plates, and its smell filled the narrow cell. The strong scent of cabbage reached Toad's nose as he lay miserable on the floor. For a moment it gave him the idea that perhaps life was not as empty and desperate as he had imagined. But still he cried and kicked his legs, and refused to be comforted. So the wise girl went away for the time being.
+
+Of course, a good deal of the smell of hot cabbage stayed behind, as it always does. Between his sobs, Toad sniffed and reflected, and gradually he began to think new and inspiring thoughts. He thought of brave knights, and poetry, and great deeds still to be done. He thought of broad meadows full of cattle, in the sun and wind, and of kitchen gardens with straight rows of herbs, and warm flowers surrounded by bees. He thought of the comforting sound of dishes being set down on the table at Toad Hall, and of chair legs scraping on the floor as everyone pulled himself close to his food.
+
+The air of the narrow cell seemed to turn pink with hope. He began to think of his friends, and how they would surely be able to do something. He thought of lawyers, and how they would have enjoyed his case, and what a fool he had been not to hire a few. Lastly, he thought of his own great cleverness, and of all that he could do if he only gave his great mind to it. And then the cure was almost complete.

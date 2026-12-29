@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter I (3/3)
+
+TEXT:
+"Minnie," he said at last, "you're a clever young woman. Maybe you have more head than heart, but that's no bad thing. And when your temper is under control, you're a CAPABLE young woman."
+
+"What has Mr. Dick done now?" I asked, growing suspicious.
+
+"Nothing. But I'm an old man, Minnie, a very old man."
+
+"Nonsense!" I exclaimed, alarmed. "You're only seventy. That's what comes of advertising that you are eighty, to show what the springs have done for you. Adding ten years to his age is enough to make a man die of it."
+
+"And if," he went on, "if anything happens to me, Minnie, I'm counting on you to do what you can for the old place. You've been here a good many years."
+
+"I have been serving water at this spring for fourteen years," I said, trying to keep my lips from trembling. "I wouldn't feel at home any place else, except perhaps in an aquarium. But don't ask me to stay here and help Mr. Dick sell the old place for a summer hotel. Because that's what he'll do."
+
+"He won't sell it," declared the old doctor grimly. "All I want is for you to promise to stay."
+
+"Oh, I'll stay," I said. "I won't promise to be pleasant, but I'll stay. Somebody will have to look after the spring. I suppose Mr. Dick thinks it comes out of the earth just as we sell it, with a whole chemist's shop in it."
+
+Well, it made the old doctor happier, and I'm not sorry I promised. But I have a joint in my right foot that throbs before rain or bad luck, and it gave a jump then. I should have known there was trouble ahead.

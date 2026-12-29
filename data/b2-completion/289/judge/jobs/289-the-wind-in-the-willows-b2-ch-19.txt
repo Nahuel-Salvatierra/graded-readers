@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IV: MR. BADGER (3/6)
+
+TEXT:
+“Well, it’s time we were all in bed,” said the Badger, getting up and fetching candles. “Come along, you two, and I’ll show you your room. And take your time tomorrow morning. You can have breakfast at any hour you please!”
+
+He led the two animals to a long room that seemed half bedroom and half storeroom. The Badger’s winter supplies, which could be seen everywhere in the house, took up half the room. There were piles of apples, turnips and potatoes, baskets full of nuts, and jars of honey. But the two little white beds on the rest of the floor looked soft and inviting. The sheets on them were rough, but they were clean and smelt beautifully of lavender. The Mole and the Water Rat took off their clothes in about thirty seconds and jumped into bed with great joy and contentment.
+
+Just as the kind Badger had told them to, the two tired animals came down to breakfast very late the next morning. They found a bright fire burning in the kitchen, and two young hedgehogs sitting on a bench at the table, eating porridge out of wooden bowls. The hedgehogs dropped their spoons, stood up, and lowered their heads respectfully as the two came in.
+
+“There, sit down, sit down,” said the Rat pleasantly, “and go on with your porridge. Where have you youngsters come from? You lost your way in the snow, I suppose?”
+
+“Yes, please, sir,” said the older of the two hedgehogs respectfully. “Little Billy here and I were trying to find our way to school. Mother said we had to go, however bad the weather was. And of course we got lost, sir, and Billy got frightened and started to cry, because he’s young and not very brave. And at last we came to Mr. Badger’s back door, and we were bold enough to knock, sir, because Mr. Badger is a kind-hearted gentleman, as everyone knows...”
+
+“I understand,” said the Rat, cutting himself some slices of bacon, while the Mole dropped some eggs into a saucepan. “And what’s the weather like outside? You needn’t call me ‘sir’ quite so much,” he added.
+
+“Oh, terribly bad, sir, and the snow is terribly deep,” said the hedgehog. “Gentlemen like you won’t be able to go out today.”
+
+“Where’s Mr. Badger?” asked the Mole, as he warmed the coffee pot in front of the fire.
+
+“The master’s gone into his study, sir,” replied the hedgehog, “and he said that he was going to be particularly busy this morning, and that nobody must disturb him for any reason.”
+
+Everyone present understood this explanation perfectly, of course. These animals are very active for six months of the year, and sleepy or actually asleep for the other six. During the sleepy months, you cannot keep saying that you are tired whenever there are things to be done. The excuse becomes boring. The animals knew very well what the Badger had really done. He had eaten a large breakfast, gone to his study, and settled himself in an armchair with his legs up on another and a red cotton handkerchief over his face. He was being “busy” in the usual way for this time of the year.
+
+The front-door bell rang loudly. The Rat, whose paws were covered in butter from his toast, sent Billy, the smaller hedgehog, to see who it was. There was a sound of heavy stamping in the hall, and soon Billy came back, followed by the Otter. The Otter threw himself on the Rat, put his arms round him and shouted a loving greeting.
+
+“Get off!” cried the Rat, with his mouth full.

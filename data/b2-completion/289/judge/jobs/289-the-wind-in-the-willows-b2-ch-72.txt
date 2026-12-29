@@ -1,0 +1,23 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XII: THE RETURN OF ULYSSES (4/4)
+
+TEXT:
+"What!" cried Toad in dismay. "Me, stay indoors and write a lot of rotten letters on a lovely morning like this? I want to go round my property, put everything and everybody in order, show myself off and have fun! Certainly not! I'll be... I'll see you... But wait a minute! Why, of course, dear Badger! What is my pleasure compared with that of others? You wish it done, and it shall be done. Go, Badger, order the Banquet, order what you like. Then join our young friends outside in their innocent laughter, and forget about me and my worries and hard work. I sacrifice this beautiful morning to duty and friendship!"
+
+The Badger looked at him very suspiciously, but Toad's honest, open face made it hard to suggest that there was any bad reason for this change of attitude. So the Badger left the room and went towards the kitchen. As soon as the door had closed behind him, Toad hurried to the writing-table. A fine idea had come to him while he was talking. He would write the invitations, and he would take care to mention his own leading part in the fight, and how he had knocked the Chief Weasel flat. He would hint at his adventures, and at all the triumphs he had to tell about. And on the blank page of each invitation he would set out a kind of programme of entertainment for the evening. He planned it out in his head, something like this:

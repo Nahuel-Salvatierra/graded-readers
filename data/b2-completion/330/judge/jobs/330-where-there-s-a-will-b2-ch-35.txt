@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: We Get A Doctor (3/3)
+
+TEXT:
+"Some people think I'm not," he answered, "but I'm on the stage. I got there from boxing for money. Boxing, the stage, and then writing for magazines--that's the usual path. Sometimes, as a kind of happy ending before the final curtain, we have dinner at the White House."
+
+I liked the man at once. It was a relief to meet somebody who was willing to tell all about himself and wasn't hiding, or using somebody else's name. I put a fresh log on the fire, and as it blazed up I saw him looking at me.
+
+"Good heavens!" he said. "Another redhead! Why, we're as alike as two carrots from the same bunch!"
+
+In five minutes I knew how old he was and where he grew up. I also knew that what he wanted more than anything on earth was a little farmhouse with chickens and a cow.
+
+"Where you can have air, you know," he said, waving his hands, which were covered with reddish hair. "Lord, in the city I'm starving for air! And when you're getting soft, you can go out and chop some wood. That's living!"
+
+Then he wanted to know what he was to do at the sanatorium, and I told him as well as I could. I didn't tell him everything, but I explained why Mr. Pierce was calling himself Carter, and about the two in the shelter-house. I had to. He knew as well as I did that three days before, Mr. Pierce had owned nothing but a folding road map, or whatever it was.
+
+"Good for old Pierce!" he said when I finished. "He's a prince, Miss Waters. If you'd seen him sending those girls back to town--well, I'll do all I can to help him. But I'm not much of a doctor. I may as well admit it, because you'll find it out soon enough."
+
+Mr. and Mrs. Van Alstyne came in just then, and Mr. Sam told him what he was expected to do. It wasn't much. He was to tell the guests how hot their baths should be, "and Minnie will help you with that," he added, and what they should and shouldn't eat. "Minnie will tell you that, too," he finished, and Mr. Barnes, DOCTOR Barnes, came over and shook my hand.
+
+"I'm perfectly willing to be first assistant," he declared. "We'll put our heads together and the result will be--"
+
+"Fire!" said Mr. Sam, and we all laughed.
+
+"Remember," Mr. Sam told him, as Doctor Barnes started out, "when you don't know what to prescribe, order a Turkish bath. The baths are to a sanatorium what the bar is to a club--they pay the bills."
+
+Well, we got it all arranged and Doctor Barnes started out, but at the door he stopped.
+
+"I say," he asked in a low voice, "nobody has babies around here, do they? The stork doesn't visit?"
+
+"Not if they see him first!" I replied grimly, and he went out.

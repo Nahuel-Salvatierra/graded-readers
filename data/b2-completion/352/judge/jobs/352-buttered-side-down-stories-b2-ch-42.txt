@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: That Home-Town Feeling (3/5)
+
+TEXT:
+"What do you call a female black sheep? I'm that. Anyway, I'd be afraid to go home, because my hair would be too much of a shock for them. They didn't see the stages in between, when it was chestnut, dark red, bright red, gold, and orange. I want to spare their feelings. The last time they saw me it was just plain brown. Where I come from, a woman who dyes her hair when it begins to turn gray is considered as good as lost. Funny, isn't it? And yet I remember the minister's wife used to wear false teeth, the kind that click. But hair is different."
+
+"Dear lady," said the blue-eyed man, "it would make no difference to your own people. I know they would be happy to see you, hair and all. One's own people..."
+
+"My family? That's just it. If the Prodigal Son in the Bible had been a daughter, they'd probably have given her an old house dress and put her to work washing dishes. You see, after Ma died my brother married, and I went to live with him and Lil. I was an ugly little thing, and it looked as if I was going to be Cinderella, but with the coach and the prince left out. Lil was the village beauty when my brother married her, and she got into the habit of leaving the hard work to me and doing only the thinking herself. One day I took twenty dollars and came to the city. Oh, I paid it back long ago, but I've never been home since. But do you know, every time I get near a news stand like this I grab the home-town paper. I'll bet I know every time my sister-in-law's sewing circle has met for the last ten years. One spring the paper said they had built a new porch, and I was just dying to write and ask them what they did with the climbing plant that used to cover the whole front of the old one."
+
+"Look here," said the man suddenly, "if it's money you need, why..."
+
+"Me! Do I look as if I'm asking for money? Now you..."
+
+"I have the finest cattle farm and ranch in seven counties," he said. "I come to Chicago once a year to sell. I've got just thirteen thousand dollars in my inside pocket, next to my ribs, this minute."
+
+The woman's eyes narrowed to two shining lines. A new look came into her face, a look that matched her hat, and heels, and gloves, and hair.
+
+"Thirteen thousand! Thirteen thous... Say, isn't it chilly on this corner? I know a kind of a restaurant just around the corner where..."
+
+"It's no use," said the sandy-haired man gently. "And I wouldn't have said that, if I were you. I was going back today on the 5:25, but I'm sick of it all. So are you, or you wouldn't have said what you just said. Listen. Let's go back home, you and I. The sight of a Navajo blanket makes me ill. The thought of those prairies makes my eyes ache. I know that if I have to eat one more meal cooked by that Chinese cook of mine, I'll do something terrible to him. Those thin western ponies aren't fit for a man to ride. Why, back home our stables were... Look here. I want to see a silver tea service with a coat of arms on it. I want to dress for dinner, and take in a girl with a white gown and smooth white shoulders. My sister cuts roses in the morning, before breakfast, in a pink dress and garden gloves. Would you believe that here, on Clark Street, with a whiskey sign overhead and the smell of the cattle yards under our noses? Oh, hell! I'm going home."
+
+"Home?" repeated the blonde lady. "Home?" The loose lines around her soft chin became firm. The light of determination glowed in her eyes.
+
+"I'll get there before you," she said. "I'm going home, too. I'll be there tomorrow. I'm dead sick of this. Who cares whether I live or die? It's just stage make-up, and blue tights, and new boarding houses, and hurrying to the theater every night and back to the room again. I want to wash some supper dishes with egg on them, and make some dough for bread, and cook a big pan of popcorn, and put a shawl over my head and run over to Millie Krause's to borrow a sewing pattern. I'm tired of this dirt and noise. I want to spend the rest of my life in a place where, when I die, they'll put a column in the paper, with a verse at the top, and all the neighbors will come in and help with the baking. Here, why, here I'd just be two lines on the advertisement page, with fifty cents extra for 'Kewaskum paper please copy.'"
+
+The man held out his hand. "Good-bye," he said, "and please excuse me if I say God bless you. I've never really wanted to say it before, so it's quite extraordinary. My name's Guy Peel."
+
+The white glove, with its too-noticeable black stitching, disappeared inside his hand.
+
+"Mine's Mercedes Meron, until today of the Morning Glory Burlesquers, the comic stage show. But from now on I'm Sadie Hayes, of Kewaskum, Wisconsin. Good-bye and, well, God bless you, too. Say, I hope you don't think I'm in the habit of talking to strange gentlemen like this."

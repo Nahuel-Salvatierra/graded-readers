@@ -1,0 +1,35 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: What She Wore (5/5)
+
+TEXT:
+"Well, he knew me right away. And he made me go out to lunch with him. A real lunch, starting with soup. It was wonderful! He asked me what I was doing. I told him I was working here, and he opened his eyes, and then he laughed and said, 'How did you get into that place?' Then he took me down to a fine little shoe shop on State Street, and it turned out that he owns it. He introduced me to everybody, and I'm going there to work next week. And the wages! Why, it's almost a salary. A fellow can hold his head up in a place like that."
+
+"When are you leaving?" asked Sophy slowly.
+
+"Monday. It seems a year away!"
+
+Sophy was late on Saturday morning. When she hurried in, her cheeks were bright red and her eyes were shining. She took off her hat and coat, and began to straighten boxes and put out shoes without looking up. She took no part in the talk and jokes of the other clerks. One of the men, who was looking for the partner of the shoe in his hand, came over to her and greeted her carelessly. Then he stared.
+
+"Well, look at this!" he called out to the others, with a rude laugh. "Stop, look, listen! Little Sophy Bright Eyes here has pulled down the window blinds."
+
+Louie turned quickly. The shameless V of Sophy's gown was filled with black lace that came right up to her little pink ears. She had got some scraps of lace from--where do they get those bits of old black lace? From some bargain counter in a basement, perhaps, where she had searched during the lunch hour. There were nine pieces in the front and seven in the back. She had sat up half the night putting them together, so that they looked like one piece if you didn't come too close. Women have a certain kind of patience and cleverness that no man has ever been able to understand.
+
+Louie looked up and saw. His eyes met Sophy's. Into his there came a look of joy and pride, as if he had fought for something great and won. Sophy saw the look. The shy question in her eyes disappeared, and a spark of defiance took its place. She threw back her head and turned to the man who had made everyone notice her dress.
+
+"Who's crazy now?" she mocked. "I always fill in the neck when it gets near autumn. My lungs are delicate. And anyway, I saw in the papers yesterday that gowns without collars are a little out of fashion for winter."

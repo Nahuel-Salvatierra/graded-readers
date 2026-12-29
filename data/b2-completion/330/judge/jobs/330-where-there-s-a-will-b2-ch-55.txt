@@ -1,0 +1,69 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Home To Roost (2/3)
+
+TEXT:
+But Mr. Pierce had been there before me. I saw his tracks in the snow. Thank heaven, it had snowed all that week, and our footprints were soon covered. When I got to the shelter-house, everything was in wild excitement. Mrs. Dick, with red cheeks, had gathered all her things on the narrow bed and was rolling them up in sheets and newspapers. But Mr. Dick was sitting on the box in front of the fire with his curly hair standing up in every direction. He had been roasting potatoes, and as I opened the door, he picked one up and poked it to see if it was done.
+
+"Damn!" he said, and dropped it.
+
+Mrs. Dick sat on the bed rolling up a pink ribbon and looked at him.
+
+"If you want to know my exact reason for insisting on moving to-night, I'll tell you," she said, paying no attention to me. "It is your bad temper."
+
+He didn't say anything, but he put his foot on the potato and smashed it.
+
+"If I had to be shut in here with you one more day," she went on, "I'd hate you."
+
+"Why the one more day?" he asked, without looking up.
+
+But she didn't answer him. She was in a terrible temper. She threw the ribbon down, came over, lifted the lid of my basket and looked in.
+
+"Ham again!" she exclaimed ungratefully. "Thanks so much for remembering us, Minnie. I suppose our dinner to-day slipped your mind!"
+
+"I wonder if you realize, Minnie," Mr. Dick said, noticing me for the first time, "what you and Sam have done by interfering. If you had left things alone, that fellow Pierce would be washing carriages in the village livery-stable where he belongs. And I would still be the owner of one piece of property, which is as good as gone this minute."
+
+"Egg salad and cheese!" said Mrs. Dick. "I'm sick of cheese. If that's the kind of supper you've been serving--"
+
+But I was in a bad mood anyhow, and I'd had enough. I stood just inside the door and told them I'd done the best I could, not for them, but because I'd promised the old doctor. If I had made mistakes, I would answer to him for them if I ever met him in the next world. Meanwhile, I was finished with the whole thing, and they could manage by themselves. I was going.
+
+Mrs. Dick listened to it all. Then she came over and put her hand on mine where it lay on the table.
+
+"You're perfectly right," she said. "I know how you have tried, and that it is all that awful Pierce's fault. You mustn't mind Mr. Carter, Minnie. He's been in that sort of mood all day."
+
+He looked at her with the most miserable face I ever saw, but he didn't say anything. She sighed, the little wretch.
+
+"We've all made mistakes," she said, "and not the least was my thinking that I--well, never mind. I suppose we will manage somehow."
+
+He got up then, his face twisted with misery.
+
+"Say it," he said. "You hate me; you shiver if I touch your hand. Oh, I don't notice much, but I saw that."
+
+"There is a very simple answer to that," she replied coolly. "You needn't touch my hand."
+
+"Stop!" I snapped. "Just stop before you say something you'll be sorry for. Of course you hate each other. I can't understand, anyhow, why two people who get married always want to go away by themselves. They get so sick of each other that they don't get over it for the rest of their lives. The only sensible honeymoon I ever heard of was when one of the chambermaids here married a farmer in the neighborhood. It was harvest time and he couldn't leave, so she went ALONE to see her family, and she said it was far better than having him with her."
+
+Mrs. Dick was setting out the supper, putting things down with a bang. Mr. Dick didn't move, although he must have been starving.
+
+"I'd advise another thing," I said. "Eat first and talk after. You'll see things differently when you've got something in your stomach."
+
+"I wish you wouldn't interfere, Minnie!" she snapped. She put down her own plate and knife and fork, but did not set a place for him. Then she went over and tried to get one of the potatoes from the fire.
+
+Well, she burned her finger, or pretended to, and I guess her solution was as good as mine, for she began to cry. When I left, he was tying the finger up with a bit of his handkerchief, and if she shivered when he kissed it, I didn't notice. They were to come up to the house after her father left in the morning. I was to dismiss all the old staff and get new ones, so that Mr. Dick could take charge and let Mr. Pierce go.
+
+I walked slowly back with my empty basket. I had only one clear thought: that I wouldn't have to cross the golf course in the snow any more. With the winter guests gone and eight weeks still until Lent, we could hardly keep going another two weeks. But I was too tired to care. I wanted to go to bed and forget.

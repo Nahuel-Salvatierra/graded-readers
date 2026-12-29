@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Homely Heroine (3/5)
+
+TEXT:
+As public stenographer at the Burke Hotel, Pearlie had to write the letters of traveling salesmen, which began: "We have received your letter of the 10th. In reply we would say..." or: "Enclosed please find, etc." There is one final proof of her plainness. None of these men ever called Pearlie "baby doll" or tried to make a date with her. Even Max Baum did not, though he was so bold that the girl at the cigar counter actually had to put him in his place. Not that Pearlie would ever have allowed it, but she had never had to scold them. During pauses in the work she used to look over her glasses, with her weak eyes, at the smart, well-dressed salesman who was reading out his list of sales. That is a habit which would make even the prettiest girl look like an owl.
+
+On the night that Sam Miller came up to talk to her, Pearlie was working late. She had promised to type a long and complicated bill for Max Baum, who travels for Kuhn and Klingman, so that he could take the nine o'clock train. The lively Max had left with a great deal of noise, and Pearlie was preparing to go home when Sam approached her.
+
+Sam had just come in from the Gayety Theater across the street, where he had gone after supper in a vain search for amusement. He had come away in disgust. A cheap-looking singer in a dirty costume, with orange hair and baby socks, had looked over the audience with a practiced eye. Attracted by Sam's good-looking blond head in the second row, she had chosen him as the target of her song. She had run up to the very edge of the stage, almost falling over, and had told Sam in song that she liked his smile, and he was just her style, and just as cute as he could be, and just the boy for her. The audience was delighted, and Sam was red with embarrassment. When she reached the chorus she had pulled out a small, round mirror and, with the help of the man who worked the lights, had thrown a miserable little spotlight on Sam's head.
+
+Ordinarily, Sam would not have minded. But that evening, in the pocket just over his heart, lay his girl's daily letter. They were to be married when Sam returned to New York from his first long trip. In the letter she had written prettily and seriously about traveling men, and traveling men's wives, and her little rules for both. After that sweet, serious, girlish letter, Sam could not enjoy the singer's efforts.
+
+As soon as possible he had escaped across the street to the hotel writing-room. There he had noticed Pearlie's good-humored, homely face. It was so different from the silly, painted face of the singer that it had attracted his homesick heart.
+
+Pearlie had taken some letters from him earlier in the day. Now, hungry for company, he walked up to her desk, just as she was covering her typewriter for the night.
+
+"Gee! This is a lonesome town!" said Sam, smiling down at her.
+
+Pearlie glanced up at him over her glasses. "I guess you must be from New York," she said. "I've heard a real New Yorker can get bored in Paris. In New York the sky is bluer, and the grass is greener, and the girls are prettier, and the steaks are thicker, and the buildings are higher, and the streets are wider, and the air is finer than any place else in the world. Aren't they?"
+
+"Oh, now," protested Sam, "stop joking! You'd be lonesome for the little old town, too, if you'd been born and brought up in it, and hadn't seen it for four months."
+
+"New to this traveling life, aren't you?" asked Pearlie.
+
+Sam blushed a little. "How did you know?"
+
+"Well, you can generally tell. The new ones don't know what to do with themselves in the evenings, and they look rebellious when they go into the dining-room. The old ones just look resigned."
+
+"You've learned a thing or two around here, haven't you? I wonder if the time will ever come when I'll accept a hotel dinner quietly, after four months of them. Why, girl, now I just eat the things that are covered up, like baked potatoes in their skins, and soft boiled eggs, and baked apples, and oranges that I can peel, and nuts."
+
+"Why, you poor kid," said Pearlie softly, her pale eyes fixed on him in motherly pity. "You shouldn't do that. You'll get so thin your girl won't know you."
+
+Sam looked up quickly. "How on earth did you know...?"
+
+Pearlie was pinning on her hat, and she spoke briefly, with the hatpins between her teeth: "You've been here two days now, and I notice you dictate all your letters except the longest one. You write that one in a corner of the writing-room all by yourself, with your cigar glowing like a hot coal, and you look up through the smoke, and grin to yourself."
+
+"Say, would you mind if I walked home with you?" asked Sam.

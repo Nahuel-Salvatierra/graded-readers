@@ -1,0 +1,29 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Maymeys From Cuba (5/5)
+
+TEXT:
+Jennie wondered if she was really seeing those things. Mutton pies! Scones! Scottish shortbread! Oat cakes! She moved closer, pushing her way through the little crowd until she stood at the edge of the counter. David the Scone Man had his back to the crowd and was turning the last oat cakes. Jennie felt strangely light and unsteady, as if she were floating. She stared straight ahead with a half-smile on her lips. Meanwhile a hand moved out, very, very slowly and cunningly. She knew that it was her own hand, but it did not seem to be part of her. It took a hot scone from the pile on the tray. Then it began to move back, more quickly now, but not quickly enough. Another hand seized her wrist. A woman's high, sharp voice (why will women do these things to each other?) said excitedly:
+
+"Say, Scone Man! Scone Man! This girl is stealing something!"
+
+There was a buzz of cries from the crowd, and people closed in around her. Faces, counter, trays, and gas stove all went spinning. Jennie fell with a crash, the warm scone still held tightly in her fingers.
+
+Just before the ambulance came, a murmur came from Jennie's white lips. It was the blonde lady of the impossible gelatines who heard it. She bent her head closer, and closer still. When she looked up at the other faces crowded around, her eyes were round with surprise.
+
+"As far as I can make out, she says her name's Mamie, and she's from Cuba. Well, isn't that amazing! I always thought they were dark-skinned."

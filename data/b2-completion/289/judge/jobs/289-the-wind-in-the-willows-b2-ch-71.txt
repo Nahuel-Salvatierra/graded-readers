@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XII: THE RETURN OF ULYSSES (3/4)
+
+TEXT:
+"Excellent animal! You deserve every praise!" said the Badger, his mouth full of chicken and trifle. "Now, there's just one more thing I want you to do, Mole, before you sit down to supper with us. I wouldn't trouble you, only I know I can trust you to get a thing done, and I wish I could say the same of everyone I know. I'd send Rat, if he wasn't a poet. I want you to take those fellows on the floor upstairs with you, and have some bedrooms cleaned and tidied and made really comfortable. See that they sweep under the beds, and put on clean sheets and pillow-cases, and turn down one corner of the covers, just as you know it ought to be done. And have a can of hot water, clean towels and fresh soap put in each room. Then you can give them a beating each, if you like, and put them out by the back door. I don't think we shall see any more of them. And then come and have some of this cold tongue. It's first-rate. I'm very pleased with you, Mole!"
+
+The good-natured Mole picked up a stick, lined up his prisoners, gave them the order "Quick march!" and led them off to the upper floor. After a time he appeared again, smiling, and said that every room was ready and perfectly clean.
+
+"And I didn't have to beat them, either," he added. "I thought, on the whole, that they had had enough beating for one night. When I suggested this to the weasels, they quite agreed with me, and said they wouldn't think of troubling me. They were full of regret, and said they were extremely sorry for what they had done, but it was all the fault of the Chief Weasel and the stoats. If they could ever do anything for us to make up for it, we only had to mention it. So I gave them a roll each, and let them out at the back, and off they ran, as hard as they could!"
+
+Then the Mole pulled his chair up to the table and attacked the cold tongue. Toad, like the gentleman he was, put aside all his jealousy and said warmly, "Thank you kindly, dear Mole, for all your trouble tonight, and especially for your cleverness this morning!"
+
+The Badger was pleased at that, and said, "There spoke my brave Toad!"
+
+So they finished their supper in great joy and satisfaction, and soon went to rest between clean sheets. They were safe in the home of Toad's ancestors, won back by great courage, excellent planning, and a proper use of sticks.
+
+The following morning Toad, who had overslept as usual, came down to breakfast shamefully late. On the table he found some egg-shells, some pieces of cold, hard toast, a coffee-pot three-quarters empty, and really very little else. This did not improve his temper, considering that, after all, it was his own house. Through the glass doors of the breakfast-room he could see the Mole and the Water Rat sitting in garden chairs out on the lawn. They were clearly telling each other stories, roaring with laughter and kicking their short legs in the air. The Badger, who was in an armchair, deep in the morning paper, merely looked up and nodded when Toad entered. But Toad knew what the Badger was like, so he sat down and made the best breakfast he could, only promising himself that he would get even with the others sooner or later.
+
+When he had nearly finished, the Badger looked up and remarked rather shortly, "I'm sorry, Toad, but I'm afraid there's a heavy morning's work in front of you. You see, we really ought to have a Banquet at once, to celebrate this affair. It's expected of you. In fact, it's the rule."
+
+"Oh, all right!" said Toad readily. "Anything to please you. Though why on earth you should want to have a Banquet in the morning I cannot understand. But you know I do not live to please myself, but only to find out what my friends want, and then try to arrange it for them, you dear old Badger!"
+
+"Don't pretend to be stupider than you really are," replied the Badger crossly, "and don't laugh and spit into your coffee while you're talking. It's bad manners. What I mean is, the Banquet will be at night, of course, but the invitations will have to be written and sent off at once, and you've got to write them. Now, sit down at that table. There are piles of letter-paper on it, with 'Toad Hall' at the top in blue and gold. Write invitations to all our friends, and if you keep at it, we shall get them out before lunch. And I'll help too, and take my share of the work. I'll order the Banquet."

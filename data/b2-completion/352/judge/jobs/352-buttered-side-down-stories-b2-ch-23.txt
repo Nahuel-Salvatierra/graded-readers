@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Kitchen Side Of The Door (4/6)
+
+TEXT:
+Work was slowing down for Miss Fink. The stream of hurrying waiters now turned toward the kitchen bar, because from this hour people would eat little and drink a lot. With nothing to do, Miss Fink found herself blinking down at the figures on the sheet in front of her. In spite of the blinking, two wet marks that did not belong in a checker's report splashed down just above the $1.75 after Henri's number. A lovely doll! And she had looked at Heiny. Well, that was to be expected. No woman could look at Heiny and feel nothing. "A lovely doll--"
+
+"Hi, Miss Fink!" It was the steward's voice. "We need you over in the bar to help Miss Sweeney check the drinks. They're coming too fast for her. The eating will be light from now on, just a little something salty now and then."
+
+So Miss Fink secretly dried her eyes and left the world of roasting, frying and boiling, with its great copper pots, glowing coals and hissing pans. She entered a little world that smelled of mint, orange and lemon peel, pineapple, cinnamon and strong alcohol. Here, instead of the noise of cooking meat, there was the hiss of soda water, the pop of corks, and the ring of ice against glass.
+
+"Hello, dearie!" said Miss Sweeney sweetly, staring hard at the red skin around Miss Fink's eyes. "Aren't you kind to come over here to the headache department and help me out! Here's the wine list. You'll probably need it. Say, who do you suppose invented New Year's Eve? They must have had a wild imagination. I'm exhausted already, and it's only two-thirty. My wrist hurts from checking so many bottles. Say, did you hear about Heiny's group?"
+
+"No," said Miss Fink evenly, and began to study the first page of the wine list, under the heading "Champagnes of Famous Years."
+
+"Well," Miss Sweeney went on in her thin, spiteful little voice, "he's been really lucky. There's a table of three, and they're drinking 1874 Imperial Crown at twelve dollars a bottle as if it were cheap beer. And every time they finish a bottle, one of the men pays for it with a brand new ten and a brand new five and tells Heiny to keep the change. Can you believe it?"
+
+"I hope," said Miss Fink pleasantly, "that the supply of 1874 will last until morning. I'd hate to see them have to drink ten-dollar wine. You there, Tony! Come back here! I may be new in this department, but I'm not stupid. You can't tell me that a gold label is a yellow label. Notice that I'm charging you another fifty cents."
+
+"Isn't he a thief!" laughed Miss Sweeney. She leaned toward Miss Fink and lowered her voice. "But I'll say this for him. If you let him get away with it now and then, he'll share the money equally with you. What? Oh, well, now, don't be so proud. The management expects it in this department. That's why they pay us so little."
+
+An unusual touch of color crept into Miss Gussie Fink's smooth cheek. It grew deeper as Heiny rushed around the corner and up to the bar. He was clearly excited, but he was hiding it, because he was too perfect a waiter to show emotion.
+
+"Not another one!" cried the bartenders all together.
+
+"Yes," answered Henri seriously, and waited while another rare bottle was brought out of the wine cellar.
+
+"Oh, Heiny!" called Miss Sweeney. "Tell us what she looks like. If I had time I'd go and look myself. From what Tony says, she must look like Maxine Elliott, the actress, only brighter."
+
+Henri turned and saw Miss Fink. A curious little expression came into his eyes. It might have been called a Heiny look. He noticed the neat clothes of his former sweetheart, and her clear skin, steady eyes and shining hair. She was looking past him, in that confusing, maddening way that angry women have. At that moment Henri seemed to lose some of his confidence. He looked a little less elegant as he took the precious bottle from the wine man's hands. He went to Miss Fink's desk and stood watching her while she checked his order. At the door he turned and looked over his shoulder at Miss Sweeney.
+
+"Some time," he said slowly, "when there are no ladies around, I'll tell you what I think she looks like."
+
+And the little glow in Miss Gussie Fink's smooth cheek became a deep red that spread from her forehead to her throat.
+
+"Oh, well," laughed Miss Sweeney, to hide her own embarrassment, "this is little Heiny's first New Year's Eve in the dining-room. Honestly, I believe he's shocked. He doesn't realize that celebrating New Year's Eve is like eating oranges. You have to forget your dignity to really enjoy it."

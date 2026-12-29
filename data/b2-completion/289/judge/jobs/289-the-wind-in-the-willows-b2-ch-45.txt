@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VIII: TOAD’S ADVENTURES (5/6)
+
+TEXT:
+Toad's misery turned into great joy as he eagerly climbed up into the cab of the engine. Of course, he had never washed a shirt in his life, and couldn't if he tried, and anyway he wasn't going to begin. But he thought: "When I get safely home to Toad Hall, and have money again, and pockets to put it in, I will send the engine-driver enough to pay for quite a lot of washing. That will be the same thing, or better."
+
+The guard waved his welcome flag, the engine-driver whistled a cheerful reply, and the train moved out of the station. As the speed increased, Toad could see real fields, trees, hedges, cows and horses, all flying past him on either side. Every minute was bringing him nearer to Toad Hall. He thought of kind friends, money in his pocket, a soft bed to sleep in and good things to eat. He thought of how everyone would praise him when he told them about his adventures and his amazing cleverness. He began to jump up and down and shout and sing bits of songs. The engine-driver was very surprised. He had met washerwomen before, now and then, but never one at all like this.
+
+They had travelled many miles, and Toad was already considering what he would have for supper when he got home. Then he noticed that the engine-driver, with a puzzled expression on his face, was leaning over the side of the engine and listening hard. Next he saw him climb onto the coal and look out over the top of the train. When he came back, the driver said to Toad: "It's very strange. We're the last train running in this direction tonight, but I'm sure that I heard another one following us!"
+
+Toad stopped his silly dancing at once. He became serious and depressed. A dull pain in the lower part of his back spread to his legs. It made him want to sit down and try desperately not to think of all the possibilities.
+
+By this time the moon was shining brightly. The engine-driver, standing firmly on the coal, could see the line behind them for a long distance.
+
+Soon he called out, "I can see it clearly now! It is an engine, on our rails, coming along very fast! It looks as if someone is chasing us!"
+
+The miserable Toad, crouching in the coal dust, tried hard to think of something to do, but without any success.
+
+"They are catching up with us fast!" cried the engine-driver. "And the engine is crowded with the strangest group of people! There are men like guards from an old castle, waving halberds, those long spears with an axe at the end. There are policemen in their helmets, waving their sticks. And there are badly dressed men in round hats, who are clearly detectives, even at this distance, waving guns and walking sticks. They are all waving, and all shouting the same thing: 'Stop, stop, stop!'"
+
+Then Toad fell on his knees among the coal and raised his joined paws. "Save me, only save me, dear kind Mr. Engine-driver," he begged, "and I will confess everything! I am not the simple washerwoman I seem to be! I have no children waiting for me, innocent or not! I am a toad, the well-known and popular Mr. Toad, who owns a great house and land. By my great courage and cleverness I have just escaped from a horrible dungeon, where my enemies had thrown me. If those fellows on that engine catch me again, it will be chains and bread and water and straw and misery once more for poor, unhappy, innocent Toad!"
+
+The engine-driver looked down at him very sternly and said, "Now tell the truth. What were you put in prison for?"
+
+"It was nothing very much," said poor Toad, turning very red. "I only borrowed a motor-car while the owners were at lunch. They didn't need it at the time. I didn't mean to steal it, really. But people, especially judges, take such a hard view of thoughtless and lively actions."
+
+The engine-driver looked very serious and said, "I'm afraid that you have been a truly wicked toad, and by rights I ought to hand you over to the law. But you are clearly in great trouble, so I will not abandon you. I don't approve of motor-cars, for one thing. And I don't like being ordered about by policemen when I'm on my own engine, for another. Besides, the sight of an animal in tears always makes me feel strange and soft-hearted. So cheer up, Toad! I'll do my best, and we may beat them yet!"

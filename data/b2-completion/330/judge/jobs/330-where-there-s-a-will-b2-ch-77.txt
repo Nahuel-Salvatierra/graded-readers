@@ -1,0 +1,57 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: A Big Night To-Night (3/3)
+
+TEXT:
+"Fire!" somebody said in a confused voice. "My dear young lady--"
+
+"Don't 'my dear young lady' me," she said angrily. "Father, Bishop, will you accept this? Why, he may jump out of the window and hurt himself! Give me the key!"
+
+Miss Summers' fingers were drumming on the door behind her, as if she was afraid I might miss it.
+
+"If he jumps out, he probably will hurt himself," Thoburn said. "It is impossible to let him out now, Miss Jennings, but if you insist, we can have a mattress placed under the window."
+
+"Thanks, Thoburn. It won't be necessary." The voice came from the outside door, and the party went silent. I unlocked my own door and looked out. Mr. Pierce was standing in the doorway, with Doctor Barnes looking over his shoulder.
+
+The people in the spring-house looked completely ashamed, and cowardly, too. They gave sick smiles and tried to look brave, and most of them tried to put down whatever they were holding and seem innocent. Think of a boy when his teacher asks him what he has in his mouth. Then imagine thirty of him, each four times as big, and you'll know how they looked.
+
+Mr. Pierce never smiled. He wouldn't let them speak a word in defense or explanation. He simply lined them up as he did at gym, and sent them, one by one, to the corner with whatever they had in their hands. He made Mr. Jennings give up a bottle of anchovies, little salty fish, that he'd pushed into his pocket, and the bishop had to come over with a cheese.
+
+And when it was all over, he held the door open and they went back to the house. They almost bent double to get past him in the doorway, although he hadn't said a dozen words. The rebellion was broken, and I knew that the discipline of Hope Springs would never be threatened again. Thoburn might as well pack and go. It was Mr. Pierce's day.
+
+Mr. von Inwald was almost the last. He stood by with a scornful smile and an open bottle of olives in his hand, watching the others go out.
+
+Mr. Pierce held the door open and looked at him.
+
+"Kindly put that bottle with the others, in the corner," Mr. Pierce said sternly.
+
+They stood staring at each other angrily.
+
+"And if I refuse?"
+
+"You know the rules here. If you refuse, there is a hotel at Finleyville."
+
+Mr. von Inwald glanced past Mr. Pierce to where Doctor Barnes stood behind him, with his damaged ear and his boxer's shoulders. Then he looked at the bottle in his hand, and from it to Miss Patty, who was standing proudly by.
+
+"I have suffered much for you, Patricia," he said, "but I refuse to be bullied any longer. I shall go to the hotel at Finleyville, and I shall take the little olives with me." He smiled unpleasantly at Mr. Pierce, whose face did not relax.
+
+He walked to the door as if he had no cares and turned, waving the bottle. "The land of the free and the home of the brave!" he said, mocking the words of the American national anthem. Then he bowed to Miss Patty and Mr. Pierce from the doorway, and put an olive into his mouth.
+
+But instantly he made a terrible face, and put a hand just in front of his left ear. He stood there a moment, twisted with pain. Then he ran out into the night, and I never saw him again.
+
+"Mumps!" exclaimed Doctor Barnes, naming the illness that makes the face swell, and he stood staring after him.

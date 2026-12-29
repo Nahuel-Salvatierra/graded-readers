@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter III: THE DAYS OF IMPRISONMENT. (2/3)
+
+TEXT:
+There was a sharp contrast between the quick, complex movements of these machines and the slow, breathless clumsiness of their masters. For days I had to tell myself again and again that it was the masters, not the machines, that were really alive.
+
+The curate was at the gap when the first men were brought to the pit. I was sitting below, curled up, listening as hard as I could. He made a sudden movement backwards, and I crouched down in terror, afraid that we had been seen. He came sliding down the rubbish and crept close to me in the darkness, unable to speak and waving his hands, and for a moment I shared his panic. His gesture suggested that he was giving up the gap to me. After a little while my curiosity gave me courage, and I got up, stepped across him and climbed up to it.
+
+At first I could see no reason for his wild behaviour. Evening had now come, and the stars were small and faint, but the pit was lit by the unsteady green fire that came from the making of the aluminium. The whole scene was a mixture of moving green light and shifting black shadows, strangely tiring to the eyes. Bats flew over and through it all, paying no attention to it. The Martians lying on the ground could no longer be seen, because the pile of blue-green powder had risen high enough to hide them. A fighting-machine, with its legs pulled in and folded so that it looked much shorter, stood across the corner of the pit. And then, among the noise of the machines, I thought I heard the faint sound of human voices. At first I refused to believe it.
+
+I crouched there, watching this fighting-machine closely. For the first time I made certain that its hood, the covered part at the top, really did contain a Martian. As the green flames rose, I could see the oily shine of his skin and the brightness of his eyes. Suddenly I heard a yell, and saw a long tentacle reach over the shoulder of the machine to the little cage on its back. Then something that was struggling violently was lifted high against the sky, a black, unclear shape against the starlight. As this black object came down again, I saw by the green light that it was a man. For an instant he was clearly visible. He was a stout, red-faced, middle-aged man, well dressed. Three days before, he must have been walking about the world, a man of some importance. I could see his staring eyes, and the light shining on his shirt buttons and watch chain. He disappeared behind the pile, and for a moment there was silence. And then the screaming began, together with a long and cheerful hooting from the Martians.
+
+I slid down the rubbish, struggled to my feet, put my hands over my ears and ran into the scullery. The curate had been crouching silently with his arms over his head. He looked up as I passed, cried out quite loudly because I was leaving him, and came running after me.
+
+That night we hid in the scullery, torn between our horror and the terrible attraction of looking out. I felt an urgent need to act, but I tried in vain to think of some plan of escape. Afterwards, during the second day, I was able to consider our position very clearly. I found that the curate was quite unable to discuss anything. This new and most terrible cruelty had robbed him of all reason and all power to think ahead. He had already sunk almost to the level of an animal.
+
+But I took firm control of myself. Once I could face the facts, I began to see that, terrible as our position was, there was still no reason to give up all hope. Our best chance was that the Martians might be using the pit only as a temporary camp. Or even if they kept it permanently, they might not think it necessary to guard it, and we might have a chance to escape. I also considered very carefully whether we could dig a way out in a direction away from the pit. But at first the danger of coming out within sight of some fighting-machine on guard seemed too great. And I would have had to do all the digging myself. The curate would certainly have been no help to me.
+
+It was on the third day, if I remember rightly, that I saw the boy killed. It was the only time that I actually saw the Martians feed. After that experience I avoided the hole in the wall for most of a day. I went into the scullery, removed the door, and spent some hours digging with my hatchet, a small axe, as silently as possible. But when I had made a hole about two feet deep, the loose earth fell in noisily, and I did not dare to continue. I lost courage, and lay down on the scullery floor for a long time, without even the will to move. After that I completely gave up the idea of escaping by digging.
+
+The Martians had made a very strong impression on me. This is clear from the fact that at first I had little or no hope that any human effort could defeat them and set us free. But on the fourth or fifth night I heard a sound like heavy guns.

@@ -1,0 +1,91 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Miss Patty Arrives
+
+TEXT:
+It was rather quiet in the spring-house that day after the old doctor left. It had started to snow, and only the regular guests came out. The old doctor had been talking about dying, and Miss Patty Jennings had gone to Mexico, just when I'd been looking forward to seeing her and her bad-tempered old father. They usually came to Hope Springs for February. So I was depressed all day. Even Mr. Moody made me nervous, feeding nickels, five-cent coins, into the slot-machine with one hand and eating dry toast with the other. After a while he grew sleepy, put a nickel in his mouth and tried to push the toast into the machine. Then he muttered something and went up to the house.
+
+I was glad to be alone. I drew a chair up to the fire and wondered what I would do if the old doctor died. I thought what a fool I'd been not to become a school-teacher, which is what I studied for.
+
+I was thinking bitterly that my experience at the spring had prepared me only to be a mermaid, when I heard someone running down the path. It was Tillie, the cook who prepared the special diets.
+
+She slammed the door behind her and threw the Finleyville evening paper at me.
+
+"There!" she said. "I've won a bar of soap from Bath-house Mike. The emperor's agreed."
+
+"Nonsense!" I snapped, and grabbed the paper. Tillie was right; the emperor HAD! I sat down and read it through. There was Miss Patty's picture in one oval and the prince's in another, with a turned-up mustache and his hand on his sword. Between them was the Austrian emperor. Tillie came and looked over my shoulder.
+
+"I'm not keen on the mustache," she said, "but the sword's beautiful. And, oh, Minnie, isn't he aristocratic? Look at his nose!"
+
+But I don't make up my mind in a hurry, and in my years of serving mineral water I'd heard enough talk about foreign marriages to make me doubtful.
+
+"I'm not so sure," I said slowly. "You can't tell anything from that kind of picture. If he was even standing beside a chair, I could judge him better. He may be only four feet tall."
+
+"Then Miss Jennings wouldn't love him," declared Tillie. "How do you suppose he makes his mustache point up like that?"
+
+"What's love got to do with it?" I demanded. "Don't be a fool, Tillie. It takes more than two pictures in a newspaper, with a red heart around them and a fat cupid above, to make a love-match. Love's a word that's used to cover a good many sins and to excuse them all."
+
+"She isn't that kind," said Tillie. "She's as sweet as she's beautiful, and you're as excited as I am, Minnie Waters. If you're not, why have you put the glass she used last winter on the top shelf, out of reach?" She went to the door and threw it open. "Thank heaven I'm not a dried-up old maid," she called back over her shoulder, "and when you've finished hugging that paper, you can send it up to the house."
+
+Well, I sat there and thought it over, because Miss Patty, or Miss Patricia, was a sort of friend of mine. The family had come to the Springs every winter for years. Many times she'd slipped away from her governess and come down to the spring-house for a chat. We'd make popcorn together by my open fire and talk about love and clothes, and even about import taxes. Miss Patty was in favor of them, which was natural, since that was how her father made his money. I was for free trade, especially in the winter, when my tips get much smaller.
+
+When she was younger, she would sit back from the fire with the corn-popper on her lap and her cheeks as red as cranberries, and say, "I DON'T know why I tell you all these things, Minnie, but Aunt Honoria's funny, and I can't talk to Dorothy; she's too young, you know. Well, HE said--" Only every winter it was a different "he."
+
+In my drawer I'd kept all the articles about her entry into society, and her winter in Washington, when people said she was engaged to the president's son. One magazine told how Mr. Jennings had got his money by robbing widows and orphans, and showed the little house where Miss Patty was born, as if she'd had anything to do with it. And now I was cutting out the picture of her and the prince, and the article underneath, which told how many castles she'd have. I don't mind saying I was crying a little, for I couldn't get used to the idea. Suddenly the door closed softly and I heard a movement behind me. When I turned, it was Miss Patty herself. She saw the picture immediately and stopped just inside the door.
+
+"YOU, TOO," she said. "And we've come all this distance to get away from just that."
+
+"Well, I won't talk about it," I replied. I didn't hold out my hand, since she was almost a princess, but she leaned right over and kissed me. I could hardly believe it.
+
+"Why won't you talk about it?" she insisted, catching me by the shoulders and holding me away from her. "Minnie, your eyes are as red as your hair!"
+
+"I don't approve of it," I said. "You might as well know it now as later, Miss Patty. I don't believe in mixed marriages. I had a cousin who married a Jewish man. He made the children promise to follow the Talmud, and she tried to raise them with the Bible, and the poor things are so confused that it's sad."
+
+She turned a little red at that, but she sat down and picked up the article.
+
+"He's much better looking than that, Minnie," she said seriously, "and he's a good Catholic. But if that's the way you feel, we'll not talk about it. I've had enough trouble at home as it is."
+
+"I guess from that your father isn't crazy about it," I remarked, getting her a glass of spring water. The papers had been full of how Mr. Jennings had refused to let the prince into his house when he was in America the summer before.
+
+"Certainly he's crazy about it--almost insane!" she said, and smiled at me in her old way over the top of the glass. Then she put it down and came over to me. "Minnie, Minnie," she said, "if you only knew how I've wanted to get away from the newspapers and the gossips, and come to this smelly little spring-house, and talk things over with a red-haired, sharp-tongued, bad-tempered spring-house girl--!"
+
+And with that I began to cry, and she came into my arms like a baby.
+
+"You're all I've got," I repeated, over and over, "and you're going to live in a country where they make women pull carts with dogs, and you'll never hear an English word from morning to night."
+
+"Nonsense!" She gave me a little shake. "He speaks English as well as I do. And now we're going to stop talking about him. You're worse than the newspapers." She took off her coat and hat, went into my closet and began to search for the popcorn. "Oh, how glad I am to get away," she called out to me. "We're supposed to have gone to Mexico; even Dorothy doesn't know. Where's the pop-corner or the corn-popper or whatever you call it?"
+
+She was as happy as a child to have escaped the reporters and the people she knew. She sat down on the floor in front of the fire and began to drop the corn into the popper, as if she'd done it only the day before.
+
+"I guess you're safe enough here," I said. "It's always quiet in January. There are only a few long-term patients and the husbands who come for the weekend, except for a travelling salesman now and then who drives up from Finleyville. It's too early for tired society girls, and the men with bad livers don't come until late March, after the season of big dinners is over. It will be pretty quiet for a while."
+
+At that minute the door was thrown open, and Bath-house Mike staggered in.
+
+"The old doctor!" he gasped. "He's dead, Miss Minnie. He died just now in the hot room in the bath-house! One minute he was shouting at me for something or other, and the next--I thought he was asleep."
+
+Something that had been heavy in my chest all afternoon suddenly seemed to burst, and I felt faint all over. But I didn't lose my head.
+
+"Does anybody know yet?" I asked quickly. He shook his head.
+
+"Then he didn't die in the bath-house, Mike," I said firmly. "He died in his bed, and you know it. If people learn that he died in the hot room, I'll send the coroner after you, and he looks into every sudden death."
+
+Miss Patty was standing by the railing of the spring. I got my shawl and started out after Mike, and she followed.
+
+"If the guests ever hear about this, they'll all run away," I said. "Start any excitement in a sanatorium, and every one of them will dip his thermometer in hot water and swear he's got a fever!"
+
+And we hurried to the house together.

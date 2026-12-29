@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter X: THE FURTHER ADVENTURES OF TOAD (5/7)
+
+TEXT:
+The gipsy complained terribly, and declared that a few more deals of that sort would ruin him. But in the end he pulled a dirty canvas bag out of the depths of his trouser pocket, and counted out six shillings and sixpence into Toad's paw. Then he disappeared into the caravan for a moment, and returned with a large iron plate and a knife, fork and spoon. He tipped up the pot, and a glorious stream of hot, rich stew poured onto the plate. It was, indeed, the most beautiful stew in the world, being made of partridges, pheasants, chickens, hares, rabbits, guinea-fowl, and one or two other things. Toad took the plate on his lap, almost crying, and ate, and ate, and ate, and kept asking for more, and the gipsy never refused him. He thought that he had never eaten such a good breakfast in all his life.
+
+When Toad had eaten as much stew as he thought he could possibly hold, he got up and said goodbye to the gipsy, and took an affectionate farewell of the horse. The gipsy, who knew the riverside well, told him which way to go, and he set out on his travels again in the best possible spirits. He was, indeed, a very different Toad from the animal of an hour ago. The sun was shining brightly, his wet clothes were quite dry again, and he had money in his pocket once more. He was getting near home and friends and safety. Best of all, he had had a large, hot, nourishing meal, and he felt big, and strong, and carefree, and sure of himself.
+
+As he walked along cheerfully, he thought of his adventures and escapes, and how he had always managed to find a way out when things seemed at their worst. His pride began to grow inside him. "Ho, ho!" he said to himself, as he marched along with his chin in the air. "What a clever Toad I am! There is surely no animal equal to me for cleverness in the whole world! My enemies shut me up in prison, with guards all around me, watching me night and day. I walk out through them all, by pure ability and courage. They chase me with railway engines, and policemen, and revolvers. I snap my fingers at them, and vanish, laughing, into space. I am, unfortunately, thrown into a canal by a woman with a fat body and a very evil mind. What of it? I swim ashore, I seize her horse, I ride off in triumph, and I sell the horse for a whole pocketful of money and an excellent breakfast! Ho, ho! I am The Toad, the handsome, the popular, the successful Toad!"
+
+He became so full of himself that he made up a song in his own praise as he walked, and sang it at the top of his voice, though there was no one to hear it but him. It was perhaps the most conceited song that any animal ever composed.
+
+The world has had many great heroes, he sang, as the history books show, but not one of them was as famous as Toad. The clever men at Oxford know everything there is to know, but not half as much as intelligent Mr Toad. When the animals sat in Noah's Ark and cried, who encouraged them by saying that there was land ahead? It was Mr Toad. When the whole army saluted on the road, was it for the King, or for Kitchener, the famous general? No, it was for Mr Toad. And when the Queen sat sewing at the window with her ladies, she cried, "Look! Who's that handsome man?" and they answered, "Mr Toad."
+
+There was a great deal more of the same sort, but it was too dreadfully conceited to be written down. These are some of the milder verses.
+
+He sang as he walked, and he walked as he sang, and grew prouder every minute. But his pride was soon to have a serious fall.
+
+After some miles of country lanes he reached the main road. As he turned into it and looked along its white length, he saw something coming towards him. It was a tiny spot that turned into a dot and then into a larger shape, and then into something very familiar. A double note of warning, which he knew only too well, fell on his delighted ear.
+
+"This is more like it!" said the excited Toad. "This is real life again! This is once more the great world that has missed me for so long! I will call out to them, my brothers of the wheel, and tell them a story, of the sort that has been so successful until now. They will give me a lift, of course, and then I will talk to them some more. And perhaps, with luck, it may even end with me driving up to Toad Hall in a motor-car! That will show Badger!"

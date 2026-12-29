@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter III (1/3)
+
+TEXT:
+A WILL
+
+Well, we got the poor old doctor moved back to his room and had one of the maids find him there. I sent a telegram to Mrs. Van Alstyne, who was Mr. Dicky Carter's sister and was on her honeymoon in South Carolina. The Van Alstynes came back at once, in very bad tempers. We held the funeral from the preacher's house in Finleyville, so as not to upset the sanatorium guests any more than necessary. Even so, a few left, but about twenty of the long-term patients stayed, and it looked as if we might be able to keep going.
+
+Miss Patty sent to town for a black veil for me, and even went to the funeral. It took my mind off my troubles to think who was holding my hand and comforting me. Toward the end of the service she wiped her eyes with her handkerchief, and I was almost overcome, since she was, so to speak, standing in the shadow of a throne.
+
+After it was all over, the relatives gathered in the sun parlor of the sanatorium to hear the will. There were the Van Alstynes and about twenty more from the city, who had stayed on without paying.
+
+Well, the old doctor left me the buttons from his best evening waistcoat and his favorite copy of Gray's Anatomy, the famous medical book. I couldn't exactly set up a home with my share of the property, but when the lawyer read that part aloud and a grin went around the room, I jumped angrily out of my chair.
+
+"Maybe you think I'm disappointed," I said. I looked hard at the family, who weren't making much effort to seem sad, and at the staff standing around the door. "Maybe you think it's funny to see an unmarried woman get a set of waistcoat buttons and a medical book. Well, he bought those buttons in London on his wedding trip, and the book's the one he read himself to sleep with every night for twenty years. I'm proud to get them."
+
+Mr. Van Alstyne touched me on the arm.
+
+"Everybody knows how loyal you've been, Minnie," he assured me. "Now sit down like a good girl and listen to the rest of the will."
+
+"While I'm standing, I might as well say something else," I said. "I know what's in that will, but I had nothing to do with it, Mr. Van Alstyne. He wrote it while I was in bed with influenza last spring."
+
+They thought that was funny, but a few minutes later they weren't so cheerful. You see, the sanatorium was a very fine piece of property, with a deer park and a golf course. We'd had plenty of offers to buy it for a summer hotel, but the doctor and I had both been against it. That was one of the reasons for the will.
+
+The whole estate was left to Dicky Carter, who hadn't been able to come because he was in bed with mumps, the illness that makes your face and neck swell. The family sat up and nodded at one another, or raised their hands in surprise, but when they heard there was a condition, they breathed more easily.
+
+Mr. Dick had to take charge of the sanatorium one week after the reading of the will, and not a day later. He had to stay there for two months without a day off. If at the end of that time the place was being run successfully and could show that it hadn't lost money, the entire property became his forever. If he failed, it was to be sold and the money given to charity.
+
+You would have to know Richard Carter to understand the excitement the will caused. Most of us, I think, like the sort of person we've never dared to be ourselves. The old doctor had gone to bed at ten o'clock all his life and got up at seven, and so he had a secret fondness for the one grandson who often didn't go to bed at all. Twice, to my knowledge, Dicky Carter ran away from school when he was in his teens, and twice his grandfather kept him hidden for a week in the shelter-house on the golf course. Naturally, when Mr. Van Alstyne and I had to hide him again, which comes later in the story, he went to the old shelter-house like a dog to its kennel. Only this time--but that comes later, too.
+
+Well, the family went back to town full of angry talk, and I carried my waistcoat buttons and my Anatomy out to the spring-house and had a good cry. There was a man named Thoburn who was crazy to have the property as a summer hotel. Every time I shut my eyes, I could see "Thoburn House" over the front door and children sailing paper boats in the mineral spring.
+
+Sure enough, the next afternoon Mr. Thoburn drove out from Finleyville with a suitcase, and before he'd taken off his overcoat, he came out to the spring-house.
+
+"Hello, Minnie," he exclaimed. "Does the old man's ghost come back to put drugs in the spring, or do you do it?"
+
+"I don't know what you are talking about, Mr. Thoburn," I answered sharply. "If you don't know that this spring has its origin in--"

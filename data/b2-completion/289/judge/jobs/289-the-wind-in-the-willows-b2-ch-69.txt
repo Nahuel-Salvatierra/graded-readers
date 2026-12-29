@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XII: THE RETURN OF ULYSSES (1/4)
+
+TEXT:
+When it began to grow dark, the Rat, looking excited and mysterious, called them back into the parlour. He stood each of them beside his own little pile of equipment and began to dress them for the coming expedition. He was very serious and thorough about it, and it took a long time. First, there was a belt to go round each animal, then a sword to put into each belt, and then a cutlass, a short curved sword, on the other side to balance it. After that came a pair of pistols, a policeman's stick, several sets of handcuffs, some bandages and plasters, and a flask and a sandwich box.
+
+The Badger laughed good-humouredly and said, "All right, Ratty! It amuses you and it doesn't hurt me. But I'm going to do everything I have to do with this stick here."
+
+But the Rat only said, "Please, Badger! You know I wouldn't like you to blame me afterwards and say I had forgotten anything!"
+
+When everything was ready, the Badger took a covered lantern in one paw and his great stick in the other. "Now then, follow me!" he said. "Mole first, because I'm very pleased with him; Rat next; Toad last. And listen, Toady! Don't chatter as much as usual, or you'll be sent back, and I mean it!"
+
+Toad was so anxious not to be left out that he accepted this lowest position without a word of complaint, and the animals set off. The Badger led them along the river for a little way, and then suddenly swung himself over the edge into a hole in the bank, a little above the water. The Mole and the Rat followed silently and got into the hole safely, just as the Badger had done. But when it was Toad's turn, of course he managed to slip and fall into the water with a loud splash and a cry of alarm. His friends pulled him out, quickly rubbed him down and squeezed the water from his clothes, comforted him, and set him on his feet. But the Badger was seriously angry, and told him that the next time he made a fool of himself he would certainly be left behind.
+
+So at last they were in the secret passage, and the attack had really begun!
+
+It was cold, dark, damp, low and narrow, and poor Toad began to shiver, partly from fear of what might be ahead, and partly because he was wet through. The lantern was far in front, and he could not help falling behind a little in the darkness. Then he heard the Rat call out in a warning voice, "Come on, Toad!" He was suddenly terrified of being left alone in the dark, and he "came on" with such a rush that he knocked the Rat into the Mole and the Mole into the Badger. For a moment all was confusion. The Badger thought they were being attacked from behind. As there was no room to use a stick or a sword, he pulled out a pistol, and was about to put a bullet into Toad. When he found out what had really happened, he was very angry indeed, and said, "Now this time that tiresome Toad shall be left behind!"
+
+But Toad began to cry, and the other two promised to be responsible for his good behaviour. At last the Badger calmed down, and the group moved on. Only this time the Rat came last, with a firm grip on Toad's shoulder.
+
+So they felt their way slowly along, with their ears up and their paws on their pistols, till at last the Badger said, "We ought to be almost under the Hall by now."
+
+Then suddenly they heard a confused murmur of sound. It seemed far away, and yet nearly over their heads, as if people were shouting and cheering, stamping on the floor and hammering on tables. All Toad's nervous fears returned, but the Badger only remarked calmly, "They are having a lively time, those Weasels!"
+
+The passage now began to slope upwards. They went on a little further, and then the noise broke out again, quite clear this time, and very close above them. "Hooray! Hooray! Hooray!" they heard, and the stamping of little feet on the floor, and the ringing of glasses as little fists banged on the table.
+
+"What a time they're having!" said the Badger. "Come on!"
+
+They hurried along the passage till it came to an end, and they found themselves under the trap-door, a small door in the floor above, which led up into the butler's pantry.
+
+There was such a tremendous noise in the banqueting-hall that there was little danger of anyone hearing them. The Badger said, "Now, boys, all together!" and the four of them put their shoulders to the trap-door and pushed it open. They helped each other up, and found themselves standing in the pantry. Only one door now separated them from the hall, where their enemies were drinking and celebrating, suspecting nothing.

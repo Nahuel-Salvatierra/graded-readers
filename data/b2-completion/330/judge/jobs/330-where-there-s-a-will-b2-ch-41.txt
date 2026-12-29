@@ -1,0 +1,79 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XVI (2/2)
+
+TEXT:
+"Fasting!" The doctor laughed. "Too much feasting! He has as fine a case of indigestion as I've seen for some time. He's giving a performance that's almost theatrical."
+
+Well, he insisted it was indigestion, although I argued that it wasn't possible. He wanted ipecac, a medicine that makes people vomit.
+
+"I haven't seen a medical book for years," he declared, "but I have a memory system that never fails. Ipecac and colic, or stomach pain, both end with 'c'. I'll never forget that pair. The rule was beaten into me, and the medicine poured into me, when I was a child."
+
+Well, the pharmacy was locked, and we couldn't find a key to fit it. When I suggested mustard and warm water instead, he jumped at the idea.
+
+"Fine!" he said. "Perhaps I should serve the spring water and you should take my job! Lead the way to the kitchen."
+
+Although it was only midnight, there was nobody about. There was a low light in the hall behind the office, but the rest was dark. We bumped our way through the diet kitchen and into the scullery, the little room for washing dishes, and then found we had no matches. I went back for some. When I returned, Doctor Barnes was standing just inside the diet kitchen door.
+
+"Sh!" he whispered. "Come into the scullery. The kitchen is dark, but there is somebody in there, feeling his way around and striking matches. I suppose you don't have burglars in this part of the world?"
+
+Well, somebody had broken into Timmons' candy store a week before and stolen a box of chewing gum and a hundred postcards, and I told him so in a whisper.
+
+"Anyhow, it isn't the chef," I said. "He's had a fight with the bath man and is in bed with a cut hand and a black eye, and nobody else has any business here."
+
+We went into the scullery on our toes in the dark. Just then somebody knocked over a kettle in the kitchen, and it hit the stove with a crash. Whoever was there swore, and it was not Francois, who expresses his feelings mostly in French. This was English.
+
+There is a little window between the two rooms, as well as a door, and it was open about an inch. We couldn't see anything, but we could hear a man moving around. Once he struck a match, but it went out. He said "Damn!" again, and began to feel his way toward the scullery.
+
+Doctor Barnes happened to touch my hand, and he patted it as if to tell me not to be frightened. Then he crept toward the scullery door and waited there.
+
+It swung open slowly, but he waited until it had closed again and the man was in the room. Then he yelled and jumped, and there was the sound of a fall. I was trembling so much that I could hardly strike the match. When I did, there was Mr. Dick lying flat on the floor with the doctor sitting on him.
+
+"Mr. Dick!" I gasped, and dropped the match.
+
+"Something hit me!" Mr. Dick said weakly.
+
+When I had lit a candle and explained to Doctor Barnes that it was a mistake, he got off Mr. Dick and let him up. The doctor was as confused as Mr. Dick, and almost as angry.
+
+We put Mr. Dick in a chair and gave him some water. When he had got his breath, for the doctor was heavy, he said he had been looking for something to eat.
+
+"Hang it, Minnie," he exclaimed, "we're starving! There are enough of you here to see that we are fed. We haven't had a bite since lunch!"
+
+"But I thought you had the basket," I explained. "I left it at the spring-house, and when I went back it was gone."
+
+"So that was it!" he answered.
+
+Then he explained. At about supper time, they had seen a man secretly carrying a basket through the snow to the deer park. It was getting dark, but they watched from the window. He put the basket through the barbed-wire fence and then crawled after it. Just inside, he sat down on a log, opened the basket and began to eat. He was still there when it got too dark to see him.
+
+"If that was our dinner," Mr. Dick finished furiously, "I hope he choked to death on it."
+
+Doctor Barnes laughed quietly.
+
+"He didn't," he said, "but he has the worst case of indigestion in seven counties."
+
+Well, I got the mustard and water ready, with Mr. Dick standing by and hoping that Mr. Biggs would die before he got it. Then I filled a basket for the shelter-house. I put out the light, and he took the basket and started out, but he came back in a hurry.
+
+"There's somebody outside talking," he said.
+
+I went to the door with him and listened.
+
+"The sooner the better," Mike, the bath man, was saying. "I'm no good while I have it on my mind."
+
+And Mr. Thoburn answered: "Tomorrow is too soon. They're not in the mood yet. Perhaps the day after. I'll let you know."
+
+I didn't get to sleep until almost morning. Then I dreamed that Mr. Pierce was shouting "Hypocrites!" at all the people in the sanatorium and threatening to throw glasses of mustard and warm water at them.

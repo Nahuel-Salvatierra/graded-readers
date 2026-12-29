@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter X: THE FURTHER ADVENTURES OF TOAD (1/7)
+
+TEXT:
+The front door of the hollow tree faced east, so Toad woke at an early hour. This was partly because of the bright sunlight streaming in on him, and partly because his toes were extremely cold. They made him dream that he was at home in bed, in his own handsome room with the Tudor window, on a cold winter's night. In his dream, his blankets had got up, complaining that they couldn't stand the cold any longer, and had run downstairs to the kitchen fire to warm themselves. He had followed them on bare feet, along miles and miles of icy stone passages, arguing with them and begging them to be reasonable. He would probably have woken much earlier if he had not slept for some weeks on straw over a stone floor, and almost forgotten the friendly feeling of thick blankets pulled up round his chin.
+
+Sitting up, he rubbed his eyes first and his complaining toes next. For a moment he wondered where he was, and looked round for the familiar stone wall and the little window with bars. Then, with a leap of the heart, he remembered everything: his escape, his flight, and the chase. He remembered, first and best of all, that he was free!
+
+Free! The word and the thought alone were worth fifty blankets. He was warm from end to end as he thought of the jolly world outside. It was waiting eagerly for him to make his triumphant entrance, ready to serve him, and anxious to help him and keep him company, as it always had been in the old days before his misfortunes. He shook himself and combed the dry leaves out of his hair with his fingers. Then he marched out into the comfortable morning sun, cold but confident, hungry but hopeful. All the fears of yesterday had been driven away by rest and sleep and cheerful sunshine.
+
+He had the world all to himself, that early summer morning. The wet woodland was lonely and still as he walked through it, and the green fields beyond the trees were his own to do as he liked with. When he reached the road, it seemed, in all that loneliness, to be looking anxiously for company, like a lost dog. Toad, however, was looking for something that could talk, and tell him clearly which way he ought to go. It is all very well to follow a road wherever it leads when you have a light heart, a clear conscience and money in your pocket, and nobody is searching the country to drag you off to prison again. The practical Toad cared very much indeed where it led, and he could have kicked the road for its helpless silence when every minute was important to him.
+
+The quiet country road was soon joined by a shy little brother in the shape of a canal, which took its hand and wandered along trustfully by its side, but was just as silent towards strangers. "Bother them!" said Toad to himself. "But, anyhow, one thing's clear. They must both be coming from somewhere, and going to somewhere. You can't argue with that, Toad, my boy!" So he marched on patiently by the water's edge.
+
+Round a bend in the canal came a solitary horse, walking heavily and leaning forward as if in anxious thought. From the ropes on its collar stretched a long line, pulled tight, but dipping with each step, and the far end of it dripped drops like pearls. Toad let the horse pass, and stood waiting to see what fate was sending him.
+
+With a pleasant swirl of quiet water, a barge, a long flat canal boat, slid up beside him. Its brightly painted side was level with the towpath, the path where the horse walked. The only person on it was a big, stout woman wearing a linen sun hat, with one strong arm resting on the tiller, the bar used for steering.
+
+"A nice morning, ma'am!" she remarked to Toad, as she drew level with him.
+
+"I dare say it is, ma'am!" replied Toad politely, walking along the path beside her in his washerwoman's clothes. "I dare say it is a nice morning for people who aren't in terrible trouble, like me. Here's my married daughter, sending me an urgent message to come to her at once. So off I come, not knowing what may be happening, but fearing the worst, as you will understand, ma'am, if you're a mother, too. And I've left my business to look after itself. I'm in the washing business, you must know, ma'am. And I've left my young children to look after themselves, and you never saw a naughtier set of little devils, ma'am. And I've lost all my money, and lost my way, and as for what may be happening to my married daughter, why, I don't like to think of it, ma'am!"
+
+"Where does your married daughter live, ma'am?" asked the barge-woman.
+
+"She lives near the river, ma'am," replied Toad. "Close to a fine house called Toad Hall, that's somewhere in this area. Perhaps you may have heard of it."
+
+"Toad Hall? Why, I'm going that way myself," replied the barge-woman. "This canal joins the river some miles further on, a little above Toad Hall, and then it's an easy walk. Come along in the barge with me, and I'll give you a lift."

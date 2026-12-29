@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Leading Lady (3/4)
+
+TEXT:
+"My goodness!" cried Pearlie in horror, and she got to her feet as quickly as any woman can who weighs two hundred pounds. "It's supper time, and I've got a pile of letters an inch thick to get out! I'd better reduce that before I begin on my hips. But say, I've had a lovely time."
+
+The leading lady held on to her. "You've saved my life. Why, I forgot all about being hot and lonely and a couple of thousand miles from New York. Must you go?"
+
+"I've got to. But if you promise you won't laugh, I'll make a date for this evening that will give you a new experience, anyway. There's going to be a strawberry social, a party to raise money, on the lawn of our minister's house. I've got a booth there. Take off that kimono, and put on a thin dress and those curls and some powder, and I'll introduce you as my friend, Miss Evans. You don't look like an Evans, but this is a Methodist church strawberry festival. If I told them that you're the leading lady of the 'Second Wife' company, they'd throw my booth out of the church."
+
+"A strawberry social!" gasped the leading lady. "Do they still have them?" She did not laugh. "Why, I used to go to strawberry festivals when I was a little girl in--"
+
+"Careful! You'll be giving away your age, and, anyway, you don't look it. Strawberry socials haven't changed much. You'd better bathe your eyes in eau de cologne, or whatever it is they're always putting on them in books. See you at eight."
+
+At eight o'clock Pearlie's thump-thump sounded again, and the leading lady ran to the door as before. Pearlie stared. This was no hot, tired creature with tears on her face and an ugly striped kimono. It was a remarkably pretty woman in a thin white dress over a pink slip. The leading lady knew a thing or two about the gentle art of makeup!
+
+"That just goes to show," remarked Pearlie, "that you must never judge a woman in a kimono or a bathing suit. You look nineteen. Say, I forgot something downstairs. Just get your handkerchief and powder cloth together and meet me in my little office next to the lobby, will you? I'll be ready for you."
+
+Downstairs she called the thin bell-boy. "Go outside and tell Sid Strang I want to see him, will you? He's on the bench with the baseball crowd."
+
+Pearlie had not seen Sid Strang outside. She did not need to. She knew he was there. On summer evenings after supper, all the young men in our town dress up in their pale gray suits and lavender-striped shirts. Then they stroll down to the Burke House, buy a cigar, and sit on the benches in front of the hotel to talk about baseball and watch the girls go by. It is astonishing how many of our girls have letters to mail after supper. You would think that they must write furiously all afternoon to produce so many.
+
+Sid obeyed. He reached the door of Pearlie's little office just as the leading lady came down the stairs, with a glittering scarf hanging over her arm. It was an impressive entrance.
+
+"Why, hello!" said Pearlie, looking up from her typewriter as though Sid Strang were the last person in the world she expected to see. "What do you want here? Ethel, this is my friend, Mr. Sid Strang, one of our most promising young lawyers. His neckties always match his socks. Sid, this is my friend, Miss Ethel Evans, of New York. We're going over to the strawberry social at the minister's house. I don't suppose you'd care to go?"
+
+Mr. Sid Strang gazed at the leading lady in the white dress with the pink slip, the V-shaped neck, and the glittering scarf. Then he turned to Pearlie.
+
+"Why, Pearlie Schultz!" he said, as if she had hurt him. "How can you ask? You know what a strawberry social means to me! I haven't missed one in years!"
+
+"I know it," replied Pearlie, with a grin. "You feel the same way about the Thursday evening prayer meeting too, don't you? You can walk over with us if you want to. We're going now. Miss Evans and I have got a booth."
+
+Sid walked. Pearlie led them firmly past the rows of gray suits and lavender and pink shirts on the benches in front of the hotel. As the leading lady came into view, the gray suits stopped talking about baseball, sat up, and paid attention. Pearlie had known all those elegant young men since they were small. In those days their summer clothes were a pair of their father's old trousers, badly cut down, and a plain shirt that was wet from the swimming hole. So she called out cheerfully:
+
+"We're going over to the strawberry festival. I expect to see all you boys there, giving a little something for the new church carpet."

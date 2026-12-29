@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IV: MR. BADGER (4/6)
+
+TEXT:
+"I thought I would find you here all right," said the Otter cheerfully. "They were all very alarmed along the River Bank when I arrived this morning. Rat had not been home all night, and neither had Mole. Something dreadful must have happened, they said, and of course the snow had covered up all your tracks. But I knew that when people were in trouble they usually went to Badger, or else Badger heard about it somehow. So I came straight here, through the Wild Wood and the snow! It was wonderful, coming through the snow as the red sun was rising and shining against the black tree trunks! As I went along in the silence, every now and then a mass of snow suddenly slid off the branches with a flop, and made me jump and run for cover. Snow castles and snow caves had appeared from nowhere in the night, and snow bridges, terraces and walls too. I could have stayed and played with them for hours.
+
+"Here and there great branches had been torn off by the weight of the snow, and robins hopped about on them in their proud, lively way, just as if they had done it themselves. A line of wild geese passed high above me in the grey sky, and a few large black birds circled over the trees, looked around, and flew off home in disgust. But I met no sensible creature who could give me any news. About halfway across, I found a rabbit sitting on a tree stump, cleaning his silly face with his paws. He was very frightened when I crept up behind him and put a heavy paw on his shoulder. I had to hit him lightly on the head once or twice to get any sense out of him at all. In the end he told me that one of the rabbits had seen Mole in the Wild Wood last night. Everyone in the burrows was talking about it, he said. Mole, Mr. Rat's special friend, was in serious trouble. He had lost his way, and 'They' were out hunting and were chasing him round and round.
+
+"'Then why didn't any of you do something?' I asked. 'You may not be very clever, but there are hundreds and hundreds of you, big, strong fellows, as fat as butter. Your burrows run in all directions, and you could have taken him in and made him safe and comfortable, or at least tried to.' 'What, us?' was all he said. 'Do something? Us rabbits?' So I hit him again and left him. There was nothing else I could do. Anyway, I had learnt something, and if I had been lucky enough to meet any of 'Them', I would have learnt something more. Or they would."
+
+"Weren't you at all, er, nervous?" asked the Mole. Some of yesterday's terror came back to him when the Wild Wood was mentioned.
+
+"Nervous?" The Otter showed a shining set of strong white teeth as he laughed. "I'd make them nervous if any of them tried anything with me. Here, Mole, be a good fellow and fry me some slices of ham. I'm terribly hungry, and I have a lot to say to Ratty here. I haven't seen him for ages."
+
+So the kind Mole cut some slices of ham, told the young hedgehogs to fry them, and went back to his own breakfast. Meanwhile the Otter and the Rat put their heads together and eagerly talked about river matters. That kind of talk is endless, and runs on and on like the river itself.
+
+A plate of fried ham had just been emptied and sent back for more when the Badger came in, yawning and rubbing his eyes. He greeted them all in his quiet, simple way, and asked kindly how each of them was. "It must be nearly lunchtime," he said to the Otter. "You'd better stay and have it with us. You must be hungry on this cold morning."
+
+"I certainly am!" replied the Otter, winking at the Mole. "The sight of these greedy young hedgehogs filling themselves with fried ham makes me feel absolutely starving."
+
+The hedgehogs were just beginning to feel hungry again after their porridge and their hard work at the frying pan. They looked up shyly at Mr. Badger, but did not dare to say anything.
+
+"Now, you two youngsters go home to your mother," said the Badger kindly. "I'll send someone with you to show you the way. You won't want any dinner today, I'm sure."
+
+He gave them a sixpence each and a pat on the head, and they went off, waving their caps and bowing with great respect.
+
+Soon they all sat down to lunch together. The Mole found himself next to Mr. Badger. The other two were still deep in river gossip, and nothing could turn them away from it, so he took the opportunity to tell Badger how comfortable and homely it all felt to him.
+
+"Once you are well underground," he said, "you know exactly where you are. Nothing can happen to you, and nothing can reach you. You're completely your own master, and you don't have to ask anybody's advice or care what they say. Things go on just the same above your head, and you let them, and don't worry about them. When you want to, up you go, and there the things are, waiting for you."

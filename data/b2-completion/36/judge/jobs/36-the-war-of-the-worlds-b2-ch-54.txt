@@ -1,0 +1,33 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter II: WHAT WE SAW FROM THE RUINED HOUSE. (4/5)
+
+TEXT:
+The Martians had what seems to have been an organ of hearing, a single round drum at the back of the head-body. Their eyes could see much as ours do, except that, according to Philips, blue and violet looked black to them. It is commonly supposed that they communicated by sounds and by movements of their tentacles. This is stated, for instance, in the pamphlet I have already mentioned. It is a clever piece of work, but it was put together in a hurry, clearly by someone who had not seen the Martians in action. Until now it has been the main source of information about them.
+
+Now, no living human being saw as much of the Martians at work as I did. I do not praise myself for what was only an accident, but it is a fact. And I say that I watched them closely time after time. I have seen four, five and once six of them slowly performing the most complicated operations together without any sound or gesture. Their strange hooting always came just before feeding. It never changed its note, and I believe it was not a signal in any sense, but only the breathing out of air before they began to suck in blood. I can claim at least a basic knowledge of psychology, and in this matter I am as firmly convinced as I am of anything. The Martians exchanged thoughts without any physical means. I came to believe this in spite of my own strong earlier opinions. Before the Martian invasion, as an occasional reader may remember, I had written quite angrily against the theory of telepathy, the idea that one mind can speak directly to another.
+
+The Martians wore no clothing. Their ideas of decoration and good manners were naturally different from ours. They were clearly much less sensitive to changes of temperature than we are, and changes of air pressure do not seem to have seriously affected their health either. But although they wore no clothes, they added to their natural bodies in other artificial ways, and this was what made them so much greater than human beings. We have our bicycles and roller skates, our Lilienthal gliders for flying through the air, our guns and sticks and so on. But we are only at the beginning of the evolution that the Martians have completed. They have become almost nothing but brains. They wear different bodies according to their needs, just as we wear suits of clothes, or take a bicycle when we are in a hurry or an umbrella when it is wet.
+
+Perhaps nothing about their machines is more surprising to us than one curious fact. The main feature of almost all human machines is missing: there is no wheel. Among all the things they brought to Earth, there is no sign that they ever used wheels. One would have expected them at least in their methods of travel. In this connection, it is curious to notice that even on Earth Nature has never discovered the wheel, or has preferred other solutions.
+
+It is hard to believe that the Martians did not know of the wheel, but if they did know of it, they avoided it. They also made very little use of the fixed pivot, a central point around which a part turns in a circle. Almost all the joints of their machines have a complicated system of sliding parts that move over small, beautifully curved surfaces.
+
+While I am speaking of such details, there is another remarkable thing. The long levers of their machines are in most cases moved by a sort of artificial muscle, made of discs inside an elastic cover. When an electric current passes through these discs, they are pulled closely and powerfully together. This was how the machines came to move so much like animals, which was so striking and disturbing to the humans who saw them. There were many of these artificial muscles in the crab-like handling-machine that I watched unpacking the cylinder when I first looked out of the gap. It seemed far more alive than the real Martians. They lay beyond it in the sunset light, breathing with difficulty, waving their useless tentacles and moving weakly after their long journey across space.
+
+I was still watching their slow movements in the sunlight, and noting each strange detail of their shape, when the curate reminded me of his presence by pulling violently at my arm. I turned to see an angry face, and silent lips whose meaning was clear. He wanted the gap, which was only big enough for one of us to look through. So I had to stop watching them for a time while he enjoyed that privilege.

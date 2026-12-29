@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IV: MR. BADGER (1/6)
+
+TEXT:
+They waited patiently for what seemed a very long time, stamping their feet in the snow to keep them warm. At last they heard slow, dragging footsteps coming towards the door from the inside. The Mole said to the Rat that it sounded like someone walking in slippers that were too large for him and worn down at the back. This was clever of the Mole, because that was exactly what it was.
+
+They heard someone pull back the bolt, and the door opened a few inches, enough to show a long nose and a pair of sleepy, blinking eyes.
+
+“Now, the very next time this happens,” said a rough and suspicious voice, “I shall be extremely angry. Who is it this time, disturbing people on such a night? Speak up!”
+
+“Oh, Badger,” cried the Rat, “let us in, please. It’s me, Rat, and my friend Mole, and we’ve lost our way in the snow.”
+
+“What, Ratty, my dear little man!” cried the Badger, in quite a different voice. “Come in, both of you, at once. Why, you must be frozen. Well, I never! Lost in the snow! And in the Wild Wood, too, and at this time of night! But come in.”
+
+The two animals fell over each other in their hurry to get inside, and heard the door shut behind them with great joy and relief.
+
+The Badger wore a long dressing gown, and his slippers were indeed very worn at the back. He carried a candle in his paw and had probably been on his way to bed when they rang. He looked down at them kindly and patted both their heads. “This is not the sort of night for small animals to be out,” he said, like a father. “I’m afraid you’ve been up to some of your tricks again, Ratty. But come along, come into the kitchen. There’s an excellent fire there, and supper and everything.”
+
+He moved slowly on in front of them, carrying the light. They followed him, touching each other with their elbows in excitement, down a long, dark and, to tell the truth, rather shabby passage. It led into a sort of central hall. From there they could just see other long passages like tunnels, mysterious and without any clear end. But there were doors in the hall as well, solid, comfortable-looking doors made of oak. The Badger threw open one of these, and at once they found themselves in the glow and warmth of a large kitchen lit by a fire.
+
+The floor was made of old red brick. A fire of logs burnt in the wide fireplace, between two attractive corner seats built into the wall, well away from any cold air. Two long wooden seats with high backs faced each other on either side of the fire, for guests who enjoyed company. In the middle of the room stood a long, plain wooden table with benches down each side. At one end of it, where an armchair stood pushed back, were the remains of the Badger’s simple but generous supper. Rows of perfectly clean plates shone from the shelves at the far end of the room. From the wooden beams above hung hams, bunches of dried herbs, nets of onions, and baskets of eggs.
+
+It seemed a place where heroes could celebrate properly after a victory. Tired farm workers could sit there in large numbers and celebrate the end of the harvest with laughter and song. Or two or three friends with simple tastes could sit as they pleased, and eat and smoke and talk in comfort. The red brick floor smiled up at the smoky ceiling, and the oak seats, shiny from long use, exchanged cheerful looks with each other. The plates on the shelves grinned at the pots, and the merry firelight played over everything.
+
+The kindly Badger pushed them down onto a seat to warm themselves at the fire, and told them to take off their wet coats and boots. Then he brought them dressing gowns and slippers. He washed the Mole’s shin himself with warm water and covered the cut with a plaster, until the whole thing was just as good as new, if not better. Now they were warm and dry at last, with the light all around them and their tired legs resting up in front of them. Behind them they could hear the promising sound of plates being put on the table. To these two animals, safe after the storm, the cold Wild Wood outside seemed miles and miles away, and everything they had suffered in it was like a half-forgotten dream.

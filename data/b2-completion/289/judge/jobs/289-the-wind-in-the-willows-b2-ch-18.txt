@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IV: MR. BADGER (2/6)
+
+TEXT:
+When at last they were thoroughly warm, the Badger called them to the table, where he had been busy preparing a meal. They had felt pretty hungry before. But when they actually saw the supper, everything looked so attractive that the only question was what to attack first, and whether the other things would kindly wait until they had time for them. Conversation was impossible for a long time. When it slowly began again, it was that unfortunate sort of conversation that comes from talking with your mouth full. The Badger did not mind that sort of thing at all. Nor did he take any notice of elbows on the table, or everybody speaking at once. As he did not go into society himself, he had the idea that these things didn’t really matter. (We know, of course, that he was wrong, because they do matter very much, though it would take too long to explain why.)
+
+He sat in his armchair at the head of the table, and nodded seriously from time to time as the animals told their story. He did not seem surprised or shocked at anything, and he never said, “I told you so,” or, “Just what I always said.” He never remarked that they ought to have done this, or ought not to have done that. The Mole began to feel very friendly towards him.
+
+At last supper was really finished. Each animal felt as full as he could safely be, and by this time he didn’t care at all about anybody or anything. They gathered round the glowing remains of the great wood fire, and thought how pleasant it was to be sitting up so late, and so independent, and so full. After they had chatted for a time about things in general, the Badger said warmly, “Now then! Tell us the news from your part of the world. How’s old Toad getting on?”
+
+“Oh, from bad to worse,” said the Rat seriously. The Mole, who was lying back on a seat and enjoying the firelight, with his heels higher than his head, tried to look properly sad. “He had another crash only last week, and a bad one,” the Rat went on. “You see, he insists on driving himself, and he’s hopelessly bad at it. If he would only employ a decent, steady, well-trained animal, pay him good wages, and leave everything to him, he’d be all right. But no, he’s convinced that he was born to be a driver, and nobody can teach him anything, and all the rest follows from that.”
+
+“How many has he had?” asked the Badger gloomily.
+
+“Crashes, or cars?” asked the Rat. “Oh, well, after all, it’s the same thing with Toad. This is the seventh. As for the others, you know that coach-house of his, where the carriages used to be kept? Well, it’s full, literally full up to the roof, with pieces of motor-cars, none of them bigger than your hat! That explains the other six, as far as anyone can explain them.”
+
+“He’s been in hospital three times,” added the Mole, “and as for the fines he’s had to pay, it’s simply awful to think about.”
+
+“Yes, and that’s part of the trouble,” continued the Rat. “Toad’s rich, we all know, but he’s not a millionaire. And he’s a hopelessly bad driver, and he pays no attention to law and order. He’ll be killed or ruined, one of the two, sooner or later. Badger! We’re his friends. Shouldn’t we do something?”
+
+The Badger thought hard for a while. “Now listen!” he said at last, rather severely. “Of course you know I can’t do anything now?”
+
+His two friends agreed, because they quite understood his point. According to the rules of good manners among animals, no animal is ever expected to do anything difficult, or heroic, or even fairly active during the quiet season of winter. All of them are sleepy, and some are actually asleep. All are kept in by the weather, more or less. And all are resting from hard days and nights, when every muscle has been severely tested.
+
+“Very well then!” continued the Badger. “But when the year has really turned, and the nights are shorter, there comes a time when you wake up halfway through them. You feel restless, and want to be up and doing things by sunrise, if not before. You know!”
+
+Both animals nodded seriously. They knew!
+
+“Well, then,” the Badger went on, “we, that is, you and me and our friend the Mole here, will take Toad firmly in hand. We’ll accept no nonsense at all. We’ll bring him back to reason, by force if necessary. We’ll make him be a sensible Toad. We’ll... You’re asleep, Rat!”
+
+“Not me!” said the Rat, waking up suddenly.
+
+“He’s been asleep two or three times since supper,” said the Mole, laughing. He himself was feeling quite awake and even lively, though he didn’t know why. The reason, of course, was that he had been born and brought up underground, so the Badger’s house suited him exactly and made him feel at home. The Rat, however, slept every night in a bedroom whose windows opened on a windy river, so he naturally found the air still and heavy.

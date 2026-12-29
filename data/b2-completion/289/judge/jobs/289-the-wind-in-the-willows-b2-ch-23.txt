@@ -1,0 +1,33 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter V: DULCE DOMUM (1/7)
+
+TEXT:
+The sheep ran close together against the fence, blowing through their thin noses and stamping their delicate front feet. Their heads were thrown back, and a light steam rose from the crowded sheep pen into the frosty air. The two animals hurried past in high spirits, talking and laughing a great deal. They were returning across country after a long day out with Otter. They had been hunting and exploring on the wide hills where some of the streams that fed their own River had their first small beginnings. Now the short winter day was coming to an end, and they still had some distance to go. They had been walking across the ploughed fields without a path when they heard the sheep and went towards them. Now they found a track leading from the sheep pen, which made walking much easier. It also answered that small questioning voice which all animals carry inside them, and which was clearly saying, "Yes, quite right; this leads home!"
+
+"It looks as if we're coming to a village," said the Mole rather doubtfully, and he began to walk more slowly. The track had become a path, and then a lane, and now it had led them to a proper, well-made road. The animals did not like villages. Their own paths, though many animals used them, went their own way and took no notice of churches, post offices or pubs.
+
+"Oh, never mind!" said the Rat. "At this time of year they're all safely indoors by now, sitting round the fire. Men, women and children, dogs and cats and all. We'll slip through all right, without any trouble or unpleasantness. We can have a look at them through their windows if you like, and see what they're doing."
+
+The quick darkness of mid-December had already covered the little village as they came near it, walking softly over a first thin fall of powdery snow. They could see little except squares of dark orange-red on either side of the street, where the firelight or lamplight of each cottage shone out into the dark world. Most of the low windows had no blinds. The people inside were sitting round the tea table, busy with some work, or talking and laughing and moving their hands. Each of them had the natural grace of people who do not know that they are being watched, a grace that even a skilled actor finds hardest to copy. The two spectators moved as they liked from one little theatre to another. They were far from home themselves, and there was a kind of longing in their eyes as they watched a cat being stroked, or a sleepy child being picked up and carried off to bed. In another house a tired man stretched and knocked out his pipe on the end of a burning log.
+
+But there was one little window where they felt the sense of home most strongly. Its blind was pulled down, so that it was only a pale square of light in the night. It showed them a small, curtained world within walls, where the larger, harder world of Nature outside was shut out and forgotten. Close against the white blind hung a birdcage. Its dark shape was so clear that they could recognise every wire and every bar, and even yesterday's lump of sugar. On the middle bar sat a fluffy little bird with its head tucked deep into its feathers. It seemed so near that they could easily have stroked it, if they had tried. Even the delicate tips of its feathers were drawn clearly on the bright blind. As they looked, the sleepy little fellow moved uneasily, woke, shook himself and raised his head. They could see his tiny beak open as he yawned in a bored sort of way. He looked round, and then settled his head into his back again, while his feathers slowly became perfectly still. Then a bitter wind hit the backs of their necks, and a small sting of frozen rain on the skin woke them as if from a dream. They realised that their toes were cold and their legs tired, and that their own home was still a long, weary way off.
+
+Beyond the village, the cottages suddenly ended, and on either side of the road they could smell the friendly fields again through the darkness. They prepared themselves for the last long part of the journey, the part that leads home. We know that it must end, some time, with the noise of the door handle, the sudden firelight, and the sight of familiar things that greet us like travellers returning from far across the sea.
+
+They walked on steadily and silently, each of them thinking his own thoughts. The Mole's were mostly about supper. It was completely dark, and as far as he knew this was all strange country to him, so he was following obediently behind the Rat and leaving him to find the way. As for the Rat, he was walking a little way ahead, as he usually did, with his shoulders bent and his eyes fixed on the straight grey road in front of him. So he did not notice poor Mole when suddenly the call reached him, and hit him like an electric shock.

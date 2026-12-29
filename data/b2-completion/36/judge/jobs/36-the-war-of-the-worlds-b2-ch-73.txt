@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IX: WRECKAGE. (1/3)
+
+TEXT:
+And now comes the strangest thing in my story. Yet perhaps it is not completely strange. I remember, clearly, coldly and vividly, everything that I did that day until the moment when I stood crying and praising God on the top of Primrose Hill. And then I forget.
+
+I know nothing about the next three days. I have learned since then that I was not the first person to discover the defeat of the Martians. Several other wanderers like me had already discovered it on the previous night. One man, the first, had gone to the central post office at St. Martin's-le-Grand. While I was hiding in the cab drivers' hut, he had managed to send a telegram to Paris. From there the joyful news had flashed all over the world. A thousand cities, which had been frozen with terrible fear, suddenly lit up all their lights in wild celebration. They already knew about it in Dublin, Edinburgh, Manchester and Birmingham when I was standing on the edge of the pit.
+
+I have heard that men were already crying with joy, shouting, and stopping their work to shake hands. They were preparing trains to go to London, even from places as near as Crewe. The church bells, which had been silent for two weeks, suddenly caught the news, until bells were ringing all over England. Thin-faced, untidy men on bicycles raced along every country lane. They shouted to starving, staring, hopeless people that they had been saved when no one expected it. And then there was the food! Across the English Channel, across the Irish Sea and across the Atlantic, corn, bread and meat were rushing to help us. All the ships in the world seemed to be going towards London in those days.
+
+But I have no memory of all this. I wandered about, a man out of his mind. When I came to myself, I was in the house of some kind people. They had found me on the third day, wandering, crying and talking wildly in the streets of St. John's Wood. They have told me since then that I was singing some mad, silly song about "The Last Man Left Alive! Hurrah! The Last Man Left Alive!" I would very much like to express my gratitude to these people, but I may not even give their name here. Although they had troubles of their own, they took on the burden of looking after me. They gave me shelter and protected me from myself. Apparently they had learned something of my story from me during those lost days.
+
+When my mind was steady again, they told me very gently what they had learned about the fate of Leatherhead, where I had left my wife. Two days after I was trapped in the ruined house, a Martian had destroyed the town and every person in it. He had swept it away without any reason, it seemed, as a boy might crush an ant hill, simply because he had the power to do it.
+
+I was a lonely man, and they were very kind to me. I was a lonely man and a sad one, and they were patient with me. I stayed with them for four days after my recovery. All that time I felt a vague but growing desire to look once more at whatever remained of the little life that had seemed so happy and bright in my past. It was only a hopeless wish to feed my own misery. They advised me not to go, and they did all they could to turn my mind away from this unhealthy idea. But at last I could resist it no longer. I promised faithfully to return to them, and I admit that I said goodbye to these friends of four days with tears. Then I went out again into the streets that had recently been so dark, strange and empty.
+
+They were already busy with people who had returned. In some places there were even shops open, and I saw a public drinking fountain with running water.
+
+I remember how bright the day seemed, as if it were laughing at me, as I went back on my sad journey to the little house at Woking. I remember how busy the streets were, and how full of life everything around me was. There were so many people everywhere, occupied with a thousand activities, that it seemed impossible that a large part of the population had been killed. But then I noticed how yellow the skin of the people was, how long and untidy the men's hair was, and how large and bright their eyes were. I saw too that every other man was still wearing dirty rags. All their faces seemed to have one of two expressions: either wild joy and energy, or serious determination.
+
+Except for the expression on the faces, London seemed to be a city of homeless people. The local church offices were giving bread, sent to us by the French government, to anyone who came. The few horses were so thin that their ribs showed. Tired, worn-looking volunteer policemen with white badges stood at the corner of every street. I saw little of the damage done by the Martians until I reached Wellington Street, and there I saw the red weed climbing over the stone supports of Waterloo Bridge.

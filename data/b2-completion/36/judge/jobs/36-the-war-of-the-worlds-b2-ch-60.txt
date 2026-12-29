@@ -1,0 +1,57 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter V: THE STILLNESS.
+
+TEXT:
+Before I went into the pantry, I first fastened the door between the kitchen and the scullery, the small back room where dishes were washed. But the pantry was empty; every scrap of food had gone. Apparently, the Martian had taken it all on the previous day. At that discovery I despaired for the first time. I had no food and nothing to drink on the eleventh or the twelfth day.
+
+At first my mouth and throat were painfully dry, and I could feel my strength leaving me. I sat about in the darkness of the scullery, hopeless and miserable. I could think only of eating. I thought I had become deaf, because the noises of movement that I was used to hearing from the pit had stopped completely. I did not feel strong enough to crawl silently to the peephole, or I would have gone there.
+
+On the twelfth day my throat was so painful that I took the risk of alarming the Martians. I used the creaking rainwater pump that stood by the sink, and got two glasses of dirty, blackened water. This refreshed me greatly, and I felt braver when no curious tentacle came to investigate the noise of my pumping.
+
+During these days I thought a great deal about the curate, the young priest who had hidden with me, and about the way he had died. My thoughts wandered and never reached any conclusion.
+
+On the thirteenth day I drank some more water. I slept lightly, and had confused thoughts of eating and of vague, impossible plans of escape. Whenever I slept, I dreamt of horrible ghostly shapes, of the death of the curate, or of magnificent dinners. But, asleep or awake, I felt a sharp pain that drove me to drink again and again. The light that came into the scullery was no longer grey, but red. To my disturbed imagination it seemed the colour of blood.
+
+On the fourteenth day I went into the kitchen. I was surprised to find that the leaves of the red weed, the strange plant the Martians had brought with them, had grown right across the hole in the wall. They turned the half-light of the place into a deep red gloom.
+
+Early on the fifteenth day I heard a curious but familiar series of sounds in the kitchen. I listened, and recognised the sniffing and scratching of a dog. Going into the kitchen, I saw a dog's nose pushing in through a gap among the red leaves. This surprised me greatly. When he smelled me, he gave a short bark.
+
+I thought that if I could persuade him to come in quietly, I might be able to kill and eat him. In any case, it would be wise to kill him, in case he attracted the attention of the Martians.
+
+I crept forward, saying "Good dog!" very softly, but he suddenly pulled back his head and disappeared.
+
+I listened. I was not deaf, but the pit was certainly still. I heard a sound like the beating of a bird's wings, and a rough croaking, but that was all.
+
+For a long while I lay close to the peephole, not daring to move aside the red plants that covered it. Once or twice I heard a faint patter, like the feet of the dog running here and there on the sand far below me. There were more birdlike sounds, but nothing else. At last, encouraged by the silence, I looked out.
+
+In one corner a crowd of crows hopped and fought over the skeletons of the dead people whom the Martians had consumed. Apart from them, there was not a living thing in the pit.
+
+I stared about me, hardly believing my eyes. All the machinery had gone. There was a big mound of greyish-blue powder in one corner, and there were some bars of aluminium in another. Except for these, the black birds and the skeletons of the dead, the place was just an empty circular pit in the sand.
+
+Slowly I pushed myself out through the red weed, and stood on the mound of broken stone and brick. I could see in every direction except behind me, to the north, and there were no Martians, nor any sign of them. The pit dropped straight down from my feet, but a little way along, the rubble formed a slope that I could climb to the top of the ruins. My chance of escape had come. I began to tremble.
+
+I hesitated for some time. Then, in a burst of desperate courage, and with my heart beating violently, I climbed to the top of the mound in which I had been buried so long.
+
+I looked about again. To the north, too, no Martian could be seen.
+
+When I had last seen this part of Sheen in daylight, it had been a long, irregular street of comfortable white and red houses, with plenty of shady trees between them. Now I stood on a mound of smashed bricks, clay and gravel. A great number of red plants, shaped like cactuses and as high as my knees, had spread over it, and not a single plant from our own Earth grew there to compete with them. The trees near me were dead and brown, but further away a network of red threads was climbing the stems that were still alive.
+
+The neighbouring houses had all been wrecked, but none had been burned. Their walls still stood, sometimes as high as the second floor, with smashed windows and broken doors. The red weed grew wildly in their roofless rooms. Below me was the great pit, with the crows struggling over the remains in it. A number of other birds hopped about among the ruins. Far away I saw a thin, hungry cat creep along a wall, keeping low, but there was no trace of human beings.
+
+After my long imprisonment, the day seemed dazzlingly bright, and the sky was a glowing blue. The red weed covered every piece of empty ground, and a gentle breeze kept it softly swaying. And oh, the sweetness of the air!

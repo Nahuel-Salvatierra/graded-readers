@@ -1,0 +1,35 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IX: WAYFARERS ALL (6/7)
+
+TEXT:
+By this time their meal was over. The Seafarer was refreshed and strengthened, his voice was richer, and his eyes were very bright. He filled his glass with red wine from the South and leaned towards the Water Rat. While he talked, he looked at the Water Rat so strongly that the Water Rat could not look away. His eyes were grey-green, like the stormy seas of the North. The red wine shone in the glass and made the Rat think of the warm South. It seemed to invite anyone who was brave enough to go there. The grey eyes and the red wine completely fascinated him, and he felt that he had no power to move. He forgot the quiet world around them.
+
+And the wonderful talk went on and on. Sometimes it hardly seemed to be speech at all, but music. The Rat seemed to hear sailors singing as they pulled up the anchor. He seemed to hear the ropes of a ship humming in a wild north-east wind. He heard the song of a fisherman who was pulling in his nets at sunset, under an orange sky. He heard guitar music from a boat. Then he seemed to hear the wind, first quiet and sad, then loud and angry, then quiet again as it blew softly past the sails. With the wind came the hungry cries of the sea birds. He could hear the waves breaking softly on the beach, and the small stones moving under the water.
+
+Then it became speech again. With a beating heart, the Rat listened to adventures in a dozen seaports, with their fights, escapes, friendships and brave deeds. He imagined that he was there himself. He searched islands for treasure, fished in calm, shallow water near the shore and slept all day on warm white sand. He heard about fishing in deep seas, and about great numbers of silver fish caught in nets a mile long. He heard about sudden dangers, such as the noise of waves on rocks on a night without a moon, or a big ship suddenly appearing out of the fog above them. He heard about the happy return home, when the ship came round the last point of land and the sailors saw the harbour lights. Groups of people were waiting in the dark beside the water. There was a cheerful shout, and the heavy rope splashed into the water. Then the sailors walked up the steep little street towards the warm, comforting light of windows with red curtains.
+
+The Rat felt as if he was dreaming, although he was awake. Finally, it seemed to him that the Adventurer had risen to his feet. But he was still speaking, and his sea-grey eyes were still fixed on the Rat.
+
+"And now," he was saying softly, "I take to the road again, travelling south-west for many a long and dusty day. At last I shall reach the little grey sea town I know so well, which stands on one steep side of the harbour. There you can look through dark doorways and see stone steps going down. Great pink flowers hang over them. At the bottom of the steps you see the bright blue water. The little boats tied to the old sea wall are painted as brightly as those I climbed in and out of when I was a child. The salmon jump when the tide comes in, and crowds of smaller fish swim and play near the beaches. Night and day, the great ships pass the windows, on their way to their places in the harbour or out to the open sea.
+
+"Sooner or later, ships from every country with a coast arrive there, and one day the ship I choose will drop its anchor. I shall take my time and wait, until at last the right one is ready for me in the middle of the harbour, heavy with goods, her front pointing towards the sea. I shall get on board quietly, by boat or along a rope. And then one morning I shall wake to the song and heavy steps of the sailors, and the cheerful noise of the anchor chain coming in. We shall open the first sails, the white houses on the harbour side will move slowly past us, and the voyage will have begun! As the ship moves towards the open sea, the sailors will open all her sails. Then, once we are outside the harbour, great green waves will hit her sides as she leans in the wind, pointing South!
+
+"And you, you will come too, young brother, for the days pass and never return, and the South still waits for you. Take the Adventure, answer the call, now, before it is too late! You only have to close the door behind you and take one happy step forward, and you will leave your old life and begin a new one! Then some day, a long time from now, when your adventures are over, walk home here if you like. You can sit down by your quiet river with many fine memories for company. You can easily catch up with me on the road, for you are young, and I am growing old and walk slowly. I will take my time, and look back, and at last I will surely see you coming, eager and happy, and ready for the South!"
+
+The voice grew quieter and quieter, until there was silence. The Water Rat could not move. He stared after the Sea Rat, and at last he saw only a small, distant spot on the white road.

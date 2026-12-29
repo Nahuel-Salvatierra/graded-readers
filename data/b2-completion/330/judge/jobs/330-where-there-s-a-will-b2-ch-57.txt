@@ -1,0 +1,73 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Back To Nature (1/3)
+
+TEXT:
+We gave them a good supper, and Mr. Pierce ordered red wine to be served without extra charge. By eight o'clock they were all in a better mood. When they had gathered in the lobby, Miss Summers gave an imitation of the actress Marie Dressler doing the dance of Salome. Now and then somebody would look out and say it was still snowing. Remembering the cold railroad station, they would move closer to the fire and insist that they would go as soon as the road was cleared.
+
+But except for Mr. von Inwald, not one of them really wanted to go. As Doctor Barnes said over the news stand, each side was pretending and neither would admit it, and the side with the most nerve would win.
+
+"And, oh, my aunt!" he said. "What a sweet nature that von Inwald has! Watch him going up and banging his head against the wall!"
+
+Everybody was charmed with the Salome dance, especially at the end. Miss Summers drew the cover off a meat dish she had been dancing around, and there was Arabella sitting on her back legs, with a card tied to her neck. The card said that at eleven there would be a clambake, a supper of baked shellfish, in the kitchen for all the guests.
+
+(The clambake was my idea, but the dog, of course, was Miss Summers'. I never saw a woman so full of ideas, although it seems that what should have been on the dish was the head of somebody or other.)
+
+Just after the dance I saw Mr. von Inwald talking to Miss Patty. He had been unpleasant all evening, and now he looked like a devil. She stood facing him with her head thrown back and her fingers twisting her ruby ring. I guessed that she was mainly surprised, because people were usually pleasant to her. He left her in a rage, bumped into Arabella and kicked her. Miss Patty went white, but Miss Summers stayed calm. She picked up the howling dog and stood in front of Mr. von Inwald.
+
+"Perhaps you didn't notice," she said sweetly, "but you kicked my dog."
+
+"Why don't you keep her out of the way?" he growled, and they stood staring angrily at each other.
+
+"Under the circumstances, Arabella," Miss Summers said--and everybody was listening--"we can only take back Mr. von Inwald's invitation to the kitchen."
+
+"Thank you, I had not intended to go," he said furiously, and he went out onto the porch, slamming the door behind him. Mr. Jennings looked up from his game of chess by the fire and nodded at Miss Summers.
+
+"Serves him right for his temper!" he said.
+
+"Checkmate!" said the bishop.
+
+Mr. Jennings turned and stared angrily at the board. Then with one sweep of his arm he threw all the chessmen on the floor. As Tillie said later, it would be a pity to spoil two houses with Mr. von Inwald and Mr. Jennings. If they were in the same family, they could be angry with each other.
+
+Miss Patty came down to the news stand and pretended to look for a magazine. I reached over and stroked her hand.
+
+"Don't take it too hard, dear," I said. "He's upset to-night, and maybe he isn't well. Men are like babies. If their stomachs are all right and have plenty in them, they're pleasant enough. In my experience, a bad-tempered man is a sick man."
+
+"I don't think he is sick, Minnie," she said, and her voice shook. "I--I think he is just dev--devilish!"
+
+Well, I thought that too, so I just stroked her hand, and after a minute she got her color again.
+
+"It is hard for him," she said. "He thinks this is all vulgar and American, and--oh, Minnie, I want to get away, and yet what shall I do without you to keep me sensible?"
+
+"You'll be a long way off soon," I said, touching the ring under my hand.
+
+"I wish you could come with me," she said, but I shook my head.
+
+"Here is one dog that isn't going to sit under any rich man's table and howl for crumbs," I answered. "If he kicked ME, I'd bite him."
+
+At eleven o'clock we had the clambake with beer in the kitchen, and Mr. von Inwald came, after all. They were really very cheerful, all of them. Doctor Barnes insisted that Senator Biggs must not go without food any longer, and by my count the senator ate three dozen clams. At the end, when everybody was happy and everything was forgiven, Mr. Pierce got up and made a speech.
+
+He said he was sorry for what had happened that day, but he still believed much of what he had said. It was foolish to pretend to make people well in the way most sanatoriums did it. He could not honestly support a system that was clearly wrong, and that the best modern thought considered out of date.
+
+Miss Cobb sat up at that; she is always talking about the best modern thought.
+
+He spoke of perfect health, clear skin and bright eyes. He looked at the women as he said it, and except for Miss Patty, there wasn't a naturally clear skin or a bright eye among them. These things, he said, together with a good appetite and joy in life, all depended on sensible and simple living.
+
+"Hear, hear!" said the men.
+
+"The nearer we live to nature, the better," said Senator Biggs, as if he were announcing a great truth.

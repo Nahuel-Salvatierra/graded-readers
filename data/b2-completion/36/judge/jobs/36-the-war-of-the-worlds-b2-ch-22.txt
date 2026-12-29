@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XII: WHAT I SAW OF THE DESTRUCTION OF WEYBRIDGE AND SHEPPERTON. (3/5)
+
+TEXT:
+We stayed in Weybridge until midday, and by then we were at the place near Shepperton Lock where the rivers Wey and Thames join. We had spent part of the time helping two old women to pack a little cart. The Wey divides into three where it meets the Thames. At this point there were boats for hire, and a ferry crossed the river. On the Shepperton side there was an inn with a lawn, and beyond it the tower of Shepperton Church rose above the trees. The church has a pointed spire now instead of that tower.
+
+Here we found an excited and noisy crowd of people who were running away. They were not yet in a panic, but there were already far more people than all the boats could carry across. People arrived out of breath under heavy loads. One husband and wife were even carrying a small shed door between them, with some of their household things piled on top of it. One man told us he meant to try to get away from Shepperton station.
+
+There was a lot of shouting, and one man was even making jokes. People here seemed to think that the Martians were simply very dangerous human beings, who might attack and rob the town but would certainly be destroyed in the end. Every now and then people looked nervously across the Wey at the meadows towards Chertsey, but everything over there was still.
+
+Across the Thames everything was quiet, except just where the boats landed. It was very different from the Surrey side, where we were. The people who got out of the boats there walked heavily away down the lane. The big ferryboat had just made a journey. Three or four soldiers stood on the lawn of the inn, staring at the people and making jokes about them, without offering to help. The inn was closed, because the law did not allow it to sell drinks at that hour.
+
+"What's that?" cried a boatman.
+
+"Shut up, you fool!" said a man near me to a barking dog. Then the sound came again, this time from the direction of Chertsey. It was a dull, heavy thud, the sound of a gun.
+
+The fighting was beginning. Almost immediately, groups of guns across the river to our right, which we could not see because of the trees, joined in and fired heavily one after the other. A woman screamed. Everyone stood still, shocked by the sudden noise of a battle that was so near us and yet invisible. There was nothing to be seen except flat meadows, cows that mostly went on feeding calmly, and silvery willow trees, motionless in the warm sunlight.
+
+"The soldiers will stop them," said a woman beside me, but she sounded doubtful. A light mist of smoke rose over the treetops.
+
+Then suddenly, far away up the river, we saw a cloud of smoke jump up into the air and hang there. At once the ground moved under our feet and a heavy explosion shook the air. It smashed two or three windows in the houses nearby and left us astonished.
+
+"Here they are!" shouted a man in a blue jersey. "Over there! Do you see them? Over there!"
+
+Quickly, one after the other, one, two, three, four of the armoured Martians appeared. They were far away beyond the little trees, across the flat meadows that stretched towards Chertsey, and they were walking with great, hurried steps towards the river. At first they seemed to be little figures in hoods, moving with a rolling motion and as fast as flying birds.
+
+Then a fifth came towards us from the side. Their armoured bodies shone in the sun as they swept forward towards the guns, and they grew rapidly larger as they came nearer. The one on the far left, which was the most distant, waved a huge case high in the air. The ghostly, terrible Heat-Ray, which I had already seen on Friday night, shot out towards Chertsey and struck the town.
+
+At the sight of these strange, quick and terrible creatures, the crowd near the water's edge seemed to me to freeze with horror for a moment. There was no screaming or shouting, only silence. Then came a low, rough murmur, a movement of feet, and a splashing from the water. A man who was too frightened to drop the large suitcase on his shoulder swung round, and its corner hit me and almost knocked me over. A woman pushed me with her hand and rushed past me. I turned and moved with the crowd, but I was not too terrified to think. The terrible Heat-Ray was in my mind. We had to get under water! That was it!
+
+"Get under water!" I shouted, but nobody listened.

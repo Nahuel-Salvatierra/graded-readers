@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Kitchen Side Of The Door (6/6)
+
+TEXT:
+"Believe me, you do!" replied Heiny with deep feeling. "I just became too proud of myself. Forget it, will you? Say, that group in there tonight, why, say, that group--"
+
+"I know," interrupted Miss Fink.
+
+"Are you going home?" asked Heiny.
+
+"Yes."
+
+"Suppose we have a bite of something to eat first," suggested Heiny.
+
+Miss Fink looked around the great, empty kitchen. As she looked, a little expression of disgust wrinkled her pretty nose. That nose had been forced to smell so many rare and expensive dishes.
+
+"Sure," she agreed joyfully, "but not here. Let's go around the corner to Joey's. I could make good friends with a cup of hot coffee and a ham sandwich."
+
+He helped her on with her coat, and if his hands rested a moment on her shoulders, who was there to see it? There were only a few pale, sleepy waiters, and Tillie, the cleaning woman. Together they started toward the door. But Tillie had worked her wet way out of the passage and into the kitchen itself, and she and her bucket blocked their path. She was cleaning up a soapy pool with a big gray cloth.
+
+Heiny and Gussie had to stop for a moment and watch her. It was quite fascinating to see how cleverly the cloth closed in on the soapy pool until it swallowed it. Then Tillie sat back on her knees to squeeze the water out. There was something pleasing in the sight. Her blue cotton dress had faded to white in places, and at the knees it was dark with soapy water. Her shoes turned up at the toes in a funny way, as cleaning women's shoes always do. Her thin hair was pushed into a damp knot at the back and held with an old hairpin.
+
+From her wrinkled, water-soaked fingers to her red, sweating face, there was no grace or beauty about Tillie. And yet Heiny found something pleasing there. He could not have told you why, so how can I? Perhaps it was like waking from a horrible dream and feeling the rough gray blanket on our bed. We are glad because it is clean and safe and real.
+
+"A Happy New Year to you," said Heiny seriously, and took his hand out of his pocket.
+
+Tillie's wet right hand closed over something. She smiled so widely that one could see all her broken black teeth.
+
+"The same to you," said Tillie. "The same to you."

@@ -1,0 +1,23 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Other Compositions. By Toad (3/3)
+
+TEXT:
+Sometimes, on long summer evenings, the friends would take a walk together in the Wild Wood, which was now safe and peaceful for them. It was pleasing to see how respectfully the inhabitants greeted them. The mother weasels would bring their young ones to the mouths of their holes and say, pointing, "Look, baby! There goes the great Mr. Toad! And that's the brave Water Rat, a terrible fighter, walking along with him! And there comes the famous Mr. Mole, that your father has so often told you about!"
+
+But when their children were bad-tempered and quite out of control, the mothers would quiet them with a warning. If they didn't stop, the terrible grey Badger would come and get them. This was most unfair to Badger, who cared little about Society but was rather fond of children. But it never failed to work.

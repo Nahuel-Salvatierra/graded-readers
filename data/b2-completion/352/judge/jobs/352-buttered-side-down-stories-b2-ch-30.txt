@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: One Of The Old Girls (5/5)
+
+TEXT:
+"Well, how wonderful it is to see you, dearie!" cried Miss Weinstein. "My goodness, how grand and thin you are! I'd be willing to have typhoid myself, if I thought I could lose twenty-five pounds."
+
+"I haven't a thing that fits me," Effie announced proudly.
+
+Miss Weinstein lowered her voice. "Dearie, can you come down to my department for a minute? We're going to have a sale on imported blouses, only slightly dirty, from nine to eleven tomorrow. There's one you really must see. It's embroidered by hand, with Irish patterns and tiny decorated holes from top to bottom, and it's only eight-fifty."
+
+"How can I buy handmade blouses, even slightly dirty ones," Effie answered, "with a doctor's and nurse's bill as long as your arm?"
+
+"Oh, nonsense!" laughed Miss Weinstein. "Anyone would think you had a husband who got angry every time you were wild enough to buy a new blouse. You're your own boss. And you know the store will let you pay later. Honestly, it would be a shame to miss this chance. You're not getting mean with money in your old age, are you?"
+
+"N-no," said Effie uncertainly, "but--"
+
+"Then come on," urged Miss Weinstein with energy. "And be thankful you haven't got a man to shout at you when the bill comes in."
+
+"Do you mean that?" asked Effie slowly, fixing Miss Weinstein with a thoughtful eye.
+
+"Of course I do. Say, girlie, let's go over to Klein's for lunch today. They have beef with potato pancakes on Tuesdays, and we can share one order between us."
+
+"Keep that blouse for me until tomorrow, will you?" said Effie. "I've made an arrangement with a--friend that might make new clothes impossible just now. But I'm going to send him a telegram to say that the arrangement is all off. I've changed my mind. I ought to get an answer tomorrow. Did you say it was a size thirty-six?"

@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VIII: DEAD LONDON. (3/4)
+
+TEXT:
+A mad decision took hold of me. I would die and end it all. And I would not even have the trouble of killing myself. I marched on without any care towards this giant. Then, as I came nearer and the light grew, I saw that a great number of black birds were circling and gathering around the hood. At that sight my heart jumped, and I began to run along the road.
+
+I hurried through the red weed that blocked St. Edmund's Terrace. I had to walk through a rushing stream, as high as my chest, that was pouring down from the waterworks towards the Albert Road. I came out on the grass before the sun rose. Great piles of earth had been built up around the top of the hill, turning it into a huge fort. It was the last and largest place that the Martians had made, and from behind these piles a thin smoke rose against the sky. An eager dog ran along the top of the hill and disappeared. The thought that had flashed into my mind became real and possible to believe. I felt no fear, only a wild, trembling joy, as I ran up the hill towards the motionless monster. Out of the hood hung long, thin pieces of brown flesh, and the hungry birds were pecking and tearing at them.
+
+In another moment I had climbed the wall of earth and stood on the top of it, and the inside of the fort was below me. It was an enormous space, with gigantic machines here and there, huge piles of material and strange shelters. And scattered around it were the Martians. Some were in their overturned war-machines, some were in the handling-machines, which no longer moved, and a dozen of them lay stiff and silent in a row. They were dead! They had been killed by the bacteria of decay and disease, against which their bodies had no defence, just as the red weed was being killed. After all man's inventions had failed, they had been killed by the humblest things that God, in his wisdom, has put on this earth.
+
+This was what had happened, and indeed I and many other men might have expected it, if terror and disaster had not blinded our minds. These germs of disease have killed human beings since the beginning of things. They killed our ancestors even before there were humans, ever since life began here. But because only the strongest of our kind survived, we have developed the power to resist. We do not give in to any germ without a struggle, and against many of them our living bodies are completely protected. The germs that cause decay in dead matter are one example.
+
+But there are no bacteria on Mars. As soon as these invaders arrived, as soon as they drank and fed, our tiny allies began to destroy them. When I was watching them, they were already certain to die. They were dying and rotting even as they moved around. Nothing could have prevented it. With a billion deaths man has paid for his right to live on the earth, and it belongs to him against all who come. It would still be his if the Martians were ten times as powerful as they are. For men neither live nor die in vain.
+
+They were scattered here and there, nearly fifty altogether, in that great pit they had made. Death had caught them, and it must have seemed to them as impossible to understand as any death could be. At that time I could not understand it either. All I knew was that these things, which had been alive and so terrible to men, were dead. For a moment I believed that the old Bible story of Sennacherib, the king whose army was destroyed in one night, had been repeated. I thought that God had taken pity on us, and that the Angel of Death had killed them in the night.
+
+I stood staring into the pit, and my heart became wonderfully light, just as the rising sun set the world around me on fire with its rays. The pit was still in darkness. The mighty machines, so great and wonderful in their power and complexity, and so unearthly in their twisted forms, rose strange and unclear out of the shadows towards the light. I could hear a great number of dogs fighting over the bodies that lay in the dark at the bottom of the pit, far below me.
+
+Across the pit, on its further edge, lay the great flying-machine, flat, huge and strange. The Martians had been testing it in our atmosphere, which is thicker than theirs, when decay and death stopped them. Death had not come a day too soon. I heard the cry of a bird above me and looked up at the huge fighting-machine that would never fight again. I looked at the torn red pieces of flesh that dripped down on the overturned seats at the top of Primrose Hill.
+
+I turned and looked down the slope of the hill. There, with birds now circling around them, stood the other two Martians that I had seen the night before, just as death had caught them. One of them had died while it was crying to its companions. Perhaps it was the last to die, and its voice had gone on and on until the power of its machinery was finished. Now they shone in the brightness of the rising sun, harmless three-legged towers of bright metal.
+
+All around the pit, saved as if by a miracle from total destruction, stretched the great Mother of Cities. People who have only seen London covered in its dark clouds of smoke can hardly imagine the clear, open beauty of that silent wilderness of houses.

@@ -1,0 +1,61 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: And Mr. Moody Indigestion (4/4)
+
+TEXT:
+Well, I sat down again and explained patiently that the servants would find out and there would be a scandal. Even if they didn't, I said, I wasn't going to have any more deception; I had enough already. After a while they saw it as I did, and agreed to wait and see Miss Patty before they decided. They wanted me to wake her at once, but I refused, although I agreed to bring her out first thing in the morning.
+
+"But you can't stay here," I said. "Miss Cobb will be here at nine o'clock, and the man comes to light the fire at eight."
+
+"We could go to the old shelter-house on the golf course," suggested Mr. Dick, looking me straight in the eye. (I understood the hint, and Mrs. Dicky never knew that he had been hidden there before.) "Nobody ever goes near it in winter."
+
+So I put on my slippers again and we started through the snow across the golf course. Mr. Dick carried a bundle of firewood, and I led the way with my lantern. Twice I sank up to my waist in deep snow, and once a rabbit ran straight into me. It would have scared me if I hadn't been shaking already.
+
+The two behind me were cheerful enough. Mr. Dick pointed out the general direction of the deer park, which hides the shelter-house from the sanatorium. The snow was so thick that I had to keep scraping it off the lantern. And yet those children were planning to give something called A Midsummer Night's Dream among the trees there in the spring, to entertain the patients.
+
+"I wish to heaven I'd wake up and find that all THIS is a dream," I called back over my shoulder. But they were busy talking about costumes, and about getting some people they knew from town to act the different parts, and they never even heard me. For the last few yards they threw snowballs at each other and at me. I tell you, I felt a hundred years old.
+
+I crawled through a window to let us in, and when we had lit the fire, it didn't seem so bad. The place felt colder than outside, but those two danced a barn dance then and there. There were two rooms, and Mr. Dick had always used the back one to hide in.
+
+It's a good thing Mrs. Dick was not a suspicious person. He lifted a board in the floor and took out a rusty tin basin, a cake of soap, a moldy towel, a can of sardines and a toothbrush. There was even a rubber blanket from a carriage, to lay under the hole in the roof. Many a woman would have wondered. But in my experience, women are blind for the first few days of married life because they want to be, and after that because they have to be.
+
+It was about four when I left them, sitting on a soap box in front of the fire and toasting sardines on the end of Mr. Dick's walking-stick. Mrs. Dick made me put on her sealskin coat, and I took the lantern and left them in the firelight. They had gone back to their idea of a balloon on a rope, and were wondering if they could stop anyone else from copying it!
+
+I took a short cut home, crawling through the barbed-wire fence and going through the deer park. I was too tired and cold to think. I stumbled down the hill to the house, and just before I got to the corner I heard voices and the sound of feet in the snow. The next instant Mr. Thoburn came around the corner with a lantern, and behind him were the bishop, Mike the bath man, and Mr. Pierce.
+
+"It's just like that man Moody," the bishop was saying angrily, "to send the girl--"
+
+"Rubbish!" said Mr. Thoburn with a snarl. "If ever a woman was able to take care of herself--" And then they saw me, and they all stopped and stared.
+
+"Good gracious, girl!" said the bishop, with his dressing-gown blowing out straight behind him in the wind. "We thought you'd been buried in the snow!"
+
+"I don't see why!" I answered boldly. "Can't I go out to my own spring-house without having a search party after me to bring me back?"
+
+"Ordinarily," said Mr. Thoburn, with his snaky eyes on me, "I think you might go almost anywhere without my coming out to rescue you. But Mrs. Moody is having hysterics."
+
+Mrs. Moody! I'd forgotten the Moodys!
+
+"She is convinced that you have drowned yourself, head down, in the spring," Mr. Pierce said in his pleasant way. "You've been gone two hours, you know."
+
+He took my arm and turned me toward the house. I felt dazed.
+
+"In answer to your urgent question," Mr. Thoburn called after me unpleasantly, "Mr. Moody has not died. He is asleep. But, by the way, where's the spring water?"
+
+I didn't answer him; I couldn't. We went into the house, where Mrs. Moody and Miss Cobb were sitting on the stairs. Mrs. Moody had been crying, and Miss Cobb was feeding her the whisky I had left, with a teaspoon. She had already had half a glass, and was quite drunk and tearful. She ran to me and put her arms around me.
+
+"I thought I was a murderess!" she cried. "Oh, the thought of it! Blood on my soul! Why, Minnie Waters, wherever did you get that sealskin coat?"

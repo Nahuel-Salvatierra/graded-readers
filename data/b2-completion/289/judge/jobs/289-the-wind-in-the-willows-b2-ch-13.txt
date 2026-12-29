@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter III: THE WILD WOOD (3/5)
+
+TEXT:
+The pattering increased until it sounded like sudden hail on the carpet of dry leaves around him. The whole wood seemed to be running now, running hard, hunting, chasing, closing in round something or somebody. In panic, he began to run too, without any aim or direction. He ran into things, fell over things, and rushed under and round things. At last he hid in the deep, dark hollow of an old beech tree. It offered shelter, and perhaps even safety, but who could tell? In any case, he was too tired to run any further. He could only curl up in the dry leaves inside, and hope he was safe for a time.
+
+As he lay there, breathing hard and trembling, he listened to the whistling and the pattering outside. At last he fully understood that terrible thing which other little animals of the fields and hedges had met here, and which they remembered as their darkest moment. It was the thing that the Rat had tried, without success, to protect him from: the Terror of the Wild Wood!
+
+Meanwhile the Rat, warm and comfortable, was half asleep by his fire. His paper of unfinished verses had slipped from his knee, his head had fallen back, his mouth was open, and he was wandering by the green banks of dream rivers. Then a piece of coal slipped, the fire crackled and sent up a flame, and he woke suddenly. Remembering what he had been doing, he reached down to the floor for his verses and studied them for a minute. Then he looked round to ask the Mole if he knew a good rhyme for something or other.
+
+But the Mole was not there.
+
+He listened for a time. The house seemed very quiet.
+
+Then he called “Moly!” several times. When he received no answer, he got up and went out into the hall.
+
+The Mole’s cap was missing from its usual hook. His galoshes, rubber shoes for wet weather, were also gone from their place by the umbrella stand.
+
+The Rat left the house and carefully examined the muddy ground outside, hoping to find the Mole’s tracks. There they were, sure enough. The galoshes were new, just bought for the winter, and the pattern on the bottom was fresh and sharp. He could see their marks in the mud, running straight and with a clear purpose, directly to the Wild Wood.
+
+The Rat looked very serious, and stood thinking deeply for a minute or two. Then he went back into the house, put a belt round his waist and pushed a pair of pistols into it. He picked up a thick, heavy stick that stood in a corner of the hall, and set off quickly for the Wild Wood.
+
+It was already getting dark when he reached the first trees. He went into the wood without hesitation, looking anxiously on both sides for any sign of his friend. Here and there wicked little faces appeared in the holes, but they vanished immediately when they saw the brave animal, his pistols, and the great ugly stick in his hand. The whistling and pattering, which he had heard quite clearly when he first entered, faded and stopped, and everything was very still. He walked bravely through the whole length of the wood, to its furthest edge. Then he left all the paths and began to cross it from side to side, searching every part with great effort, and all the time calling out cheerfully, “Moly, Moly, Moly! Where are you? It’s me, it’s old Rat!”
+
+He had searched patiently through the wood for an hour or more, when at last, to his joy, he heard a little cry in answer. Following the sound, he made his way through the growing darkness to the foot of an old beech tree with a hole in it. From inside the hole came a weak voice, saying, “Ratty! Is that really you?”
+
+The Rat crept into the hollow, and there he found the Mole, exhausted and still trembling. “Oh, Rat!” he cried. “I’ve been so frightened, you can’t imagine!”
+
+“Oh, I quite understand,” said the Rat in a calming voice. “You really shouldn’t have done it, Mole. I did my best to stop you. We river-bank animals hardly ever come here by ourselves. If we have to come, we come in pairs, at least, and then we’re generally all right. Besides, there are a hundred things one has to know, which we understand and you don’t, yet. I mean passwords, and signs, and sayings which have power, and plants you carry in your pocket, and verses you repeat, and tricks you practise. They’re all simple enough when you know them, but you have to know them if you’re small, or you’ll find yourself in trouble. Of course, if you were Badger or Otter, it would be quite different.”
+
+“Surely the brave Mr. Toad wouldn’t mind coming here by himself, would he?” asked the Mole.
+
+“Old Toad?” said the Rat, laughing loudly. “He wouldn’t show his face here alone, not for a whole hat full of gold coins!”
+
+The Mole was greatly cheered by the Rat’s easy laughter, and by the sight of his stick and his shining pistols. He stopped shivering and began to feel braver and more like himself again.

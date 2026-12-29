@@ -24,7 +24,7 @@ Open the URL Vite prints (usually `http://localhost:5173`).
 | `npm run convert:chapters` | Split chapters, rewrite A2+B2 via Ollama (or heuristic if offline), write `data/out/` (all chapters by default; resume-safe) |
 | `npm run convert:worker` | **Background loop:** convert pending → sync books → sleep → repeat |
 | `npm run convert:ready10` | Convert up to 10 short books to full A2+B2 (≥70%); catalog lists only ready books |
-| `npm run cefr:judge` | Re-juzgar capítulos (Cursor `claude-opus-5` si hay `CURSOR_API_KEY`, si no Anthropic Claude con `ANTHROPIC_API_KEY`, si no DeepSeek; `--slug`, `--level`) |
+| `npm run cefr:judge` | Re-juzgar capítulos (Cursor `claude-sonnet-5-6` si hay `CURSOR_API_KEY`, si no Anthropic Claude con `ANTHROPIC_API_KEY`, si no DeepSeek; `--slug`, `--level`) |
 | `npm run dict:import` | Download FreeDict + Apertium + MUSE en-es → `wordlists/open-en-es.json` |
 | `npm run dict:build` | Merge open dict + chapter glosses + curated overrides; Ollama gap-fill → `en-es.json` |
 | `npm run dict:coverage` | Report corpus hit rate vs `en-es.json` (exit 1 if &lt; 95%) |
@@ -91,8 +91,8 @@ Only use Project Gutenberg texts that are public domain in your jurisdiction. St
 |---|---|---|
 | Chapter rewrite (local default) | Ollama (`llama3.1`) | `OLLAMA_HOST`, `OLLAMA_MODEL`, `REWRITE_PROVIDER=ollama` |
 | Chapter rewrite (cloud agents) | Cursor Grok (`grok-4.7`) | `CURSOR_API_KEY`, `REWRITE_PROVIDER=grok`, `REWRITE_CURSOR_MODEL` |
-| CEFR judge (preferred) | Cursor (`claude-opus-5`) | `CURSOR_API_KEY`, `JUDGE_PROVIDER=cursor`, `CURSOR_JUDGE_MODEL` |
-| CEFR judge (Anthropic direct) | Anthropic Claude (`claude-opus-5`) | `ANTHROPIC_API_KEY`, `JUDGE_PROVIDER=anthropic`, `ANTHROPIC_JUDGE_MODEL` |
+| CEFR judge (preferred) | Cursor (`claude-sonnet-5-6`) | `CURSOR_API_KEY`, `JUDGE_PROVIDER=cursor`, `CURSOR_JUDGE_MODEL` |
+| CEFR judge (Anthropic direct) | Anthropic Claude (`claude-sonnet-5-6`) | `ANTHROPIC_API_KEY`, `JUDGE_PROVIDER=anthropic`, `ANTHROPIC_JUDGE_MODEL` |
 | CEFR judge (fallback) | DeepSeek chat | `DEEPSEEK_API_KEY`, `JUDGE_PROVIDER=deepseek` |
 | Dictionary gap-fill | DeepSeek if set, else Ollama | `DEEPSEEK_API_KEY` / Ollama |
 | Book covers (Cover Studio, local) | OpenAI Images API **`gpt-image-2`** | `OPENAI_API_KEY`, `OPENAI_IMAGE_MODEL=gpt-image-2`, `OPENAI_IMAGE_QUALITY=medium` (low/medium/high) |

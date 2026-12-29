@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XI (4/8)
+
+TEXT:
+"If that is really so," said the good-natured Rat, who was no longer angry, "then my advice to you is to sit down and have your supper, as it is so late. It will be on the table in a minute. And you must be very patient. I am sure that we can do nothing until we have seen the Mole and the Badger, heard their latest news, and taken their advice in this difficult matter."
+
+"Oh, ah, yes, of course, the Mole and the Badger," said Toad lightly. "What's become of them, the dear fellows? I had forgotten all about them."
+
+"You may well ask!" said the Rat, with blame in his voice. "You were riding about the country in expensive motor-cars, and galloping proudly on fine horses, and breakfasting on the best food in the land. Meanwhile, those two poor loyal animals have been camping outside in every sort of weather, living roughly by day and sleeping on hard ground by night. They have been watching over your house, walking round the edges of your land, and keeping a constant eye on the stoats and the weasels. All the time they have been planning how to get your property back for you. You don't deserve to have such true and loyal friends, Toad, you really don't. Some day, when it's too late, you'll be sorry you didn't value them more while you had them!"
+
+"I'm an ungrateful beast, I know," sobbed Toad, crying bitterly. "Let me go out and find them, out into the cold, dark night, and share their hardships, and try to prove by—— Wait a moment! Surely I heard the sound of dishes on a tray! Supper's here at last, hooray! Come on, Ratty!"
+
+The Rat remembered that poor Toad had been eating prison food for a long time, and that he must therefore be patient with him. So he followed him to the table, and kindly encouraged him as he worked hard to make up for all the meals he had missed.
+
+They had just finished eating and gone back to their armchairs when there came a heavy knock at the door.
+
+Toad was nervous, but the Rat gave him a mysterious nod, went straight to the door and opened it, and in walked Mr. Badger.
+
+He looked like someone who had been kept away from home and all its little comforts for several nights. His shoes were covered with mud, and his fur was rough and untidy. But then, the Badger had never been a very smart animal, even at the best of times. He came solemnly up to Toad, shook him by the paw, and said, "Welcome home, Toad! Alas! What am I saying? Home, indeed! This is a poor homecoming. Unhappy Toad!" Then he turned his back on him, sat down at the table, pulled in his chair, and helped himself to a large slice of cold pie.
+
+Toad was quite alarmed by this very serious greeting, but the Rat whispered to him, "Never mind. Don't take any notice, and don't say anything to him just yet. He's always rather low and gloomy when he needs his food. In half an hour he'll be quite a different animal."
+
+So they waited in silence, and soon there came another, lighter knock. The Rat nodded to Toad, went to the door and brought in the Mole, who was very shabby and unwashed, with bits of hay and straw sticking in his fur.
+
+"Hooray! Here's old Toad!" cried the Mole, his face shining. "Imagine having you back again!" And he began to dance round him. "We never dreamed you would turn up so soon! Why, you must have managed to escape, you clever, brilliant, intelligent Toad!"
+
+The Rat, alarmed, pulled him by the elbow, but it was too late. Toad was already swelling with pride.
+
+"Clever? Oh, no!" he said. "I'm not really clever, according to my friends. I've only broken out of the strongest prison in England, that's all! And captured a railway train and escaped on it, that's all! And disguised myself and gone about the country fooling everybody, that's all! Oh, no! I'm a stupid ass, I am! I'll tell you one or two of my little adventures, Mole, and you shall judge for yourself!"
+
+"Well, well," said the Mole, moving towards the supper table, "suppose you talk while I eat. I haven't had a bite since breakfast! Oh my! Oh my!" And he sat down and helped himself generously to cold beef and pickles.
+
+Toad stood on the rug in front of the fire with his legs apart, put his paw into his trouser pocket and pulled out a handful of silver coins. "Look at that!" he cried, showing it. "That's not so bad, is it, for a few minutes' work? And how do you think I did it, Mole? By selling a horse! That's how I did it!"
+
+"Go on, Toad," said the Mole, very interested.
+
+"Toad, do be quiet, please!" said the Rat. "And don't you encourage him, Mole, when you know what he is like. Please tell us as soon as possible what the situation is, and what we should do, now that Toad is back at last."

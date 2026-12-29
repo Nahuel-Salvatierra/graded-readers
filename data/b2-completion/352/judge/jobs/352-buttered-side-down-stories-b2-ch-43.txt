@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: That Home-Town Feeling (4/5)
+
+TEXT:
+"I am quite sure you are not," said Guy Peel, very seriously. He bowed slightly before he went south on Clark Street, and she went north.
+
+Dear Reader, will you take my hand while I help you to jump forward one year? Up we go! There you are.
+
+A man and a woman approached Tony's news stand. You are quite right. But her willow plume was purple this time, and a purple one looks even more worldly than a green one. The man was sandy-haired and bony, with a long, easy step, very blue eyes, very white teeth, and an Adam's apple that was much too noticeable. He came from the north, and she from the south.
+
+In story books and on the stage, when two people meet unexpectedly after a long separation, they always stop short, bring one hand up to their breast, and say: "You!" Sometimes, especially when the heroine meets the villain, they say together: "You! Here!" I have seen people reunited in surprising circumstances, but they never said, "You!" They said something quite ordinary, such as: "Well, look who's here!" or, "My goodness! If it isn't Ed! How's Ed?"
+
+So the Purple Willow Plume and the Adam's Apple stopped, shook hands, and looked at one another, while the Plume said, "I kind of thought I'd run into you. I felt it in my bones." And the Adam's Apple said:
+
+"Then you're not living in Kewaskum, er, Wisconsin?"
+
+"I am not," she answered briskly. "And how do you happen to be so far away from the tapestries, and the yew trees and the ghost, and the pink roses, and the garden gloves, and the silver tea service with the coat of arms on it?"
+
+A slow, grim smile spread over the man's face. "You tell yours first," he said.
+
+"Well," she began, "in the first place, my name's Mercedes Meron, of the Morning Glory Burlesquers, formerly Sadie Hayes of Kewaskum, Wisconsin. I went home the next day, like I said I would. Say, Mr. Peel (you said Peel, didn't you? Guy Peel. Nice, neat name), to this day, when I eat lobster late at night and have bad dreams, they're always about that visit home."
+
+"How long did you stay?"
+
+"I'm coming to that. Or maybe you can work it out yourself when I tell you I've been back eleven months. I sent the family a telegram, and then I came before they had a chance to answer. When the train reached Kewaskum I stepped off into the arms of a badly dressed woman. Her suit was home-made and had been altered the year before last, and her hat would have been funny if it hadn't been so sad. I took her by the shoulders and held her away from me. I looked at the wrinkles, and the yellowish skin, and the coat with the sleeves sewn in wrong, and the crushed hat. I told you Lil used to be the village beauty, didn't I? And I said:
+
+"'For God's sake, Lil, does your husband beat you?'
+
+"'Steve!' she screamed. 'Beat me! You must be crazy!'
+
+"'Well, if he doesn't, he ought to. Those clothes are a good reason for divorce,' I said.
+
+"Mr. Guy Peel, it took me just four weeks to learn that the way to cure homesickness is to go home. I spent those four weeks trying to change my sister-in-law's house, dress, kids, husband, wallpaper and parlor carpet. I took all the little lace mats from under the ornaments and said what I thought of the hand-painted lamp, and Lil will hate me for it until her dying day. I fitted three dresses for her, and made her get some corsets that she'll never wear. They have roast pork for dinner on Sundays, and they never go to the theater, and they like bread pudding, and they're happy. I wasn't.
+
+"They treated me well, and it was home, all right, but not my home. It was the same, but I was different. Eleven years away from anything makes it shrink, if you know what I mean. I guess maybe you do. I used to think that the Grand View Hotel was a little palace, almost too luxurious to be respectable, and that the traveling salesmen who stopped there were gods. Just walking past it after supper seemed more exciting than the seaside at Atlantic City. Well, everything had shrunk just like that. The popcorn upset my stomach, and I burned the skin off my nose making it. Working the bread dough gave me a backache, and the stuff wouldn't rise right.
+
+"I got crazy to hear the roar of a city train and the sound of a policeman's whistle. I kept thinking how Michigan Avenue looks, downtown, with the lights shining on the street, and all those people eating in the grand hotels, and the cars, and the theater crowds and the windows, and, well, I'm back. Glad I went? I certainly am, because it made me so glad to get back. I've found out one thing, and it's a great little lesson once you learn it. Most of us are where we are because we belong there, and if we didn't, we wouldn't be. Say, that does sound mixed up, doesn't it? But it's true. Now you tell yours."

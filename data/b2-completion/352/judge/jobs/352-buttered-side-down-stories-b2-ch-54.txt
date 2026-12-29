@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Where The Car Turns At 18th (1/6)
+
+TEXT:
+This story will be like a homing pigeon, the bird that always flies back to where it started. I may send it very far, to a family magazine or to one of the kind with a French story in the back, but it will return to me. After each flight its feathers will be a little more untidy, its wings more tired, and its path less certain. At last, beaten and broken, it will drop into the waste basket.
+
+And yet, though its message may never be delivered, it must be sent, because--well, because----
+
+You know where the streetcar turns at Eighteenth Street? There you see a large, bright, attractive poster. It shows groups of smiling men in white clothes standing on tropical shores, with palm trees waving overhead and a little blue sea in the distance. The words beneath the picture are something like this:
+
+"Young men wanted. An unusual opportunity for travel, education, and advancement. Good pay. No expenses."
+
+When the car turns at Eighteenth and I see that, I remember Eddie Houghton back home. And when I remember Eddie Houghton, I am filled with rage.
+
+The day after Eddie Houghton finished high school, he went to work. In our town we don't take a job. We accept a position. Our newspaper said that "Edwin Houghton had accepted a position as clerk and assistant chemist at the Kunz drugstore, where he would take up his new duties Monday."
+
+At first, his new duties seemed to be opening the store in the morning and sweeping the floor. He also raced about town on a bicycle with a very noisy bell, delivering medicines that people had ordered by telephone. But by the time summer had really arrived, Eddie was working behind the soda fountain, the counter where cold drinks and ice cream were served.
+
+There was never anything better looking than Eddie Houghton in his white cotton coat. He had golden hair and pink and white skin, and that was misleading, because people usually think that men with such looks are soft and weak. Eddie was neither. He had played football every year at school, and he could throw a heavy weight and miss classes as well as anyone. But in that white coat with its decorated front, he was far more handsome than any singing lieutenant in a musical comedy. Kunz's sales of soda water doubled, and the girls' skin was terrible that summer. I've known Nellie Donovan to take three ice cream sodas and two other sweet drinks in a day when Eddie was mixing them.
+
+He had a way of adding a good-natured smile and some easy conversation to every drink. While they chatted and joked, the girls had a clever little trick. They shaped their lips like rosebuds over their straws and looked up at Eddie. They all knew the trick and its value, so that at night Eddie's dreams were full of rows of pink lips and seas of adoring eyes. Of course, we all noticed what happened when Josie Morehouse came into Kunz's. Her glass was piled higher with ice cream than any other girl's, and Eddie, who usually talked so easily, began to stammer. But Josie didn't come in often. She had a lot of dignity for a girl of eighteen. Besides, she was taking the teachers' examinations that summer, while the other girls were playing tennis and drinking sodas.
+
+Eddie really hated the soda water side of the business, as every soda clerk in the world does. But he did it cheerfully. He wanted to learn the drug business, but his boss knew that Eddie attracted customers. He insisted that Eddie go on making strawberry sundaes, and other sweet things with fancy names. One Saturday Eddie had too many bananas, which would have gone bad over Sunday. So he invented a mixture and called it the Eddie Extra, and the girls gathered around it like flies around a honey pot.
+
+That kind of thing would have spoiled most boys. But Eddie had a sensible mother. Some nights he came home feeling sick from serving sundaes and orangeades, and said that there was no future for a young man in our dead little town. On those nights his mother would give him something rather special for supper, and then send him out to dig and water the garden.
+
+So Eddie stayed in his job and waited. With a sweet look, he would say to the last silly little girl who was drinking her third soda, "Somebody looks very pretty in pink today." Or he would discuss tomorrow's ball game with one of the boys who came in for a cigar. But all the time he was thinking of bigger things, and longing for a job fit for a man.

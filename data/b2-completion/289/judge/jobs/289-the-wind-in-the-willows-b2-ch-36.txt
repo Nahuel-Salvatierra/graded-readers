@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VII: THE PIPER AT THE GATES OF DAWN (1/5)
+
+TEXT:
+The Willow-Wren, a small bird, was singing his thin little song, hidden in the dark edge of the river bank. Though it was past ten o'clock at night, the sky still held some last light from the day that had gone. The heavy heat of the burning afternoon was breaking up and rolling away at the touch of the cool fingers of the short midsummer night. Mole lay stretched on the bank, still breathing hard after the heat of a day that had been cloudless from dawn to late sunset, and waited for his friend to return. He had been on the river with some companions, leaving the Water Rat free to visit Otter, as they had arranged long before. He had come back to find the house dark and empty, with no sign of Rat, who was no doubt staying late with his old friend. It was still too hot to think of staying indoors, so he lay on some cool leaves and thought about the past day, and how very good it had been.
+
+Soon the Rat's light footsteps were heard coming over the dry grass. "Oh, how wonderfully cool it is!" he said, and sat down, looking thoughtfully into the river, silent and lost in his own thoughts.
+
+"You stayed to supper, of course?" said the Mole after a while.
+
+"I simply had to," said the Rat. "They wouldn't let me go before. You know how kind they always are. And they made things as pleasant for me as ever they could, right up to the moment I left. But I felt terrible all the time, because it was clear to me that they were very unhappy, though they tried to hide it. Mole, I'm afraid they're in trouble. Little Portly is missing again, and you know how much his father loves him, though he never says much about it."
+
+"What, that child?" said the Mole lightly. "Well, suppose he is missing. Why worry about it? He's always wandering off and getting lost, and then appearing again. He's so adventurous. But no harm ever happens to him. Everybody around here knows him and likes him, just as they like old Otter, and you may be sure some animal or other will find him and bring him back safely. Why, we've found him ourselves, miles from home, and quite calm and cheerful!"
+
+"Yes, but this time it's more serious," said the Rat gravely. "He's been missing for some days now, and the Otters have hunted everywhere, high and low, without finding the slightest sign of him. And they've asked every animal for miles around, and no one knows anything about him. Otter's clearly more anxious than he'll admit. He told me that young Portly hasn't learnt to swim very well yet, and I can see he's thinking of the weir, the low dam across the river. There's a lot of water coming down still, for the time of year, and the child was always fascinated by the place. And then there are... well, traps and things. You know. Otter's not the fellow to be nervous about any son of his too early. And now he is nervous. When I left, he came out with me. He said he wanted some air, and talked about stretching his legs. But I could see it wasn't that, so I kept asking him questions, and got it all from him at last. He was going to spend the night watching by the ford, the shallow place where people used to cross the river. You know where it was, in the old days before they built the bridge?"
+
+"I know it well," said the Mole. "But why should Otter choose to watch there?"
+
+"Well, it seems that it was there he gave Portly his first swimming lesson," continued the Rat, "from that shallow, stony piece of ground near the bank. And it was there he used to teach him fishing, and there young Portly caught his first fish, and he was so very proud of it. The child loved the spot. Otter thinks that if he came wandering back from wherever he is, if he is anywhere by this time, poor little chap, he might go to the ford he was so fond of. Or if he came across it he'd remember it well, and stop there and play, perhaps. So Otter goes there every night and watches. Just on the chance, you know, just on the chance!"
+
+They were silent for a time, both thinking of the same thing: the lonely, sad-hearted animal, sitting low by the ford, watching and waiting the whole night through, just on the chance.
+
+"Well, well," said the Rat at last, "I suppose we ought to be thinking about going to bed." But he made no move.
+
+"Rat," said the Mole, "I simply can't go to bed and go to sleep and do nothing, even though there doesn't seem to be anything we can do. We'll get the boat out and paddle up the river. The moon will be up in an hour or so, and then we will search as well as we can. Anyhow, it will be better than going to bed and doing nothing."
+
+"Just what I was thinking myself," said the Rat. "It's not the sort of night for bed anyhow. Dawn is not so very far off, and then we may get some news of him from early risers as we go along."

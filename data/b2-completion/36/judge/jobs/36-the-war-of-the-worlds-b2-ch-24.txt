@@ -1,0 +1,33 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XII: WHAT I SAW OF THE DESTRUCTION OF WEYBRIDGE AND SHEPPERTON. (5/5)
+
+TEXT:
+When I raised my head for a moment to breathe and to shake the hair and water from my eyes, the steam was rising in a moving white fog. At first it hid the Martians completely. The noise was deafening. Then I saw them faintly, huge grey figures that looked even larger in the mist. They had passed me, and two of them were bending over the ruins of their companion in the wild, foaming water.
+
+The third and fourth stood beside it in the water, one perhaps two hundred yards from me and the other towards Laleham. They were waving the machines of the Heat-Rays high in the air, and the hissing beams struck down in one direction after another.
+
+The air was full of sound, a deafening and confusing mixture of noises. There was the metallic noise of the Martians, the crash of falling houses, the thud of trees, the rush of flames as fences and sheds caught fire, and the roar of the fire itself. Thick black smoke was rising to mix with the steam from the river. As the Heat-Ray moved to and fro over Weybridge, flashes of brilliant white showed where it struck, and these changed at once into a smoky dance of red flames. The nearer houses still stood undamaged, waiting for their fate. They looked like pale shadows in the steam, with the fire moving behind them.
+
+For a moment, perhaps, I stood there, up to my chest in the almost boiling water, shocked by my situation and without hope of escape. Through the smoke I could see the people who had been with me in the river. Some were climbing out of the water through the tall reeds, like little frogs hurrying through the grass to escape from a man. Others were running up and down the river path in complete terror.
+
+Then suddenly the white flashes of the Heat-Ray came jumping towards me. The houses fell in as they melted at its touch, and flames shot out of them. The trees turned to fire with a roar. The Ray moved quickly up and down the river path, destroying the people who ran this way and that. It came down to the water's edge less than fifty yards from where I stood. It swept across the river to Shepperton, and behind it the water rose in a boiling line with steam on top. I turned towards the shore.
+
+In another moment the huge wave, almost at boiling point, had rushed over me. I screamed aloud. Burned, half blind and in terrible pain, I struggled through the leaping, hissing water towards the shore. If my foot had slipped, it would have been the end. I fell helplessly, in full view of the Martians, on the wide, bare strip of small stones that runs out where the Wey and the Thames meet. I expected nothing but death.
+
+I have a faint memory of the foot of a Martian coming down less than twenty yards from my head. It drove straight into the loose stones, threw them in every direction, and lifted again. I remember a long, anxious wait. Then I saw the four Martians carrying the remains of their companion between them, sometimes clear and sometimes faint through a curtain of smoke. They moved away, endlessly as it seemed to me, across a great space of river and meadow. And then, very slowly, I realised that by a miracle I had escaped.

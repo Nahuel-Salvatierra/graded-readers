@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XI (3/8)
+
+TEXT:
+"The Mole and the Badger were sitting by the fire in the smoking-room," the Rat went on. "They were telling stories and suspecting nothing, for it wasn't a night for any animals to be out in. Then those cruel villains broke down the doors and rushed in on them from every side. The two of them fought as well as they could, but what was the good? They had no weapons, they were taken by surprise, and what can two animals do against hundreds? Those two poor faithful creatures were badly beaten with sticks and thrown out into the cold and the wet, with many insulting and unnecessary remarks!"
+
+Here the heartless Toad gave a little laugh, and then controlled himself and tried to look especially serious.
+
+"And the Wild Wood animals have been living in Toad Hall ever since," continued the Rat, "and doing just as they like! They lie in bed half the day, they have breakfast at all hours, and I'm told the place is in such a mess that it's not fit to be seen! They eat your food, and drink your drink, and make bad jokes about you. They sing rude songs about, well, about prisons and judges and policemen. They're horrid personal songs, with no humour in them. And they're telling the shopkeepers and everybody else that they've come to stay for good."
+
+"Oh, have they!" said Toad, getting up and seizing a stick. "I'll soon see about that!"
+
+"It's no good, Toad!" the Rat called after him. "You'd better come back and sit down. You'll only get into trouble."
+
+But Toad was already gone, and there was no holding him. He marched quickly down the road with his stick over his shoulder, muttering to himself in his anger. He had almost reached his front gate when a long yellow ferret with a gun suddenly appeared from behind the fence.
+
+"Who comes there?" said the ferret sharply.
+
+"What nonsense!" said Toad, very angrily. "What do you mean by talking like that to me? Come out of there at once, or I'll——"
+
+The ferret said nothing, but he brought his gun up to his shoulder. Toad wisely dropped flat in the road, and Bang! a bullet whistled over his head.
+
+The frightened Toad got to his feet and ran off down the road as hard as he could. As he ran, he heard the ferret laughing, and other horrid thin little laughs joining in.
+
+He went back, feeling very small and disappointed, and told the Water Rat.
+
+"What did I tell you?" said the Rat. "It's no good. They've put guards everywhere, and they are all armed. You must just wait."
+
+Still, Toad did not want to give in so quickly. So he got out the boat and began rowing up the river, to the place where the garden of Toad Hall came down to the water.
+
+When he could see his old home, he stopped rowing and studied the land carefully. Everything seemed very peaceful, empty and quiet. He could see the whole front of Toad Hall, glowing in the evening sunshine, and the pigeons settling in twos and threes along the straight line of the roof. He could see the garden, bright with flowers, the narrow stretch of water that led up to the boat-house, and the little wooden bridge that crossed it. It was all calm, and it seemed to be waiting for his return. He would try the boat-house first, he thought. Very cautiously he rowed into the narrow water, and he was just passing under the bridge when... Crash!
+
+A great stone, dropped from above, broke through the bottom of the boat. It filled and sank, and Toad found himself struggling in deep water. Looking up, he saw two stoats leaning over the side of the bridge and watching him with great delight. "It will be your head next time, Toady!" they called out to him. The angry Toad swam to the shore, while the stoats laughed and laughed, holding each other up, until they could hardly breathe.
+
+Toad made his weary way back on foot, and once more told the Water Rat about his disappointing experiences.
+
+"Well, what did I tell you?" said the Rat very crossly. "And now, look here! See what you've gone and done! You've lost me my boat that I was so fond of, that's what you've done! And you've simply ruined that nice suit of clothes that I lent you! Really, Toad, you are the most annoying of animals. I wonder that you manage to keep any friends at all!"
+
+Toad saw at once how wrongly and foolishly he had acted. He admitted his mistakes, and made a full apology to the Rat for losing his boat and spoiling his clothes. He ended with the honest regret that always softened his friends' anger and won them back to his side. "Ratty!" he said. "I see that I have been a stubborn and selfish Toad! From now on, believe me, I will be humble and obedient, and I will do nothing without your kind advice and full approval!"

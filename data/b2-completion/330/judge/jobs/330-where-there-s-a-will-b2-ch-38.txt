@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Pierce Disapproves (2/2)
+
+TEXT:
+Senator Biggs was the one who really caused the trouble. He spent a lot of time in the spring-house, trying to trick his stomach by keeping it full of water. He was now too weak to be bad-tempered. His face was folded up in wrinkles, and his double chin was so loose that you could have pushed it inside his collar.
+
+"What do you think of American women, Mr. von Inwald?" he asked, and everybody stopped playing cards and listened for the answer. As Mr. von Inwald represented the prince, wouldn't he probably give the prince's opinion of American women?
+
+I believe Mr. von Inwald was going to say something nice. He smiled as if he meant to, but just then he saw Mr. Pierce in his corner, with a scornful smile behind his pipe. They looked at each other steadily, and nobody could mistake the hate and scorn in Mr. Pierce's face. After a minute the prince looked away and shrugged his shoulders, but he didn't make his pretty speech.
+
+"American women!" he said, turning his glass of spring water around on the table before him. "They are very lovely, of course." He looked around at Mrs. Moody and Mrs. Biggs and Miss Cobb, and he even glanced at me in the spring. Then he looked again at Mr. Pierce and kept his eyes there. "But they are spoiled, terribly spoiled. They rule their parents and they expect to rule their husbands. In Europe we do things better. We are not--what is the English?--hag-ridden? We are not controlled by our women."
+
+There was a low murmur among the men, but the women all nodded as if they thought Europe was completely right. They'd have agreed with him if he'd recommended having sixteen wives sitting cross-legged on a mat. Mr. Pierce was still staring at the prince.
+
+"There is one thing I don't quite understand, Mr. von Inwald," the bishop said in his nice way. "It is your custom of expecting a girl to bring her husband a fixed sum of money and to place it under his control. Our wealthy American girls control their own money." He was thinking of Miss Patty, and everybody knew it.
+
+The prince turned red and looked angrily at the bishop. Then I think he remembered that they didn't know who he was, and he smiled and started turning the glass again.
+
+"Pardon!" he said. "Is it not better? What do women know of money? They throw it away on unimportant things, dress, jewels--American women spend too much. It is one result of their--of their being spoiled."
+
+Mr. Pierce got up and emptied his pipe into the fire. Then he turned.
+
+"I'm afraid you have not known the best type of American women," he said, looking hard at the prince. "The women who really represent us are our middle-class women. They do not marry into noble European families. They haven't enough money to attract the attention of the nobility, or to buy titles, as others buy pearls, to make themselves look pretty."
+
+Mr. von Inwald got up, and his face was red. Mr. Pierce was white and scornful.
+
+"Also," he went on, "when they marry they wish to control their own money, and not see it spent in--ways which you doubtless know well."
+
+We were all too shocked to move. Mr. Pierce put his pipe in his pocket and marched out, slamming the door. Then Mr. von Inwald shrugged his shoulders and laughed.
+
+"I see I shall have to talk to our young friend," he said, and picked up his glass. "I'm afraid I've given a wrong impression. I like the American women very much; too well," he went on, showing his teeth in a quick smile as he looked around the room. Then he brought the glass to the spring for me to fill. But as I've said before, I can tell a good deal about a man from the way he gives me his glass, and he was absolutely furious. When I handed it back to him, he held it so tightly that his nails were white.
+
+My joint ached all the rest of the afternoon. About five o'clock Mr. Thoburn stopped in long enough to say: "What's this I hear about Carter making a fool of himself today?"
+
+"I haven't heard it," I answered. "What is it?"
+
+But he only laughed and turned up his collar to go.
+
+"Really, Minnie," he said, "why do women with your spirit always fight for the losing side? Be a good girl. Give me some help now and then with this thing, and I'll see that you don't lose by it."
+
+"We're not going to lose," I answered angrily. "Nobody has left yet. We are still making money."
+
+He came over and shook a finger in my face.
+
+"Nobody has left--and why? Because they're all taking a series of baths. Wait until they've had their fifteen, or twenty-one, or whatever the cure is, and then see them run!"
+
+It was true enough, and I knew it.

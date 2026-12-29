@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Other Compositions. By Toad (2/3)
+
+TEXT:
+At last the hour for the banquet came near. Toad, who had gone to his bedroom after leaving the others, was still sitting there, sad and thoughtful. With his forehead resting on his paw, he thought long and deeply. Gradually his face cleared, and he began to smile long, slow smiles. Then he started to giggle in a shy, embarrassed way. At last he got up, locked the door, closed the curtains, collected all the chairs in the room and arranged them in a half-circle. He took up his position in front of them, visibly swelling with pride. Then he bowed, coughed twice, and, letting himself go, sang loudly to the delighted audience that he saw so clearly in his imagination.
+
+It was called "Toad's Last Little Song", and it told how the Toad came home. There was panic in the parlours and howling in the halls when he arrived. Windows and doors were smashed in, and weasels were chased until they fainted on the floor. Then the drums banged, the trumpets played, the soldiers saluted, the cannon fired and the motor-cars sounded their horns, as the Hero came. "Shout hooray!" it ended. Everyone in the crowd must shout it very loudly, in honour of an animal of whom they were rightly proud, for it was Toad's great day!
+
+He sang this very loud, with great feeling and expression, and when he had finished, he sang it all over again.
+
+Then he gave a deep sigh; a long, long, long sigh.
+
+Then he dipped his hairbrush in the water-jug, parted his hair in the middle, and brushed it down very straight and smooth on each side of his face. He unlocked the door and went quietly down the stairs to greet his guests, who he knew must be gathering in the drawing-room.
+
+All the animals cheered when he entered, and crowded round to congratulate him and say nice things about his courage, his cleverness and his fighting qualities. But Toad only smiled faintly and murmured, "Not at all!" Or sometimes, for a change, "On the contrary!"
+
+Otter was standing by the fireplace, describing to a circle of admiring friends exactly how he would have managed things if he had been there. He came forward with a shout, threw his arm round Toad's neck, and tried to lead him round the room in triumph. But Toad, in a mild way, was rather cold to him. "Badger's was the mastermind," he remarked gently, as he freed himself. "The Mole and the Water Rat did the hardest part of the fighting. I was only an ordinary soldier and did little or nothing."
+
+The animals were clearly puzzled and surprised by this unexpected attitude. As Toad moved from one guest to another, making his modest replies, he felt that everyone was deeply interested in him.
+
+The Badger had ordered the best of everything, and the banquet was a great success. There was much talking, laughing and joking among the animals. But through it all Toad, who of course sat at the head of the table, looked down his nose and murmured polite, empty remarks to the animals on either side of him. From time to time he glanced secretly at the Badger and the Rat, and they were always staring at each other with their mouths open. This gave him the greatest satisfaction.
+
+As the evening went on, some of the younger and livelier animals began whispering to each other that things were not so amusing as they used to be in the good old days. Some knocked on the table and cried, "Toad! Speech! Speech from Toad! Song! Mr. Toad's song!" But Toad only shook his head gently and raised one paw in mild protest. He offered his guests more good things to eat, chatted about the news of the day, and asked with great interest about their children who were not yet old enough to attend such events. In this way he managed to make them understand that this dinner was being run on strictly traditional lines.
+
+He was indeed a changed Toad!
+
+After this great event, the four animals continued to lead their lives, so rudely interrupted by civil war, in great joy and contentment, and no more rebellions or invasions troubled them. Toad, after discussing it with his friends, chose a handsome gold chain with a locket, a small case set with pearls. He sent it to the gaoler's daughter, who had helped him escape from prison, with a letter that even the Badger admitted was modest and grateful. The engine-driver, too, was properly thanked and paid for all his trouble.
+
+Under strong pressure from the Badger, even the barge-woman, whose horse Toad had taken, was found, with some difficulty, and quietly paid the value of the animal. Toad protested terribly at this. He believed that Fate had sent him to punish fat women with spotted arms who couldn't recognise a real gentleman when they saw one. The amount, it was true, was not very large, for local experts agreed that the price the gipsy had given Toad for the horse was about right.

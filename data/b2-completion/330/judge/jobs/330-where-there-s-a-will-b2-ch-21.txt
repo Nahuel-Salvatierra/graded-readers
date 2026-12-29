@@ -1,0 +1,83 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: And Mr. Moody Indigestion (3/4)
+
+TEXT:
+"Isn't it?" cried Mrs. Dick. "And we've got all sorts of ideas. Dick--Mr. Carter--has learned how to make a brand new cocktail for the men--"
+
+"A wonderful one!" he broke in.
+
+"And I'm going to go around and read to the old ladies and hold their hands--"
+
+"You'll have to put them to sleep with chloroform first," I put in. "Perhaps it would be better to give the women the cocktail and hold the men's hands."
+
+"Oh, if you're going to be funny," Mr. Dick said angrily, "we won't tell you any more. I've been counting on you, Minnie. You've been here so long. You know," he said to his wife, "when I was a little boy I thought Minnie had webbed feet, because she was always beside the water, like a duck. You ARE a duck, Minnie," he said to me, "a nice red-headed duck! Now don't be difficult and spoil everything."
+
+I couldn't have been light-hearted to save my life.
+
+"Your sister's been wild all day," I told Mrs. Dick. "She got your letter today--yesterday, I mean--but I don't think she's told your father yet."
+
+"What!" she screamed, and caught hold of a shelf to support herself. "Not Pat!" she said, horrified. "And Father! Here!"
+
+Well, I listened while they explained. They hadn't had the faintest idea that Mr. Jennings and Miss Patty were at the sanatorium. The girl had been visiting friends over Christmas, and instead of going back to school she had sent a false excuse and got a month off. She hadn't received any letters, of course. The plan had been to tell nobody but her sister until Mr. Dick had made a success of the sanatorium.
+
+"The idea was this, Minnie," said Mr. Dick. "Old--I mean, Mr. Jennings is--is not well. He has a chronic indisposition--"
+
+"I call it a bad disposition," put in Mr. Jennings' daughter.
+
+"And I haven't a penny. So when he hears I've run away with Dorothy, he'll probably think of it as stealing, not as a romantic marriage."
+
+"Nonsense!" cried Mrs. Dick. "I asked you to marry me, and now they're here and they have to spoil it all."
+
+Suddenly the thought of her father was too much for her. She put her head on the back of a chair and began to cry.
+
+"I--I can't tell him!" she sobbed. "I wrote to Pat. Why doesn't Pat tell him? I'm going back to school."
+
+"You'll do nothing of the sort. You're a married woman now, and where I go, you go. My country is your country, and my sanatorium is your sanatorium." He was in a great rage.
+
+But she got up and began to pull on her fur coat, with her jaw set. She looked just like her father.
+
+"Where are you going?" he asked, looking scared.
+
+"Anywhere. I'll go down to the station and take the first train. It doesn't matter where to." She picked up her fur muff, but he went over and stood against the door.
+
+"Not a step without me!" he declared. "I'll go with you, of course; you know that. I'm not afraid of your father. I'd be quite happy to go in and wake him now and tell him the whole thing--that you've married a fellow who isn't worth the butter on his bread, who can't even buy you good gloves--"
+
+"But you will, as soon as the sanatorium succeeds!" she put in bravely, and she put down her muff. "Don't tell him tonight, anyhow. Maybe Pat will think of some way to break it to him. She can do a lot with Father."
+
+"I hope she can think of some way to break the news of another Richard Carter to the people in the house," I said sharply.
+
+"Another Richard Carter!" they said together.
+
+Then I told them how we had grown desperate and brought in Mr. Pierce at the last minute, and that he was now asleep at the house. They roared with laughter. I couldn't see that it was funny. But then I told them that Mr. Thoburn was there, that he'd had a good look at Mr. Pierce, and that he was waiting to snap up the place when it had to be sold. Mr. Dick stopped laughing.
+
+"Heaven save us from our friends!" he said. "Between you and Sam, you've got things into a lovely mess, Minnie. What are you going to do about it now?"
+
+"It's possible we can fool Thoburn," I said. "You can slip in tonight and we can get Mr. Pierce out. Lord knows he'll be glad to go. Miss Dorothy can go back to school. Then, later, when you've got things running and are doing well--"
+
+"I'm not going back to school," she declared, "but I'll go away. I won't stand in your way, Dicky." She took two steps toward the door and waited for him to stop her.
+
+"Nonsense, Minnie!" he exclaimed angrily, and put his arm around his wife. "I won't be separated from her. You got me into this trouble, and--"
+
+"I didn't marry you!" I answered. "And I'm not responsible for your father-in-law's temper."
+
+"You'll have to help us out," he finished.
+
+"What shall I do? Murder Mr. Jennings?" I asked bitterly. "If you expect me to suggest that you both go to the house, and that your wife can hide in your rooms--"
+
+"Why not?" asked Mr. Dick.

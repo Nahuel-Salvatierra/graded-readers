@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter X: THE FURTHER ADVENTURES OF TOAD (3/7)
+
+TEXT:
+A burst of laughter made him straighten up and look round. The barge-woman was leaning back and laughing helplessly, until the tears ran down her cheeks.
+
+"I've been watching you all the time," she said, trying to catch her breath. "I thought you must be a fraud all along, from the conceited way you talked. A fine washerwoman you are! I'm sure you've never washed so much as a dishcloth in your life!"
+
+Toad's temper had been growing hot for some time. Now it boiled over completely, and he lost all control of himself.
+
+"You common, low, fat barge-woman!" he shouted. "Don't you dare to talk to your betters like that! Washerwoman indeed! I would like you to know that I am a Toad, a very well-known, respected, distinguished Toad! I may be in a little trouble at present, but I will not be laughed at by a barge-woman!"
+
+The woman moved nearer to him and looked closely and sharply under his bonnet. "Why, so you are!" she cried. "Well, I never! A horrid, nasty, crawly Toad! And in my nice clean barge, too! Now that is a thing that I will not have."
+
+She let go of the tiller for a moment. One big, spotted arm shot out and caught Toad by a front leg, while the other held him tightly by a back leg. Then the world turned suddenly upside down, the barge seemed to fly lightly across the sky, the wind whistled in his ears, and Toad found himself flying through the air, turning over and over as he went.
+
+He finally reached the water with a loud splash. It was quite cold enough for his taste, but not cold enough to break his proud spirit or cool his furious temper. He came to the surface, coughing and spitting. When he had wiped the water plants out of his eyes, the first thing he saw was the fat barge-woman, looking back at him from the end of the barge as it moved away, and laughing. As he coughed and choked, he swore that he would get his revenge.
+
+He began to swim for the shore, but the cotton dress made it very difficult, and when at last he touched land he found it hard to climb up the steep bank without help. He had to rest for a minute or two to get his breath back. Then, gathering his wet skirts over his arms, he started to run after the barge as fast as his legs would carry him, wild with anger and thirsty for revenge.
+
+The barge-woman was still laughing when he drew level with her. "Squeeze yourself dry between your rollers, washerwoman," she called out, "and iron your face and put some curls in it, and you'll pass for quite a decent-looking Toad!"
+
+Toad never stopped to reply. He wanted solid revenge, not cheap and empty victories in words, though he had a thing or two in his mind that he would have liked to say. He saw what he wanted ahead of him. Running swiftly on, he caught up with the horse, unfastened the towrope and threw it off, jumped lightly on the horse's back, and made it gallop by kicking it hard in the sides. He left the towpath and rode for the open country, turning the horse down a rough lane. Once he looked back, and saw that the barge had run into the bank on the other side of the canal. The barge-woman was waving her arms wildly and shouting, "Stop, stop, stop!"
+
+"I've heard that song before," said Toad, laughing, as he continued to drive his horse onward in its wild run.
+
+The barge-horse was not able to keep up any great effort for long. Its gallop soon became a trot, and its trot an easy walk. But Toad was quite happy with this, knowing that he, at any rate, was moving, and the barge was not. He was in a good temper again, now that he had done something he thought really clever. He was satisfied to ride along quietly in the sun, following small side roads and paths. He tried to forget how very long it was since he had eaten a proper meal, until the canal had been left very far behind him.

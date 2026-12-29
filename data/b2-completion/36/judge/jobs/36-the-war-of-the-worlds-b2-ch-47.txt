@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter I: UNDER FOOT. (1/4)
+
+TEXT:
+In the first book I moved far away from my own adventures in order to tell what happened to my brother. All through the last two chapters, the curate and I have been hiding in the empty house at Halliford, where we had run to escape the Black Smoke. (A curate is a junior priest in the Church of England.) I will continue my story from there. We stayed in that house all Sunday night and all the next day, which was the day of the panic. We were in a little island of daylight, cut off from the rest of the world by the Black Smoke. During those two long days we could do nothing but wait, and doing nothing was painful.
+
+My mind was full of worry about my wife. I imagined her at Leatherhead, terrified and in danger, already weeping for me as a dead man. I walked up and down the rooms and cried aloud when I thought of how I was cut off from her, and of everything that might happen to her while I was away. I knew that my cousin was brave enough for any emergency. But he was not the kind of man who would understand danger quickly and act at once. What was needed now was not courage but caution. My only comfort was to believe that the Martians were moving towards London and away from her.
+
+Such uncertain fears keep the mind sensitive and in pain. I grew very tired of the curate's endless cries, which made me angry, and I grew tired of the sight of his selfish despair. I protested, but it had no effect, so I kept away from him. I stayed in a room that contained globes, benches and exercise books, and had clearly been a children's schoolroom. When he followed me there, I went to a small storage room at the top of the house and locked myself in, so that I could be alone with my troubles.
+
+All that day and the next morning we were hopelessly surrounded by the Black Smoke. There were signs of people in the next house on Sunday evening: a face at a window, moving lights, and later the sound of a door closing violently. But I do not know who these people were or what became of them. We saw nothing of them the next day. All through Monday morning the Black Smoke drifted slowly towards the river. It crept nearer and nearer to us, and at last it moved along the road just outside the house where we were hiding.
+
+At about midday a Martian came across the fields and cleared the smoke with a jet of extremely hot steam. The steam hissed against the walls, smashed all the windows it touched, and burned the curate's hand as he ran out of the front room. When at last we crept through the wet rooms and looked out again, the country to the north looked as though a black snowstorm had passed over it. When we looked towards the river, we were astonished to see a strange redness, which we could not explain, mixed with the black of the burned meadows.
+
+For a time we did not see how this change affected our situation, except that we no longer had to fear the Black Smoke. But later I noticed that we were no longer trapped and that now we could get away. As soon as I realised that the way of escape was open, my dream of action returned. But the curate had no energy and would not listen to reason.
+
+"We are safe here," he repeated. "Safe here."
+
+I decided to leave him. How I wish that I had done so! I was wiser now because of what the artilleryman, the soldier I had met earlier, had taught me, and I looked for food and drink. I had found oil and cloths for my burns, and I also took a hat and a warm shirt that I found in one of the bedrooms. I had accepted the idea of going alone. But when this became clear to the curate, he suddenly found the energy to come with me. Everything was quiet throughout the afternoon, and at about five o'clock, I think, we started along the blackened road to Sunbury.
+
+In Sunbury, and here and there along the road, dead bodies were lying in twisted positions. There were horses as well as men, and there were overturned carts and luggage, all thickly covered with black dust. That layer of powder, like ash, made me think of what I had read about Pompeii, the ancient city that was buried by a volcano. We got to Hampton Court without any trouble, our minds full of strange and unfamiliar sights. At Hampton Court it was a relief to our eyes to find a piece of green land that had escaped the suffocating cloud. We went through Bushey Park, where the deer were walking to and fro under the chestnut trees. Some men and women were hurrying in the distance towards Hampton, and they were the first people we saw. And so we came to Twickenham.

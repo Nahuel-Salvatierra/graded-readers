@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Buttered Side Down (4/4)
+
+TEXT:
+"It ought to shine," said Gertie in a tired voice. "I brush it a hundred strokes every night. Sometimes I'm so exhausted that I fall asleep with my brush in the air. The manager won't accept loose curls or a dress that isn't fastened properly. I'm so busy being beautiful, and what the society writers call 'well groomed,' that I don't have time to sew the buttons on my underclothes."
+
+"But don't you have some fun in the evening?" asked Gus in surprise. "Can't you get along with the other girls in the store?"
+
+"Me? No. I guess I was too much of a country girl. I went out with them a couple of times. They're nice enough, but they've got a broader way of looking at things than I have. Living in a little town all your life makes you narrow. These girls! Well, maybe I'll be educated up to their level some day, but..."
+
+"No, you won't!" said Gus fiercely. "Not if I can stop it."
+
+"But you can't," replied Gertie sweetly. "My, isn't this a grand night! On evenings like this I used to love working in the yard after supper, watering the grass and weeding the radishes. I love playing with a garden hose. And flowers! They just grow for me. You ought to have seen my pansies and nasturtiums last summer."
+
+The fingers of the Kid Next Door wandered until they found Gertie's, and closed around them.
+
+"This only points one way, little one. It's as clear as a path leading up to a cosy little three-room flat, somewhere up here on the North Side. Can you see it? With you and me married, and playing at keeping house in a living room, a bedroom and a kitchen? And both of us going downtown to work in the morning, just the same as we do now. Only not the same, either."
+
+"Wake up, little boy," said Gertie, pulling her fingers out of his. "I'd fit into a three-room flat like a whale in a kitchen sink. I'm going back to Beloit, Wisconsin. I've learned my lesson. There's a fellow there waiting for me. I used to think he was too slow. But he's got the nicest little house-painting and wallpaper business you ever saw, and he's making money. He's secretary of the Knights of Pythias, a men's club back home. They give some fine little dances in the winter, especially for the married members. In five years we'll own our home, with a vegetable garden at the back. I'm a little frog, and the puddle is the place for me."
+
+Gus stood up slowly. Gertie felt a little stab of guilt when she saw what a boy he was.
+
+"I don't know when I've enjoyed a talk like this so much," she said. "I've heard about fashionable tea parties at dawn, but I never thought I'd go to one."
+
+"Good night, girlie," Gus interrupted suddenly. "It's time I was in bed, and I won't be dreaming. We've got a big sale tomorrow, cheap tan and black socks with small faults."

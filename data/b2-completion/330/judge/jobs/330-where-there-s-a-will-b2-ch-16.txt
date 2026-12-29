@@ -1,0 +1,93 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Mr. Pierce Acquires A Wife (2/4)
+
+TEXT:
+"If by osculation you mean kissing, Miss Cobb," I said, going over to her, "I guess you don't remember the Austrian count who was a head waiter here. He came from an old Austrian family, and he knew everything there was to know about osculation. He could kiss better than any American I ever saw!"
+
+I went back to my news stand, shaking so much that I could hardly stand. All I could think of was that they had believed in Mr. Pierce completely, and that for a time we were saved. But in the electric light he looked a good deal less like Dicky Carter than he had by the fire in the spring-house.
+
+Well, as the Bible says, each day has enough trouble of its own.
+
+Everybody went to bed early. Mr. Thoburn came over and bought a cigar on his way upstairs, and he was as gloomy as he had been cheerful before.
+
+"Well," I said, "I guess you won't put a dancing floor in the dining-room just yet, Mr. Thoburn."
+
+"I'm not in a hurry," he snapped. "It's only January, and I don't want the place until May. I'll get it when I'm ready for it. I had a good look at young Carter, and his jaw is too square. A man like that can't run a successful home for people with bad nerves."
+
+At ten o'clock I went to the pantry myself and prepared a tray of supper for Mr. Pierce. He would need all his strength the next day, and a man can't get far on buttered popcorn. I found some chicken and a bottle of the old doctor's wine, for I had kept his cellar key since he died. Then I carried the tray up to the old doctor's rooms, where Mr. Pierce was staying.
+
+The door was open an inch or so, and as I was about to knock, I heard a girl's voice. It was Miss Patty!
+
+"How can you deny it?" she was saying angrily. "I dare say you will even deny that you ever saw this letter before!"
+
+There was a short pause while, I suppose, he looked at the letter.
+
+"I never did!" he said solemnly.
+
+There had been a strange sound all along, but now I understood it. Someone else was in the room, sniffing and crying.
+
+"My poor lamb!" the voice sobbed. And I knew it was Mrs. Hutchins, Miss Patty's old nurse.
+
+"Perhaps," said Miss Patty, "you also deny that you were in Ohio the day before yesterday."
+
+"I was in Ohio, but I can promise you..."
+
+"I'll send for the police, that's what I'll do!" Mrs. Hutchins said in a burst of rage, and her chair creaked. "How can I ever tell your father?"
+
+"You'll do nothing of the sort," said Miss Patty. "Do you want the whole story in the papers? Isn't it awful enough as it is? Mr. Carter, I have asked my question twice now, and I am waiting for an answer."
+
+"But I don't know the answer!" he said miserably. "I... I assure you, I know nothing about it. I don't know what's in the letter. I haven't always done what I should, I dare say, but my behaviour in the state of Ohio during the last few weeks has been perfect, unless I've forgotten something. But if it had been anything very wicked, I'd remember, don't you think?"
+
+Somebody crossed the room, and there was the sound of paper.
+
+"Read that!" said Miss Patty's voice. And then there was silence for a minute.
+
+"Good lord!" exclaimed Mr. Pierce.
+
+"Do you deny that?"
+
+"Absolutely!" he said firmly. "I... I have never even heard of the Reverend Dwight Johnstone..."
+
+There was a scream from Mrs. Hutchins, and a creak as she fell into her chair again.
+
+"Your father!" she said, over and over. "What can we say to your father?"
+
+"And that is all you will say?" demanded Miss Patty with scorn. "'You don't know.' 'There's a mistake.' 'You never saw the letter before!' Oh, if only I were a man!"
+
+"I'll tell you what we'll do," Mr. Pierce said, with something like hope in his voice. "We'll send for Mr. Van Alstyne! That's the thing, of course. I'll send for... er... Jim."
+
+Mr. Van Alstyne's name is Sam, but nobody noticed.
+
+"Mr. Van Alstyne!" repeated Miss Patty in a confused way.
+
+I guessed it was about time to interrupt them, so I knocked and walked in with the tray, and they all glared at me. Mrs. Hutchins had collapsed in a chair with a wet handkerchief at her eyes, and one side of her cap was hanging down. Miss Patty was standing by a table, white and angry, and Mr. Pierce was about a yard from her with the letter in his hands. But he was looking at her.
+
+"I've brought your supper, Mr. Carter," I began. Then I stopped and stared at Miss Patty and Mrs. Hutchins. "Oh," I said.
+
+"Thank you," said Mr. Pierce, very uncomfortable. "Just put it down anywhere."
+
+I marched across the room and put it on the table. Then I turned and looked at Mrs. Hutchins.
+
+"I'm sorry," I said, "but it's one of the rules of this house that guests don't come to these rooms. They're strictly private. It isn't MY rule, ladies, but if you will step down to the sitting-room..."
+
+Mrs. Hutchins' face turned purple. She got up in a hurry.
+
+"I'm here with Miss Jennings on a purely personal matter," she said furiously. "How dare you turn us out?"
+
+"Nonsense, Minnie!" said Miss Patty. "I'll go when I'm ready."

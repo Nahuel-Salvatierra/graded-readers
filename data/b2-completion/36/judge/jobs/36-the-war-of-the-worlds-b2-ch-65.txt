@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VII: THE MAN ON PUTNEY HILL. (4/7)
+
+TEXT:
+"I mean that men like me are going to go on living, so that the human race goes on. I tell you, I'm absolutely determined to live. And if I'm not mistaken, you'll show what you're made of too, before long. We aren't going to be wiped out. And I don't mean to be caught either, and tamed and fattened and bred like a great ox. Ugh! Think of those brown crawling things!"
+
+"You don't mean to say..." I began.
+
+"I do. I'm going on, under their feet. I've got it planned; I've thought it out. We men are beaten. We don't know enough. We've got to learn before we've got a chance. And we've got to live and stay independent while we learn. You see? That's what has to be done."
+
+I stared at him, astonished, and deeply moved by the man's determination.
+
+"Great God!" I cried. "You are a real man!" And suddenly I took hold of his hand.
+
+"Eh!" he said, with his eyes shining. "I've thought it out, eh?"
+
+"Go on," I said.
+
+"Well, those who mean to escape must get ready. I'm getting ready. Mind you, not all of us are made to be wild beasts, and that's what we'll have to be. That's why I watched you. I had my doubts. You're thin. I didn't know that it was you, you see, or that you'd been buried. All these people, the sort that lived in these houses, and all those damned little office clerks that used to live down that way, would be no good. They haven't any spirit in them, no proud dreams and no proud desires. And if a man hasn't one or the other, Lord, what is he but fear and caution? They just used to hurry off to work. I've seen hundreds of them, a bit of breakfast in hand, running wildly to catch their little train, for fear they'd lose their jobs if they didn't. They worked at businesses they were afraid to take the trouble to understand. They hurried back for fear they wouldn't be in time for dinner, and stayed indoors after dinner for fear of the back streets. They slept with the wives they'd married, not because they wanted them, but because the wives had a bit of money. That money would keep them safe in their one miserable little run through the world. They had their lives insured and a bit of money saved, for fear of accidents. And on Sundays, they had the fear of what comes after death. As if hell was built for rabbits! Well, the Martians will be a gift from God to these people. Nice roomy cages, plenty of food, careful breeding, no worry. After a week or so of running about the fields on empty stomachs, they'll come and be caught cheerfully. They'll be quite glad after a bit. They'll wonder what people did before there were Martians to take care of them. And the men who hang about in bars, and the ladies' men, and the singers: I can imagine them. I can imagine them," he said, with a sort of dark satisfaction. "There'll be any amount of sentiment and religion among them. There are hundreds of things I saw with my eyes that I've only begun to see clearly these last few days. Lots of people, fat and stupid, will take things as they are. And lots will be worried by a sort of feeling that it's all wrong, and that they ought to be doing something. Now, whenever a lot of people feel they ought to be doing something, the same thing happens. The weak, and those who become weak through a lot of complicated thinking, always turn to a sort of do-nothing religion. It's very holy and superior, and they accept cruel treatment as the will of the Lord. Very likely you've seen the same thing. It's energy turned completely inside out by a storm of fear. These cages will be full of holy songs and prayers. And those of a less simple sort will add a bit of, what is it? Eroticism."
+
+He paused.
+
+"Very likely these Martians will make pets of some of them, and train them to do tricks. Who knows? They may get sentimental over the pet boy who grew up and had to be killed. And some, maybe, they will train to hunt us."
+
+"No," I cried, "that's impossible! No human being..."
+
+"What's the good of going on with such lies?" said the artilleryman. "There are men who'd do it cheerfully. What nonsense to pretend there aren't!"
+
+And I had to accept that he was right.
+
+"If they come after me," he said, "Lord, if they come after me!" And he sank into grim, silent thought.
+
+I sat thinking about these things. I could find no argument against this man's reasoning. In the days before the invasion, no one would have doubted that my mind was superior to his. I was a professional and well-known writer on philosophical subjects, and he was a common soldier. And yet he had already clearly described a situation that I had hardly understood.
+
+"What are you doing?" I said after a while. "What plans have you made?"
+
+He hesitated.

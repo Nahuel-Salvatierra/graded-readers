@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter III: THE WILD WOOD (4/5)
+
+TEXT:
+“Now then,” said the Rat after a while, “we really must gather our strength and start for home while there’s still a little light left. We can’t possibly spend the night here, you understand. It’s too cold, for one thing.”
+
+“Dear Ratty,” said the poor Mole, “I’m terribly sorry, but I’m simply exhausted, and that’s a fact. You must let me rest here a while longer and get my strength back, if I’m going to get home at all.”
+
+“Oh, all right,” said the good-natured Rat, “have your rest. It’s almost completely dark now, anyway, and there should be a bit of moonlight later.”
+
+So the Mole went deep into the dry leaves and stretched himself out. Soon he fell asleep, though his sleep was broken and troubled. The Rat covered himself up too, as well as he could, for warmth, and lay waiting patiently, with a pistol in his paw.
+
+When at last the Mole woke up, he was much fresher and in his usual good spirits. The Rat said, “Now then! I’ll just take a look outside and see if everything’s quiet, and then we really must go.”
+
+He went to the entrance of their hiding place and put his head out. Then the Mole heard him saying quietly to himself, “Hello! Hello! Here’s a problem!”
+
+“What’s up, Ratty?” asked the Mole.
+
+“Snow is up,” replied the Rat briefly, “or rather, down. It’s snowing hard.”
+
+The Mole came and sat close beside him. Looking out, he saw that the wood which had been so terrible to him now looked quite different. Holes, pools, hidden traps and other black dangers to the traveller were disappearing fast. A shining magic carpet was appearing everywhere, and it looked too delicate for rough feet to walk on. A fine powder filled the air and touched his cheek with a light, cold sting, and the black trunks of the trees stood out in a light that seemed to come from below.
+
+“Well, well, it can’t be helped,” said the Rat, after thinking for a moment. “We must start, and take our chance, I suppose. The worst thing is that I don’t know exactly where we are. And now this snow makes everything look so very different.”
+
+It did indeed. The Mole would not have known that it was the same wood. However, they set out bravely and took the direction that seemed most promising. They held on to each other, and cheerfully pretended to recognise an old friend in every new tree. They also pretended to see familiar paths among the white spaces and black tree trunks, which all looked exactly the same.
+
+An hour or two later, when they had lost all sense of time, they stopped, discouraged, tired and hopelessly lost. They sat down on a fallen tree trunk to get their breath back and decide what to do. They ached with tiredness and were bruised from their falls. They had fallen into several holes and got wet through. The snow was getting so deep that they could hardly pull their little legs through it, and the trees were thicker and more alike than ever. This wood seemed to have no end, no beginning and, worst of all, no way out.
+
+“We can’t sit here very long,” said the Rat. “We’ll have to make another effort and do something or other. The cold is too awful, and the snow will soon be too deep for us to walk through.” He looked around him and thought. “Listen,” he went on, “I have an idea. There’s a sort of small valley down here in front of us, where the ground seems full of little hills and bumps. We’ll make our way down there and try to find some sort of shelter, a cave or hole with a dry floor, out of the snow and the wind. We’ll have a good rest there before we try again, because we’re both very tired. Besides, the snow may stop, or something may turn up.”
+
+So once more they got to their feet and struggled down into the little valley. There they looked for a cave or some dry corner that would protect them from the bitter wind and the flying snow. They were investigating one of the bumpy places the Rat had spoken of, when suddenly the Mole tripped and fell forward on his face with a cry.
+
+“Oh, my leg!” he cried. “Oh, my poor shin!” He sat up in the snow and held the front of his leg in both his front paws.
+
+“Poor old Mole!” said the Rat kindly. “You don’t seem to be having much luck today, do you? Let’s have a look at the leg. Yes,” he went on, going down on his knees to look, “you’ve cut your shin, sure enough. Wait till I find my handkerchief, and I’ll tie it up for you.”
+
+“I must have tripped over a hidden branch or a tree stump,” said the Mole miserably. “Oh, dear! Oh, dear!”
+
+“It’s a very clean cut,” said the Rat, examining it again carefully. “A branch or a stump never did that. It looks as if it was made by the sharp edge of something metal. That’s strange!” He thought for a while, and examined the bumps and slopes that surrounded them.

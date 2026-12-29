@@ -1,0 +1,59 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Pierce Disapproves (1/2)
+
+TEXT:
+Mrs. Hutchins came out to the spring-house the next morning. She was dressed in black silk with a real lace collar and cuffs, and she was so full of pride that she forgot to be nasty to me.
+
+"I thought I'd better come to you, Minnie," she said. "There seems to be nobody in charge here any more. Mr. Carter has put the--has put Mr. von Inwald in the north wing. I cannot imagine why he should have given him the coldest and most unpleasant part of the house."
+
+I said I'd speak to Mr. Carter and try to have him moved. She came over to where I was brushing the fireplace and bent down.
+
+"Mr. von Inwald is here incognito, of course," she said, "but he belongs to a very old family in his own country--a noble family. He ought to have the best there is in the house."
+
+I promised that, too, and she went away, but I made up my mind to talk to Mr. Pierce. In the sanatorium business, you can't put your own likes and dislikes before the comfort of the guests.
+
+Miss Cobb came out a few minutes later, wearing her new green silk with the white lace. She saw me staring as she threw off her cape and put her hair curler on the log to heat.
+
+"It's a little too elegant for so early in the day, of course, Minnie," she said, "but I wish you'd see some of the other women! Breakfast looked like an afternoon party. What would you think of pinning this black velvet ribbon around my head?"
+
+"It might have done twenty years ago, Miss Cobb," I answered, "but I wouldn't advise it now." I was working at the slot-machine, and I heard her sniff behind me as she hung up her mirror on the window-frame.
+
+She tested the hot curler on the curtain, which she knows I object to, but she was too interested in her subject to be sulky for long.
+
+"I wish you could see Blanche Moody!" she began again, holding the curler, with a thin ring of smoke making a halo over her head. "Her waist is pulled in so tight--my dear, I don't see how she can breathe! I guess there's no doubt about Mr. von Inwald."
+
+"I'd like to know who put this beer token in the slot-machine yesterday," I said, as if I didn't care much. "What about Mr. von Inwald?"
+
+She came over to me on her toes, with the halo floating after her.
+
+"About his being a messenger from the prince to Miss Jennings!" she answered in a whisper. "He spent last night shut up in a room with her papa, and the maid on that floor told Lily Biggs that there was almost a quarrel."
+
+"That doesn't mean anything," I objected. "If the Angel Gabriel was shut in with Mr. Jennings for ten minutes, he'd be blowing his trumpet for help."
+
+Miss Cobb shrugged her shoulders and took hold of a fresh piece of hair with the curler.
+
+"I suppose so," she agreed, "but the Angel Gabriel wouldn't have waited to have breakfast with Miss Jennings, and kissed her hand before everybody at the foot of the stairs!"
+
+"Is he handsome?" I asked, curious to know what other women would think of him. But Miss Cobb had never seen a man she would call ugly.
+
+"Handsome!" she said. "My dear, he's beautiful! He has a scar on his left cheek from a duel--all the noblemen have them over there. I've a cousin living in Berlin--she's the funniest person--and she says the German child of the future will be born with a scar on its left cheek!"
+
+Well, I was sick of hearing about Mr. von Inwald before the day was over. All morning in the spring-house they talked about him. They pretended to play cards, but they were really playing European royalty. Every time somebody put down a queen, he'd say, "Is the queen still living, or didn't she die a few years ago?" And when they played the jack, they'd start talking about the prince again. They'd all decided that Mr. von Inwald was noble, and somebody said that the "von" was a sort of title. The women were planning to make the evenings more cheerful, too. They couldn't have a dance, because the men were using canes or weren't allowed to exercise. But Miss Cobb had a lot of what she called "parlor games" that she wanted to try. "Introducing the Jones family" was one of them.
+
+In the afternoon Mr. von Inwald came out and sat around, very friendly, drinking the water. He and the bishop got on very well. Miss Patty was not there, but about four o'clock Mr. Pierce came out. He did not sit down, but walked around the room, not talking to anybody, but staring at the prince whenever he could. Once I noticed Mr. von Inwald looking hard at him, as if he might have seen him before. After a while Mr. Pierce sat down in a corner like a sulky child and filled his pipe. Nobody noticed him except to complain about the pipe, and he didn't even hear that. He sat there for half an hour, his pipe tight in his teeth, and never took his eyes off Mr. von Inwald's face.

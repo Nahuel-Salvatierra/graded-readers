@@ -23,7 +23,7 @@ Alice en Gutenberg tiene **12 capítulos** (+ intro). Solo se veían 3 porque la
 
 - [x] Schema `originalText` + `cefrCheck` (approvalPct, passesUsed)
 - [x] Párrafos en convert + UI (`<p>`)
-- [x] Juez CEFR (1–2 pasadas): Cursor SDK `claude-opus-5` (`CURSOR_API_KEY`) o DeepSeek fallback
+- [x] Juez CEFR (1–2 pasadas): Cursor SDK `claude-sonnet-5-6` (`CURSOR_API_KEY`) o DeepSeek fallback
 - [x] Glosas build-time embebidas; long-press en lector
 - [x] Toggle Aprendizaje | Original
 - [x] Alice regenerada (primeros 3 caps) con DeepSeek; A2 queda `needs_rewrite` sin Ollama
@@ -50,6 +50,13 @@ CONVERT_REWRITE_BUDGET=100 CONVERT_MIN_SOURCE_CHAPTERS=3 npx tsx scripts/prepare
 # npx tsx scripts/apply-grok-task-results.ts
 # JUDGE_PROVIDER=deepseek JUDGE_LIMIT=100 CEFR_FORCE=1 npm run cefr:judge
 
+# Flujo Claude sin API key: agentes Opus 5.6 reescriben, agentes Sonnet 5.6 juzgan
+# Instrucciones: data/b2-completion/claude-{rewrite,judge,fix}-instructions.txt
+#   COMPLETION_BATCH_DIR=data/b2-completion/<id> npx tsx scripts/prepare-completion-batch.ts --levels b2 <id>
+#   (agentes Opus) npm run claude:judge -- check data/b2-completion/<id>
+#   GROK_TASK_BATCH_DIR=data/b2-completion/<id> npx tsx scripts/apply-grok-task-results.ts
+#   npm run claude:judge -- prepare ... (agentes Sonnet) npm run claude:judge -- apply ...
+
 # Alternativa SDK (REWRITE_PROVIDER=grok) si hay CURSOR_API_KEY / Cursor.auth.login
 REWRITE_PROVIDER=grok JUDGE_PROVIDER=deepseek CONVERT_REWRITE_BUDGET=100 \
   CONVERT_MIN_SOURCE_CHAPTERS=3 CONVERT_SKIP_GLOSS_FETCH=1 npm run convert:chapters
@@ -63,6 +70,6 @@ JUDGE_PROVIDER=deepseek npm run cefr:judge -- --slug 11-alice-s-adventures-in-wo
 npm run sync:books && npm run dev
 ```
 
-Requiere `CURSOR_API_KEY` y/o `DEEPSEEK_API_KEY` en `.env` (ver `.env.example`). Modelo Cursor juez por defecto: `claude-opus-5` (`CURSOR_JUDGE_MODEL`). Rewrite Grok: `REWRITE_PROVIDER=grok` + `REWRITE_CURSOR_MODEL=grok-4.7`.
+Requiere `CURSOR_API_KEY` y/o `DEEPSEEK_API_KEY` en `.env` (ver `.env.example`). Modelo Cursor juez por defecto: `claude-sonnet-5-6` (`CURSOR_JUDGE_MODEL`). Rewrite Grok: `REWRITE_PROVIDER=grok` + `REWRITE_CURSOR_MODEL=grok-4.7`.
 
 Tapas: `OPENAI_API_KEY` + modelo **`gpt-image-2`** (`OPENAI_IMAGE_MODEL`, default `gpt-image-2`). `npm run covers:studio`.

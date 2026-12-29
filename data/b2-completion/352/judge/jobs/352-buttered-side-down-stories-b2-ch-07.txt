@@ -1,0 +1,57 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Man Who Came Back (3/5)
+
+TEXT:
+Ted worked that day with his teeth pressed together so hard that his jaws ached the next morning. Minnie Wenzel spoke to him only when it was necessary, and then only about dollars and cents. When dinner time came, she took off the black sleeve covers, shook her shoulders like an actress, produced a soft cloth for polishing her face, and disappeared towards the washroom. Ted waited until the dining room was almost empty. Then he went in to dinner alone. Someone in white, wearing a silly little apron no bigger than a pocket handkerchief, led him to a seat in a far corner of the big room. Ted did not lift his eyes higher than the snowy square of the apron. The Apron pulled out a chair, pushed it under Ted's knees in the way that Aprons do, and held a printed menu out to him.
+
+"Roast beef, medium," said Ted, without looking up.
+
+"Bless your heart, you haven't changed a bit. I remember how you used to complain when it was cooked too much," said the Apron fondly.
+
+Ted's head came up suddenly.
+
+"So you'd pretend not to know your old friends, would you?" said Birdie Callahan with a grin. "If this wasn't a public dining room, maybe you'd shake hands with a poor but proud working girl. You're as good-looking a devil as ever, Mister Ted."
+
+Ted's hand shot out and took hers. "Birdie! I could cry on your apron! I was never so glad to see anyone in my life. Just looking at you makes me homesick. What on earth are you doing here?"
+
+"I'm a waitress. After your mother died, I didn't seem to care about working for any other private family, so I came back here to my old job. I'll bet I'm the ugliest head waitress in the world."
+
+Ted's nervous fingers were folding the tablecloth. His voice sank to a whisper. "Birdie, tell me God's truth. Did those three years cause her death?"
+
+"Never!" lied Birdie. "I was with her to the end. It started with a cold on the chest. Have some French fries with your beef, Mr. Teddy. They're excellent today."
+
+Birdie glided off to the kitchen. Authors are fond of the word "glide," but this time you can believe it completely. Birdie had a face that looked like a huge mistake, but she walked as smoothly as a panther. She walked with her chin up and her hips firm. That comes from carrying trays. You have to walk like that to keep your nose out of the soup, and after a while it becomes a habit. Any experienced waitress could give walking lessons to the teachers at an expensive school for young ladies.
+
+From the day of the roast beef and the French fries, Birdie Callahan put herself in charge of Ted's food, clothes and morals. I wish I could find words to describe his bitter loneliness. He did not look for company. The men did not avoid him openly, but they always seemed to have urgent business when they happened to be near him. The women ignored him. Mrs. Dankworth, still dashing and still a widow, passed Ted one day and stared at a point one inch above his head.
+
+In a town like ours, the Haley House is like a big, friendly club. The men drop in there first thing in the morning and last thing at night to hear the gossip, buy a cigar and joke with the girl who sells them. Ted spoke to them when they spoke to him. A hard line began to appear around his mouth. Jo Haley watched him from a distance, and the longer he watched, the kinder and more thoughtful his eyes became. And slowly but surely, the people of our town began to feel a new respect and admiration for this boy who was fighting his fight.
+
+Ted got into the habit of eating his meals late, so that Birdie Callahan would have time to talk to him.
+
+"Birdie," he said one day, when she brought his soup, "do you know that you're the only decent woman who'll talk to me? I'd give the rest of my life if I could just put my head in my mother's lap, and have her play with my hair and call me silly names. Do you know what I mean?"
+
+Birdie Callahan cleared her throat and said suddenly, "I noticed yesterday that your grey trousers badly need pressing. Bring them down tomorrow morning, and I'll iron them beautifully for you in the laundry."
+
+So the first weeks went by, and Miss Wenzel's two months came to an end. Ted thanked God, and he tried hard not to wish that she were a man so that he could punch her.
+
+On the day before she was supposed to leave, she was shut in Jo Haley's office with him for a long, long time. When at last she came out, a hotel messenger boy walked lazily up to Ted.
+
+"Wenzel says the Old Man wants to see you. He's in his office. Mr. Terrill, do you think they can play baseball today? It's pretty wet."
+
+Jo Haley was sunk deep in his big leather chair. He did not look up as Ted entered. "Sit down," he said. Ted sat down and waited, puzzled.

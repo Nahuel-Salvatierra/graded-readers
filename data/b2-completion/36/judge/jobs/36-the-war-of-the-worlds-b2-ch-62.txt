@@ -1,0 +1,31 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VII: THE MAN ON PUTNEY HILL. (1/7)
+
+TEXT:
+I spent that night in the inn that stands at the top of Putney Hill, sleeping in a proper bed for the first time since I had fled to Leatherhead. I will not describe the unnecessary trouble I had breaking into that house, for afterwards I found that the front door was not even locked. Nor will I describe how I searched every room for food. I was close to despair when, in what seemed to be a servant's bedroom, I found a crust of bread that rats had chewed, and two tins of pineapple. The place had already been searched and emptied. Later, in the bar, I found some biscuits and sandwiches that nobody had noticed. The sandwiches were too rotten to eat, but the biscuits satisfied my hunger and filled my pockets as well.
+
+I lit no lamps, because I was afraid that some Martian might come searching that part of London for food in the night. Before I went to bed I was restless for a time, and moved quietly from window to window, looking out for some sign of these monsters. I slept little. As I lay in bed I found that I was thinking clearly, from one idea to the next. I do not remember having done this since my last argument with the curate. In all the time between, my mind had been a rushing series of vague emotions, or else it had stupidly accepted whatever happened. But that night my brain, strengthened, I suppose, by the food I had eaten, grew clear again, and I thought.
+
+Three things struggled for control of my mind: the killing of the curate, the question of where the Martians were, and the possible fate of my wife. I could remember the first without any feeling of horror or guilt. I saw it simply as a thing that was done, an extremely unpleasant memory, but not one that made me feel sorry for my action. I saw myself then as I see myself now, driven step by step towards that sudden blow by a series of accidents that led to it and could not be avoided. I did not feel that I was guilty, yet the memory stayed with me, fixed and unchanging, and would not leave me alone.
+
+In the silence of the night, one sometimes has the sense that God is near, in the stillness and the darkness. It was then that I stood my trial, my only trial, for that moment of anger and fear. I went back over every step of our conversation, from the moment when I had found him crouching beside me. He had paid no attention to my thirst, and had pointed to the fire and smoke that rose from the ruins of Weybridge. We had been unable to work together, but cruel chance had not cared about that. If I had known what would happen, I would have left him at Halliford. But I did not know; and it is only a crime if you see what will happen and still do it. I write this down just as it was, as I have written down all of this story. There were no witnesses, and I could have hidden all these things. But I write it down, and the reader must judge as he wishes.
+
+With an effort, I put aside that picture of a body lying on the ground, and faced the problem of the Martians and the fate of my wife. I had no facts about the Martians. I could imagine a hundred things about them, and unhappily I could do the same about her. Suddenly that night became terrible. I found myself sitting up in bed, staring at the dark. I found myself praying that the Heat-Ray might have killed her suddenly and without pain.
+
+I had not prayed since the night of my return from Leatherhead. I had spoken prayers, but when I was in great danger I had used them like magic words. But now I truly prayed, steadily and with a clear mind, face to face with the darkness of God. It was a strange night! And the strangest thing was this: as soon as dawn came, I, who had talked with God, crept out of the house like a rat leaving its hiding place. I was a creature hardly larger than a rat, a lower animal, a thing that our masters might hunt and kill whenever they felt like it. Perhaps rats also prayed to God with confidence. Surely, if we have learned nothing else, this war has taught us pity: pity for those simple creatures that suffer under our rule.

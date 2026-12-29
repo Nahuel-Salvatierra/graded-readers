@@ -1,0 +1,79 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: And A Way (1/3)
+
+TEXT:
+Mr. Sam wasn't taking any chances, for the next day he went to the city himself to bring Mr. Dick back. Everything was quiet that day and the day after, except that on the second day I had a difference of opinion with the house doctor, and he left.
+
+The story of the will had become known, of course, and the guests were waiting to see Mr. Dick come and take charge. I got a good deal of gossip from Miss Cobb. Her hair had been cut short after a fever, and she used to come out early and curl it, heating the iron on the fire. I never smell burnt hair without thinking of Miss Cobb trying to do the back of her neck. Every winter for ten years she'd read me her letters from an insurance agent, who'd run away with a married woman the day before his wedding to Miss Cobb. She kept them tied together with a lavender ribbon.
+
+It was on the third day, I think, that Miss Cobb told me that Miss Patty and her father had quarreled the day before. She had heard it from Annie, one of the maids. Mr. Jennings had a bad liver and was not pleasant at any time, but he had been worse than usual. Annie said the trouble was about the marriage settlement, the money the bride's family must pay. The more Miss Patty tried to tell him it was the European custom, the angrier he got. Miss Patty hadn't come down to breakfast that day. According to Miss Cobb, Mr. Moody had made a bet with Senator Biggs in the Turkish bath that the wedding wouldn't happen at all.
+
+"Of course," Miss Cobb said, wetting her finger and testing the iron to see if it was hot, "of course, Minnie, they're not married yet, and if Father Jennings gets nasty and makes any sort of scandal, it's all over. A scandal just now would be fatal. These royal families are very sensitive about other people's reputations."
+
+Well, I heard that often enough in the next few days.
+
+Mr. Sam hadn't come back by the morning of the sixth day, but he had sent his wife a telegram the day before, saying that Mr. Dick was on the way. We met every train with a sleigh, but he didn't come. I was uneasy, knowing Mr. Dick, and Mrs. Sam was worried, too.
+
+By that time everybody was waiting and watching, and on the early train on the sixth day came the lawyer, a Mr. Stitt. Mr. Thoburn was going around with a sort of greasy smile, and if I could have poisoned him safely, I'd have done it.
+
+It had been snowing hard for a day or so, and at eleven o'clock that day I saw Miss Cobb and Mrs. Biggs coming down the path to the spring-house. Mrs. Biggs had her crochet bag hanging from the handle of her umbrella. I opened the door, but they wouldn't come in.
+
+"We won't dirty your clean floor, Minnie," Mrs. Biggs said. She was a little woman, almost fifty, who was convinced she'd only lived so long by taking good care of herself. "But I thought I'd better come and speak to you. Please don't irritate Mr. Biggs today. He's been reading that article of Upton Sinclair's about fasting, and he hasn't had a bite to eat since noon yesterday."
+
+I noticed then that she looked pale. She was a nervous creature, although she could drink more spring water than any human being I ever saw, except one man, and he was a German.
+
+Well, I promised to be careful. I've seen people fast before, and when a fat man starts to live on his own fat, like a bear, he gets about the same temper as one.
+
+Mrs. Biggs started back, but Miss Cobb waited a moment at the foot of the steps.
+
+"Mr. Van Alstyne is back," she said, "but he came alone."
+
+"Alone!" I repeated, staring at her in confusion.
+
+"Alone," she said solemnly, "and I heard him ask for Mr. Carter. It seems he started for here yesterday."
+
+But I'd had time to control myself, and if a chill ran up my back, she never knew it. As she went after Mrs. Biggs, I saw Mr. Sam hurrying down the path toward the spring-house, and I knew my joint hadn't throbbed for nothing.
+
+Mr. Sam came in and slammed the door behind him.
+
+"What's this about Mr. Dick not being here?" he shouted.
+
+"Well, he isn't. That's all there is to it, Mr. Van Alstyne," I said calmly. I am always calm when other people get excited. For that reason some people think my red hair is a false alarm, but they soon find out.
+
+"But he MUST be here," said Mr. Van Alstyne. "I put him on the train myself yesterday, and waited until it started to be sure he was off."
+
+"The only way to get Mr. Richard anywhere you want him to go," I said dryly, "is to have him nailed in a box with a label on it."
+
+"Damned young rascal!" said Mr. Van Alstyne, although I have a sign in the spring-house that says "No swearing."
+
+"EXACTLY what was he doing when you last saw him?" I asked.
+
+"He was on the train--"
+
+"Was he alone?"
+
+"Yes."
+
+"Sitting?"
+
+"No, standing. What on earth, Minnie--"
+
+"Waving out of the window to you?"
+
+"Of course not!" exclaimed Mr. Van Alstyne impatiently. "He was opening the window for a girl in the next seat."

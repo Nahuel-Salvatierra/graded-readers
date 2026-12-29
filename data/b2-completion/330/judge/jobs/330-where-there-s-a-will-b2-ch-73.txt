@@ -1,0 +1,31 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: A Cupboard Full Of Rye (3/3)
+
+TEXT:
+"Never," I said, and put the package on the fire. When the letters were safely burning, I looked at Miss Cobb.
+
+"I'd put my hand in the fire too, to save Miss Patty from a broken heart," I said, "and you know it."
+
+"You're a fool." She was furious. "You'll let her marry him and have the broken heart afterward."
+
+"She won't marry him," I said sharply, and walked away with my chin up, leaving her staring.
+
+But I wasn't as sure as I pretended to be. Mr. von Inwald and Mr. Jennings had been shut in a room together most of the morning, and Mr. von Inwald was whistling as he started out for the military walk. Mr. Pierce's success here had improved Mr. Jennings' temper. Now, it seemed, he was cheerful enough to remove the last barrier to Miss Jennings' wedding with somebody else.
+
+Well, what is good for one man can be poison for another.

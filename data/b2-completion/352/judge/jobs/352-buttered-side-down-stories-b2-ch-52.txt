@@ -1,0 +1,77 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Sun Dried (3/4)
+
+TEXT:
+"Ha!" he burst out again. Then he demanded, "Where's your mirror?"
+
+"Mirror?" repeated Mary Louise.
+
+"Certainly. You have the hair and the comb. You look just like the Lorelei, the girl in the legend who sat on a rock and drew sailors to her with her songs. Your singing lured me here, too."
+
+"You didn't look lured," Mary Louise replied. "You looked furious."
+
+"What's that stuff in your hand?" he demanded next. He really was an astonishingly rude young man.
+
+"Parsley."
+
+"Parsley!" he shouted, much as Charlie had done. "Well, what the----"
+
+"Back home," Mary Louise explained once more, patiently, "after you've washed your hair, you dry it in the back yard. You sit on the grass in the sunshine and the breeze. And the garden smells come to you--the pansies and the geraniums, you know, and even that clean grass smell, and the sharp smell of the vegetables. And there are ants, and bees, and butterflies----"
+
+"Go on," urged the young man eagerly.
+
+"And Mrs. Next Door comes out to hang up a few stockings, and a couple of baby dresses that she has just washed, and she calls out to you:
+
+"'Washed your hair?'
+
+"'Yes,' you say. 'It was awful, and I wanted it to look nice for Tuesday night. But I suppose I won't be able to do a thing with it.'
+
+"And then Mrs. Next Door stands there a minute by the clothes line, with the wind blowing her skirts about her, and the fresh smell of the growing things coming to her. And suddenly she says: 'I guess I'll wash mine too, while the baby's asleep.'"
+
+The young man rose from his chimney, picked up his handkerchief, and moved to the chimney right next to Mary Louise's soap box.
+
+"Live here?" he asked in his impolite way.
+
+"If I did not, do you think I would choose this, of all the places in New York, to dry my hair?"
+
+"When I said, 'Live here,' I didn't mean just that. I meant who are you, and why are you here, and where do you come from? And do you sign your real name to your stories, or do you use a false one?"
+
+"Why--how did you know?" gasped Mary Louise.
+
+"Give me five minutes more," grinned the sharp-eyed young man, "and I'll tell you what make your typewriter is, and which magazine sent you your last rejection letter."
+
+"Oh!" said Mary Louise again. "Then you are the cleaning lady's big strong son, and you've been searching through my waste basket."
+
+The man took no notice of this and went on. "And so you thought you could write, and you came on to New York. People don't just travel to New York, you know, or ride to it, or come to it; they 'come on' to New York. And now you're not so sure about the writing, are you? And what did you do back home?"
+
+"Back home I taught school--and hated it. But I kept on teaching until I'd saved five hundred dollars. Every other schoolteacher in the world saves five hundred dollars, and then she packs two suitcases and goes to Europe from June until September. But I saved my five hundred for New York. I've been here six months now, and the five hundred has shrunk to almost nothing. If I don't break into the magazines pretty soon----"
+
+"Then?"
+
+"Then," said Mary Louise, with a shake in her voice, "I'll have to go back and teach thirty-seven young devils that six times five is thirty, and that the French are a cheerful people, fond of dancing and light wines. But I'll save on everything from hairpins to shoes, including pretty collars, and gloves, and hats, until I have another five hundred. And then I'll try it all over again, because I--can--write."
+
+From one deep pocket the man took a small black pipe, from another a bag of tobacco, and from another a match. His long, skilful fingers quickly had the pipe ready.
+
+"I didn't ask your permission," he said after the first puff, "because I could see that you weren't the foolish kind that objects to smoke." Then, very suddenly, he asked, "Do you know any of the editors?"
+
+"Know them!" cried Mary Louise. "Know them! I've camped on their doorsteps and haunted their office buildings. I've begged and fought with their secretaries, and office boys, and assistants. If that counts as knowing them, then we're the best of friends."
+
+"What makes you think you can write?" sneered the thin man.
+
+Mary Louise gathered up her brush, and comb, and towel, and parsley, and jumped off the soap box. With the hand that held the brush, she pointed angrily at the man who was tormenting her.

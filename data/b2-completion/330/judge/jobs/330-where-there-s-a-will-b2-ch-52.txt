@@ -1,0 +1,73 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Mutiny (2/3)
+
+TEXT:
+"They can't," she answered. "He's hidden their clothes!"
+
+The next thing I remember is running like mad up the path with Doctor Barnes beside me, holding me steady by the arm. I only remember speaking once, and that was just as we got to the house.
+
+"This settles it!" I gasped desperately. "It's all over."
+
+"Not at all!" he said, pushing me up the steps and into the hall. "The old teakettle is just getting a bit hot. Good heavens, just listen to it singing down there!"
+
+The staff were gathered in a crowd at the top of the bath-house stairs, where a cloud of steam was coming up. Down below we could hear furious talking, and somebody was shouting, "Mike! Mike!" in a voice choked with rage and steam.
+
+Doctor Barnes pushed his way through the crowd to the top of the stairs and I followed.
+
+"There's Minnie!" Amanda King yelled. "She knows all about the place. Minnie, you can shut it off, can't you?"
+
+"I'll try," I said, and was starting down, when Doctor Barnes pulled me back.
+
+"You stay here," he said. "Where's Mr. Pier--where's Carter?"
+
+"Down with the engineer," somebody replied out of the steam cloud.
+
+"Hello there!" the doctor called down the stairs. "How's the air?"
+
+"Clothes! Send us some clothes!"
+
+It was Mr. Sam calling. The rest was lost in a fresh roar, as if a steam-pipe had burst. That was enough for the people below. In a burst of fury they rushed up the stairs in their bath sheets. The bishop was leading, and just behind him came Senator Biggs, using words that no gentleman should ever use. The rest followed, their red faces shining through the steam. They all looked ready for murder, holding their sheets with one hand and waving the other wildly. It was awful.
+
+The staff scattered and ran, but I stayed where I was. The sight of a man in a sheet didn't scare me, and it was no time for weakness.
+
+The steam was thicker than ever. A moment later the engineer came up, and after him Mr. Pierce, with a towel over his mouth and a screwdriver in his hand. He was white with rage. He pushed past the men in sheets without paying them the slightest attention, and tore the towel off his mouth.
+
+"Who saw Mike last?" he shouted across the hall. The pharmacy clerk, the elevator boy and some of the bell-boys had escaped to the office and were looking out through the door.
+
+Here Mr. Moody ran out of the crowd and caught him by the sleeve. Mr. Moody is small at any time. Without the padding on his shoulders, wrapped in a sheet with his red face above it, he looked like a lighted cigarette.
+
+"Here!" he cried. "We've got a few things to say to you, you young--"
+
+"Take your hand off my arm!" thundered Mr. Pierce.
+
+With that the storm broke. They crowded around Mr. Pierce, yelling like madmen, and he stood there, white-faced, and let them shout until they were tired. A man in a den of lions could not have been braver. Doctor Barnes forced his way through the crowd and stood there beside him.
+
+It wasn't only the steam and the hidden clothes. It had started with the scare at the spring in the morning. When they had told him what they thought about that, they went back still further. They shouted about how badly the place had been managed ever since he had taken charge, and about the food, and the heating, and the new rules. Oh, they hated him all right, and they told him so, purple-faced with rage and heat. They danced around him and shook one fist in his face, while they held their sheets tightly with the other.
+
+And I stood there and watched, with my mind spinning. Every minute I expected to hear that they were all leaving, or to see someone forget and shake both fists at once.
+
+And that is how it finally ended. I mean, of course, that they said they would all leave immediately. They told him he ought to be glad that they were going quietly, and not having him put in prison for deliberate damage or for hiding a crime. The whole thing was a disgrace, they said, and the three o'clock train would leave the house as empty as a squeezed lemon.
+
+I wanted to drop on my knees and beg them to remember the old doctor, and the baths they'd had when nothing went wrong, and the days when they had sworn that the spring kept them young. But there was something in Mr. Pierce's face that held me back.
+
+"At three o'clock, then," he said. "Very well."
+
+"Don't be a fool!" I heard Mr. Sam say from the crowd.
+
+"Is that all you have to say?" roared Mr. von Inwald. I hadn't noticed him before. He was wearing his sheet like an ancient Greek, and it looked quite decorative, although a little short. "Haven't you any apology to make, sir?"

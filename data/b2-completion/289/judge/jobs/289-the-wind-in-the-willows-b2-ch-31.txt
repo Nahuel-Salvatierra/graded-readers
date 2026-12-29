@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VI: MR. TOAD (2/6)
+
+TEXT:
+"You knew it must come to this, sooner or later, Toad," the Badger explained severely. "You've ignored all the warnings we've given you, and you've gone on wasting the money your father left you. You're giving us animals a bad name in the district with your wild driving, your crashes and your arguments with the police. Independence is all very well, but we animals never allow our friends to make fools of themselves beyond a certain limit, and you've reached that limit. Now, you're a good fellow in many ways, and I don't want to be too hard on you. I'll make one more effort to bring you to reason. You will come with me into the smoking-room, and there you will hear some facts about yourself. Then we'll see whether you come out of that room the same Toad that went in."
+
+He took Toad firmly by the arm, led him into the smoking-room, and closed the door behind them.
+
+"That's no good!" said the Rat with scorn. "Talking to Toad will never cure him. He'll say anything."
+
+They made themselves comfortable in armchairs and waited patiently. Through the closed door they could just hear the long, steady sound of the Badger's voice, rising and falling like waves as he made his great speech. Soon they noticed that the speech was being interrupted from time to time by long sobs. These clearly came from Toad, a soft-hearted fellow who was very easily persuaded, for a short time, to accept any point of view.
+
+After about three-quarters of an hour the door opened and the Badger appeared again, solemnly leading by the paw a very weak and miserable Toad. His skin hung loosely around him, his legs shook, and his cheeks were marked by the many tears that the Badger's moving speech had caused.
+
+"Sit down there, Toad," said the Badger kindly, pointing to a chair. "My friends," he went on, "I am pleased to tell you that Toad has at last seen that he was wrong. He is truly sorry for his bad behaviour in the past, and he has agreed to give up motor-cars completely and for ever. He has given me his solemn promise."
+
+"That is very good news," said the Mole seriously.
+
+"Very good news indeed," said the Rat doubtfully, "if only... if only..."
+
+He was looking very hard at Toad as he said this, and he could not help thinking that he saw something rather like a twinkle in that animal's still sorrowful eye.
+
+"There's only one more thing to be done," continued the Badger, who was very satisfied. "Toad, I want you to repeat solemnly, in front of your friends here, what you fully admitted to me in the smoking-room just now. First, you are sorry for what you've done, and you see how foolish it all was?"
+
+There was a long, long pause. Toad looked desperately this way and that, while the other animals waited in serious silence. At last he spoke.
+
+"No!" he said, a little sulkily, but bravely. "I'm not sorry. And it wasn't foolish at all! It was simply glorious!"
+
+"What?" cried the Badger, deeply shocked. "You faithless animal, didn't you tell me just now, in there..."
+
+"Oh, yes, yes, in there," said Toad impatiently. "I'd have said anything in there. You speak so beautifully, dear Badger, and you're so moving and so convincing, and you explain all your points so terribly well. You can do what you like with me in there, and you know it. But I've been searching my mind since then, and going over things in it, and I find that I'm not really a bit sorry. So it's no use at all saying I am, is it?"
+
+"Then you don't promise," said the Badger, "never to touch a motor-car again?"
+
+"Certainly not!" replied Toad with great force. "On the contrary, I faithfully promise that when I see the very first motor-car, poop-poop! off I'll go in it!"
+
+"I told you so, didn't I?" said the Rat to the Mole.
+
+"Very well, then," said the Badger firmly, getting to his feet. "Since you won't listen to reason, we'll try what force can do. I was afraid all along that it would come to this. You've often asked the three of us to come and stay with you, Toad, in this handsome house of yours. Well, now we're going to. When we've brought you to a proper point of view we may leave, but not before. Take him upstairs, you two, and lock him in his bedroom, while we arrange matters between ourselves."
+
+"It's for your own good, Toady, you know," said the Rat kindly, as Toad, kicking and struggling, was pulled up the stairs by his two faithful friends. "Think what fun we'll all have together, just as we used to, when you've recovered from this... this painful attack of yours!"
+
+"We'll take great care of everything for you till you're well, Toad," said the Mole, "and we'll make sure your money isn't wasted, as it has been."
+
+"No more of those unfortunate incidents with the police, Toad," said the Rat, as they pushed him into his bedroom.
+
+"And no more weeks in hospital, being ordered about by female nurses, Toad," added the Mole, and he turned the key in the lock.

@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XI (5/8)
+
+TEXT:
+"The situation is about as bad as it can be," replied the Mole gloomily. "And as for what we should do, well, I have no idea! The Badger and I have been round and round the place, by night and by day, and it's always the same thing. There are guards everywhere, guns pointed at us and stones thrown at us. There's always an animal watching, and when they see us, my, how they laugh! That's what annoys me most!"
+
+"It's a very difficult situation," said the Rat, thinking deeply. "But I think I see now what Toad really ought to do. I will tell you. He ought to——"
+
+"No, he oughtn't!" shouted the Mole, with his mouth full. "Nothing of the sort! You don't understand. What he ought to do is, he ought to——"
+
+"Well, I won't do it, anyway!" cried Toad, getting excited. "I'm not going to be ordered about by you fellows! It's my house we're talking about, and I know exactly what to do, and I'll tell you. I'm going to——"
+
+By this time all three were talking at once, at the top of their voices, and the noise was simply deafening. Then a thin, dry voice was heard, saying, "Be quiet at once, all of you!" Instantly everyone was silent.
+
+It was the Badger, who had finished his pie and turned round in his chair, and was looking at them severely. When he saw that he had their attention, and that they were clearly waiting for him to speak, he turned back to the table again and reached for the cheese. They all respected this solid and admirable animal so much that nobody said another word until he had quite finished his meal and brushed the crumbs from his knees. Toad moved about restlessly, but the Rat held him firmly down.
+
+When the Badger had finished, he got up from his seat and stood in front of the fireplace, thinking deeply. At last he spoke.
+
+"Toad!" he said severely. "You bad, troublesome little animal! Aren't you ashamed of yourself? What do you think your father, my old friend, would have said if he had been here tonight, and had known about all the things you have done?"
+
+Toad, who was lying on the sofa by this time, rolled over on his face, shaking with sobs of regret.
+
+"There, there!" the Badger went on, more kindly. "Never mind. Stop crying. We're going to forget the past, and try to make a new start. But what the Mole says is quite true. The stoats are on guard at every point, and they make the best guards in the world. It's quite useless to think of attacking the place. They're too strong for us."
+
+"Then it's all over," sobbed Toad, crying into the sofa cushions. "I shall go and join the army, and never see my dear Toad Hall any more!"
+
+"Come, cheer up, Toady!" said the Badger. "There are more ways of getting back a place than attacking it by force. I haven't said my last word yet. Now I'm going to tell you a great secret."
+
+Toad sat up slowly and dried his eyes. Secrets attracted him enormously, because he could never keep one. He enjoyed the guilty thrill of telling a secret to another animal after he had faithfully promised not to.
+
+"There is an underground passage," said the Badger, slowly and seriously, "that leads from the river bank, quite near here, right up into the middle of Toad Hall."
+
+"Oh, nonsense, Badger!" said Toad, rather lightly. "You've been listening to some of the stories they invent in the pubs around here. I know every inch of Toad Hall, inside and out. There's nothing of the sort, I promise you!"
+
+"My young friend," said the Badger, with great severity, "your father was a fine animal, a lot finer than some others I know. He was a close friend of mine, and he told me a great deal that he would never have dreamed of telling you. He discovered that passage. He didn't make it, of course. That was done hundreds of years before he ever came to live there. But he repaired it and cleaned it out, because he thought it might be useful some day, in case of trouble or danger, and he showed it to me. 'Don't let my son know about it,' he said. 'He's a good boy, but he is not very serious or steady, and he simply cannot keep quiet about anything. If he's ever in real trouble, and it would be of use to him, you may tell him about the secret passage, but not before.'"
+
+The other animals looked hard at Toad to see how he would take it. At first Toad was ready to be offended, but he cheered up immediately, like the good fellow he was.
+
+"Well, well," he said, "perhaps I do talk a bit too much. I'm such a popular fellow. My friends gather round me, we joke, we shine, we tell funny stories, and somehow my tongue starts moving. I have the gift of conversation. I've been told I ought to have a salon, whatever that may be. Never mind. Go on, Badger. How's this passage of yours going to help us?"

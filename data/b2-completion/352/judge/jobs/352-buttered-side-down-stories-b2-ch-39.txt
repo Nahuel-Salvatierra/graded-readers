@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Leading Lady (4/4)
+
+TEXT:
+The leading lady turned to look at them, and smiled. They were such a neat, pink-cheeked, clean-looking group of boys, she thought. At that, every man on the benches stood up and announced that they might as well stroll over right now. Whenever a new girl comes to visit our town, all our boys rush at her together and fall in love immediately. When her visit is over, the girl goes home with her head spinning. Forever after, she bores the girls of her own town with stories of the hearts she won.
+
+The ladies of the First Methodist Church still talk of the money they collected at the strawberry festival. Pearlie's friend from out of town collected the most. Take a plain girl with crossed eyes and bad skin. Put her in a white dress with a pink slip, on a green lawn, under a string of rose-colored Japanese lanterns, and she'll become almost mysteriously beautiful. It is an ideal setting. And the leading lady had neither crossed eyes nor bad skin.
+
+She stood at the booth in the lantern light, with Pearlie behind her, and served an unbelievable amount of strawberries. Sid Strang and the young men from the hotel benches helped. They made plans to take Pearlie and her friend down the river next day, and to the ball game. They planned countless picnics, and all the time they gazed into the leading lady's eyes. A warm color grew in her cheeks, and it did not come from the pink slip, or the Japanese lanterns, or the skillful use of makeup.
+
+By nine o'clock the strawberries were finished, and the president of the Foreign Missionary Society was sending desperately downtown for more ice cream.
+
+"I call it an outrage," puffed Pearlie happily, serving ice cream like mad. "Making a poor working girl like me slave all evening! How many was that last order? Four? My goodness! That's the third dish of ice cream Ed White's had! You'll have something to tell the villagers about when you get back to New York."
+
+The leading lady turned a pink face toward Pearlie. "This is more fun than the Actors' Fair. I had the photograph booth last year, and I took in nearly as much as Lillian Russell. And goodness knows, all she needs to do at a fair is to wear her diamonds and pearls and her famous smile. The men just swarm around her like a crowd in a newspaper cartoon."
+
+When the last Japanese lantern had burned out, Pearlie Schultz and the leading lady prepared to go home. Before they left, the church ladies came over to Pearlie's booth and personally congratulated the leading lady. They thanked her for the interest she had taken in their work. The secretary of the Epworth League, the church's club for young people, invited her to a tea at her home the following Tuesday. The leading lady thanked her and said she'd come if she could.
+
+Pearlie and her friend, Miss Evans, walked toward the hotel, with a bodyguard of gray suits and lavender-striped shirts. The attentive bodyguard admitted that it was puzzled.
+
+"Aren't you staying at Pearlie's house?" asked Sid tenderly, when they reached the Burke House.
+
+The leading lady looked up at the windows of the airless little room that faced west.
+
+"No," she answered, and stopped at the foot of the steps to the ladies' entrance. The light from the electric lamp over the doorway shone on her hair and sparkled in the folds of her glittering scarf.
+
+"I'm not staying at Pearlie's because my name isn't Ethel Evans. It's Aimée Fox, with a little French accent mark over the double E. I'm the leading lady of the 'Second Wife' company, and I'm old enough to be, well, your aunt, anyway. We leave at one-thirty tomorrow morning."

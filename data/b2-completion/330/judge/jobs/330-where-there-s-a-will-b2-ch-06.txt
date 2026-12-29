@@ -1,0 +1,75 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter III (2/3)
+
+TEXT:
+"In Schmidt's drug store down in Finleyville!" he finished for me. "Oh, I know all about that spring, Minnie! Don't forget that my father's cows used to drink that water and liked it. But I ask you," he said, sniffing, "wouldn't a self-respecting cow die of thirst before she drank that stuff as it is now?"
+
+I'd been filling him a glass, purely from habit, and he took it to the window and held it up to the light.
+
+"You're getting careless, Minnie," he said, looking at it with half-closed eyes. "Some of those drugs ought to be dissolved in hot water first. There's a lump of mineral salt there that still has Schmidt's label on it."
+
+"Where?" I demanded, and started toward it. He laughed at that, put the glass down, and came over and stood smiling at me.
+
+"As innocent as a child," he said in his mocking way, "a nice little red-haired child! Minnie, how old is this young Carter?"
+
+"Twenty-three."
+
+"A serious youth, is he? Willing to work hard and make the old place succeed? Ready to pat the old ladies on the shoulder and squeeze the young ones' hands?"
+
+"He's young," I said, "but if you're counting on his being a fool--"
+
+"Not at all," he interrupted quickly. "If he hasn't too much character, he'll probably succeed. I hope he isn't a fool. If he isn't, my friend Minnie, he'll bear the atmosphere of this Garden of Souls for about a week, and then he'll kill some of them and escape. Where is he now?"
+
+"He's been sick," I said. "Mumps!"
+
+"Mumps! Oh, good heavens!" he exclaimed, and began to laugh. He was still laughing when he got to the door.
+
+"Mumps!" he repeated, with his hand on the knob. "Minnie, the old place will be sold at auction in three weeks. If you're wise, you'll take a job with the new management while there's one free. You've been the star here for so long that it will be hard for you to stand in the back row."
+
+"If I were you," I said, looking him straight in the eye, "I wouldn't choose any new carpets yet, Mr. Thoburn. I promised the old doctor I'd help Mr. Dick, and I will."
+
+"So you're actually going to fight," he said, grinning. "Well, the odds are in your favor. You are two against one."
+
+"I think it's pretty equal," I answered. "We will be held back by having certain principles of honor and honesty. You have no such disadvantage."
+
+He tried to think of a reply, and when he couldn't find one, he slammed out of the spring-house in a rage.
+
+Mr. Van Alstyne and his wife came in that same day, just before dinner, and the three of us played bridge for half an hour. As I've said, they'd been on their honeymoon, and they were both cross at having to stay at the Springs. It was particularly hard on Mrs. Van Alstyne, because she had seven trunks of new wedding clothes with her and had to wear black. But in the evenings she used to shut herself up in her room and put on her best things for Mr. Sam. We found it out one night when Mrs. Biggs set fire to her dressing table with the lamp that heated her curling iron. Mrs. Sam, who had worn plain black all day, rushed out in pink satin and slippers with cut-glass heels.
+
+After the first set of games, Mrs. Van Alstyne threw her cards on the floor and said another day like this would finish her.
+
+"Surely Dick is able to come now," she said, like a sulky child. "Didn't he say the swelling was all gone?"
+
+"Do you expect me to pick up those cards?" Mr. Sam asked angrily, looking at her.
+
+Mrs. Sam yawned and looked up at him.
+
+"Of course I do," she answered. "If it wasn't for you, I wouldn't have stayed a moment after the funeral. Isn't it bad enough to have seven trunks full of clothes I've never worn, and to have to put on dull old black, without keeping me here in this old ladies' home?"
+
+Mr. Sam looked at the cards and then at her.
+
+"I'm not going to pick them up," he declared. "And as for our staying here, don't you realize that if we don't, your precious brother will never appear here at all, or stay if he does come? And don't you also realize that this is probably the only chance he'll ever have in the world to stop depending on us for money?"
+
+"You needn't be brutal," she said sharply. "And it isn't so bad for you here as it is for me. You spend every waking minute admiring Miss Jennings, while I--there isn't a man in the place who'll talk about anything but his joints or his stomach."
+
+She got up and went to the window, and Mr. Sam followed her. Nobody pays any attention to me in the spring-house. I'm a part of it, like the brass rail around the spring, or the clock.
+
+"I'm not admiring Miss Jennings," he corrected her. "I'm feeling sorry for her, dear. She looks too nice a girl to have caught this fever for titles, that's all."
+
+She turned her back to him, but he pretended to tuck the hair at the back of her neck up under her comb, and she let him do it. As I bent down to gather up the cards, he kissed the tip of her ear.

@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Like Ducks To Water (1/4)
+
+TEXT:
+They took to it like ducks to water. Of course, they complained a lot about making their own beds and about the military discipline in general. But three days went by, with the trains running as much on time as they ever do, and they were all still there. When Mr. Jennings limped out and spent half an hour at the wood-pile, with his swollen foot on a cushion, I saw that it was a success.
+
+I ought to have been glad. I was, although there was an awful scene when Mrs. Dicky found out that they were all staying, and that she might have to live in the shelter-house for the rest of the winter. I was glad, too, every time I saw Mr. Thoburn's gloomy face, or heard the things he said when his name went up for the military walk.
+
+(Oh yes, we had a blackboard in the hall, and every morning each guest looked to see if it was wood-pile day or military-walk day. At first they cleared the paths instead of chopping wood, but the snow was soon gone.)
+
+As I say, I was glad. The new idea looked like a success, although, as Doctor Barnes said, the real test would be when new people began to come. They had turned the baths into a gymnasium, with classes for beginners and advanced classes. On the blackboard they offered a cigar to the man whose muscles improved most in a week. The bishop won it the first week, because he was the only one who could lie on his back and sit up without using his hands. As Mrs. Moody said, it would be easy enough if somebody sat on your feet to hold them down.
+
+But I never got over the shock of seeing the spring-house full of snow, with all the windows wide open and the spring frozen hard. People sat there during the rest hour in furs and thick blankets, trying to play cards with mittens on (on their hands, not on the cards, of course), and they weren't even quarreling. I missed the old place!
+
+I didn't have much to do, except to be at the spring-house from two to four and to count for the deep-breathing exercise. Oh, yes, we had that, too! I rang a bell every half-hour and everybody got up. I counted slowly "one," and they breathed in through their noses, then "two," and they breathed out quickly through their mouths. I guess most of them used more of their lungs than they ever knew they had.
+
+Well, everybody looked better and felt better, although they wouldn't all admit it. Miss Cobb suffered most, because she had no log fire to help her curl her hair. But as she said herself, there was the gymnasium, the military walks, the silence hour, long meals because everybody was hungry, and bed at nine, so she had no time for it anyhow. The fat ones, of course, objected to an apple and a cup of hot water for breakfast, but they all realized it was for the best, except Mr. Thoburn. He wasn't there for his health, he said, and had never been sick a day in his life. But when he saw that it was apple and hot water or leave, he did what Adam did: he took the apple.
+
+The strangest thing was the way they began to look up to Mr. Pierce. He was very strict. If he made a rule, you obeyed it or you left. They learned that when Mr. Moody refused to take the military walk. Within an hour he was handed his bill and a train timetable, and that afternoon he had to do the walk alone with Doctor Barnes. They had to respect a man who could do all the things in the gymnasium that they couldn't, and who came in from ten or fifteen miles through the snow and swam in cold water to rest himself.
+
+It was on Monday that we really got things started, and that afternoon Miss Summers came out to the shelter-house in a terrible rage.
+
+"Where's Mr. Pierce?" she demanded.
+
+"I guess you can see he isn't here," I said.
+
+"Just wait until I see him!" she announced. "Do you know that I'm on the blackboard for the military walk today?"
+
+"Why not?"
+
+She turned and glared at me. "Why not?" she repeated. "How dare he! He brings me out into the country in winter to act in his awful play, leaves me stuck here, and then tells me to walk twenty miles a day and smile about it!" She came over and shook my arm. "Not only that," she said, "but he has stopped my cigarettes and put Arabella on dog biscuit. Arabella, who can hardly eat a chicken wing!"
+
+"Well, there's something to be thankful for," I said. "He didn't put you on dog biscuit."
+
+She laughed then, with one of her quick changes of mood.
+
+"The worst of it is," she whispered, "that I'll do it. I feel it. I guess I'm a little older than he is, but I'm afraid of him, Minnie. Little Judy is ready to crawl around and beg for a cracker or a kind word. Oh, I'm not in love with him, but he's got the courage to say what he means and do what he says."
+
+She went to the door and looked back, smiling.

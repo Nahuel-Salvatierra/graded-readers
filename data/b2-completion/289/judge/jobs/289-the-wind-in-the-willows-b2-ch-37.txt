@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VII: THE PIPER AT THE GATES OF DAWN (2/5)
+
+TEXT:
+They got the boat out, and the Rat took the oars, rowing carefully. Out in the middle of the river there was a clear, narrow path of water that faintly reflected the sky. But wherever shadows fell on the water from bank, bush or tree, they looked as solid as the banks themselves, and the Mole had to steer with care. Though it was dark and lonely, the night was full of small noises, of singing, chattering and rustling. They told of the busy little animals who were awake and doing their work through the night, till sunshine should send them off to their well-earned rest. The water's own noises, too, were clearer than by day, more unexpected and closer. Again and again the two friends jumped at what seemed to be a sudden clear call from a real voice.
+
+The line of the horizon was clear and hard against the sky, and in one place it showed black against a silvery light that grew and grew. At last, over the edge of the waiting earth, the moon rose slowly and grandly till it swung clear of the horizon and sailed away freely. Once more they began to see wide meadows, quiet gardens, and the river itself from bank to bank. Everything was softly uncovered and washed clean of mystery and terror. It was all as bright as by day, but with an enormous difference. The places they knew so well greeted them again in other clothes. It was as if they had slipped away, put on this pure new dress, and come quietly back, smiling and waiting shyly to see if they would be recognised.
+
+The friends tied their boat to a willow tree and landed in this silent, silver kingdom. They patiently explored the hedges, the hollow trees, the little streams, the ditches and the dry water channels. Then they got into the boat again, crossed over, and worked their way up the river in this manner. The moon, calm and far away in a cloudless sky, did what she could to help them in their search. But at last her hour came, and she sank unwillingly towards the earth and left them, and mystery once more covered field and river.
+
+Then a change slowly began to show itself. The horizon became clearer, and fields and trees came more into sight, somehow with a different look, as the mystery began to drop away from them. A bird sang suddenly, and was still. A light wind sprang up and made the tall river grasses rustle. Rat, who was in the back of the boat while Mole rowed, suddenly sat up and listened with passionate attention. Mole was just keeping the boat moving with gentle strokes while he searched the banks with his eyes, and he looked at Rat with curiosity.
+
+"It's gone!" sighed the Rat, sinking back in his seat again. "So beautiful and strange and new! Since it was to end so soon, I almost wish I had never heard it. It has woken a longing in me that is pain, and nothing seems worth doing except to hear that sound once more and go on listening to it for ever. No! There it is again!" he cried, alert once more. For a long time he was silent, as if under a spell.
+
+"Now it is moving on and I am beginning to lose it," he said after a while. "Oh, Mole! The beauty of it! The merry joy of it, the thin, clear, happy call of the distant pipes! I never dreamed of such music, and the call in it is even stronger than the music is sweet! Row on, Mole, row! For the music and the call must be for us."
+
+The Mole wondered greatly, but he obeyed. "I hear nothing myself," he said, "except the wind playing in the reeds and bushes."
+
+The Rat did not answer, if he even heard. Trembling and full of joy, he was completely held by this new and holy thing. It had caught up his helpless soul and was rocking it, like a weak but happy baby in strong arms.
+
+Mole rowed steadily in silence, and soon they came to a point where the river divided, with a long, quiet side stream going off to one side. Rat had dropped the ropes for steering long before. With a slight movement of his head, he directed Mole to take the side stream. The light was growing stronger and stronger, and now they could see the colour of the flowers that shone like jewels at the water's edge.
+
+"Clearer and nearer still," cried the Rat joyfully. "Now you must surely hear it! Ah, at last, I see you do!"
+
+Breathless and unable to move, the Mole stopped rowing as the flowing notes of that glad music broke on him like a wave, caught him up, and filled him completely. He saw the tears on his friend's cheeks, and he bowed his head and understood. For a while they stayed there, touched by the purple flowers that grew along the bank. Then the clear, commanding call that came together with the magical tune took control of Mole, and without thinking he bent to his oars again. The light grew steadily stronger, but no birds sang as they usually did when dawn was near. Except for the heavenly music, everything was wonderfully still.

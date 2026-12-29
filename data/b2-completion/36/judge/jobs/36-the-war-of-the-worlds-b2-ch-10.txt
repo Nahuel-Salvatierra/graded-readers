@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VIII: FRIDAY NIGHT.
+
+TEXT:
+Many strange and wonderful things happened on that Friday. To my mind, the most extraordinary was the way the ordinary habits of our society continued beside the first events that would soon bring that society crashing down. Suppose that on Friday night you had drawn a circle with a radius of five miles around the Woking sand-pits. I doubt if you would have found one human being outside it whose feelings or habits were at all affected by the newcomers. The only exceptions might have been relatives of Stent, or of the three or four cyclists and London people who lay dead on the common. Many people had heard of the cylinder, of course, and talked about it in their free time. But it certainly did not cause the excitement that a final warning of war to Germany would have caused.
+
+In London that night, poor Henderson's telegram describing how the cylinder was slowly being unscrewed was judged to be a false story. His evening paper sent him a message asking him to confirm it, but received no reply, because the man was dead. The paper therefore decided not to print a special edition.
+
+Even within the five-mile circle, most people did nothing. I have already described the behaviour of the men and women I spoke to. All over the district people were eating their dinner or supper. Working men were gardening after the day's work, and children were being put to bed. Young couples were walking together through the lanes, and students sat over their books.
+
+Perhaps there was some talk in the village streets, and a new and important subject in the pubs. Here and there a messenger, or even someone who had seen the later events, caused a wave of excitement, with shouting and running to and fro. But for the most part the daily routine of working, eating, drinking and sleeping went on as it had done for countless years, as though no planet Mars existed in the sky. This was true even at Woking station, Horsell and Chobham.
+
+At Woking station, until a late hour, trains were stopping and going on, and others were being moved onto the side tracks. Passengers were getting off and waiting, and everything was happening in the most ordinary way. A boy from the town was selling papers with the afternoon's news, although only Smith's shop had the right to sell them there. The ringing crash of goods wagons and the sharp whistle of the engines mixed with the newspaper seller's shouts of "Men from Mars!" At about nine o'clock excited men came into the station with their unbelievable news, and caused no more disturbance than drunk men might have done. People travelling towards London looked into the darkness outside the carriage windows. They saw only an occasional spark that danced up from the direction of Horsell and disappeared, a red glow, and a thin veil of smoke moving across the stars. They thought that nothing more serious than a fire on the heath, the open wild land, was happening. Only around the edge of the common could any disturbance be noticed. Half a dozen large houses were burning on the Woking side. There were lights in all the houses that faced the common in the three villages, and the people there stayed awake until dawn.
+
+A curious, restless crowd stayed on both the Chobham and Horsell bridges. People came and went, but the crowd remained. It was discovered afterwards that one or two adventurous people went into the darkness and crawled quite near the Martians. They never returned, for now and again a ray of light, like the beam of a warship's searchlight, swept across the common, and the Heat-Ray was ready to follow it. Apart from this, that large area of common was silent and empty, and the burned bodies lay on it all night under the stars, and all the next day. Many people heard a noise of hammering from the pit.
+
+So that was the state of things on Friday night. In the centre was this cylinder, sticking into the skin of our old planet Earth like a poisoned dart. But the poison was hardly working yet. Around it was an area of silent common, still burning slowly in places. A few dark objects could be dimly seen there, lying in twisted positions. Here and there a bush or tree was on fire. Beyond that was a narrow band of excitement, and the fever had not yet spread any further. In the rest of the world the stream of life still flowed as it had flowed since the beginning of memory. The fever of war, which would soon block our veins, deaden our nerves and destroy our brains, had still to develop.
+
+All night long the Martians were hammering and moving about. They never slept and never grew tired as they worked on the machines they were preparing. Now and again a cloud of greenish-white smoke rose into the starlit sky.
+
+At about eleven a company of soldiers came through Horsell and spread out along the edge of the common to close it off. Later a second company marched through Chobham and took up positions on the north side. Several officers from the Inkerman barracks, the soldiers' base nearby, had been on the common earlier in the day, and one of them, Major Eden, was reported missing. The colonel of the regiment came to the Chobham bridge and was busy questioning the crowd at midnight. The army certainly understood how serious the matter was. The next morning's papers were able to report that more troops had left Aldershot at about eleven. They included a squadron of hussars, who were soldiers on horseback, two Maxim machine-guns, and about four hundred men of the Cardigan regiment.
+
+A few seconds after midnight, the crowd on the Chertsey road in Woking saw a star fall from the sky into the pine woods to the northwest. It had a greenish colour, and caused a silent brightness like summer lightning. This was the second cylinder.

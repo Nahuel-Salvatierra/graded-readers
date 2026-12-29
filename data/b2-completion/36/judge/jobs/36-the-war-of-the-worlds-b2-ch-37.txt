@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XVI: THE EXODUS FROM LONDON. (1/6)
+
+TEXT:
+So you can understand the roaring wave of fear that swept through the greatest city in the world just as Monday was dawning. The stream of people in flight quickly became a flood. It crashed wildly around the railway stations, turned into a horrible struggle around the ships in the Thames, and hurried north and east by every possible road. By ten o'clock the police were losing their organisation, and by midday even the railways were too. Order and efficiency were melting away, until at last society itself seemed to turn to liquid and run.
+
+All the railway lines north of the Thames, and the South-Eastern company at Cannon Street, had been warned by midnight on Sunday, and trains were being filled. Even at two o'clock people were fighting savagely for a place to stand in the carriages. By three, people were being trampled and crushed even in Bishopsgate Street, two hundred yards or more from Liverpool Street station. Revolvers were fired and people were stabbed. The policemen who had been sent to direct the traffic were exhausted and furious, and were hitting the heads of the very people they had been called out to protect.
+
+As the day went on, the engine drivers and their firemen refused to return to London. The pressure of the crowd then drove the people, in ever greater numbers, away from the stations and along the roads running north. By midday a Martian had been seen at Barnes. A cloud of slowly sinking black vapour moved along the Thames and across the flat land of Lambeth, and its slow advance cut off all escape over the bridges. Another bank of vapour drifted over Ealing and surrounded a little island of survivors on Castle Hill, who were alive but unable to escape.
+
+My brother struggled without success to get on a North-Western train at Chalk Farm. The trains there had been loaded in the goods yard, and their engines drove straight through screaming people, while a dozen strong men fought to stop the crowd from crushing the driver against his furnace. After this my brother came out onto the Chalk Farm road and made his way across it through a rushing mass of vehicles. A crowd was breaking into a bicycle shop, and he had the luck to be among the first. The front tyre of the bicycle he took was damaged as he dragged it through the window, but he got on and rode away all the same, with no worse injury than a cut wrist. The steep lower part of Haverstock Hill was blocked by several fallen horses, so my brother turned into Belsize Road.
+
+In this way he got out of the fury of the panic. Keeping near the Edgware Road, he reached Edgware at about seven, tired and without having eaten, but well ahead of the crowd. Along the way people were standing in the road, curious and wondering. He was passed by a number of cyclists, some riders on horses, and two motor cars. A mile from Edgware the rim of the wheel broke, and he could no longer ride the bicycle. He left it by the roadside and walked on through the village. Some shops were half open in the main street, and people crowded on the pavement and in the doorways and windows. They stared in astonishment at this extraordinary procession of refugees that was just beginning. He managed to get some food at an inn.
+
+For a time he stayed in Edgware, not knowing what to do next. The number of people in flight increased. Many of them, like my brother, seemed to want to wait there for a while. There was no fresh news of the invaders from Mars.
+
+At that time the road was crowded, but it was still far from blocked. Most of the refugees at that hour were on bicycles, but soon there were motor cars, cabs and carriages hurrying along, and the dust hung in heavy clouds along the road to St. Albans.
+
+Some friends of my brother's lived in Chelmsford, and perhaps it was a vague idea of going there that at last made him turn into a quiet lane running east. Soon he came to a stile, a set of steps over a fence, and after crossing it he followed a footpath to the north-east. He passed near several farmhouses and some little places whose names he did not learn. He saw few refugees until, in a grassy lane towards High Barnet, he met two ladies who became his travelling companions. He arrived just in time to save them.
+
+He heard their screams and, hurrying round the corner, saw two men struggling to drag them out of the little pony carriage in which they had been driving. A third man was holding the frightened pony's head with difficulty. One of the ladies, a short woman dressed in white, was simply screaming. The other, a dark, slim figure, was striking the man who held her arm with a whip in her free hand.
+
+My brother understood the situation at once, shouted, and hurried towards the struggle. One of the men stopped and turned towards him. My brother saw from the man's face that a fight could not be avoided. Being an expert boxer, he attacked him immediately and knocked him down against the wheel of the carriage.

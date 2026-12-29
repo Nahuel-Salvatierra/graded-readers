@@ -1,0 +1,61 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XI: AT THE WINDOW. (1/3)
+
+TEXT:
+I have already said that my storms of emotion have a habit of wearing themselves out. After a time I discovered that I was cold and wet, and that there were little pools of water around me on the stair carpet. I got up almost without thinking, went into the dining room and drank some whisky, and then felt that I should change my clothes.
+
+After I had done that I went upstairs to my study, but I do not know why I did so. The window of my study looks over the trees and the railway towards Horsell Common. In the hurry of our departure this window had been left open. The passage was dark and, in contrast with the picture inside the window frame, that side of the room seemed completely black. I stopped suddenly in the doorway.
+
+The thunderstorm had passed. The towers of the Oriental College and the pine trees around it had gone. Very far away, lit by a bright red glow, I could see the common around the sand-pits. Across the light, huge black shapes, ugly and strange, moved busily to and fro.
+
+It seemed as if the whole country in that direction was on fire. A broad hillside was covered with tiny flames, which bent and twisted in the wind of the dying storm and threw a red reflection on the clouds above. Every now and then smoke from some nearer fire blew across the window and hid the Martian shapes. I could not see what they were doing, or their exact form, or recognise the black objects they were working on. I could not see the nearer fire either, though its reflections danced on the wall and ceiling of the study. There was a sharp smell of burning pine in the air.
+
+I closed the door silently and crept towards the window. As I did so, the view opened out. On one side it reached the houses around Woking station, and on the other the burned, black pine woods of Byfleet. There was a light down below the hill, on the railway near the arch, and several of the houses along the Maybury road and the streets near the station were glowing ruins. At first the light on the railway puzzled me. There was a black heap and a bright glow, and to the right of that a row of yellow rectangles. Then I realised that this was a wrecked train. The front part was smashed and on fire, while the carriages at the back were still on the rails.
+
+Between these three main centres of light, which were the houses, the train and the burning countryside towards Chobham, lay irregular areas of dark land. Here and there these were broken by stretches of faintly glowing, smoking ground. It was the strangest sight, that wide black space dotted with fire. It reminded me, more than anything else, of the Potteries at night, the industrial district where the fires of the factories burn in the darkness. At first I could see no people at all, though I looked hard for them. Later, against the light of Woking station, I saw a number of black figures hurrying one after another across the railway line.
+
+And this fiery chaos was the little world in which I had been living safely for years! I still did not know what had happened in the last seven hours. Nor did I know, though I was beginning to guess, the connection between these gigantic machines and the slow, heavy creatures I had seen coming out of the cylinder. With a strange feeling that none of this concerned me personally, I turned my desk chair to the window, sat down, and stared at the blackened country. I looked particularly at the three gigantic black things that were going to and fro in the glow around the sand-pits.
+
+They seemed amazingly busy. I began to ask myself what they could be. Were they intelligent machines? I felt that such a thing was impossible. Or did a Martian sit inside each one, ruling, directing and using it, much as a man's brain sits and rules in his body? I began to compare them to human machines. For the first time in my life, I asked myself how a warship or a steam engine would seem to an intelligent lower animal.
+
+The storm had left the sky clear. Over the smoke of the burning land, the tiny, fading point of light that was Mars was sinking into the west, when a soldier came into my garden. I heard a slight scratching at the fence and woke from the dull, heavy state that had come over me. I looked down and saw him dimly, climbing over the fence. At the sight of another human being my tiredness passed, and I leaned eagerly out of the window.
+
+"Psst!" I said in a whisper.
+
+He stopped in doubt, with one leg on each side of the fence. Then he came over and crossed the grass to the corner of the house. He bent down and stepped softly.
+
+"Who's there?" he said, also whispering, as he stood under the window and looked up.
+
+"Where are you going?" I asked.
+
+"God knows."
+
+"Are you trying to hide?"
+
+"That's it."
+
+"Come into the house," I said.
+
+I went down, unlocked the door, let him in, and locked the door again. I could not see his face. He had no hat, and his coat was unbuttoned.
+
+"My God!" he said, as I pulled him in.
+
+"What has happened?" I asked.
+
+"What hasn't?" he said. In the darkness I could see that he made a gesture of despair. "They wiped us out, simply wiped us out," he repeated again and again.

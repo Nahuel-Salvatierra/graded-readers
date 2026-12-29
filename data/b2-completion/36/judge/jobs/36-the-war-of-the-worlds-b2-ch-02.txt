@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter I: THE EVE OF THE WAR. (2/3)
+
+TEXT:
+The Martians seem to have calculated their journey to Earth with amazing skill, for their knowledge of mathematics is clearly far greater than ours. They also seem to have carried out their preparations in almost perfect agreement with one another. If our instruments had been good enough, we might have seen the trouble growing long before, during the nineteenth century. Men like Schiaparelli watched the red planet. (It is odd, by the way, that for countless centuries Mars has been the star of war.) But they failed to understand the changing appearance of the marks that they mapped so well. All that time the Martians must have been getting ready.
+
+In 1894 Mars was at opposition, which means that it was on the opposite side of the Earth from the sun, and so at its closest to us. During that period a great light was seen on the bright part of the planet. It was noticed first at the Lick Observatory, then by Perrotin of Nice, and then by other observers. English readers first heard of it in the magazine Nature, in the issue of August 2. I am inclined to think that this light came from the making of the huge gun, in the vast pit dug into their planet, from which they fired their shots at us. Strange marks, which have not yet been explained, were seen near the same place during the next two oppositions.
+
+The storm broke upon us six years ago now. As Mars approached opposition, Lavelle of Java sent astronomers everywhere an exciting telegraph message. He had the amazing news that a huge burst of white-hot gas had appeared on the planet. It had happened towards midnight on the twelfth. He had immediately used his spectroscope, an instrument that studies light, and it showed a mass of burning gas, mainly hydrogen, moving towards this Earth at enormous speed. This jet of fire had become invisible at about a quarter past twelve. He compared it to an enormous puff of flame suddenly and violently shot out of the planet, "as flaming gases rush out of a gun."
+
+It proved to be a remarkably suitable phrase. Yet the next day there was nothing about this in the papers except a short note in the Daily Telegraph, and the world knew nothing of one of the most serious dangers that ever threatened the human race. I might not have heard of the event at all if I had not met Ogilvy, the well-known astronomer, at Ottershaw. He was immensely excited by the news, and in his enthusiasm he invited me to join him that night and take turns looking at the red planet.
+
+In spite of all that has happened since, I still remember that night very clearly. I remember the black and silent observatory, and the covered lantern that threw a weak light on the floor in the corner. I remember the steady ticking of the machinery that moved the telescope, and the little opening in the roof, a long, deep gap with a line of stars across it. Ogilvy moved about, and I could hear him but not see him.
+
+Looking through the telescope, I saw a circle of deep blue with the little round planet swimming in it. It seemed such a little thing, so bright and small and still, faintly marked with stripes across it, and slightly flatter than a perfect circle. It was so little and so silvery warm, just a pin's head of light! It seemed to tremble, but really this was the telescope shaking with the movement of the machinery that kept the planet in view.
+
+As I watched, the planet seemed to grow larger and smaller, and to come forward and move back, but that was simply because my eye was tired. It was forty million miles from us, more than forty million miles of emptiness. Few people realise how immense the empty space is in which the dust of the material universe swims.
+
+Near the planet, I remember, were three faint points of light, three extremely distant stars that could be seen only through a telescope. All around it was the endless darkness of empty space. You know how that blackness looks on a cold, clear night full of stars. In a telescope it seems far deeper. And there was something else, which I could not see because it was so distant and small. It was flying quickly and steadily towards me across that incredible distance, coming nearer every minute by so many thousands of miles. It was the Thing they were sending us, the Thing that was to bring so much struggle, disaster and death to the Earth. I never dreamed of it then as I watched. No one on Earth dreamed of that missile, which would not miss its target.
+
+That night, too, there was another burst of gas from the distant planet. I saw it myself. There was a reddish flash at the edge, and the outline of the planet seemed to swell very slightly, just as the clock struck midnight. I told Ogilvy, and he took my place. The night was warm and I was thirsty. I went, stretching my stiff legs and feeling my way in the darkness, to the little table where the bottle of soda water stood, while Ogilvy cried out at the stream of gas that came out towards us.

@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter II: THE OPEN ROAD (1/5)
+
+TEXT:
+"Ratty," said the Mole suddenly, one bright summer morning, "if you please, I want to ask you a favour."
+
+The Rat was sitting on the river bank, singing a little song. He had just written it himself, so he was very interested in it and would not pay proper attention to the Mole or anything else. Since early morning he had been swimming in the river with his friends the ducks. The ducks would suddenly stand on their heads in the water, as ducks do. Then he would dive down and tickle their necks, just where their chins would be if ducks had chins. They had to come up in a hurry, coughing and angry and shaking their feathers at him, because it is impossible to say all you feel when your head is under water. At last they begged him to go away and mind his own business and leave them to mind theirs. So the Rat went away, sat on the river bank in the sun, and made up a song about them, which he called "The Ducks' Song."
+
+It told how the ducks swim along the quiet water among the tall reeds, with their heads down and their tails up. Their yellow feet shake in the air, while their yellow beaks are out of sight, busy in the river. Down there among the soft green plants, where the fish swim, they keep their food, cool and plentiful. Everyone can do what he likes, says the song, and ducks like to be upside down and free. High in the blue sky other birds may fly and call, but the ducks are happy below, tails up, all of them!
+
+"I don't know that I think so very much of that little song, Rat," said the Mole carefully. He was no poet himself and didn't care who knew it, and he was honest by nature.
+
+"Neither do the ducks," replied the Rat cheerfully. "They say, 'Why can't fellows be allowed to do what they like, when they like and as they like? Why must other fellows sit on banks and watch them all the time, and make remarks and poetry and things about them? What nonsense it all is!' That's what the ducks say."
+
+"So it is, so it is," said the Mole, agreeing warmly.
+
+"No, it isn't!" cried the Rat angrily.
+
+"Well then, it isn't, it isn't," replied the Mole in a calming voice. "But what I wanted to ask you was, won't you take me to visit Mr. Toad? I've heard so much about him, and I do so want to meet him."
+
+"Why, certainly," said the good-natured Rat, jumping to his feet and putting poetry out of his mind for the day. "Get the boat out, and we'll row up there at once. It's never the wrong time to visit Toad. Early or late, he's always the same fellow. He's always in a good mood, always glad to see you, always sorry when you go!"
+
+"He must be a very nice animal," said the Mole, as he got into the boat and took the oars, while the Rat made himself comfortable in the back.
+
+"He is indeed the best of animals," replied the Rat. "So simple, so good-natured, and so affectionate. Perhaps he's not very clever, but we can't all be geniuses. And it may be true that he talks too much about himself and is too proud. But he has some great qualities, our Toady."
+
+They came round a bend in the river and saw a handsome, dignified old house of soft red brick, with well-kept lawns reaching down to the water's edge.
+
+"There's Toad Hall," said the Rat. "You see that narrow bit of water on the left, where the sign says, 'Private. No landing allowed'? It leads to his boat-house, where we'll leave the boat. The stables are over there to the right. That's the great dining hall you're looking at now. It's very old. Toad is rather rich, you know, and this is really one of the nicest houses around here, though we never admit that to Toad."
+
+They moved smoothly up the narrow water, and the Mole pulled in his oars as they passed into the shadow of a large boat-house. Here they saw many handsome boats, hanging from the roof beams or pulled up out of the water, but there were none in the water. The place looked unused and deserted.
+
+The Rat looked around him. "I understand," he said. "Boating is over. He's tired of it, and has finished with it. I wonder what new craze he has now? Come along and let's find him. We shall hear all about it quite soon enough."
+
+They got out of the boat and walked across the bright lawns, full of flowers, to look for Toad. They soon found him in a garden chair, looking thoughtful, with a large map on his knees.
+
+"Hooray!" he cried, jumping up when he saw them. "This is splendid!" He shook both of them warmly by the paw, without waiting to be introduced to the Mole. "How kind of you!" he went on, dancing round them. "I was just going to send a boat down the river for you, Ratty, with strict orders to bring you here at once, whatever you were doing. I need you badly, both of you. Now, what will you have? Come inside and eat something! You don't know how lucky it is that you've come just now!"

@@ -1,0 +1,35 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter X: IN THE STORM. (3/3)
+
+TEXT:
+If I had fully understood the meaning of all the things I had seen, I would have immediately found my way round through Byfleet to Street Cobham, and so gone back to join my wife at Leatherhead. But that night everything around me was so strange, and I was in such a miserable physical state, that I did not think of it. I was bruised, tired, wet to the skin, and deafened and blinded by the storm.
+
+I had a vague idea of going on to my own house, and that was the only purpose I had. I staggered through the trees, fell into a ditch, and hurt my knees against a wooden board. Finally I splashed out into the lane that ran down from the College Arms, a local inn. I say "splashed" because the storm water was sweeping the sand down the hill in a muddy stream. There in the darkness a man crashed into me and sent me staggering backwards.
+
+He gave a cry of terror, jumped sideways, and rushed on before I could recover enough to speak to him. The storm was so strong just at this place that I found it extremely hard to get up the hill. I went close to the fence on the left and pulled myself along it.
+
+Near the top I stumbled on something soft. By a flash of lightning I saw, between my feet, a heap of black cloth and a pair of boots. Before I could see clearly how the man lay, the flash of light had passed. I stood over him, waiting for the next one. When it came, I saw that he was a strongly built man, dressed in cheap but not worn-out clothes. His head was bent under his body, and he lay in a heap close to the fence, as though he had been thrown violently against it.
+
+I had never touched a dead body before, and I felt a natural disgust. But I overcame it, bent down, and turned him over to feel for his heart. He was quite dead. Apparently his neck had been broken. The lightning flashed for a third time, and his face suddenly appeared before me. I jumped to my feet. It was the landlord of the Spotted Dog, whose cart I had taken.
+
+I stepped over him carefully and pushed on up the hill. I made my way past the police station and the College Arms towards my own house. Nothing was burning on the hillside, though from the common there still came a red glow and rolling clouds of reddish smoke, which rose against the heavy hail. As far as I could see by the flashes, the houses around me were mostly undamaged. Near the College Arms a dark heap lay in the road.
+
+Down the road towards Maybury Bridge there were voices and the sound of feet, but I did not have the courage to shout or to go to them. I let myself in with my key, then closed, locked and bolted the door. I staggered to the foot of the stairs and sat down. My imagination was full of those striding metal monsters, and of the dead body smashed against the fence.
+
+I sat low at the foot of the stairs with my back to the wall, shivering violently.

@@ -1,0 +1,73 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IX (1/4)
+
+TEXT:
+DOLLY, HOW COULD YOU?
+
+I lay down across my bed at six o'clock that morning, but I was too tired and worried to sleep, so at seven I got up and dressed.
+
+I was frightened when I saw myself in the mirror. My eyes looked like holes burnt in a blanket. I put on two pairs of stockings and heavy shoes, for I knew I would be walking through the snow again that day, and goodness knows how many days more. Then I went down and knocked at the door of Miss Patty's room.
+
+She hadn't been sleeping either. She called to me in a low voice to come in. She was sitting up against her pillows with the night lamp burning beside the bed. She had a book in her hand, but all over the covers and on the table beside her were letters in blue foreign envelopes with a red, black and gold seal.
+
+I walked over to the foot of the bed.
+
+"They're here," I said.
+
+She sat up, and some letters slid to the floor.
+
+"THEY'RE here!" she repeated. "Do you mean Dorothy?"
+
+"She and her husband. They came last night at five minutes to twelve. Their train was held up by the snowstorm, and they won't come in until they see you. They're hiding in the shelter-house on the golf course."
+
+I think she thought I was crazy; I looked it. She jumped out of bed and closed the door into her sitting-room, because Mrs. Hutchins' room opened off it. Then she came over and put her hand on my arm.
+
+"Will you sit down and try to tell me just what you mean?" she said. "How can my sister and her--her miserable husband have come last night at midnight, when I saw Mr. Carter myself not later than ten o'clock?"
+
+Well, then I had to tell her who Mr. Pierce was and why I had needed him, and she understood almost at once. She was the most understanding girl I ever met. She saw what Mr. Sam wouldn't have seen in a thousand years. I didn't want to save the old place just to keep my job. I had been there so long, and my father before me, and I had helped to make it what it was. And she stood there in her nightgown--she who was almost a princess--and listened to me. She even patted me on the shoulder when I broke down, telling her about Thoburn and his plan for a summer hotel.
+
+"But here I am," I finished, "telling you about my troubles and forgetting what I came for. You'll have to go out to the shelter-house, Miss Patty. And I guess they expect you to settle it with your father."
+
+She stopped undoing her long braids of hair.
+
+"Certainly I'll go to the shelter-house," she said, "and I'll shake a little sense into Dorothy Jennings, the terrible little idiot! But they needn't think I'm going to help them with Father. I wouldn't if I could, and I can't. He won't speak to me. I'm in disgrace, Minnie." She gave her hair a shake, twisted it into a rope and then a knot, and stuck a pin in it. It was lovely; I wish Miss Cobb could have seen it. "You've known Father for years, Minnie. Have you ever known him to be so--so--"
+
+"Devilish" was the word she meant, but I finished for her.
+
+"Unreasonable?" I said. "Well, once before, when you were a little girl, he put his cane through a window in the spring-house, because he thought it needed air. The spring-house, of course, not the cane."
+
+"Exactly," she said, looking around the room, "and now he's putting a cane through every plan I have made. Do you see my heavy boots?"
+
+"It's like this," I remarked, bringing the boots from outside the door. "If he's accepted the prince and is only objecting to the money, he might as well get over it. All those foreigners expect to be paid for taking a wife. Didn't the chef here want to marry Tillie, the diet cook? He wanted her to hand over the three hundred dollars she had in the bank, and her property, which was a one-sixth share in a grave. But Tillie wouldn't give in, and he wouldn't take her without it."
+
+"It isn't quite the same, Minnie," she said, sitting down on the floor to put on her stockings.
+
+"The principle's the same," I replied, "and if you ask me--"
+
+"I haven't," she said unpleasantly, "and when you begin to argue, Minnie, you make my head ache."
+
+"I have had a heartache for a week," I snapped, "not to mention heartburn, and I'll be glad when the Jennings family is safely married and I can sleep at night."
+
+I was hurt. I went out and shut the door behind me, but I stopped in the hall and went back.
+
+"I forgot to say," I began, and stopped. She was still sitting on the floor, trying to put her heavy boots on, and crying all over them.
+
+"Stop that this minute," I said, and pulled the boots away from her. "Get into a chair and let me put them on. And if you'll wait a moment I'll bring you a cup of coffee. I'm not even a Christian in the morning until I've had my coffee."
+
+"You haven't had it yet, have you?" she asked, and we laughed together, rather shakily. But as I buttoned her boots I saw her eyes going toward the blue letters on the bed.

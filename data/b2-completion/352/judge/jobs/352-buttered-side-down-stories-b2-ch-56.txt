@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Where The Car Turns At 18th (3/6)
+
+TEXT:
+"Now, take me," said the recruiting officer. "I'm a married man, but my wife wouldn't have it any other way. No, sir! I'll bet she'll be in the navy herself when women can vote. Why, before I joined the navy I didn't know whether Guam was a vegetable or an island, and Culebra wasn't in my geography book. Now I'm as much at home in Puerto Rico as I am in San Francisco. I know Valparaiso as well as I know Vermont, and I've run around Cairo, Egypt, until I know it better than Cairo, Illinois. It's the only way to see the world. You travel by sea from port to port, from country to country, from ocean to ocean, amid ever-changing scenery and climates, to see and study the----"
+
+And Eddie forgot that it was Wednesday, the other clerk's night off. He forgot that his boss was waiting for him to return, so that he could go home to his own supper. He forgot his mother, and her little treat of green corn from the garden. He forgot everything in the wonder of this man's tales. He had never dreamed that such people and scenes could exist outside an adventure story by Jack London. Now and then Eddie interrupted with a "Yes, but----". These interruptions came less and less often, until finally they stopped altogether. Eddie had found his man's job.
+
+When we heard the news, we all went to the drugstore to joke with him about it. We had a lot to say about the way sailors walk, and their wide trousers, and the anchors and sea serpents tattooed on their arms. One of the boys made everybody laugh when he slapped his coin down on the counter and shouted for rum and salt meat, like an old sailor. Someone started to tease the little Morehouse girl about sailors having sweethearts in every port. But when they saw the look in her eyes, they changed their mind and stopped. It's funny how a girl of twenty is a woman, when a man of twenty is a boy.
+
+Eddie served the last of his chocolate ice cream sodas and root beers. The girls laughingly begged him to bring them back kimonos from China and scarves from the East. Eddie promised, laughing too, but with a far-off, eager look in his eyes.
+
+When the time came for him to go, quite a crowd of us was ready to walk with him to the station. We picked up two or three more outside O'Rourke's pool room, and a couple more from the benches outside the hotel. Eddie walked ahead with his mother. I have said that Mrs. Houghton was a sensible woman, and she was never more sensible than now. Any other mother would have wept wildly and begged the recruiting officer to let her boy off. But she knew better. Still, I think Eddie felt some guilt and pain when he looked at her fixed, serious face.
+
+On the way we had to pass the Agassiz School, where Josie Morehouse was teaching in place of the Wilson girl, who was sick. She was standing in the window as we passed. Eddie took off his cap and waved to her, and she waved back as well as she could without letting the children see her. That would never have done, since she was the teacher, and only a temporary one. But when we turned the corner, we noticed that she was still at the window. She was leaning out just a little, even at the risk of being seen.
+
+When the 10:15 train pulled out, Eddie stood on the bottom step with his cap off. I can't tell you how boyish, and straight, and clean, and handsome he looked, with his lips parted and his eyes very bright. The recruiting officer with the hairy chest stood just beside him, and looked worse by contrast. There was a great noise of goodbyes, last messages and friendly jokes. But Eddie's mother's eyes never left his face until the train disappeared around the curve.
+
+Well, they got a new boy at Kunz's, with sandy hair, and pimples, and no talent for mixing drinks. We lost the habit of going there, although those fall months were unusually warm.
+
+It wasn't long before we began to get postcards. There were pictures of the naval training station, and the gymnasium, and the camps, and of Eddie in his uniform. His mother insisted on calling it his sailor suit, as though he were a little boy. One day Josie Morehouse came over to Mrs. Houghton's with a group picture in her hand. She gave it to Eddie's mother without a word. Mrs. Houghton looked at it eagerly, and found her own boy in the group as surely as a mother bird finds her nest in the forest.
+
+"Oh, Eddie's better looking than that!" she cried, with a shaky little laugh. "How funny those pants make them look, don't they? And his mouth isn't like that at all. Eddie always had the sweetest mouth, from the time he was a baby. Let's see some of these other boys. Why--why----"

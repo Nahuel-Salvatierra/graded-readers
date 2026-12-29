@@ -1,0 +1,25 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IX: THE FIGHTING BEGINS. (3/3)
+
+TEXT:
+He turned, stared, shouted something about "crawling out in a thing like a dish cover", and ran on to the gate of the house at the top of the hill. A sudden cloud of black smoke blew across the road and hid him for a moment. I ran to my neighbour's door and knocked, to make sure of what I already knew: his wife had gone to London with him, and they had locked up their house. Then I went into my own house again to get my servant's box, as I had promised. I dragged it out and dropped it beside her on the back of the dog cart. After that I caught the reins and jumped up into the driver's seat beside my wife. In another moment we were clear of the smoke and noise, and racing down the opposite side of Maybury Hill towards Old Woking.
+
+In front of us was a quiet, sunny landscape, with wheat fields ahead on both sides of the road, and the Maybury Inn with its swinging sign. I saw the doctor's cart ahead of me. At the bottom of the hill I turned my head to look at the hillside I was leaving. Thick lines of black smoke, mixed with threads of red fire, were rising into the still air and throwing dark shadows on the green treetops to the east. The smoke already stretched far away on both sides, to the Byfleet pine woods in the east and to Woking in the west. The road was dotted with people running towards us. Through the hot, quiet air we could hear the sound of a machine-gun, very faint now but very clear. It soon stopped, and there was the occasional crack of rifles. Apparently the Martians were setting fire to everything within reach of their Heat-Ray.
+
+I am not an expert driver, and I immediately had to turn my attention to the horse. When I looked back again, the second hill had hidden the black smoke. I struck the horse with the whip, and let him run freely until Woking and Send lay between us and that shaking confusion. I caught up with the doctor and passed him between Woking and Send.

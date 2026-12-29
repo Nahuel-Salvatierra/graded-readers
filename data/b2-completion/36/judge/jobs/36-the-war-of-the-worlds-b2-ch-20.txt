@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XII: WHAT I SAW OF THE DESTRUCTION OF WEYBRIDGE AND SHEPPERTON. (1/5)
+
+TEXT:
+As the dawn grew brighter, we moved away from the window from which we had watched the Martians, and went very quietly downstairs.
+
+The artilleryman agreed with me that the house was not a safe place to stay. He planned, he said, to travel towards London and rejoin his battery, his group of guns, which was No. 12 of the Horse Artillery. My plan was to return at once to Leatherhead. The strength of the Martians had impressed me so much that I had decided to take my wife to the port of Newhaven and leave the country with her immediately. I already saw clearly that there would have to be a disastrous struggle in the country around London before such creatures could be destroyed.
+
+Between us and Leatherhead, however, lay the third cylinder, with the giants that guarded it. If I had been alone, I think I would have taken the risk and gone straight across the country. But the artilleryman persuaded me not to. "It's no kindness to a good wife," he said, "to make her a widow." In the end I agreed to go north with him, hidden by the woods, as far as Street Cobham, and to leave him there. From there I would take a long way round by Epsom to reach Leatherhead.
+
+I would have started at once, but my companion had been on active service in the army, and he knew better than that. He made me search the house for a flask, a small bottle for the pocket, which he filled with whisky. We also filled every pocket we had with packets of biscuits and slices of meat. Then we crept out of the house and ran as quickly as we could down the rough road by which I had come the night before. The houses seemed deserted. In the road lay three burnt bodies close together, struck dead by the Heat-Ray. Here and there were things that people had dropped: a clock, a slipper, a silver spoon, and other poor treasures like these. At the corner of the road that led up to the post office, a little cart without a horse, full of boxes and furniture, was leaning over on a broken wheel. A cash box had been quickly smashed open and thrown under the wreckage.
+
+Except for the small house at the gate of the Orphanage, which was still on fire, none of the houses here had suffered very much. The Heat-Ray had cut off the tops of the chimneys and passed on. Yet, apart from us, there did not seem to be a living person on Maybury Hill. I suppose that most of the people had escaped along the Old Woking road, the road I had taken when I drove to Leatherhead, or that they were hiding.
+
+We went down the lane, past the body of the man in black, which was now soaked from the hail that had fallen in the night. At the bottom of the hill we entered the woods, and we pushed through them towards the railway without meeting anyone. The woods on the other side of the line were only black, damaged ruins. Most of the trees had fallen, but some still stood, with sad grey trunks and dark brown leaves instead of green ones.
+
+On our side the fire had only burnt the outside of the nearest trees and had failed to spread. In one place the woodmen had been at work on Saturday. Trees that had been cut down and freshly trimmed lay in an open space, with heaps of sawdust beside the sawing-machine and its engine. Close by was a temporary hut, which was deserted. There was no wind at all that morning, and everything was strangely still. Even the birds were silent. As we hurried along, the artilleryman and I talked in whispers and looked now and again over our shoulders. Once or twice we stopped to listen.
+
+After a time we came near the road. As we did so, we heard the sound of hooves, and through the trees we saw three cavalry soldiers riding slowly towards Woking. We called to them, and they stopped while we hurried towards them. They were a lieutenant and two private soldiers of the 8th Hussars. They had an instrument on a stand, like the ones that people use for measuring land. The artilleryman told me it was a heliograph, which sends messages by flashing sunlight.
+
+"You are the first men I've seen coming this way this morning," said the lieutenant. "What's going on?"
+
+His voice and face were eager. The men behind him stared at us with curiosity. The artilleryman jumped down the bank into the road and saluted.
+
+"Gun destroyed last night, sir. I've been hiding. I'm trying to rejoin my battery, sir. You'll come in sight of the Martians, I expect, about half a mile along this road."
+
+"What on earth are they like?" asked the lieutenant.
+
+"Giants in armour, sir. A hundred feet high. Three legs and a body like aluminium, with a great big head in a hood, sir."
+
+"Come on!" said the lieutenant. "What complete nonsense!"
+
+"You'll see, sir. They carry a kind of box, sir, that shoots fire and strikes you dead."
+
+"What do you mean? A gun?"
+
+"No, sir," said the artilleryman, and he began a lively description of the Heat-Ray. Halfway through, the lieutenant interrupted him and looked up at me. I was still standing on the bank by the side of the road.
+
+"It's perfectly true," I said.

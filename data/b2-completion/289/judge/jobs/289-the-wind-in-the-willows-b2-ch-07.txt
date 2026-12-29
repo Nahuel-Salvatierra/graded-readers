@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter II: THE OPEN ROAD (2/5)
+
+TEXT:
+"Let's sit quietly for a bit, Toady!" said the Rat, throwing himself into a comfortable chair. The Mole took another beside him and made some polite remark about Toad's "delightful home."
+
+"It's the finest house on the whole river," cried Toad loudly. "Or anywhere else, in fact," he could not help adding.
+
+Here the Rat gave the Mole a little push with his elbow. Unfortunately, Toad saw him do it, and turned very red. There was a moment's painful silence. Then Toad burst out laughing. "All right, Ratty," he said. "It's only my way, you know. And it's not such a very bad house, is it? You know you rather like it yourself. Now, look here. Let's be sensible. You are the very animals I wanted. You've got to help me. It's most important!"
+
+"It's about your rowing, I suppose," said the Rat, with an innocent air. "You're getting on fairly well, though you still splash quite a lot. With a great deal of patience, and plenty of lessons, you may—"
+
+"Oh, pooh! Boating!" interrupted Toad, in great disgust. "It's a silly amusement for boys. I gave that up long ago. It's a complete waste of time, that's what it is. It makes me really sorry to see you fellows, who ought to know better, spending all your energy in that pointless way. No, I've discovered the real thing, the only true occupation for a lifetime. I plan to give the rest of my life to it, and I can only regret the years behind me, wasted on things of no importance. Come with me, dear Ratty, and your friendly companion too, if he will be so very good. Come just as far as the stable yard, and you shall see what you shall see!"
+
+He led the way to the stable yard, and the Rat followed with a very suspicious expression. There, pulled out into the open, they saw a gipsy caravan, a little house on wheels drawn by a horse. It was shining and new, painted bright yellow and green, with red wheels.
+
+"There you are!" cried Toad, standing with his legs apart and making himself look as big as he could. "There's real life for you, in that little cart. The open road, the dusty highway, the wild country, the fields, the hedges, the rolling hills! Camps, villages, towns, cities! Here today, up and off to somewhere else tomorrow! Travel, change, interest, excitement! The whole world before you, and a horizon that's always changing! And remember, this is the very finest cart of its kind that was ever built, without any exception. Come inside and look at the arrangements. I planned them all myself, I did!"
+
+The Mole was tremendously interested and excited, and followed him eagerly up the steps and into the caravan. The Rat only gave a snort, pushed his hands deep into his pockets and stayed where he was.
+
+It was indeed well arranged and comfortable. There were little beds, a table that folded up against the wall, a cooking stove, cupboards, bookshelves, and a cage with a bird in it. There were also pots, pans, jugs and kettles of every size and type.
+
+"All complete!" said Toad triumphantly, pulling open a cupboard. "You see: biscuits, lobster, sardines, everything you can possibly want. Soda water here, tobacco there, writing paper, bacon, jam, cards and dominoes. You'll find," he continued, as they went down the steps again, "you'll find that nothing at all has been forgotten, when we start this afternoon."
+
+"I beg your pardon," said the Rat slowly, as he chewed a piece of straw, "but did I hear you say something about 'we', and 'start', and 'this afternoon'?"
+
+"Now, dear old Ratty," begged Toad, "don't begin talking in that cold way, because you know you've got to come. I can't possibly manage without you, so please consider it settled, and don't argue. It's the one thing I can't stand. Surely you don't mean to stay on your dull old river all your life, and just live in a hole in a bank, and row boats? I want to show you the world! I'm going to make a real animal of you, my boy!"
+
+"I don't care," said the Rat firmly. "I'm not coming, and that's final. And I am going to stay on my old river, and live in a hole, and row boats, as I've always done. And what's more, Mole's going to stay with me and do as I do, aren't you, Mole?"
+
+"Of course I am," said the Mole loyally. "I'll always stay with you, Rat, and what you say must be done. All the same, it sounds as if it might have been, well, rather fun, you know!" he added sadly. Poor Mole! A life of adventure was so new to him, and so exciting, and this new side of it was so tempting. He had fallen in love at first sight with the yellow cart and all the little things in it.
+
+The Rat saw what he was thinking, and began to lose his certainty. He hated disappointing people, and he was fond of the Mole and would do almost anything to please him. Toad was watching both of them closely.

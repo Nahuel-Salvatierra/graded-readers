@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VII: THE PIPER AT THE GATES OF DAWN (5/5)
+
+TEXT:
+"So I was thinking," murmured the Rat in a slow, dreamy voice. "It is dance music, the cheerful kind that runs on without stopping. But there are words in it, too. It turns into words and out of them again, and I catch them now and then. Then it is dance music once more, and then nothing but the soft, thin whispering of the reeds."
+
+"You hear better than I do," said the Mole sadly. "I cannot catch the words."
+
+"Let me try to give you them," said the Rat softly, with his eyes still closed. "Now it is turning into words again, faint but clear. Fear must not spoil our happy games, so we shall see his power when we need help, and then forget. 'Forget, forget,' the reeds sigh, and it dies away in a whisper. Then the voice returns.
+
+"He opens the trap before it can hurt small legs. We may see him there, but we shall surely forget. Row nearer, Mole, nearer to the reeds! It is hard to catch, and it grows fainter each minute.
+
+"He is a helper and a healer. He finds small lost creatures in the wet woods and cares for their wounds, and he tells them all to forget. Nearer, Mole, nearer! No, it is no good. The song has died away into the talk of the reeds."
+
+"But what do the words mean?" asked the Mole, full of wonder.
+
+"That I do not know," said the Rat simply. "I passed them on to you as they reached me. Ah! Now they are coming back, and this time they are full and clear! This time, at last, it is the real thing. There can be no mistake. It is simple, passionate, perfect..."
+
+"Well, let's have it, then," said the Mole, after he had waited patiently for a few minutes, half asleep in the hot sun.
+
+But no answer came. He looked, and understood the silence. The tired Rat had a very happy smile on his face, and he still seemed to be listening to something. He was fast asleep.

@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter III: THE WILD WOOD (1/5)
+
+TEXT:
+The Mole had wanted to meet the Badger for a long time. From what everyone said, he seemed to be a very important person. Although he was rarely seen, everybody in the area felt his influence. But whenever the Mole mentioned his wish to the Water Rat, the Rat always found a reason to delay. “It’s all right,” the Rat would say. “Badger will turn up some day or other. He’s always turning up, and then I’ll introduce you. He’s the best of fellows! But you must accept him as you find him, and you must also wait until you happen to find him.”
+
+“Couldn’t you ask him here for dinner or something?” said the Mole.
+
+“He wouldn’t come,” replied the Rat simply. “Badger hates society, and invitations, and dinner, and all that sort of thing.”
+
+“Well, then, what if we go and visit him?” suggested the Mole.
+
+“Oh, I’m sure he wouldn’t like that at all,” said the Rat, quite alarmed. “He’s so shy that he would certainly be offended. I’ve never even dared to visit him at his own home myself, though I know him so well. Besides, we can’t. It’s quite impossible, because he lives in the very middle of the Wild Wood.”
+
+“Well, what if he does?” said the Mole. “You told me the Wild Wood was all right, you know.”
+
+“Oh, I know, I know, so it is,” replied the Rat, avoiding a direct answer. “But I think we won’t go there just now. Not just yet. It’s a long way, and he wouldn’t be at home at this time of year anyway. He’ll come along some day, if you wait quietly.”
+
+The Mole had to be satisfied with this. But the Badger never came along, and every day brought its own amusements. At last summer was long over. Cold, frost and muddy paths kept the two friends indoors much of the time, and the swollen river raced past their windows so fast that boating of any kind was impossible. It was then that the Mole found himself thinking again and again about the lonely grey Badger, who lived his own life by himself, in his hole in the middle of the Wild Wood.
+
+In winter the Rat slept a great deal, going to bed early and getting up late. During his short day he sometimes wrote a little poetry or did other small jobs about the house. Of course, there were always animals coming in for a chat, so there was a good deal of story-telling, and they compared their memories of the past summer and everything they had done.
+
+What a rich chapter it had been, when they looked back on it all! And how many bright pictures it had contained! The flowers of the river bank had appeared one after another, like actors walking slowly onto a stage. Purple loosestrife came early, shaking its thick, untidy hair along the edge of the water, where its own face laughed back at it. Willow-herb, soft and a little sad, like a pink cloud at sunset, soon followed. Then comfrey, purple and white together, crept out to take its place in the line. At last, one morning, the shy wild rose stepped delicately onto the stage. Then everyone knew, as surely as if violins had announced it, that June was finally here. One member of the company was still missing: the shepherd boy the girls were waiting to love, the knight the ladies watched for at the window, the prince who would kiss the sleeping summer back to life. But when meadow-sweet, cheerful and sweet-smelling in his yellow jacket, moved gracefully to his place in the group, the play was ready to begin.
+
+And what a play it had been! While wind and rain beat at their doors, the sleepy animals, comfortable in their holes, remembered it all. They remembered the still, cold mornings, an hour before sunrise, when the white mist lay close along the surface of the water. Then came the shock of the early swim, the run along the bank, and the wonderful change in earth, air and water when suddenly the sun was with them again. Grey became gold, and colour was born and sprang out of the earth once more. They remembered the lazy sleep of hot midday, deep among the green plants, with the sun shining through in tiny golden spots. They remembered boating and swimming in the afternoon, and long walks along dusty lanes and through yellow cornfields. And at last came the long, cool evening, when so many friendships were made stronger and so many adventures were planned for the next day.
+
+There was plenty to talk about on those short winter days when the animals sat round the fire. Still, the Mole had a good deal of free time. One afternoon the Rat was in his armchair in front of the fire, sometimes sleeping lightly and sometimes trying rhymes that would not fit. The Mole made a decision. He would go out by himself and explore the Wild Wood, and perhaps make friends with Mr. Badger.

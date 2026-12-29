@@ -1,0 +1,69 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XVI (1/2)
+
+TEXT:
+I was quite nervous when I took charge of the news stand that evening. Amanda King had an appointment with the dentist and had left everything in a mess. I was still tidying up when people began to come down to dinner.
+
+Miss Cobb walked over to me. She had cut the white part out of the neck of her purple silk dress, and she looked very elegant, although rather thin.
+
+"Everybody has dressed for dinner tonight, Minnie," she informed me. "We didn't want Mr. von Inwald to get a wrong idea of American society, especially after Mr. Carter's ridiculous behavior this afternoon. I wonder if you'll be sweet enough to start the phonograph in the orchestra gallery as we go in. Something with dignity, you know: the wedding march, or the overture from Aida."
+
+"The Aida record is cracked," I said shortly, "and as far as I'm concerned, Mr. von Inwald can walk in to his meals without music, or starve to death waiting for the band."
+
+But she got the phonograph anyway, and put James, the elevator boy, in the gallery with it. She chose some opera records by Caruso and Tetrazzini and piled them on a chair. But James did as he liked up there, and played a dance tune called The Spring Chicken three times during dinner. Miss Cobb stared angrily at the gallery until her neck ached, while the dining-room girls danced in and out with the dishes.
+
+When dinner was over, Mr. Moody came out in a terrible rage and headed for the news stand.
+
+"One of your ideas, I suppose," he said. "What sort of night am I going to have after chewing my food to dance music, with my jaws jumping up and down? If you must have music, why in heaven's name couldn't you have something slow, like Handel's Largo?"
+
+But dinner was over fifteen minutes sooner than usual. James played another lively tune to send everybody out, and Miss Cobb nearly died of shame.
+
+Two or three things happened that night. For one, I got a good look at Miss Julia Summers. She had light hair and a full figure, with an ugly face but a pleasant smile. Her low-necked dress made Miss Cobb's look like a winter coat, and if she had a broken heart, she didn't show it.
+
+"Hello," she cried, looking at my red hair, "are you selling tobacco here, or are you the cigar-lighter?"
+
+"Neither," I answered, looking over her head. "I am employed to put out the fire in cheerful guests."
+
+"Good," she said, smiling. "I'm rather good at that myself. Suppose I stay here and help. If I keep watching that line of knitting women, I'll be knitting my dog Arabella's wool in my sleep tonight."
+
+Well, she was too cheerful to be angry with. So she stayed for a while, and it was amazing how much tobacco I sold that evening. Men who usually bought cheap cigars bought the best ones. Mr. Jennings came up with an angry face, and I handed him the brand he had smoked for years. She took one, cut the end off as neatly as a fingernail and gave it to him, holding up the lighter.
+
+"I'm not going to smoke yet, young woman," he said, glaring at her.
+
+But she only smiled.
+
+"I'm sorry," she said. "I've been waiting hungrily for some gentleman with good taste to buy one of those and light it. I love the smell."
+
+And he stood there for thirty minutes, mostly on one foot because the other had gout, a painful swelling. He puffed like a steam engine while she enjoyed the smell and told him how lonely she felt, with no friends around her and just recovering from a serious illness.
+
+At eight o'clock he made Mrs. Hutchins bring him his fur-lined coat, and he and Miss Julia took Arabella for a walk on the veranda!
+
+The rest of the evening was quiet, and I needed it. Miss Patty and Mr. von Inwald talked by the fire. I think he told her something, but not everything, about the scene in the spring-house. When she passed Mr. Pierce at the foot of the stairs on her way to bed, she pretended not to see him. He stood looking up after her with his mouth set hard, and at the turn she glanced down and caught his eye. I thought her face turned pink, but I wasn't sure. Just then Senator Biggs bought three twenty-five-cent cigars and told me to keep the change from a dollar. I was so surprised at the change in him that I forgot Miss Patty entirely.
+
+At about twelve o'clock, just after I had gone to my room, somebody knocked at the door. When I opened it, the new doctor was standing in the hall.
+
+"I'm sorry to disturb you," he said, "but nobody seems to know where the pharmacy clerk is, and I need to get some medicine."
+
+"If I'd had my way, we'd have tied a bell to that pharmacy clerk long ago," I snapped, getting my keys. "Who's sick?"
+
+"The big man," he replied. "Biggs is his name, I think. A senator or something."
+
+I was leading the way to the stairs, but I stopped.
+
+"I might have known it," I said. "He hasn't been natural all evening. What's the matter with him? Too much fasting?"

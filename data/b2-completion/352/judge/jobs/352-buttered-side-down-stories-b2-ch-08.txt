@@ -1,0 +1,71 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Man Who Came Back (4/5)
+
+TEXT:
+"I'm no genius with figures," said Jo Haley at last, softly, as though he were talking to himself. "A column of figures on paper makes my head spin. But I can carry a whole army of them in my head. I know every time the barman secretly pours himself a drink. I've been watching this thing for the last two weeks, hoping you'd stop and come and tell me." He turned suddenly and faced Ted. "Ted, old kid," he said sadly, "what the hell made you do it again?"
+
+"What's the joke?" asked Ted.
+
+"Now, Ted," Jo Haley protested, "that way of talking won't help. As I said, I'm terrible at figures. But you're the first investment of mine that ever turned out bad, and let me tell you, I've handled some that smelled very bad indeed. Why, kid, if you had just come to me quietly and asked for a loan of a hundred or so..."
+
+"What's the joke, Jo?" said Ted again, slowly.
+
+"This isn't my idea of a joke," came the short answer. "We're three hundred dollars short."
+
+The last trace of Ted Terrill's old brightness seemed to flicker and die, and it left him grey and old.
+
+"Short?" he repeated. Then he said "My God!" in a strangely empty voice. "My God!" He looked down at his fingers as though they belonged to somebody else. Then his hand seized Jo Haley's arm in fear. "Jo! Jo! That's the thing that has haunted me day and night, until my nerves are raw. The fear of doing it again. Don't laugh at me, will you? I used to lie awake at night going over that cursed business of the bank, over and over, until I was covered in cold sweat. I used to work it all out again, step by step, until... Jo, could a man steal and not know it? Could thinking about a thing like that drive a man crazy? Because if it could... if it could... then..."
+
+"I don't know," said Jo Haley, "but it sounds very suspicious." He had a hand on Ted's shaking shoulder, and he was looking into the white, tired face. "I had great plans for you, Ted. But Minnie Wenzel's got it all down on slips of paper. I might as well call her in again, and we'll have the whole thing out."
+
+Minnie Wenzel came. In her hand were slips of paper and account books. Ted looked, and he saw things written in his own handwriting that should not have been there. He covered his ashamed face with his two hands and gave thanks that his mother was dead.
+
+There were three sharp knocks at the office door. The tense people inside jumped nervously.
+
+"Keep out, whoever you are!" called Jo Haley. At that, the door opened and Birdie Callahan walked cheerfully in.
+
+"Get out, Birdie Callahan," roared Jo. "You're in the wrong place."
+
+Birdie closed the door calmly behind her and came farther into the room. "Pete the pastry cook has just told me that Minnie Wenzel told the day clerk, who told the barman, who told the janitor, who told the chef, who told Pete, that Minnie had caught Ted stealing three hundred dollars."
+
+Ted took a quick step forward. "Birdie, for Heaven's sake, keep out of this. You can't make things any better. You may believe in me, but..."
+
+"Where's the money?" asked Birdie.
+
+Ted stared at her for a moment, with his mouth wide open.
+
+"Why... I... don't... know," he said painfully. "I never thought of that."
+
+Birdie gave a loud, scornful snort. "I thought so. Do you know," she went on in a friendly voice, "I was visiting my aunt, Mrs. Mulcahy, yesterday evening."
+
+There was a quick rustle of silk from Minnie Wenzel's direction.
+
+"Now, look here..." began Jo Haley impatiently.
+
+"Shut up, Jo Haley!" snapped Birdie. "As I was saying, I was visiting my aunt, Mrs. Mulcahy. She does fine washing and ironing for the fashionable people. And Minnie Wenzel, since nobody's more fashionable than she is, pays her to wash and iron the linen for her wedding. Mrs. Mulcahy says she never saw so much hand embroidery and Irish lace, and she's seen a lot. And as a special treat for the poor old soul, Minnie Wenzel let her see some of her wedding clothes. No woman yet could resist showing her wedding things to every other woman she met. Well, Mrs. Mulcahy says she never saw anything to equal them. Such dresses! Her travelling suit alone costs eighty dollars, for Molkowsky, the little Polish tailor, is making it. And her wedding dress is satin, if you please! Oh, it was a real treat for my aunt."
+
+Birdie walked over to where Minnie Wenzel sat, very white and still, and pointed a short red finger in her face. "You're a grand manager, Miss Wenzel, to get satin dresses and tailor-made suits on your salary. It takes a woman, Minnie Wenzel, to see through a woman's tricks."
+
+"Well, I'll be damned!" exploded Jo Haley.
+
+"You'd better be!" Birdie Callahan answered sharply.
+
+Minnie Wenzel stood up, with her lip caught between her teeth.
+
+"Am I to understand, Jo Haley, that you dare to accuse me of taking your filthy money, instead of that miserable ex-convict there, who's been in prison?"

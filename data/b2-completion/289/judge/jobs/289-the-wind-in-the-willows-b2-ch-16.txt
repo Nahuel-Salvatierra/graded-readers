@@ -1,0 +1,25 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Mr. Badger.
+
+TEXT:
+The Mole fell backwards on the snow from pure surprise and delight. “Rat!” he cried, feeling sorry for what he had said. “You’re a wonder! A real wonder, that’s what you are. I see it all now! You worked it out, step by step, in that wise head of yours, from the very moment that I fell and cut my shin. You looked at the cut, and at once your great mind said to itself, ‘Door-scraper!’ And then you went and found the very door-scraper that did it! Did you stop there? No. Some people would have been quite satisfied, but not you. Your brain went on working. ‘If I can only find a doormat,’ you said to yourself, ‘my theory is proved!’ And of course you found your doormat. You’re so clever, I believe you could find anything you liked. ‘Now,’ you said, ‘that door exists, as clearly as if I saw it. I only have to find it!’ Well, I’ve read about that sort of thing in books, but I’ve never met it before in real life. You ought to go where people will appreciate you properly. You’re simply wasted here, among us. If I only had your head, Ratty...”
+
+“But as you haven’t,” interrupted the Rat, rather unkindly, “I suppose you’re going to sit on the snow all night and talk? Get up at once, hang on to that bell-pull there, and ring as hard as you can, while I knock!”
+
+While the Rat hit the door with his stick, the Mole jumped up at the bell-pull, held it tightly and swung there, with both feet well off the ground. From quite a long way off, they could faintly hear a deep bell answer.

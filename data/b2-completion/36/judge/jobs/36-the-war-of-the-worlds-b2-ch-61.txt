@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VI: THE WORK OF FIFTEEN DAYS.
+
+TEXT:
+For some time I stood unsteadily on the mound, not caring about my safety. Inside that foul hole from which I had come, I had thought only of our immediate security. I had not realised what had been happening to the world, and I had not expected this shocking view of unfamiliar things. I had expected to see Sheen in ruins. Instead I found around me the strange, fiercely coloured landscape of another planet.
+
+At that moment I felt an emotion that men do not usually know, but which the poor animals we rule know only too well. I felt as a rabbit might feel if it returned to its hole and suddenly found a dozen busy workmen digging the foundations of a house. It was the first hint of a feeling that soon became quite clear in my mind, and that weighed on me for many days. I felt that I had lost my throne. I was no longer a master, but an animal among the animals, under the heel of the Martians. We would have to live as the animals did: to hide and watch, and to run and hide again. The time when man was feared, and ruled the Earth, had passed away.
+
+But as soon as I had understood this strange idea, it passed, and I could think only of my hunger after my long and miserable time without food. In the direction away from the pit, beyond a wall covered in red, I saw a piece of garden that had not been buried. This gave me an idea, and I went towards it through the red weed, which was sometimes up to my knees and sometimes up to my neck. The weed was so thick that it gave me a comforting sense of being hidden. The wall was about six feet high, and when I tried to climb it, I found I could not lift my feet to the top. So I went along beside it until I came to a corner with a pile of ornamental rocks. These allowed me to reach the top and fall into the garden I wanted so much.
+
+Here I found some young onions, a couple of flower bulbs and a quantity of small, unripe carrots, and I took them all. Then I climbed over a ruined wall and went on my way towards Kew, through trees that were bright and dark red. It was like walking down an avenue of gigantic drops of blood. I had only two ideas: to get more food, and to limp out of this cursed, unearthly region around the pit, as soon and as far as my strength allowed.
+
+Some way further on, in a grassy place, was a group of mushrooms, which I also ate greedily. Then I came to a brown sheet of shallow, flowing water where there used to be meadows. These small amounts of food only made me hungrier. At first I was surprised to see a flood in a hot, dry summer, but later I discovered that it was caused by the wild, tropical growth of the red weed. As soon as this extraordinary plant met water, it became gigantic and multiplied faster than any plant on Earth. Its seeds simply poured down into the rivers Wey and Thames, and its huge, fast-growing leaves quickly blocked them both.
+
+At Putney, as I saw afterwards, the bridge was almost lost in a tangle of this weed. At Richmond, too, the water of the Thames poured in a broad, shallow stream across the meadows of Hampton and Twickenham. As the water spread, the weed followed it, until the ruined houses of the Thames valley were for a time lost in this red swamp. I explored its edge, and saw that it hid much of the destruction the Martians had caused.
+
+In the end the red weed died almost as quickly as it had spread. It was soon attacked by a disease, caused, it is believed, by certain bacteria. Through natural selection, all the plants of our Earth have developed the power to resist bacterial diseases, and they never die without a hard struggle. But the red weed rotted like something already dead. The leaves lost their colour, and then became dry and easily broken. They fell to pieces at the lightest touch, and the same waters that had helped them to grow carried the last traces of them out to sea.
+
+When I came to this water, the first thing I did was, of course, to satisfy my thirst. I drank a great deal of it. On a sudden impulse I also chewed some leaves of the red weed, but they were watery and had an unpleasant, metallic taste. I found that the water was shallow enough for me to walk through safely, although the red weed slowed my feet a little. But the flood clearly got deeper towards the river, so I turned back to Mortlake. I managed to follow the road by looking for the ruins of its houses, fences and lamps. In this way I soon got out of the flood, made my way to the hill that goes up towards Roehampton, and came out on Putney Common.
+
+Here the scenery changed. It was no longer strange and unfamiliar, but the wreckage of familiar things. Some pieces of ground looked as if a violent storm had destroyed them. Then, a hundred yards further on, I would come to places that had not been touched at all. There were houses with their blinds neatly drawn and their doors closed, as if the owners had left them for a day, or were asleep inside. There was less red weed, and the tall trees along the lane were free of it. I searched for food among the trees and found nothing. I also entered a couple of silent houses, but other people had already broken into them and taken everything. I rested among some bushes for the remaining hours of daylight, because in my weak condition I was too tired to go on.
+
+All this time I saw no human beings, and no signs of the Martians. I met a couple of hungry-looking dogs, but when I tried to approach them, both hurried away in a wide circle. Near Roehampton I had seen two human skeletons: not bodies, but skeletons, picked clean. In the wood near me I found the crushed and scattered bones of several cats and rabbits, and the skull of a sheep. I chewed some of these bones, but there was nothing to be got from them.
+
+After sunset I struggled on along the road towards Putney, where I think the Martians must have used the Heat-Ray for some reason. In a garden beyond Roehampton I found some small, unripe potatoes, enough to quiet my hunger. This garden looked down on Putney and the river. In the fading light the place looked terribly lonely and empty, with blackened trees and blackened ruins. Down the hill lay the sheets of the flooded river, coloured red by the weed. And over everything there was silence. It filled me with a terror I cannot describe to think how quickly that terrible change had come.
+
+For a time I believed that mankind had been swept out of existence, and that I stood there alone, the last man left alive. Close to the top of Putney Hill I came upon another skeleton, with its arms torn off and lying several yards from the rest of the body. As I went on, I became more and more convinced that in this part of the world mankind had already been destroyed, except for a few lost survivors like myself. The Martians, I thought, had gone on to look for food elsewhere, and had left the country empty behind them. Perhaps even now they were destroying Berlin or Paris, or perhaps they had gone north.

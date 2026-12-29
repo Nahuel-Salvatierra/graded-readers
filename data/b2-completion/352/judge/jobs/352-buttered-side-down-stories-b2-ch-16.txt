@@ -1,0 +1,65 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: A Bush League Hero (2/5)
+
+TEXT:
+"Whew! It's burning hot today!" he exclaimed, and dropped into a wicker chair next to Ivy. Ivy looked at her father with lazy interest, and smiled the smile of a good daughter. Ivy's father was an insurance man. He was also on the town council, president of the Civic Improvement club, and a member of five other clubs. He usually introduced the important guests who spoke at the opera house on public holidays. He called Mrs. Keller "Mother," and he was not too old to notice when a gown fitted a pretty woman well. He thought Ivy had the beauty of a famous actress, the mind of a great writer, and the spirit of a fighter for women's rights, without any of their faults.
+
+"Aren't you feeling well, Ivy?" he asked. "You're looking a little pale. It's the heat, I suppose. Gosh! Something smells good. Run in and tell Mother I'm here."
+
+Ivy kept one slender finger between the pages of her book. "I'm perfectly well," she replied. "That must be steak and onions. Ugh!" And she shivered with disgust and went indoors.
+
+Dad Keller looked after her thoughtfully. Then he went in, washed his hands, and sat down at the table with Ivy and her mother.
+
+"Just a tiny piece for me," said Ivy, "and no onions."
+
+Her father put down his knife and fork, cleared his throat, and spoke.
+
+"Get your hat on and meet me at the 2:45 streetcar. You're going to the ball game with me."
+
+"Ball game!" repeated Ivy. "I? But I'd--"
+
+"Yes, you are," interrupted her father. "You've been sitting around here long enough, looking like a sad saint in a picture. I don't care if you don't know one kind of throw from another. You'll be out in the air all afternoon, and there'll be some excitement. All the girls go. You'll like it. They're playing Marshalltown."
+
+Ivy went, looking like a lamb that was going to be killed. Five minutes after the game began, she pointed one long white finger toward the small hill in the middle of the field.
+
+"Who's that?" she asked.
+
+"Pitcher," said Papa Keller shortly. Then he added patiently, "He throws the ball."
+
+"Oh," said Ivy. "What did you say his name was?"
+
+"I didn't say. But it's Rudie Schlachweiler. The boys call him Dutch. Everybody's very fond of Dutch."
+
+"Rudie Schlachweiler!" murmured Ivy dreamily. "What a strong name!"
+
+"Want some peanuts?" asked her father.
+
+"Does one eat peanuts at a ball game?"
+
+"It's hardly legal if you don't," Pa Keller assured her.
+
+"Two bags," said Ivy. "Papa, why do they call it a diamond, and what are those brown bags at the corners, and what does it count if you hit the ball? And why do they rub their hands in the dust and then--er--spit on them, and what salary does a pitcher get? And why does the red-haired man on the other side dance around like that between the second and third brown bag, and doesn't a pitcher do anything but pitch, and wh--?"
+
+"You've got the idea," said Papa.
+
+After that, Ivy didn't miss a game while the team was playing in the home town. She went without a new hat. She didn't care whether the hero of "Les Miserables" escaped or not, and she forgot the rules of bridge. She even became friendly with Undine Meyers, who wasn't her kind of girl at all. Undine managed to be thin and full of curves at the same time, if that is possible. She had red lips and eyes that were always looking for a man, and she ran around downtown without a hat more often than was necessary. But Undine and Ivy had two subjects in common: baseball and love. It is strange how public attention can make heroes of us all.
+
+Now, "Pug" Coulan had red hair, shoulders like an ox, and arms that hung down to his knees like an ape's. In winter he killed cattle at the Chicago meat yards. In summer he killed hearts. He wore mustard-coloured shirts that matched his hair, and his baseball stockings generally had a hole in them somewhere. But when he was on the field, we were almost ashamed to look at Undine, because her heart shone so clearly in her eyes.
+
+Now we'll have just another touch or two of local colour. In a small town, there are few chances to worship a hero. Without the travelling salesmen, our girls wouldn't even know whether stripes or checks were in fashion for men's suits. When the baseball season opened, the girls rushed to it. Those who didn't understand baseball pretended they did. When the team was away, we no longer greeted each other with "Good morning!" or "How do you do?" but with "What's the score?" Every night the results of all the games in the league were written on the blackboard in front of Schlager's hardware store. When you saw the crowd hurrying toward it, you would have thought the store was giving away free gas stoves.

@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Homely Heroine (4/5)
+
+TEXT:
+If Pearlie was surprised, she was woman enough not to show it. She picked up her gloves and hand bag, locked her drawer with a click, and smiled to say yes. And when Pearlie smiled she looked awful.
+
+It was a glorious evening in early summer, without a moon, soft and warm. As they walked home, Sam told her all about the Girl, as traveling men do all over the world. He told her about the tiny apartment they had taken, and how he would be on the road for only a couple of years more, as this was just a test that the firm always insisted on. And they stopped under a street light while Sam showed her the picture in his watch, as traveling men have also always done.
+
+Pearlie was an excellent listener. He was so boyish, and so much in love, and so eager to succeed with the firm, and so happy to have someone to talk to.
+
+"But it's a dog's life, after all," said Sam, again like all traveling men. "Any fellow on the road earns his salary these days, you can be sure of that. I used to think it was all getting up when you felt like it, and sitting in the big front window of the hotel, smoking a cigar and watching the pretty girls go by. I didn't know about the packing, and the unpacking, and the terrible trains, and the bad-tempered customers, and the canceled orders, and the food."
+
+Pearlie nodded with understanding. "A man told me once that he regularly dreamed, twice a week, of the way his wife cooked noodle soup."
+
+"My family is German," explained Sam. "And my mother, can she cook! Well, I just can't get her potato pancakes out of my mind. And her roast beef tasted and looked like roast beef, and not like a wet red cloth."
+
+At this moment Pearlie had a brilliant idea. "Tomorrow's Sunday. You're going to spend it here, aren't you? Come over and eat your dinner with us. If you have forgotten the taste of real food, I can give you a dinner that'll wake up your memory."
+
+"Oh, really," protested Sam. "You're awfully good, but I couldn't think of it. I..."
+
+"You needn't be afraid. It's not a trap. I may be the homeliest woman you ever met, and I know my figure is all bumps, but there's one thing you can't take away from me, and that's my cooking hand. I can cook, boy, so well that your mother's best Sunday dinner, with guests expected, would look like a new bride's first attempt at biscuits. And I don't mean any disrespect to your mother when I say it. I'm going to have noodle soup, and fried chicken, and hot biscuits, and creamed beans from our own garden, and strawberry shortcake with real..."
+
+"Stop!" shouted Sam. "If I'm not there, you'll know that I died during the night, and you can telephone the clerk to break in my door."
+
+Death spared him, and Sam came, and was introduced to the family, and ate. He ate like the famous big eaters of history and legend, except that his table manners were better. He almost forgot to talk during the soup, and he came back three times for chicken. By the time the strawberry shortcake was half finished, he was looking at Pearlie with a sort of wonder in his eyes.
+
+That night he came over to say good-bye before taking his train to Ishpeming. He and Pearlie walked down as far as the park and back again.
+
+"I didn't eat any supper," said Sam. "It would have been a sin, after that dinner of yours. Honestly, I don't know how to thank you for being so good to a stranger like me. When I come back next trip, I expect to have the Kid with me, and I want her to meet you, by George! She's a wonderful girl, but she wouldn't know whether a steak should be boiled or frozen. I'll tell her about you, you can be sure. In the meantime, if there's anything I can do for you, just ask me."
+
+Pearlie turned to him suddenly. "You see those thick shadows ahead of us, where those big trees stand in front of our house?"
+
+"Sure," replied Sam.
+
+"Well, when we step into that deepest, blackest shadow, right in front of our porch, I want you to reach up, and put your arm around me and kiss me on the mouth, just once. And when you get back to New York you can tell your girl I asked you to."
+
+A little sound broke from him before he could stop it. It might have been pity, and it might have been surprise. It had something of both in it, but no laughter. And as they stepped into the depths of the soft black shadows he took off his smart straw hat, which was so different from the hats that the boys in our town wear. And there was something in the gesture that showed deep respect.

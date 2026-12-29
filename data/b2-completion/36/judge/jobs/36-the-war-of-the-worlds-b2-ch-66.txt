@@ -1,0 +1,33 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VII: THE MAN ON PUTNEY HILL. (5/7)
+
+TEXT:
+"Well, it's like this," he said. "What do we have to do? We have to invent a sort of life where men can live and have children, and be safe enough to bring the children up. Yes, wait a bit, and I'll make it clearer what I think ought to be done. The tame ones will go the way of all tame beasts. In a few generations they'll be big, beautiful, healthy and stupid. Rubbish! The risk is that we who stay wild will become savage, and turn into a sort of big, wild rat. You see, I mean to live underground. I've been thinking about the drains. Of course, those who don't know drains imagine horrible things. But under this London there are miles and miles of them, hundreds of miles, and a few days' rain, with London empty, will leave them sweet and clean. The main drains are big enough and airy enough for anyone. Then there are cellars, vaults and stores, and we can make escape passages from them to the drains. And there are the railway tunnels and subways. Eh? You begin to see? And we form a band of strong, clean-minded men. We're not going to pick up any rubbish that comes along. Weak people go out again."
+
+"As you meant me to go?" I asked.
+
+"Well, I talked to you first, didn't I?"
+
+"We won't quarrel about that. Go on."
+
+"Those who stay must obey orders. We also want strong, clean-minded women, to be mothers and teachers. No lazy, dreamy ladies rolling their eyes. We can't have anyone weak or silly. Life is real again, and people who are useless, or a burden, or who cause trouble, have to die. They ought to die. They ought to be willing to die. After all, it's a sort of disloyalty to live and weaken the race. And they can't be happy. Besides, dying isn't so dreadful; it's being afraid that makes it bad. We shall gather in all those places. Our district will be London. And we may even be able to keep a watch, and run about in the open when the Martians are away. Play cricket, perhaps. That's how we shall save the race. Eh? It's possible, isn't it? But saving the race is nothing in itself. As I say, that's only being rats. The important thing is to save our knowledge and add to it. That's where men like you come in. There are books, and there are models. We must make great safe places deep down, and get all the books we can. Not novels and silly poetry, but ideas, science books. That's where men like you come in. We must go to the British Museum and look through all those books. Above all, we must keep up our science and learn more. We must watch these Martians. Some of us must go as spies. When it's all working, perhaps I will. Get caught, I mean. And the great thing is, we must leave the Martians alone. We mustn't even steal. If we get in their way, we move out. We must show them we mean no harm. Yes, I know. But they're intelligent things, and they won't hunt us down if they have all they want, and think we're just harmless little pests."
+
+The artilleryman paused and laid a brown hand on my arm.
+
+"After all, we may not have so much to learn before... Just imagine this: four or five of their fighting machines suddenly start moving, with Heat-Rays firing right and left, and not a Martian in them. Not a Martian in them, but men, men who have learned how to use them. It may even happen in my time, those men. Imagine having one of those lovely things, with its Heat-Ray wide and free! Imagine having it under your control! What would it matter if you were smashed to pieces at the end, after an adventure like that? I think the Martians will open their beautiful eyes! Can't you see them, man? Can't you see them hurrying, hurrying, puffing and blowing and hooting to their other machines? And something is broken in every one of them. And swish, bang, rattle, swish! Just as they are struggling to repair it, swish comes the Heat-Ray, and look! Man has won back what belongs to him."

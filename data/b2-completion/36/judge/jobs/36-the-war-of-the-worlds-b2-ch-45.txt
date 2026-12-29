@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XVII: THE “THUNDER CHILD”. (3/4)
+
+TEXT:
+It was about two o'clock when my brother paid their fares and found himself safely on board the steamboat with the two women. There was food on board, although the prices were extremely high, and the three of them managed to eat a meal on one of the seats at the front.
+
+There were already about forty passengers on board, and some of them had spent their last money to get a place. But the captain stayed near the mouth of the Blackwater until five in the afternoon. He picked up more passengers until the decks were dangerously crowded. He would probably have stayed longer if the sound of guns had not begun in the south at about that hour. As if in answer, the ironclad out at sea fired a small gun and raised a line of flags. A jet of smoke burst out of her funnels.
+
+Some of the passengers thought that this firing came from Shoeburyness, until they noticed that it was growing louder. At the same time, far away in the southeast, the masts and upper parts of three ironclads rose one after the other out of the sea, beneath clouds of black smoke. But my brother's attention soon returned to the distant firing in the south. He thought he saw a column of smoke rising out of the far grey haze.
+
+The little steamer was already making her way to the east of the great curve of ships, and the low Essex coast was growing blue and unclear. Then a Martian appeared, small and faint in the far distance, moving along the muddy coast from the direction of Foulness. At this, the captain on the bridge swore at the top of his voice, in fear and in anger at his own delay, and the paddles themselves seemed to catch his terror. Everyone on board stood at the sides or on the seats of the steamer and stared at that distant shape. It was higher than the trees or the church towers on the land, and it came forward with slow, easy steps, like an ugly imitation of a man walking.
+
+It was the first Martian that my brother had seen. He stood there, more amazed than frightened, and watched this giant moving steadily towards the ships, walking farther and farther into the water as the coast fell away behind it. Then, far away beyond the River Crouch, came another, stepping over some small trees. After it came yet another, still farther off, walking deep in a shiny area of wet mud that seemed to hang halfway between sea and sky. They were all moving out to sea, as if they wanted to stop the escape of the many ships that were crowded between Foulness and the Naze. The engines of the little paddle-boat worked as hard as they could, and her wheels threw a stream of foam behind her. But she moved away from this threatening advance with terrifying slowness.
+
+When he looked towards the northwest, my brother saw that the great curve of ships was already in confusion as the terror approached. One ship was passing behind another, and another was turning round. Steamships were whistling and giving off clouds of steam, sails were being let out, and small boats were rushing here and there. He was so fascinated by this, and by the danger that was creeping closer on the left, that he did not look out to sea at all. Then the steamboat suddenly turned to avoid being hit by another ship, and the quick movement threw him off the seat on which he was standing. All around him there was shouting, and the sound of running feet, and a cheer that seemed to be answered faintly from somewhere else. The steamboat rolled again and threw him over onto his hands.
+
+He jumped to his feet and looked to the right. Less than a hundred yards from their rolling, unsteady boat, he saw a vast iron shape, like the blade of a plough, tearing through the water. It threw the sea aside in huge waves of foam that leaped towards the steamer. They lifted her so high that her paddles turned helplessly in the air, and then they pulled her deck down almost to the level of the water.
+
+For a moment a shower of spray blinded my brother. When his eyes were clear again, he saw that the monster had passed and was rushing towards the land. Big iron structures rose out of its long body, and from these stood two funnels that threw out smoke mixed with fire. It was the warship Thunder Child, coming at full speed to rescue the ships in danger.
+
+My brother held on to the side of the boat to keep his balance on the moving deck, and looked past this charging giant at the Martians again. He saw the three of them now close together. They were standing so far out to sea that their three-legged supports were almost entirely under water. Sunk like this, and seen from so far away, they appeared far less terrible than the huge iron ship whose waves were throwing the steamer about so helplessly. It seemed that they were looking at this new enemy with astonishment. Perhaps, to their minds, the giant was another creature like themselves. The Thunder Child fired no gun, but simply drove at full speed towards them. It was probably because she did not fire that she was able to get so near the enemy. They did not know what to make of her. If she had fired one shell, they would have sent her straight to the bottom with the Heat-Ray.

@@ -1,0 +1,73 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Miss Patty's Prince (1/3)
+
+TEXT:
+I dragged myself back to the spring-house and dropped down in front of the fire. With all the worry, no sleep and now this new problem, I was completely exhausted. I sat on the floor with my hands around my knees, wondering what to do next. As I sat there, the big drawing of my father on the wall began to shake its head from side to side. Then I saw it hold out its hand and point a finger at me.
+
+"Run, Minnie," it said. "Get out while you can! Go and buy Timmon's candy store before the crash--the crash--!"
+
+When I opened my eyes, Mr. Pierce was sitting on the other side of the chimney, staring at the fire. He had a pipe between his teeth, but he wasn't smoking it, and his mouth had something of the same look as on the first day I saw him.
+
+"Well?" he said, when he saw I was awake.
+
+"I guess I was sleeping." I sat up, pushed in my hairpins and yawned. I was more tired than ever. "I'm completely worn out."
+
+"Of course you're tired," he declared angrily. "You're not a horse, and you haven't been to bed for two nights."
+
+"It's the worry that kills you," I said. "I don't mind losing sleep, but this is like walking into a swamp, Mr. Pierce. First I put a toe in--that was when I asked you to stay overnight. Then I went a step farther, because Miss Patty was waving a crown, or whatever it is she wants, just in front of my nose. And tonight I've got a--well, tonight I'm in up to my neck and begging for a quick death."
+
+He leaned over to where I sat and turned my head toward him.
+
+"Tonight--what?" he demanded.
+
+But at that moment I made up my mind not to tell him. He might think the situation was too much for him and leave, or he might decide that he ought to tell Miss Summers where Dick was. He and Mr. Carter did not like each other at all.
+
+"Tonight--I'm just tired and bad-tempered," I said. "So--is Miss Summers settled in yet?"
+
+He nodded, as if he wasn't thinking of Miss Summers.
+
+"What did you tell her?"
+
+"I haven't seen her," he said. "I sent her a note to say that I was playing the part of a man named Carter, and that she should follow my lead."
+
+"It's a common enough name," I said. But he had lighted his pipe again and was leaning forward, one elbow on his knee, staring into the fire. He looked up when I closed and locked the pantry door.
+
+"I've just been thinking," he remarked. "Here we are, a group of people all fighting like mad for one thing, but for different reasons. Mine are plain enough: I need the money. But a certain red-haired girl, who is wonderfully loyal to an old doctor and a sanatorium, is carrying me along with her enthusiasm. Van Alstyne's reasons are clear too--and selfish. Carter is only trying to save his own skin. But a girl like Miss Pat--Miss Jennings!"
+
+"There's nothing uncertain about what she wants, or wrong either," I answered sharply. "The family can't afford a scandal just now, with her wedding so close."
+
+He smiled and got up, emptying his pipe.
+
+"All the same, Minnie of the shining hair and warm heart," he said, "Miss Jennings has disappointed me. You see, I believe in marrying for love."
+
+"Love!" I was disgusted. "Don't talk to me about love! Love is what makes two silly idiots run away, get married and live in a shelter-house. They upset everybody's plans, while better people have to worry themselves sick and carry food to them."
+
+He began to walk up and down the spring-house, frowning at the floor.
+
+"Of course," he agreed, "he may be a decent man, and she may really want him."
+
+"Of course she does!" I said, and he stopped short. "For three years I've wanted a set of red puffs, those rolls of false hair. I can hardly walk past Mrs. Yost's window in the village, because she has some that match my hair and I'm longing for them. But if I got them, I suppose I'd put them in a box and start wanting something else. It's the same with Miss Patty. She'll get her prince, and because it isn't real love, but only like me and the puffs, she'll start wanting something else. Only she can't put him away in a box. She'll have to put him on and wear him, for better or for worse."
+
+"Lord help her!" he said seriously, and he went over to the window and stood there looking out.
+
+I went and stood beside him. From the window we could see the three rows of yellow lights that marked the house, and somebody with a lantern was going down the path toward the stables. Mr. Pierce leaned forward and put his forehead against the glass.
+
+"Why does a lighted window in a snowstorm always make a man homesick?" he said in his half-joking way. "If he hasn't got a home, it makes him want one."
+
+"Well, why don't you get one?" I asked.

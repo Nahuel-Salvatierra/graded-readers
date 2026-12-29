@@ -1,0 +1,83 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: A Cupboard Full Of Rye (2/3)
+
+TEXT:
+Well, I had to keep calm and attend to business, but inside I was bubbling like a glass of stomach powder. Every few minutes I would reread the letter under the edge of the stand, and the more I read it, the more excited I got. When a woman is past thirty before she gets her first love letter, she isn't sure whether to thank heaven or the man. But she is pretty sure to make a fool of herself.
+
+Thoburn came to the news stand on his way out to the pond with the group that was cutting ice.
+
+"Last call for dinner, Minnie," he said. "Will you, won't you, will you join the dance?"
+
+"I haven't any reason for changing my plans," I answered. "I promised the old doctor to stick by the place, and I'm sticking."
+
+"That's what the man said when he sat down on the flypaper," said Thoburn. "You're following your heart, Minnie, and not your head, and in this game, heads win."
+
+But with my new puffs on the back of my head and my letter in my pocket, I wasn't easy to discourage. Thoburn put his pick on his shoulder, and the ice-cutters started out in a line, with Doctor Barnes at the front. As they passed the news stand Doctor Barnes glanced at me, and my heart almost stopped.
+
+"Do they--is it a match?" he asked, with his eyes on mine.
+
+I couldn't speak, but I nodded "yes," and all that afternoon I could see the wonderful smile that lit up his face as he went out. It made him almost good-looking. Oh, there's nothing like love, especially if you've waited long enough to be hungry for it, and haven't spoiled your appetite with a bite here and there.
+
+Miss Cobb stopped at the news stand on her way to the gymnasium. She was a plain woman at any time, and in her loose gym trousers she looked like a soup bone. Normally she would have seen the puffs at once, asked what they cost and told me they didn't match. But she had something else on her mind. She came softly over to the counter in her gym shoes, and for once she had forgotten that her legs were showing.
+
+"May I speak to you, Minnie?" she asked.
+
+"You usually do," I said. "There isn't a new rule about speaking, is there?"
+
+"This is important, Minnie," she said, rolling her eyes around as she always did when she was excited. "I'm in such a state of ex--I see you bought the puffs! Perhaps you will lend them to me if we arrange a country dance."
+
+"They don't match," I objected. "They--they wouldn't look natural, Miss Cobb."
+
+"They don't look natural on you, either. Do you suppose anybody believes that the Lord sent you hair in seventeen rows of pipes? As red as it is, it looks like a water heater."
+
+"I'm not lending them," I said firmly. To my mind, it would have been like lending an engagement ring. Miss Cobb was not offended. She went at once to what had brought her, and bent over the counter.
+
+"Where's the Summers woman?" she asked.
+
+"In the gym. She's made herself a new gym suit out of her silk with the polka dots, and she looks lovely."
+
+"Humph!" replied Miss Cobb. "Minnie, you love Miss Jennings almost like a daughter, don't you?"
+
+"Like a sister, Miss Cobb," I said. "I'm not that old yet."
+
+"Well, you wouldn't want to see her deceived."
+
+"I wouldn't allow it," I answered.
+
+"Then what do you call this?" She put a small package on the counter and stared at me over it. "There's treachery here, black treachery." She pointed one long thin finger at the package.
+
+"What is it? A bomb?" I asked, stepping back. More than once I had thought that having royalty around sometimes meant dynamite. Miss Cobb showed her teeth.
+
+"Yes, a bomb," she said. "Minnie, since that creature took my letters and my--er--protectors, I have suspected her. Now listen. Yesterday I went over the letters and I missed one. It was that beautiful one in verse, about my slender form and face! Minnie, it had disappeared--melted away."
+
+"I'm not surprised," I said.
+
+"And so, last night, when the Summers woman was out, goodness knows where, Blanche Moody and I went through her room. We did not find my precious letter from Mr. Jones, but we did find these, Minnie, tied up with a pink silk stocking."
+
+"Heavens!" I said, mockingly. "Not pink silk!"
+
+"Pink," she repeated solemnly. "Minnie, I have felt it all along. Mr. Oskar von Inwald is the prince himself."
+
+"No!"
+
+"Yes. And more than that, he is madly in love with Miss Summers and is telling her so. Three of those letters were written in one day! Why, even Mr. Jones--"
+
+"The miserable man!" I cried. I was suddenly furious. I wanted to take Mr. von Inwald by the throat and choke him until his lying tongue was black. I wanted to put the letters where Miss Patty could never see them. I wanted--but I had to stop to sell Senator Biggs some chewing-gum. When he had gone, Miss Cobb was reaching out for the package. I snatched it from her.
+
+"Give me those letters this instant," she cried in a high voice. But I marched out from behind the counter and over to the fireplace.

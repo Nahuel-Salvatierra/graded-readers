@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Maymeys From Cuba (1/5)
+
+TEXT:
+There is nothing new in this story. It has all been done before. But tell me, what is new? Imagine a hopeful, sweating comedian in a summer variety show, who believes that the audience loves his jokes. At that moment, a stout man in the front row turns his round head and says to his companion:
+
+"Get him off the stage. He's terrible! That last joke is a very old one. Famous comedians stopped using it years ago. The good ones are all dead, anyhow. The actors in the old days were real actors. Come on out and have a drink."
+
+Writers have the same problem. Perhaps a short-story writer is pleased with himself because he thinks he has discovered a new and unusual kind of character. But the bored reader turns the pages quickly, yawns, stretches, and remarks to his wife:
+
+"He copied that from a famous writer. I don't remember which one, but I've read something just like it before. Say, guess how much these magazines get for a full-page advertisement. No, you're wrong. It's three thousand dollars. That's a fact."
+
+So let me confess that I did not invent the idea for this story. It first appeared in the Bible, the most popular book ever, in words about giving a stone to someone who asks for bread. The Bible has sold for a very long time, but many people do not read it now. So some of you might not notice that I took my idea from there.
+
+Even after this explanation, I hesitate to confess that this is the story of a hungry girl in a big city. Well, now, wait a minute. I admit that every kind of writer has told this story, from beginners to the most successful authors. But you will agree that there may be a fresh way to tell it. I can look at an old idea from a new point of view. If I do that, perhaps you will not compare my story too closely with all the others.
+
+Just off State Street there is a fruit seller who brings in fruit from other countries, and he ought to be arrested for cruelty. His window is the most fascinating and the most heartless in Chicago. There is always a line of people in front of it, staring with open mouths and wide eyes. You can see despair, wonder, envy, and anger in those eyes. No shop window should be so cruel that it wakes such feelings.
+
+That window is a work of art. It makes people angry and unhappy with their lives. It offers wonderful food that most people can never buy. It has fresh golden peaches, at a time of year when nobody expects to see peaches. There are fat purple bunches of English grapes, grown under glass. They are painful to see for the clerk who earns only ten dollars a week and whose sick wife should be in the hospital. Strawberries are there in winter, when strawberry cake is only a memory of last summer. Fresh cucumbers remind us that we only have pickled ones, from a jar. There may be a fine cauliflower, so perfect in its white and green that a bride could carry it instead of flowers. The apples are so perfect that you can understand why Eve, the first woman in the Bible, wanted one.
+
+There are fresh mushrooms, huge coconuts, and green almonds, and strange, costly things in cotton and thin paper. Oh, that window is no place for the hungry, the dissatisfied, or the man without a job. When it is snowing outside, the sight of a ripe melon could make a hungry person want to steal it.
+
+Strangely enough, the people in front of that window are much the same, year after year. The list goes something like this:
+
+One: A pale little hatmaker's apprentice, a girl who is learning to make hats. Her own hat is pretty, but her coat and shoes are very poor.
+
+Two: A man with sandy hair, rough skin, and an untidy mustache that hangs down. He carries his lunch in a tin bucket and has white powder from a building site on his boots.
+
+Three: A thin mail carrier with an empty mail sack, hollow cheeks, and a left shoulder that always hangs lower than the right.
+
+Four: An errand boy, who carries messages and packages. He always has a cold in his nose, he whistles in a high, sharp way, and his feet never stay still.
+
+Five: A Black man in a stained tan coat, worn trousers, and no collar. His eyes are very wide as he gazes.
+
+Enough of the window. But remember it while we turn to Jennie. Jennie's real name was Janet, and she was Scottish. People say that the Scots are careful and clever with money. Perhaps Jennie was not, because it was January, and she was hungry and out of a job.
+
+Jennie stood in the row before the window and stared. Fear and lack of food had made sharp lines around her nose, mouth, and eyes. The longer she stared, the sharper those lines grew. Her last meal was eighteen hours ago, and it had been only a roll and some very bad coffee. In front of her were January peaches, and great strawberries falling carelessly out of a tipped box, just as they do in the pictures of fruit that people hang on the dining-room wall. When you are that hungry, such a sight hurts, and the pain shows in your face.

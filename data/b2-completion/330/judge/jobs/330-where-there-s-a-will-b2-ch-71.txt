@@ -1,0 +1,71 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: A Cupboard Full Of Rye (1/3)
+
+TEXT:
+Doctor Barnes came to me at the news stand the next morning before gymnasium.
+
+"Well," he said, "you look as busy as a dog with fleas. Have you heard the good news?"
+
+"What?" I asked without much energy. "I've heard a lot of news lately, and not much of it has cheered me up."
+
+He leaned over and ran his fingers up through his hair.
+
+"You know, Miss Minnie," he said, "somebody ought to be kind enough to kill our friend Thoburn, or he'll come to a bad end."
+
+"Shall I do it, or will you?" I said, filling up the chewing-gum jar. (Mr. Pierce had taken away the candy case.)
+
+Doctor Barnes looked around to see if there was anyone near, and leaned farther over.
+
+"The cupboard isn't empty now!" he said. "I didn't spend part of the night in Dicky's little nest for nothing! By the way, did you ever hear that touching story about little Sally walking up and laying an egg? I see you have. What do you think is in the cupboard?"
+
+"I know about it," I said shortly. "Alcohol--in a case with a label that says 'Books--breakable.'"
+
+"A cupboard full of rye whisky, like something in a nursery rhyme!" he said. "You're almost right, but it's not ONLY strong drink, my little friend. There's champagne, cases of it, and caviar, canned game birds with truffles, lobster, cheeses, fine cigars, everything you could think of. It's a wild party in cans and bottles: a cupboard full of indigestion, joy, forgetfulness and headaches. Oh, how I suffered, having to leave it all without one sniff, one sip, one bite!"
+
+"He's wasting his money," I said. "They're all crazy about the simple life."
+
+He looked around and, seeing no one in the lobby, reached over and took one of my hands.
+
+"Strange," he said, looking at it. "It isn't webbed like a duck's foot, and yet this little creature has lived in water most of its life. My dear girl, our friend Thoburn is a rascal, but he is also a philosopher who studies human beings. Gee," he said, "think of a woman fighting her way alone through the world with a little fist like that!"
+
+I pulled my hand away.
+
+"It's like this, my dear," he said. "Human nature's a curious thing. It's human nature, for instance, for me to be crazy about you, when you're as friendly as a porcupine with all its needles up. In the same way, it is human nature to like being bullied, especially about health, and to respect and admire the man who does the bullying. That's why we were crazy about President Roosevelt. And that's why Pierce can walk over these people like a king, while they lie on their faces and eat dirt--and stewed fruit."
+
+He reached for my hand again, but I put it behind me.
+
+"But sadly," he said, "there is another side to human nature, and our friend Thoburn has not kept a summer hotel for nothing. Human nature is famously weak, especially about its stomach. You may feed people prunes and whole-wheat bread and apple sauce, and after a while they'll forget the fat days and remember only the lean and hungry ones. But suppose that, at the right moment, some clever man introduces just one fat day, one feast--"
+
+"Talk plain English," I said sharply.
+
+"Don't interrupt my flights of imagination," he objected. "If you want the truth, Thoburn is going to have a party, a forbidden feast. He's going to wake up their sleeping appetites and send them back, starving, to the restaurants of New York. He's going to take them up a high mountain, like the devil in the Bible, and show them all the wines and fine foods of the earth. Then he'll ask them if they're going to be bullied into eating boiled beef and cabbage."
+
+"Then I don't care how soon he does it," I said miserably. "I'd rather die quickly than a little at a time."
+
+"Die!" he said. "Not at all. Remember, our friend Pierce is also a student of human nature. He's thinking it out now in the cold bath. Thoburn is sending up a fine rocket, but unless I'm wrong, the stick will come back down and hit him on the head."
+
+He had been playing with one of the chewing-gum jars, and when he had gone I pushed it back. Only by chance did I see that he had slipped a small white box inside. I knew I was being a silly old fool, but my heart beat fast when I took it out. On the lid was written "For a good girl," and inside lay the red hairpieces, the puffs from Mrs. Yost's window down in Finleyville. Just under them was an envelope. I could hardly see to open it.
+
+"Dearest Minnie," the note inside said, "I had them matched to my own hair, and I think they'll match yours. And since, in the words of the great thinker Herbert Spencer, things that match the same thing match each other--! What do you say?--Barnes."
+
+"P. S.--I love you. I feel like a damn fool saying it, but heaven knows it's true."
+
+"P. P. S.--Still love you. It's easier the second time."
+
+"Note.--I love you--I've got the habit now and can't stop writing it.--B."

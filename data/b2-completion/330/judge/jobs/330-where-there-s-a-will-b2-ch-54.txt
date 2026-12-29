@@ -1,0 +1,65 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Home To Roost (1/3)
+
+TEXT:
+I couldn't stand any more. It was all over! I rushed to my room and threw myself on the bed. At two-thirty I heard the bus come to the covered entrance under my window and then drive away, and that was the last straw. I put a pillow over my head so that nobody could hear me, and I had hysterics. I wasn't ashamed. I would have exploded if I hadn't. Then somebody pulled the pillow away. I looked up, with my eyes swollen almost shut, and it was Doctor Barnes, holding a glass of water right above me.
+
+"One more yell," he said, "and it goes over you!"
+
+I lay there staring up at him. Then I realized how terrible I looked, and although I couldn't speak yet, I reached up and felt for my hairpins.
+
+"That's better," he said, putting down the glass. "Another ten minutes of that and you would have burst a blood vessel. Don't worry. I know I have no business here, but I expected something of this kind, and it may interest you to know that I've been outside in the hall since the first scream. It has done you good to let it out."
+
+I sat up and stared at him. I could hardly see, but I could tell that he had a cross of sticking plaster on his cheek and that one eye was almost shut. He smiled when he saw my expression.
+
+"It's the temperament," he said. "It goes with red hair. I've got it too, only I usually go out and pick a fight at such times, and a woman can't do that. As you see, I found Mike, and my face is nothing compared with his. Come and take a walk."
+
+I shook my head, but he took my arm and pulled me off the bed.
+
+"You come for a walk!" he said. "I'll wait in the hall until you powder your nose. You look like a fire that's been put out by a rain-storm."
+
+I didn't want to go, but anything was better than sitting miserably in my room. I put on my jacket and Miss Patty's chinchilla furs, which cheered me a little. But as we went downstairs, the quiet of the place sat on my chest like a weight.
+
+The lower hall was empty. A new card with the title "Rules" hung on the door of the private office, but I did not read it. What was the use of rules without people to disobey them? Mrs. Moody had forgotten her crocheting bag, and it hung on the back of a chair. I had to bite my lip to stop it from trembling again.
+
+"The Jennings family are still here," said the doctor. "The old man is angrier than a hornet, and they go in the morning. But the situation was too much for our German friend. He left with the others."
+
+Well, we went out, and I took the path I knew best, which led toward the spring-house. There wasn't a soul in sight. The place looked lonely, with the snow-covered trees bending over the wooden path. At the little bridge over the creek Doctor Barnes stopped, leaned on the rail and took a good look at me.
+
+"When you self-controlled women go to pieces," he said, "you almost break completely, don't you? You look as if there had been a death in your family."
+
+"This WAS my family," I said, half crying.
+
+"But," he said, "you'll be getting married and having a home of your own and forgetting all about this."
+
+He looked at me with his sharp eyes. "There's probably some nice young man in the village, eh?"
+
+I shook my head. I had just noticed the broken pieces of the Moodys' water-pitcher on the ice below.
+
+"No nice young man!" he remarked. "Not the telegraph operator, or the fellow who runs the livery-stable, where they hire out horses--I've forgotten his name."
+
+"Look here," I said, turning on him, "if you're talking all this nonsense to keep my mind off things, you needn't."
+
+"I'm not," he said. "I'm asking for the sake of my own mind, but we won't bother about that now. We'd better start back."
+
+It was still snowing, although not so hard. The air had done me some good, but the lump in my throat seemed to have moved to my chest. The doctor helped me along, for the snow was getting deep. When he saw that I had finished crying, he went back to what we were both thinking about.
+
+"Old Pierce is right," he said. "Remember, Miss Minnie, I've nothing against you or your mineral spring; in fact, I'm strongly for you both. But I'm out of the fight now for good, so I don't mind saying to you what I said to Pierce. As far as I can see, the only thing that loses weight here is a man's wallet."
+
+We went back to the house, and I tidied the news stand, because Amanda King had got a violent toothache as a result of the excitement. The Jennings family were packing to go, and Miss Summers had found a bottle of peroxide for her hair and shut herself in her room. At six o'clock Tillie signaled to me from the door of the officers' dining-room and said she had put the basket in the snow by the grape arbor. With a heavy heart I got ready to take it to the shelter-house. I had forgotten all about their dinner, for one thing, and I had to carry bad news.

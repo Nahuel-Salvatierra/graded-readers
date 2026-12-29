@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XVII: THE “THUNDER CHILD”. (4/4)
+
+TEXT:
+She was moving so fast that in a minute she seemed halfway between the steamboat and the Martians. She was a black shape that grew smaller and smaller against the long, low line of the Essex coast.
+
+Suddenly the first Martian lowered his tube and fired a container of the black gas at the ironclad. It hit her left side and bounced off in a jet as black as ink. This rolled away out to sea and opened into a flood of Black Smoke, but the ironclad drove clear of it. The people watching from the steamer were low in the water and had the sun in their eyes, and to them it seemed as though she were already among the Martians.
+
+They saw the tall, thin figures separate and rise out of the water as they moved back towards the shore. One of them raised the machine, shaped like a camera, that produced the Heat-Ray. He held it pointing down at an angle, and a cloud of steam rose from the water where the ray touched it. It must have gone through the iron of the ship's side as easily as a white-hot iron rod goes through paper.
+
+A flash of flame went up through the rising steam, and then the Martian shook and nearly fell. A moment later he was cut down, and a great mass of water and steam shot high into the air. The guns of the Thunder Child sounded through the smoke, one after the other. One shot sent the water up high close to the steamer, bounced towards the other escaping ships to the north, and smashed a fishing boat to pieces.
+
+But nobody paid much attention to that. When the Martian fell, the captain on the bridge shouted without words, and all the passengers who were crowded at the back of the steamer shouted together. Then they shouted again, for something long and black was driving out beyond the white confusion. Flames were streaming from its middle, and its funnels were throwing out fire.
+
+The ship was still alive. It seems that her steering was not damaged and her engines were working. She headed straight for a second Martian, and she was within a hundred yards of him when the Heat-Ray struck her. Then, with a violent crash and a blinding flash, her decks and her funnels leaped into the air. The Martian was shaken by the force of the explosion. In another moment the burning wreck, which was still moving forward at great speed, had hit him and crushed him as if he were made of cardboard. My brother shouted without meaning to. Then a boiling cloud of steam hid everything again.
+
+"Two!" yelled the captain.
+
+Everyone was shouting. The whole steamer, from end to end, rang with wild cheering. It was taken up first by one and then by all of the crowded ships and boats that were driving out to sea.
+
+The steam hung over the water for many minutes and completely hid the third Martian and the coast. All this time the boat was moving steadily out to sea and away from the fight. When at last the confusion cleared, a drifting cloud of black vapour came between them and the shore. They could see nothing of the Thunder Child, and they could not see the third Martian either. But the other ironclads from the open sea were now quite close, and they were moving in towards the shore past the steamboat.
+
+The little boat continued to fight its way out to sea, and the ironclads grew smaller as they moved slowly towards the coast. The coast itself was still hidden by a cloud of vapour, part steam and part black gas, which turned and mixed in the strangest patterns. The fleet of refugees was scattering to the northeast, and several fishing boats were sailing between the ironclads and the steamboat. After a time, before they reached the sinking cloud, the warships turned north. Then they suddenly turned round and passed into the thickening evening haze to the south. The coast grew faint, and at last it could no longer be seen among the low clouds that were gathering around the setting sun.
+
+Then suddenly, out of the golden haze of the sunset, came the deep shaking sound of guns, and black shadows seemed to be moving there. Everyone struggled to the side of the steamer and looked into the blinding fire of the western sky, but nothing could be seen clearly. A mass of smoke rose at an angle and lay across the face of the sun. The steamboat went on its way, its engines beating, while the passengers waited in a suspense that seemed endless.
+
+The sun sank into grey clouds, the sky turned red and then dark, and the evening star appeared, trembling. It was almost night when the captain cried out and pointed. My brother looked as hard as he could. Something rushed up into the sky out of the greyness. It rose at an angle, and very quickly, into the shining clear air above the clouds in the west. It was something flat and broad, and very large, that swept round in a vast curve. Then it grew smaller, sank slowly, and disappeared again into the grey mystery of the night. And as it flew, it rained down darkness upon the land.

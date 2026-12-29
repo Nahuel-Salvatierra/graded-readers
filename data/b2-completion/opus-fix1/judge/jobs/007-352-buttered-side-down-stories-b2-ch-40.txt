@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: That Home-Town Feeling (1/5)
+
+TEXT:
+We all have our ambitions. Mine is to sit in a rocking chair on the sidewalk at the corner of Clark and Randolph Streets in Chicago, and watch the crowds go by. South Clark Street is one of the most interesting and international streets in the world. (People from New York will probably not agree.) Whether you are from Paris in France, or from the little town of Paris in Illinois, you will stop there at Tony's newsstand to buy your home-town paper.
+
+Don't misunderstand what kind of story this is. Tony is not one of those poor, shivering little boys who sell newspapers in the cold. He has a very loud, deep voice, a bright purple-striped shirt, and a diamond pin, like a man who makes money at horse races. He also has the easy confidence of someone who grew up on the streets. You'd never guess that he sold newspapers if it weren't for his rough, cracked hands and the permanent sore at the upper left corner of his mouth.
+
+Tony's stand is a fascinating thing, a high wooden structure with shelf above shelf of papers. I don't think you can name a paper from anywhere in the world that Tony doesn't sell. A paper from Norway lies next to one from a town in Michigan. You can get foreign newspapers, such as Le Figaro from France. With one hand, Tony will give you a paper from Berlin, and with the other he will give you one from a small town in Wisconsin. If you come from Australia, he has a paper for you, too.
+
+But perhaps you know South Clark Street. It is full of good material for a writer, and some of it is quite shocking. It looks rich on the surface, but underneath it is poor and dirty. At one end there is an apartment building so dirty and disgusting that the city authorities are ashamed of it and say it does not exist. At the other end there is a brand-new hotel, all red brick, white tiles, and fancy French furniture. In its marble lobby, a guest from Kansas City walks on expensive oriental rugs and does not even notice them.
+
+South Clark is a street of signs. One says "Banca Italiana," the Italian bank, in fat gold letters dirtied by flies. Another says "Sang Yuen," painted roughly in Chinese red and black. Italian restaurants, Chinese restaurants, and cheap lunchrooms stand side by side. Here a bright electric sign tells you that you can buy lunch. Just across the way is another that says "Loans." This suggests that you can borrow money to pay for your lunch. On South Clark Street you can quickly sell your winter coat and buy hamburger and onions with the money.
+
+Do you think that I am only showing you the poor part of the city? Not at all. The people on Clark Street differ in color, nationality, clothes, and haircut, according to the part of the street.
+
+At the poor end, the woman who passes by probably has a shawl, dark skin, and worn-out shoes, and is pulling a crying, dark-eyed baby behind her. At the hotel end, she has blonde hair, velvet boots, a hat with feathers, and often a white, woolly dog that follows close behind her.
+
+And the men of Clark Street? They are so different from each other that I cannot describe them all. Please remember that South Clark Street has many kinds of places within a few blocks. There are cheap lodging houses, where a bed costs ten cents, and pawnshops, which lend money to people who leave their things there. There are also hotels, theaters, Chinese restaurants, and railway offices. A well-known politician, called "Bath House John," has a bar there, and he can see the City Hall from the sidewalk in front of it. The neat army officer, looking for new soldiers, stands next to the homeless man from the lodging house. One Clark Street man may beg for ten cents to pay for a bed, and another may relax in the luxury of the marble hotel. South Clark Street does not care who you are.
+
+I was hunting for a story to write, so I approached Tony with hope in my heart, a smile on my lips, and a five-cent coin in my hand.
+
+"Philadelphia... er... Inquirer?" I asked. I chose that city and that paper because they interest me least.
+
+Tony pulled it out with a quick, skillful hand.
+
+I looked at his sharp blue eyes, his lean brown face, and his strong, hard jaw, and I knew that no light, clever talk would deceive him. So I decided to be direct.
+
+"I write for the magazines," I said.
+
+"Do the magazines know that?" Tony asked with a smile.
+
+"They're just beginning to notice me. I think there is a story in your newsstand. Tell me, do you ever see anything here that I could write about? For instance, don't homesick people come here and ask for their home-town paper in a sad voice? Don't they take it with trembling hands, while their eyes fill with tears? Don't they turn away to dry their eyes, and all that kind of thing, you know?"
+
+Tony's grin grew so wide that it almost hurt the sore on his mouth. He had stood on the corner of Clark and Randolph for many years, and nobody can do that without learning everything there is to know about people.

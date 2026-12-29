@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Where The Car Turns At 18th (4/6)
+
+TEXT:
+Then she fell silent, studying those other faces. Soon Josie bent over her and looked too, and both women frowned, puzzled. They looked for a long, long minute. The longer they looked, the more clearly you could see the fine little wrinkles that had begun to form around Mrs. Houghton's eyes.
+
+When they finally looked up, each gave the other a questioning look.
+
+"Those other boys," said Eddie's mother uncertainly, "they--they don't look like Eddie, do they? I mean----"
+
+"No, they don't," agreed Josie. "They look older, and they have such strange eyes, and jaws, and foreheads." Then she finished, pretending to be cheerful, "But you can never tell in those silly little photographs."
+
+Eddie's mother studied the card again and sighed gently. "I hope," she said, "that Eddie won't get into bad company."
+
+After that, our postcards stopped. I wish there were some way of telling this story so that the end wouldn't come in the middle. But there is none. In our town we know the news before the paper comes out, and we only read it to check what we have heard. So, long before the paper appeared that afternoon, we had heard the terrible news. Eddie Houghton had deserted, which means that he had left the navy without permission, and he had killed himself. We stopped one another on Main Street to talk about it. We remembered how boyish and handsome he had looked in his white coat, and on that last day, just as the 10:15 pulled out. "It hardly seems possible, does it?" we asked each other.
+
+But when Eddie's mother brought out the letters that had come after our postcards stopped, we understood. Then they brought him home, and we saw him for the last time. All of us were there who had gone to school with him, and to dances, and sleigh rides, and picnics. We saw the look on his face. It was the look of someone who has been walking along a sunny path and has suddenly come upon something horrible and unclean. Then we forgave him for neglecting us, we forgave him for deserting, and we forgave him for taking his own life. We even forgave him for the look that he had brought into his mother's eyes.
+
+There had never been anything extraordinary about Eddie Houghton. He had his faults and virtues, and his good and bad sides, just like other boys of his age. He--oh, I am using too many words, when one simple phrase will express it. Eddie had been just a nice young kid. I think the worst thing he had ever said was "Damn!", perhaps. If he swore, his words were harmless ones, used only to relieve his feelings.
+
+But the men he sailed with during that year or more! I am sure he had never dreamed that such men existed. He had never stood outside a recruiting office on South State Street, in one of the worst parts of the city, and watched that tragic parade go by. He had not seen those nightmare faces, ruined by drink and vice.
+
+I know that he had never seen such faces in all his clean, hard-working young life, spent in our comfortable little country town. I am certain that he had never heard such words as came from the mouths of the other sailors. They were ugly words that burned the soul--unclean, sickening words that should never be spoken, and yet were spoken.
+
+I don't say that Eddie Houghton had never taken a drink. There were certain dark rumors in our town about Kunz's. People said that some favored customers, who came in more often than seemed necessary, were allowed a tiny glass of something special in the room at the back, where the medicines were prepared. But that was the most wicked thing that Eddie had ever done.
+
+I don't say that all crews are like that one. Perhaps he was unlucky to be placed with those men. But it was a voyage to the East, and in every port there was plenty of vice to be found. Eddie Houghton's thoughts were not these men's thoughts; his actions and habits were not theirs. To Eddie Houghton, a Chinese woman in a small boat on the water at Shanghai was a charming sight, something to write home about to his mother and Josie. To those other men, she was a possible victim.
+
+Those other men saw that he was different, and they would not leave him alone. They treated him badly whenever they could, and made his life hell. Men do those things, and people do not speak of it.

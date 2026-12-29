@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter V: DULCE DOMUM (5/7)
+
+TEXT:
+Then the Rat busied himself with fetching plates, and knives and forks, and mustard, which he mixed in an egg cup. The Mole's chest was still shaking after his recent tears, but he began to tell his story. He was rather shy at first, but he spoke more freely as he became interested in his subject. He explained how this had been planned, and how that had been thought out. This had come from an aunt, who had given him some unexpected money. That was a wonderful find and a bargain, and this other thing had been bought after a lot of hard saving and "going without". When he was quite happy again, he had to go and touch all his possessions. He took a lamp and showed his visitor their best points, and talked about them at length, quite forgetting the supper that they both needed so much. Rat was terribly hungry but tried to hide it. He nodded seriously, examined everything with a frown, and said "wonderful" and "most remarkable" from time to time, whenever he had the chance to speak.
+
+At last the Rat managed to lead him back to the table. He had just started serious work with the sardine opener when they heard sounds from the yard outside. It sounded like small feet moving about on the gravel, and a confused murmur of tiny voices. Broken sentences reached them: "Now, all in a line. Hold the lantern up a bit, Tommy. Clear your throats first. No coughing after I say one, two, three. Where's young Bill? Here, come on, do, we're all waiting..."
+
+"What's happening?" asked the Rat, pausing in his work.
+
+"I think it must be the field mice," replied the Mole, with a touch of pride. "They go round singing carols, you know, Christmas songs, regularly at this time of the year. They're quite a tradition around here. And they never forget me. They come to Mole End last of all, and I used to give them hot drinks, and supper too sometimes, when I could afford it. It will be like old times to hear them again."
+
+"Let's have a look at them!" cried the Rat, jumping up and running to the door.
+
+It was a pretty sight, and just right for the season, that met their eyes when they threw the door open. In the yard, in the dim light of a lantern, some eight or ten little field mice stood in a half circle. They had red wool scarves round their throats, and their front paws were pushed deep into their pockets, while their feet danced up and down to keep warm. With bright little eyes they looked shyly at each other, laughing quietly, sniffing, and wiping their noses on their sleeves a good deal. As the door opened, one of the older ones, who was carrying the lantern, was just saying, "Now then, one, two, three!" And at once their high little voices rose into the air. They sang one of the old carols that their ancestors had made up in frozen fields, or beside the fire when snow kept them indoors. These songs had been passed down to be sung at Christmas outside lamplit windows.
+
+In their song they asked the villagers to open their doors wide on this frosty night and let the singers in beside the fire. They had come from far away, they sang, to stand in the cold, stamping their feet, and to wish everyone joy in the morning. In the night a star had suddenly led them on, promising happiness for every morning. They sang of good Joseph, who struggled through the snow and saw the star above a low stable. Mary could go no further, so the simple roof and the straw below were welcome to her, and joy was hers in the morning. And then the angels asked who had been the first to sing for that first Christmas. It was the animals, because they lived in the stable where it happened. "Joy shall be theirs in the morning!" the song ended.
+
+The voices stopped. The singers, shy but smiling, looked sideways at each other, and there was silence, but only for a moment. Then, from up above and far away, down the tunnel they had come through so recently, a faint musical hum reached their ears. It was the sound of distant bells, ringing loudly and joyfully.
+
+"Very well sung, boys!" cried the Rat warmly. "And now come in, all of you, and warm yourselves by the fire, and have something hot!"
+
+"Yes, come in, field mice," cried the Mole eagerly. "This is quite like old times! Shut the door after you. Pull that long seat up to the fire. Now, just wait a minute, while we... Oh, Ratty!" he cried in despair, dropping onto a seat, almost in tears. "Whatever are we doing? We've nothing to give them!"
+
+"Leave all that to me," said the Rat, taking charge. "Here, you with the lantern! Come over this way. I want to talk to you. Now, tell me, are there any shops open at this hour of the night?"
+
+"Why, certainly, sir," replied the field mouse respectfully. "At this time of the year our shops stay open until all sorts of hours."
+
+"Then look here!" said the Rat. "Go off at once, you and your lantern, and get me..."

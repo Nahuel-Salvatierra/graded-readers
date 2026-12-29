@@ -1,0 +1,35 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IX: WAYFARERS ALL (6/7)
+
+TEXT:
+By this time their meal was over. The Seafarer was refreshed and strengthened, his voice was richer, and his eyes shone with a brightness that seemed to come from some far-away lighthouse. He filled his glass with the glowing red wine of the South, leaned towards the Water Rat, and held him with his gaze, body and soul, while he talked. Those eyes were the changing grey-green of leaping Northern seas, streaked with foam. In the glass shone a hot red jewel that seemed the very heart of the South, beating for anyone who had the courage to answer it. The two lights, the shifting grey and the steady red, mastered the Water Rat and held him fascinated and powerless. The quiet world outside them moved far away and stopped existing.
+
+And the talk, the wonderful talk, flowed on. Or was it only speech? Did it sometimes turn into song: the song of sailors pulling up the dripping anchor, the deep hum of the ropes in a wild north-east wind, the ballad of a fisherman pulling in his nets at sunset against an orange sky, or guitar music from a gondola? Did it change into the cry of the wind, sad at first, then angry and high as it grew stronger, rising to a sharp whistle, and sinking again to a soft musical breath from the edge of a full sail? The spellbound listener seemed to hear all these sounds. With them came the hungry cries of the gulls, the soft thunder of the breaking wave, and the complaint of the small stones on the beach.
+
+Then it became speech again, and with a beating heart he followed the adventures of a dozen seaports, the fights, the escapes, the friendships and the brave deeds. He searched islands for treasure, fished in still lagoons and slept all day on warm white sand. He heard about fishing in deep seas, and great silver catches in nets a mile long. He heard about sudden dangers, such as the noise of waves on rocks on a night without a moon, or the tall front of a great ship taking shape overhead through the fog. He heard about the happy return home, when the ship came round the last point of land and the harbour lights appeared. There were groups of people seen dimly on the quay, a cheerful shout, and the splash of the heavy rope. Then came the walk up the steep little street towards the comforting glow of windows with red curtains.
+
+Finally, in his waking dream, it seemed to him that the Adventurer had risen to his feet, but was still speaking, and still holding him with his sea-grey eyes.
+
+"And now," he was saying softly, "I take to the road again, travelling south-west for many a long and dusty day, until at last I reach the little grey sea town I know so well, which clings along one steep side of the harbour. There, through dark doorways, you look down flights of stone steps, with great pink flowers hanging over them, that end in a patch of sparkling blue water. The little boats tied to the old sea wall are painted as brightly as those I climbed in and out of when I was a child. The salmon leap on the rising tide, crowds of mackerel flash and play past the quays and beaches, and the great ships glide past the windows, night and day, to their places in the harbour or out to the open sea.
+
+"There, sooner or later, the ships of all seafaring nations arrive, and there, at the right hour, the ship I choose will drop its anchor. I shall take my time and wait, until at last the right one lies ready for me in the middle of the stream, heavy with goods, her front pointing towards the sea. I shall slip on board, by boat or along a rope. And then one morning I shall wake to the song and heavy steps of the sailors, and the cheerful rattle of the anchor chain coming in. We shall open the first sails, the white houses on the harbour side will glide slowly past us, and the voyage will have begun! As she moves towards the point, she will cover herself with sails. Then, once outside, great green seas will slap against her as she leans in the wind, pointing South!
+
+"And you, you will come too, young brother, for the days pass and never return, and the South still waits for you. Take the Adventure, answer the call, now, before the moment is gone for ever! You only have to bang the door behind you and take one happy step forward, and you are out of the old life and into the new! Then some day, a long time from now, walk home here if you like, when the cup is empty and the play is over, and sit down by your quiet river with many fine memories for company. You can easily catch me up on the road, for you are young, and I am growing old and walk slowly. I will take my time, and look back, and at last I will surely see you coming, eager and light-hearted, with all the South in your face!"
+
+The voice faded and stopped, as the tiny trumpet of an insect fades quickly into silence. The Water Rat, unable to move, and staring, saw at last only a distant spot on the white surface of the road.

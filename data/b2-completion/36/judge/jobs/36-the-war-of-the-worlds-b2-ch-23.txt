@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XII: WHAT I SAW OF THE DESTRUCTION OF WEYBRIDGE AND SHEPPERTON. (4/5)
+
+TEXT:
+I turned round again and rushed towards the approaching Martian. I ran right down the stony beach and threw myself into the water. Others did the same. A boat full of people was coming back to the shore, and they jumped out as I rushed past. The stones under my feet were muddy and slippery, and the river was so low that I ran perhaps twenty feet before the water even reached my waist. Then, when the Martian stood high above me, hardly two hundred yards away, I threw myself forward under the surface. The splashes of the people who were leaping from the boats into the river sounded like thunder in my ears. People were landing in a hurry on both sides of the river.
+
+But for the moment the Martian machine took no notice of the people running this way and that. A man who has kicked an ants' nest pays no more attention to the confusion of the ants. When I raised my head above the water, half choking, the Martian's hood was pointing at the guns that were still firing across the river. As it came forward, it swung loose what must have been the machine that produced the Heat-Ray.
+
+In another moment it was on the bank, and with one step it was halfway across the river. The knees of its front legs bent at the far bank, and a moment later it had risen to its full height again, close to the village of Shepperton. At once, six guns fired together. They had been hidden behind the edge of that village, and nobody on our bank had known about them. The sudden explosions, so near to us and so close together, made my heart jump. The monster was already raising the case of the Heat-Ray when the first shell burst six yards above its hood.
+
+I gave a cry of astonishment. I forgot the other four Martian monsters completely, because all my attention was fixed on what was happening near me. Two other shells burst in the air near the body at the same time. The hood twisted round, too late to avoid the fourth shell, which hit it from the front.
+
+The shell burst right in the face of the Thing. The hood swelled, flashed, and flew apart in a dozen torn pieces of red flesh and shining metal.
+
+"Hit!" I shouted, with something between a scream and a cheer.
+
+I heard shouts in answer from the people in the water around me. In that moment of joy I could have jumped out of the water.
+
+The giant, now without a head, swayed as if it were drunk, but it did not fall over. By a miracle it recovered its balance. It no longer watched its steps, and the case that fired the Heat-Ray was now held stiffly in the air, as it rushed unsteadily towards Shepperton. The living mind, the Martian inside the hood, had been killed and blown to pieces, and the Thing was now only a complicated metal machine on its way to destruction. It ran along in a straight line, with nothing to guide it. It struck the tower of Shepperton Church and smashed it down like a huge hammer. Then it turned aside, stumbled on, and fell with tremendous force into the river, out of my sight.
+
+A violent explosion shook the air, and a great column of water, steam, mud and broken metal shot far up into the sky. When the case of the Heat-Ray hit the water, the water had immediately turned into steam. In another moment a huge wave, like a muddy tide but almost hot enough to burn the skin, came sweeping round the bend of the river towards us. I saw people struggling towards the shore, and I heard their screams and shouts faintly above the roar of the Martian's fall.
+
+For a moment I took no notice of the heat and forgot the obvious need to save myself. I splashed through the wild water, pushing aside a man in black, until I could see round the bend. Half a dozen deserted boats were rolling about helplessly on the confused waves. Then I saw the fallen Martian farther down the river. It was lying across the stream, and most of it was under water.
+
+Thick clouds of steam were pouring off the wreckage. Through the fast-moving steam I could see, now and then and not clearly, the gigantic legs beating the water and throwing mud and foam into the air. The tentacles waved and struck like living arms. Although these movements had no purpose, it looked as if some wounded creature were fighting for its life among the waves. Enormous quantities of a red-brown liquid were shooting noisily up out of the machine.
+
+My attention was drawn away from these last violent movements by a furious yelling, like the sound of a factory siren in our industrial towns. A man who was standing knee-deep near the path along the river shouted something to me that I could not hear, and pointed. Looking back, I saw the other Martians coming with gigantic steps down the riverbank from the direction of Chertsey. The Shepperton guns fired again, but this time without success.
+
+At that I went under water at once. I held my breath until every movement was agony, and struggled painfully forward under the surface for as long as I could. The water was in wild confusion around me, and it was quickly growing hotter.

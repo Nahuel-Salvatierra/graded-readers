@@ -1,0 +1,59 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: One Of The Old Girls (4/5)
+
+TEXT:
+"It's all right, Gabie. I don't usually cry. This fever leaves you terribly weak, and ready to cry if anyone says 'Boo!' I've been doing some hard thinking since the nurse left. I've had plenty of time to do it, sitting here by this window all day. My goodness! I never knew there was so much time. There have been days when I haven't talked to a soul, except the nurse and the maid. Lonesome! The amount of love and attention I could take would surprise you.
+
+"Of course, my nurse was a perfectly good nurse, at twenty-five dollars a week. But I was just a case to her. You can't expect a nurse to be full of sympathy for an old maid with a fever. I tell you, I was dying to have someone say 'Sh-sh-sh!' when there was a noise, just to show they were interested. Whenever I groaned, the nurse would come over and stick a thermometer in my mouth and write something down on a chart. The boys and girls at the store sent flowers. They'd have done the same if I'd died. When the fever ended, I just used to lie there and dream. I didn't feel anything in particular, and I didn't care much whether it was day or night. Do you know what I mean?"
+
+Gabie shook his head in sympathy.
+
+There was a little silence. Then Effie went on. "I used to think I was pretty smart, earning my own good living, dressing as well as anyone, and able to spend my vacation in Atlantic City if I wanted to. I didn't know I was missing anything. But while I was sick I began to wish that there was somebody who belonged to me. I wanted somebody to worry about me and sit up at night. Somebody who just naturally had to come in quietly every three or four minutes to see if I was sleeping, or had enough covers on, or wanted a drink. I began to think what it would have been like if I had a husband and a--home. Maybe you'll think I'm crazy."
+
+Gabie took Effie's weak white hand in his and stroked it gently. Effie's face was turned away from him, toward the noisy street.
+
+"I used to imagine how he'd come home at six, stamping his feet, maybe, and making a lot of noise the way men do. And then he'd remember, and come softly up the stairs, and put his head in at the door in the funny, awkward, touching way men have in a sick room. And he'd say, 'How's the old girl tonight? I'd better not come near you now, dear, because I'll bring the cold with me. Have you been lonesome for your old man?'
+
+"And I'd say, 'Oh, I don't care how cold you are, dear. The nurse is downstairs, getting my supper ready.'
+
+"And then he'd come quietly over to my bed, and bend down, and kiss me. His face would be all cold and rough, and his mustache would be wet, and he'd smell of fresh air and smoke, the way husbands do when they come in. And I'd reach up and touch his cheek and say, 'You need a shave, old man.'
+
+"'I know it,' he'd say, rubbing his cheek against mine.
+
+"'Hurry up and wash, now,' I'd say. 'Supper will be ready.'
+
+"'Where are the kids?' he'd ask. 'The house is as quiet as the grave. Hurry up and get well, kid. It's awfully lonesome without you at the table, and the children's manners are getting terrible, and I never can find my shirts. Lord, how we'll celebrate when you get up! Can't you eat a little something healthy for supper, like beefsteak, or a good plate of soup?'
+
+"Men are like that, you know. So then I'd say: 'Go on, you silly old thing! You'll be suggesting sausages and pickled cabbage next. Don't you let Millie have any marmalade tonight. She's got a bad stomach.'
+
+"And then he'd go off noisily down the hall to wash, and I'd shut my eyes and smile to myself, and everything would be all right, because he was home."
+
+There was a long silence. Effie's eyes were closed. But great tears came out from under her eyelids and ran slowly down her thin cheeks. She did not raise her hand to wipe them away.
+
+Gabie's other hand reached over and met the one that already held Effie's.
+
+"Effie," he said, in a voice that was both rough and gentle.
+
+"Hm?" said Effie.
+
+"Will you marry me?"
+
+"I shouldn't be surprised," replied Effie, opening her eyes. "No, don't kiss me. You might catch something. But reach up and smooth my hair away from my forehead, will you, and call me a couple of silly names. I don't care how clumsy you are about it. You could make an awful fuss over me and it wouldn't spoil me at all."
+
+Three weeks later Effie was back at the store. Her skirt didn't fit at the back, and the red powder did not look as good on her hollow cheeks as it had when they were plumper. People came from all the nearby departments to welcome her, from the fine underwear to the rugs. The old light came back to Effie's eye, and her old confidence and energy seemed to return. By the time Miss Weinstein, of the French underwear, arrived out of breath to greet her, Effie was herself again.

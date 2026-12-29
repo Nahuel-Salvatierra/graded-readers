@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VII: THE MAN ON PUTNEY HILL. (7/7)
+
+TEXT:
+After a time we went down to the cellar. Neither of us seemed to want to start digging again, and when he suggested a meal, I was quite willing. He suddenly became very generous, and when we had eaten he went away and returned with some excellent cigars. We lit these, and his optimism grew even warmer. He seemed to regard my arrival as a great occasion.
+
+"There's some champagne in the cellar," he said.
+
+"We can dig better on this red wine," I said.
+
+"No," he said, "I am the host today. Champagne! Great God! We've a heavy enough task before us! Let us take a rest and gather strength while we can. Look at the blisters on these hands!"
+
+And, following this idea of a holiday, he insisted on playing cards after we had eaten. He taught me a card game called euchre. We divided London between us, and I took the northern side and he the southern. Then we played for its parishes, the small church districts of the city, as if they were points in the game. This will seem absurd and foolish to the serious reader, but it is absolutely true. What is more remarkable, I found this card game, and several others we played, extremely interesting.
+
+How strange the mind of man is! Our species was close to complete destruction, or to a terrible and shameful existence. We had no clear future before us except the chance of a horrible death. And yet we could sit there following the luck of these pieces of painted card, and playing the "joker" with real delight. Afterwards he taught me poker, and I beat him in three difficult games of chess. When it grew dark we decided to take the risk, and lit a lamp.
+
+After an endless series of games we had supper, and the artilleryman finished the champagne. We went on smoking the cigars. He was no longer the energetic man I had met in the morning, who was going to give new life to his species. He was still optimistic, but his optimism was less active and more thoughtful. I remember that he ended by drinking to my health, with a speech that repeated itself and stopped many times. I took a cigar and went upstairs to look at the lights he had spoken of, which shone so green along the Highgate hills.
+
+At first I stared across the London valley without understanding what I saw. The northern hills were covered in darkness. The fires near Kensington glowed red, and now and then an orange-red tongue of flame flashed up and disappeared into the deep blue night. All the rest of London was black. Then, nearer to me, I noticed a strange light, a pale violet glow, trembling in the night breeze. For a while I could not understand it, and then I realised that this faint light must come from the red weed. With that, my sleeping sense of wonder, my sense of the true size and importance of things, awoke again. I looked up from the weed to Mars, red and clear, glowing high in the west. Then I looked long and seriously at the darkness of Hampstead and Highgate.
+
+I remained on the roof for a very long time, wondering at the absurd changes of the day. I remembered all my states of mind, from the midnight prayer to the foolish card games. Suddenly I felt a violent disgust with myself. I remember that I threw away the cigar, as a rather wasteful symbol of my change of heart. My foolishness seemed enormous to me. I felt like a traitor to my wife and to my own kind, and I was filled with guilt. I decided to leave this strange, undisciplined dreamer of great things to his drink and his heavy eating, and to go on into London. There, it seemed to me, I had the best chance of learning what the Martians and my fellow men were doing. I was still on the roof when the late moon rose.

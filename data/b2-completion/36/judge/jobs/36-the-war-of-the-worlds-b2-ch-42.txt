@@ -1,0 +1,23 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XVI: THE EXODUS FROM LONDON. (6/6)
+
+TEXT:
+They turned east through Hadley. There, on either side of the road, and again at another place farther on, they came upon a great crowd of people drinking at the stream. Some of them were fighting to reach the water. Later, from a quiet place near East Barnet, they saw two trains running slowly northward along the Great Northern Railway, one after the other, without any signal or order. The trains were packed with people, and there were men even among the coal behind the engines. My brother supposes that the passengers had got on outside London, because by that time the wild terror of the crowds had made it impossible to use the main stations in the centre.
+
+Near this place they stopped for the rest of the afternoon, for the violence of the day had already completely exhausted all three of them. They were beginning to feel hungry. The night was cold, and none of them dared to sleep. In the evening many people came hurrying along the road near the place where they had stopped. They were running from unknown dangers ahead of them, and they were going in the direction from which my brother had come.

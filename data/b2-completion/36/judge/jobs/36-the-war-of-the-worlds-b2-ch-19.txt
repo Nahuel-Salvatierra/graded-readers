@@ -1,0 +1,25 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XI: AT THE WINDOW. (3/3)
+
+TEXT:
+When we had finished eating, we went quietly upstairs to my study, and I looked again out of the open window. In one night the valley had become a valley of ashes. The fires were smaller now. Where there had been flames, there were now long lines of smoke. But the night had hidden countless ruins, and now they stood out, bare and terrible, in the cruel light of dawn: broken and burnt-out houses, and trees that were shattered and black. Yet here and there some object had been lucky enough to escape. There was a white railway signal in one place and the end of a greenhouse in another, white and fresh among the wreckage. Never before in the history of war had destruction been so complete, or fallen so equally on everything. And three of the metal giants, shining in the growing light from the east, stood around the pit. Their hoods were turning as though they were examining the empty land they had made.
+
+It seemed to me that the pit had become larger. Again and again, clouds of bright green vapour streamed up out of it towards the brightening sky. They rose, turned in circles, broke apart and disappeared.
+
+Beyond the pit were the tall columns of fire around Chobham. At the first touch of day they became columns of blood-red smoke.

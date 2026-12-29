@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XI (6/8)
+
+TEXT:
+"I've found out a thing or two lately," continued the Badger. "I got Otter to disguise himself as a chimney sweep and call at the back door with brushes over his shoulder, asking for a job. There's going to be a big banquet tomorrow night. It's somebody's birthday, the Chief Weasel's, I believe. All the weasels will be together in the dining-hall, eating and drinking and laughing, and suspecting nothing. They'll have no guns, no swords, no sticks, no weapons of any sort!"
+
+"But the guards will be in their places as usual," remarked the Rat.
+
+"Exactly," said the Badger, "that is my point. The weasels will trust completely in their excellent guards. And that is where the passage comes in. That very useful tunnel leads right up under the butler's pantry, the small room next to the dining-hall where the dishes are kept!"
+
+"Aha! That noisy board in the floor of the butler's pantry!" said Toad. "Now I understand it!"
+
+"We shall creep out quietly into the butler's pantry——" cried the Mole.
+
+"——with our pistols and swords and sticks——" shouted the Rat.
+
+"——and rush in on them," said the Badger.
+
+"——and hit them, and hit them, and hit them!" cried Toad in delight, running round and round the room and jumping over the chairs.
+
+"Very well, then," said the Badger, returning to his usual dry manner, "our plan is settled, and there's nothing more for you to argue about. So, as it's getting very late, all of you go to bed at once. We will make all the necessary arrangements tomorrow morning."
+
+Toad, of course, went off to bed obediently with the rest, for he knew better than to refuse, though he felt much too excited to sleep. But he had had a long day, full of events, and sheets and blankets were very comforting after a little straw on the stone floor of a cold prison cell. His head had not been on his pillow for many seconds before he was snoring happily. Naturally, he dreamed a good deal. He dreamed about roads that ran away from him just when he wanted them, and canals that chased him and caught him. A canal boat sailed into the dining-hall with his week's washing, just as he was giving a dinner party. Then he was alone in the secret passage, pushing onwards, but it twisted and turned round and shook itself, and sat up on its end. Yet somehow, at the last, he found himself back in Toad Hall, safe and victorious. All his friends were gathered round him, telling him sincerely that he really was a clever Toad.
+
+He slept until late the next morning, and when he came down he found that the other animals had finished their breakfast some time before. The Mole had slipped off somewhere by himself, without telling anyone where he was going. The Badger sat in the armchair, reading the newspaper, and not worrying at all about what was going to happen that evening. The Rat, on the other hand, was running busily round the room with his arms full of weapons of every kind, putting them in four little heaps on the floor. As he ran, he said excitedly under his breath, "Here's a sword for the Rat, here's a sword for the Mole, here's a sword for the Toad, here's a sword for the Badger! Here's a pistol for the Rat, here's a pistol for the Mole, here's a pistol for the Toad, here's a pistol for the Badger!" And so he went on, in a regular rhythm, while the four little heaps grew and grew.
+
+"That's all very well, Rat," said the Badger after a while, looking at the busy little animal over the edge of his newspaper. "I'm not blaming you. But once we get past the stoats, with those horrible guns of theirs, I promise you we won't need any swords or pistols. Once we four are inside the dining-hall with our sticks, we'll clear the whole lot of them out in five minutes. I'd have done the whole thing by myself, only I didn't want to rob you fellows of the fun!"
+
+"It's best to be on the safe side," said the Rat thoughtfully, polishing a pistol on his sleeve and looking along it.
+
+Toad, who had finished his breakfast, picked up a thick stick and swung it hard, beating imaginary animals. "I'll learn them to steal my house!" he cried. "I'll learn them, I'll learn them!"
+
+"Don't say 'learn them,' Toad," said the Rat, greatly shocked. "It's not good English."
+
+"Why are you always complaining about Toad?" asked the Badger, rather crossly. "What's the matter with his English? It's the same as I use myself, and if it's good enough for me, it ought to be good enough for you!"
+
+"I'm very sorry," said the Rat humbly. "Only I think it ought to be 'teach them,' not 'learn them.'"
+
+"But we don't want to teach them," replied the Badger. "We want to learn them, learn them, learn them! And what's more, we're going to do it, too!"

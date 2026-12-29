@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Man Who Came Back (2/5)
+
+TEXT:
+Ted wet his lips and tried to say something. He had once been a lively talker, but now the words would not come. Jo Haley made no effort to cover the awkward moment with a rush of conversation. He did not seem to notice it at all. He chewed the end of his cigar and handed one to Ted.
+
+"Well, you've taken your punishment, kid. What are you going to do now?"
+
+The plain question hurt Ted. "Oh, I don't know," he said nervously. "I've been half promised a job in Chicago."
+
+"Doing what?"
+
+Ted gave a short, ugly laugh. "Driving a beer truck."
+
+Jo Haley moved his cigar skilfully to the opposite corner of his mouth and looked thoughtfully along it with half-closed eyes.
+
+"Do you remember that Wenzel girl who's kept the accounts for me for the last six years? She's leaving in a couple of months to marry a New York fellow who travels around selling ladies' coats and suits. After she goes, I'm finished with lady bookkeepers. Minnie's a good, respectable girl, and honest. But no girl can do accounts with one eye on a column of figures and the other on a salesman in a brown suit and a red tie, unless she's cross-eyed. And Minnie certainly isn't. The job's yours if you want it. Eighty dollars a month to start with, and your meals."
+
+"I... can't, Jo. Thanks just the same. I'm going to try to begin all over again somewhere else, where nobody knows me."
+
+"Oh yes," said Jo. "I knew a fellow who did that. After he came out, he grew a beard, wore glasses and changed his name. He used to talk fast, so he taught himself to speak slowly. Then he went west and started selling houses, I think. Anyway, in his second month there, in walks a fool he used to know and shouts, 'Why, if it isn't Bill! Hello, Bill! I thought you were still in prison.' That was enough. Ted, you can paint your face and dye your hair and half close your eyes, but some fine day, sooner or later, somebody will come along and tell the whole story. And the older it gets, the worse it sounds when it does come out. Stay here where you grew up, Ted."
+
+Ted pressed his hands together and pulled them apart uncomfortably. "I can't understand why you should care what happens to me."
+
+"No reason," answered Jo. "Not a single one. I was never in love with your mother, like the man in a play, and I never owed your father a cent. So it isn't a guilty conscience. I guess I'm just stubborn, and I'd like a new investment. I'm curious to know how you'll turn out. You could become what the newspapers call a Leading Citizen, even if you did fall down once. I'll never have time to get married, because a first-class hotel is more worry and expense than a whole crowd of wives. But if I had married, I'd have wanted somebody to do the same for my kid. That sounds sentimental, but it's true."
+
+"I don't seem to know how to thank you," began Ted, and his voice was a little rough.
+
+"Come round tomorrow morning," Jo Haley interrupted quickly, "and Minnie Wenzel will show you the work. You and she can work together for a couple of months. After that she's leaving to sew her underwear and so on for the wedding. I should think she'd have a mountain of it by now. For the last six months she's been embroidering lace things and tablecloths behind the desk when she thought I wasn't looking."
+
+Ted came down at eight o'clock the next morning, holding on to his courage, and still ready for a fight. Five minutes later Minnie Wenzel gave him one. Jo Haley introduced the two as a joke, because he knew that they had first met as small children at school. Miss Wenzel replied icily, by raising her left eyebrow a little and pulling down the corners of her mouth. Her proud manner was a real success, considering that she was wearing black cotton covers over her sleeves to keep them clean.
+
+I wonder how I could best describe Miss Wenzel? There is one of her in every small town. Let me think, with my hand on my forehead. Well, she always paid eight dollars for her corsets, when most girls in a similar job bought theirs in the store basement for fifty-nine cents. Nature had been kind to her. In her schooldays Minnie's hair had been a muddy brown, but nature had since turned it, as if by magic, to red-gold. Birdie Callahan always said that Minnie only worked in order to wear out her old clothes.
+
+After the introduction Miss Wenzel followed Jo Haley into the lobby. She did not trouble to lower her voice.
+
+"Well, I must say, Mr. Haley, you've got a nerve! If my gentleman friend heard that I was working with an ex-convict, I wouldn't be surprised if he broke off the engagement. I should think you'd have some respect for the feelings of a lady with a good name to protect, who's engaged to a fine fellow like Mr. Schwartz."
+
+"Now listen, my girl," replied Jo Haley. "The law doesn't cover every kind of trick. But if it were a crime to write false orders, I bet your fine salesman would be in prison for life."

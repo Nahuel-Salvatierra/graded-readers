@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIV: IN LONDON. (4/5)
+
+TEXT:
+Beyond Victoria the pubs were doing good business with these new arrivals. At every street corner groups of people were reading papers, talking excitedly, or staring at these unusual Sunday visitors. Their numbers seemed to increase as night came on, until at last the roads, my brother said, were as crowded as Epsom High Street on the day of the Derby, the famous horse race. My brother spoke to several of these refugees, but most of them gave him unsatisfactory answers.
+
+None of them could tell him any news of Woking except one man, who assured him that Woking had been completely destroyed the night before.
+
+"I come from Byfleet," he said. "A man on a bicycle came through the place in the early morning and ran from door to door, warning us to leave. Then soldiers came. We went out to look, and there were clouds of smoke to the south. There was nothing but smoke, and not a single person was coming that way. Then we heard the guns at Chertsey, and people started arriving from Weybridge. So I've locked up my house and come here."
+
+At that time there was a strong feeling in the streets that the authorities were to blame, because they had not been able to get rid of the invaders without all this trouble.
+
+At about eight o'clock the sound of heavy firing could be heard clearly all over the south of London. My brother could not hear it in the main streets because of the traffic, but when he went through the quiet back streets to the river, he could hear it quite plainly.
+
+He walked back from Westminster to his rooms near Regent's Park, about two miles away. He was now very anxious about me, and disturbed by the obvious size of the trouble. His mind kept turning to military details, just as mine had on Saturday. He thought of all those silent, waiting guns, and of the country people who had suddenly become homeless wanderers. He tried to imagine "boilers on stilts" a hundred feet high.
+
+One or two carts full of refugees were passing along Oxford Street, and several along the Marylebone Road. But the news was spreading so slowly that Regent Street and Portland Place were full of people taking their usual Sunday-night walk, although they were talking in groups. Along the edge of Regent's Park there were as many silent couples walking together under the scattered gas lamps as there had ever been. The night was warm and still, and the air felt a little heavy. The sound of guns continued from time to time, and after midnight there seemed to be flashes of lightning in the south.
+
+He read the paper again and again, fearing that the worst had happened to me. He was restless, and after supper he went out and wandered about again without any purpose. He came back and tried in vain to turn his attention to his examination notes. He went to bed a little after midnight. In the early hours of Monday he was woken from violent dreams by the sound of door knockers, feet running in the street, distant drums and the loud ringing of bells. Red reflections danced on the ceiling. For a moment he lay there astonished, wondering whether day had come or the world had gone mad. Then he jumped out of bed and ran to the window.
+
+His room was at the top of the house. As he opened the window with a bang and put his head out, he heard a dozen other windows opening up and down the street, and people appeared with untidy hair and all kinds of night clothes. They were shouting questions. "They are coming!" shouted a policeman, hammering at the door. "The Martians are coming!" And he hurried to the next door.
+
+The sound of drums and trumpets came from the army barracks in Albany Street, and every church nearby was busy killing sleep with a wild, disorderly ringing of alarm bells. There was a noise of doors opening, and in the houses opposite, window after window flashed from darkness into yellow light.
+
+A closed carriage came galloping up the street. Its noise burst out suddenly at the corner, rose to a loud clatter under the window, and died away slowly in the distance. Close behind it came a couple of cabs, the first of a long line of racing vehicles. Most of them were going to Chalk Farm station, where the special trains of the North-Western railway were being loaded, instead of coming down the slope into Euston.
+
+For a long time my brother stared out of the window in blank astonishment. He watched the policemen hammering at door after door and delivering their message, which made no sense to him. Then the door behind him opened, and the man who lived across the landing came in. He was dressed only in shirt, trousers and slippers, with his braces hanging loose around his waist and his hair untidy from his pillow.
+
+"What the devil is it?" he asked. "A fire? What a devil of a noise!"
+
+They both stretched their heads out of the window, trying hard to hear what the policemen were shouting. People were coming out of the side streets and standing in groups at the corners, talking.
+
+"What the devil is it all about?" said my brother's neighbour.
+
+My brother gave him a vague answer and began to dress, running to the window with each piece of clothing so that he would miss nothing of the growing excitement. And soon men selling newspapers, unusually early in the day, came shouting into the street:

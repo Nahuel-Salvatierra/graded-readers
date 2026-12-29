@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XV: WHAT HAD HAPPENED IN SURREY. (3/4)
+
+TEXT:
+This vapour was heavy, heavier than the thickest smoke. After the first violent rush upwards and outwards when the canister broke, it sank down through the air and poured over the ground more like a liquid than a gas. It left the hills and streamed into the valleys, ditches and streams, just as I have heard that carbonic acid gas does when it pours from cracks in volcanoes. Where it met water, some chemical action took place. The surface was instantly covered with a powdery scum, or dirty layer, which sank slowly and made way for more. This scum did not dissolve at all. The gas killed instantly, and so it is strange that a person could safely drink the water once the scum had been filtered out. The vapour did not spread out as a true gas would. It hung together in thick banks, flowing slowly down the slope of the land and moving unwillingly before the wind. Very slowly it combined with the mist and moisture of the air, and sank to the earth in the form of dust. We know that it contained an unknown element, which shows a group of four lines in the blue part of the spectrum when its light is studied. Apart from that, we still know nothing at all about the nature of this substance.
+
+Once the first violent rush was over, the black smoke stayed very close to the ground, even before it turned to dust. Fifty feet up in the air, on the roofs and upper floors of tall houses and in great trees, there was a chance of escaping its poison altogether. This was proved that very night at Street Cobham and Ditton.
+
+The man who escaped at Street Cobham tells a wonderful story of its strange, twisting flow. He describes how he looked down from the church tower and saw the houses of the village rising like ghosts out of its inky nothingness. He stayed there for a day and a half, tired, starving and burned by the sun. Under the blue sky, the earth was a sheet of velvet black that stretched away to the distant hills. Here and there red roofs and green trees rose into the sunlight, and later bushes, gates, barns, sheds and walls, all covered in black.
+
+But that was at Street Cobham, where the black vapour was allowed to remain until it sank into the ground by itself. As a rule, when it had served its purpose, the Martians cleared it from the air again by walking into it and directing a jet of steam at it.
+
+They did this with the banks of vapour near us, as we saw in the starlight from the window of an empty house at Upper Halliford, to which we had returned. From there we could see the searchlights on Richmond Hill and Kingston Hill moving to and fro. At about eleven the windows shook, and we heard the sound of the huge siege guns that had been put in position there. These continued on and off for a quarter of an hour, firing blindly at the invisible Martians at Hampton and Ditton. Then the pale beams of electric light vanished, and a bright red glow took their place.
+
+Then the fourth cylinder fell, a brilliant green meteor. I learned afterwards that it had landed in Bushey Park. Before the guns on the Richmond and Kingston hills began, there were also irregular bursts of gunfire far away in the south-west. I believe this came from guns that were being fired wildly before the black vapour could overcome the gunners.
+
+So the Martians spread this strange, choking vapour over the country towards London, working as methodically as men might smoke out a wasps' nest. The ends of the crescent slowly moved apart, until at last they formed a line from Hanwell to Coombe and Malden. All night long their deadly tubes advanced. After the Martian at St. George's Hill was brought down, they never once gave the guns the slightest chance against them. Wherever guns might be hidden and aimed at them, they fired a fresh canister of the black vapour. Where the guns stood in full view, they used the Heat-Ray.
+
+By midnight trees were blazing along the slopes of Richmond Park, and Kingston Hill was glowing with fire. Their light fell on a network of black smoke that covered the whole valley of the Thames and stretched as far as the eye could see. And through this two Martians slowly walked, turning their hissing jets of steam this way and that.
+
+They used the Heat-Ray very little that night. Perhaps they had only a limited supply of the material needed to produce it. Or perhaps they did not wish to destroy the country, but only to crush and frighten those who resisted them. If that was their aim, they certainly succeeded. Sunday night was the end of organised resistance to their movements. After that no group of soldiers would stand against them, because the task was so hopeless. Torpedo boats and destroyers, small fast warships, had brought their quick-firing guns up the Thames, but even their crews refused to stay. They disobeyed their officers and went back down the river. After that night, the only kind of attack that people attempted was the preparation of mines and traps in the ground, and even that work was done in wild, irregular bursts of energy.

@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VII: THE PIPER AT THE GATES OF DAWN (4/5)
+
+TEXT:
+They stared in front of them in silent misery, which grew deeper as they slowly understood all they had seen and all they had lost. Then a playful little breeze came dancing up from the surface of the water. It shook the trees and the wet roses, and blew lightly and lovingly in their faces, and with its soft touch they forgot everything at once. For this is the last and best gift that the kindly god is careful to give to those he has helped and to whom he has shown himself: the gift of forgetting. Otherwise the great memory might grow, and throw a shadow over the whole later lives of the little animals he had helped. He wishes them to be as happy and light-hearted as before.
+
+Mole rubbed his eyes and stared at Rat, who was looking around him in a puzzled sort of way. "I beg your pardon. What did you say, Rat?" he asked.
+
+"I think I was only saying," said Rat slowly, "that this was the right sort of place, and that here, if anywhere, we should find him. And look! Why, there he is, the little fellow!" And with a cry of delight he ran towards the sleeping Portly.
+
+But Mole stood still for a moment, deep in thought. He was like someone who is woken suddenly from a beautiful dream and struggles to remember it, but can bring back nothing except a faint sense of its beauty. Then that, too, disappears, and the dreamer must sadly accept the hard, cold world of waking. So Mole struggled with his memory for a short time, then shook his head sadly and followed the Rat.
+
+Portly woke up with a joyful squeak, and wriggled with pleasure at the sight of his father's friends, who had played with him so often in past days. In a moment, however, his face became empty, and he began to hunt round in a circle, crying softly as if begging for something. He was like a child who has fallen happily asleep in its nurse's arms, and wakes to find itself alone in a strange place. It searches corners and cupboards, and runs from room to room, while despair grows silently in its heart. In the same way Portly searched the island, and went on searching without rest, till at last the black moment came when he had to give up, and he sat down and cried bitterly.
+
+The Mole ran quickly to comfort the little animal. But Rat stayed behind, and looked long and doubtfully at certain hoof-marks deep in the grass.
+
+"Some... great... animal... has been here," he murmured slowly and thoughtfully, and he stood wondering, his mind strangely disturbed.
+
+"Come along, Rat!" called the Mole. "Think of poor Otter, waiting up there by the ford!"
+
+Portly was soon comforted by the promise of a treat: a trip on the river in Mr. Rat's real boat. The two animals led him to the water, placed him safely between them in the bottom of the boat, and paddled off down the side stream. The sun was fully up by now, and hot on them. Birds sang loudly and freely, and flowers smiled and nodded from either bank. But somehow, the animals thought, the colours were less rich and bright than some they seemed to remember seeing quite recently somewhere. They wondered where.
+
+When they reached the main river again, they turned the boat upstream, towards the place where they knew their friend was keeping his lonely watch. As they came near the familiar ford, the Mole took the boat in to the bank. They lifted Portly out and stood him on the path beside the river, told him which way to march, gave him a friendly goodbye pat on the back, and pushed out into the middle of the stream. They watched the little animal as he walked along the path, swinging from side to side, contented and important. Then they saw him suddenly lift his nose and break into a clumsy run, with high cries and wriggles, as he recognised someone. Looking up the river, they could see Otter jump up, tense and stiff, from the shallow water where he had been waiting in silent patience. They could hear his surprised and joyful bark as he leapt up through the bushes on to the path. Then the Mole swung the boat round and let the river carry them down again, for their search was now happily ended.
+
+"I feel strangely tired, Rat," said the Mole, leaning wearily over his oars as the boat floated along. "It's being up all night, you'll say, perhaps, but that's nothing. We do as much half the nights of the week, at this time of the year. No, I feel as if I had been through something very exciting and rather terrible, and it was just over. And yet nothing particular has happened."
+
+"Or something very surprising and splendid and beautiful," murmured the Rat, leaning back and closing his eyes. "I feel just as you do, Mole. Simply dead tired, though my body isn't tired. It's lucky we've got the stream with us, to take us home. Isn't it nice to feel the sun again, warming one's bones! And listen to the wind playing in the reeds!"
+
+"It's like music, far-away music," said the Mole, nodding sleepily.

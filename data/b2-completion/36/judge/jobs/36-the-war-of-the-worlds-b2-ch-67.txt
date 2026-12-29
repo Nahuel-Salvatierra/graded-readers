@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VII: THE MAN ON PUTNEY HILL. (6/7)
+
+TEXT:
+For a while the artilleryman's daring imagination, and his confident and courageous tone, completely controlled my mind. I believed without hesitation in his picture of the future of mankind, and I believed that his astonishing plan could work. The reader may think me foolish and easily influenced. But he is reading calmly, with all his thoughts on the subject, while I was crouching in the bushes, listening in fear, with my mind on the danger around us.
+
+We talked in this way through the early morning. Later we crept out of the bushes, searched the sky for Martians, and hurried as fast as we could to the house on Putney Hill where he had made his den. It was the coal cellar of the place. There I saw the work on which he had spent a week. It was a narrow tunnel hardly ten yards long, which he planned to extend to the main drain on Putney Hill. It gave me my first idea of the great distance between his dreams and his powers. I could have dug a hole like that in a day.
+
+But I believed in him enough to work with him at his digging all that morning, until after midday. We had a garden wheelbarrow, and threw the earth we removed against the kitchen stove. We refreshed ourselves with a tin of soup and some wine from the pantry next door. In this steady work I found a curious relief from the painful strangeness of the world. As we worked, I turned his project over in my mind, and soon objections and doubts began to appear. But I worked there all morning, because I was so glad to have a purpose again.
+
+After working for an hour I began to wonder how far we had to go before we reached the drain, and how likely we were to miss it altogether. What troubled me most was why we should dig this long tunnel at all. It was possible to get into the drain at once through one of the manholes in the street, and work back to the house. It also seemed to me that the house was badly chosen, and needed a tunnel much longer than necessary. And just as I was beginning to face these things, the artilleryman stopped digging and looked at me.
+
+"We're working well," he said. He put down his spade. "Let us stop for a bit. I think it's time we had a look round from the roof of the house."
+
+I wanted to go on, and after a little hesitation he picked up his spade again. Then I was suddenly struck by a thought. I stopped, and so did he, at once.
+
+"Why were you walking about the common," I said, "instead of being here?"
+
+"Taking the air," he said. "I was coming back. It's safer by night."
+
+"But the work?"
+
+"Oh, one can't always work," he said, and in a flash I saw clearly what kind of man he was. He hesitated, holding his spade. "We ought to look round now," he said, "because if any of them come near, they may hear the spades and catch us by surprise."
+
+I no longer felt like objecting. We went together to the top of the house and stood on a ladder, looking out of the roof door. There were no Martians to be seen, so we stepped out carefully onto the tiles, and slid down to the shelter of the low wall at the edge of the roof.
+
+From this position some bushes and trees hid most of Putney, but we could see the river below, a bubbling mass of red weed, and the low parts of Lambeth, flooded and red. The red weed had climbed up the trees around the old palace. Their branches stretched out from it, thin and dead, with a few dried leaves. It was strange how completely both these forms of the red plant depended on flowing water in order to spread. Near us neither of them had begun to grow. Flowering garden trees and evergreens rose out of the bushes, green and brilliant in the sunlight. Beyond Kensington thick smoke was rising, and that and a blue mist hid the hills to the north.
+
+The artilleryman began to tell me about the sort of people who still remained in London.
+
+"One night last week," he said, "some fools got the electric light working, and there was all Regent Street and the Circus shining brightly. It was crowded with drunk people, men and women, in paint and rags, dancing and shouting till dawn. A man who was there told me. And as the day came, they noticed a fighting machine standing near the Langham Hotel and looking down at them. Heaven knows how long it had been there. It must have given some of them a nasty shock. It came down the road towards them, and picked up nearly a hundred who were too drunk or too frightened to run away."
+
+It was one strange and ugly glimpse of a time that no history will ever fully describe!
+
+From that, in answer to my questions, he came round to his grand plans again. He grew enthusiastic. He talked so well about the possibility of capturing a fighting machine that I more than half believed in him again. But I was now beginning to understand something of his character, and I could guess why he stressed so strongly that we should do nothing in a hurry. And I noticed that there was now no suggestion that he himself would capture the great machine and fight with it.

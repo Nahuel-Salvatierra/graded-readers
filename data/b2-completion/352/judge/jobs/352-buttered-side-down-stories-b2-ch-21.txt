@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Kitchen Side Of The Door (2/6)
+
+TEXT:
+Tonight Miss Fink had come on duty at ten in the evening, which was two hours later than usual. She knew that she had to work until six in the morning. Perhaps that explained why she showed so little energy as she took off her hat and coat and hung them on the hook behind the desk. Perhaps the thought of eight hours of night work explained it, I say. But privately, between you and me, it did not. For here you must know about Heiny. Heiny, alas, was now Henri.
+
+Until two weeks ago Henri had been Heiny, and he had called Miss Fink "Kid." As Heiny, he had done many jobs in the kitchen, but always with a loving eye on Miss Gussie Fink. Then one wild night the waiters went on strike over wages, or hours, or tips, or all three. In the confusion Heiny was given a short waiter's jacket and sent out to serve. He fitted both the jacket and the job perfectly, which proved that waiters are born, not made. All the little habits of a waiter seemed to fall on his shoulders like magic clothes. The folded napkin looked as if nature had placed it under his left arm. He had the silent step, the quick little skip, the half-smile, and the respectful bow that was also slightly rude. Even "Yes, miss," and "Very good, sir," came correctly to his untrained lips. Cinderella, rising from the ashes in her beautiful dress, was not more completely changed than Heiny in his role as Henri. And with that change Miss Gussie Fink had been left behind her desk, lonely and miserable.
+
+Kitchens enjoy gossip as much as elegant living rooms do. Miss Gussie Fink had always been a little distant with everyone except Heiny, so the kitchen was even more eager to enjoy this piece of news. They all talked it over: Tony, known as the Crook, whom Miss Fink had once rejected; Francois, the cook, who often forgot he was married; and Miss Sweeney, who checked the drinks at the bar and was jealous of Miss Fink's skin. Miss Fink heard them and said nothing. She only knew that no dear figure would be waiting for her when the night's work was done.
+
+For two weeks now she had put on her hat and coat and gone home alone at one o'clock. Heiny had taken her home night after night, and now, without his protection, she discovered that she was terrified of the dark streets. The short walk from the streetcar to the flat where she lived with her mother had always been a glorious, starry moment that ended too soon. Now it was endless and frightening, and she dreaded passing the alley behind Cassidey's bar. She and Heiny had even talked about the future, half seriously and half as a joke. They had imagined a little food shop and restaurant in a good neighborhood. Heiny would be in the kitchen, and a certain neat, blonde person in a white blouse would look after the desk and the front of the shop.
+
+Miss Fink and her mother had always had the same little conversation when she returned from work. They never had it now. Gussie's mother was a real mother, the kind that wakes up when you come home.
+
+"Is that you, Gussie?" Ma Fink would call from the bedroom when she heard the key in the lock.
+
+"It's me, Ma."
+
+"Did Heiny bring you home?"
+
+"Sure," Gussie would say happily.
+
+"There's a bit of sausage left, and some pie if--"
+
+"Oh, I'm not hungry. We stopped at Joey's downtown and had a cup of coffee and a ham sandwich. Did you remember to put out the milk bottle?"
+
+For two weeks there had been none of that. Gussie had learned to creep silently into bed, and her mother, being a mother, pretended to be asleep.
+
+Tonight, at her desk, Miss Gussie Fink seemed a little cooler, calmer and fresher than ever. Without looking directly, she could see that Heiny was avoiding her and taking his trays to the checker at the other end of the room. The pain of this was eating into her heart. Yet at that same moment she was tapping her finger firmly on the desk and speaking to Tony, the Crook.
+
+"Put that tray down on the table, Tony. Flat. This may be a busy New Year's Eve, but you can't play any of your tricks on me."
+
+For Tony had a clever way of hiding an expensive steak. He pressed the plate against the bottom of his tray and held it there with his long, thin fingers, while the folds of a white napkin covered the whole trick. An evil light came into Tony's eyes, and he pushed out his thin jaw in a threatening way.
+
+"You think you're really smart, don't you?" he sneered. "Never mind. I'll get you later."

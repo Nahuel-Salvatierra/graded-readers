@@ -1,0 +1,33 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XVII: THE “THUNDER CHILD”. (1/4)
+
+TEXT:
+If the Martians had wanted only to destroy, they could have killed the entire population of London on that Monday, as it spread slowly through the surrounding counties. The same wild crowd was pouring not only along the road through Barnet, but also through Edgware and Waltham Abbey. It filled the roads eastward to Southend and Shoeburyness, and the roads south of the Thames to Deal and Broadstairs. Imagine that someone had hung in a balloon that June morning, in the bright blue sky above London. Every road running north and east out of the tangled streets would have seemed covered with black dots, and each dot was a human being in an agony of terror and physical pain. In the last chapter I described at length my brother's account of the road through Chipping Barnet. I did so because I wanted my readers to understand how that swarm of black dots appeared to one of the people in it.
+
+Never before in the history of the world had such a mass of human beings moved and suffered together. The famous armies of the Goths and Huns, and the largest armies that Asia has ever seen, would have been only a drop in that stream. And this was no disciplined march. It was a rush of terrified people, gigantic and terrible, without order and without a goal. Six million people, without weapons or food, were running blindly forward. It was the beginning of the defeat of civilisation and of the massacre of mankind.
+
+Directly below him, the man in the balloon would have seen the network of streets stretching far and wide. Houses, churches, squares and gardens, all already abandoned, were spread out like a huge map, and in the southern part this map was covered with black stains. Over Ealing, Richmond and Wimbledon, it would have seemed as if some monstrous pen had thrown ink on the paper. Steadily, without stopping, each black stain grew and spread, and sent out branches this way and that. Sometimes it gathered against rising ground, and sometimes it poured quickly over the top of a hill into a new valley. It moved exactly as a large drop of ink spreads on soft paper.
+
+Beyond, over the blue hills that rise to the south of the river, the shining Martians went to and fro. Calmly and methodically, they spread their poison cloud over one piece of country and then over another. When it had served its purpose, they cleared it away with their jets of steam and took possession of the conquered land. They do not seem to have wanted to kill everyone. Their aim was rather to destroy people's courage completely and to end any opposition. They blew up any stores of gunpowder they found, cut every telegraph line and wrecked the railways here and there. They were crippling mankind. They seemed in no hurry to extend the area of their operations, and they did not go beyond the central part of London all that day. It is possible that a very large number of people in London stayed in their houses through Monday morning. It is certain that many died at home, suffocated by the Black Smoke.
+
+Until about midday the Pool of London, the part of the river where ships load and unload, was an astonishing scene. Steamboats and ships of all kinds lay there, attracted by the enormous sums of money that people offered in order to escape. It is said that many who swam out to these vessels were pushed away with long poles and drowned. At about one o'clock in the afternoon, the last thin part of a cloud of the black vapour appeared between the arches of Blackfriars Bridge. At once the Pool became a scene of mad confusion, fighting and collisions. For some time a mass of boats and barges was stuck in the northern arch of Tower Bridge, and the sailors and boatmen had to fight savagely against the people who climbed onto them from the riverside. People were actually climbing down the supports of the bridge from above.
+
+An hour later, when a Martian appeared beyond the Clock Tower and walked down the river through the water, nothing but wreckage floated beyond Limehouse.
+
+I will soon tell how the fifth cylinder fell. The sixth one, which looked like a falling star, came down at Wimbledon. My brother was keeping watch in a meadow, beside the women in the carriage, and he saw its green flash far beyond the hills. On Tuesday the little party, still determined to get across the sea, travelled through the crowded country towards Colchester. The news that the Martians now controlled the whole of London was confirmed. They had been seen at Highgate and even, people said, at Neasden. But my brother did not see them himself until the next day.

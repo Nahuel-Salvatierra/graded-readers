@@ -6,7 +6,7 @@ import {
   type CefrJudgeResult,
 } from "./cefr-judge-core.js";
 
-export const DEFAULT_CURSOR_JUDGE_MODEL = "claude-opus-5";
+export const DEFAULT_CURSOR_JUDGE_MODEL = "claude-sonnet-5-6";
 
 export function resolveCursorJudgeModel(): string {
   const raw = process.env.CURSOR_JUDGE_MODEL?.trim();

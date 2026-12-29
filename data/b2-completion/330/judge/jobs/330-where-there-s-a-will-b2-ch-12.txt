@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Wanted--An Owner (2/3)
+
+TEXT:
+My first thought, of course, was that it was Mr. Dick, but just as the face disappeared I saw that it wasn't. It was three or four years older than Mr. Dick's, and a bit fuller.
+
+I've dealt with bad-tempered patients for too long to be nervous, so I went to the door and looked out. The man came around the corner just then, and I could see him plainly in the firelight. He was covered with snow, and he wore a sweater and no overcoat, but he looked like a gentleman.
+
+"I beg your pardon for spying," he said, "but the fire looked so cosy! I've been trying to get to the hotel over there, but I've lost the path in the dark."
+
+"That's not a hotel," I said sharply, for that was a sore point with me. "That's Hope Springs Sanatorium, a place where people come for their health, and this is one of the Springs."
+
+"Oh, so here you drink your hope from a glass!" he said. "That's an awfully bad joke, isn't it? To tell you the truth, I think I'd better come in and get some. I'm short of hope just now."
+
+I thought that was likely enough. His voice was cheerful and his eyes smiled, but there was a tired, tight look around his mouth, and he hadn't shaved. I wish I knew as much about what's right with people as I do about what's wrong with them.
+
+"You'd better come in and get warm, anyhow," I told him, "only don't make any more jokes. For fourteen years people have called me 'Hebe', after the goddess who served drinks to the gods, and asked me for every fancy drink you can name. Nowadays, when a fellow gets clever and asks for a cocktail, I charge him the price of one."
+
+He shut the door behind him and came over to the fire.
+
+"I'm nearly frozen," he said. "Don't be surprised if I melt before your eyes. I've been walking for hours."
+
+Now that I could see him better, I understood that look around his mouth.
+
+"Missed your lunch, I suppose," I said, poking the fire. He smiled, a little embarrassed.
+
+"Well, I haven't had any, and I've certainly missed it," he said. "But going without food is healthy, you know."
+
+I thought of Senator Biggs, who carried enough fat to feed him for months, and then I looked at my visitor, who had none at all.
+
+"Nothing's healthy that isn't natural," I declared. "If you'd like a dish of buttered popcorn, there's some on the shelf above the fire. It's pretty salty. The idea is to make people thirsty so they'll enjoy the mineral water."
+
+"Imagine building up a real thirst only to drown it with spring water!" he said. But he got the popcorn, and he ate it all. He couldn't have had much breakfast either. The strange part was that he was clearly a gentleman. His clothes were good, but he was wearing shiny evening shoes in all that snow, and a driving cap.
+
+I put away the glasses while he ate. Pretty soon he looked up, and the tight lines were gone. He was the same type as Mr. Dick, only taller and heavier.
+
+"And so it isn't a hotel," he remarked. "Well, I'm sorry. The inn in the village is not to my taste, and I had thought of taking a suite of rooms up here. My secretary usually arranges these things, but... don't take away all the glasses, Heb... I beg your pardon, but the thirst is coming."
+
+He filled the glass himself, and then he stood in front of me and held it up in the air.
+
+"To the best woman I have met in many days," he said, and he was not joking but serious. "I was about to lie down and let the little birds cover me with leaves." Then he glanced at the empty dish and smiled. "And to buttered popcorn! Long may it live!" he said, and emptied the glass.
+
+Well, I brought him a couple of apples from my pantry, and after he had eaten them he told me his story. He was about twenty-five, and he had done a little of everything since college. He had crossed the Atlantic in a small sailing boat. He had gone into some part of Africa, where his group got lost and had to eat each other, or lizards, or something like that. Then he got stuck in the Philippines and had to sell books to get home. He had a little money, "enough to get started," he said, and all his family were dead.
+
+Then a college friend of his wrote a play about country life called Sweet Peas. "Great title, don't you think?" he asked. He had put up all the money for it. It would have been a success, he said, except for the child who brings his parents together in the last act, just before he dies of tuberculosis. The boy caught mumps, and his face swelled so much that, instead of fading away, he looked ready to explode. Everybody was so afraid of him that for three nights they let him die alone in the middle of the stage. Then the leading actress caught the mumps, and the sheriff, who came about the debts, took everything else.
+
+"You city people seem to know so much," I said, "and yet you bring a country play to the country! Why don't you bring out a play with women in low-cut gowns, and champagne suppers, and a scandal or two? They filled Pike's Opera-House three years ago with a play called Why Women Sin."

@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IX: WAYFARERS ALL (7/7)
+
+TEXT:
+Like a machine, the Rat rose and began to repack the lunch basket, carefully and without hurrying. In the same way he returned home, gathered together a few necessary things and some special treasures, and put them in a bag. He moved slowly about the room like a sleepwalker, always listening with his lips apart. He swung the bag over his shoulder and carefully chose a strong stick for his journey. Then, with no hurry, but with no hesitation at all, he stepped out of the house just as the Mole appeared at the door.
+
+"Why, where are you going, Ratty?" asked the Mole in great surprise, catching him by the arm.
+
+"Going South, with the rest of them," murmured the Rat in a dreamy, flat voice, never looking at him. "To the sea first and then on board ship, and so to the shores that are calling me!"
+
+He pushed firmly forward, still without hurrying, but with stubborn determination. The Mole, now thoroughly alarmed, stood in front of him. Looking into his eyes, he saw that they were glassy and fixed, and had turned a streaked and shifting grey. They were not his friend's eyes, but the eyes of some other animal! He seized him strongly, dragged him inside, threw him down, and held him.
+
+The Rat struggled desperately for a few moments, and then his strength seemed suddenly to leave him. He lay still and exhausted, with closed eyes, trembling. Soon the Mole helped him to get up and put him in a chair, where he sat weak and shrunken, his body shaking violently, until he began to sob wildly without tears. Mole locked the door, threw the bag into a drawer and locked that too, and sat down quietly on the table by his friend, waiting for the strange attack to pass. Gradually the Rat sank into a troubled half-sleep. It was broken by sudden movements and confused murmurs about wild things that were strange to the puzzled Mole. From that he passed into a deep sleep.
+
+Feeling very anxious, the Mole left him for a time and kept himself busy with housework. It was getting dark when he returned to the sitting room and found the Rat where he had left him. He was wide awake, but silent, sad and without energy. The Mole took one quick look at his eyes, and was greatly pleased to find them clear and dark and brown again as before. Then he sat down and tried to cheer him up and help him to tell what had happened to him.
+
+Poor Ratty did his best, little by little, to explain things, but how could he put into cold words what had mostly been suggestion? How could he bring back, for someone else, the voices of the sea that had sung to him? How could he repeat the magic of the Seafarer's hundred memories? Now that the spell was broken and the magic gone, he found it difficult to explain, even to himself, what had seemed, some hours ago, the only possible thing to do. It is not surprising, then, that he failed to give the Mole any clear idea of what he had been through that day.
+
+To the Mole this much was plain: the attack had passed, and had left his friend sane again, though shaken and in low spirits. But for the moment the Rat seemed to have lost all interest in the things that made up his daily life. Nor did he look forward with pleasure to the changes that the new season was surely bringing.
+
+Casually, then, and as if it did not matter, the Mole began to talk about the harvest that was being gathered in. He described the tall wagons and the horses working hard to pull them, the growing haystacks, and the large moon rising over bare fields dotted with bundles of corn. He talked of the apples turning red all around, of the nuts turning brown, and of making jams and fruit drinks. By easy stages like these he reached the middle of winter, with its hearty joys and its warm home life, and then he became almost poetic.
+
+Little by little the Rat began to sit up and to join in. His dull eyes brightened, and he lost some of his listening look.
+
+Soon the tactful Mole slipped away and returned with a pencil and a few half-sheets of paper, which he placed on the table at his friend's elbow.
+
+"It's quite a long time since you wrote any poetry," he remarked. "You might try it this evening, instead of... well, worrying about things so much. I have an idea that you'll feel a lot better when you've written something down, even if it's only the rhymes."
+
+The Rat pushed the paper away from him wearily, but the wise Mole found a reason to leave the room. When he looked in again some time later, the Rat was deep in his work and deaf to the world, sometimes writing and sometimes sucking the top of his pencil. It is true that he sucked a good deal more than he wrote, but it was a joy to the Mole to know that the cure had at least begun.

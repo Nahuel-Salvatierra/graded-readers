@@ -1,0 +1,81 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: No Marriage In Heaven (1/3)
+
+TEXT:
+I slept late the next morning, and when I had eaten breakfast and walked through the deep snow to the spring-house it was nearly nine. It was still snowing, and no newspapers or mail had got through, although the telegraph wires were still working fairly well.
+
+On the way I thought I saw somebody slip around the corner of the spring-house, but when I got there nobody was in sight. I was on my knees, cleaning out the fireplace, when I heard the door close behind me. I turned, and there stood Mr. Dick, wrapped up to the neck, with his hat almost over his face.
+
+"What on earth kept you so late this morning?" he demanded in a bad-tempered voice. He limped over to a table, pulled a package out of his pocket and slammed it down.
+
+"I was up half the night, as usual," I said, rising. "You shouldn't be here, Mr. Dick!"
+
+He caught hold of the rail around the spring, limped around it and dropped into a chair with a groan.
+
+"For two cents," he declared, "I'd cut a hole in the ice pond and drown myself. There's no marriage in Heaven."
+
+"That's no reason to choose the other place," I answered, and then I stopped, staring.
+
+He was pulling something out of his overcoat pocket, an inch at a time.
+
+"For God's sake, Minnie," he exclaimed, "return this--this garment to--whoever it belongs to!"
+
+He handed it to me, and it was Miss Cobb's black tights! I stood and stared.
+
+"And then," he went on, reaching for the package on the table, "when you've done that, return these letters to 'Binkie' from her Jonesie."
+
+He took the newspaper off the package then, and I saw a bundle of letters tied with a pale purple ribbon. I sat down and gazed at him, fascinated. I hadn't seen a man look so sad and sorry for a long time.
+
+"And when you've got your breath back, Minnie," he said weakly, "and your strength, would you mind taking the floor mop and hitting me a few times? Only not on the right leg, Minnie. I landed on it last night, and it's twisted like a pretzel."
+
+I didn't move.
+
+"Don't stand and stare," he continued crossly. "At least get that--that horrible black garment out of sight. Cover it with the newspaper. And if you don't believe that a sweet-faced young girl like my wife has a real talent for wickedness and suspicion, go out to the shelter-house this morning."
+
+"So it was you!" I gasped, putting the newspaper over the tights. "Why in heaven's name did you jump out of the window, and what did you want with--with these things?"
+
+He twisted around in his chair to stare at me, and then bent down and grabbed wildly at his leg, as if it could give him an answer.
+
+"Want with those things!" he said angrily. "I suppose you can't understand that a man might wake up in the middle of the night with a mad desire for a pair of black woolen tights, and--"
+
+"You needn't be sarcastic with me," I interrupted. "You can save that for your wife. I suppose you also had a wild longing for the love letters of an insurance agent--"
+
+And then I suddenly understood, and I sat down and laughed until I cried.
+
+"And you thought you were stealing your own letters!" I cried. "The ones she keeps insured against fire! Oh, Mr. Dick, Mr. Dick!"
+
+"How was I to know it wasn't Ju--Miss Summers' room?" he demanded angrily. "Didn't I follow the wretched dog? And wouldn't you think the beast would have known me, instead of sitting on its tail under the bed and crying for its mother? I gave her the dog myself. Oh, I tell you, Minnie, if I ever get away from this place--"
+
+"You have to get away this minute," I broke in, remembering. "They'll be coming any moment now."
+
+He got up and looked around him helplessly.
+
+"Where will I go?" he asked. "I can't go back to the shelter-house."
+
+I looked at him, and he tried to smile.
+
+"It's a fact," he said. "Hard to believe, but a fact, Minnie. She's locked the door. Didn't I tell you she has a suspicious nature? She was asleep when I left, and usually she sleeps all night. But this time she woke while I was out. She let me come in thinking she was asleep, when she had one eye open all the time. And she saw something I hadn't noticed myself. The string of that damned garment, whatever it is, had caught on the hook of my shoe. I thought my foot felt heavy because I'd broken my leg jumping! Then she suddenly sat up and asked me where I'd been. And I--I'm not suspicious by nature, Minnie, and I said I'd been asleep. Then she jumped up and showed me that--that thing--those things, hanging from my shoe, and she hasn't spoken to me since. I wish I were dead."
+
+Just then a dog barked outside, and somebody on the step stamped the snow off his feet. For a moment neither of us could move.
+
+"Julia!" Mr. Dick cried, and went white.
+
+I jumped for the door, just as the handle turned, and put my back against it.
+
+"Just a minute," I called. "The carpet is caught under it!"

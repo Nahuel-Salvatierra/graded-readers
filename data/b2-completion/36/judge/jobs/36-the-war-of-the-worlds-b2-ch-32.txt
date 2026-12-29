@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIV: IN LONDON. (5/5)
+
+TEXT:
+"London in danger of suffocation! The Kingston and Richmond defences broken! Terrible massacres in the Thames Valley!"
+
+And all around him people were rubbing their eyes, opening windows to stare out and ask pointless questions, and dressing in a hurry. They were in the rooms below, in the houses on each side and across the road, and behind him in the Park Terraces. They were in the hundred other streets of that part of Marylebone, and in the Westbourne Park district and St. Pancras. To the west and north it was the same in Kilburn, St. John's Wood and Hampstead, and to the east in Shoreditch, Highbury, Haggerston and Hoxton. Indeed, it was the same through all the vastness of London, from Ealing to East Ham, as the first breath of the coming storm of Fear blew through the streets. It was the dawn of the great panic. London had gone to bed on Sunday night calm and knowing nothing. In the early hours of Monday morning it was woken to a sharp sense of danger.
+
+My brother could not learn from his window what was happening, so he went down and out into the street, just as the sky between the roofs of the houses was turning pink with the early dawn. Every moment there were more people escaping, both on foot and in vehicles. "Black Smoke!" he heard people crying, and again, "Black Smoke!" When everyone felt the same fear, it was impossible not to catch it. As my brother hesitated on the doorstep, he saw another newspaper seller coming and bought a paper at once. The man was running away with the rest, and selling his papers for a shilling each as he ran. It was a strange and ugly mixture of profit and panic.
+
+And in this paper my brother read the disastrous message from the Commander-in-Chief:
+
+"The Martians are able to send out enormous clouds of a black and poisonous vapour by means of rockets. They have smothered our guns, destroyed Richmond, Kingston and Wimbledon, and are advancing slowly towards London, destroying everything on the way. It is impossible to stop them. There is no safety from the Black Smoke except in immediate flight."
+
+That was all, but it was enough. The whole population of the great city of six million people was beginning to move, to slip away, to run. Soon it would be pouring north in one great mass.
+
+"Black Smoke!" the voices cried. "Fire!"
+
+The bells of the nearby church made a wild and ugly noise. A carelessly driven cart crashed, among screams and curses, into the water trough where horses drank, further up the street. Sickly yellow lights moved here and there in the houses, and some of the passing cabs still had their lamps burning. And overhead the dawn was growing brighter, clear and steady and calm.
+
+He heard footsteps running around in the rooms, and up and down the stairs behind him. His landlady came to the door, loosely wrapped in a dressing gown and shawl. Her husband followed, uttering cries of alarm.
+
+As my brother began to understand how serious all these things were, he turned and hurried to his own room. He put all the money he had, about ten pounds altogether, into his pockets, and went out again into the streets.

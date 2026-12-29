@@ -8,7 +8,7 @@ import {
 const ANTHROPIC_URL = "https://api.anthropic.com/v1/messages";
 const ANTHROPIC_VERSION = "2023-06-01";
 
-export const DEFAULT_ANTHROPIC_JUDGE_MODEL = "claude-opus-5";
+export const DEFAULT_ANTHROPIC_JUDGE_MODEL = "claude-sonnet-5-6";
 
 export function resolveAnthropicJudgeModel(): string {
   const raw =
@@ -38,8 +38,8 @@ export async function anthropicJudgeChapter(options: {
     },
     body: JSON.stringify({
       model: modelId,
-      max_tokens: 4096,
-      temperature: 0.2,
+      max_tokens: 16000,
+      output_config: { effort: "low" },
       system,
       messages: [{ role: "user", content: user }],
     }),

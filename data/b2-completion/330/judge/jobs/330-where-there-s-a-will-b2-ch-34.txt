@@ -1,0 +1,79 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: We Get A Doctor (2/3)
+
+TEXT:
+Mr. Moody won three dollars that day from the slot-machine and was almost polite to his wife, but old Jennings sat with his foot on a stool and yelled if anybody slammed the door. Mrs. Hutchins, whose eyes were red, brought him out and asked me if she could leave him there.
+
+"I'm sorry if I was rude to you the other night, Minnie," she said, "but I was upset. I'm so worn out that I'll have to lie down for an hour, and if he doesn't get better soon, I--I shall have to have help. My nerves are gone."
+
+At four o'clock Mr. Sam came in, holding Mr. Thoburn tightly by the arm.
+
+"My dear old friend," he was saying, "it would be risking your life. That ground is full of holes, and just now they're covered with snow--!"
+
+He caught my eye, and wiped his forehead.
+
+"Heaven help us!" he said, coming over to the spring. "I found him walking toward the shelter-house with a measuring stick! Somebody's got to control him. I tell you, the man's a danger to us!"
+
+"What about the doctor?" I asked, reaching up to give him his glass.
+
+"He'll be here tonight," he answered, "on the--"
+
+But at that minute a boy brought a telegram down and handed it to him. The new doctor was in bed with influenza!
+
+We sat there after the others had gone, and Mr. Sam said he was in favor of giving up the fight. But if we told the truth now, it would mean a lot of explaining, and a good many people would probably find it funny. Mr. Pierce came in later and we gave him the telegram to read.
+
+"I don't see why on earth they need a doctor, anyhow," he said. "They're not sick. If they'd take a little exercise and get some air in their lungs--"
+
+"My dear man," Mr. Sam cried in despair, "some people are born in sanatoriums, some buy them, and others have them forced on them. I've had this place forced on me. I don't know why they want a doctor, but they do. They refused to accept Rodgers from the village, because they want somebody here at night. Mr. Jennings has the gout, that pain in his foot, and he's making everyone suffer for it. Some of them talk of leaving."
+
+"Let them leave," said Mr. Pierce. "If they'd go home and drink three gallons of any kind of pure water a day--"
+
+"Sh! You can't say such things here! My dear man, we've got to keep them."
+
+Mr. Pierce glanced at the telegram and handed it back.
+
+"Lots of starving doctors would jump at the chance," he said, "but if it's as urgent as this, we can't wait to look for one. I'll tell you what, Van Alstyne. There's a man down in the village who used to act with the Sweet Peas Company, and he's stuck there without money. I saw him this morning. He's washing dishes in the station restaurant for his meals. We used to call him Doc, and I have a vague idea that he really studied medicine. His name's Barnes."
+
+"Great!" cried Mr. Van Alstyne. "Let's have Barnes. You get him, will you, Pierce?"
+
+Mr. Pierce promised, and they started out together. At the door Mr. Sam turned.
+
+"Oh, by the way, Minnie," he called, "better paint one of your chairs gold and put a red cushion on it. The prince has arrived."
+
+Well, I thought it all over that afternoon as I washed the glasses, and it was terrible. I had two people in the shelter-house to feed and look after like babies, while Tillie was getting more curious every day about the basket she brought. I also had a man running the sanatorium, and he was ruining it as fast as he could. He was a nice young man, but you can't make a diplomat out of an ordinary man in three days, and it takes more diplomacy to run a sanatorium for a week than to be secretary of state for four years. Then I had a prince who was hiding his name, and Thoburn making trouble, and the servants threatening to strike, and no house doctor--
+
+Just as I got to that, somebody opened the door behind me and looked in. I glanced around, and it was a man with the reddest hair I ever saw. Mine was pale by comparison. He was rather short and heavy, and he had a pleasant face with a slightly bent nose. But at first all I could see was his hair.
+
+"Good evening," he said, coming in slowly. "Are you Miss Waters?"
+
+"Yes," I said, rising and getting a glass ready, "although I'm not called that often, except by people who want to make a joke about my name and my business." I looked at him sharply, but he hadn't intended any joke.
+
+He took off his hat and came over to the spring, where I was filling his glass.
+
+"If that's for me, you needn't bother," he said. "If it tastes the way it smells, I'm not thirsty. My name's Barnes, and I was told to wait here for Mr. Van Alstyne."
+
+"Barnes!" I repeated. "Then you're the doctor."
+
+He grinned, and stood turning his hat around in his hands.
+
+"Not exactly," he said. "I got my medical degree a good many years ago. But I spent a year sitting and waiting for patients, and I wore out more trousers than I could earn the money to replace. So I took up other things."
+
+"Oh, yes," I said. "You're an actor now."
+
+He looked thoughtful.

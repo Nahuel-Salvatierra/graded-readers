@@ -1,0 +1,31 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IX: WRECKAGE. (3/3)
+
+TEXT:
+I came down and went into the dining room. There were the meat and the bread, both badly rotten now, and an overturned beer bottle, just as the artilleryman and I had left them. My home was empty and lifeless. I saw how foolish I had been to keep my small hope alive for so long. And then a strange thing happened.
+
+"It is no use," said a voice. "The house is deserted. No one has been here for the last ten days. Do not stay here and torture yourself. No one escaped but you."
+
+I was startled. Had I spoken my thought aloud? I turned and saw that the glass door to the garden was open behind me. I took a step towards it and stood looking out.
+
+And there, amazed and afraid, just as I stood amazed and afraid, were my cousin and my wife. My wife was white, and there were no tears in her eyes. She gave a faint cry.
+
+"I came," she said. "I knew... I knew..."
+
+She put her hand to her throat and began to fall. I stepped forward and caught her in my arms.

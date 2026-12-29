@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Homely Heroine (1/5)
+
+TEXT:
+Millie Whitcomb, who sold ribbons, combs and other small goods, called me over with her finger. I had been standing at Kate O'Malley's counter, pretending to admire her new suit material. In reality I was enjoying her funny account of Mrs. Porterfield, the judge's wife. In the train coming up from Chicago, that lady had felt cold and had put the railway porter's coat over her shoulders, thinking it was her husband's. Kate O'Malley can tell a funny story so well that the after-dinner jokes of a Washington diplomat sound clumsy beside it.
+
+"I wanted to tell you that I read that last story of yours," said Millie in a friendly way, when I had walked over to her counter, "and I liked it, all but the heroine. She had an 'adorable throat' and hair that 'waved away from her white brow,' and eyes that 'now were blue and now gray.' Say, why don't you write a story about an ugly girl?"
+
+"My goodness!" I protested. "It's hard enough to make them accept my stories as it is. That last heroine was a great beauty, but she came back eleven times before the editor of Blakely's finally gave in to her charms."
+
+Millie's fingers were busy arranging a tray of combs and hair clips made of imitation black stone. They were not intended for that task. They are slender, sensitive fingers with pink tips.
+
+"I should think," she said thoughtfully, rubbing a dull clip with a soft cloth, "that they'd welcome a homely one with relief. A plain girl would be a change. All these goddesses are too sweet."
+
+Millie Whitcomb's black hair is touched with soft gray, and she wears pale purple blouses with high white collars. There is something about her that belongs to an earlier century and has nothing to do with cheap combs and clips. It makes you think of dim old rooms, rich with dark wood and old brass, and of Millie in the middle of them, in a gray gown with a soft white scarf crossed upon her breast.
+
+In our town the store clerks are not the rude, gum-chewing young people that story-writers usually describe. The girls at Bascom's store are an important part of the town. They call us all by our first names, and our lives are an open book to them. Kate O'Malley has been at Bascom's for so many years that people say she owns part of the company, and she really governs the fashions of our town. When we say that we would like gray for our new spring suit, she usually answers:
+
+"Oh, now, Nellie, don't get gray again. You had it the year before last, and don't you think it was just a little bit unkind to your face? Let me show you that green that came in yesterday. I said the minute I saw it that it was just the color for you, with your brown hair and all."
+
+And in the end we decide on the green.
+
+The girls at Bascom's are not gossips, for they are too busy for that, but they are delightfully well informed. How could they not be, when we go to Bascom's for our wedding dresses and party gifts and baby clothes? There is news at Bascom's that our daily paper never hears of, and wouldn't dare to print if it did.
+
+So when Millie Whitcomb said that she was hungry for a homely heroine, I was not offended. On the contrary, I went home in a thoughtful mood, for Millie has learned a great deal about human nature while selling her ribbons and combs. I began to search my mind for a really homely heroine.
+
+There has never been a really ugly heroine in fiction. Authors have started out bravely to write about a plain woman, but they have never had the courage to let her remain plain. On page 237 she puts on a black lace dress and red roses. These bring out unexpected golden lights in her hair and warm colors in her cheeks, and there she is, the same old beautiful heroine. Even in the popular "Duchess" romances, the simple Irish girl puts on a green gown cut square at the neck and is changed into a wild-rose beauty, and the whole ballroom falls silent in admiration. There's the case of Jane Eyre, too. She is constantly described as plain and mouse-like, but there are quiet hints about her gray eyes and slender figure and clear skin, and we secretly suspect that she wasn't so ugly after all.

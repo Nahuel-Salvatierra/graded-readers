@@ -1,0 +1,83 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The First Fruits (1/4)
+
+TEXT:
+By Friday of that week you would hardly have known any of them. The fat ones were thinner and the thin ones fatter, and Miss Julia Summers could put her whole hand inside her belt.
+
+And they were pleasant. They would sit down to a supper of ham and eggs and apple sauce, and shout for more apple sauce. Every evening in the billiard room they organized two competitions, one for the people who wanted to lose weight and one for those who wanted to gain it. Everybody put in a dollar, and the next morning in the gymnasium the ones who had lost or gained the most won the money. Mr. Thoburn won the losing prize on Thursday and Friday. He didn't want to lose weight, but he had no choice, and I think worry helped him.
+
+They still complained a little about sleeping with the windows open, especially the bald men. However, the bishop, who had been bald for thirty years, was getting fine, soft hair all over the top of his head, and this encouraged the rest. The bishop said that nature protects itself from cold, as animals do with their heavier winter fur, and he believed this was the perfect cure for baldness. Men lose their hair on top, he said, because they wear hats and so don't need it. But if the top of the head needs protection, hair comes there. Although, as Mr. Thoburn said, his nose was always cold in winter, and nature never did anything for IT.
+
+Mr. von Inwald was still there, and he didn't trouble to be pleasant to anyone but the Jennings family. He and Mr. Pierce carefully avoided each other, but I knew they were only being careful. Both of them, you see, were working for something.
+
+Miss Cobb came to the spring-house early on Friday morning, and from the way she shut the door I knew she had something on her mind. I was polishing the brass railing around the spring, an old habit that was not easy to break. She walked over and stood looking at me, breathing hard.
+
+"Minnie," she exclaimed, "I have found the thief!"
+
+"Lord have mercy!" I said, and dropped the brass polish.
+
+"I have found the thief!" she repeated firmly. "Minnie, our sins are always discovered."
+
+"I guess they are," I said in a shaky voice, and sat down on the steps to the spring. "Oh, Miss Cobb, if only he would use a little bit of sense!"
+
+"He?" she said. "HE nothing! It's that Summers woman I'm talking about, Minnie. I knew that woman wasn't respectable the minute I saw her."
+
+"The Summers woman!" I repeated.
+
+Miss Cobb leaned over the railing and shook a finger in my face.
+
+"The Summers woman," she said. "One of the maids found my--my PROTECTORS hanging in the creature's closet!"
+
+I couldn't speak. So much had been happening that I had completely forgotten Miss Cobb and her woolen tights. And now to have them come back like this and hang themselves around my neck, so to speak, was too much.
+
+"Per--perhaps they're hers," I said weakly after a minute.
+
+"Nonsense!" declared Miss Cobb. "Don't you think I know my own? They have L. C. in white cotton on the band, and I repaired the knee myself, where I slipped on the ice. And more than that, Minnie, where those tights are, my letters are!"
+
+I glanced at the pantry, the little storeroom where her letters were hidden on the top shelf. The door was closed.
+
+"But--but what would she want with the letters?" I asked, with my teeth almost knocking together.
+
+Miss Cobb pushed her finger into my shoulder. "To blackmail me," she said in a tragic voice, "or perhaps to publish them. I've often thought of that myself, they're so beautiful. Letters from a life insurance agent to his lady-love. As for that woman--!"
+
+"What woman!" said Miss Summers' voice from behind us. We jumped and turned. "I always save myself trouble, so if by any chance you are discussing me--"
+
+"As it happens," Miss Cobb said, glaring at her, "I WAS discussing you."
+
+"Fine!" said Miss Julia. "I love to talk about myself."
+
+"I doubt if it's a very moral subject," Miss Cobb said sharply.
+
+Miss Julia looked at her and smiled. "Perhaps not," she said, "but interesting. Don't make an effort to be friendly to me, Miss Cobb, if you don't feel like it."
+
+"Are you going to return my letters?" Miss Cobb demanded.
+
+"Your letters?"
+
+"My letters, that you took out of my room!"
+
+"Look here," Miss Julia said, still good-humored, "don't you suppose I've got letters of my own, without bothering with another woman's?"
+
+"Perhaps," Miss Cobb replied in triumph, "you will say that you don't know anything of my--of my black woolen protectors?"
+
+"Never heard of them!" said Miss Summers. "What are they?" And then she caught my eye, and I guess I looked terrified. "Oh!" she said.
+
+"Miss Cobb was robbed the other night," I explained, as quietly as I could. "Somebody went into her room and took a bundle of letters."
+
+"Letters!" Miss Summers stood up straight and looked at me.

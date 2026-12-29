@@ -1,0 +1,79 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Like Ducks To Water (3/4)
+
+TEXT:
+"I'm glad you like them," he said, "but I bought them at Hubbard's, in Finleyville. The old liar promised me they wouldn't shrink, so we'd better not cry on them."
+
+Well, I put them on, and I was warmer and happier than I had been for some time. But that night, when I took the supper basket out to the shelter-house, I found the honeymooners in a wild state of excitement. They said that about five o'clock Thoburn had come and walked all around the building. Finally he had stopped at a window of the other room, opened it with his penknife and crawled through. They sat frozen with fright and heard him moving around in there. He even tried their door, but it was locked. They had no idea what he was doing, but after about ten minutes he went away, this time by the door, and he took the key with him.
+
+When he was safely gone, Mr. Dick had looked in the room. He saw nothing unusual, except that the cupboard in the corner was standing open, and in it was a brand-new folding ruler.
+
+That day the bar was closed for good, and there was a good deal of complaining. To add to the trouble, there were no pastries at dinner that evening. At eight o'clock a group led by Senator Biggs visited Mr. Pierce in the office. They demanded that he put pastry back on the menu and take the stewed fruit off. But Mr. Pierce was firm, and they came out much quieter. It was that night, I think, that candles were put in the bedrooms, and all the electric lights were turned off at nine-thirty.
+
+At ten o'clock I took my candle and went to Mr. Pierce's sitting-room door. I didn't think they would accept much more, and I wanted to tell him so. Nobody answered, and I opened the door. He was asleep, face down on the rug in front of the fire. His candle was burning on the floor beside him, and near it lay a newspaper cutting, crushed into a ball. I picked it up. It was a list of the guests in Miss Patty's wedding party.
+
+I dropped it where I had found it, went out and knocked again loudly. After a minute he woke and came to the door with the candle in his hand.
+
+"Oh, it's you, Minnie. Come in!"
+
+I went in and put my candle on the table.
+
+"I've got to talk to you," I said. "I admit things have been going pretty well, but they won't accept the candles. Remember my words."
+
+"If they'll accept the bar being closed, why not the candles?" he demanded.
+
+"Well," I said, "they can't have electric light sent up in boxes marked 'books,' but they can get liquor that way."
+
+He whistled, and then he laughed.
+
+"Then we won't have any books," he said. "I guess they can manage. 'My only books were woman's looks--'" Then he saw the ball of paper on the floor, and his expression changed. He picked it up and smoothed it out on the palm of his hand.
+
+After a minute he looked up at me.
+
+"I haven't been to the shelter-house today. Are they all right?"
+
+"They're nervous. With everybody out walking these days, they don't dare put their noses out of doors."
+
+He was still holding the cutting.
+
+"And--Miss Jennings!" he said. "She--I think she looks better."
+
+"Her father's in a better mood, for one thing. He says Abraham Lincoln split logs, and that it's better than massage."
+
+I had been standing in the doorway, but he took me by the arm and drew me into the room.
+
+"I wish you'd sit down for about ten minutes, Minnie," he said. "I guess every fellow has a time when he's got to tell his troubles to some good woman, though you know mine already. You're as clever as you are kind."
+
+I sat down on the edge of a chair. Although I had so much to do with the sanatorium, I never forgot that I was only the spring-house girl. He threw himself back in his easy chair, with the candle behind him and his arms above his head.
+
+"It's like this, Minnie," he said. "Mr. Jennings likes the new way of doing things, and--he's going to stay."
+
+I nodded.
+
+"And I like it here. I want to stay. It's the one thing I've found that I think I can do. It isn't what I've dreamed of, but it's worth doing. People come here like old, damaged ships. We can keep them in a sort of repair dock, scrape the bad temper off them, and send them out in good order again. Surely that's something. And I can do it."
+
+I nodded again.
+
+"But if the Jenningses stay--" He looked at me. "Minnie, in heaven's name, what am I going to do if SHE stays?"
+
+"I don't know, Mr. Pierce," I said. "I couldn't sleep last night for thinking about it."
+
+He smoothed out the paper and looked at it again, but I think he hardly saw it.
+
+"The situation is funny," he said, "only my sense of humor seems to have died. She doesn't know I exist, except as the man who invents new rules to annoy her. She is very sweet when she meets me, but only because I am helping her to have her own way. And I--my God, Minnie, I sit in the office and listen for her step outside!"

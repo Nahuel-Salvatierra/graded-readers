@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Kitchen Side Of The Door (3/6)
+
+TEXT:
+"Some day," said Miss Fink slowly, as she checked the steak, "the management will discover your tricks, and then you'll have to go back to delivering coal. I know so much about you that it's beginning to make me uncomfortable. I hate to carry around the weight of so much crime."
+
+"You're just bitter because Heiny dropped you, and now--"
+
+"Move along there!" snapped Miss Fink, "or I'll call the steward to deal with you. Maybe he'd be interested to know what you do with your customers' bills. You've been adding the date and your waiter's number to the total."
+
+Tony, the Crook, turned and hurried away toward the dining-room, but the taste of victory was bitter in Miss Fink's mouth.
+
+Midnight struck. From the Pink Fountain Room came a noise so great that it passed through the thick, padded doors between the dining-room and the kitchen. It rose above the loud music of the orchestra. Chairs scraped on the marble floor as hundreds of people stood up. The touching glasses sounded like a hundred bells. Then came clapping, cheers and wild shouts. Through the swinging doors at the end of the long passage Miss Fink caught glimpses of brilliant color. She saw shining dresses, bare arms lifted in the air, flowers, feathers and jewels, all in the soft rosy light of the famous pink fountain. Once she saw a tall young man throw his arm around the shoulder of a gorgeous woman at the next table. The door swung shut before she could see more, but Miss Fink knew that he had kissed her.
+
+Nobody wished anybody a Happy New Year in the kitchen behind the Pink Fountain Room. It was the busiest moment of that whole busy night. The heat of the ovens was so strong that it reached even Miss Fink's distant corner. The doors between dining-room and kitchen were never still. A steady stream of waiters rushed to the hot serving tables, where the chefs in white stood carving meat and filling plates. The waiters gave their orders, received them, stopped at the checking-desk, and hurried off to the dining-room again. Tony, the Crook, was cursing at one of the young Polish girls who prepared the vegetables, because she had been too slow in decorating a salad. She was answering, over and over again, in her strong accent:
+
+"Oh, shut your mouth!"
+
+The thud of Miss Fink's stamp kept time with the flying footsteps. But even as her experienced eye examined the tray in front of her, she noticed something else. Henri was about to go to the smaller checking-desk when the steward pointed him toward hers. With lowered eyes she watched him come. Tonight Henri was shining with happiness. He was full of electric energy, quick, tireless and excited. To Miss Gussie Fink he looked so handsome in his waiter's uniform that it broke her heart. He was handsome, elegant, far away, and everything she wanted. And just behind him, with revenge in his eye, came Tony.
+
+Henri put his tray on the desk. Miss Fink gave it a cold, businesslike stare. He pulled his napkin from under his left arm and skillfully began to remove the covers. Off came the first round silver lid.
+
+"Guinea hen," said Henri, naming the roast bird on the plate.
+
+"I saw her looking at you when you served the clams," said Tony, as though he were continuing an earlier conversation, "and believe me, she's a lovely doll."
+
+Miss Fink examined the guinea hen carefully but without any sign of interest, and chose the proper stamp from the box at her elbow. Thump! On the large sheet of card in front of her, the figure $1.75 appeared after Henri's number.
+
+"Do you think so?" grinned Henri, and removed another cover. "One sweet potatoes in sugar."
+
+"I bet some day we'll see you in the Sunday papers, Heiny," Tony went on, "with a story about a handsome waiter running away with a beautiful society girl. You know, you're too perfect even for a waiter."
+
+Thump! Thirty cents.
+
+"Stop joking," said Henri, who was flattered. "One green salad, French dressing."
+
+Thump! "Next!" said Miss Fink calmly. She yawned, and smiled for a second at the cook, who wasn't looking her way. Then Tony pushed his tray toward her. "How's business, Tony? How many cheap cigars have you sold tonight with expensive paper bands around them? And how much extra did you make on each one? Twenty cents?"
+
+But there was a mist in her bright brown eyes as Tony, the Crook, turned away with his tray. She had enjoyed having the last word. Even so, Miss Fink knew in her heart that Tony had "got her," just as he had said he would.

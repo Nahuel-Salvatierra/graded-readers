@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter III: ON HORSELL COMMON.
+
+TEXT:
+I found a little crowd of perhaps twenty people around the huge hole in which the cylinder lay. I have already described the appearance of that enormous object, buried in the ground. The grass and stones around it seemed burnt, as if by a sudden explosion. No doubt there had been a flash of fire when it hit the ground. Henderson and Ogilvy were not there. I think they saw that nothing could be done for the present, and had gone away to have breakfast at Henderson's house.
+
+Four or five boys were sitting on the edge of the pit with their feet hanging down. They were amusing themselves by throwing stones at the giant object, until I stopped them. After I had spoken to them about it, they began to chase one another in and out of the group of watchers.
+
+Among these people were a couple of cyclists, a gardener whom I sometimes employed, a girl carrying a baby, and Gregg the butcher with his little boy. There were also two or three idle men and some golf caddies, boys who carry bags for golf players, who usually waited for work around the railway station. There was very little talking. In those days few ordinary people in England had anything but the vaguest ideas about astronomy. Most of them were staring quietly at the big flat end of the cylinder, which was still as Ogilvy and Henderson had left it. I think they had expected to see a pile of burnt bodies, and were disappointed to find only this lifeless object. Some went away while I was there, and other people came. I climbed down into the pit and thought I heard a faint movement under my feet. The top had certainly stopped turning.
+
+It was only when I came so close to it that I noticed how strange this object was. At first sight it was really no more exciting than an overturned carriage or a tree blown across the road. In fact, it was less exciting. It looked like a rusty metal gas tank. A person needed some scientific education to see that the grey crust on the Thing was no common rust, and that the yellowish-white metal shining in the crack between the lid and the cylinder had an unfamiliar colour. The word "extra-terrestrial" had no meaning for most of the people watching.
+
+By that time I was quite sure in my own mind that the Thing had come from the planet Mars, but I thought it unlikely that it contained any living creature. I thought that the unscrewing might be automatic. In spite of Ogilvy's opinion, I still believed that there were men on Mars. I began to imagine that the cylinder might contain written documents. I thought of the difficulties we might have in translating them, and wondered whether we would find coins and models in it, and so on. Yet it was a little too large for me to feel sure of this idea. I was impatient to see it opened. At about eleven, as nothing seemed to be happening, I walked back, full of these thoughts, to my home in Maybury. But I found it difficult to start work on my philosophical studies.
+
+By the afternoon the appearance of the common had changed very much. The early editions of the evening papers had shocked London with enormous headlines:
+
+"A MESSAGE RECEIVED FROM MARS."
+
+"REMARKABLE STORY FROM WOKING."
+
+There were others of the same kind. In addition, Ogilvy's telegram to the Astronomical Exchange, which passed news between astronomers, had excited every observatory in the country.
+
+Half a dozen or more hired carriages from Woking station were standing in the road by the sand-pits, with a light carriage from Chobham and another that was rather grand. Besides that, there was a large pile of bicycles. Many people must also have walked from Woking and Chertsey, in spite of the heat of the day, so altogether there was quite a large crowd, with one or two brightly dressed ladies among the others.
+
+It was extremely hot, without a cloud in the sky or a breath of wind, and the only shade was under the few scattered pine trees. The fire in the heather had been put out, but the flat ground towards Ottershaw was black as far as one could see, and lines of smoke were still rising straight up from it. A clever sweet-seller in the Chobham Road had sent his son there with a cart full of green apples and ginger beer.
+
+When I went to the edge of the pit, I found about half a dozen men in it. There were Henderson, Ogilvy, and a tall, fair-haired man who, as I later learned, was Stent, the Astronomer Royal, the chief astronomer of the country. With them were several workmen with spades and other digging tools. Stent was giving directions in a clear, high voice. He was standing on the cylinder, which was now clearly much cooler. His face was dark red and wet with sweat, and something seemed to have annoyed him.
+
+A large part of the cylinder had been uncovered, though its lower end was still in the ground. As soon as Ogilvy saw me among the staring crowd on the edge of the pit, he called to me to come down. He asked me if I would mind going over to see Lord Hilton, who owned the land.
+
+The growing crowd, he said, and especially the boys, were making it very difficult for them to dig. They wanted a light fence put up, and help to keep the people back. He told me that a faint movement could still sometimes be heard inside the case, but that the workmen had failed to unscrew the top because there was nothing for them to hold. The case appeared to be enormously thick, and it was possible that the faint sounds we heard were really a great noise inside.
+
+I was very glad to do as he asked, and so to become one of the special visitors who would be allowed inside the fence. I did not find Lord Hilton at his house, but I was told that he was expected from London by the six o'clock train from Waterloo. As it was then about a quarter past five, I went home, had some tea, and walked up to the station to meet him.

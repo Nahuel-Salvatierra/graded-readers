@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VIII: DEAD LONDON. (1/4)
+
+TEXT:
+After I had left the artilleryman, I went down the hill, along the High Street and across the bridge to Fulham. The red weed was growing wildly at that time, and it nearly blocked the road over the bridge. However, its leaves were already turning white in patches, because of the spreading disease that would soon destroy it so quickly.
+
+At the corner of the lane that runs to Putney Bridge station I found a man lying on the ground. The black dust had made him as black as a chimney sweep. He was alive, but he was so drunk that he could neither move properly nor speak clearly. I could get nothing from him but curses and furious attempts to hit my head. I think I would have stayed with him if his face had not looked so brutal.
+
+There was black dust along the road from the bridge onwards, and it grew thicker in Fulham. The streets were horribly quiet. In a baker's shop here I found some bread. It was sour, hard and mouldy, but I could still eat it. Further on, towards Walham Green, the streets became clear of powder, and I passed a white row of houses that was on fire. The noise of the burning was actually a relief. As I went on towards Brompton, the streets were quiet again.
+
+Here I found the black powder in the streets once more, and dead bodies too. I saw about a dozen altogether along the Fulham Road. They had been dead for many days, so I hurried quickly past them. The black powder covered them and softened their shapes. One or two had been disturbed by dogs.
+
+Where there was no black powder, it was strangely like a Sunday in the business district of London, with the closed shops, the locked houses, the drawn blinds, the empty streets and the stillness. In some places thieves had been at work, but they had rarely touched anything except the food and wine shops. In one place a jeweller's window had been broken open, but the thief had apparently been interrupted, and a number of gold chains and a watch lay scattered on the pavement. I did not bother to touch them. Further on, a woman in torn clothes lay in a heap on a doorstep. The hand that hung over her knee was badly cut, and blood had run down her rusty brown dress. A large broken bottle of champagne had formed a pool across the pavement. She seemed to be asleep, but she was dead.
+
+The further I went into London, the deeper the stillness became. But it was not so much the stillness of death as the stillness of suspense, of waiting for something. The destruction had already burned the north-western edges of the capital and had wiped out Ealing and Kilburn. At any time it might strike among these houses too and leave them as smoking ruins. It was a city that had been condemned and abandoned.
+
+In South Kensington the streets were clear of dead bodies and of black powder. It was near there that I first heard the howling. It began so softly that I hardly noticed it at first. It was a sobbing sound that moved between two notes, "Ulla, ulla, ulla, ulla," and it went on without stopping. When I passed streets that ran north it grew louder, and then houses and buildings seemed to soften it and cut it off again. It came with its full force down Exhibition Road. I stopped and stared towards Kensington Gardens, wondering at this strange, distant wailing. It was as if that huge desert of houses had found a voice for its fear and loneliness.
+
+"Ulla, ulla, ulla, ulla," cried that superhuman voice. Great waves of sound swept down the broad, sunlit road between the tall buildings on each side. Full of wonder, I turned north towards the iron gates of Hyde Park. I almost decided to break into the Natural History Museum and climb to the top of its towers, so that I could see across the park. But I chose to stay on the ground, where I could hide quickly, and so I went on up Exhibition Road. All the large mansions on each side of the road were empty and still, and my footsteps echoed against their walls. At the top, near the park gate, I found a strange sight: an overturned bus and the skeleton of a horse, with every piece of meat picked from its bones. I puzzled over this for a time, and then I went on to the bridge over the Serpentine, the long lake in the park. The voice grew stronger and stronger, though I could see nothing above the roofs on the north side of the park except some smoke to the north-west.
+
+"Ulla, ulla, ulla, ulla," cried the voice. It seemed to come from the area around Regent's Park. The miserable cry began to affect my mind. The mood that had kept me going disappeared, and the wailing took control of me. I realised that I was extremely tired, that my feet hurt, and that I was hungry and thirsty again.
+
+It was already past noon. Why was I wandering alone in this city of the dead? Why was I the only one left, when all London lay like a dead body under its black cloth? I felt unbearably lonely. My mind turned to old friends whom I had forgotten for years. I thought of the poisons in the chemists' shops and of the alcohol in the wine merchants' stores. I remembered the two drunken, hopeless men who, as far as I knew, were the only other people sharing the city with me.

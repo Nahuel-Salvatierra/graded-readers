@@ -1,0 +1,73 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Every Dog Has His Day (1/2)
+
+TEXT:
+That was on a Saturday morning. During the golf season Saturday is always a busy day with us. The husbands come up for Sunday and try to fit in all the golf, baths and spring water they can. But in the winter Saturday is like any other day.
+
+It had stopped snowing and the sun was shining, although it was so cold that the snow blew like powder. By eleven o'clock everyone who could walk had come to the spring-house. Even Mr. Jennings came down in a wheeled chair. Senator Biggs, whose face was still a sort of grass-green, came and sat in a corner and avoided looking at me. He was holding a book called Fast versus Feast so that everyone could see it.
+
+Some people were playing cards, and there was a group around the slot-machine. The women who crocheted sat together, exchanging gossip and new stitches.
+
+About twelve o'clock Mr. Thoburn came in, and as he opened the door, in jumped Arabella. The women made a fuss over the creature and cuddled her, and when I tried to put her out everybody objected. So she stayed, and Miss Summers made her do a lot of tricks. The men crowded around, for Miss Summers was a great favorite with them.
+
+Mr. von Inwald and Miss Patty came in just then and stood watching.
+
+"And now," said Mr. von Inwald, "I propose, as a reward to Miss Arabella, a glass of this wonderful water. Minnie, a glass of water for Arabella!"
+
+"She doesn't drink out of one of my glasses," I declared angrily. "It's one of my rules that dogs--"
+
+"Nonsense!" said Mr. Thoburn. "What's good for man is good for animals. Besides, the poor little thing's thirsty."
+
+Well, they all made such a fuss about the creature being thirsty that finally I got a panful of spring water. She drank until I thought she would burst. I'm not a cruel woman, as I say, but I wish she had.
+
+When the dog had finished, she lay down by the fire, and everything seemed to go on as before. Mr. Thoburn was in a good mood, and he came over to the spring and brought a tray full of glasses.
+
+"To save you steps, Minnie!" he explained. "You have no idea how it hurts me to see you working. Gentlemen, what will you drink?"
+
+"Something iced, with blotting-paper on the side to soak it up," Mr. Moody growled from the slot-machine. "If I drink much more, I'll need metal bands around me, like a barrel."
+
+"What is the record here?" the bishop asked. "I'm ordered to drink eight glasses, but I find it more than enough."
+
+"We had one man here once who could drink twenty-five at a time," I said, "but he was a German."
+
+"He was a tank," Mr. Sam corrected me grumpily. He was watching something on the floor, but I couldn't see what. "All I need is to swallow a few goldfish and I'd be a first-class aquarium."
+
+"What I think we should do," Miss Cobb said, "is to try to find out just what suits us, and keep to that. I'm always trying."
+
+"Damned trying!" Mr. Jennings growled, and limped over for more water. "I'd like to know where to go for rheumatism."
+
+"I got mine here," said Mr. Thoburn cheerfully. "In my opinion this place gives people rheumatism, and malaria as well. And as for this water, with all due respect to the spirit in the spring"--he bowed to me--"I think it's an insult to ask people to drink it. It isn't half as strong as it was two years ago. Taste it; smell it! I ask the old friends of the sanatorium, is that water what it used to be?"
+
+"Don't tell me it was ever any worse than this!" Miss Summers exclaimed. But Thoburn went on. The card-players stopped to listen, but Mr. Sam was still staring at something on the floor.
+
+"I tell you, the spring is losing its virtue, and, like a woman, without virtue it is worthless."
+
+"But interesting!" Mr. Sam said, and bent down.
+
+"Consider," Mr. Thoburn went on, standing and holding his glass to the light, "how we depend on this little spring! One violent movement deep in the earth, and its healthy qualities may be changed into the most terrible poison. How do we know, you and I, that some such change has not happened overnight? It's unlikely, but it's possible that, sitting here calmly, we are drinking our own death."
+
+Some of the people actually put down their glasses, and everybody began to look uneasy except Mr. Sam, who was still watching something I could not see.
+
+Mr. Thoburn looked around and saw that he had made an impression. "It is possible," he continued, "although my personal opinion of this water is that it's growing too weak to be wicked. I prove my faith in Mother Nature. If it is poisoned, I am a dead man. I drink!"
+
+Mr. Sam suddenly stood up straight and glanced at Miss Summers. "Perhaps I'm mistaken," he said, "but I think there is something the matter with Arabella."
+
+Everybody looked. Arabella was lying on her back, shaking and twitching, with foam around her mouth.
+
+"She's been poisoned!" Miss Summers screamed, and fell on her knees beside her. "It's that terrible water!"

@@ -1,0 +1,23 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter V: DULCE DOMUM (7/7)
+
+TEXT:
+The tired Mole was also glad to go to bed without delay, and soon had his head on his pillow, full of joy and contentment. But before he closed his eyes, he let them wander round his old room. The soft firelight played on familiar, friendly things. They had long been a part of him without his knowing it, and now they welcomed him back with no hard feelings.
+
+He was now in exactly the state of mind that the thoughtful Rat had quietly worked to produce in him. He saw clearly how plain and simple, and even how narrow, it all was. But he also saw clearly how much it all meant to him, and how valuable it is to have one safe, fixed place in life. He did not at all want to give up the new life and its wonderful open spaces, or to turn his back on the sun and air and creep home and stay there. The world above was too strong. It still called to him, even down there, and he knew he must return to that larger stage. But it was good to think that he had this to come back to. This place was all his own, and these things were so glad to see him again. He could always count on them for the same simple welcome.

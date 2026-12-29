@@ -1,0 +1,71 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IX (2/4)
+
+TEXT:
+"Oh, Minnie," she said, "if you only knew how peculiar they are in Europe! They'll never allow a sanatorium in the family!"
+
+"I guess a good many families would be better for having one close by," I said.
+
+Well, I left her to get dressed and went to the kitchens. Tillie was there getting the beef tea ready for the day, but none of the others were around. They knew the housekeeper was gone, but I guess they'd forgotten that I was still there. I put a kettle against the electric bell that rings in the chef's room, so that it would keep on ringing, and went on into the diet kitchen.
+
+"Tillie," I said, "can you trust me?"
+
+She looked up from her beef.
+
+"Whether I can or not, I always have," she answered.
+
+"Well, can I trust you? That's more to the point."
+
+She put down her knife and came over to me with her hands on her hips.
+
+"I don't know what you're up to, Minnie," she said, "and I don't know that I care. But if you've forgotten the time you were in bed with influenza, and I brought you sulphur and the Lord only knows what from the city for your old spring--"
+
+"Hush!" I exclaimed. "You needn't shout it. Tillie, don't ask me any questions. I want four raw eggs in a basket, a pot of coffee, cream, bread and butter, and some fruit, if you can get it when the chef unlocks the refrigerator room. They can make their own toast."
+
+"They?" she said, with her mouth open.
+
+But I didn't explain any more. I had found Tillie about a year before, frying sausages at the railroad station, and had made her diet cook at the sanatorium. Mrs. Wiggins hadn't wanted her, but, as I told the old doctor at the time, we needed somebody in the kitchen to keep an eye on things for us. It was through Tillie that we found out that the servants were drinking egg-nog, made with eggs and whisky, twice a day, when eggs were very hard to get. And the pharmacy clerk was ordering more whisky every week.
+
+Well, I wrote a quick note to Mr. Van Alstyne, telling him what had happened, and put it under his door. Then I met Miss Patty in the hall by the billiard room, and gave her some coffee from the basket in the sun parlor. It was still dark, although it was nearly eight o'clock, and nobody saw us go out together. Just as we left, I heard the chef in the kitchen shouting that he'd murder whoever had put the kettle against the bell. Tillie was saying that it must have dropped off its hook and landed there.
+
+We went to the spring-house first, to avoid suspicion, and then across behind the deer park to the shelter-house. It was still snowing, but not so much, and the tracks we had made early in the morning were still there. Mine were off to one side alone, and the others were close together, side by side. There was a whole story in those tracks, mine lonely and the others cuddling together. It made me sad to look at them.
+
+I remember wishing I had become a school-teacher, as I was educated to be. Women weren't made to live alone, and most school-teachers get married.
+
+Miss Patty did not say much. She looked angry and determined. At the spring-house I gave her the basket and took an armful of firewood myself. I knew Mr. Dick would never think of it until the fire was out.
+
+They were both asleep in the shelter-house. He was on a box, leaning against the wall, with the rubber carriage blanket around him. She was lying by the fire, with Mrs. Moody's shawl over her and her muff under her head. Miss Patty stood in the doorway for an instant. Then she walked over, leaned down, and shook her sister by the arm.
+
+"Dorothy!" she said. "Wake up, you wretched child!" And she shook her again.
+
+Mrs. Dicky groaned and yawned, and opened her eyes one at a time. But when she saw it was Miss Patty she sat up at once, looking dazed and frightened.
+
+"You needn't pinch me, Pat!" she said, and at that Mr. Dick woke and jumped up, with the carriage blanket still around him.
+
+"Oh, Dolly, Dolly!" said Miss Patty suddenly, dropping on her knees beside Mrs. Dicky. "What a bad little girl you are! What a thing for you to do! Think of Father and Aunt Honoria!"
+
+"I won't," answered Mrs. Dicky firmly. "I'm not going to spoil my honeymoon like that. For heaven's sake, Pat, don't cry. I'm not dead. Dick, this is my sister, Patricia."
+
+Miss Patty looked at him, but she didn't bow. She gave him one look, from his head to his heels.
+
+"Dolly, how COULD you!" she said, and got up.
+
+It wasn't very comfortable for Mr. Dick, but he took it much better than I expected. He went over and gave his wife a hand to help her up, and, still holding hers, he turned to Miss Patty.
+
+"You are perfectly right," he said. "I don't see how she could, myself. The more you know of me, the more you'll wonder. But she did, and that's what we have to deal with."
