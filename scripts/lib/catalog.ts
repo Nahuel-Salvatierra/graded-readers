@@ -6,7 +6,7 @@ import {
   getPublishableLevels,
 } from "./distribution-ready.js";
 import { readJson, writeJson } from "./fs.js";
-import { mapBookGenres, type GenreId } from "./genres.js";
+import { isPoetryBook, isPoetryGenres, mapBookGenres, type GenreId } from "./genres.js";
 import { APP_COVERS, FILTERED_CATALOG_PATH, OUT } from "./paths.js";
 
 type FilteredBook = {
@@ -56,6 +56,18 @@ async function loadGenreIndex(): Promise<Map<number, GenreId[]>> {
   return index;
 }
 
+export async function loadPoetryGutenbergIds(): Promise<Set<number>> {
+  const ids = new Set<number>();
+  const filtered = await readJson<FilteredCatalog>(FILTERED_CATALOG_PATH);
+  if (!filtered?.books) return ids;
+  for (const book of filtered.books) {
+    if (isPoetryBook(book.subjects ?? [], book.bookshelves ?? [])) {
+      ids.add(book.gutenbergId);
+    }
+  }
+  return ids;
+}
+
 /**
  * Public catalog: books with at least one complete level (A2 and/or B2 ≥ threshold).
  * Excludes pilot. Catalog entry lists only ready levels.
@@ -87,6 +99,7 @@ export async function buildCatalogEntries(
       gutenbergId != null
         ? (genreIndex.get(gutenbergId) ?? ["other"])
         : ["other"];
+    if (isPoetryGenres(genres)) continue;
 
     books.push({
       slug: meta.slug,

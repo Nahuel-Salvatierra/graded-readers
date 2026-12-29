@@ -98,14 +98,17 @@ export function mapBookGenres(
   return found.length > 0 ? found : ["other"];
 }
 
-export function isPoetryBook(
-  subjects: string[],
-  bookshelves: string[] = [],
-): boolean {
-  const genres = mapBookGenres(subjects, bookshelves);
+export function isPoetryGenres(genres: readonly string[]): boolean {
   return (
     genres.includes("poetry") &&
     !genres.includes("novels") &&
     !genres.includes("short_stories")
   );
+}
+
+export function isPoetryBook(
+  subjects: string[],
+  bookshelves: string[] = [],
+): boolean {
+  return isPoetryGenres(mapBookGenres(subjects, bookshelves));
 }

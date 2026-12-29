@@ -22,12 +22,153 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-28T16:13:38.420Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Redundant and slightly awkward phrasing ('unearthly, strange and not like the ordinary world')",
+        "quote": "The earth seemed unearthly, strange and not like the ordinary world.",
+        "rewriteHint": "Simplify to: 'The earth seemed strange and unlike the ordinary world.'"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Elliptical dash construction may confuse B2 readers",
+        "quote": "but there—there you could look at something monstrous and free",
+        "rewriteHint": "Rewrite as: 'but there you could look at something monstrous and free.'"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Interrupted sentence with dash and 'No' is hard to parse",
+        "quote": "It was unearthly, and the men were—No, they were not inhuman.",
+        "rewriteHint": "Rewrite as: 'It was unearthly, and the men were not inhuman.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Abstract and elliptical comparison ('like yours')",
+        "quote": "What thrilled you was simply the thought of their humanity—like yours.",
+        "rewriteHint": "Rewrite as: 'What thrilled you was simply the thought that they were human, like you.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Long abstract noun phrase may be too dense for B2",
+        "quote": "It was the thought of your distant kinship, your family connection, with this wild and passionate noise.",
+        "rewriteHint": "Rewrite as: 'It was the thought that you were distantly related to this wild and passionate noise.'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Abstract phrasing 'terrible honesty' may be unclear",
+        "quote": "you felt a very small response to the terrible honesty of that noise",
+        "rewriteHint": "Rewrite as: 'you felt a small response to the frightening honesty of that noise.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The narrator's growing suspicion that the men on the shore are not inhuman",
+      "The idea of distant kinship with the wild noise",
+      "The narrator's refusal to go ashore for a howl and a dance",
+      "The narrator's practical work: white-lead, woolen blanket strips, bandaging leaking steam-pipes",
+      "Watching the steering and avoiding snags",
+      "The tin-pot as the small, cheap steamer",
+      "The fireman trained to heat a vertical boiler",
+      "The fireman's filed teeth, shaved hair patterns, and three scars on each cheek",
+      "The fireman's fear that the boiler spirit will take revenge if the water in the glass disappears",
+      "The charm of rags and the polished bone through the fireman's lower lip",
+      "The journey toward Kurtz through wooded banks and dangerous shallow water"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear at B2",
+      "Do not remove the in-text explanations of technical terms",
+      "Do not add new plot events or characters",
+      "Do not use idioms or poetic metaphors",
+      "Do not simplify the fireman description beyond B2",
+      "Do not change the first-person narrator's voice"
+    ],
+    "summary": "The text is largely appropriate for B2: vocabulary is mostly accessible, and difficult terms (white-lead, snags, tin-pot, gauges, charm) are explained in context. The main issues are a few overly abstract or elliptical sentences in the first two paragraphs (e.g., 'What thrilled you was simply the thought of their humanity—like yours') and some awkward phrasing that could confuse learners. Fix those by simplifying syntax and making the subject explicit; leave the rest, including the practical ste",
+    "checkedAt": "2026-12-29T05:47:51.470Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 2
   }
 }

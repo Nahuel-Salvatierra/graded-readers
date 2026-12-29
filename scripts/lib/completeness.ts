@@ -10,6 +10,7 @@ const MIN_SOURCE_RATIO = 0.9;
 const MAX_SOURCE_RATIO = 1.02;
 const MAX_MISSING_WORDS = 150;
 const PHRASE_WORDS = 6;
+const MAX_FRONT_MATTER_WORDS = 250;
 
 type BookLevels = Pick<CatalogEntry, "slug" | "gutenbergId" | "levels">;
 
@@ -34,7 +35,14 @@ function longestMissingPassage(source: string, originals: string[]): number {
   const known = new Set(originals.flatMap(toPhrases));
   let current = 0;
   let longest = 0;
-  for (const phrase of toPhrases(source)) {
+  const phrases = toPhrases(source);
+  const firstCovered = phrases.findIndex((phrase) => known.has(phrase));
+  const head = phrases.slice(0, Math.max(firstCovered, 0));
+  const isFrontMatter =
+    /^\s*(table of )?contents[:.]?\s*$/im.test(source.slice(0, 2000)) &&
+    head.some((phrase) => phrase.split(" ").includes("contents")) &&
+    head.length <= MAX_FRONT_MATTER_WORDS;
+  for (const phrase of isFrontMatter ? phrases.slice(firstCovered) : phrases) {
     current = known.has(phrase) ? 0 : current + 1;
     longest = Math.max(longest, current);
   }
