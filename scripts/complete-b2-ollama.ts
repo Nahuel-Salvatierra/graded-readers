@@ -10,14 +10,19 @@ import { ensureDir, readJson, sleep, writeJson } from "./lib/fs.js";
 import { isPoetryBook } from "./lib/genres.js";
 import { judgeChapter } from "./lib/judge.js";
 import { ollamaAvailable } from "./lib/ollama.js";
-import { DATA, MANIFEST_PATH, OUT, ROOT } from "./lib/paths.js";
+import { splitIntoChapters } from "./lib/chapter-split.js";
+import { preserveParagraphs } from "./lib/paragraphs.js";
+import { DATA, MANIFEST_PATH, OUT, ROOT, SOURCES } from "./lib/paths.js";
 import type { GrokTaskJob } from "./prepare-grok-task-batch.js";
 
 loadEnvFile();
 process.env.JUDGE_PROVIDER = "deepseek";
 
 const HOST = (process.env.OLLAMA_HOST ?? "http://127.0.0.1:11434").replace(/\/$/, "");
-const MODEL = process.env.OLLAMA_B2_MODEL ?? "gemma4:latest";
+const MODEL = process.env.OLLAMA_B2_MODEL ?? "llama3.1:8b";
+const SKIP_JUDGE =
+  process.env.OLLAMA_SKIP_JUDGE === "1" || process.argv.includes("--skip-judge");
+const NUM_CTX = Number(process.env.OLLAMA_NUM_CTX ?? "4096");
 const WINDOWS_CURL = "/mnt/c/Windows/System32/curl.exe";
 const STATE_DIR = path.join(DATA, "cache", "ollama-b2");
 const BATCHES = path.join(DATA, "b2-completion");
@@ -110,7 +115,7 @@ async function chat(system: string, user: string, temperature: number): Promise<
     ],
     options: {
       temperature,
-      num_ctx: 8192,
+      num_ctx: NUM_CTX,
       num_predict: Math.max(400, Math.ceil(user.length / 1.8)),
     },
   });
@@ -305,6 +310,26 @@ async function judge(title: string, text: string, previous?: CefrCheck): Promise
   }
 }
 
+function provisionalCheck(summary: string): CefrCheck {
+  return {
+    targetLevel: "b2",
+    approvalPct: 50,
+    verdict: "needs_rewrite",
+    passesUsed: 1,
+    summary,
+    checkedAt: new Date().toISOString(),
+    judgeModel: "provisional",
+    rewriteCount: 1,
+  };
+}
+
+function chapterReady(chapter: Chapter | null, originalText: string): boolean {
+  if (!chapter || chapter.originalText !== originalText || !chapter.text) return false;
+  if (chapter.text.length < originalText.length * 0.15) return false;
+  if (SKIP_JUDGE) return true;
+  return passed(chapter.cefrCheck);
+}
+
 async function save(job: GrokTaskJob, text: string, summary: string, check: CefrCheck): Promise<void> {
   const chapter: Chapter = {
     id: job.chapterId,
@@ -325,16 +350,24 @@ async function save(job: GrokTaskJob, text: string, summary: string, check: Cefr
 async function processJob(job: GrokTaskJob): Promise<boolean> {
   const existing = await readJson<Chapter>(path.join(ROOT, job.outFile));
   const usable = existing?.originalText === job.originalText ? existing : null;
-  if (usable && passed(usable.cefrCheck)) return true;
+  if (chapterReady(usable, job.originalText)) return true;
 
   const started = Date.now();
   await log(`${job.gutenbergId} ${job.chapterId} ${job.chapterTitle}`);
-  let text = usable?.text ?? (await rewrite(job));
+  let text = usable?.text && usable.text.length >= job.originalText.length * 0.15
+    ? usable.text
+    : await rewrite(job);
   if (!text) {
     await log(`  gave up on ${job.id}`);
     return false;
   }
   const summary = usable?.summary || (await summarize(text));
+  if (SKIP_JUDGE) {
+    await save(job, text, summary, provisionalCheck(summary));
+    await fs.rm(path.join(STATE_DIR, "progress", `${job.id}.json`), { force: true });
+    await log(`  SAVED length=${(text.length / job.originalText.length).toFixed(2)} in ${Math.round((Date.now() - started) / 1000)}s`);
+    return true;
+  }
   let check = usable?.cefrCheck && usable.cefrCheck.judgeModel !== "provisional" ? usable.cefrCheck : await judge(job.chapterTitle, text);
   await save(job, text, summary, check);
   for (let round = 1; round <= MAX_FIX_ROUNDS && !passed(check); round += 1) {
@@ -357,9 +390,36 @@ async function listFiles(dir: string): Promise<string[]> {
   return (await fs.readdir(dir).catch(() => [] as string[])).filter((n) => n.endsWith(".json")).sort();
 }
 
+function toKey(text: string): string {
+  return text.replace(/\s+/g, " ").trim();
+}
+
+async function prepareJobs(gutenbergId: number): Promise<void> {
+  const result = spawnSync(
+    process.execPath,
+    [
+      "./node_modules/tsx/dist/cli.mjs",
+      "scripts/prepare-completion-batch.ts",
+      "--levels",
+      "b2",
+      String(gutenbergId),
+    ],
+    {
+      cwd: ROOT,
+      env: { ...process.env, COMPLETION_BATCH_DIR: path.join(BATCHES, String(gutenbergId)) },
+      stdio: "inherit",
+    },
+  );
+  if (result.status !== 0) throw new Error(`prepare failed for ${gutenbergId}`);
+}
+
 async function loadJobs(entry: ManifestEntry, slug: string): Promise<GrokTaskJob[]> {
   const dir = path.join(BATCHES, String(entry.gutenbergId), "jobs");
   let names = await listFiles(dir);
+  if (names.length === 0) {
+    await prepareJobs(entry.gutenbergId);
+    names = await listFiles(dir);
+  }
   const out = path.join(OUT, slug, "b2");
   if (names.length === 0) {
     const split = await readJson<Split>(path.join(STATE_DIR, "splits", `${entry.gutenbergId}.json`));
@@ -391,11 +451,19 @@ async function loadJobs(entry: ManifestEntry, slug: string): Promise<GrokTaskJob
   }
   const jobs = (await Promise.all(names.map((n) => readJson<GrokTaskJob>(path.join(dir, n))))).filter((j): j is GrokTaskJob => !!j);
   jobs.sort((a, b) => a.chapterIndex - b.chapterIndex);
-  const expected = new Map(jobs.map((j) => [`${j.chapterId}.json`, j.originalText]));
+  const source = await fs.readFile(path.join(SOURCES, String(entry.gutenbergId), "text.txt"), "utf8");
+  const expected = new Map(
+    splitIntoChapters(source).map(({ index, text }) => [
+      `ch-${String(index + 1).padStart(2, "0")}.json`,
+      preserveParagraphs(text),
+    ]),
+  );
+  for (const job of jobs) expected.set(`${job.chapterId}.json`, job.originalText);
   const stale: string[] = [];
   for (const name of await listFiles(out)) {
     const chapter = await readJson<Chapter>(path.join(out, name));
-    if (!expected.has(name) || chapter?.originalText !== expected.get(name)) stale.push(name);
+    const original = expected.get(name);
+    if (original === undefined || toKey(chapter?.originalText ?? "") !== toKey(original)) stale.push(name);
   }
   if (stale.length) {
     await fs.cp(out, path.join(STATE_DIR, "backup", slug), { recursive: true, force: false });
@@ -405,8 +473,15 @@ async function loadJobs(entry: ManifestEntry, slug: string): Promise<GrokTaskJob
 }
 
 async function processBook(entry: ManifestEntry, slug: string): Promise<void> {
-  if ((await getCompleteLevels({ slug, gutenbergId: entry.gutenbergId, levels: ["b2"] })).length &&
-      (await Promise.all((await listFiles(path.join(OUT, slug, "b2"))).map((n) => readJson<Chapter>(path.join(OUT, slug, "b2", n))))).every((c) => passed(c?.cefrCheck))) {
+  const completeAlready = (await getCompleteLevels({ slug, gutenbergId: entry.gutenbergId, levels: ["b2"] })).length > 0;
+  const judgedAlready = (
+    await Promise.all(
+      (await listFiles(path.join(OUT, slug, "b2")).catch(() => [] as string[])).map((n) =>
+        readJson<Chapter>(path.join(OUT, slug, "b2", n)),
+      ),
+    )
+  ).every((c) => passed(c?.cefrCheck));
+  if (completeAlready && (SKIP_JUDGE || judgedAlready)) {
     return;
   }
   const jobs = await loadJobs(entry, slug);
@@ -435,30 +510,35 @@ async function processBook(entry: ManifestEntry, slug: string): Promise<void> {
   for (const job of failed) if (!(await processJob(job))) retry.push(job);
   failed = retry;
   const complete = (await getCompleteLevels({ slug, gutenbergId: entry.gutenbergId, levels: ["b2"] })).length > 0;
-  spawnSync(process.execPath, ["./node_modules/tsx/dist/cli.mjs", "scripts/sync-books-to-app.ts"], { cwd: ROOT, stdio: "ignore" });
+  if (!SKIP_JUDGE) {
+    spawnSync(process.execPath, ["./node_modules/tsx/dist/cli.mjs", "scripts/sync-books-to-app.ts"], { cwd: ROOT, stdio: "ignore" });
+  }
   await log(complete && !failed.length ? `BOOK DONE ${slug}` : `BOOK INCOMPLETE ${slug}: ${failed.map((j) => j.chapterId).join(", ") || "coverage"}`);
 }
 
 async function main(): Promise<void> {
   await ensureDir(path.dirname(LOG_FILE));
-  const [cmd, ...args] = process.argv.slice(2);
+  const args = process.argv.slice(2).filter((arg) => arg !== "--skip-judge");
+  const [cmd, ...rest] = args;
   if (cmd === "sample") {
-    for (const file of args) {
+    for (const file of rest) {
       const job = (await readJson<GrokTaskJob>(file))!;
       const started = Date.now();
       const text = await rewrite(job);
       if (!text) { console.log(`${job.id} FAILED`); continue; }
-      const check = await judge(job.chapterTitle, text);
-      console.log(`${job.id} ${Math.round((Date.now() - started) / 1000)}s len=${(text.length / job.originalText.length).toFixed(2)} overlap=${overlap(job.originalText, text).toFixed(2)} ${check.approvalPct} ${check.verdict}\n${await summarize(text)}\n${text.slice(0, 500)}\n`);
-      await fs.writeFile(`/tmp/gro/sample-${job.gutenbergId}.txt`, text);
+      const judged = SKIP_JUDGE ? "skip-judge" : await judge(job.chapterTitle, text).then((check) => `${check.approvalPct} ${check.verdict}`);
+      console.log(`${job.id} ${Math.round((Date.now() - started) / 1000)}s len=${(text.length / job.originalText.length).toFixed(2)} overlap=${overlap(job.originalText, text).toFixed(2)} ${judged}\n${await summarize(text)}\n${text.slice(0, 500)}\n`);
     }
     return;
   }
-  const ids = ((await readJson<number[]>(path.join(STATE_DIR, "queue.json"))) ?? []);
+  const cliIds = args.filter((arg) => /^\d+$/.test(arg)).map(Number);
+  const ids = cliIds.length
+    ? cliIds
+    : ((await readJson<number[]>(path.join(STATE_DIR, "queue.json"))) ?? []);
   const manifest = await readJson<Manifest>(MANIFEST_PATH);
   const dirs = await fs.readdir(OUT);
   const poetry = await loadPoetryGutenbergIds();
-  await log(`START model=${MODEL} books=${ids.join(",")}`);
+  await log(`START model=${MODEL} skipJudge=${SKIP_JUDGE} books=${ids.join(",")}`);
   try {
     for (const id of ids) {
       const entry = manifest?.entries.find((e) => e.gutenbergId === id);
