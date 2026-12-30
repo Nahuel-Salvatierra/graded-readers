@@ -9,12 +9,67 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 60,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The church is a serene and empty space, but outside, life is being lived and shaped by individuals with their own unique talents and struggles.",
-    "checkedAt": "2026-12-30T08:58:24.783Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'Canopies' is a hard word in an unclear image.",
+        "quote": "sits on a throne, surrounded by canopies",
+        "rewriteHint": "sits on a throne under a decorated cover"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Unclear what 'it' is, and it contradicts the cold interior.",
+        "quote": "The sun beats down on it, making it seem like a natural part of the landscape.",
+        "rewriteHint": "Outside, in the sun, the church seems to be part of the land."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Confusing comparison.",
+        "quote": "The floor is cracked, like a rough hillside",
+        "rewriteHint": "The floor is old, uneven and full of cracks."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Sudden change of topic with no connection.",
+        "quote": "Life is given to everyone, a blank slate of years and days.",
+        "rewriteHint": "Add a simple link from the church to the people who build things with their lives."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Unclear idea of the 'least successful' person.",
+        "quote": "But the person who is least successful is the one who is lost in thought",
+        "rewriteHint": "The one who achieves least is the person who only dreams."
+      }
+    ],
+    "mustKeep": [
+      "Red light from the church windows",
+      "Quiet, cold aisles",
+      "The golden statue of the Virgin of the Pillar",
+      "Only a few people around her",
+      "Grey, worn stone walls",
+      "Life is a blank slate that people shape with their talents",
+      "The dreamer who only imagines a perfect work achieves least"
+    ],
+    "doNot": [
+      "do not add new metaphors",
+      "do not lengthen OK sentences",
+      "no contradictory images"
+    ],
+    "summary": "Grammar is manageable, but the first paragraph has confusing images (the sun beating inside a chilly church, the floor like a hillside) and the text jumps to life and art without a link. Make the description consistent and connect the two parts.",
+    "checkedAt": "2026-12-30T17:04:38.118Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,68 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Jerry, a kind cab driver, helps a young woman and her sick child to the hospital, then takes a wealthy lady to Paddington Station, where they catch up on old times.",
-    "checkedAt": "2026-12-30T13:41:19.184Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Jerry is already the main character; this introduces him as new.",
+        "quote": "said Jerry, a kind-looking cab driver",
+        "rewriteHint": "said Jerry."
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "The questions are hers, not the narrator's about her.",
+        "quote": "After asking her a few questions, she said",
+        "rewriteHint": "After asking Jerry a few questions, she said"
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "'Mary' appears without saying she is Polly.",
+        "quote": "hear all about Mary and the children",
+        "rewriteHint": "hear all about Polly (Mary) and the children"
+      },
+      {
+        "index": 56,
+        "ok": false,
+        "issue": "'move down the hill' is unclear, and Captain is a horse, not a man.",
+        "quote": "have to leave his home and move down the hill",
+        "rewriteHint": "I never thought Captain, a wonderful old horse, would have to leave us."
+      },
+      {
+        "index": 58,
+        "ok": false,
+        "issue": "'had taken a group of horses' is wrong for a cab job.",
+        "quote": "had taken a group of horses",
+        "rewriteHint": "had taken some passengers"
+      },
+      {
+        "index": 15,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Jerry takes the woman and sick child to hospital for free",
+      "two men try to take the cab and Jerry outsmarts them",
+      "Polly's former mistress recognises Jerry",
+      "her worry about Jerry's cough and health",
+      "offer of another job",
+      "five shillings for each child",
+      "Captain's accident story: a brewer's cart out of control"
+    ],
+    "doNot": [
+      "do not reintroduce known characters",
+      "explain that Mary is Polly",
+      "do not lengthen OK sentences",
+      "no new idioms"
+    ],
+    "summary": "Sentences are mostly at B2, but several things confuse the reader: Jerry is introduced again as a stranger, the lady is said to answer questions she is really asking, Polly is suddenly called Mary without explanation, and the story about Captain begins with unclear wording. Fix these points.",
+    "checkedAt": "2026-12-30T17:04:37.888Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

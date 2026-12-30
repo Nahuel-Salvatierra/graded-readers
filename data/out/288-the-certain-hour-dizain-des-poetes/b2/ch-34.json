@@ -9,12 +9,64 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 54,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A playwright reflects on a conversation with a woman who criticized his writing, inspiring him to create a new story about a peaceful island.",
-    "checkedAt": "2026-12-30T15:24:44.831Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "The quoted line says 'will', but he then asks to change 'shall' to 'will'.",
+        "quote": "will last longer than this powerful poem",
+        "rewriteHint": "Quote it with 'shall outlive', or remove the grammar complaint."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Unfinished sentence.",
+        "quote": "And so,",
+        "rewriteHint": "Delete it."
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'a master with words today, but nothing more' is unclear.",
+        "quote": "Not even for you, who are a master with words",
+        "rewriteHint": "'Even you, with all your fine words, have nothing more to say.'"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Meaningless reply.",
+        "quote": "Don't you try to be more than you are",
+        "rewriteHint": "'Do you really think I am a great example, even for a moment?'"
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "'deadline for dinner' is odd modern wording.",
+        "quote": "thinking about the deadline for dinner",
+        "rewriteHint": "'he knew that dinner would soon be ready.'"
+      }
+    ],
+    "mustKeep": [
+      "the woman regrets her poet",
+      "she recites his sonnet line",
+      "he criticises its sound",
+      "she loved him and leaves",
+      "the play about a deserted island",
+      "'We're made of the same stuff as dreams'",
+      "dinner and a gift for Judith",
+      "the storm he writes"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new idioms",
+      "do not add new plot events"
+    ],
+    "summary": "The second half is fairly clear, but the dialogue at the start is broken: a sentence is left unfinished, the complaint about 'shall' does not match the quoted line, and one reply is meaningless. Repair these and keep the writing scene.",
+    "checkedAt": "2026-12-30T17:04:37.929Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

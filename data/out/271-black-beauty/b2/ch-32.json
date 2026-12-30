@@ -9,12 +9,78 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "York, the head groom, is reluctant to stand up to his mistress's demands, and the horses suffer as a result, with some being mistreated and others being ridden too tightly.",
-    "checkedAt": "2026-12-30T13:15:09.544Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'washing my hands of it' is an idiom",
+        "quote": "so I'm washing my hands of it",
+        "rewriteHint": "so I won't do anything more about it"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'hock' is horse jargon",
+        "quote": "the spot above my hock",
+        "rewriteHint": "the spot on my back leg"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Wrong meaning: Max is pulling a carriage",
+        "quote": "always used to being ridden tightly",
+        "rewriteHint": "used to wearing a very tight rein"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Sentence makes no sense",
+        "quote": "Are you tired of riding me?",
+        "rewriteHint": "Are you tired of your good Black Auster?"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Lady Anne wrongly refers to herself as the horse",
+        "quote": "letting you ride me for a change",
+        "rewriteHint": "letting you ride him for a change"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'high-strung' is above B2",
+        "quote": "she was a bit high-strung",
+        "rewriteHint": "she was a bit nervous"
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "York",
+      "Lord W----",
+      "Ginger becomes a riding horse",
+      "Max",
+      "the harm of the tight rein",
+      "Lady Anne",
+      "the narrator named Black Auster",
+      "Lizzie",
+      "Mr. Blantyre",
+      "saddles are swapped"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no extra idioms",
+      "keep horse narrator"
+    ],
+    "summary": "Most sentences are B2, but the final exchange is wrong: Blantyre and Lady Anne speak as if she were the horse, which makes no sense. One line also says Max was used to being ridden when he was in a carriage. Fix these meaning errors and simplify a few words.",
+    "checkedAt": "2026-12-30T17:04:37.861Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

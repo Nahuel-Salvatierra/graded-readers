@@ -14,12 +14,65 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "William Shakespeare, struggling with writer's block and financial pressures, is visited by a mysterious woman who criticizes his recent work and brings back memories of his past.",
-    "checkedAt": "2026-12-30T15:19:56.628Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "The quotation appears without saying it is from a play.",
+        "quote": "\"My magic is gone,\" he wrote",
+        "rewriteHint": "'At the end of his last play, he wrote these lines:'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Modern business language is confusing for 1609.",
+        "quote": "box office figures for the last quarter",
+        "rewriteHint": "'a note on the desk showed that the plays had earned little money.'"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Informal modern phrase.",
+        "quote": "he was getting into the zone",
+        "rewriteHint": "'he was starting to concentrate'"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "The reply is illogical.",
+        "quote": "even now they say I didn't. I'm not even sure if I did",
+        "rewriteHint": "'People thought I was going to die, and sometimes I feel that a part of me did die.'"
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "The story switches to 'you'.",
+        "quote": "Her dark eyes seemed to bore into you",
+        "rewriteHint": "'Her dark eyes seemed to look deep into him'"
+      }
+    ],
+    "mustKeep": [
+      "The Tempest epilogue by William Shakespeare",
+      "1609, shareholder in the Globe",
+      "garden with peach tree",
+      "Montaigne's ideas on a utopia",
+      "tall dark-haired woman",
+      "their old quarrel and his illness",
+      "£30 profit",
+      "he is now a respectable family man"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no modern business jargon",
+      "no new idioms",
+      "do not add new plot events"
+    ],
+    "summary": "The garden scene is mostly B2, but the opening jumps between an essay, an epilogue quotation and the story without clear links, and the writer's reply about falling out and dying makes no sense. Make the transitions and that reply clear and remove modern business language.",
+    "checkedAt": "2026-12-30T17:04:37.925Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

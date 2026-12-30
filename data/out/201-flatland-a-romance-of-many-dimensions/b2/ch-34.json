@@ -18,12 +18,53 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 71,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The protagonist attacks the Stranger, but the Stranger uses his ability to see inside objects to evade the attack and eventually convince the protagonist of his theory.",
-    "checkedAt": "2026-12-30T07:54:43.763Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'Moving my inside' is very hard to picture.",
+        "quote": "create by moving my inside in an upward direction",
+        "rewriteHint": "Say 'by moving my whole square upwards'."
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "The order of events is confusing: this comes after the narrator has already attacked.",
+        "quote": "he decided to use force instead",
+        "rewriteHint": "Say 'He had tried words, but now he had to defend himself.'"
+      },
+      {
+        "index": 51,
+        "ok": false,
+        "issue": "Sudden change to 'Now he was...' without showing that the Sphere is speaking is confusing.",
+        "quote": "Now he was in the cupboard",
+        "rewriteHint": "Put it in the Sphere's direct speech: 'Now I am in the cupboard.'"
+      }
+    ],
+    "mustKeep": [
+      "The Sphere",
+      "The narrator (a Square)",
+      "Cube with eight corners and six sides",
+      "Narrator attacks the Sphere",
+      "Sphere takes a tablet from the locked cupboard",
+      "Sphere describes seeing inside places from above",
+      "Sphere offers to touch the narrator's stomach"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add idioms",
+      "keep the number sequences"
+    ],
+    "summary": "The language is largely B2 and easy to follow. A few spots are awkward: the sentence about deciding to use force after the attack, and a sudden tense change in the cupboard scene. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.719Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

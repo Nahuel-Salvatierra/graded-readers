@@ -9,12 +9,79 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The twins, Luigi and Angelo, are invited to a pro-rum meeting where they are unexpectedly elected as members, causing Angelo to decline due to his non-drinking status.",
-    "checkedAt": "2026-12-30T12:14:55.169Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Contradictory and confusing explanation of Angelo's drinking habits.",
+        "quote": "Angelo sometimes didn't drink at all - it was just a good idea to be a non-drinker sometimes",
+        "rewriteHint": "In fact, at that time Angelo did not drink at all, because he thought it was better for him."
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'tail-end of the procession' is less common.",
+        "quote": "just as the tail-end of the procession",
+        "rewriteHint": "just as the last people in the parade"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'carried unanimously' is formal and hard.",
+        "quote": "the vote was carried unanimously",
+        "rewriteHint": "everyone voted yes"
+      },
+      {
+        "index": 49,
+        "ok": false,
+        "issue": "'cat-calls' is above B2.",
+        "quote": "the music and the cat-calls",
+        "rewriteHint": "the music and the shouting"
+      },
+      {
+        "index": 52,
+        "ok": false,
+        "issue": "The shout makes no sense: it is unclear who should keep quiet and who the 'human chatterbox' is.",
+        "quote": "I move that he keeps quiet and lets this human chatterbox finish speaking",
+        "rewriteHint": "Make it a clear joke against the twins, for example: 'I suggest that one half of this double man sits down and lets the other half drink!'"
+      },
+      {
+        "index": 58,
+        "ok": false,
+        "issue": "'footlights' is a rare theatre word.",
+        "quote": "flying over the footlights",
+        "rewriteHint": "flying off the stage"
+      }
+    ],
+    "mustKeep": [
+      "John Buckstone, Irish local politician",
+      "Meeting of the pro-rum group, the Sons of Liberty",
+      "Twins Luigi and Angelo",
+      "Tom Driscoll goes with them",
+      "Twins are voted members",
+      "Angelo refuses to drink because he is a non-drinker",
+      "The decision cannot be changed until the next meeting",
+      "The crowd toasts Angelo and sings",
+      "Tom gets drunk and interrupts",
+      "Tom mocks the twins",
+      "Luigi kicks Tom off the platform into the front row"
+    ],
+    "doNot": [
+      "Do not lengthen clear sentences",
+      "Do not remove the song or the kick",
+      "Avoid rare words",
+      "Do not add new events"
+    ],
+    "summary": "Language level is mostly good B2 narrative. Fix the confused sentence about Angelo not drinking, the meaningless line Tom shouts (and make clear it insults the twins), and a few harder words such as 'tail-end', 'cat-calls', 'carried unanimously' and 'footlights'. Keep the other sentences.",
+    "checkedAt": "2026-12-30T17:04:37.556Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

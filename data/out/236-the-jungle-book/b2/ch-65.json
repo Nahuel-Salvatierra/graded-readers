@@ -9,12 +9,34 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Children of a camp are forced to march to war, carrying heavy loads, with men alongside them who are equally uncertain about their purpose.",
-    "checkedAt": "2026-12-30T11:47:50.634Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Odd: the speakers are animals already",
+        "quote": "Some of us are treated like animals",
+        "rewriteHint": "Say 'Some of us carry heavy loads'."
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "children of the camp",
+      "each serves in their own way",
+      "long line across the plain",
+      "the men cannot explain why they march"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Clear B2 language. One line is odd because the speakers are animals.",
+    "checkedAt": "2026-12-30T17:04:37.797Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

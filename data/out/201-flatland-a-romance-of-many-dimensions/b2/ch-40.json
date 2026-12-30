@@ -18,12 +18,70 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 60,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator, a resident of Flatland, attempts to convince a sphere that higher-dimensional beings can enter and exit closed rooms, and is eventually returned to his home after being propelled through space.",
-    "checkedAt": "2026-12-30T08:00:20.814Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'Higher-dimensional offspring' and 'bounding cubes' are very hard.",
+        "quote": "eight bounding cubes",
+        "rewriteHint": "Say 'the new shape made from a cube must have eight cubes as its sides.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'The people in your country' and 'just like you entered mine' are confusingly addressed.",
+        "quote": "people in your country had witnessed beings",
+        "rewriteHint": "Say 'I asked him if people in Spaceland had ever seen beings like this.'"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Mixes reported and direct speech.",
+        "quote": "So, I should stop wasting time and let's get back",
+        "rewriteHint": "Say 'So I should stop wasting time and get back to work.'"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "Dense sentence with 'perimeter'.",
+        "quote": "eight solid cubes as its perimeter",
+        "rewriteHint": "Say 'eight cubes around it'."
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "Quotation marks are not closed and narration is inside the speech.",
+        "quote": "I don't know how long I would have continued",
+        "rewriteHint": "Close the speech before this sentence."
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "'Propelled me' is difficult.",
+        "quote": "This sudden movement propelled me through space",
+        "rewriteHint": "Say 'This pushed me through space.'"
+      }
+    ],
+    "mustKeep": [
+      "Sequence 2, 4, 6 and eight bounding cubes",
+      "Narrator asks about beings entering closed rooms",
+      "The Sphere admits such reports exist",
+      "Narrator talks about higher and higher dimensions",
+      "The Sphere threatens him",
+      "A crash sends him down to Flatland",
+      "He tells his wife he fell through the trap-door"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "keep the number sequences"
+    ],
+    "summary": "The story is understandable, but there are long, dense passages, hard geometry vocabulary, confused reported speech and a very long speech with unclear quotation marks. Simplify and split these; keep the clear ending.",
+    "checkedAt": "2026-12-30T17:04:37.724Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

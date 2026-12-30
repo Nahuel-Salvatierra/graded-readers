@@ -14,12 +14,52 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 80,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Astok, the Prince of Dusar, kidnaps Thuvia of Ptarth, intending to hand her over to his father, but his father's sinister plan to hide her in Dusar and silence her is revealed.",
-    "checkedAt": "2026-12-30T10:30:45.839Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'Mate with a white ape' is strange and crude for learners.",
+        "quote": "I'd rather mate with a white ape",
+        "rewriteHint": "I'd rather marry a white ape!"
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "Garbled: she was taken by his people, not from them.",
+        "quote": "since she was taken from your people at Aaanthor",
+        "rewriteHint": "since your people saw where she was taken at Aaanthor"
+      },
+      {
+        "index": 22,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Thuvia of Ptarth",
+      "Astok, Prince of Dusar",
+      "Nutus, Jeddak of Dusar",
+      "war fleets of Helium, Ptarth and Kaol",
+      "Thuvia learns Carthoris is innocent",
+      "she rejects Astok",
+      "she is hidden in the east tower",
+      "Astok does not tell his father the truth",
+      "Nutus orders him to bring her secretly"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Clear B2 narration and dialogue with a logical sequence. One sentence about where the girl was taken is garbled. Leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:38.173Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

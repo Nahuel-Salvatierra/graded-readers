@@ -14,12 +14,67 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 71,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Carthoris navigates a dark tunnel, fighting off two banths, and finally emerges into a beautiful valley where he finds a dead thoat and a surviving banth.",
-    "checkedAt": "2026-12-30T10:02:45.050Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Long, unclear description of the route.",
+        "quote": "leading straight, from where he had entered beneath the side of the rock",
+        "rewriteHint": "The tunnel went straight from the entrance towards the high cliffs."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Two pairs of eyes, then only one beast with 'their gazes'.",
+        "quote": "As their gazes met, the beast let out a blood-curdling roar",
+        "rewriteHint": "When he looked into the nearest eyes, that beast gave a terrible roar"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'Glowing orbs' and 'hurtled' are literary.",
+        "quote": "striking one of the glowing orbs",
+        "rewriteHint": "hitting one of its shining eyes"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Confusing: it is unclear who misjudged and why he was at risk.",
+        "quote": "He had misjudged the distance, and the beast had missed him by a hair's breadth.",
+        "rewriteHint": "The beast had misjudged the distance and missed him by very little."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'Sward' is archaic.",
+        "quote": "covered in a vibrant red sward",
+        "rewriteHint": "covered in bright red grass"
+      }
+    ],
+    "mustKeep": [
+      "Carthoris is in a dark tunnel under the cliffs",
+      "There is a banth ahead and one behind",
+      "He blinds the attacking banth with his sword",
+      "The banth rushes past him",
+      "He comes out into a beautiful moonlit valley",
+      "A banth stands over a dead thoat",
+      "The blinded banth runs around the valley",
+      "He wonders who killed the thoat"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add metaphors"
+    ],
+    "summary": "Short sentences and clear action at B2. A few points are confusing: two pairs of eyes but one beast, how the banth missed him, and the long path description. Clarify these and leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.140Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

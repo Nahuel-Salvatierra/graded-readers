@@ -14,12 +14,71 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 45,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Jack seems uncomfortable with the praise of others, and his wife hints that his decision to stop painting may be due to Victor Grindle's rising fame.",
-    "checkedAt": "2026-12-30T08:45:22.439Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Specialist term in capitals.",
+        "quote": "the FAMILLE-VERTE vases",
+        "rewriteHint": "the green Chinese vases"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Hard word.",
+        "quote": "into her boudoir",
+        "rewriteHint": "into her private sitting room"
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Specialist term in capitals.",
+        "quote": "pushed aside a JARDINIÈRE",
+        "rewriteHint": "moved a large flower pot"
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "The comparison with other portraits is garbled.",
+        "quote": "It was the first one I'd had to squint to see",
+        "rewriteHint": "His portraits usually had the best place, so it was strange to see one hidden."
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "Makes no sense.",
+        "quote": "her face a blank canvas, and she seemed to be letting Jack's artistic flaws shine through",
+        "rewriteHint": "Mrs. Gisburn stood proudly in front of it, not noticing its faults."
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "Contradicts the story: this should be a portrait of Mrs. Gisburn.",
+        "quote": "It showed a man with bulging muscles and congested veins",
+        "rewriteHint": "Describe his wife's portrait, with too much attention to small details."
+      }
+    ],
+    "mustKeep": [
+      "Jack dislikes people's flattery",
+      "Victor Grindle is the new favourite",
+      "Mrs. Gisburn says he need not paint",
+      "He sent away all his pictures except her portrait",
+      "They go to see the portrait",
+      "A painting was destroyed",
+      "Jack walks in"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Do not use capitals for foreign terms",
+      "No unexplained art words",
+      "Do not add new events"
+    ],
+    "summary": "The start is fine, but the portrait scene is incoherent: it is meant to be Mrs. Gisburn's portrait, yet the text describes a man with huge muscles, says her face is a blank canvas, and the sentence about squinting makes no sense. French art terms in capitals also need replacing. Rewrite the last part clearly.",
+    "checkedAt": "2026-12-30T17:04:38.094Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

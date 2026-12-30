@@ -14,12 +14,84 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Maria, a 26-year-old woman with a vivid imagination, falls in love with Darnford while they are both imprisoned in a dark and foreboding place.",
-    "checkedAt": "2026-12-30T09:09:26.656Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Unclear wording.",
+        "quote": "Those who are content with everyday life and don't idealize",
+        "rewriteHint": "Say in two short sentences what mistake dreamers and practical people make."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Very confusing description of the kiss.",
+        "quote": "he took a half-consenting, half-reluctant kiss",
+        "rewriteHint": "Say 'and he kissed her gently, while she seemed both willing and shy'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Contradicts what comes before.",
+        "quote": "He was only hesitant because of his modesty",
+        "rewriteHint": "Delete."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Strange, unclear idea.",
+        "quote": "if he could ever change and be a bad person",
+        "rewriteHint": "Say 'and he hoped he would never hurt her'."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Wrong name: the couple is Maria and Darnford.",
+        "quote": "Maria and Jemima were completely absorbed",
+        "rewriteHint": "Say 'Maria and Darnford'."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'surreal' is modern and advanced.",
+        "quote": "It was almost surreal",
+        "rewriteHint": "Say 'It seemed strange'."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'not just a suspect' does not fit Jemima.",
+        "quote": "treated like a person, not just a suspect",
+        "rewriteHint": "Say 'treated like a human being'."
+      },
+      {
+        "index": 7,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Maria is 26, sensitive and imaginative",
+      "she imagines Darnford as a perfect hero",
+      "Pygmalion comparison",
+      "Jemima often interrupts",
+      "Maria hides her love",
+      "Maria and Darnford kiss",
+      "Maria says she is a married woman and will tell her story",
+      "Jemima is moved and feels happy",
+      "Jemima decides to tell her own story"
+    ],
+    "doNot": [
+      "do not mix up Jemima and Darnford",
+      "do not add new plot events",
+      "do not lengthen OK sentences",
+      "no abstract or poetic lines"
+    ],
+    "summary": "Much of the vocabulary is B2, but there is a serious name error near the end, where Maria and Jemima are described as the loving couple instead of Maria and Darnford. The kiss scene and several abstract lines are also confusing. Fix those and keep the description of Maria's character.",
+    "checkedAt": "2026-12-30T17:04:37.613Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -9,12 +9,60 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "In Flatland, the government maintains control through a combination of physical and social manipulation, using the \"Law of Compensation\" to prevent rebellions.",
-    "checkedAt": "2026-12-30T05:51:18.390Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Repetitive and clumsy wording.",
+        "quote": "follow leaders who would lead them in rebellious actions",
+        "rewriteHint": "'follow leaders into a rebellion'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'Art' here means medical skill, which learners will misread.",
+        "quote": "The government also uses art to maintain order.",
+        "rewriteHint": "'The government also uses medical science to keep order.'"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'Kept on standby' and 'brethren' are above B2.",
+        "quote": "their more regular brethren",
+        "rewriteHint": "'their more regular brothers, who are ready to act for the Chief Circle'"
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Confusing: a back that is 'almost invisible, like an inanimate object' is not a clear comparison.",
+        "quote": "her back is almost invisible, like an inanimate object",
+        "rewriteHint": "'her back is very dim and looks like a dead object, so it is hard to see'"
+      }
+    ],
+    "mustKeep": [
+      "regular child of irregular parents is adopted and separated",
+      "rare successes keep the poor hopeful",
+      "Law of Compensation prevents rebellion",
+      "doctors make rebel leaders regular or put them in State Hospitals",
+      "120 major and 235 smaller rebellions",
+      "women are like needles",
+      "a woman can be almost invisible"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not soften the satire"
+    ],
+    "summary": "Mostly clear B2 with a logical structure. A few phrases are misleading ('art', the woman's back) or repetitive. Make small local fixes only.",
+    "checkedAt": "2026-12-30T17:04:37.679Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

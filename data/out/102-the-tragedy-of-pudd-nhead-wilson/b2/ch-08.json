@@ -9,12 +9,79 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 45,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A group of slaves, including Roxana, are accused of theft by their master, Mr. Driscoll, but ultimately confess and are spared punishment.",
-    "checkedAt": "2026-12-30T11:53:24.010Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "She never takes the money, so 'done this out of duty' and 'sorry' make no sense.",
+        "quote": "Roxana had done this out of a sense of duty",
+        "rewriteHint": "Say: Roxana was still a little sorry that she could not take it."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Contradicts the previous events and uses hard wording.",
+        "quote": "one that wouldn't set a precedent",
+        "rewriteHint": "Say: She decided to be good only for a short time."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Repeats the previous paragraph.",
+        "quote": "They'd steal small things, like a thimble",
+        "rewriteHint": "Merge the two paragraphs and list the things once."
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "The deacon is introduced with no context.",
+        "quote": "The colored deacon was no exception",
+        "rewriteHint": "Say: Even an important man at their church did this."
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Confusing description of how chickens were stolen.",
+        "quote": "warming up a plank to make it comfortable",
+        "rewriteHint": "Say: They put a warm board near a cold chicken, and when it stepped onto it, they took it."
+      },
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "Formal, difficult word.",
+        "quote": "their hands raised in supplication",
+        "rewriteHint": "Say: and raised their hands to beg."
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "'Spare your lives' is wrong: their lives were not threatened.",
+        "quote": "I'll spare your lives",
+        "rewriteHint": "Say: I will not send you down the river."
+      }
+    ],
+    "mustKeep": [
+      "Mr. Driscoll demands the thief's name",
+      "all are guilty except Roxana",
+      "Roxana's religious awakening at church",
+      "she is tempted by money on the desk",
+      "threat to sell them down the river",
+      "three confess and beg for mercy",
+      "Driscoll does not sell them down the river",
+      "he writes about it in his diary"
+    ],
+    "doNot": [
+      "do not repeat information",
+      "do not lengthen OK sentences",
+      "no rare words",
+      "keep clear who does each action"
+    ],
+    "summary": "The language is often simple, but the story of Roxana and the money is incoherent, and the description of the slaves' small thefts is repeated many times with a confusing chicken passage. Rewrite those parts; the confession scene is mostly clear.",
+    "checkedAt": "2026-12-30T17:04:37.527Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

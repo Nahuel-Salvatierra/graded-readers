@@ -14,12 +14,62 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 60,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The Sphere, a being from a higher dimension, uses analogy to explain complex concepts to a Flatlander mathematician, who struggles to understand.",
-    "checkedAt": "2026-12-30T07:53:37.480Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "The logic is reversed and unclear.",
+        "quote": "But as a skilled mathematician in Flatland",
+        "rewriteHint": "Say 'It would be simple for a mathematician from Space, but it was hard for me.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Refers to a diagram that is not in the text.",
+        "quote": "as shown in the diagram",
+        "rewriteHint": "Remove the reference to the diagram."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'Grasp the underlying causes' is formal and abstract.",
+        "quote": "couldn't grasp the underlying causes",
+        "rewriteHint": "Say 'I couldn't understand why this happened.'"
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "Confusing: the narrator wants to send the Sphere 'into space', which contradicts the sense.",
+        "quote": "get rid of the Sphere and send him into space",
+        "rewriteHint": "Say 'I wanted the Sphere to go away.'"
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "'Ends' for a square is unclear; corners are meant.",
+        "quote": "One Line creates a Square with four ends",
+        "rewriteHint": "Say 'four corner points'."
+      }
+    ],
+    "mustKeep": [
+      "The Sphere",
+      "The narrator, a mathematician",
+      "The Sphere leaves and returns, his section changing size",
+      "Analogy argument: point, line, square, solid",
+      "Moving 'upwards, not northward'",
+      "1, 2, 4 ends"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not change the order of the analogy",
+      "no idioms"
+    ],
+    "summary": "Most sentences are B2, but some are illogical: the 'simple' language that a skilled mathematician finds hard, a diagram that is not there, and 'send him into space'. Fix these and leave the clear question-and-answer dialogue alone.",
+    "checkedAt": "2026-12-30T17:04:37.717Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

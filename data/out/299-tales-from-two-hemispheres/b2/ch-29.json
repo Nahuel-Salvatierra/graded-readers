@@ -18,12 +18,61 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 80,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Brita, a woman with a troubled past, struggles to balance her guilt and anxiety with her love for her son, Thomas, as he grows into a confident young man.",
-    "checkedAt": "2026-12-30T14:16:04.326Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'atone' is above B2.",
+        "quote": "to atone for her past mistakes",
+        "rewriteHint": "to make up for her past mistakes"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'fleeting' is above B2.",
+        "quote": "a fleeting sense of happiness",
+        "rewriteHint": "a short moment of happiness"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "The abstract struggle with questions is hard to follow.",
+        "quote": "wrestle with them, and eventually, she would be defeated",
+        "rewriteHint": "She tried to answer them. Sometimes she failed, but she always tried again."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Brita",
+      "Thomas",
+      "Brita rarely shows affection openly",
+      "She feels guilt about her past",
+      "She buys land and sells it for five thousand dollars in 1859",
+      "Thomas does well at school",
+      "He works as a clerk for a lumber merchant",
+      "Brita stops working",
+      "At nineteen Thomas asks about his father",
+      "Brita answers that God is his father",
+      "Thomas accepts her wish"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no poetic metaphors"
+    ],
+    "summary": "Mostly clear B2 prose. The early paragraphs have some abstract language and C1 words ('atone', 'fleeting'); the later narrative is very accessible. Only simplify those spots.",
+    "checkedAt": "2026-12-30T17:04:38.008Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

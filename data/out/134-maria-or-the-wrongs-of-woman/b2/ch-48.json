@@ -18,12 +18,71 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 56,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator, a woman in trouble, hides in an apartment and seeks help from her uncle's friend, who offers her money and a visit, but she remains anxious and lonely.",
-    "checkedAt": "2026-12-30T09:37:35.797Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Johnny is the landlady's son, not her brother; very confusing",
+        "quote": "if my brother Johnny knew I was in trouble",
+        "rewriteHint": "Say that the landlady's husband could use the situation against her."
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Unclear what he wants from the landlady",
+        "quote": "get what he wanted from our landlady",
+        "rewriteHint": "make trouble for the landlady"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Unclear reference",
+        "quote": "I saw an advertisement for my uncle's friend",
+        "rewriteHint": "I decided to go to my uncle's friend for help."
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Very long, dense sentence",
+        "quote": "how to avoid my husband's search without going to my uncle",
+        "rewriteHint": "Split it: He did not know what to advise. She needed to escape her husband."
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "No letter was mentioned before",
+        "quote": "but no letter arrived",
+        "rewriteHint": "but no news arrived from my uncle"
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Archaic poetry",
+        "quote": "And with thee bring thy jocund train",
+        "rewriteHint": "Remove the verse; say she sang a song about freedom."
+      }
+    ],
+    "mustKeep": [
+      "She takes a new apartment without references",
+      "She moves at night without telling the landlady",
+      "She visits her uncle's friend by taxi",
+      "He offers money and advises her to wait for a ship",
+      "The uncle may be dead",
+      "She buys books and music",
+      "She feels lonely despite freedom"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No poetry",
+      "No idioms",
+      "Do not add new characters"
+    ],
+    "summary": "Most sentences are readable, but the paragraph about 'my brother Johnny' is incoherent, some advice sentences are unclear and the unexplained song lines are too poetic. Fix these parts and keep the meeting with the uncle's friend.",
+    "checkedAt": "2026-12-30T17:04:37.649Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

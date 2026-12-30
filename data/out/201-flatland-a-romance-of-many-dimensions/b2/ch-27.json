@@ -18,12 +18,65 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The King of Lineland explains how his subjects determine their shapes by listening to the delay between two voices, but the stranger points out potential flaws in this system.",
-    "checkedAt": "2026-12-30T06:01:56.855Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Refers to Flatland although the context is Lineland.",
+        "quote": "every single person in Flatland",
+        "rewriteHint": "'every single person in Lineland'"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Very long, abstract explanation of the delay.",
+        "quote": "after a delay that would take sound 6.457 inches to cover",
+        "rewriteHint": "'The second voice arrives a little later, after travelling 6.457 inches more.'"
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "'Mightn't' is unusual and the question is long.",
+        "quote": "Mightn't such tricks cause",
+        "rewriteHint": "'Could these tricks cause trouble?'"
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "The narrator seems to answer their own request, so the dialogue makes no sense.",
+        "quote": "\"You mean, if we touch each other?\" I replied.",
+        "rewriteHint": "Give each line to the correct speaker, with the narrator suggesting that subjects could touch to check."
+      },
+      {
+        "index": 41,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "partners found through weekly singing",
+      "three voices in harmony, three births",
+      "narrator asks how shapes are known",
+      "the King is over six inches long",
+      "wives live thousands of miles away",
+      "shape measured by the delay between two voices",
+      "6.457 inches",
+      "touching is punishable by death"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not change the measurements"
+    ],
+    "summary": "Most of the text is clear B2, but the final dialogue about disguised voices and touching has the wrong speakers and cannot be followed, and the opening refers to Flatland where this kingdom is meant. Rewrite the last paragraph with clear turns and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.711Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

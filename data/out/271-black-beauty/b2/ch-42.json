@@ -14,12 +14,78 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 57,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A horse notices its groom and master are not providing adequate food, and a farmer's visit and subsequent investigation reveal the groom is stealing the horse's corn.",
-    "checkedAt": "2026-12-30T13:24:30.272Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Contradictory sentence",
+        "quote": "mixed with bran instead of oats",
+        "rewriteHint": "I got only a few oats, mixed with a lot of bran."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "No grass was mentioned and the horse lives in a stable",
+        "quote": "Although the grass I was eating was good",
+        "rewriteHint": "Although the green food was good"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Wrong speaker: the thief would not report the theft",
+        "quote": "My master's groom, who had been checking me over",
+        "rewriteHint": "The farmer, who had been checking me over"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'being stinted' is rare",
+        "quote": "make sure I wasn't being stinted",
+        "rewriteHint": "make sure I got enough"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'humbug' is unknown",
+        "quote": "he was a complete humbug",
+        "rewriteHint": "he was a complete fake"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'crupper' is jargon",
+        "quote": "my crupper was always stiff",
+        "rewriteHint": "the strap under my tail was always stiff"
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Filcher the groom",
+      "poor food and no oats",
+      "the farmer friend notices",
+      "someone is stealing the corn",
+      "the little boy with a basket",
+      "the policemen",
+      "Filcher sent to prison",
+      "the boy not found guilty",
+      "Alfred Smirk the new groom",
+      "Smirk only cares about appearances"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no extra idioms",
+      "keep horse narrator"
+    ],
+    "summary": "Sentences are mostly B2, but there are serious logic errors: the oats are mixed with bran 'instead of oats', the narrator eats grass while living in a stable, and the groom (the thief) is the one who suggests someone is stealing food, when it should be the farmer. Fix these and simplify a few rare words.",
+    "checkedAt": "2026-12-30T17:04:37.872Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

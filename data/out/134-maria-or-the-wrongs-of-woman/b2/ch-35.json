@@ -14,12 +14,83 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The author reflects on her husband's laziness and lack of effort, contrasting with her own hard work and sense of responsibility.",
-    "checkedAt": "2026-12-30T09:26:58.394Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "Very confusing legal explanation",
+        "quote": "allowed to take a tenth of his own fortune",
+        "rewriteHint": "Explain simply that the children lost their right to the money and the father could keep it."
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "The phrase makes no sense",
+        "quote": "a threat to her own behavior",
+        "rewriteHint": "she felt they judged her behaviour"
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "Suggests the sisters turned to a life of shame, then contradicts it",
+        "quote": "My sisters were no exception",
+        "rewriteHint": "Delete, or say that the sisters also felt desperate and alone."
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "Unclear place; contradicts their leaving home",
+        "quote": "They lived in a big house",
+        "rewriteHint": "Say where they worked or lived."
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "Unclear which house and why permission was needed",
+        "quote": "let her stay in a room in the house",
+        "rewriteHint": "persuade my father to let her come home"
+      },
+      {
+        "index": 51,
+        "ok": false,
+        "issue": "Hard conditional sentence with unclear logic",
+        "quote": "would have been wasted in a job like a milliner",
+        "rewriteHint": "Jobs such as making hats or dresses were considered too low for a lady."
+      },
+      {
+        "index": 52,
+        "ok": false,
+        "issue": "'This feeling' has no clear reference",
+        "quote": "I wouldn't call this feeling pride",
+        "rewriteHint": "Refusing such work was not pride, but self-respect."
+      }
+    ],
+    "mustKeep": [
+      "Society blames wives for losing their husbands' love",
+      "The untidy husband at breakfast",
+      "The narrator pays the bills with her uncle's money",
+      "The father marries his mistress",
+      "Robert finds the settlement is invalid",
+      "The sisters cannot find good work",
+      "The youngest sister falls ill and dies",
+      "Advice to her daughter to choose her own path"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No idioms",
+      "Do not add new events",
+      "Split long paragraphs"
+    ],
+    "summary": "The first half is clear B2. The last part about the father's marriage and the sisters is confusing and partly contradictory, and it is written as one very long paragraph. Fix the unclear sentences and split the paragraph; leave the first half mostly unchanged.",
+    "checkedAt": "2026-12-30T17:04:37.635Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

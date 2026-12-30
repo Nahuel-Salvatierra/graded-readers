@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter III
+
+TEXT:
+The next morning, the servant-maids at Kvaerk were very surprised to see a huge, thin man come out of Aasa's alcove, the small sleeping space in the wall. The strangest thing was that Aasa herself seemed just as surprised as the others. They all stood staring at the confused traveller. He was as shocked as they were, and he could not explain how he had come to be there. After a long pause, he gathered all his courage and looked carefully at the group of girls. Then he took a few quick steps towards Aasa and seized her hand.
+
+"Are you not the girl I met last night?" he asked.
+
+She looked at him firmly and put her hand on her forehead, as if to clear her thoughts. When she remembered the night before, a bright smile appeared on her face.
+
+"You're the man who collects songs," she answered. "Forgive me, I wasn't sure if it was all a dream. I dream so much."
+
+One of the maids ran out to call Lage Ulfson, who had gone to the stables to prepare the horses. He came and greeted the stranger, and thanked him for their last meeting. This is the custom among Norwegian country people, although these two men had never seen each other before that morning.
+
+Lage did not ask the stranger's name until he had eaten two meals in the house. According to the old Norwegian rules of hospitality, a host must not ask who his guest is before the guest has slept and eaten under his roof. That afternoon, they sat together smoking their pipes under the huge old pine tree in the yard, and only then did Lage ask about the young man's name and family. The young man said that his name was Trond Vigfusson, and that he had graduated from the University of Christiania, the capital city. His father had been an army lieutenant, but both his father and his mother had died when Trond was only a few years old. Lage then told his guest something about his own family, but he did not say a word about the legend of Asathor and Saint Olaf.
+
+While they were sitting there talking, Aasa came and sat down at Vigfusson's feet. Her long golden hair flowed in waves over her back and shoulders, and her cheeks had a fresh, healthy colour. Her deep blue eyes had a strangely happy, almost triumphant look. Her father watched her lovingly, and Vigfusson could think of only one thing: how wonderfully beautiful she was. But he was naturally shy and awkward with women, and his first thought was to find some excuse to leave her. It was very difficult for him to stay. Aasa, however, did not feel shy at all.
+
+"You said you came to collect songs," she said. "Where do you find them? I would also like to find some new music for my old thoughts. I've been searching for so long."
+
+"I find my songs on the lips of the people," he answered. "I write them down as the young girls or the old men sing them."
+
+She did not seem to understand this completely. "Do you hear girls sing them?" she asked in surprise. "Do you mean the troll-girls and the elf-girls?"
+
+"When the legends speak of troll-girls and elf-girls, I think they mean the hidden voices of nature," he said. "We can still hear those voices in the dark pine forests, in the silent mountain lakes, and in the open places in the forest that are full of old stories. That is what I meant last night, when you asked me if I had ever heard the forest sing."
+
+"Oh, oh!" she cried with delight, and clapped her hands like a child. But a moment later she suddenly became serious again. She sat looking steadily into his eyes, as if she were trying to see into his soul and find something there that was like her own lonely heart. A minute before, he had felt uncomfortable near her. Now, strangely, he looked back at her and smiled happily.
+
+"Do you mean that you earn your living by writing songs?" asked Lage.
+
+"The trouble is that I don't earn a living at all," answered Vigfusson. "But I have invested a great deal in this work, and I hope it will bring a reward in the future. There is a treasure of songs hidden in every corner of our mountains and forests, and in the heart of our nation. I am like a miner who has come to dig it out before time buries it and everyone forgets it. If we don't save it now, not even one small legend will be left to remind us of what we lost through our own carelessness."
+
+Here the young man paused. His eyes were shining, and his pale cheeks had turned red. The warmth and excitement in his words worried Lage, but they worked on Aasa like powerful old magic. She understood hardly more than half of what he meant, but his passion affected her just as strongly.
+
+"If that is your aim, I think you've come to the right place," said Lage. "You'll be able to hear many strange old stories from the servants and other people around here. You're welcome to stay with us as long as you like."
+
+Aasa had stayed at home for a whole day, and in the middle of summer too. Lage could only believe that this was thanks to Vigfusson. He sat there listening to their conversation and looked at his daughter's happy face. It seemed to him that there was real understanding in her eyes. How could he hide from himself the hopes that were growing in his heart as a father? She was all he had left, and the life or death of his great old family depended on her. And here was a man who would probably understand her, and to whom she seemed ready to give all the love of her warm but restless heart.
+
+These were Lage Ulfson's thoughts, and at night he talked about the matter with his wife, Elsie. Of course, she was just as hopeful as he was.
+
+"And Aasa will make an excellent housewife, you know," said Elsie. "I'll speak to the girl about it tomorrow."
+
+"No, for Heaven's sake, Elsie!" cried Lage. "Don't you know your daughter better than that? Promise me that you won't say a single word. It would be cruel to mention anything to her. She's not like other girls, you know."
+
+"Very well, Lage, I won't say a single word. Sadly, you're right, she's not like other girls."
+
+And Elsie sighed again. She was sorry that her husband understood so little about women, and even sorrier that her daughter was not what people thought a woman should be.

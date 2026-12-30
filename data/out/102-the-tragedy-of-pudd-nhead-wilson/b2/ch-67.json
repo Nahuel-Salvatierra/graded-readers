@@ -14,12 +14,66 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 75,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A detective named Wilson uses fingerprints to reveal the killer's identity, and the room falls silent as he announces he can identify the killer.",
-    "checkedAt": "2026-12-30T12:44:32.858Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Speech starts without quotation marks, and 'autograph' in this sense is confusing.",
+        "quote": "This autograph is a unique set of lines",
+        "rewriteHint": "Quote it as Wilson's words and say 'This natural signature is...'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'identical hands' contradicts 'never the same'.",
+        "quote": "not even on their identical hands",
+        "rewriteHint": "Say 'even when their hands look exactly alike'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Figurative phrase may confuse a learner.",
+        "quote": "He's sending out distress signals now",
+        "rewriteHint": "Say 'Now he looks very worried'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The speech after 'He continued' has no quotation marks.",
+        "quote": "I've been collecting fingerprints in this town",
+        "rewriteHint": "Add quotation marks to the whole speech."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Wilson explains fingerprint patterns",
+      "arches, circles, curves, whorls",
+      "twins have different fingerprints",
+      "Indian knife with blood marks on the ivory handle",
+      "the killer is to be found before noon",
+      "the sheriff calls for order",
+      "Tom is under strain",
+      "over twenty years of fingerprint records",
+      "window panes test"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new plot events",
+      "no new idioms"
+    ],
+    "summary": "Clear, mostly B2 language with good dramatic pacing. The weak points are the opening, where Wilson's speech has no quotation marks and uses 'autograph' oddly, and a confusing sentence about twins' hands. Leave the courtroom narration and the knife speech as they are.",
+    "checkedAt": "2026-12-30T17:04:37.592Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

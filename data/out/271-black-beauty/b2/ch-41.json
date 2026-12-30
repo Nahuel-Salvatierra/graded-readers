@@ -18,12 +18,78 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 42,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Black Beauty is sold to Mr. Barry, a busy man who buys him for exercise, and is initially treated kindly, but things may not be as perfect as they seem.",
-    "checkedAt": "2026-12-30T13:23:38.542Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Wrong subject: a horse cannot be thrown and break an arm",
+        "quote": "One dark night, Black Beauty was galloping home",
+        "rewriteHint": "\"One dark night,\" said Peggy, \"he was driving home as usual...\""
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Makes no sense after the error",
+        "quote": "He was thrown out and suffered a broken arm",
+        "rewriteHint": "My master was thrown out and broke his arm"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Narrator changes from 'I' to third person",
+        "quote": "Black Beauty felt sorry for her",
+        "rewriteHint": "I felt sorry for her"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Missing quotation framing: unclear who says this",
+        "quote": "I'm sure I don't want to shy for the sake of it",
+        "rewriteHint": "Show clearly that the young horse is still speaking"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'curb' is jargon",
+        "quote": "Do you think this horse needs a curb?",
+        "rewriteHint": "Does this horse need the strong bit with a chain?"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'spooking and starting' is unclear",
+        "quote": "a bad reputation for spooking and starting",
+        "rewriteHint": "known for getting scared and jumping suddenly"
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Peggy's farmer master is thrown and injured",
+      "Peggy moves to two ladies",
+      "the young shying horse",
+      "blinkers make his fear worse",
+      "old gentleman says not to whip a shying horse",
+      "deer",
+      "kind gentleman removes the curb",
+      "sold to Mr. Barry",
+      "Filcher hired",
+      "good food ordered"
+    ],
+    "doNot": [
+      "do not switch narrator",
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no extra idioms"
+    ],
+    "summary": "The opening is badly wrong: it switches to third person and says the horse Black Beauty was thrown from the gig and broke an arm, when it was Peggy's careless farmer master. Rewrite the first section in Beauty's first person, with Peggy telling the accident. The later part with the gentleman and Mr. Barry is mostly fine.",
+    "checkedAt": "2026-12-30T17:04:37.871Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

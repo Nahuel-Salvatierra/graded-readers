@@ -14,12 +14,60 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 64,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A troop horse and a baggage camel discuss their experiences with warfare, highlighting the differences between their methods and those of a mule and its rider.",
-    "checkedAt": "2026-12-30T11:42:59.825Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "The term was never mentioned before",
+        "quote": "What does 'bridle-wise' mean?",
+        "rewriteHint": "Have the troop horse use 'bridle-wise' just before this question."
+      },
+      {
+        "index": 52,
+        "ok": false,
+        "issue": "Makes no sense to a learner",
+        "quote": "you can split a chicken's ear",
+        "rewriteHint": "Say 'A good mule almost never trips'."
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Rare word",
+        "quote": "worse than the farrier's tools",
+        "rewriteHint": "Say 'worse than the tools used to fix horseshoes'."
+      },
+      {
+        "index": 68,
+        "ok": false,
+        "issue": "Unclear nickname",
+        "quote": "old Hay-bales",
+        "rewriteHint": "Say 'old friend' or explain the nickname."
+      },
+      {
+        "index": 2,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Billy the mule",
+      "the troop horse",
+      "Dick Cunliffe",
+      "the young mule",
+      "the camel",
+      "bridle-wise",
+      "mountain guns",
+      "the camel says they sat down"
+    ],
+    "doNot": [
+      "no unexplained idioms",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Mostly clear dialogue, but 'bridle-wise' appears before anyone says it, one saying is nonsense and some horse and army terms are unexplained. Fix those and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.789Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

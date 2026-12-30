@@ -9,12 +9,73 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A horse recounts its experiences in war and with its subsequent masters, including a kind and punctual cabby named Jerry Barker.",
-    "checkedAt": "2026-12-30T13:30:27.835Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Long and uses a hard structure after 'But'.",
+        "quote": "those who survived the fierce battle for the guns",
+        "rewriteHint": "Say: the riders who were still alive rode back the same way."
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Abrupt change of story and time; the reader does not know the war story has ended.",
+        "quote": "I had a new master, Jerry Barker.",
+        "rewriteHint": "Add a transition: That was Captain's story. As for me, my new master was Jerry Barker."
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "'strong in the right way' is vague.",
+        "quote": "strong in the right way",
+        "rewriteHint": "and he had a strong character"
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "Harry, Polly and Dolly are Jerry's family, not stable hands.",
+        "quote": "The stable hands, Harry, Polly, and Dolly",
+        "rewriteHint": "Jerry's son Harry, his wife Polly and little Dolly"
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "'stickler' is above B2.",
+        "quote": "a stickler for punctuality",
+        "rewriteHint": "Jerry always insisted on being on time."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 45,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the captain loses his beloved master",
+      "many horses die or are shot after the battle",
+      "the captain returns to England",
+      "war looks glorious only in practice",
+      "Jerry Barker, the new master",
+      "Harry, Polly and Dolly",
+      "Jerry refuses to speed for an extra shilling; Larry takes the fare",
+      "young man slips on orange peel"
+    ],
+    "doNot": [
+      "do not merge the captain's story with the narrator's without a transition",
+      "do not lengthen OK sentences",
+      "do not change the facts of the battle",
+      "no difficult idioms"
+    ],
+    "summary": "The language is mostly suitable for B2, but the chapter jumps without any signal from the captain's war story to the narrator's life with Jerry Barker, and Harry, Polly and Dolly are wrongly called stable hands. A few words and phrases are unclear. Add a clear transition, correct who the family members are, and leave the simple war and cab sentences alone.",
+    "checkedAt": "2026-12-30T17:04:37.877Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

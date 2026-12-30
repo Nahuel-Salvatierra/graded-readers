@@ -18,12 +18,61 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The author wrote her novel to highlight the injustices faced by women under biased laws and customs, focusing on subtle emotions rather than dramatic events.",
-    "checkedAt": "2026-12-30T08:59:40.471Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Long, abstract sentence with 'status quo'.",
+        "quote": "there are people who will challenge the status quo",
+        "rewriteHint": "Split it in two and say 'people who will question the way things are'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'nuances' is above B2.",
+        "quote": "rather than the nuances of social behavior",
+        "rewriteHint": "Say 'the small details of social behaviour'."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Incomplete sentence with no main idea.",
+        "quote": "The ideas and feelings I've expressed in the story.",
+        "rewriteHint": "Complete it or delete it."
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'communicated' in this sense is old-fashioned.",
+        "quote": "to whom she communicated her manuscript",
+        "rewriteHint": "Say 'to whom she sent her story'."
+      },
+      {
+        "index": 2,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "author's preface about the oppression of women",
+      "focus on emotions rather than social manners",
+      "laws and customs treat women unfairly",
+      "female characters are expected to be perfect",
+      "extract from a letter to a friend about the manuscript",
+      "a sensitive woman tied to such a husband",
+      "women of different education levels are oppressed differently"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no sentence fragments",
+      "no new idioms",
+      "do not add new ideas"
+    ],
+    "summary": "A clear preface mostly suited to strong B2 readers. Fix the incomplete sentence, the long opening sentence and a few advanced expressions. Leave the discussion of female characters and the letter extract as they are.",
+    "checkedAt": "2026-12-30T17:04:37.600Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

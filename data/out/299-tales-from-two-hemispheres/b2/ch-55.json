@@ -22,12 +22,56 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Truls and Borghild, born on the same day, grow up together, but their differing social statuses and Borghild's future plans create tension between them.",
-    "checkedAt": "2026-12-30T14:40:36.538Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Formal expression above B2",
+        "quote": "born out of wedlock",
+        "rewriteHint": "a child whose parents were not married"
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "Article error",
+        "quote": "humming a old song",
+        "rewriteHint": "humming an old song"
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "Song lines do not connect and are hard to understand",
+        "quote": "That harp was playing such a strange tune",
+        "rewriteHint": "Introduce the song clearly and make the three lines tell one simple idea about a merman and his harp."
+      },
+      {
+        "index": 46,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Truls",
+      "Borghild",
+      "Grim of Skogli",
+      "Born and baptized on the same day in different classes",
+      "Childhood games on the beach",
+      "Borghild says Truls can steer her boat or be her husband",
+      "They meet as young people",
+      "Borghild asks Truls to play at the harvest party",
+      "The merman song",
+      "Borghild crushes the butterfly"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no added metaphors",
+      "keep the dialogue simple"
+    ],
+    "summary": "Narrative is clear B2 with mostly manageable sentences. Fix the article error 'a old song', the disconnected song lines, and one or two harsh or hard phrases. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.035Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

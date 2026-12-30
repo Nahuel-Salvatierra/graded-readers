@@ -14,12 +14,69 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 79,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Brita, a woman with a secret past, reveals to her son Thomas that his father is actually her long-lost father, and she is dying.",
-    "checkedAt": "2026-12-30T14:18:39.228Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'curtsied' is above B2.",
+        "quote": "stopped and curtsied",
+        "rewriteHint": "stopped and bent their knees politely"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'half-stifled moan' is above B2.",
+        "quote": "a low, half-stifled moan",
+        "rewriteHint": "a low cry of pain that she tried to hide"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'implored' is above B2.",
+        "quote": "\"Mother, mother,\" he implored",
+        "rewriteHint": "he begged"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'gravely' is formal and unfamiliar.",
+        "quote": "speaking gravely and tenderly",
+        "rewriteHint": "speaking seriously and kindly"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Brita",
+      "Thomas",
+      "Bjarne Blakstad",
+      "Grimhild",
+      "An old man sits beside Brita after church",
+      "He speaks of needing forgiveness",
+      "Brita tells Thomas he is a child of guilt",
+      "Thomas says he already knows",
+      "She says the old man is her father",
+      "She tells him her story",
+      "Brita falls very ill",
+      "Bjarne visits and meets his grandson"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no old-fashioned words"
+    ],
+    "summary": "Emotional and mostly clear B2 narrative with simple dialogue. A few formal words are above level ('curtsied', 'half-stifled', 'implored', 'gravely'). Replace only those.",
+    "checkedAt": "2026-12-30T17:04:38.011Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

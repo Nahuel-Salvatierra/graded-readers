@@ -14,12 +14,68 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 52,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The king distributes food to all creatures, great and small, and Parvati tries to trick her husband Shiva by hiding a grasshopper in her chest.",
-    "checkedAt": "2026-12-30T11:40:51.807Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Ungrammatical list",
+        "quote": "and leftover food to beggars",
+        "rewriteHint": "Say 'and he gave leftover food to beggars'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Pronouns are confusing (the king or Shiva)",
+        "quote": "He didn't think anyone was too important",
+        "rewriteHint": "Use 'Shiva' as the subject throughout."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Grammatically broken",
+        "quote": "She was shocked, afraid, and wondered",
+        "rewriteHint": "Say 'She was shocked, afraid and amazed'."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Nonsense verse with no context",
+        "quote": "the way of Tweedle-dum",
+        "rewriteHint": "Cut it or introduce it as a short rhyme with a clear meaning."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Unexplained wordplay",
+        "quote": "the way of Winkie Pop",
+        "rewriteHint": "Remove the wordplay."
+      },
+      {
+        "index": 22,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Shiva and Parvati",
+      "the hidden grasshopper",
+      "Rawal Pindi camp",
+      "Viceroy and Amir of Afghanistan",
+      "the narrator",
+      "Little Vixen",
+      "the camel that broke the tent",
+      "the mule"
+    ],
+    "doNot": [
+      "no nonsense wordplay",
+      "no poetic style",
+      "separate songs from the story"
+    ],
+    "summary": "The first part is garbled: the song, a nonsense verse and a new story run together with no break, and several sentences are confusing or ungrammatical. Rewrite the opening verses clearly and separate them; the camp story from 'The rain had been pouring' is mostly fine.",
+    "checkedAt": "2026-12-30T17:04:37.787Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

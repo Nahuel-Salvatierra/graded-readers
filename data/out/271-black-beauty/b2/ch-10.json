@@ -18,12 +18,61 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator, a horse, shares its experiences of being broken in and mistreated by its previous owners, contrasting with its current kind owner, John.",
-    "checkedAt": "2026-12-30T12:54:29.463Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Sentence repeated",
+        "quote": "Ginger looked at me with a serious expression",
+        "rewriteHint": "Delete the second copy."
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Ginger's speech continues without quotation marks",
+        "quote": "The man in charge of us didn't care",
+        "rewriteHint": "Open each paragraph of Ginger's story with quotation marks."
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Repetitive wording",
+        "quote": "cornered me in a corner of the field",
+        "rewriteHint": "caught me in a corner of the field"
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "Switches from Ginger's voice to the narrator without warning",
+        "quote": "Ginger was angry just thinking about him",
+        "rewriteHint": "Close Ginger's quotation before this sentence."
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "John gives him fast runs",
+      "Sunday freedom in the orchard",
+      "Ginger was taken from her mother too soon",
+      "no kind owner",
+      "boys throwing stones",
+      "rough breaking in",
+      "old Mr. Ryder",
+      "his son Samson"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "keep the speaker clear"
+    ],
+    "summary": "The level is suitable, but a sentence is duplicated and Ginger's long story loses its quotation marks, so readers cannot tell that Ginger is speaking. Remove the repeat and mark the speech clearly.",
+    "checkedAt": "2026-12-30T17:04:37.839Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

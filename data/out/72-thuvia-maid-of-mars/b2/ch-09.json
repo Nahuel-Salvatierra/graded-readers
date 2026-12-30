@@ -18,12 +18,52 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 82,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Vas Kor, disguised as a slave, is sold at the slave market in Greater Helium to the household of Prince Carthoris.",
-    "checkedAt": "2026-12-30T09:56:34.575Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'Projectiles' and 'conical' are advanced.",
+        "quote": "like giant projectiles, but with conical noses",
+        "rewriteHint": "like giant bullets with pointed fronts"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'Major-domo' is rare.",
+        "quote": "the major-domo of the Prince of Helium",
+        "rewriteHint": "the chief servant of the Prince of Helium"
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Vas Kor takes a tube vehicle to Greater Helium",
+      "A slave driver takes him to a silk shop",
+      "He dresses as a slave",
+      "The merchant takes him to the slave market",
+      "Carthoris's major-domo buys slaves",
+      "Vas Kor is sold into Carthoris's household"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add idioms"
+    ],
+    "summary": "Clear B2 narrative with a logical order of events. A few words are slightly advanced (projectiles, conical, major-domo). Leave the rest unchanged.",
+    "checkedAt": "2026-12-30T17:04:38.129Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

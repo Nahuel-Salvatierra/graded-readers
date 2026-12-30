@@ -18,12 +18,65 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Mary discovers that her husband's disappearance was connected to a man named Bob Elwell, who had taken his own life after being advised to drop a lawsuit.",
-    "checkedAt": "2026-12-30T08:18:55.358Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Idioms",
+        "quote": "he didn't have a leg to stand on",
+        "rewriteHint": "they knew he had no chance of winning"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Strange and confusing comparison",
+        "quote": "his voice as flat as a record player",
+        "rewriteHint": "his voice showing no feeling"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Confusing: it is not clear he died of his injury",
+        "quote": "He lived for two months after that",
+        "rewriteHint": "He did not die at once. He died two months later from what he had done."
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "'fazed' is above B2",
+        "quote": "didn't seem fazed by her question",
+        "rewriteHint": "didn't seem worried by her question"
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "'mother-in-law' of the wife conflicts with her being the widow caring for family; 'bedridden' is hard",
+        "quote": "her bedridden mother-in-law",
+        "rewriteHint": "her husband's mother, who could not leave her bed"
+      }
+    ],
+    "mustKeep": [
+      "Mr. Parvis",
+      "Mary Boyne",
+      "Elwell's lawyers told him to drop the case",
+      "Elwell tried to kill himself and died two months later",
+      "Parvis did not explain the letter earlier",
+      "Elwell's wife and family need help",
+      "The 'Sentinel' article and subscription",
+      "Boyne's portrait and a young man's portrait",
+      "Mary recognises the man who came for her husband"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "treat the suicide plainly and without detail"
+    ],
+    "summary": "Mostly clear B2 dialogue. Clarify how Elwell died after shooting or trying to kill himself, remove the odd record player comparison and a few hard phrases. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.066Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

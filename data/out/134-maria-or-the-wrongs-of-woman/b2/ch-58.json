@@ -9,12 +9,83 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 65,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Maria defends Darnford in court, pleading guilty to adultery but denying seduction, and delivers a statement detailing her own unhappy marriage and her husband's infidelity.",
-    "checkedAt": "2026-12-30T09:46:37.714Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'Defending Darnford's case herself' then instructing his lawyer is confusing.",
+        "quote": "take charge of defending Darnford's case herself",
+        "rewriteHint": "'She decided to manage the defence herself.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'Ran off the police' is incorrect and unclear.",
+        "quote": "this man ran off the police and took her away",
+        "rewriteHint": "'this man chased the police away and took her with him.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "It is unclear who the family member is and why this matters.",
+        "quote": "one of the family members got ill",
+        "rewriteHint": "State who became ill, or 'there was illness in her family'."
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Unclear comparison between men and women.",
+        "quote": "men often acted with less consideration than society expected from women",
+        "rewriteHint": "'society often allowed men to behave worse than women'"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "'Null and void' is legal language above B2.",
+        "quote": "now null and void",
+        "rewriteHint": "'She felt she no longer had any duty to him.'"
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "'Whims' is above B2 and the idea of signing contracts is unclear.",
+        "quote": "vulnerable to their husbands' whims",
+        "rewriteHint": "'without depending on what their husbands wanted'"
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "Sudden change from 'she' to 'I' with no signal that the statement is being quoted.",
+        "quote": "When my uncle died, I inherited",
+        "rewriteHint": "Add 'Her statement continued:' and use quotation marks, or keep the third person."
+      }
+    ],
+    "mustKeep": [
+      "Maria defends Darnford's case herself",
+      "plea: guilty of adultery, not of seduction",
+      "husband's lawyer's account",
+      "Maria's written statement read in court",
+      "married very young",
+      "husband's infidelity and child with a female worker",
+      "husband tried to sell her and encouraged a friend to seduce her",
+      "inheritance of £5,000 from her uncle"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "no legal jargon without explanation",
+      "do not remove any accusation"
+    ],
+    "summary": "Much of the text is readable at B2, but the change from third-person narration to Maria's own statement is not marked, which is very confusing. A few sentences are wrong or unclear, and some words are above B2 ('null and void', 'whims'). Mark the statement clearly and fix these sentences; keep the clear narration.",
+    "checkedAt": "2026-12-30T17:04:37.660Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

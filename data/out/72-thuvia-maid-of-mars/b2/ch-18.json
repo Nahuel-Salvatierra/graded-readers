@@ -14,12 +14,66 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Carthoris searches for Thuvia, the princess of Ptarth, after her disappearance with a Martian lion, and stumbles upon a mysterious city in a vast valley.",
-    "checkedAt": "2026-12-30T10:03:34.059Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'Harnessed to its body' is confusing: the reader does not know what 'its' refers to.",
+        "quote": "The massive Martian mount was still harnessed to its body",
+        "rewriteHint": "The huge Martian riding animal still wore its harness."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Makes no sense: it says Carthoris left the carcass and ate the best parts, but the context is about the banth.",
+        "quote": "Carthoris had left the carcass of the thoat to be eaten later",
+        "rewriteHint": "The banth had left the rest of the thoat to eat later, after eating the best parts."
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'The creature that was standing next to it' is never identified, so the fight is hard to follow.",
+        "quote": "the creature that was standing next to it, ready to defend its food",
+        "rewriteHint": "Say clearly that a second banth was standing next to the dead thoat."
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'Warlike Barsoomians' is confusing because no other observers are present.",
+        "quote": "it even shocked the warlike Barsoomians",
+        "rewriteHint": "it shocked even Carthoris, who was used to violence."
+      },
+      {
+        "index": 17,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Carthoris, Prince of Helium",
+      "Thuvia of Ptarth",
+      "the green warrior's thoat was killed by a banth",
+      "two beasts fight to the death",
+      "Thuvia's hair ornament with the royal insignia of Ptarth",
+      "wet blood on the jewels",
+      "hidden city with domes and towers",
+      "camp of green warriors",
+      "Torquasians and their powerful guns"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Language is mostly clear B2 narration. Fix the illogical sentence that says Carthoris left the thoat carcass to eat later (it should be the banth), and clarify which creature attacks the charging banth. Leave the other sentences as they are.",
+    "checkedAt": "2026-12-30T17:04:38.141Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,70 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 58,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Kala Nag quietly breaks free from his pickets and takes Little Toomai on a wild and frightening ride through the dense Garo forest.",
-    "checkedAt": "2026-12-30T11:36:15.427Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "Wrong character name",
+        "quote": "The branches closed over Mowgli's head again",
+        "rewriteHint": "Say 'The branches closed over Little Toomai's head again'."
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "Hard vocabulary and long description",
+        "quote": "like pistons, with eight-foot strides",
+        "rewriteHint": "Say 'His huge legs moved fast with long steps'."
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "Very long sentence with rare words",
+        "quote": "great trails of tangled creepers",
+        "rewriteHint": "Split into short sentences: 'Plants broke around him. Long vines hung from his tusks.'"
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "Above B2 wording",
+        "quote": "plowed his way through the dense undergrowth",
+        "rewriteHint": "Say 'pushed through the thick bushes'."
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Several rare words",
+        "quote": "a porcupine's quills rattled in the underbrush",
+        "rewriteHint": "Say 'a small animal made noise in the bushes'."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Rare words",
+        "quote": "securing the pickets with big mallets",
+        "rewriteHint": "Say 'hammering the posts into the ground'."
+      }
+    ],
+    "mustKeep": [
+      "Little Toomai",
+      "Kala Nag",
+      "Big Toomai",
+      "the new elephant nearly breaking free",
+      "the loose grass string on Kala Nag's leg",
+      "Kala Nag leaves at night with Toomai",
+      "ride through the Garo forest"
+    ],
+    "doNot": [
+      "do not add new events",
+      "no rare descriptive vocabulary",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "A wrong character name (Mowgli instead of Toomai) breaks the story. Dense descriptive passages use many words above B2. Fix the name and simplify the descriptions; keep the simple action sentences.",
+    "checkedAt": "2026-12-30T17:04:37.782Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

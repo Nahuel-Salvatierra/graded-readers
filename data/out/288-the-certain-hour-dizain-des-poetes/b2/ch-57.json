@@ -14,12 +14,70 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 54,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Robert Calverley, who had eloped with the Marquis of Umfraville's fiancée, returns to England and is challenged to a duel by Lord Umfraville.",
-    "checkedAt": "2026-12-30T15:42:04.137Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Very confusing request",
+        "quote": "you can't invite me to express my opinion",
+        "rewriteHint": "Say: 'As Lord Umfraville's host, please tell him I challenge him to a duel.'"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Duplicated paragraph",
+        "quote": "Lord Ufford nodded to the musicians",
+        "rewriteHint": "Delete the second copy."
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "The question gets no answer and Ufford speaks twice",
+        "quote": "What are the conditions of this duel?",
+        "rewriteHint": "Give Calverley's answer before Ufford's next reaction."
+      },
+      {
+        "index": 49,
+        "ok": false,
+        "issue": "Speaker is confused",
+        "quote": "My situation isn't as dire as you think",
+        "rewriteHint": "Check who is speaking and attribute it consistently."
+      },
+      {
+        "index": 51,
+        "ok": false,
+        "issue": "Makes no sense",
+        "quote": "avoid what Lord Umfraville said to my challenge",
+        "rewriteHint": "Say: 'Lord Umfraville has refused your challenge.'"
+      }
+    ],
+    "mustKeep": [
+      "Earl of Bute angry at Robert Calverley",
+      "Calverley resigned at St. Petersburg",
+      "Lord Ufford's warning letter",
+      "Umfraville threatens to have Calverley beaten",
+      "Elopement with Lady Honoria",
+      "Party at Carberry Hill",
+      "Calverley asks Ufford to arrange a duel",
+      "Ufford's worry",
+      "Necklace taken three years ago with Pevensey"
+    ],
+    "doNot": [
+      "Do not repeat paragraphs",
+      "Keep speakers clear",
+      "Do not lengthen OK sentences",
+      "Do not add new plot"
+    ],
+    "summary": "The historical opening and the letter are good B2, but the second half is badly garbled: a paragraph is repeated, speakers are mixed up, the question about the duel is never answered and some replies make no sense. Fix the dialogue and delete the duplicate.",
+    "checkedAt": "2026-12-30T17:04:37.953Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

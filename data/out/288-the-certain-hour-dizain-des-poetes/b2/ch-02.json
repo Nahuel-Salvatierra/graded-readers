@@ -9,12 +9,35 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 35,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The book is protected by copyright from 1909 onwards, held by various companies that have changed ownership over time.",
-    "checkedAt": "2026-12-30T14:56:55.334Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "A publisher's name alone, not a sentence.",
+        "quote": "Robert M. McBride & Company",
+        "rewriteHint": "Remove from the reading text."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Copyright notice with a long list of company names and no learning value.",
+        "quote": "This book is protected by copyright from 1909 onwards",
+        "rewriteHint": "Remove this chapter."
+      }
+    ],
+    "mustKeep": [
+      "Robert M. McBride & Company is the publisher"
+    ],
+    "doNot": [
+      "do not present legal front matter as a chapter",
+      "do not invent story content"
+    ],
+    "summary": "This is not a reading chapter: it is only a publisher's name and a copyright notice made of company names. It gives a B2 learner nothing to read. It should be removed from the book rather than rewritten.",
+    "checkedAt": "2026-12-30T17:04:37.899Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

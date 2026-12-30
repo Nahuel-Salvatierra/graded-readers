@@ -18,12 +18,43 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 88,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Ivan Mironov, a skilled horse thief, is caught by the villagers and beaten by Stepan, who had previously lost horses to Ivan's thefts.",
-    "checkedAt": "2026-12-30T16:28:57.583Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'lime bark' basket is unclear",
+        "quote": "showing the basket of lime bark",
+        "rewriteHint": "showing the basket made of tree bark"
+      }
+    ],
+    "mustKeep": [
+      "Ivan Mironov the horse thief and his wife Afimia",
+      "horses stolen from Kolotovka",
+      "Gerassim hides them in a ravine",
+      "retired soldier, the forest keeper",
+      "peasants capture Gerassim and then Ivan",
+      "Stepan Pelageushkine lost two horses",
+      "crowd beats Ivan",
+      "Stepan hits him on the head with a stone"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Clear and coherent B2 narrative with good sentence length. Only a few less common words (ravine, bailiff, lime bark), which are acceptable in context. No rewrite needed.",
+    "checkedAt": "2026-12-30T17:04:37.825Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

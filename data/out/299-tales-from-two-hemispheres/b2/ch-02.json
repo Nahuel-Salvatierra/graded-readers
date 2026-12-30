@@ -18,12 +18,59 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Halfdan, a young man from the North Pole, navigates the unfamiliar city of New York, struggling with feelings of loneliness and disillusionment.",
-    "checkedAt": "2026-12-30T13:52:59.123Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "unclear who paid",
+        "quote": "called out for fares and received an English shilling",
+        "rewriteHint": "Say: Halfdan gave the conductor an English coin."
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "hard words",
+        "quote": "a secluded arbor with a leafy canopy",
+        "rewriteHint": "Say: a quiet place covered by leaves."
+      },
+      {
+        "index": 70,
+        "ok": false,
+        "issue": "wrong expression for the situation",
+        "quote": "you're sleeping on the job",
+        "rewriteHint": "Say: you can't sleep here."
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 54,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Halfdan",
+      "Con artists follow him from Castle Garden",
+      "He takes a streetcar to Central Park",
+      "The little girl Clara",
+      "The nurse takes Clara away",
+      "He hides in an arbor and wants to go home",
+      "A policeman wakes him",
+      "His bag disappears",
+      "He is taken to the police station",
+      "His disappointment with the Grand Republic"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add rare words"
+    ],
+    "summary": "Vivid and mostly clear B2 narrative. The paragraphs are very long, and a few words and lines are harder or unclear.",
+    "checkedAt": "2026-12-30T17:04:37.981Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

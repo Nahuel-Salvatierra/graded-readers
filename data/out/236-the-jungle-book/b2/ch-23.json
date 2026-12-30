@@ -14,12 +14,77 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 80,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Mowgli, a young boy raised by wolves, argues with the village elder Buldeo about the nature of a tiger and then goes to herd buffaloes with the help of his wolf brother Gray Brother.",
-    "checkedAt": "2026-12-30T11:10:32.856Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Very long sentence with a complex structure.",
+        "quote": "its body was possessed by the spirit",
+        "rewriteHint": "Split it: 'The tiger was a ghost-tiger. The spirit of a wicked old money-lender lived in its body.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Meaning is very confusing; 'cheek' means rudeness here.",
+        "quote": "puffed and snorted at Mowgli's cheek",
+        "rewriteHint": "while Buldeo was very angry because Mowgli had been so rude"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Rare word 'byres'.",
+        "quote": "led out of their byres one by one",
+        "rewriteHint": "left their sheds one by one"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Rare words.",
+        "quote": "with scrub and tussocks",
+        "rewriteHint": "with small bushes and thick grass"
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'Wallowing or basking' is difficult.",
+        "quote": "spent hours wallowing or basking",
+        "rewriteHint": "spent hours lying and rolling in the warm mud"
+      },
+      {
+        "index": 32,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Buldeo",
+      "Purun Dass",
+      "Mowgli",
+      "the head-man",
+      "Rama",
+      "Kamya",
+      "Gray Brother",
+      "Shere Khan",
+      "Buldeo's ghost-tiger story",
+      "Mowgli mocks the story",
+      "Mowgli herds the buffaloes to the plain",
+      "the plan to meet near the dhâk tree in the ravine"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "replace rare farming words",
+      "split very long sentences"
+    ],
+    "summary": "Generally clear B2 narrative and dialogue. A few rare words (byres, tussocks, wallowing) and one confusing sentence about Buldeo and Mowgli's 'cheek' need fixing. The ghost-tiger explanation is long but understandable. Leave the rest alone.",
+    "checkedAt": "2026-12-30T17:04:37.755Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

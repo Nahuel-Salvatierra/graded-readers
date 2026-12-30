@@ -22,12 +22,57 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 75,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The members of the Lunch Club discuss and debate what \"Xingu\" refers to, with various members offering conflicting and often humorous theories.",
-    "checkedAt": "2026-12-30T08:41:53.840Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "Unexplained classical reference.",
+        "quote": "the Eleusinian mysteries",
+        "rewriteHint": "the secret ceremonies of ancient Greece"
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "Vague phrase.",
+        "quote": "some were hard to track",
+        "rewriteHint": "some were hard to follow"
+      },
+      {
+        "index": 58,
+        "ok": true
+      },
+      {
+        "index": 69,
+        "ok": false,
+        "issue": "Idiom may be unclear.",
+        "quote": "like a dog on the scent",
+        "rewriteHint": "like a dog that has found a smell to follow"
+      }
+    ],
+    "mustKeep": [
+      "Nobody knows what Xingu is",
+      "Guesses: a book, a religion, a philosophy, a language",
+      "Mrs. Ballinger blames Fanny Roby",
+      "They look for a reference book",
+      "'Appropriate Allusions' has nothing",
+      "The encyclopedia is in the husband's dressing room",
+      "Miss Van Vluyck finds it under X"
+    ],
+    "doNot": [
+      "Do not reveal what Xingu is in this part",
+      "Do not lengthen OK sentences",
+      "Do not change the dialogue order"
+    ],
+    "summary": "Mostly short, clear B2 dialogue with a logical search for Xingu. One classical reference and a couple of expressions are harder but acceptable.",
+    "checkedAt": "2026-12-30T17:04:38.090Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

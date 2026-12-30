@@ -22,12 +22,76 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 45,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Julia and her husband, Westall, have a conversation about their relationship, revealing underlying tensions and misunderstandings between them.",
-    "checkedAt": "2026-12-30T08:49:34.450Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Illogical sentence.",
+        "quote": "She would have had a good understanding of the world to bring to her husband.",
+        "rewriteHint": "By now she knew enough about life to be a good wife."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Contradicts the previous paragraph and his position.",
+        "quote": "Westall had caught up to his wife and was now sitting next to Una",
+        "rewriteHint": "Westall was still sitting next to Una."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Confusing order and speaker.",
+        "quote": "Julia had thought he was being critical of her",
+        "rewriteHint": "Julia had not expected this; she thought he had wanted it."
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "Exact repetition of the earlier exchange.",
+        "quote": "Westall stopped walking and Julia felt his eyes on her",
+        "rewriteHint": "Delete the second copy."
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "Unnatural expression.",
+        "quote": "leaned on him with a sense of abandon",
+        "rewriteHint": "leaned against him and stopped resisting"
+      },
+      {
+        "index": 52,
+        "ok": false,
+        "issue": "Wrong speaker: this should be Julia.",
+        "quote": "\"I don't think I want to discuss that sort of thing in public,\" Westall said.",
+        "rewriteHint": "\"... in public,\" Julia said."
+      },
+      {
+        "index": 57,
+        "ok": false,
+        "issue": "Hard decorating words.",
+        "quote": "with their mezzotints",
+        "rewriteHint": "with their old prints"
+      }
+    ],
+    "mustKeep": [
+      "Julia and Una have drinks",
+      "Julia watches Westall talking with Una",
+      "They walk home and argue",
+      "Julia asks for a cab and cries",
+      "After dinner Westall returns to the subject",
+      "The drawing room reminds her of her first marriage"
+    ],
+    "doNot": [
+      "Do not repeat paragraphs",
+      "Do not lengthen OK sentences",
+      "Do not change who speaks"
+    ],
+    "summary": "The text is confusing: a whole exchange is repeated, Westall is given Julia's line about not discussing this in public, and several sentences make no sense (Una's age and marriage, a stranger's voice, Westall catching up to his wife to sit by Una). Remove repetition, fix speakers and clarify the sequence.",
+    "checkedAt": "2026-12-30T17:04:38.099Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -18,12 +18,43 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 84,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A Lotharian, Jav, tries to persuade Thuvia to return with him to Lothar, but she resists, accusing him of lying about her Heliumite companion's loyalty.",
-    "checkedAt": "2026-12-30T10:20:51.110Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'He' is not identified at the start.",
+        "quote": "He smiled, looking at Thuvia with a hint of seriousness",
+        "rewriteHint": "Jav smiled and looked seriously at Thuvia."
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Jav",
+      "Thuvia",
+      "Jav declares his love",
+      "Jav says Carthoris abandoned her",
+      "Thuvia defends Carthoris",
+      "Jav wants to be jeddak with her",
+      "Thuvia fights him with her armlets",
+      "a growl comes from the woods"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Short, clear B2 scene with natural dialogue. Only name Jav in the first sentence; otherwise leave it as it is.",
+    "checkedAt": "2026-12-30T17:04:38.162Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -9,12 +9,55 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 28,
+    "verdict": "fail",
     "passesUsed": 1,
-    "summary": "The narrator's aunt and uncle discuss the importance of women being able to make their own choices in marriage, despite societal expectations.",
-    "checkedAt": "2026-12-30T09:30:33.128Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The speaker should be the uncle",
+        "quote": "My aunt was saying",
+        "rewriteHint": "My uncle said that marriage..."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Illogical: men who leave their wives are called heroes without explanation",
+        "quote": "They're seen as heroes",
+        "rewriteHint": "People rarely blame these men, but they say the wives should be grateful."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Narration is placed inside quotation marks",
+        "quote": "\"My uncle kept talking about this",
+        "rewriteHint": "Remove the quotation marks from the narration."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Entire text is duplicated from here",
+        "quote": "My aunt was saying that marriage",
+        "rewriteHint": "Delete the second copy."
+      }
+    ],
+    "mustKeep": [
+      "The uncle's advice about marriage",
+      "A woman need not stay with a husband who deserves no love or respect",
+      "Many women pretend to accept their situation",
+      "Men who leave are judged differently from wives",
+      "Farewell to the uncle, possibly for the last time"
+    ],
+    "doNot": [
+      "Do not repeat paragraphs",
+      "Do not introduce an aunt",
+      "Do not lengthen OK sentences"
+    ],
+    "summary": "The whole passage appears twice, word for word. It also says 'My aunt was saying' and then 'My uncle kept talking', so the speaker is wrong, and the quotation marks make it unclear who is narrating. Delete the second copy, make the uncle the speaker and fix the punctuation. The single sentences are otherwise B2.",
+    "checkedAt": "2026-12-30T17:04:37.640Z",
+    "judgeModel": "claude-sonnet-5-6",
+    "failCount": 1,
     "rewriteCount": 1
   }
 }

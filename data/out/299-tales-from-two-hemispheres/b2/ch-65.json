@@ -18,12 +18,58 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Aasa Kvaerk's life is disrupted by the arrival of a young man who appears at her home, and she finds herself drawn to him despite his mysterious and awkward demeanor.",
-    "checkedAt": "2026-12-30T14:48:45.478Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "Repeated almost word for word a few sentences later",
+        "quote": "with a quiet, slightly bitter smile",
+        "rewriteHint": "Keep this description only once."
+      },
+      {
+        "index": 49,
+        "ok": false,
+        "issue": "Unnatural use of 'slouching' for a cap",
+        "quote": "a cap that was slouching to one side",
+        "rewriteHint": "a cap that hung to one side"
+      },
+      {
+        "index": 56,
+        "ok": false,
+        "issue": "Odd and hard to follow",
+        "quote": "her usual abrupt manner taking over",
+        "rewriteHint": "and spoke in her usual direct way"
+      },
+      {
+        "index": 89,
+        "ok": false,
+        "issue": "'Romantic adventure' does not follow clearly",
+        "quote": "So instead of a romantic adventure",
+        "rewriteHint": "He had expected something magical, but she put him in a small, dark corner."
+      }
+    ],
+    "mustKeep": [
+      "Aasa and her father",
+      "Aasa is calm in winter and restless in summer",
+      "Aasa is nineteen",
+      "She daydreams about Saint Olaf on the ravine",
+      "A stranger climbs the cliff and she pulls him up",
+      "His odd clothes",
+      "He collects songs",
+      "They walk to Kvaerk",
+      "He sleeps in a nook and she goes to the cowshed"
+    ],
+    "doNot": [
+      "do not repeat sentences",
+      "do not lengthen OK sentences",
+      "no new metaphors"
+    ],
+    "summary": "Natural B2 narrative. Remove repeated phrases (the 'quiet, slightly bitter smile' sentence appears twice) and clarify a few odd moments. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.045Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

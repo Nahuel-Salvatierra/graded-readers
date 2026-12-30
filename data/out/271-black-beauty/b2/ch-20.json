@@ -9,12 +9,81 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 60,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The master considers hiring James as a groom at Clifford Hall, but first wants to give him more driving experience with the estate's horses and carriage.",
-    "checkedAt": "2026-12-30T13:04:07.284Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "A leftover chapter number and heading appear inside the story text.",
+        "quote": "14 James Howard",
+        "rewriteHint": "Delete this line."
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "The master is speaking to John but refers to him by name, which is confusing.",
+        "quote": "if he left, I know John would miss him dearly",
+        "rewriteHint": "'And I know you would miss him very much, John.'"
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "The question about James's age was already asked and answered just before.",
+        "quote": "The master looked at James with a thoughtful expression. \"How old are you, James?\" he asked.",
+        "rewriteHint": "Delete this repeated sentence and the three lines after it."
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "Second copy of the same answer.",
+        "quote": "\"I'll be nineteen next May, sir,\" James replied.",
+        "rewriteHint": "Keep only the first copy."
+      },
+      {
+        "index": 47,
+        "ok": true
+      },
+      {
+        "index": 54,
+        "ok": false,
+        "issue": "The present perfect does not fit a story told in the past.",
+        "quote": "I've never seen the carriage go out so often before.",
+        "rewriteHint": "I had never seen the carriage go out so often before."
+      },
+      {
+        "index": 60,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "John",
+      "James Howard",
+      "the master",
+      "Beauty (narrator) and Ginger",
+      "The master asks John about James's behaviour",
+      "John firmly defends James",
+      "Sir Clifford Williams of Clifford Hall needs a young groom",
+      "Pay and conditions of the job",
+      "James is nearly nineteen",
+      "James will go in a month or six weeks",
+      "James practises driving the carriage",
+      "Busy railway station and narrow bridge"
+    ],
+    "doNot": [
+      "Do not rewrite clear sentences",
+      "Do not add new events",
+      "Do not use idioms or poetic language",
+      "Do not change names"
+    ],
+    "summary": "The language is clear and suits B2, but a block of four lines about James's age appears twice, which will confuse learners. Delete the repeated block, remove the stray heading '14 James Howard', and fix the few awkward lines below. Keep the rest of the text as it is.",
+    "checkedAt": "2026-12-30T17:04:37.849Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

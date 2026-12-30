@@ -18,12 +18,37 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 83,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A group of red warriors chases the green man who is abducting a woman, while Carthoris recognizes the woman as Thuvia of Ptarth.",
-    "checkedAt": "2026-12-30T09:58:31.336Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'Thoat' is an unexplained invented word.",
+        "quote": "towards a massive thoat",
+        "rewriteHint": "towards a huge thoat, a Martian riding animal"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The green man takes the prisoner towards a thoat",
+      "Red warriors chase him with swords",
+      "Carthoris sees that the woman is Thuvia of Ptarth"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Short, clear and exciting B2 passage. Only the unexplained Martian animal 'thoat' and 'once-vibrant' might need a little help. No major changes are needed.",
+    "checkedAt": "2026-12-30T17:04:38.133Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

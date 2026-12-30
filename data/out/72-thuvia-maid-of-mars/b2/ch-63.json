@@ -14,12 +14,76 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 47,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The passage is a glossary of terms and descriptions of various beings, places, and concepts from the Barsoomian world.",
-    "checkedAt": "2026-12-30T10:47:38.167Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Hard vocabulary and a long structure.",
+        "quote": "a raw, inflamed hole in the center",
+        "rewriteHint": "The nose is a red, sore hole in the middle of the empty face. It looks like a new bullet wound."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'Tender vegetation' and 'razor-sharp talons' make a heavy sentence.",
+        "quote": "cutting off the tender vegetation",
+        "rewriteHint": "They cut soft plants with very sharp claws and suck them up through a mouth in each hand."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Repeats 'Martian kingdom' in the next sentence.",
+        "quote": "Ptarth is a Martian kingdom.",
+        "rewriteHint": "Delete."
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "Incomplete definition.",
+        "quote": "Thabis is Issus' chief.",
+        "rewriteHint": "Say what Thabis is chief of, or call him Issus's chief servant."
+      },
+      {
+        "index": 62,
+        "ok": false,
+        "issue": "'Inimical' is far above B2.",
+        "quote": "is inimical to Torquas",
+        "rewriteHint": "is an enemy of Torquas"
+      },
+      {
+        "index": 68,
+        "ok": false,
+        "issue": "Grammatical error.",
+        "quote": "a dwars of the Kaolian Road",
+        "rewriteHint": "a dwar of the Kaolian Road"
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Plant men of the Valley Dor",
+      "The Thoat, a huge green Martian horse",
+      "Ptarth, Thuvan Dihn and Thuvia",
+      "Turjun is Carthoris's false name",
+      "Vas Kor, Dusarian noble",
+      "Kar units: Tal, Xat, Zode",
+      "Woola the calot",
+      "Zodanga is at war with Helium"
+    ],
+    "doNot": [
+      "do not add new entries",
+      "keep names unchanged",
+      "one entry per line",
+      "no rare words"
+    ],
+    "summary": "A glossary with very long blocks of definitions full of invented terms, some repetition and vague entries, and vocabulary above B2 in the descriptions. Split into short entries, remove repetition and simplify hard words.",
+    "checkedAt": "2026-12-30T17:04:38.189Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

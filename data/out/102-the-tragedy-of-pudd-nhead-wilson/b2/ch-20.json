@@ -18,12 +18,83 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 30,
+    "verdict": "fail",
     "passesUsed": 1,
-    "summary": "The villagers welcomed Rowena and her twin sons, who impressed everyone with their exceptional piano performance, making the day a huge success.",
-    "checkedAt": "2026-12-30T12:02:03.957Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Wrong person at the door and a confusing scene.",
+        "quote": "David Driscoll answered it to find three visitors",
+        "rewriteHint": "Say: The neighbours came in, and the widow welcomed them one by one."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "It is impossible to know who is introducing whom.",
+        "quote": "Brother Higgins--Count Luigi Capello, Mr. Higgins",
+        "rewriteHint": "Say: \"Brother Higgins, this is Count Luigi Capello,\" said the widow."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Makes no sense: Rowena is greeted by a visitor called Mr. Higgins.",
+        "quote": "Next, David greeted Rowena",
+        "rewriteHint": "Say: Next, Rowena introduced Mr. Higgins to Count Angelo."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Completely wrong names.",
+        "quote": "The twins, Tom and David",
+        "rewriteHint": "Say: The twins, Luigi and Angelo."
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Wrong relationship: the widow is not their mother.",
+        "quote": "The widow, their mother",
+        "rewriteHint": "Say: The widow watched them with pride."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Abstract and hard to understand.",
+        "quote": "why people would give up their own happiness",
+        "rewriteHint": "Say: Now they understood why people want fame so much."
+      },
+      {
+        "index": 32,
+        "ok": true
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Contradicts the earlier descriptions of her happiness.",
+        "quote": "truly happy for the first time that day",
+        "rewriteHint": "Say: she was happier than ever."
+      }
+    ],
+    "mustKeep": [
+      "neighbours are introduced to Count Luigi and Count Angelo Capello",
+      "people are unsure how to speak to nobles",
+      "the reception goes well",
+      "Rowena and her mother enjoy the attention",
+      "Rowena is sad it will end",
+      "the twins play a four-handed piano piece",
+      "the villagers are amazed"
+    ],
+    "doNot": [
+      "keep names and family relations correct",
+      "do not lengthen OK sentences",
+      "no repeated ideas",
+      "make clear who speaks"
+    ],
+    "summary": "The reception scene is incomprehensible: a 'David Driscoll' welcomes the guests, the introductions are mixed up, the twins are called Tom and David and the widow is called their mother. Rewrite the whole scene; only the piano ending works well.",
+    "checkedAt": "2026-12-30T17:04:37.541Z",
+    "judgeModel": "claude-sonnet-5-6",
+    "failCount": 1,
     "rewriteCount": 1
   }
 }

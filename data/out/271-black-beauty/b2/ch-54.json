@@ -14,12 +14,64 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A cab driver's horse reflects on a regular customer, a kind gentleman who intervened when he saw a carter mistreating his horses.",
-    "checkedAt": "2026-12-30T13:36:21.221Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "A hunched back does not suggest hurry.",
+        "quote": "as if he was always in a hurry",
+        "rewriteHint": "His back was a little bent, and he leaned forward as if he was always in a hurry."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Repeats the previous idea about his voice.",
+        "quote": "His voice was firm, just like the rest of him",
+        "rewriteHint": "Join with the earlier sentence: His voice was kind but firm."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'our cab was taken by our gentleman' is unnatural.",
+        "quote": "our cab was taken by our gentleman",
+        "rewriteHint": "our gentleman got into our cab with another man"
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "These two lines are printed twice.",
+        "quote": "Do you know why the world is such a bad place?",
+        "rewriteHint": "Delete the second copy."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the kind regular gentleman who loves animals",
+      "drive to Clapham Rise",
+      "a drunk carter beats his two horses",
+      "the gentleman threatens to report him and writes down his name",
+      "his friend jokes about it",
+      "bad things happen when people do not stand up for others",
+      "horses of big cab owners, Seedy Sam and Governor Gray"
+    ],
+    "doNot": [
+      "do not repeat lines",
+      "do not lengthen OK sentences",
+      "do not change the moral message"
+    ],
+    "summary": "The vocabulary and sentences are mostly right for B2, but a short exchange is printed twice and some descriptions are odd or repeated. Delete the duplicate and tidy the gentleman's description; the story about cruelty to horses is clear.",
+    "checkedAt": "2026-12-30T17:04:37.883Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

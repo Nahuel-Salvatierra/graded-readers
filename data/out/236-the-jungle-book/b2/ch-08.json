@@ -14,12 +14,56 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Mowgli, a human raised by wolves, is forced to confront their rejection and banishment, and he responds by asserting his dominance and leaving the pack.",
-    "checkedAt": "2026-12-30T10:55:59.370Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "'Save the lives of three wolves' is unexplained and confusing.",
+        "quote": "you'll save the lives of three wolves",
+        "rewriteHint": "Say 'Let him go, and I will not fight you when you kill me.'"
+      },
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "'Like I'm a man' is illogical.",
+        "quote": "I think of you as dogs, like I'm a man",
+        "rewriteHint": "Say 'I will call you dogs, as a man does.'"
+      },
+      {
+        "index": 55,
+        "ok": false,
+        "issue": "'You're the boss' is informal and the next idea is unclear.",
+        "quote": "You're the boss",
+        "rewriteHint": "Say 'You are in control now.'"
+      },
+      {
+        "index": 76,
+        "ok": false,
+        "issue": "Makes no sense: he did not kill him in the Council, and 'Now, as men' is broken.",
+        "quote": "promised to kill me in the Council because he didn't",
+        "rewriteHint": "Say 'said he would kill me at the Council because he had not killed me when I was a baby. This is how men punish dogs.'"
+      }
+    ],
+    "mustKeep": [
+      "The wolves reject Mowgli",
+      "Akela defends him and offers his own life",
+      "Bagheera's bull",
+      "Mowgli's fire pot",
+      "Mowgli calls the wolves dogs and decides to leave",
+      "He saves Akela",
+      "Mowgli promises not to betray them",
+      "Mowgli threatens Shere Khan with fire"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "The vocabulary is mostly B2, but several key speeches are garbled and the reader cannot follow their logic, especially Mowgli's 'dogs' speech and his accusation against Shere Khan. Fix these and leave the action sentences.",
+    "checkedAt": "2026-12-30T17:04:37.738Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

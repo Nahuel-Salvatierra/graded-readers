@@ -14,12 +14,51 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 88,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The family's departure from their home was a poignant scene, with servants and villagers bidding them farewell as they left for good.",
-    "checkedAt": "2026-12-30T13:12:15.056Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Missing article and part of a verb",
+        "quote": "I think mistress got out of the carriage and into",
+        "rewriteHint": "I think the mistress got out of the carriage and went into"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "master and sick mistress leave",
+      "Ginger and Beauty pull the carriage for the last time",
+      "John",
+      "Joe",
+      "servants cry",
+      "villagers say goodbye",
+      "railway station",
+      "mistress says goodbye to John",
+      "the train leaves",
+      "it wasn't home anymore"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no idioms",
+      "keep the sad, simple tone"
+    ],
+    "summary": "Clear, simple and moving B2 text that reads naturally. Only very small wording points; leave it mostly unchanged.",
+    "checkedAt": "2026-12-30T17:04:37.858Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

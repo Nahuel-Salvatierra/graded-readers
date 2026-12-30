@@ -18,12 +18,97 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 47,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Young Tony Bracknell gazes out at the sea and sees Venice taking shape, fueling his lifelong fascination with the city's magic and wonder.",
-    "checkedAt": "2026-12-30T08:25:33.922Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Hard words.",
+        "quote": "her harp would be filling the Common with its ethereal music",
+        "rewriteHint": "Maria would be playing beautiful music on her harp"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Broken English and a rare word make the line confusing.",
+        "quote": "\"Him Venice!\" exclaimed the Lascar",
+        "rewriteHint": "\"That is Venice!\" shouted a sailor with large earrings."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Nautical terms.",
+        "quote": "leaning on the high gunwale of his father's East Indiaman",
+        "rewriteHint": "leaning on the side of his father's trading ship"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Rare phrasing.",
+        "quote": "aboard the merchantman of old Bracknell's fleet",
+        "rewriteHint": "on one of his father's trading ships"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Unknown proper term.",
+        "quote": "the Grand Turk's Seraglio",
+        "rewriteHint": "the Turkish ruler's palace"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Very long sentence with a long list and rare words.",
+        "quote": "gentry, servants, hawkers, and tall men in clerical robes",
+        "rewriteHint": "Split into three or four short sentences; use 'rich people, servants, street sellers and priests'."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Long sentence with difficult vocabulary.",
+        "quote": "haggling with the hawkers",
+        "rewriteHint": "Everyone seemed happy. Some bargained with sellers. Others watched acrobats or gave money to beggars."
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Illogical: a gold chain cannot be the same material as a glass vase.",
+        "quote": "His mother's gold necklace, made from the same delicate material",
+        "rewriteHint": "His mother's fine gold necklace from Venice was another reminder"
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "Abstract wording.",
+        "quote": "logic was turned upside down, and paradoxes ruled",
+        "rewriteHint": "where nothing followed the normal rules"
+      },
+      {
+        "index": 37,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Judge Anthony Bracknell tells the story to his grandsons",
+      "Tony Bracknell, a young man on his grand tour",
+      "The ship Hepzibah B.",
+      "February 1760, first view of Venice",
+      "The old print of St. Mark's Square at Salem",
+      "Uncle Richard Saulsbee",
+      "The Venetian glass vase and his mother's chain",
+      "Tony longs for a freer world"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No rare nautical words",
+      "No very long lists",
+      "Do not change the plot"
+    ],
+    "summary": "The chapter is C1: nautical and historical words (Lascar, gunwale, East Indiaman, merchantman, Seraglio, hawkers), very long sentences and abstract ideas. 'Him Venice!' looks like a mistake, and a gold necklace is said to be made of the same material as a glass vase. Split long sentences, replace rare words and fix the logic.",
+    "checkedAt": "2026-12-30T17:04:38.074Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

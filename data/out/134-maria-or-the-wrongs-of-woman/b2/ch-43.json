@@ -18,12 +18,71 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator gains freedom from Mr. Venables' control and decides to leave his house, feeling a sense of calm and determination to stand up for herself.",
-    "checkedAt": "2026-12-30T09:33:44.478Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Unclear comparison",
+        "quote": "except when you compared it to the nasty grin",
+        "rewriteHint": "His angry face was less frightening than his earlier grin."
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'Unattended' is wrong for a fire and confusing",
+        "quote": "the fire, which I'd left unattended",
+        "rewriteHint": "He threw the letter into the fire."
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Unclear which pictures; time is confusing",
+        "quote": "As the sun set, the pictures faded",
+        "rewriteHint": "Later, these dreams faded, but I still felt calm."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Unclear audience",
+        "quote": "I'm not addressing those who might think",
+        "rewriteHint": "I am writing only for you, not for people who would judge me."
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "Events out of order",
+        "quote": "I had followed him upstairs without resisting",
+        "rewriteHint": "Put this before the sentence about him locking the door."
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "Repeats ideas already expressed several times",
+        "quote": "I've been thinking a lot about my situation",
+        "rewriteHint": "Delete the repeated final paragraphs."
+      }
+    ],
+    "mustKeep": [
+      "Mr. Venables tells her to leave but then changes",
+      "He burns the letter and locks the door",
+      "She feels free at the window",
+      "She addresses her daughter",
+      "She starts letters to the father and the uncle",
+      "She refuses to promise not to leave",
+      "He locks her in the study"
+    ],
+    "doNot": [
+      "Do not repeat feelings",
+      "Do not lengthen OK sentences",
+      "No idioms",
+      "No poetic metaphors"
+    ],
+    "summary": "Sentences are mostly simple enough, but the order of events is confusing (the letter and fire, sunset, then writing and being interrupted) and the last paragraphs repeat the same feelings. Clarify the timeline and cut the repetition.",
+    "checkedAt": "2026-12-30T17:04:37.643Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

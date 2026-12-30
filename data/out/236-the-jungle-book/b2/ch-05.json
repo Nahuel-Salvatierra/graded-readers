@@ -18,12 +18,48 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Mowgli had an idyllic childhood among the wolves, learning survival skills and having adventures with Bagheera, while being warned about the threat of Shere Khan.",
-    "checkedAt": "2026-12-30T10:52:44.222Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Tells the reader to skip, which sounds wrong.",
+        "quote": "You have to skip about eleven years",
+        "rewriteHint": "Say 'We must now jump over about eleven years of Mowgli's life.'"
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "The paragraph about growing stronger is repeated exactly.",
+        "quote": "As Mowgli grew up, he became stronger",
+        "rewriteHint": "Delete the second copy."
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "'Assert his authority' is formal.",
+        "quote": "dared to assert his authority properly",
+        "rewriteHint": "Say 'had been brave enough to use his power'."
+      }
+    ],
+    "mustKeep": [
+      "Mowgli grows up with the wolves",
+      "Father Wolf and Bagheera teach him",
+      "Never touch cattle because a bull bought his life",
+      "Shere Khan influences the young wolves",
+      "Akela is getting old",
+      "Bagheera warns Mowgli",
+      "Mowgli swung Tabaqui against a tree"
+    ],
+    "doNot": [
+      "do not repeat sentences",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "The text is well suited to B2, but a whole paragraph is repeated word for word, and the opening 'You have to skip' is odd. Delete the duplicate and fix the few awkward points.",
+    "checkedAt": "2026-12-30T17:04:37.735Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

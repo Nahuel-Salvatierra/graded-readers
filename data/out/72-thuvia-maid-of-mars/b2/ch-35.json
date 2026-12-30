@@ -18,12 +18,52 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 83,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Carthoris, Thuvia, and Jav escape from the pit where they were to be fed to Komal, a large banth, and find a way out of the palace through a hidden door.",
-    "checkedAt": "2026-12-30T10:18:34.809Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "Grammar error at the end of the sentence.",
+        "quote": "its head lowered and its purring like a cat",
+        "rewriteHint": "with its head low, purring like a cat"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'Wriggling' and the long chain of actions are slightly hard.",
+        "quote": "was wriggling around like a worm",
+        "rewriteHint": "was moving on the floor like a worm"
+      },
+      {
+        "index": 2,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Carthoris",
+      "Thuvia",
+      "Jav",
+      "Komal is a huge banth",
+      "Thuvia tames Komal",
+      "Jav has worshipped the banth",
+      "prisoners are fed to Komal",
+      "they escape through the arena to the gardens",
+      "Komal walks beside Thuvia"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Clear B2 narration and dialogue that is easy to follow. Only small grammar and clarity points; leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:38.159Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

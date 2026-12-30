@@ -18,12 +18,84 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 74,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Mowgli is captured by the Bandar-log monkeys and taken to a ruined summerhouse, where he uses the Snake's Call to summon snakes to defend him.",
-    "checkedAt": "2026-12-30T11:04:29.086Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "A platform cannot logically be surrounded by one summer-house.",
+        "quote": "The platform was surrounded by a ruined summer-house",
+        "rewriteHint": "In the middle of the platform there was a ruined summer-house made of white marble."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Rare words 'intricate' combined with 'fretwork'.",
+        "quote": "beautiful patterns of milk-white fretwork",
+        "rewriteHint": "the walls were thin marble screens with beautiful white patterns cut into them"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "List of very rare stone names.",
+        "quote": "agates, cornelians, and jasper, and lapis lazuli",
+        "rewriteHint": "The screens were decorated with coloured precious stones."
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "Unknown foreign word disturbs reading.",
+        "quote": "This is definitely _dewanee_, madness",
+        "rewriteHint": "This must be madness."
+      },
+      {
+        "index": 35,
+        "ok": true
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "'Even so!' is unclear as a reply.",
+        "quote": "Even so!",
+        "rewriteHint": "'We hear you,' said a low voice."
+      },
+      {
+        "index": 54,
+        "ok": false,
+        "issue": "There is no fence; the walls are marble screens.",
+        "quote": "watching through the gaps in the fence",
+        "rewriteHint": "watching through the holes in the marble screen"
+      },
+      {
+        "index": 58,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Mowgli",
+      "Bagheera",
+      "Kaa",
+      "Baloo",
+      "Bandar-log",
+      "the marble summer-house",
+      "the cloud covers the moon",
+      "Kaa goes to the west wall",
+      "Bagheera attacks alone",
+      "Mowgli is pushed through the broken dome",
+      "the Snake's Call",
+      "Mowgli tells Bagheera to go to the water tanks"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "avoid rare names of stones",
+      "no untranslated foreign words"
+    ],
+    "summary": "The action is mostly clear and suitable for B2. The description of the summer-house has rare words (fretwork, cornelians, jasper) and one illogical statement, and a few phrases are confusing ('dewanee', 'Even so!', 'fence'). Simplify those and leave the dialogue and fight scene as they are.",
+    "checkedAt": "2026-12-30T17:04:37.748Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

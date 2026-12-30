@@ -14,12 +14,45 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 83,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A young horse recounts its experiences with trains, its owner, and its time at Birtwick Park, where it meets other horses, including Merrylegs and a chestnut mare.",
-    "checkedAt": "2026-12-30T12:51:39.650Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Confusing order of events",
+        "quote": "I used to stand in the stable at Birtwick Park",
+        "rewriteHint": "Delete this sentence, or move it after he arrives at Birtwick."
+      },
+      {
+        "index": 53,
+        "ok": false,
+        "issue": "Less common word",
+        "quote": "a pert little nose",
+        "rewriteHint": "a cheeky little nose"
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "narrator gets used to trains",
+      "mother's advice about good and bad masters",
+      "he leaves his first home in May",
+      "Squire Gordon's park at Birtwick",
+      "loose box",
+      "pony Merrylegs",
+      "chestnut mare in the next stall"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Readable, well-built B2 narrative. One timeline sentence is confusing: the narrator says he used to stand in the stable at Birtwick before describing how he was taken there. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.835Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

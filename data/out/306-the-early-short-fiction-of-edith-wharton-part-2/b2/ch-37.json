@@ -22,12 +22,70 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 57,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The Lunch Club members realize that Fanny Roby's mysterious behavior was actually a clever plan to get attention and manipulate Osric Dane.",
-    "checkedAt": "2026-12-30T08:42:57.241Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "They are not sisters.",
+        "quote": "sensing that her sister had something serious to share",
+        "rewriteHint": "sensing that her friend had something serious to say"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Makes no sense: she knows Fanny Roby very well.",
+        "quote": "\"Who's Fanny Roby?\" Mrs. Ballinger asked",
+        "rewriteHint": "\"What has Fanny Roby got to do with it?\" Mrs. Ballinger asked"
+      },
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "The next reply answers 'improper', which nobody said.",
+        "quote": "What's wrong with talking about a river?",
+        "rewriteHint": "\"Then why was it improper?\" she asked."
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "'Corrupt' was never mentioned before.",
+        "quote": "what she said about the source being 'corrupt'",
+        "rewriteHint": "\"Well, she said the source was 'corrupt',\" and add this word when Mrs. Roby speaks earlier."
+      },
+      {
+        "index": 64,
+        "ok": false,
+        "issue": "Wrong name: they mean Osric Dane's attention.",
+        "quote": "she managed to get Mrs. Roby's attention",
+        "rewriteHint": "she managed to get Osric Dane's attention"
+      },
+      {
+        "index": 70,
+        "ok": false,
+        "issue": "Same sentence repeated immediately.",
+        "quote": "Mrs. Ballinger muttered between her teeth",
+        "rewriteHint": "Delete the last line."
+      }
+    ],
+    "mustKeep": [
+      "Xingu is a river in Brazil",
+      "The encyclopedia description and von den Steinen",
+      "Mrs. Roby's remarks fit a river",
+      "The lost book in the water",
+      "Osric Dane was fooled too",
+      "Professor Foreland and bridge on Thursdays",
+      "They think the two are laughing at them"
+    ],
+    "doNot": [
+      "Do not repeat lines",
+      "Do not lengthen OK sentences",
+      "Keep the river jokes"
+    ],
+    "summary": "The language is mostly B2, but several errors break the logic: Miss Van Vluyck is called Mrs. Leveret's sister, Mrs. Ballinger asks who Fanny Roby is, words like 'improper' and 'corrupt' are answered although nobody said them, 'Mrs. Roby' replaces Osric Dane, and the last line is repeated. Fix these; keep the rest.",
+    "checkedAt": "2026-12-30T17:04:38.091Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

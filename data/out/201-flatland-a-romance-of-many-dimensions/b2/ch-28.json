@@ -9,12 +9,67 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 52,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The protagonist explains the concept of three-dimensional space to the King of Lineland, who struggles to understand and visualize the idea.",
-    "checkedAt": "2026-12-30T06:02:25.297Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Wrong character: this speaker is the King of Lineland, not the Sphere. The reader will be completely lost.",
+        "quote": "The Sphere spoke in a tone of amusement",
+        "rewriteHint": "Write 'The King spoke in an amused voice'."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'Like I can in Flatland' makes no sense for this speaker and confuses the hypothetical idea.",
+        "quote": "pass through solid objects, like I can in Flatland",
+        "rewriteHint": "Say 'But imagine that I could pass through solid objects.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "The sentence is long and 'strain my ears' with 'chirping noise from a huge number of tiny grasshoppers' is heavy.",
+        "quote": "it sounded like a tiny chirping noise",
+        "rewriteHint": "Say 'I listened very hard, but it only sounded like many tiny insects.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "The King quotes 'my inside', but the narrator said 'your side', so the reply does not follow.",
+        "quote": "what do you mean by 'my inside' facing a direction?",
+        "rewriteHint": "Make the narrator say 'the direction of your inside' in the line before."
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "'She' for the male narrator is confusing without explanation.",
+        "quote": "She's vanished; she's dead",
+        "rewriteHint": "Add that the King thought the narrator was a woman, or say 'The stranger has vanished'."
+      }
+    ],
+    "mustKeep": [
+      "The King of Lineland",
+      "The narrator (a Square from Flatland)",
+      "King relies on hearing and finds touch and sight unnecessary",
+      "Narrator describes the King's neighbours to prove the value of sight",
+      "King does not understand 'left' and 'right'",
+      "Narrator moves out of Lineland and the King thinks he has vanished or died",
+      "From outside, the narrator sees the King's inside and describes his neighbours"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add idioms",
+      "do not change the order of events"
+    ],
+    "summary": "Language is mostly suitable for B2, but there are serious coherence errors. The first speaker is named as 'The Sphere' although it is the King of Lineland, and the King quotes the words 'my inside', which the narrator never said. A few passages are confusing. Fix these; keep the clear dialogue as it is.",
+    "checkedAt": "2026-12-30T17:04:37.711Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

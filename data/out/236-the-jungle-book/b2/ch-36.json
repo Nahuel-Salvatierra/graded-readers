@@ -18,12 +18,65 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 79,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Kotick discovers a safe and secluded island where seals can live without human threat, but his enthusiasm is met with skepticism and resistance from the other seals.",
-    "checkedAt": "2026-12-30T11:22:49.042Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'Twenty fathoms' is an unfamiliar measure.",
+        "quote": "twenty fathoms under the sea",
+        "rewriteHint": "about forty metres under the sea"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'Rollers' meaning waves is unusual.",
+        "quote": "rollers for seals to dance in",
+        "rewriteHint": "big waves for seals to play in"
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "Unclear how turning his head shows a marriage.",
+        "quote": "clearly showing off his new marriage",
+        "rewriteHint": "He had just got married and wanted to look important."
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "'Back out' may be unfamiliar.",
+        "quote": "if you're trying to back out",
+        "rewriteHint": "if you don't want to fight"
+      }
+    ],
+    "mustKeep": [
+      "Kotick",
+      "Sea Cow herd",
+      "Sea Catch",
+      "the waiting female seal",
+      "the herd follows a warm current",
+      "the underwater tunnel",
+      "hidden safe beaches",
+      "ridges and cliffs protect the place",
+      "Kotick returns home",
+      "the seals laugh at him",
+      "a young seal challenges him",
+      "Kotick attacks to teach them a lesson"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "leave clear sentences unchanged"
+    ],
+    "summary": "Clear B2 adventure narrative with natural dialogue. A few terms (fathoms, rollers, nurseries) and one odd phrase about the young seal's marriage could be simplified. No major rewrite needed.",
+    "checkedAt": "2026-12-30T17:04:37.769Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

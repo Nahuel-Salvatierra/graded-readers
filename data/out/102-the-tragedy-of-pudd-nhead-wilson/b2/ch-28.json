@@ -22,12 +22,71 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 55,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Tom, a young black man, struggles to cope with his new identity as a black person in a society that treats him as inferior, causing him immense pain and confusion.",
-    "checkedAt": "2026-12-30T12:09:39.226Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Long, unclear metaphor.",
+        "quote": "making some of his low points rise to new heights",
+        "rewriteHint": "Say: The truth changed everything inside him, like a volcano changes the land."
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Offensive word used by the narrator with no context.",
+        "quote": "it was the \"nigger\" in him",
+        "rewriteHint": "Say: the habits of a slave, which he now imagined inside him."
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "The meaning is confused.",
+        "quote": "surprised when they didn't treat him with the same respect",
+        "rewriteHint": "Say: He moved aside for white people, even rude ones, and was surprised that he did it."
+      },
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "Unclear use of 'property'.",
+        "quote": "He felt like he was his property",
+        "rewriteHint": "Say: He felt that he belonged to his uncle."
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "Repetitive filler begins here.",
+        "quote": "becoming more and more erratic",
+        "rewriteHint": "Delete the last four paragraphs or reduce them to two sentences."
+      },
+      {
+        "index": 53,
+        "ok": false,
+        "issue": "Hard abstract wording.",
+        "quote": "sense of self was becoming increasingly fragmented",
+        "rewriteHint": "Say: He no longer knew who he was."
+      }
+    ],
+    "mustKeep": [
+      "Tom wakes in despair",
+      "he asks why people are black or white",
+      "Chambers calls him Young Master",
+      "Tom cannot shake hands with friends",
+      "he feels unable to enter Rowena's house",
+      "the Judge's remark upsets him at table",
+      "he avoids his aunt and hates his uncle"
+    ],
+    "doNot": [
+      "do not repeat the same feeling",
+      "no long metaphors",
+      "explain or reduce offensive slurs",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "The first half is mostly understandable, but it has hard metaphors, a confusing sentence about white people and unexplained slurs, and the last five paragraphs repeat the same feelings. Cut the repetition sharply; keep the concrete scenes.",
+    "checkedAt": "2026-12-30T17:04:37.548Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

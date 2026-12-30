@@ -14,12 +14,68 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 77,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Ralph Grim, a strong-willed child, clashes with authority figures, including his school principal and a gymnastics teacher, leading to his removal from school.",
-    "checkedAt": "2026-12-30T14:19:51.302Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Confusing: marrying a baby to get a literary career is unclear.",
+        "quote": "she decided to marry him off to a distinguished family",
+        "rewriteHint": "she decided that one day he should marry into an important family"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'it was a close call' is placed where it sounds as if it refers only to the milk.",
+        "quote": "but it was a close call",
+        "rewriteHint": "He almost died."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'gymnasium' looks like a sports gym to learners.",
+        "quote": "after he started at the gymnasium",
+        "rewriteHint": "after he started at secondary school"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Unclear: the principal follows Ralph carrying the books.",
+        "quote": "Ralph reluctantly handed them over.",
+        "rewriteHint": "Ralph gave him the books, and the principal carried them home for him."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Ralph Grim",
+      "Colonel Grim",
+      "Mrs Grim",
+      "Hilda, Ralph's sister",
+      "Ralph is born weak and survives",
+      "Mother wants him to be a writer, father a soldier",
+      "Ralph is spoiled and bossy",
+      "He dreams of being a pirate, baker or castaway",
+      "The principal makes the Colonel's son carry books home",
+      "A teacher whips him",
+      "The Colonel hires a private tutor"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "do not add idioms"
+    ],
+    "summary": "Lively, mostly accessible B2 text. Fix the odd plan to 'marry off' a newborn for a literary career, the misleading word 'gymnasium' and a few small points. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.013Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

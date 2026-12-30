@@ -9,12 +9,46 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 84,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The Cooper family's excitement over a famous visitor's arrival was building, but the visitor's late arrival due to a storm caused worry and anticipation.",
-    "checkedAt": "2026-12-30T12:00:31.632Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'Back then' and 'low water' may be slightly unclear.",
+        "quote": "unreliable in low water, especially back then",
+        "rewriteHint": "Say: In those days, boats were often late when the river was low."
+      },
+      {
+        "index": 15,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the Judge and neighbours read the letter",
+      "visitors for days",
+      "the boat is late on Thursday",
+      "a heavy storm sends people home",
+      "the Cooper family waits at eleven",
+      "two black men carry the trunks",
+      "the handsome identical twins arrive"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add idioms"
+    ],
+    "summary": "Clear, natural B2 text with a logical order of events. Only very small wording points; leave it essentially unchanged.",
+    "checkedAt": "2026-12-30T17:04:37.539Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

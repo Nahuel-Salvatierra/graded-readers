@@ -9,12 +9,54 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Carthoris, a Heliumite warrior, is forced to serve the enemy, Dusar, while trying to maintain his loyalty and gather information about his missing love, Thuvia.",
-    "checkedAt": "2026-12-30T10:32:50.639Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Repeats the previous description of noticing the familiar warrior almost word for word.",
+        "quote": "Carthoris's eyes narrowed as he gazed",
+        "rewriteHint": "Delete this paragraph."
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Carthoris has just recognised Vas Kor, so saying he did not realise the meaning of his words is confusing.",
+        "quote": "didn't realize the depth of meaning",
+        "rewriteHint": "His words sounded like a polite greeting, but they meant much more."
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Long sentence with a dense chain of clauses about a compass and a slave.",
+        "quote": "the lone slave who had guarded his hangar",
+        "rewriteHint": "Split: 'He was also the slave who had guarded his hangar. That was the night Carthoris left for Ptarth.'"
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Carthoris of Helium, disguised as the panthan Turjun",
+      "Hal Vas and his father Vas Kor",
+      "Helium is at war with Dusar",
+      "Carthoris recognises Vas Kor from Ptarth",
+      "Kar Komak presented as a thern from the south",
+      "John Carter destroyed the false thern religion",
+      "Recruits sleep on Vas Kor's flier",
+      "Carthoris holds back from killing Vas Kor to find Thuvia"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no repeated paragraphs",
+      "keep names unchanged"
+    ],
+    "summary": "Vocabulary and sentences suit B2, but one paragraph is duplicated (Carthoris notices the familiar warrior twice) and one sentence about 'depth of meaning' contradicts the fact that he has just recognised Vas Kor. Remove the duplicate and fix that sentence; leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.176Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

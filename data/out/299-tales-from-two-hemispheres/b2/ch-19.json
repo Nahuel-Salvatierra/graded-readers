@@ -18,12 +18,43 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 86,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A man is visited by Edith, who tries to take him with her, but is deterred by his status as a foreigner, and later, he is reunited with Edith after her father's death.",
-    "checkedAt": "2026-12-30T14:08:18.975Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "abstract",
+        "quote": "trying to bridge the gap between life and death",
+        "rewriteHint": "Say: The snow in his hair made him look older."
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 33,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Halfdan dreams of Edith as a bride",
+      "He says he is a foreigner",
+      "She says he is no longer a foreigner to her",
+      "She kisses him",
+      "Next morning police and men are in the snow",
+      "Halfdan is dead",
+      "Edith sees his face",
+      "He died smiling"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "keep the dream ending"
+    ],
+    "summary": "Clear, simple and effective B2 text for the ending. The last sentence is a little long and abstract.",
+    "checkedAt": "2026-12-30T17:04:37.998Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -18,12 +18,58 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 75,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Graciosa confronts Count Eglamore about his role in her cousin Tebaldeo's brutal torture and execution, and a mysterious young man in white intervenes to comfort her.",
-    "checkedAt": "2026-12-30T15:15:19.656Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "'masquerade' and the long sentence after it are a little hard.",
+        "quote": "And then you plan this masquerade",
+        "rewriteHint": "'And then you invented this false story.'"
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "'frangipani and bergamot wafted' is too advanced.",
+        "quote": "the sweet scent of frangipani and bergamot wafted",
+        "rewriteHint": "'she could smell his sweet perfume'"
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "'trappings' is rare.",
+        "quote": "horses with red velvet trappings",
+        "rewriteHint": "'horses covered with red cloth'"
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Graciosa",
+      "cousin Tebaldeo and the wren's nest",
+      "Marquis of Cibo's plot",
+      "Tebaldeo's execution on a wheel",
+      "Count Eglamore's defence",
+      "Eglamore's plan to marry her",
+      "young man in white says he rules these lands",
+      "twenty men arrive at noon"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Clear B2 narrative and dialogue with vivid but understandable detail. A few descriptions use harder words, and the young man in white is not identified, so his claim to rule may surprise readers. Keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.921Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

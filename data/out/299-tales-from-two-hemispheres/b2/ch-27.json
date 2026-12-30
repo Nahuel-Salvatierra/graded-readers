@@ -9,12 +9,53 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 86,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Brita and her child, Thomas, set sail for a new life in America, leaving behind their past and the man who fathered Thomas.",
-    "checkedAt": "2026-12-30T14:14:24.732Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Very long sentence with several clauses.",
+        "quote": "the ship began to move westward towards a new land where people",
+        "rewriteHint": "Split it: The ship began to sail west towards a new land. There, people who had to leave home could start again."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Unclear how a day gives the name Thomas.",
+        "quote": "named him Thomas, after the day he was born",
+        "rewriteHint": "named him Thomas, because he was born on Saint Thomas's Day"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Brita",
+      "Halvard",
+      "Thomas, the baby",
+      "Brita invites Halvard into the boat",
+      "Halvard hesitates and cries",
+      "Brita sails to America",
+      "An English clergyman buys her jewellery",
+      "She promises her child to face life together",
+      "The clergyman baptizes the child",
+      "They see the New World in early June"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "do not add idioms"
+    ],
+    "summary": "Clear and coherent B2 narrative. Only one very long sentence about the departure and the unclear explanation of the name Thomas could be improved. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.007Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

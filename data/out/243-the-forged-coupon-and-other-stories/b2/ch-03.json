@@ -14,12 +14,52 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Plato Karataev, a soldier, is portrayed as a symbol of simplicity and truth, embodying the values that Tolstoy came to appreciate during the Crimean War.",
-    "checkedAt": "2026-12-30T16:06:05.687Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Prayer is confusing without context",
+        "quote": "wake up like a loaf",
+        "rewriteHint": "Say 'wake up fresh like new bread'."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Hard word",
+        "quote": "remained the personification of simplicity",
+        "rewriteHint": "Say 'was still the perfect example of simplicity'."
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Unclear kinship explanation",
+        "quote": "calling herself his aunt",
+        "rewriteHint": "Say 'She called herself his aunt as a joke, but she was his second cousin'."
+      },
+      {
+        "index": 1,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Plato Karataev",
+      "Pierre",
+      "Crimean War",
+      "Turgenev",
+      "the public execution in France",
+      "Switzerland",
+      "Countess Alexandra A. Tolstoy"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new idioms"
+    ],
+    "summary": "Generally clear B2 biography. The long Plato paragraph has a few unclear phrases; the rest is fine.",
+    "checkedAt": "2026-12-30T17:04:37.801Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

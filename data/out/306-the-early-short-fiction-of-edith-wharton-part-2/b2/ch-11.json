@@ -9,12 +9,56 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Mary Boyne's husband Edward has disappeared, and despite a police search, no clues have been found, leaving Mary with only a cryptic letter and a sense of despair.",
-    "checkedAt": "2026-12-30T08:16:46.677Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Unclear image",
+        "quote": "staring back at her with a mysterious",
+        "rewriteHint": "The island gave her no answer."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Contradicts the story: he left with the stranger",
+        "quote": "she hadn't seen anyone else with him",
+        "rewriteHint": "and she could not say anything useful about the man with him."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'summons' is above B2",
+        "quote": "the mysterious summons",
+        "rewriteHint": "the mysterious call"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'sending cables' may confuse",
+        "quote": "several weeks of sending cables",
+        "rewriteHint": "several weeks of sending telegrams"
+      }
+    ],
+    "mustKeep": [
+      "Two weeks without any sign of Edward Boyne",
+      "Police search and posters",
+      "Only the kitchen-maid saw him leave",
+      "The unfinished letter about Elwell's death",
+      "The lawsuit by a Blue Star associate",
+      "Parvis is a lawyer from Waukesha",
+      "The investigation slows",
+      "Mary grows numb"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new metaphors"
+    ],
+    "summary": "Mostly clear B2 summary of the search. Fix the statement about who saw him leave, which contradicts the visitor, and a few dense images. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.063Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -18,12 +18,52 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 80,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Carthoris and the bowman of Lothar journey to Aaanthor in search of Thuvia and the great banth, while being pursued by a group of fierce green warriors.",
-    "checkedAt": "2026-12-30T10:23:34.489Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'Angry seas' and waves against 'dry hills' are confusing.",
+        "quote": "the waves crashed against the dry hills",
+        "rewriteHint": "when the waves hit hills that are dry today"
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "Unclear and redundant about luck.",
+        "quote": "luckily they didn't see the two travelers. They were lucky",
+        "rewriteHint": "but luckily the warriors did not see them."
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 26,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Carthoris, Prince of Helium",
+      "Kar Komak, the bowman",
+      "Kar Komak once commanded Lothar's fleets",
+      "they follow Thuvia and Komal",
+      "they avoid Torquasians",
+      "they see the domes of Aaanthor",
+      "Thuvia points to the northwest",
+      "green warriors charge",
+      "Carthoris tells Kar Komak to turn back"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Clear B2 narrative with a good flow. A few sentences are redundant or slightly confusing. No major rewrite needed.",
+    "checkedAt": "2026-12-30T17:04:38.165Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

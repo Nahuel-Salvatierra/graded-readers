@@ -9,12 +9,44 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 65,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Pope aimed to be a great poet by using his knowledge and skills to craft clever and concise expressions of his ideas.",
-    "checkedAt": "2026-12-30T15:36:06.582Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Speaker changes without warning",
+        "quote": "I started writing, but I don't know what drove me to it",
+        "rewriteHint": "Add first: 'Pope later wrote about himself:' and use quotation marks."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Abstract image",
+        "quote": "Just break one thread and he'll spin a new one",
+        "rewriteHint": "Say: 'A bad writer is like a spider: if you break his web, he makes a new one.'"
+      }
+    ],
+    "mustKeep": [
+      "Pope wanted to be the best poet",
+      "Elegant and concise style",
+      "He wrote rhyming couplets as a child",
+      "The muse helped him through a difficult life",
+      "A criticised writer just starts again"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No unexplained metaphors",
+      "Do not add new plot"
+    ],
+    "summary": "Sentences and words are B2, but the text jumps from a narrator talking about Pope to an unannounced first-person voice and then to abstract images about threads. Add framing to show that Pope is speaking and make the last paragraph concrete.",
+    "checkedAt": "2026-12-30T17:04:37.944Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

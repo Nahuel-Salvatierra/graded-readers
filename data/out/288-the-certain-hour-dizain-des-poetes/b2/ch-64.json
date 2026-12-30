@@ -18,12 +18,70 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 64,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Mr. Sheridan, a recently widowed man, is burgled by Miss Esther Jane Ogle, the daughter of a bishop, who is trying to steal a diamond from him.",
-    "checkedAt": "2026-12-30T15:47:24.652Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Very hard joke",
+        "quote": "no one will miss his late wife more than her replacement",
+        "rewriteHint": "Say: 'He needs a new wife to share his sadness.'"
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Convoluted irony",
+        "quote": "it's not the recklessness that I'm disputing",
+        "rewriteHint": "Say: 'You may be desperate, but I do not believe you are a man.'"
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Long and confusing",
+        "quote": "rumpling my cravats",
+        "rewriteHint": "Say: 'I found the woman I love, dressed as a man, searching my drawers.'"
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Indirect wording",
+        "quote": "historians have been very tactful about it",
+        "rewriteHint": "Say: 'No lover has ever been so confused.'"
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "Reveal is abrupt",
+        "quote": "the beautiful intruder said",
+        "rewriteHint": "Say first that she took off her hat and was Miss Ogle."
+      }
+    ],
+    "mustKeep": [
+      "Mr. Sheridan",
+      "Miss Esther Jane Ogle, Dean of Winchester's daughter",
+      "Edinburgh, 1795",
+      "Mr. Fox's comment in London",
+      "Burglar with a pistol is Miss Ogle in disguise",
+      "Sheridan's eleventh rejection",
+      "The diamond Honor of Eiran in a brooch",
+      "Taken from the temple at Moorshedabad",
+      "The brooch is now near Melrose",
+      "Eiran is Sheridan's cousin"
+    ],
+    "doNot": [
+      "No heavy irony",
+      "Do not lengthen OK sentences",
+      "Do not change the plot"
+    ],
+    "summary": "The diamond argument is mostly clear, but the opening wit, the revelation that the burglar is Miss Ogle and several ironic sentences are hard to follow. Say plainly that the young man is Miss Ogle in men's clothes and simplify the irony.",
+    "checkedAt": "2026-12-30T17:04:37.959Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

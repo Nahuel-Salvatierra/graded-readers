@@ -9,12 +9,60 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The Soldiers and Artisans in Flatland demand equal rights and a Colour-based society, proposing a law to paint women and Priests with specific colours to achieve equality.",
-    "checkedAt": "2026-12-30T05:56:57.759Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "Refers to an illustration the reader cannot see.",
+        "quote": "The illustration shows a woman",
+        "rewriteHint": "Remove, or 'Imagine a woman with a red face and a green back.'"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "'Look from a straight line along AB' does not make sense.",
+        "quote": "from a straight line along AB",
+        "rewriteHint": "'If you look at the Priest from the side'"
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "Comparison with a woman's body and fading edges is unclear.",
+        "quote": "The line CD is a bit shorter than the full body",
+        "rewriteHint": "Say simply that the Priest looks like a slightly shorter line with the same two colours."
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "'Learn to fade their edges like the Circles' is not explained.",
+        "quote": "learn to fade their edges",
+        "rewriteHint": "'learn to make the ends of their line look dim, like Circles'"
+      }
+    ],
+    "mustKeep": [
+      "Soldiers and Artisans demand equality",
+      "colour recognition replaces sight recognition",
+      "law: Women painted half red, half green",
+      "Priests painted the same way",
+      "plan by an Irregular Circle",
+      "aim to win women's support",
+      "Priests may be confused with women"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not refer to missing pictures"
+    ],
+    "summary": "The first half is good B2, but the explanation of how a Priest and a Woman look the same is very hard to follow: it mixes lines AB, CD and CBD, mentions an illustration that is not there and repeats itself. Rewrite the last part in simple, ordered steps.",
+    "checkedAt": "2026-12-30T17:04:37.701Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

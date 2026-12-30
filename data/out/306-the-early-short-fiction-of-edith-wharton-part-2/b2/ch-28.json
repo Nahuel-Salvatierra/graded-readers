@@ -9,12 +9,74 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 42,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The members of the Lunch Club are divided over hosting the celebrated author Osric Dane and discussing literature, while also questioning the qualifications of a new member, Mrs. Roby.",
-    "checkedAt": "2026-12-30T08:34:01.393Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Unclear image.",
+        "quote": "pursued culture in a clique, as if it was too intimidating",
+        "rewriteHint": "liked to study culture in a small group, as if it were too frightening alone"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Repeats earlier information.",
+        "quote": "The other members of the club thought Mrs. Ballinger's house was not suitable",
+        "rewriteHint": "Delete this paragraph."
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Third version of the same idea, almost word for word.",
+        "quote": "Mrs. Plinth was very proud of her sense of duty",
+        "rewriteHint": "Delete this paragraph."
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "Repetition again.",
+        "quote": "Mrs. Plinth liked to think that her wealth",
+        "rewriteHint": "Delete this paragraph."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Mrs. Roby's reception is not explained and seems to be a wrong name.",
+        "quote": "The question of Mrs. Roby's reception",
+        "rewriteHint": "The question of how to receive Osric Dane"
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "No context for the pterodactyl.",
+        "quote": "When Miss Van Vluyck mentioned the pterodactyl",
+        "rewriteHint": "Once, when Miss Van Vluyck talked about a prehistoric flying animal, the pterodactyl,"
+      },
+      {
+        "index": 43,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Mrs. Ballinger founded the Lunch Club",
+      "Osric Dane, a famous author, is invited",
+      "Mrs. Plinth wants to host because of her house and picture gallery",
+      "The book 'The Wings of Death'",
+      "Mrs. Roby is new and does not fit in",
+      "Mrs. Roby has not read the book",
+      "Mrs. Leveret and Miss Van Vluyck"
+    ],
+    "doNot": [
+      "Do not repeat information",
+      "Do not lengthen OK sentences",
+      "Do not add new events"
+    ],
+    "summary": "Most words are B2, but the text repeats the same ideas about Mrs. Plinth's house, gallery and duty three times almost word for word. It also jumps in time and mentions 'Mrs. Roby's reception' and a pterodactyl without any context. Delete the repetition and make the order of events clear.",
+    "checkedAt": "2026-12-30T17:04:38.082Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

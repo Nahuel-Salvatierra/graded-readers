@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter V (1/5)
+
+TEXT:
+In Norway, women dress simply to protect themselves from the weather. If American women today still have this purpose in mind, it is hidden so well that it is almost impossible to notice, like an ancient word hidden inside a modern one. This was the main thought in Halfdan's mind as Edith, at the appointed time, took her seat beside him at the piano. She was lovely to look at in her light, elegant morning dress, which smelled of perfume. Her presence was so powerful that it left him no room to think about the music.
+
+To Halfdan, a woman, with all her mysteries, had always seemed like a complex mix of things. This was true even without the different clothes and accessories that she uses to express the many sides of her nature. But the modern New York girl was a wonderful combination of delicate lines, colors, and shades. Compared to her, his old idea of a woman now seemed extremely simple, as basic sums must seem to an expert in mathematics.
+
+Edith had opened one of those small red books of Chopin's music, where the rich, wonderful melodies lie quietly, like strange dried flowers between the pages of a collection. She began to play the fantasia impromptu, a piece that should be played in one quick, passionate rush, almost without a breath, until its sudden end. But Edith had to work hard to put her fingers in the right places, and the fast phrases, which should be sharp and clear, sounded unclear. Still, there was enough passion in her playing to save it from being a failure. When she finished, she made a gesture of disgust, shut the book, and let her hands drop into her lap.
+
+"I only wanted to show you how bad I am," she said, turning her large, bright eyes on her teacher, "so that you understand how difficult this job will be. Now, tell me truly and honestly, aren't you discouraged?"
+
+"Not at all," Halfdan replied, feeling a thrill of joy at being near her. "You have enough fire in you to become an excellent musician. But your fingers still refuse to carry out your fine ideas. They only need discipline."
+
+"And do you think you can discipline them?" Edith asked. "They're terribly stubborn, and they make me feel so ashamed."
+
+"Would you allow me to look at your hand?" Halfdan asked.
+
+She raised her right hand and, without stopping to think, let it drop into his. He let out a cry of surprise.
+
+"If you'll forgive me for saying so," he said, "it's a superb hand, a hand that can perform miracles. Musical miracles, I mean. Just look here." He gently pulled her first and second fingers apart. "They are so firm at the joint, and still so flexible. I doubt if Liszt himself has a finer row of fingers. Your hands will surely not stop you from becoming a second Von Bulow, and to my mind that means a good deal more than a second Liszt."
+
+"Thank you, that's quite enough," she exclaimed, laughing as if she did not believe him. "You've done very well. Now, if I don't become a second somebody, it will be all my own fault. But I'll be perfectly satisfied if you can only make me as good a musician as you are yourself. Then I could play a piece that isn't too difficult without feeling all the time that I'm committing a crime by ruining some great composer's fine thoughts."
+
+"You are too modest. You don't..."
+
+"No, no, I'm not modest," she interrupted, with a sudden force that startled him. "Please don't keep paying me compliments. I get too many of those cheap things from other people. I hate to be told that I'm better than I know I am. If your lessons are going to do me any good, you must be completely sincere with me and tell me plainly what I do badly. I promise you now that I'll never be offended. Here is my hand. Now, do we have an agreement?"
+
+Without meaning to, he closed his fingers around her soft, beautiful hand, and once more her touch sent a wave of delight through him.
+
+"I haven't been insincere," he said quietly. "But in the future, I'll be careful not even to seem insincere."
+
+"And when I play terribly, you'll say so, and not hide it behind empty praise?"
+
+"I'll try," he said.

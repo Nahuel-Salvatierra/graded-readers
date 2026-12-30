@@ -14,12 +14,68 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 65,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator explains how people can be identified by sight using geometric principles, but notes that real-life recognition is often more complicated.",
-    "checkedAt": "2026-12-30T05:54:39.550Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'Bisects' is specialist geometry vocabulary.",
+        "quote": "it bisects an angle",
+        "rewriteHint": "'divides the angle into two equal parts'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'Points D and E' refer to a picture that is not there.",
+        "quote": "points D and E, will be very dim",
+        "rewriteHint": "'the two ends of the line will be very dim'"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Same missing picture, now with D' and E'.",
+        "quote": "points D' and E'",
+        "rewriteHint": "'the two ends of the Physician's line'"
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Placeholder that is not part of the story.",
+        "quote": "[ASCII approximation follows]",
+        "rewriteHint": "Remove the placeholders."
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "A broken drawing made of symbols that cannot be read.",
+        "quote": "/\\ - _ C / \\ ||",
+        "rewriteHint": "Remove the whole diagram."
+      }
+    ],
+    "mustKeep": [
+      "the Merchant and the Physician approaching",
+      "bright centre and fading edges",
+      "Physician's line fades more slowly",
+      "educated classes recognise others by sight",
+      "Father the Triangle may look like a Line",
+      "hexagonal Grandson",
+      "crowds are difficult",
+      "University of Wentbridge"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "no diagrams or symbols in the text"
+    ],
+    "summary": "The prose is mostly B2, but an unreadable ASCII diagram and placeholders are inside the text, and the explanation depends on points D, E, D' and E' that the reader cannot see. Remove the diagram, describe the edges in words and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.695Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

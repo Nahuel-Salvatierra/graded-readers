@@ -9,12 +9,101 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 60,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator, a young woman, recounts her struggles with an abusive husband and her subsequent affair, seeking a divorce and justice for herself.",
-    "checkedAt": "2026-12-30T09:47:25.839Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'So I won't comment on this' does not follow logically.",
+        "quote": "so I won't comment on this",
+        "rewriteHint": "'so there is nothing more I can say about my property.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'Promised to marry' is confusing because she was already married to him.",
+        "quote": "I had promised to marry a man",
+        "rewriteHint": "'Because I married a man before I was old enough to decide...'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Vague: it is not clear who makes her uncomfortable or why it is 'natural'.",
+        "quote": "someone who makes me feel so uncomfortable",
+        "rewriteHint": "Name Mr. Venables: 'I cannot pretend to love Mr. Venables.'"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "The logic is unclear: the death of the baby cannot be a tie to the husband.",
+        "quote": "The death of my baby was the only thing that kept me tied",
+        "rewriteHint": "'My baby was the only thing that connected me to my husband, and she is dead.'"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Meaning is very unclear.",
+        "quote": "Just because my husband might have wanted me to",
+        "rewriteHint": "'Although my husband tried to push me towards other men, I chose this man myself.'"
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "The question does not follow from her situation.",
+        "quote": "did I have to give up being a good wife and mother?",
+        "rewriteHint": "'did I have to give up all hope of love and family?'"
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "'The man I considered my husband' means Darnford here, but readers will think of Venables.",
+        "quote": "the man I considered my husband",
+        "rewriteHint": "'Mr. Darnford, whom I now see as my husband'"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Very confusing question and unclear pronouns.",
+        "quote": "did he lose my company because of what I did?",
+        "rewriteHint": "'But did Mr. Venables lose me because of my actions, or because of his?'"
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "'Love or honour' question lacks a clear subject after the previous confusion.",
+        "quote": "But was he motivated by love or honour?",
+        "rewriteHint": "'Did Mr. Venables want me back because of love or honour?'"
+      },
+      {
+        "index": 41,
+        "ok": true
+      },
+      {
+        "index": 44,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Maria's statement to the court",
+      "inheritance after her uncle's death",
+      "daughter taken from her and died",
+      "imprisoned in a private mental institution",
+      "met Mr. Darnford there",
+      "she left Mr. Venables at 26",
+      "asks for divorce and control of her money",
+      "clears Darnford of blame"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not add new arguments",
+      "keep the first-person voice"
+    ],
+    "summary": "Vocabulary is mostly B2, but many sentences do not make logical sense or have unclear references, so a learner would lose the argument. Also, nothing shows that this is the continuation of Maria's court statement. Rewrite the unclear reasoning with explicit subjects and simple connectors; keep the sentences that are already clear.",
+    "checkedAt": "2026-12-30T17:04:37.661Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

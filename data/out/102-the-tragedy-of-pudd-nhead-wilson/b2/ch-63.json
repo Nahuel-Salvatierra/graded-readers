@@ -9,12 +9,68 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Detective Pudd'nhead Wilson is tasked with finding a woman who doesn't exist, and his friend Tom Driscoll's visit only adds to his frustration and confusion.",
-    "checkedAt": "2026-12-30T12:41:13.285Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "No sign that these are Tom's thoughts.",
+        "quote": "Detectives usually find a clue in cases like this",
+        "rewriteHint": "Tom thought, 'Detectives usually find a clue...'"
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "'lose your grip' and 'big sunspot' are unclear images.",
+        "quote": "lose your grip and go back to this childish game just because this big sunspot is blocking your new project",
+        "rewriteHint": "give up and go back to this childish game just because this problem is spoiling your new career"
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "'sitting on the sidelines' and 'what's coming to them' are idioms.",
+        "quote": "I won't be sitting on the sidelines feeling sorry for them",
+        "rewriteHint": "I won't feel sorry for them when they are punished"
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "The remark makes no sense.",
+        "quote": "Are you going to let them leave their dirty fingerprints on the royal palaces?",
+        "rewriteHint": "Did you let these servants put their dirty fingerprints in your famous collection?"
+      },
+      {
+        "index": 60,
+        "ok": false,
+        "issue": "Unclear meaning of 'start with you'.",
+        "quote": "I'm sorry I have to start with you. You're a miserable person, after all.",
+        "rewriteHint": "I'm sorry for you, even though you are a miserable person."
+      }
+    ],
+    "mustKeep": [
+      "Tom laughs at Wilson's search for the woman",
+      "Tom mourns in public",
+      "Wilson studies the fingerprints and finds nothing",
+      "Tom visits after dark",
+      "Glass strips with fingerprints",
+      "Wilson believes Luigi is innocent",
+      "Tom leaves his print on Roxy's glass",
+      "Tom was seven months old",
+      "There is a line across the thumbprint",
+      "Wilson turns white and is shocked",
+      "Wilson says he is tired"
+    ],
+    "doNot": [
+      "Do not reveal the secret early",
+      "No idioms",
+      "Do not lengthen clear sentences",
+      "Do not add events"
+    ],
+    "summary": "Most dialogue is clear, but the opening starts as speech or thought without showing that it is Tom's, the line about 'royal palaces' and Wilson's last words are confusing, and several idioms are used (lose your grip, sunspot, sidelines, what's coming to them). Fix these and keep the discovery scene.",
+    "checkedAt": "2026-12-30T17:04:37.589Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -18,12 +18,75 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 58,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Master Douglas scolds Mr. Sawyer for mistreating a pony, then later criticizes Captain Langley for using check-reins that restrict the horses' movement and freedom.",
-    "checkedAt": "2026-12-30T13:01:04.082Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Logic is broken; the reason for the pony turning in is unclear",
+        "quote": "it's not just because the pony remembers you",
+        "rewriteHint": "He turned in here because you often drove him to my place. That only shows how good his memory is."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'backed me up' can be read as 'supported me'",
+        "quote": "Master Douglas backed me up a bit",
+        "rewriteHint": "Master Douglas made me step back a little"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Langley's defence of check-reins is missing, so this reply makes no sense",
+        "quote": "I agree with you,\" said Master, \"but I don't like",
+        "rewriteHint": "Add Langley's short reply that he likes to see heads held high, then Master answers: 'I like that too, but...'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Very long speech with unclear references",
+        "quote": "I wouldn't count on their chances of winning",
+        "rewriteHint": "Break into shorter paragraphs and write 'They would probably lose.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Stray section heading inside the text",
+        "quote": "A Stormy Day",
+        "rewriteHint": "Remove it or mark it clearly as a new section"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Master Douglas",
+      "Mr. Sawyer",
+      "the mistreated pony",
+      "Captain Langley and his two gray horses",
+      "argument against check-reins",
+      "comparison with soldiers",
+      "John",
+      "stormy trip to town",
+      "rising river and low wooden bridge",
+      "strong wind in the wood"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not change the storm events",
+      "no extra idioms",
+      "keep names consistent"
+    ],
+    "summary": "Vocabulary is mostly B2, but there are serious coherence problems: the opening speech to Mr. Sawyer does not make sense, and Captain Langley's reply about check-reins is missing, so 'I agree with you... but' is confusing. Remove or separate the stray heading. The storm section is fine.",
+    "checkedAt": "2026-12-30T17:04:37.845Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

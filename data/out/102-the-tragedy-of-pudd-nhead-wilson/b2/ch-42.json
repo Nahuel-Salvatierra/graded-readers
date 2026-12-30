@@ -17,9 +17,69 @@
     "approvalPct": 50,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Judge Driscoll changes the will to leave his nephew Tom a large fortune, but keeps the change secret, while Tom is unaware of the change and is preparing for a duel.",
-    "checkedAt": "2026-12-30T12:22:05.080Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'walked into the next house' is confusing.",
+        "quote": "Pembroke Howard walked into the next house",
+        "rewriteHint": "Pembroke Howard walked into the house next door."
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "'secretary' means a writing desk here and will be read as a person.",
+        "quote": "He moved towards the secretary, then turned away again.",
+        "rewriteHint": "He moved towards his writing desk, then turned away again."
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "Awkward and confusing apposition.",
+        "quote": "making Tom his nephew the heir to a large fortune",
+        "rewriteHint": "making his nephew Tom the heir to a large fortune"
+      },
+      {
+        "index": 58,
+        "ok": false,
+        "issue": "Wrong speaker: Tom is hidden; the Judge is talking.",
+        "quote": "\"That's great,\" Tom said. \"How's the moon?\"",
+        "rewriteHint": "\"That's great,\" said the Judge. \"How's the moon?\""
+      },
+      {
+        "index": 62,
+        "ok": false,
+        "issue": "Wrong speaker again.",
+        "quote": "\"All good,\" Tom said. \"All perfect.",
+        "rewriteHint": "\"All good,\" said the Judge."
+      }
+    ],
+    "mustKeep": [
+      "Judge Driscoll",
+      "Pembroke Howard",
+      "The duel is accepted and will be tonight",
+      "Between Wilson's house and the haunted house",
+      "The Judge decides to make a new will with Tom as heir",
+      "Tom must not know unless something happens",
+      "Tom hides and watches",
+      "Wilson is the opponent's second",
+      "Fifteen yards, three shots each",
+      "Tom reads the will after they leave",
+      "Tom celebrates silently"
+    ],
+    "doNot": [
+      "Do not lengthen clear sentences",
+      "Do not change the plot",
+      "No idioms",
+      "Keep dialogue speakers correct"
+    ],
+    "summary": "The language is mostly B2, but there is a major error: Tom speaks two lines ('How's the moon?' and 'read this and sign it') that must belong to the Judge, because Tom is hiding. This destroys the scene. Also fix 'secretary' (a desk), the confusing opening entrance and the sentence about the will. Leave the other sentences.",
+    "checkedAt": "2026-12-30T17:04:37.564Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

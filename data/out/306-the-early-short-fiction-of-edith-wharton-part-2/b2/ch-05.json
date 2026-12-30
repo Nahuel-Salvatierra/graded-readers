@@ -9,12 +9,56 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 71,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Mary Boyne finds a newspaper clipping about a lawsuit against her husband, Ned Boyne, and his Blue Star Mine, causing her concern and surprise.",
-    "checkedAt": "2026-12-30T08:11:27.184Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Opening reply is confusing",
+        "quote": "\"I don't remember what?\"",
+        "rewriteHint": "\"Can't remember what?\""
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "Unusual phrasal verb",
+        "quote": "like two people sizing each other up",
+        "rewriteHint": "like two people trying to judge each other"
+      },
+      {
+        "index": 49,
+        "ok": false,
+        "issue": "Repeats that he stood up",
+        "quote": "Boyne stood up, his face still tense",
+        "rewriteHint": "Delete the second standing up: 'His face was still tense...'"
+      },
+      {
+        "index": 51,
+        "ok": false,
+        "issue": "Unclear image",
+        "quote": "His eyes seemed to be watching something invisible",
+        "rewriteHint": "He seemed to be thinking about something else, and he spoke carefully."
+      }
+    ],
+    "mustKeep": [
+      "Joke about the Lyng ghost",
+      "'How long is too late?'",
+      "Parlor-maid brings letters, lamp and tea",
+      "A letter for Mary",
+      "Newspaper clipping from the Waukesha Sentinel",
+      "Elwell is suing Boyne over the Blue Star Mine",
+      "Boyne seems relieved"
+    ],
+    "doNot": [
+      "do not repeat actions",
+      "do not lengthen OK sentences",
+      "no new metaphors"
+    ],
+    "summary": "Dialogue and narration are mostly B2. Fix the repeated 'He stood up / Boyne stood up' action and a few vague lines. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.057Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

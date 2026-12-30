@@ -14,12 +14,66 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 55,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The realists on Barsoom create food in their minds to sustain their bodies, while the etherealists believe the mind is the only reality and have developed powers to defy death.",
-    "checkedAt": "2026-12-30T10:12:57.691Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "It is unclear what 'Tario's job' is.",
+        "quote": "To be honest, he eats the realists. That's Tario's job.",
+        "rewriteHint": "He eats realists. Tario's job is to choose them."
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "Garbled: broken speech, no question before it.",
+        "quote": "The women of Lothar are a thing of the past. Jav exclaimed.",
+        "rewriteHint": "\"Women?\" Jav exclaimed. \"There are no women left in our city.\""
+      },
+      {
+        "index": 62,
+        "ok": false,
+        "issue": "Contradicts the earlier sentence that they sent bowmen against the enemy.",
+        "quote": "Not a single arrow had been fired by our archers",
+        "rewriteHint": "At first our bowmen did not shoot any arrows."
+      },
+      {
+        "index": 63,
+        "ok": false,
+        "issue": "Jav is telling the story but refers to himself in the third person.",
+        "quote": "Jav thought for a moment, and then he came up with a plan",
+        "rewriteHint": "Then I thought of a plan."
+      },
+      {
+        "index": 66,
+        "ok": false,
+        "issue": "Same shift to third person.",
+        "quote": "Jav made his bowmen fit arrows to their bows",
+        "rewriteHint": "I made my bowmen put arrows on their bows."
+      }
+    ],
+    "mustKeep": [
+      "realists create food with their minds",
+      "Carthoris eats",
+      "Komal is the essence of everything",
+      "Komal eats realists and Torquasians",
+      "no women are left in Lothar",
+      "twenty thousand men reached Lothar",
+      "they created mind-people",
+      "Torquasians attacked the walls",
+      "Jav made the bowmen shoot with suggestion"
+    ],
+    "doNot": [
+      "keep one narrator in Jav's story",
+      "use quotation marks for speech",
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Jav's explanation turns into unquoted speech with a garbled opening and shifts from 'I/we' to 'Jav' in the third person. Some ideas about Komal and the bowmen are confusing. Fix the speaker and quotation problems; keep the simple explanations of food and Komal.",
+    "checkedAt": "2026-12-30T17:04:38.154Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

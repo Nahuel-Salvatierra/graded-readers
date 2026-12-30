@@ -18,12 +18,56 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 55,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator tries to teach his grandson about higher dimensions, but is cautious due to a warning from the Council about spreading \"false ideas\".",
-    "checkedAt": "2026-12-30T08:06:38.592Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'Even for women' is odd and unclear without context.",
+        "quote": "easy to understand, even for women",
+        "rewriteHint": "Say 'so simple that anyone could understand it'."
+      },
+      {
+        "index": 49,
+        "ok": false,
+        "issue": "'Losing my grip' is idiomatic.",
+        "quote": "losing my grip on the whole experience",
+        "rewriteHint": "Say 'I was beginning to forget what had happened.'"
+      },
+      {
+        "index": 51,
+        "ok": false,
+        "issue": "Goes back in time: the wife already left and the grandson was already sent for.",
+        "quote": "My wife had just left the room",
+        "rewriteHint": "Delete this whole repeated paragraph."
+      },
+      {
+        "index": 58,
+        "ok": false,
+        "issue": "Third repetition of the same reasoning.",
+        "quote": "I started thinking about how to approach this",
+        "rewriteHint": "Delete the final paragraph."
+      }
+    ],
+    "mustKeep": [
+      "The Sphere's lesson to aim higher",
+      "Section 21 about teaching his grandson",
+      "Narrator plans to tell everyone",
+      "Herald announces arrest or death for spreading the message",
+      "'Upward, not Northward'",
+      "Sons are too loyal to the Circles",
+      "He gives his wife a vague explanation and sends for his grandson"
+    ],
+    "doNot": [
+      "do not repeat ideas",
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "The vocabulary is suitable, but the second half repeats the same decision about whom to tell three times and contradicts itself about the order of events. Keep one version and cut the rest. The first half can mostly stay.",
+    "checkedAt": "2026-12-30T17:04:37.727Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

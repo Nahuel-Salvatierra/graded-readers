@@ -14,12 +14,64 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Sir Thomas and Borsdale discuss their involvement with a mysterious and elderly vicar, Dr. Herrick, who may be exploring the existence of supernatural beings.",
-    "checkedAt": "2026-12-30T15:26:43.773Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "The logic is odd; 'sane' seems wrong.",
+        "quote": "don't necessarily mean someone is sane",
+        "rewriteHint": "'Those actions do not suggest that someone is sane.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'churchwarden' is a very rare word for a pipe.",
+        "quote": "as he puffed on his churchwarden",
+        "rewriteHint": "'as he smoked his long pipe'"
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "This speech is given to Sir Thomas but should be Borsdale's.",
+        "quote": "You think the business we've been involved in",
+        "rewriteHint": "Attribute it to Borsdale."
+      },
+      {
+        "index": 52,
+        "ok": false,
+        "issue": "'He' has no clear referent.",
+        "quote": "He had discovered that every culture",
+        "rewriteHint": "'Herrick had discovered that...'"
+      },
+      {
+        "index": 57,
+        "ok": false,
+        "issue": "The swimmer and cube comparisons are confusing.",
+        "quote": "just like a swimmer might use only one arm",
+        "rewriteHint": "Keep only the cube example and explain it simply."
+      }
+    ],
+    "mustKeep": [
+      "Sir Thomas Browne",
+      "Borsdale's pipe and the bullet",
+      "Herrick's manuscript and instructions",
+      "tonight's great experiment",
+      "Herrick was over 83, lived there 50 years",
+      "Corinna, Julia and the other women were imaginary",
+      "poem about the fairies",
+      "beings we only partly see"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new similes",
+      "do not add new plot events"
+    ],
+    "summary": "The ideas are abstract and speakers get mixed up: a speech given to Sir Thomas seems to belong to Borsdale, and a long paragraph starts with an unclear 'He'. Fix the speakers and simplify the comparisons; keep the plain dialogue.",
+    "checkedAt": "2026-12-30T17:04:37.933Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

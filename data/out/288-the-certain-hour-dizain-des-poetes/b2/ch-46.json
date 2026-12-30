@@ -18,12 +18,63 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 56,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "William Wycherley and Lady Drogheda discuss the fleeting nature of life and beauty, then face a life-threatening situation as the tide rises.",
-    "checkedAt": "2026-12-30T15:34:08.384Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Very long, abstract sentence",
+        "quote": "We can all come up with grand ideas",
+        "rewriteHint": "Split into short sentences: 'Big ideas are easy. Making a small, detailed thing takes real love.'"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Makes no sense",
+        "quote": "sometimes it's enough to just set a trap",
+        "rewriteHint": "Say: 'People often think this world is only a dangerous road to the next one.'"
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "Time is not explained",
+        "quote": "it was only five o'clock",
+        "rewriteHint": "Say that the watch still showed five because it had stopped."
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "Repeats an earlier passage",
+        "quote": "Lady Drogheda's face was a mess",
+        "rewriteHint": "Delete the final two sentences."
+      }
+    ],
+    "mustKeep": [
+      "Lady Drogheda",
+      "William Wycherley",
+      "His four comedies, The Plain Dealer and The Country Wife",
+      "Speech about youth, health and intelligence lent by Time",
+      "The tide cuts off the beach",
+      "Watch stopped at five because he forgot to wind it",
+      "He heard her singing last night",
+      "He will not swim away and leave her",
+      "The rock ledge"
+    ],
+    "doNot": [
+      "Do not repeat events",
+      "Do not lengthen OK sentences",
+      "No abstract metaphors",
+      "Do not add new plot"
+    ],
+    "summary": "The dialogue at the end is clear, but the long speech about Time and creation is abstract and dense, one passage about setting a trap makes no sense, and the detail about the smudged makeup and the five o'clock watch is told twice. Remove the repetition, simplify the speech and fix the trap sentence.",
+    "checkedAt": "2026-12-30T17:04:37.942Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

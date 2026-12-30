@@ -9,12 +9,91 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 60,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Mowgli leads a buffalo herd to trample and kill Shere Khan, then skins the tiger and claims the reward for himself.",
-    "checkedAt": "2026-12-30T11:13:21.266Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "It is not clear which animals are meant or why this matters.",
+        "quote": "The weaker animals were pushed aside",
+        "rewriteHint": "The bushes and plants were crushed as the buffaloes ran."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'He had to hold on tight' makes no sense here.",
+        "quote": "he had to hold on tight",
+        "rewriteHint": "he had to keep running, although he felt heavy after his meal and drink"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "Illogical question.",
+        "quote": "Where did the buffalo stampede happen?",
+        "rewriteHint": "What is this story about the buffaloes running wild?"
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "Informal idiom.",
+        "quote": "I'll let it slide",
+        "rewriteHint": "I'll forgive you for losing control of the herd"
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "This paragraph repeats the previous one.",
+        "quote": "Buldeo stared at Mowgli in shock",
+        "rewriteHint": "Delete the whole duplicated paragraph."
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "Ungrammatical question.",
+        "quote": "What are you talking about to the village's top hunter?",
+        "rewriteHint": "How dare you talk like that to the village's best hunter?"
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "Meaning is unclear.",
+        "quote": "your buffalo is stupid",
+        "rewriteHint": "You were only lucky because the buffaloes ran that way."
+      },
+      {
+        "index": 49,
+        "ok": false,
+        "issue": "Awkward and confusing question.",
+        "quote": "I, Buldeo, have to be told what to do?",
+        "rewriteHint": "Do you think you can tell me, Buldeo, what to do?"
+      }
+    ],
+    "mustKeep": [
+      "Mowgli",
+      "Akela",
+      "Gray Brother",
+      "Rama",
+      "Shere Khan",
+      "Buldeo",
+      "the buffalo stampede kills Shere Khan",
+      "Mowgli stops the herds fighting",
+      "Mowgli skins the tiger",
+      "Buldeo wants the hundred-rupee reward",
+      "Akela pins Buldeo to the ground",
+      "Mowgli refuses to give up the skin"
+    ],
+    "doNot": [
+      "do not repeat paragraphs",
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "no informal idioms",
+      "keep dialogue logical"
+    ],
+    "summary": "Much of the vocabulary is B2, but there is a serious error: a whole paragraph about Buldeo staring and the wolves watching is repeated. Buldeo's speeches are also confused and partly ungrammatical, and some action sentences do not make sense. Delete the duplicate and rewrite those lines.",
+    "checkedAt": "2026-12-30T17:04:37.757Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

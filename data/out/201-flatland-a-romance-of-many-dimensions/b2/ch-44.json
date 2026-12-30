@@ -18,12 +18,52 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator, a troublemaker who spoke out against societal norms, is arrested and imprisoned for seven years after sharing his experience with a three-dimensional sphere.",
-    "checkedAt": "2026-12-30T08:05:12.991Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'Very little angularity' is technical and not explained.",
+        "quote": "both of whom had very little angularity",
+        "rewriteHint": "Say 'both had very sharp or very small angles, which shows their class'."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'Cheaper alternatives' and the logic of who cannot speak are confusing.",
+        "quote": "replace them with cheaper alternatives",
+        "rewriteHint": "Say 'replace them with less important guards, because the ones who heard me had to be silenced.'"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "Unclear meaning.",
+        "quote": "agreed with me that I couldn't do any better",
+        "rewriteHint": "Say 'agreed that I had done the best I could'."
+      }
+    ],
+    "mustKeep": [
+      "Narrator hints at forbidden ideas",
+      "He tells his whole story at the local meeting with the Prefect",
+      "He is arrested and taken to the Council",
+      "The guards are replaced",
+      "President asks him two questions",
+      "Life imprisonment, with visits to his brother",
+      "Seven years later, his brother still does not believe"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Mostly clear B2 narrative. The explanation of why the guards are replaced is confusing, and one of the President's remarks is unclear. Fix those and leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.728Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

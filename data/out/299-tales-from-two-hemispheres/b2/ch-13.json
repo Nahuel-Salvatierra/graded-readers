@@ -18,12 +18,54 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 74,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Halfdan performs well at a concert and is congratulated by the audience, but struggles with his unrequited love for Edith, who has been kind to him but doesn't reciprocate his feelings.",
-    "checkedAt": "2026-12-30T14:03:48.363Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "wrong meaning: Halfdan is the performer",
+        "quote": "Edith must have played well",
+        "rewriteHint": "Say: Edith must have done her part well."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "wrong musical term",
+        "quote": "a Chopin ballad that was full of rhythm",
+        "rewriteHint": "Say: a Chopin ballade."
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "abstract",
+        "quote": "a test of his ability to suffer",
+        "rewriteHint": "Say: Was it only going to make him suffer?"
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Halfdan's concert at S---- Hall",
+      "Chopin makes up most of the programme",
+      "The audience loves him",
+      "Edith holds his hand",
+      "He walks home alone",
+      "His mother's story about a girl meant for him",
+      "He sings under Edith's window",
+      "Edith asks him to go away",
+      "He sings again"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new metaphors"
+    ],
+    "summary": "Mostly clear B2 text, but one sentence says Edith played at the concert, which is wrong and confusing, and a few ideas are abstract.",
+    "checkedAt": "2026-12-30T17:04:37.992Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

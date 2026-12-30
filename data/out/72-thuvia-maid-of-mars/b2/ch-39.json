@@ -14,12 +14,59 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 70,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Carthoris discovers that Thuvia was tricked by Jav and is actually with the Lotharian, prompting him to rush back to Lothar to rescue her.",
-    "checkedAt": "2026-12-30T10:21:46.784Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Idiom.",
+        "quote": "the truth hit him like a ton of bricks",
+        "rewriteHint": "he suddenly understood the truth"
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'At his feet' conflicts with seeing it while still running across the plain.",
+        "quote": "he saw a figure huddled in the grass at his feet",
+        "rewriteHint": "he saw someone lying in the grass in front of him"
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "Very long, confused chain of events.",
+        "quote": "Jav muttered something about Komal, who had attacked him",
+        "rewriteHint": "Jav said that Komal had attacked him, but Thuvia had saved him. Then she had gone into the forest with the banth."
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "He cannot see fleets that are far away and heading to Helium.",
+        "quote": "he saw a Ptarthian fleet slowly making its way",
+        "rewriteHint": "At that time, although he did not know it, a Ptarthian fleet was flying towards Helium."
+      }
+    ],
+    "mustKeep": [
+      "Carthoris",
+      "Thuvia",
+      "the Thuvia beside him was Jav's illusion",
+      "he runs back to Lothar",
+      "Jav was attacked by Komal",
+      "Thuvia saved Jav and left with Komal",
+      "he crosses the tunnel",
+      "he heads towards Aaanthor",
+      "Ptarth and Kaol fleets threaten Helium",
+      "his own people suspect him"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Vocabulary and sentences are mostly B2. Fix the sentence where Carthoris seems to see the fleets, the confused report from Jav and the idiom. Leave the journey description as it is.",
+    "checkedAt": "2026-12-30T17:04:38.162Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -17,9 +17,57 @@
     "approvalPct": 50,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Jav and his allies engage in a battle with Tario's forces, but Carthoris and Thuvia escape to search for a passage through the cliffs.",
-    "checkedAt": "2026-12-30T10:20:33.376Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "The reader cannot tell this is an illusion; it conflicts with what follows.",
+        "quote": "Carthoris was surprised when Thuvia stepped forward",
+        "rewriteHint": "Carthoris saw a false Thuvia, made by Jav, take his hand and walk into the woods with him."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Garbled dialogue that contradicts itself.",
+        "quote": "Stay here with me, while you go and look",
+        "rewriteHint": "\"Stay here with Jav while I go to look for the passage.\""
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Repeats the previous paragraph almost word for word.",
+        "quote": "The afternoon wore on, and the sun began to set",
+        "rewriteHint": "Delete this paragraph."
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "Unclear: no plan was mentioned before.",
+        "quote": "Jav's plan to stop fighting for the night",
+        "rewriteHint": "Jav decided to stop fighting for the night, and everyone agreed."
+      }
+    ],
+    "mustKeep": [
+      "Jav",
+      "Thuvia",
+      "Carthoris",
+      "the battle of the phantom archers",
+      "Jav desires Thuvia",
+      "Jav tricks both with illusions",
+      "Thuvia is left alone with Jav",
+      "Tario withdraws at sunset",
+      "Jav's army camps",
+      "Jav hopes imaginary people can become real"
+    ],
+    "doNot": [
+      "do not repeat paragraphs",
+      "make illusion and reality clear",
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "The key trick (Jav creating a false Thuvia and false Carthoris) is impossible to follow, one line of dialogue is garbled and a whole paragraph is repeated. Make the illusion clear and delete the duplicate; the later talk about imaginary soldiers is mostly fine.",
+    "checkedAt": "2026-12-30T17:04:38.161Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

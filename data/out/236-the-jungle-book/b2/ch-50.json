@@ -14,12 +14,71 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Little Toomai and Kala Nag stumble upon a gathering of wild elephants in a clearing, where they observe the animals in their natural state.",
-    "checkedAt": "2026-12-30T11:37:41.066Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Rare word",
+        "quote": "The grass was becoming squelchy",
+        "rewriteHint": "Say 'The ground was becoming soft and wet'."
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "C2 wording",
+        "quote": "a testament to their wild nature",
+        "rewriteHint": "Say 'showed that they lived wild'."
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "Rare words",
+        "quote": "slow-moving matriarchs, their little calves scurrying",
+        "rewriteHint": "Say 'old mother elephants, with babies running under them'."
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Too many rare adjectives",
+        "quote": "Old, scrawny females",
+        "rewriteHint": "Say 'thin old females with rough trunks' and split the sentence."
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "Idiom",
+        "quote": "made a beeline for the forest",
+        "rewriteHint": "Say 'went straight to the forest'."
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "Hard wording",
+        "quote": "too preoccupied to notice",
+        "rewriteHint": "Say 'too busy to notice'."
+      }
+    ],
+    "mustKeep": [
+      "Little Toomai",
+      "Kala Nag",
+      "Pudmini",
+      "Petersen Sahib",
+      "the river crossing",
+      "the trampled clearing",
+      "many elephants gathering",
+      "the other elephant with rope marks"
+    ],
+    "doNot": [
+      "no idioms",
+      "no rare descriptive vocabulary",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "The events are clear but many words and idioms are C1 or higher, especially in the description of the elephants. Simplify that vocabulary and keep the order of events.",
+    "checkedAt": "2026-12-30T17:04:37.784Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

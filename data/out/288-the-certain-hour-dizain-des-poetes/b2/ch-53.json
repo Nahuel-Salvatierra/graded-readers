@@ -14,12 +14,61 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 57,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Mr. Pope, a satirical writer, reflects on his own physical appearance and moral character while preparing for a writing session amidst a storm.",
-    "checkedAt": "2026-12-30T15:39:20.651Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Spelling out the letters is inaccurate and hard to follow",
+        "quote": "the first and last letters of my surname, Pope",
+        "rewriteHint": "Say: 'Take the A from Alexander and the P and E from Pope: you get APE.'"
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "Makes no sense",
+        "quote": "a goddess would only fall in love with a woman",
+        "rewriteHint": "Say: 'You who think a woman only needs to be admired for her mind, look at me.'"
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Sudden change of narrator",
+        "quote": "I said to myself",
+        "rewriteHint": "Say: 'he said.'"
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "'She' and 'the man' are not identified",
+        "quote": "And a pure heart! She was asking",
+        "rewriteHint": "Name Sarah and John Hughes."
+      }
+    ],
+    "mustKeep": [
+      "Mr. Pope",
+      "Lord Harcourt's mansion",
+      "Storm and lightning",
+      "Letter from Eustace Budgell and Pope's anonymous attack",
+      "Duchess of Marlborough offers £1,000",
+      "Pope looks at his curved back in the mirror",
+      "APE from the letters of his name",
+      "He compares himself with the strong, simple man Sarah loves"
+    ],
+    "doNot": [
+      "No confusing monologue",
+      "Do not change the narrator",
+      "Do not add new plot"
+    ],
+    "summary": "The first half is readable B2, but Pope's monologue is very confusing: one sentence about a goddess is nonsense, the narrator suddenly changes to 'I said to myself', and it is unclear who 'she' and 'the man' are. Rewrite the monologue in short, logical sentences and leave the letters scene mostly as it is.",
+    "checkedAt": "2026-12-30T17:04:37.949Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

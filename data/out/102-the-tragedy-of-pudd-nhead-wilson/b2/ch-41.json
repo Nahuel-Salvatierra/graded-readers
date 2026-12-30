@@ -9,12 +9,73 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 65,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The constable and a committee from the Democratic party discuss a reward for a stolen knife, but the conversation is interrupted by a nomination for Wilson to run for mayor.",
-    "checkedAt": "2026-12-30T12:21:12.184Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Unclear and unfinished explanation of why the thief will be caught.",
+        "quote": "The thief won't even touch the goods, nor send anyone to collect them.",
+        "rewriteHint": "The thief won't be able to sell it or send another person to sell it."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'Keep quiet, quietly' is nonsense.",
+        "quote": "Keep quiet, quietly.",
+        "rewriteHint": "Don't tell anyone."
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'piqued our interest' and 'I'm free to say' are hard and unclear.",
+        "quote": "you've certainly piqued our interest. I'm free to say that",
+        "rewriteHint": "you've made us very curious. I must say that"
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'as long as' gives the wrong meaning and 'under wraps' is an idiom.",
+        "quote": "as long as the twins and I agreed not to say anything, we have to keep it under wraps",
+        "rewriteHint": "since the twins and I agreed not to say anything, we have to keep it secret"
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "'running out of steam' is an idiom.",
+        "quote": "running out of steam",
+        "rewriteHint": "coming to an end"
+      }
+    ],
+    "mustKeep": [
+      "Constable Blake",
+      "Tom",
+      "Wilson",
+      "Buckstone",
+      "Justice of the peace",
+      "Tom fears he cannot pay his debts because the knife cannot be sold",
+      "Wilson says he has a secret plan agreed with the twins",
+      "Someone will apply for the reward and Wilson will show the thief and knife",
+      "The committee asks Wilson to run for mayor",
+      "Democratic party",
+      "The town is becoming a city",
+      "Wilson accepts"
+    ],
+    "doNot": [
+      "Do not lengthen clear sentences",
+      "No idioms",
+      "Do not reveal more of the plan",
+      "Do not add events"
+    ],
+    "summary": "Much of it is readable B2, but the key lines about the thief and the secret plan are confused: the constable's reply does not respond to anything clear, 'Keep quiet, quietly' is nonsense, and the plan about the knife is hard to follow. Simplify idioms such as 'piqued', 'under wraps' and 'running out of steam'. Keep the nomination paragraph.",
+    "checkedAt": "2026-12-30T17:04:37.563Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

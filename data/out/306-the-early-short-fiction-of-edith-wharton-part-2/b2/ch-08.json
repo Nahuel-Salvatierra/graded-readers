@@ -14,12 +14,45 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 83,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Mary Boyne's husband, Ned, unexpectedly leaves the house with a mysterious visitor, leaving Mary confused and concerned about his whereabouts.",
-    "checkedAt": "2026-12-30T08:14:16.394Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 25,
+        "ok": true
+      },
+      {
+        "index": 60,
+        "ok": false,
+        "issue": "'limes' may be read as the fruit",
+        "quote": "long tunnel of bare limes",
+        "rewriteHint": "long line of bare lime trees"
+      },
+      {
+        "index": 57,
+        "ok": false,
+        "issue": "'put out' meaning annoyed is hard",
+        "quote": "Trimmle seemed a bit put out",
+        "rewriteHint": "Trimmle seemed a bit annoyed"
+      }
+    ],
+    "mustKeep": [
+      "The visitor leaves and Mary feels guilty",
+      "Boiler-maker from Dorchester",
+      "Mary works out her spending",
+      "Trimmle the parlor-maid",
+      "Boyne is not in the library",
+      "He did not leave through the yew garden",
+      "He left by the front door with the gentleman"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new idioms"
+    ],
+    "summary": "Clear B2 narrative and dialogue with good pacing. Only minor wording points.",
+    "checkedAt": "2026-12-30T17:04:38.060Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

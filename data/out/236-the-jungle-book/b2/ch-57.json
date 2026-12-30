@@ -18,12 +18,61 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 64,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Two Tails, a war elephant, is struggling with anxiety and fear, revealing that he is afraid of many things, including guns, his own responsibilities, and even a small dog.",
-    "checkedAt": "2026-12-30T11:45:24.811Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Very hard term with weak explanation",
+        "quote": "a Pachydermatous Anachronism",
+        "rewriteHint": "Keep it as a funny name but add 'two very long words'."
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "You cannot 'let out' a kick",
+        "quote": "let out a loud kick and a snort",
+        "rewriteHint": "Say 'gave a loud kick and a snort'."
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "Reply does not follow",
+        "quote": "We've been here all night",
+        "rewriteHint": "Say 'Of course we are here. We have been here all night.' after Two Tails says 'There you are'."
+      },
+      {
+        "index": 48,
+        "ok": false,
+        "issue": "Sudden change of narration",
+        "quote": "The elephant was saying",
+        "rewriteHint": "Say 'Two Tails went on'."
+      },
+      {
+        "index": 1,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Two Tails",
+      "Billy",
+      "the troop horse",
+      "the bullocks",
+      "the camel",
+      "Pachydermatous Anachronism",
+      "Vixen frightens Two Tails",
+      "the narrator"
+    ],
+    "doNot": [
+      "do not add events",
+      "no long unexplained words",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Dialogue is mostly accessible, but there are illogical replies, a wrong verb phrase, a sudden tense change and an unexplained hard term. Fix these and leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.791Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

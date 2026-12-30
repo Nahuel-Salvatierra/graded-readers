@@ -22,12 +22,63 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Raimbaut de Vaquieras is lost in thought, remembering a boy from his past, while around him a celebration is taking place and a mysterious and ominous atmosphere is building.",
-    "checkedAt": "2026-12-30T15:08:48.822Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Makrisi appears and pulls his sleeve, then the story goes back to the feast, which confuses the order.",
+        "quote": "Makrisi suddenly appeared",
+        "rewriteHint": "Move the song before Makrisi's arrival."
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "This sentence repeats one that was just used.",
+        "quote": "Raimbaut was still lost in thought, remembering",
+        "rewriteHint": "Delete it and go straight to Makrisi's movement."
+      },
+      {
+        "index": 56,
+        "ok": false,
+        "issue": "Walburga's Eve and the two women are not explained.",
+        "quote": "now we honor Walburga instead",
+        "rewriteHint": "'Tonight is Walburga's Eve, a night when people believe witches are out.'"
+      },
+      {
+        "index": 57,
+        "ok": false,
+        "issue": "The character's name is misspelled.",
+        "quote": "Raimbalt didn't know",
+        "rewriteHint": "Write 'Raimbaut'."
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Raimbaut de Vaquieras",
+      "Biatritz's remarks on his idealism",
+      "Prince Guillaume's feast",
+      "the boy Raimbaut once was",
+      "Philibert drunk",
+      "Makrisi",
+      "dagger with a precious stone",
+      "Prince Guillaume's apartments",
+      "Walburga's Eve"
+    ],
+    "doNot": [
+      "do not repeat sentences",
+      "do not lengthen OK sentences",
+      "no new idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Language is mostly B2, but sentences about Raimbaut being lost in thought are repeated, the singer passage interrupts the action, a name is misspelled and Makrisi's speech is cryptic. Remove the repetition, fix 'Raimbalt' and clarify Walburga's Eve. Keep the clear narration.",
+    "checkedAt": "2026-12-30T17:04:37.912Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

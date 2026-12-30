@@ -26,12 +26,51 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 77,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "John Charteris and Pauline Romeyne have a poignant conversation about their past and the sacrifices he made for his writing, revealing a deep sense of regret and longing.",
-    "checkedAt": "2026-12-30T16:00:48.247Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "odd logic",
+        "quote": "even though I knew you, I loved you",
+        "rewriteHint": "Say: Even though I knew your faults, I loved you."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "sudden jump: he has not said this yet",
+        "quote": "You're saying you were wrong about us, Jack?",
+        "rewriteHint": "Add a sentence where he admits he was wrong."
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 35,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "John Charteris",
+      "Pauline Romeyne",
+      "They recall the past with 'Do you remember'",
+      "The clock strikes twelve",
+      "Pauline says he missed one thing",
+      "He answers that she loves him",
+      "He explains his desire to write beautiful books",
+      "The Dream has cost him his life and relationships",
+      "He regrets fifteen years"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new metaphors"
+    ],
+    "summary": "Readable B2 prose with clear feelings and dialogue. A few logical jumps and repetitive abstract sentences could be tightened.",
+    "checkedAt": "2026-12-30T17:04:37.977Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

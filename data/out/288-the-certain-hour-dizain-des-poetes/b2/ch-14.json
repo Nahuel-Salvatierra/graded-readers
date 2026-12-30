@@ -9,12 +9,74 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 64,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Raimbaut de Vaquieras is visited by Mahi de Vernoil, who tries to persuade him to overthrow Prince Guillaume and take the throne for himself.",
-    "checkedAt": "2026-12-30T15:06:47.822Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Cryptic exchange about dawn.",
+        "quote": "It comes sooner when it's prompted",
+        "rewriteHint": "'Sometimes a man can make it come sooner,' Makrisi said."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'fealty' and 'freebooter' are too advanced.",
+        "quote": "I swore fealty to Guillaume de Baux",
+        "rewriteHint": "'I promised to be loyal to Guillaume de Baux'; use 'outlaw' for 'freebooter'."
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "'left a bad legacy in you' is unclear.",
+        "quote": "Zoraida left a bad legacy in you",
+        "rewriteHint": "'Zoraida taught you some bad ideas.'"
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "'No, except that' does not answer the previous remark logically.",
+        "quote": "No, except that she loved you too much",
+        "rewriteHint": "'She did nothing wrong, except that she loved you too much.'"
+      },
+      {
+        "index": 53,
+        "ok": false,
+        "issue": "Standing up because of failing eyesight is illogical.",
+        "quote": "He stood up, as his eyesight was failing him",
+        "rewriteHint": "'He stood up. His eyesight was poor.'"
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "Odd and confusing expression.",
+        "quote": "Praise each saint, I agree",
+        "rewriteHint": "'Thank God for that, I agree.'"
+      }
+    ],
+    "mustKeep": [
+      "Makrisi",
+      "Raimbaut de Vaquieras",
+      "Mahi de Vernoil disguised as a friar",
+      "offer to make Raimbaut Prince of Orange",
+      "Raimbaut refuses because of his oath to Guillaume de Baux",
+      "Madona Biatritz",
+      "Zoraida killed herself for love of Raimbaut",
+      "Guillaume holds Biatritz captive and plans to marry her",
+      "Lovain is a prisoner",
+      "Raimbaut writes a lament"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new idioms",
+      "avoid cryptic remarks",
+      "do not add new plot events"
+    ],
+    "summary": "Much of the narration is readable, but several exchanges are illogical or cryptic (Zoraida talk, the Prince's eyesight, the dawn lines) and there are rare words and very long speeches. Make the dialogue logic explicit, split the long speeches and keep the clear narration.",
+    "checkedAt": "2026-12-30T17:04:37.910Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

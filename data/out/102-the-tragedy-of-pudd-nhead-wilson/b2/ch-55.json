@@ -22,12 +22,69 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 40,
+    "verdict": "fail",
     "passesUsed": 1,
-    "summary": "Tom Driscoll is interrogated by Roxy, who forces him to agree to a plan to raise money to buy her back from a man who has bought her.",
-    "checkedAt": "2026-12-30T12:34:33.643Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Invented and contradictory setting: they are in Tom's room.",
+        "quote": "Tom Driscoll was standing in the dark alley",
+        "rewriteHint": "Delete this opening paragraph."
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "The logic of this argument is confused.",
+        "quote": "And if you ran off instead of staying here to help him",
+        "rewriteHint": "If you had run away, the man would have become suspicious and written to your uncle."
+      },
+      {
+        "index": 61,
+        "ok": false,
+        "issue": "'clear your head' does not fit.",
+        "quote": "You don't need to clear your head to figure out what to do.",
+        "rewriteHint": "You don't need to think about what to do."
+      },
+      {
+        "index": 68,
+        "ok": false,
+        "issue": "The exchange is repeated immediately afterwards.",
+        "quote": "Tom sat back, running his hands through his hair.",
+        "rewriteHint": "Delete the second copy."
+      },
+      {
+        "index": 80,
+        "ok": false,
+        "issue": "'sells me to myself' is hard without explanation.",
+        "quote": "a new bill of sale that sells me to myself",
+        "rewriteHint": "a paper which shows that he has sold me back and I am free"
+      }
+    ],
+    "mustKeep": [
+      "Roxy questions Tom about the man at noon on Monday",
+      "Tom lies about the handbill",
+      "He helped make it",
+      "Tom cannot run away without causing suspicion",
+      "Roxy says he must give the man his savings and get the rest from the Judge",
+      "Tom must admit he sold her to pay gambling debts",
+      "Roxy threatens to go to the Judge and have Tom sold",
+      "Roxy has locked the door and holds the key",
+      "The deadline is Tuesday or Wednesday",
+      "A new bill of sale must be mailed to Pudd'nhead Wilson",
+      "Tom must take his umbrella and hat"
+    ],
+    "doNot": [
+      "Do not repeat dialogue",
+      "Do not add new settings",
+      "No idioms",
+      "Do not lengthen clear sentences"
+    ],
+    "summary": "Sentences are simple, but the chapter is badly wrong: the opening invents Tom hiding in a dark alley although the two are talking in his locked room, a whole exchange about the man in the house is repeated, and Roxy's reasoning about running away is confused. Rewrite the opening and the argument and delete the repetition.",
+    "checkedAt": "2026-12-30T17:04:37.579Z",
+    "judgeModel": "claude-sonnet-5-6",
+    "failCount": 1,
     "rewriteCount": 1
   }
 }

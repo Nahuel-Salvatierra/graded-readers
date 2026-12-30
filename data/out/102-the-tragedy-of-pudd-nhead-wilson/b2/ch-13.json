@@ -14,12 +14,79 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 55,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Tom, a spoiled and mean boy, frequently bullied and took advantage of his friend Chambers, who was unusually strong and intelligent.",
-    "checkedAt": "2026-12-30T11:57:47.916Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Percy Driscoll is the master of the house, not the housekeeper.",
+        "quote": "Percy Driscoll, the housekeeper",
+        "rewriteHint": "Say: Percy Driscoll, the master of the house."
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Unexplained literary allusion.",
+        "quote": "just like Sir Kay in Launcelot's armor",
+        "rewriteHint": "Delete it, or say: because people thought he was Chambers."
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Pun that a learner cannot understand.",
+        "quote": "old clothes with \"holy\" red mittens",
+        "rewriteHint": "Say: old red gloves and shoes full of holes."
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Nonsense: if he cannot swim, 'it' gives him headaches has no meaning, and he later swims in the river.",
+        "quote": "Tom couldn't swim, and it gave him terrible headaches",
+        "rewriteHint": "Say: Tom was not a good swimmer, and diving gave him bad headaches."
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Confusing order: unclear who is beaten.",
+        "quote": "some of Tom's enemies took the opportunity to beat him up",
+        "rewriteHint": "Say clearly: While Chambers could not help him, Tom's enemies beat Tom."
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "Repeats the knot episode already told.",
+        "quote": "He would sometimes tie knots in Chambers's shirt",
+        "rewriteHint": "Delete this paragraph."
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "Hard word and repetition of earlier ideas.",
+        "quote": "Chambers's physical prowess",
+        "rewriteHint": "Delete, or say: Tom was jealous of how strong and clever Chambers was."
+      }
+    ],
+    "mustKeep": [
+      "Tom bullies Chambers",
+      "Percy Driscoll punishes Chambers for fighting back",
+      "Chambers is strong and fights for Tom",
+      "Chambers carries skates, pulls the sled, steals fruit",
+      "knots in Chambers's shirt",
+      "Tom pushes the canoe and Chambers is hurt",
+      "Tom pretends to drown and Chambers saves him",
+      "Tom is furious and insults Chambers"
+    ],
+    "doNot": [
+      "do not repeat information",
+      "no unexplained allusions or puns",
+      "do not lengthen OK sentences",
+      "keep the names correct"
+    ],
+    "summary": "Most sentences are B2, but there are factual slips, unexplained allusions and puns, a nonsensical line about swimming and a repeated knot episode. Fix these and leave the simple childhood scenes unchanged.",
+    "checkedAt": "2026-12-30T17:04:37.533Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

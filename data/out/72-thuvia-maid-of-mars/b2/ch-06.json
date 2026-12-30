@@ -18,12 +18,56 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 82,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A servant from Ptarth's palace secretly meets with the Dusarian minister, while Thuvia of Ptarth is visited by a mysterious flier, likely her lover Carthoris.",
-    "checkedAt": "2026-12-30T09:54:16.914Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'Vetted' is above B2.",
+        "quote": "as long as they have been properly vetted",
+        "rewriteHint": "as long as they have been carefully checked"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'Minarets' is uncommon.",
+        "quote": "illuminating the domes and minarets",
+        "rewriteHint": "lighting up the domes and tall towers"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'Pocket-pouch' is unusual.",
+        "quote": "hiding it in his pocket-pouch",
+        "rewriteHint": "hiding it in his bag"
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "A servant stays behind and hides his sandal",
+      "He goes to the Palace of Peace",
+      "He shows an armlet to the Dusarian minister",
+      "Two fliers leave at night, one towards Helium",
+      "Thuvia walks in the garden thinking of her wedding and Carthoris",
+      "A flier shines its searchlight on her and disappears",
+      "She thinks it was Carthoris"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not explain the secret plot"
+    ],
+    "summary": "Clear B2 narrative. A few words are slightly advanced (vetted, minarets, pocket-pouch) and could be simplified. Leave the rest unchanged.",
+    "checkedAt": "2026-12-30T17:04:38.126Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

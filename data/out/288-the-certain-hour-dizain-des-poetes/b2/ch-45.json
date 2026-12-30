@@ -18,12 +18,56 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Wycherley's memories of Olivia from his past are stirred up by her singing, causing him to relive their youth and struggle with his upcoming marriage to her.",
-    "checkedAt": "2026-12-30T15:33:14.225Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Long and confusing; 'standing in its path' is unclear",
+        "quote": "there he was, standing in its path, a man who had been made up to look good",
+        "rewriteHint": "Split: 'The memories hit him. He saw what he had become: a well-dressed man who spent money and had nothing to show for it.'"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Advanced words",
+        "quote": "the absurdities and triumphs of their youth",
+        "rewriteHint": "Say 'the silly things and the successes of their youth'."
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 31,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Wycherley",
+      "Lady Drogheda / Olivia Chichele",
+      "Lord Remon",
+      "Jealousy brings back old memories",
+      "Sleepless night",
+      "Moncrieff the servant",
+      "Araminta in a bad mood",
+      "Wedding suit",
+      "Search for the sleeve-links at Teviot Bay, one found",
+      "Sitting on the rocks at sunset"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Do not change the plot"
+    ],
+    "summary": "Clear B2 narrative overall, with rich but mostly understandable vocabulary. One long sentence about the memories is muddled and a few words are advanced. Simplify only those.",
+    "checkedAt": "2026-12-30T17:04:37.941Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

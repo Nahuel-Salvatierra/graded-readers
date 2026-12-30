@@ -14,12 +14,78 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Pudd'nhead Wilson reveals the truth about the twins' switch and identifies the killer, leading to the downfall of the guilty party and a shift in public opinion towards Wilson.",
-    "checkedAt": "2026-12-30T12:46:13.441Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "A pantograph is a copying tool, not the copy.",
+        "quote": "Look at this pantograph I made of A's hand",
+        "rewriteHint": "Say 'Look at this large copy I made of A's fingerprints'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'lifeless' means dead.",
+        "quote": "He slid to the floor, lifeless",
+        "rewriteHint": "Say 'He fell to the floor, unconscious'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'He' is unclear after Tom collapses.",
+        "quote": "There's no need for that. He's already confessed",
+        "rewriteHint": "Say 'There is no need. His fall is his confession'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Unclear saying with no link to the story.",
+        "quote": "the person who can't tell a lie thinks",
+        "rewriteHint": "Remove it or replace it with a simple, clear comment."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Wordplay on 'vacant' does not make sense.",
+        "quote": "the old nickname isn't vacant",
+        "rewriteHint": "Say 'But someone else can have the old nickname now'."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Racial slur in a learner text.",
+        "quote": "back to the \"nigger gallery\" either",
+        "rewriteHint": "Say 'the church seats for Black people'."
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Roxana (Roxy)",
+      "the children were switched as babies",
+      "Tom (Thomas à Becket Driscoll) is really a slave",
+      "York Driscoll was murdered by the false Tom",
+      "Tom collapses",
+      "Roxy asks for mercy",
+      "Wilson is now seen as brilliant",
+      "the twins move to Europe",
+      "Roxy receives thirty-five dollars a month",
+      "the real heir is free but uncomfortable"
+    ],
+    "doNot": [
+      "do not use racial slurs",
+      "do not add new plot events",
+      "do not lengthen OK sentences",
+      "no idioms or wordplay"
+    ],
+    "summary": "Most sentences are clear B2. Fix the wrong use of 'pantograph', the word 'lifeless' (it suggests Tom died), the two unclear sayings, and remove the racial slur, which is not suitable for a learner text. Leave the confession scene and the ending structure as they are.",
+    "checkedAt": "2026-12-30T17:04:37.594Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

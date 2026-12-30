@@ -14,12 +14,69 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 58,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Tom's behavior towards his slave, Chambers, and his mother, Roxy, becomes increasingly cruel, while Roxy considers revenge and plans to leave town.",
-    "checkedAt": "2026-12-30T11:58:37.871Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "The explanation of the nickname is unclear and uses an offensive slur without context.",
+        "quote": "that he had been reborn",
+        "rewriteHint": "Say: The insult meant that Chambers had given Tom a second life, like a father."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Contradiction.",
+        "quote": "badly hurt, but not seriously injured",
+        "rewriteHint": "Say: Chambers was hurt, but his injuries were not serious."
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Offensive old words with no explanation.",
+        "quote": "saying I'm a nigger-wench and a hussy",
+        "rewriteHint": "Say: he calls me ugly, insulting names."
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "Unclear idea.",
+        "quote": "she'd made the imposter too strong",
+        "rewriteHint": "Say: the false Tom now had too much power."
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "Repeats the previous paragraph.",
+        "quote": "The Judge had gone to his brother and asked him",
+        "rewriteHint": "Delete this paragraph and merge any new detail into the one before."
+      },
+      {
+        "index": 47,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "boys give Chambers the insulting nickname",
+      "Tom stabs Chambers with a pocket-knife",
+      "Tom treats Roxy cruelly",
+      "Roxy thinks of revenge",
+      "funerals of Colonel Essex and Percy Driscoll",
+      "Roxy is freed",
+      "the Judge buys Chambers and takes Tom",
+      "Roxy leaves to work on a steamboat"
+    ],
+    "doNot": [
+      "do not repeat information",
+      "no contradictions",
+      "explain or reduce offensive slurs",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Language is mostly B2, but there are contradictions, a confusing explanation of the nickname, repeated information about buying Chambers and unexplained slurs. Fix those; leave Roxy's feelings and the funerals mostly unchanged.",
+    "checkedAt": "2026-12-30T17:04:37.535Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,78 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 57,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A former slave escapes from her plantation by canoe and stows away on a steamboat, the Grand Mogul, where she is reunited with familiar faces from her previous life as a chambermaid.",
-    "checkedAt": "2026-12-30T12:31:56.137Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "First-person speech begins without quotation marks or a speaker.",
+        "quote": "About ten days ago, I was thinking to myself",
+        "rewriteHint": "'About ten days ago,' said Roxana, 'I was thinking to myself..."
+      },
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "'shelter of the bluff bank' is hard.",
+        "quote": "keeping close to the shelter of the bluff bank",
+        "rewriteHint": "keeping close to the high river bank"
+      },
+      {
+        "index": 57,
+        "ok": false,
+        "issue": "'as I reckoned' and 'woodyard' are unusual.",
+        "quote": "as I reckoned",
+        "rewriteHint": "I think"
+      },
+      {
+        "index": 67,
+        "ok": false,
+        "issue": "'deckhands and roustabouts', 'forecastle' are rare nautical words.",
+        "quote": "deckhands and roustabouts were sprawled around asleep on the forecastle",
+        "rewriteHint": "workers were lying asleep on the front of the boat"
+      },
+      {
+        "index": 68,
+        "ok": false,
+        "issue": "'bitts' and 'companionway' are obscure.",
+        "quote": "sitting on the bitts with his head down",
+        "rewriteHint": "sitting on a post with his head down"
+      },
+      {
+        "index": 72,
+        "ok": false,
+        "issue": "'boiler deck', 'aft' and 'cabin guard' are technical.",
+        "quote": "all the way back aft to the ladies' cabin guard",
+        "rewriteHint": "all the way to the back of the boat, outside the ladies' rooms"
+      }
+    ],
+    "mustKeep": [
+      "Roxana tells how she escaped",
+      "Ten days ago she was exhausted and beaten",
+      "A sickly slave girl gave her a potato and was beaten",
+      "Roxana knocked down the overseer",
+      "She took his horse to the river",
+      "She planned to drown herself but found a canoe",
+      "She paddled for hours",
+      "She found the steamboat Grand Mogul where she had been a chambermaid",
+      "She went aboard at night while the crew slept",
+      "Second mate Jim Bangs and watchman Billy Hatch"
+    ],
+    "doNot": [
+      "Do not lengthen clear sentences",
+      "No ship jargon",
+      "No old-fashioned expressions",
+      "Do not add events"
+    ],
+    "summary": "Roxy's escape is a good story, but her long first-person account starts with no quotation marks or clear change of speaker, the paragraphs are very long, and there is much nautical and old-fashioned vocabulary above B2 (roustabouts, forecastle, bitts, companionway, boiler deck, aft, land's sake). Mark her speech clearly, split the long paragraphs and simplify the ship words. Keep the opening narration.",
+    "checkedAt": "2026-12-30T17:04:37.577Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

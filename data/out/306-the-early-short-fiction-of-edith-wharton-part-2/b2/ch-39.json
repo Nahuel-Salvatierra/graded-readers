@@ -14,12 +14,61 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator reflects on why Jack Gisburn, a talented artist, suddenly gave up painting to marry a wealthy widow and live a life of luxury.",
-    "checkedAt": "2026-12-30T08:44:36.727Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'Affectation' is above B2.",
+        "quote": "full of affectation",
+        "rewriteHint": "sounded false"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'Technical jargon' may need a simpler phrase.",
+        "quote": "full of technical jargon",
+        "rewriteHint": "full of special art words"
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "'So' has no word to refer to.",
+        "quote": "Rather, I found her so because she was the opposite",
+        "rewriteHint": "Rather, I liked her because she was so different from what I was used to."
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "'Discerning' is above B2.",
+        "quote": "He was very discerning in his choices",
+        "rewriteHint": "He chose very carefully"
+      }
+    ],
+    "mustKeep": [
+      "The narrator, Mr. Rickham",
+      "Jack Gisburn stopped painting and married a rich widow",
+      "Mrs. Gideon Thwing and Hermia Croft",
+      "Claude Nutley's article",
+      "Three years later on the Riviera",
+      "The narrator wonders why Jack stopped",
+      "Visits to the Gisburns",
+      "Jack enjoys his wife's money"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Do not explain why he stopped yet",
+      "Keep the narrator's ironic voice"
+    ],
+    "summary": "Generally clear B2 first-person narration. A few hard words (affectation, jargon, discerning) and one sentence where 'I found her so' has nothing to refer to could be improved.",
+    "checkedAt": "2026-12-30T17:04:38.093Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

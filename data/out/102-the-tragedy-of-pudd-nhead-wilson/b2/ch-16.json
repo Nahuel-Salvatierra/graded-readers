@@ -9,12 +9,57 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Tom Driscoll, a spoiled and lazy young man, causes a stir in Dawson's Landing with his extravagant lifestyle and eventually gets into trouble with his secret activities.",
-    "checkedAt": "2026-12-30T11:59:28.861Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "The saying and its link to a doctor are confusing.",
+        "quote": "We don't want to eat mushrooms that think they're truffles",
+        "rewriteHint": "Add a simple explanation before it, or keep only the peach example."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Completely wrong: she was not married to Tom.",
+        "quote": "Mrs. York Driscoll had been married to Tom",
+        "rewriteHint": "Say: Mrs. York Driscoll had enjoyed having Tom as a son for two years."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Follows from the wrong marriage idea.",
+        "quote": "She loved him, but their happiness was sometimes marred",
+        "rewriteHint": "Say: She was happy with him, but then she died."
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 27,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the Driscolls raise Tom",
+      "Tom goes to Yale and leaves after two years",
+      "drinking and secret gambling",
+      "young men mock him with the bell-ringer",
+      "visits to St. Louis",
+      "Judge Driscoll, president of the Free-thinkers' Society",
+      "Pudd'nhead still called a fool after 23 years",
+      "year 1853"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no factual errors about family relations"
+    ],
+    "summary": "The narration is mostly clear B2, but one serious error says that Mrs. Driscoll was married to Tom, which destroys the meaning. Also clarify the mushroom saying and the timeline; leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:37.538Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

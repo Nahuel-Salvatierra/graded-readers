@@ -9,12 +9,68 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 80,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator, a horse, is sold to a livery stable and becomes a job horse, experiencing both good and bad drivers and conditions.",
-    "checkedAt": "2026-12-30T13:20:43.277Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Awkward passive",
+        "quote": "owner had been recommended to buy me by York",
+        "rewriteHint": "York had advised the owner of the livery stables to buy me."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'manger' is uncommon",
+        "quote": "My head was tied to the manger",
+        "rewriteHint": "My head was tied to the food box"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'phaeton' is unknown",
+        "quote": "I went out in the phaeton one day",
+        "rewriteHint": "One day I pulled a light open carriage"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Informal and rare words",
+        "quote": "flopping the reins about and giving me random whacks",
+        "rewriteHint": "shaking the reins and hitting me now and then"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Robert takes the narrator away",
+      "farewell to Ginger",
+      "train journey",
+      "livery stable",
+      "sloping stalls",
+      "job horse",
+      "tight-rein drivers",
+      "loose-rein drivers",
+      "Squire Gordon's good care",
+      "careless driver and the stone in the hoof"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no extra idioms",
+      "keep horse narrator"
+    ],
+    "summary": "Readable, well-organised B2 text about bad drivers. Fix one awkward passive sentence and a few specialist words. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.867Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

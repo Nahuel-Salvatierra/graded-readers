@@ -14,12 +14,84 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Kaa, the python, rescues Mowgli, Baloo, and Bagheera from a group of cobras and then hypnotizes the monkeys, forcing them to obey him.",
-    "checkedAt": "2026-12-30T11:06:41.448Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The meaning is very hard to understand.",
+        "quote": "pull me into a hundred little bear cubs",
+        "rewriteHint": "I think the monkeys almost pulled me into a hundred small pieces."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Very long sentence with rare words and difficult structure.",
+        "quote": "a weak spot in the marble tracery",
+        "rewriteHint": "Kaa found a weak place in the marble wall. He tapped it to measure the distance. Then he lifted his body and hit it hard several times with his nose."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Unnatural and literary.",
+        "quote": "oh, my pride of all little frogs",
+        "rewriteHint": "my dear little frog, I am so proud of you"
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Double negative is harder than needed.",
+        "quote": "he's not unlike the monkeys",
+        "rewriteHint": "he looks a bit like the monkeys"
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "Unnatural expression.",
+        "quote": "I take my life from you tonight",
+        "rewriteHint": "You saved my life tonight."
+      },
+      {
+        "index": 45,
+        "ok": true
+      },
+      {
+        "index": 53,
+        "ok": false,
+        "issue": "Long list of shapes is hard to picture.",
+        "quote": "soft, squishy triangles that melted into squares",
+        "rewriteHint": "He made soft shapes with his body, such as triangles and squares, that changed all the time."
+      },
+      {
+        "index": 68,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Mowgli",
+      "Kaa",
+      "Baloo",
+      "Bagheera",
+      "Bandar-log",
+      "cobras",
+      "Kaa breaks the wall and frees Mowgli",
+      "Mowgli thanks Kaa and offers his help",
+      "Kaa performs the Dance of Hunger",
+      "the monkeys are hypnotised",
+      "Baloo and Bagheera are also affected",
+      "Mowgli wakes them and they leave"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "split very long sentences",
+      "no old-fashioned phrasing"
+    ],
+    "summary": "Mostly clear dialogue and a vivid final scene. Some sentences are confusing or too literary: Baloo's opening joke, the long sentence about Kaa breaking the screen, and a few old-fashioned phrases. Simplify these and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.750Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

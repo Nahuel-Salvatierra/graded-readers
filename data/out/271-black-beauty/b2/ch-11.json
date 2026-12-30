@@ -14,12 +14,61 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 52,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A young horse, abused by a strict owner, is rescued by a kind old master who treats her gently and helps her recover from her physical and emotional trauma.",
-    "checkedAt": "2026-12-30T12:55:24.257Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Nothing shows that Ginger is speaking",
+        "quote": "I was a young horse, still in training",
+        "rewriteHint": "Ginger went on with her story: \"I was a young horse, still in training."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "The strict owner is not identified as Samson",
+        "quote": "My owner was a strict man",
+        "rewriteHint": "Samson was a strict man"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "The wrong person is called the owner",
+        "quote": "I saw my owner walking back to the stable",
+        "rewriteHint": "I saw Samson walking back to the stable"
+      },
+      {
+        "index": 55,
+        "ok": false,
+        "issue": "Contradicts the story just told",
+        "quote": "she told me about her first home",
+        "rewriteHint": "Delete this sentence or end Ginger's quotation here."
+      },
+      {
+        "index": 33,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Ginger tells the story",
+      "Samson drinks and treats her harshly",
+      "she throws him off",
+      "she waits alone without food",
+      "old master comes with a sieve of oats",
+      "he scolds Samson",
+      "he washes her wounds",
+      "another trainer, Job"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "keep the speaker clear"
+    ],
+    "summary": "Language is good B2, but this is Ginger's story told with no introduction and no quotation marks, so the reader thinks it happens to the narrator; the last line then says Ginger will tell about her first home. Make Ginger clearly the speaker and fix the ending.",
+    "checkedAt": "2026-12-30T17:04:37.840Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

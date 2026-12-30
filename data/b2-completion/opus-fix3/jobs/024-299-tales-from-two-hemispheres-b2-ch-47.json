@@ -1,0 +1,64 @@
+{
+  "id": "024-299-tales-from-two-hemispheres-b2-ch-47",
+  "slug": "299-tales-from-two-hemispheres",
+  "gutenbergId": 299,
+  "bookTitle": "299-tales-from-two-hemispheres",
+  "author": "Unknown",
+  "level": "b2",
+  "chapterIndex": 46,
+  "chapterId": "ch-47",
+  "chapterTitle": "Chapter II (1/4)",
+  "originalText": "The Oddsons were a loving family, although they didn't always see eye to eye. The family's pastor, a kind and gentle man, often wondered what might have caused his two daughters to be so different from each other.\n\nAugusta, the elder daughter, was a bit of a perfectionist. She wanted to change the world, whether it was the government, farming equipment, or even the way people preserved food. As long as her efforts were focused on good causes, like the Zulu Mission, the pastor wasn't too concerned.\n\nHowever, when Augusta's enthusiasm got the better of her, the pastor sometimes found her ideas a bit too extreme. And when she asked him questions that challenged his patience and his traditional views, he couldn't help but wish she were more like other girls her age.\n\nDespite his occasional frustration, the pastor loved Augusta dearly and was grateful for her kind and generous spirit. He often took a step back, realized his thoughts were not entirely pure, and thanked God for making her so beautiful, so innocent, and so full of compassion.\n\nAugusta had always considered Arnfinn as a younger brother, despite their similar ages. She had been his source of comfort during his difficult childhood, offering him her sympathy with genuine enthusiasm. When Arnfinn left to pursue his studies, Augusta felt a deep sense of loss, knowing that she couldn't be there to support him. However, when she mentioned this to her father, he lectured her on the importance of being detached, citing Christian principles. Inga playfully suggested that the prospect of finding the Northwest Passage might ease Augusta's sorrow, as she had once been fascinated by the idea of exploring the unknown.\n\nIt had been three Sundays since Arnfinn's return, and he and Augusta were walking up the hillside to the \"Giant's Hood,\" a spot that offered a breathtaking view of the fjord. The sun was setting, casting a warm glow over the landscape. Inga was in charge of the kitchen that week, so Augusta was free to spend time with her cousin. As they reached the top of the hill, Augusta sat down on a flat rock, and Arnfinn lay down on the grass beside her. The late sun's intense light highlighted Augusta's serene face, and Arnfinn couldn't help but stare at her, admiring her features and form.\n\n\"Wow, you're incredibly beautiful, cousin!\" Arnfinn exclaimed, not thinking before speaking. He tapped his leg with his walking stick, trying to sound casual. \"You'd make a great queen – you'd be perfect for discovering the Northwest Passage!\"\n\n\"I thought you were looking at the sunset, Arnfinn,\" Augusta replied, smiling politely but not enthusiastically.\n\n\"And I am,\" Arnfinn said, laughing. \"I was just... uh... admiring the view.\"\n\n\"That compliment was a bit of a cliché,\" Augusta said, trying to hide her amusement.\n\n\"I couldn't resist,\" Arnfinn said, grinning. \"But I promise I'll try to come up with something more original. Look, there's a stunning purple glow over the trees below – isn't it amazing?\"\n\nAugusta smiled, seeming to accept Arnfinn's apology. \"Yes, it's beautiful. Let's take a closer look.\"\n\n\"I don't want us to be serious, please. I've seen the sun a thousand times before, but I've only seen you occasionally lately. It's as if since I came back this time, you're keeping me at a distance. You no longer tell me about your plans to stop wars and make the world a better place. Why don't you tell me if you've managed to convince the peasants that cleanliness is important, that hawthorn hedges are more attractive than fences, and that salted meat is hard to digest?\"\n\n\"You know how my ideas have been received from our past experiences,\" she replied, with the same sad and gentle smile. \"I'm afraid there's something fundamentally wrong with my approach. And I also know that our goals are no longer the same, even if they ever were. I'm not being unfair to say that you don't really care about my ideas, and I'm not going to pretend you do.\"",
+  "outFile": "data/out/299-tales-from-two-hemispheres/b2/ch-47.json",
+  "promptFile": "prompts/simplify-b2-fix.txt",
+  "wordlistSample": "ability, abroad, absence, absolute, academic, accept, access, accident, account, accurate, achieve, acknowledge, acquire, across, action, active, actual, adapt, addition, adequate, adjust, admire, admit, adopt, adult, advance, advantage, adventure, advice, affair, affect, afford, agency, agent, agriculture, aim, alcohol, alive, allocate, allowance, alter, alternative, ambition, amount, amuse, analyse, analysis, ancient, anger, announce, annual, anxiety, apart, apologise, apparent, appeal, apply, appoint, appreciate, approach, appropriate, approve, approximate, argue, argument, arise, army, arrange, arrest, article, artificial, ashamed, aspect, assess, assign, assist, associate, assume, assure, atmosphere",
+  "sourceMode": "fix-current",
+  "judgeSummary": "Readable at B2, but some sentences are confusing: the father is called 'the family's pastor', his 'thoughts were not entirely pure', the Northwest Passage joke is obscure and Augusta's final speech is muddled. Fix those and keep the rest.",
+  "fixNotes": "- [#0] quote: \"The family's pastor, a kind and gentle man\" problem: Sounds as if the pastor is not their father. fix: Their father, a kind and gentle pastor,\n- [#1] quote: \"realized his thoughts were not entirely pure\" problem: Strange and possibly misleading. fix: realised he had been unfair\n- [#2] quote: \"the prospect of finding the Northwest Passage might ease\" problem: Obscure joke about the Northwest Passage. fix: Inga joked that Augusta could forget her sadness by going to explore the Arctic.\n- [#3] quote: \"I don't want us to be serious, please.\" problem: The opening does not connect with what comes before. fix: I don't want to look at the view.\n- [#4] quote: \"I'm not being unfair to say\" problem: Double negative and unclear. fix: It is fair to say that you don't really care about my ideas",
+  "mustKeep": "- The pastor\n- Augusta, the elder daughter\n- Inga\n- Arnfinn\n- Augusta wants to improve the world\n- The Zulu Mission\n- Augusta supported Arnfinn in childhood\n- Arnfinn and Augusta climb to the Giant's Hood\n- He says she is beautiful\n- She says they no longer have the same goals",
+  "doNot": "- do not lengthen OK sentences\n- do not add new events\n- do not add idioms",
+  "fidelityErrors": [
+    {
+      "type": "wrong_speaker",
+      "severity": "serious",
+      "adapted": "Look, there's a stunning purple glow over the trees below – isn't it amazing?",
+      "source": "“Never mind, I will excuse you from further efforts. Turn around and notice that wonderful purple halo",
+      "problem": "Augusta points out the glow and excuses Arnfinn from further compliments, but Arnfinn is made to say it."
+    },
+    {
+      "type": "invented",
+      "severity": "minor",
+      "adapted": "Augusta smiled, seeming to accept Arnfinn's apology. \"Yes, it's beautiful. Let's take a closer look.\"",
+      "source": "",
+      "problem": "A reply and an apology that do not exist are added."
+    },
+    {
+      "type": "missing",
+      "severity": "serious",
+      "adapted": "",
+      "source": "being too shallow to recognize the strong and heroic soul which had struggled so long for utterance",
+      "problem": "That Arnfinn sees only Augusta's beauty and is blind to her heroic soul is left out."
+    },
+    {
+      "type": "missing",
+      "severity": "minor",
+      "adapted": "",
+      "source": "man enough, apparently, to have outgrown his boyish needs and still boy enough to be ashamed of having ever had them.",
+      "problem": "How Arnfinn has changed towards Augusta since returning is left out."
+    },
+    {
+      "type": "wrong_fact",
+      "severity": "minor",
+      "adapted": "Inga playfully suggested that the prospect of finding the Northwest Passage might ease Augusta's sorrow",
+      "source": "the hope that some one might soon find the open Polar Sea would go far toward consoling her",
+      "problem": "The source speaks of the open Polar Sea, not the Northwest Passage."
+    },
+    {
+      "type": "wrong_fact",
+      "severity": "minor",
+      "adapted": "I'm not being unfair to say that you don't really care about my ideas, and I'm not going to pretend you do.",
+      "source": "I am not ungenerous enough to force you to feign an interest which you do not feel.",
+      "problem": "She means she will not make him pretend interest, which the adaptation garbles."
+    }
+  ]
+}

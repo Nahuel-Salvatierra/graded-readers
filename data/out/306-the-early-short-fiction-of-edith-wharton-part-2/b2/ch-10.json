@@ -18,12 +18,74 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 42,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Mary interrogates Trimmle and the kitchen maid about a mysterious visitor who called for her husband, but their accounts are unclear and contradictory.",
-    "checkedAt": "2026-12-30T08:16:04.140Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Wrong gender and nonsense description",
+        "quote": "his usual roundness and rosy complexion",
+        "rewriteHint": "her round, pink face turning pale with worry"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Wrong pronoun for Trimmle",
+        "quote": "Trimmle shook his head",
+        "rewriteHint": "Trimmle shook her head"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Meaningless in a B2 context",
+        "quote": "were using vague pronouns",
+        "rewriteHint": "They were both saying 'he' without any names, and forgetting their usual formal manner."
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Makes no sense",
+        "quote": "landed on the suggestion of the folded paper",
+        "rewriteHint": "Then Mary remembered the folded paper."
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "Duplicate of the previous paragraph",
+        "quote": "Mary's expression turned skeptical.",
+        "rewriteHint": "Delete one copy."
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "Confusing final image",
+        "quote": "it leaped out at her like a joke",
+        "rewriteHint": "Now these words came back to her like a cruel joke."
+      }
+    ],
+    "mustKeep": [
+      "Trimmle",
+      "The visitor wrote his name on a paper",
+      "Unfinished letter 'My dear Parvis'",
+      "The paper cannot be found",
+      "The kitchen-maid's account",
+      "The visitor followed her into the library",
+      "Both men left by the front door",
+      "His unusual hat",
+      "The stranger from the garden",
+      "Phrase about England being hard to get lost in"
+    ],
+    "doNot": [
+      "do not repeat paragraphs",
+      "keep Trimmle female",
+      "do not lengthen OK sentences",
+      "no abstract comments"
+    ],
+    "summary": "Serious sense errors: Trimmle becomes a man, one paragraph is printed twice, and several sentences are meaningless (vague pronouns, 'suggestion of the folded paper', the closing joke). Rewrite those parts; the simple dialogue can stay.",
+    "checkedAt": "2026-12-30T17:04:38.062Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,57 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 75,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator, a European, travels to America, becomes disillusioned with its values and people, and eventually returns to Europe, where he is thrilled to be back.",
-    "checkedAt": "2026-12-30T09:07:53.717Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "No sign of who is telling the story.",
+        "quote": "I was stuck in bed or a chair",
+        "rewriteHint": "Add quotation marks or 'Darnford continued:' at the start."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Stereotyped and confusing statement.",
+        "quote": "only interested in taking what they wanted",
+        "rewriteHint": "Say 'There was often fighting between the Native people and the European settlers'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Unclear pronouns 'They' and 'them'.",
+        "quote": "They had learned from them how to steal their guns",
+        "rewriteHint": "Delete or make clear who did what."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Darnford recovers from illness in America",
+      "his political views change",
+      "he sells his commission",
+      "he dislikes city society and the focus on money",
+      "he works on a country estate",
+      "he travels and grows tired",
+      "he returns to Europe and reaches London"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new plot events",
+      "no stereotypes about peoples"
+    ],
+    "summary": "Fluent B2 narrative. The reader may not know that Darnford is speaking, because there are no quotation marks or speaker tag, and the lines about Native Americans are muddled and stereotyped. Leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:37.611Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

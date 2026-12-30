@@ -14,12 +14,61 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 63,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "In Flatland, social class is determined by the number of sides of a person's shape, with higher classes having more sides, and interactions require careful consideration of sharp corners.",
-    "checkedAt": "2026-12-30T05:53:16.089Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'Straight-laced' means very strict in morals and is confusing here.",
+        "quote": "a relatively straight-laced Isosceles",
+        "rewriteHint": "'He was an Isosceles'"
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Says the ancestor was killed by a Polygon, which conflicts with what follows.",
+        "quote": "had been accidentally killed by a Polygon",
+        "rewriteHint": "'had accidentally killed a Polygon'"
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "'He' seems to be the ancestor being stabbed, so the punishment that follows makes no sense.",
+        "quote": "he was accidentally stabbed through the diagonal",
+        "rewriteHint": "'my ancestor accidentally stabbed the Polygon through the middle'"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "'Asosceles' is not a word and is the wrong class: 60 degrees means equal-sided.",
+        "quote": "the standard for the Asosceles class",
+        "rewriteHint": "'the standard for the Equal-sided class'"
+      }
+    ],
+    "mustKeep": [
+      "children learn shapes by touch",
+      "higher classes are harder to identify",
+      "introductions require staying still",
+      "grandfather's family story",
+      "accident with a Polygon",
+      "family lost a degree and a half for five generations",
+      "60 degrees makes a Regular shape",
+      "angles felt accurately by touch"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "keep the angle numbers"
+    ],
+    "summary": "Language level is mostly fine, but the family story contradicts itself about who was killed or stabbed and who was punished, and there are wrong words ('straight-laced', 'Asosceles'). Rewrite the story with clear actors; keep the explanation of angles.",
+    "checkedAt": "2026-12-30T17:04:37.693Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

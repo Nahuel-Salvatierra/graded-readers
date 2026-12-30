@@ -18,12 +18,60 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 64,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Merrylegs refuses to kick around because he values the kindness and trust he's received from his owners and fears a worse fate if he misbehaves.",
-    "checkedAt": "2026-12-30T12:58:30.007Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Ginger's words are attributed to Merrylegs",
+        "quote": "\"I've never had a good home where I was treated kindly",
+        "rewriteHint": "Say that Ginger said this, then start Merrylegs's answer: good homes make good horses."
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Wrong person envies the narrator",
+        "quote": "The mistress often envied me",
+        "rewriteHint": "Ginger often envied me"
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "Horses do not go on holiday",
+        "quote": "when we were on holiday in the orchard",
+        "rewriteHint": "when we had a free day in the orchard"
+      },
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "Quotation is never closed",
+        "quote": "when I was young.",
+        "rewriteHint": "Add the closing quotation marks."
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Merrylegs will not turn vicious",
+      "his fear of being sold to bad masters",
+      "Ginger and the narrator work for riding and driving",
+      "light hands on the reins",
+      "gag bits in the city",
+      "Sir Oliver's docked tail",
+      "he cannot brush off flies"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "keep the speaker clear"
+    ],
+    "summary": "Level is mostly B2, but Ginger's line about never having a good home is given to Merrylegs, the mistress is said to envy the narrator instead of Ginger, and quotation marks are unbalanced. Fix speakers and punctuation; keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.842Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

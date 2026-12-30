@@ -14,12 +14,86 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 60,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A wealthy man, Mr. Venables, took advantage of the narrator and her family by manipulating her and using her for his own gain.",
-    "checkedAt": "2026-12-30T09:31:45.810Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Unclear action",
+        "quote": "I was foolish to let him keep doing this",
+        "rewriteHint": "I was foolish to believe him again."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Contradictory and unclear",
+        "quote": "The mother can't just take back her own money",
+        "rewriteHint": "A mother cannot protect her own money from a husband who wastes it."
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Exact repetition of an earlier paragraph",
+        "quote": "He can do this and still act like he's being fair",
+        "rewriteHint": "Delete the second copy."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Ironic question that is very hard to follow",
+        "quote": "shouldn't they have made it clear",
+        "rewriteHint": "The laws seem to say that the husband is always better than his wife."
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "Unclear logic",
+        "quote": "I wouldn't have been insulted by this polite but insincere behavior",
+        "rewriteHint": "Say simply what insulted or did not insult her and why."
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "Confusing sentence",
+        "quote": "I thought I was feeling sorry for him",
+        "rewriteHint": "I felt pity for him rather than anger."
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "Grammar error and abstract expression",
+        "quote": "even a expert in moral dilemmas",
+        "rewriteHint": "Even an expert would find it hard to explain."
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "Idiom",
+        "quote": "not above board",
+        "rewriteHint": "not honest"
+      }
+    ],
+    "mustKeep": [
+      "A polite gentleman visits often",
+      "Mr. Venables gets the uncle's parting gift with a false document",
+      "The narrator helps her younger brother",
+      "A wife is treated as property",
+      "The friend pays attention to the narrator",
+      "The husband asks her not to offend the friend",
+      "The friend reveals the husband's dishonest business",
+      "The narrator is pregnant and worried"
+    ],
+    "doNot": [
+      "Do not repeat paragraphs",
+      "Do not lengthen OK sentences",
+      "No idioms",
+      "Do not add new events"
+    ],
+    "summary": "Vocabulary is mostly B2, but one paragraph is repeated word for word, and several sentences about money, law and pity are confusing. Delete the repetition and simplify the legal argument. The part about the friendly gentleman and his warning is mostly fine.",
+    "checkedAt": "2026-12-30T17:04:37.641Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

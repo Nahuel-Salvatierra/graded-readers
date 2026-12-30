@@ -9,12 +9,80 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 78,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Julia visits a small restaurant, has tea, and then returns to her former home, where she encounters her former husband, John Arment, who is shocked to see her.",
-    "checkedAt": "2026-12-30T08:55:30.505Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Rare nouns above B2.",
+        "quote": "their ash-barrels stacked behind rusty railings",
+        "rewriteHint": "with rubbish bins behind old metal fences"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Long sentence with many details.",
+        "quote": "The table was covered with a red and white checkered cloth, and a bunch of celery",
+        "rewriteHint": "Split into two shorter sentences."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'Transom' is rare.",
+        "quote": "from the windows and the transom above the door",
+        "rewriteHint": "from the windows and the small window above the door"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'Gait' and the detailed description are hard.",
+        "quote": "with a heavy, middle-aged gait",
+        "rewriteHint": "walking heavily, like a middle-aged man"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'Area-rail' is unknown to learners.",
+        "quote": "leaning against the area-rail",
+        "rewriteHint": "leaning against a metal fence"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'Balustrade' is above B2.",
+        "quote": "She had to grab the balustrade",
+        "rewriteHint": "She had to hold the handrail"
+      },
+      {
+        "index": 7,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Julia",
+      "John Arment, her first husband",
+      "The footman",
+      "Julia drinks strong tea in a cheap restaurant",
+      "She walks in the dark streets",
+      "A policeman helps her cross",
+      "She finds the house where she lived with Arment",
+      "She asks to see him and does not give her name",
+      "Arment is shocked to see her"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not change the dialogue",
+      "no new metaphors"
+    ],
+    "summary": "Clear, well-ordered narrative at B2. Simplify a few rare nouns (ash-barrels, area-rail, transom, balustrade, gait) and one or two long sentences. Leave the dialogue and the rest unchanged.",
+    "checkedAt": "2026-12-30T17:04:38.106Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

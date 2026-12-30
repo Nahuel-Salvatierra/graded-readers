@@ -14,12 +14,43 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 70,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Mr. Percy and his brother returned from their business trip to find Roxy had secretly visited Pudd'nhead Wilson with news about the twins.",
-    "checkedAt": "2026-12-30T11:55:29.989Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "The babies are not twins; this confuses the plot.",
+        "quote": "Wilson had taken the twins' fingerprints",
+        "rewriteHint": "Say: the two boys' fingerprints."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Same error about twins.",
+        "quote": "how much the twins had grown",
+        "rewriteHint": "Say: how much the two boys had grown."
+      }
+    ],
+    "mustKeep": [
+      "Percy and the Judge leave for seven weeks",
+      "land investment with a lawsuit",
+      "Roxy visits Pudd'nhead Wilson",
+      "fingerprints dated October 1st",
+      "Roxy is nervous and hides something"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not call the babies twins"
+    ],
+    "summary": "Short, clear B2 text. The main problem is that the two babies are called twins, which they are not. Change that word and leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:37.530Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,53 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 74,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator, a young horse, settles into his new home with John and James as his caregivers, forming close bonds with them and his stablemates.",
-    "checkedAt": "2026-12-30T12:53:44.489Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "The family relationship is wrong and confusing",
+        "quote": "Farmer Grey's old mare was my mother's sister",
+        "rewriteHint": "Didn't you know that Farmer Grey's old mare, Duchess, was the mother of them both?"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "The conclusion does not follow",
+        "quote": "Apparently, horses don't really have relationships",
+        "rewriteHint": "So Rob Roy was my brother. Horses often never learn who their family is after they are sold."
+      },
+      {
+        "index": 48,
+        "ok": false,
+        "issue": "Confusing logic",
+        "quote": "if there was one thing I missed it wasn't because",
+        "rewriteHint": "I was really happy in my new home, but there was one thing I missed."
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "name Black Beauty is decided",
+      "James and John mention Rob Roy",
+      "John grooms him with care",
+      "James Howard",
+      "he and Ginger pull the carriage well",
+      "Merrylegs and the girls",
+      "Justice and Sir Oliver",
+      "he misses freedom"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Mostly smooth B2 narrative. The explanation of the family link with Rob Roy is muddled, and one sentence about missing something is confusing. Fix these and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.838Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

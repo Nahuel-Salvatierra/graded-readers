@@ -18,12 +18,69 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 74,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Tensions rise between Thuvia, the daughter of the jeddak of Ptarth, and Astok, the Prince of Dusar, as they navigate a delicate situation that could lead to war.",
-    "checkedAt": "2026-12-30T09:51:06.808Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Opening quotation mark is missing.",
+        "quote": "As you say, Thuvia,\" replied the Heliumite.",
+        "rewriteHint": "Add the opening quotation mark."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "The meaning of the reply is unclear.",
+        "quote": "\"And you to me,\" he snapped at Carthoris",
+        "rewriteHint": "\"And you will have to answer to me,\" he said angrily."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'Dead Sea Bottoms' has no explanation.",
+        "quote": "the fierce warriors from the Dead Sea Bottoms",
+        "rewriteHint": "the wild warriors who live in the dry beds of old seas"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'Palpable' is above B2.",
+        "quote": "a sense of relief was palpable in Thuvan Dihn's voice",
+        "rewriteHint": "Thuvan Dihn sounded very relieved"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Vague comment that confuses the reader.",
+        "quote": "seemed to be a deliberate attempt to keep the Prince of Dusar's fleet busy, and it raised more questions than answers",
+        "rewriteHint": "He clearly did not trust the Prince of Dusar."
+      }
+    ],
+    "mustKeep": [
+      "Carthoris says Astok must answer to him later",
+      "Astok accepts the challenge",
+      "The guards hesitate to arrest a prince",
+      "War between Ptarth and Dusar is possible",
+      "Thuvia orders the guards to escort her and Carthoris",
+      "Astok hates Carthoris",
+      "Astok formally says goodbye and leaves",
+      "Thuvan Dihn sends the fleet west of Ptarth",
+      "Thuvia pulls her hand away from Carthoris"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add idioms",
+      "do not change the plot"
+    ],
+    "summary": "Mostly clear B2 narrative. Add the missing opening quotation mark, make Astok's short reply understandable, and simplify a few formal phrases and the fleet order. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.123Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

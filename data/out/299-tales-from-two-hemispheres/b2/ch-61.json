@@ -14,12 +14,58 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Lage Kvaerk lives in a remote farm with his wife Elsie and their unusual 18-year-old daughter Aasa, who possesses a unique and enigmatic personality.",
-    "checkedAt": "2026-12-30T14:45:37.646Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'steep steel' is wrong and confusing",
+        "quote": "under the steep steel mountain wall",
+        "rewriteHint": "under a steep, grey wall of rock"
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "Church vocabulary above B2",
+        "quote": "the minister's benediction",
+        "rewriteHint": "the minister's final blessing"
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "'congregation' is difficult",
+        "quote": "prevent the congregation from getting angry",
+        "rewriteHint": "stop the people in church from getting angry"
+      },
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "Hard word and repeated 'depth'",
+        "quote": "a sense of foreboding",
+        "rewriteHint": "a feeling that something bad will happen"
+      }
+    ],
+    "mustKeep": [
+      "Kvaerk farm under a steep mountain",
+      "Lage Kvaerk",
+      "Elsie",
+      "Aasa",
+      "Aasa is the centre of her father's life",
+      "Her unusual crying and laughing",
+      "She laughs in church",
+      "Her beauty and strange eyes",
+      "She is eighteen and skilled",
+      "Her mother thinks she will marry"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new metaphors"
+    ],
+    "summary": "Mostly natural B2 description. Fix the odd phrase 'steep steel mountain wall' and a few hard church and literary words. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.041Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

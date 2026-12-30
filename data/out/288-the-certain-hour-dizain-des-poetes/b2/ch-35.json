@@ -9,12 +9,55 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 38,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Dr. Herrick, a poet, discussed his views on nature's trustworthiness, then changed the subject to idly chat about a nearby pig.",
-    "checkedAt": "2026-12-30T15:25:05.471Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "An unknown 'me' and an abstract idea open the text with no context.",
+        "quote": "Dr. Herrick explained to me",
+        "rewriteHint": "'Dr. Herrick once told a visitor that nature could not always be trusted.'"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'set a boundary for himself' is unclear.",
+        "quote": "he had set a boundary for himself",
+        "rewriteHint": "'he did not want to say more.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'They' has no referent.",
+        "quote": "They still wear a special ring",
+        "rewriteHint": "Add first: 'Here is his poem about his lovers:' and then 'My lovers wear a special ring...'"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'blending into each other like colors in a fruit' is confusing.",
+        "quote": "blending into each other like colors in a fruit",
+        "rewriteHint": "'they mix together like the colors on a ripe fruit'"
+      }
+    ],
+    "mustKeep": [
+      "Dr. Herrick",
+      "his doubts about nature",
+      "his pet black pig",
+      "poem by Robert Herrick, 'My Lovers How They Come and Part'",
+      "the lovers can be invisible with a ring",
+      "they walk like floating and leave no trace"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new metaphors",
+      "do not add new plot events"
+    ],
+    "summary": "The sentences are simple but the text does not hold together: it moves from a talk with Dr. Herrick and a pig to an unexplained 'they' with invisible rings, and only at the end says this is a poem. Introduce the poem clearly and say who 'they' are.",
+    "checkedAt": "2026-12-30T17:04:37.931Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

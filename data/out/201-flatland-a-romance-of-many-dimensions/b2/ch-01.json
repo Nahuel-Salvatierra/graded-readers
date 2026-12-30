@@ -14,12 +14,80 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 42,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A scholar writes a satirical novel, \"Flatland,\" where a two-dimensional world's inhabitants struggle to comprehend a three-dimensional world.",
-    "checkedAt": "2026-12-30T05:49:45.774Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "A quotation with no context or speaker.",
+        "quote": "Day and night, this is truly amazing",
+        "rewriteHint": "Remove it, or explain that these words appear on the title page."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Disconnected fragment that contradicts the title.",
+        "quote": "No dimensions at all.",
+        "rewriteHint": "Remove the fragment."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "List of names with no sentence or explanation.",
+        "quote": "POINTLAND LINELAND",
+        "rewriteHint": "Remove, or write 'The book also visits Pointland and Lineland.'"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Illustration labels that make no sense as text.",
+        "quote": "A square shape with a long, thin line inside it.",
+        "rewriteHint": "Remove the picture descriptions."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'Fie, fie' is archaic and has no context.",
+        "quote": "Fie, fie, I'm talking nonsense!",
+        "rewriteHint": "Remove it, or 'Oh no, I'm talking nonsense!'"
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": true
+      },
+      {
+        "index": 29,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "title: A Romance of Many Dimensions",
+      "author Edwin A. Abbott",
+      "dedication by a humble citizen of Flatland",
+      "preface to the 1884 revised edition by the Editor",
+      "the friend from Flatland was imprisoned and not believed",
+      "objection: a Flatland line must have height",
+      "fourth dimension, 'extra-height'"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "no archaic words",
+      "do not add new arguments"
+    ],
+    "summary": "The first half is a jumble of title-page fragments, captions and illustration text that do not make sense as reading material, including an archaic exclamation. The dedication and preface are mostly fine at B2. Remove or turn the fragments into a short clear introduction and leave the preface largely unchanged.",
+    "checkedAt": "2026-12-30T17:04:37.665Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

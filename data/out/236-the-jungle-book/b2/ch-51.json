@@ -9,12 +9,61 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 65,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Little Toomai witnesses the elephant dance, a massive display of movement and sound, and is left exhausted but exhilarated by the experience.",
-    "checkedAt": "2026-12-30T11:38:45.596Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Contradiction: he is on Kala Nag's neck, not on the ground",
+        "quote": "Little Toomai lay on the ground",
+        "rewriteHint": "Say 'Little Toomai lay on Kala Nag's neck, looking down'."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Strange idea that confuses",
+        "quote": "The dew continued to fall until there was none left",
+        "rewriteHint": "Say 'Soon the dew stopped falling'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Rare word",
+        "quote": "the chafing of their enormous sides",
+        "rewriteHint": "Say 'their huge sides rubbing together'."
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "Unclear and formal",
+        "quote": "a small native king's establishment",
+        "rewriteHint": "Say 'It might belong to a local king far away'."
+      },
+      {
+        "index": 41,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Little Toomai",
+      "Kala Nag",
+      "Pudmini",
+      "Petersen Sahib",
+      "the elephants stamp all night",
+      "the bigger clearing at dawn",
+      "Toomai faints at the camp",
+      "the hunters are amazed"
+    ],
+    "doNot": [
+      "do not add events",
+      "no rare vocabulary",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "The first sentence says Toomai is on the ground although he is on the elephant, which confuses the scene. Some descriptions are unclear. Fix these and simplify a few hard words.",
+    "checkedAt": "2026-12-30T17:04:37.785Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

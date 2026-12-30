@@ -9,12 +9,68 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 64,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Pudd'nhead Wilson observes a mysterious young woman in Judge Driscoll's house, sparking his curiosity and determination to uncover her identity.",
-    "checkedAt": "2026-12-30T12:03:07.141Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Wilson is already with the twins, so the walk and the invitation do not fit well.",
+        "quote": "As they walked to Wilson's house",
+        "rewriteHint": "Say who is walking and when, then introduce the memory with: He remembered that morning."
+      },
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "Repeats the earlier curiosity about the woman.",
+        "quote": "Pudd'nhead's mind kept wandering back",
+        "rewriteHint": "Delete this paragraph and the next one."
+      },
+      {
+        "index": 52,
+        "ok": false,
+        "issue": "Unmarked jump back in time.",
+        "quote": "He stopped by the Judge's house around lunchtime",
+        "rewriteHint": "Say: Earlier, around lunchtime, he had stopped by the Judge's house."
+      },
+      {
+        "index": 53,
+        "ok": false,
+        "issue": "'Levee' is a rare word for a reception.",
+        "quote": "the levee at Aunt Patsy Cooper's",
+        "rewriteHint": "Say: the reception."
+      },
+      {
+        "index": 58,
+        "ok": false,
+        "issue": "Contradicts the fact that the twins are walking with him.",
+        "quote": "He was now waiting for the twins",
+        "rewriteHint": "Say this happened earlier, before the twins arrived."
+      }
+    ],
+    "mustKeep": [
+      "Calendar joke about cats and lies",
+      "reception ends",
+      "Judge drives the twins round town",
+      "twins meet Wilson at the Free-thinkers' Society",
+      "Wilson invites the twins home",
+      "young woman with a veil seen in Tom's room",
+      "Wilson asks Mrs Pratt indirect questions",
+      "Tom is expected home"
+    ],
+    "doNot": [
+      "do not repeat information",
+      "mark flashbacks clearly",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Sentences are good B2, but the time order breaks near the end: during an evening walk the text jumps to lunchtime without warning and then says Wilson is waiting for the twins who are already with him. There is also much repetition about the mystery woman. Fix these; leave the tour of the town unchanged.",
+    "checkedAt": "2026-12-30T17:04:37.542Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

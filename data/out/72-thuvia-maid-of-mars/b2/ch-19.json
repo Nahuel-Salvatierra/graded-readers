@@ -9,12 +9,63 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 80,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Carthoris observes the siege of Torquas, where he sees Thuvia, a captive, and is about to intervene when a series of eerie, ear-piercing cries interrupts the scene.",
-    "checkedAt": "2026-12-30T10:04:25.294Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'Rostrum' is a rare word.",
+        "quote": "dragged to the foot of the rostrum",
+        "rewriteHint": "dragged to the bottom of the platform"
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'Besiegers' line' is above B2.",
+        "quote": "circling around the back of the besiegers' line",
+        "rewriteHint": "going around behind the attacking army"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "'Reverberations' is above B2.",
+        "quote": "shaking with the reverberations",
+        "rewriteHint": "shaking with the noise"
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Repeats the previous paragraph almost completely.",
+        "quote": "They didn't know what was causing the noise",
+        "rewriteHint": "Delete the repetition or merge the two short paragraphs."
+      }
+    ],
+    "mustKeep": [
+      "Carthoris",
+      "Thuvia of Ptarth",
+      "city in Torquas",
+      "green warriors besiege the city",
+      "Hortan Gur, Jeddak of Torquas",
+      "Thuvia is alive and a captive",
+      "Hortan Gur strikes Thuvia",
+      "Carthoris charges to defend her",
+      "terrifying cries from a tower unsettle the green men",
+      "John Carter's red haze"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Clear and well-structured B2 narration. A few words are above level (rostrum, besiegers, reverberations) and the last two paragraphs repeat the same idea. Leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:38.142Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

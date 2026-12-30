@@ -18,12 +18,51 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 67,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Miss Ogle, who is worth £10,000, asks a man to prove her worth and he agrees to work tirelessly to clear her father's name.",
-    "checkedAt": "2026-12-30T15:51:22.751Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Does not connect to her doubt",
+        "quote": "your father's accuser is just as guilty",
+        "rewriteHint": "Say: 'I will prove that you are wrong about your value.'"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'Topic' and 'brief and practical' conflict with a whole life",
+        "quote": "I'll try to be brief and practical",
+        "rewriteHint": "Say: 'It is a very big subject, so I will need my whole life.'"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Her sentence does not seem unfinished",
+        "quote": "\"Go on, then,\" Miss Ogle said",
+        "rewriteHint": "Write: '\"Go on, then, and—\"' to show she was interrupted."
+      }
+    ],
+    "mustKeep": [
+      "Miss Ogle is scared but happy",
+      "She doubts she is worth £10,000",
+      "Sheridan offers to argue the case",
+      "Reference to his speech against Warren Hastings",
+      "It will take him the rest of his life",
+      "The playful ending"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Do not add new plot"
+    ],
+    "summary": "The language is simple enough for B2, but the logic is unclear: the reply about 'your father's accuser' does not connect with her doubt, and the last line mentions an unfinished sentence that looks complete. Fix these two points.",
+    "checkedAt": "2026-12-30T17:04:37.964Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

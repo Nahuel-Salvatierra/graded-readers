@@ -9,12 +9,78 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 48,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Tom Driscoll tries to make Pudd'nhead Wilson look bad in front of the twins, but Wilson keeps his cool and responds calmly.",
-    "checkedAt": "2026-12-30T12:11:38.768Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Repeats the opening saying almost word for word.",
+        "quote": "three surefire ways to make an author happy",
+        "rewriteHint": "Say only that the twins used the best of the three ways."
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Makes no sense: he saw them while stealing at a reception that was in their own lodging.",
+        "quote": "when he was stealing from their house",
+        "rewriteHint": "Say: when he was stealing at the party."
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Nonsense sentence.",
+        "quote": "Tom's father had left out the part",
+        "rewriteHint": "Say: Tom wanted to make Wilson look bad in front of the twins."
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "Repeats what was just said.",
+        "quote": "Tom made a comment about Wilson",
+        "rewriteHint": "Delete this paragraph."
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "Contradictory and unclear.",
+        "quote": "I've kept up my law studies all these years",
+        "rewriteHint": "Say clearly that Tom never practised but says he still studies law."
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "The offer is confusing.",
+        "quote": "My business and your law practice",
+        "rewriteHint": "Say: I will give you my law business; we will both have nothing to do."
+      },
+      {
+        "index": 61,
+        "ok": false,
+        "issue": "These lines are repeated exactly.",
+        "quote": "I'm not sure if it's a good idea",
+        "rewriteHint": "Delete the second copy of this exchange."
+      }
+    ],
+    "mustKeep": [
+      "three ways to make an author happy",
+      "twins praise Wilson's calendar",
+      "Tom joins and pretends not to know the twins",
+      "Tom teases Wilson about his law career",
+      "Wilson offers him his business",
+      "Tom mocks the fingerprint hobby",
+      "Wilson explains how to give fingerprints",
+      "Wilson took Tom's prints when he was about twelve"
+    ],
+    "doNot": [
+      "do not repeat lines",
+      "do not lengthen OK sentences",
+      "make each joke clear"
+    ],
+    "summary": "Words are mostly easy, but the chapter has exact repeated lines, a sentence about 'Tom's father' and a biography that makes no sense, and a confusing exchange about law business. Remove repetitions and rewrite those parts; keep the fingerprint explanation.",
+    "checkedAt": "2026-12-30T17:04:37.551Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

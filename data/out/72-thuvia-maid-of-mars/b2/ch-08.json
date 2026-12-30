@@ -14,12 +14,78 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 65,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Vas Kor, a Martian warrior, prepares for a mission by changing into a fighting suit and traveling to Greater Helium, the city where the jeddak's palace is located.",
-    "checkedAt": "2026-12-30T09:55:57.813Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The key goes to the wrong person and the dialogue is confused.",
+        "quote": "\"It's done,\" he said, handing a small metal key to his warrior, Larok.",
+        "rewriteHint": "\"It's done,\" said his warrior, Larok, handing him a small metal key."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'Martial gear' and 'warrior trappings' are advanced.",
+        "quote": "Even tradesmen and clerks wear their martial gear while working.",
+        "rewriteHint": "Even shop owners and office workers wear their weapons at work."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Hard image.",
+        "quote": "the park-like canyon of the main street",
+        "rewriteHint": "the wide main street, which looked like a park between tall buildings"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'Ease the transition from sleep to wakefulness' is formal.",
+        "quote": "a pleasant way to ease the transition from sleep to wakefulness",
+        "rewriteHint": "a pleasant way to wake up"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "No problem is named, so the sentence has no meaning.",
+        "quote": "The Martians had solved the problem that often puzzled Earth people.",
+        "rewriteHint": "Say which problem it is, or delete the sentence."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Unnatural and illogical.",
+        "quote": "Vas Kor was walking down a busy intersection when he descended",
+        "rewriteHint": "At a busy crossroads, Vas Kor went down"
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Larok gives Vas Kor the copied key",
+      "Vas Kor asks for the Heliumetic metal",
+      "Vas Kor changes into a plain fighting suit",
+      "He goes from Lesser Helium to Greater Helium to avoid attention",
+      "All men on Mars are warriors",
+      "Buildings on columns lower themselves in the morning",
+      "Rich district with slaves and women in jewels",
+      "Air traffic moves in organised lines",
+      "Martians like quiet except the sounds of war",
+      "Vas Kor goes to an underground pneumatic station"
+    ],
+    "doNot": [
+      "do not repeat information",
+      "do not lengthen OK sentences",
+      "no unexplained statements",
+      "keep speakers clear"
+    ],
+    "summary": "The description of Martian life is mostly readable, but the opening dialogue gives the key to the wrong person, one sentence about a solved problem is meaningless, and some parts are repetitive with advanced words. Fix these and shorten the traffic description.",
+    "checkedAt": "2026-12-30T17:04:38.128Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -18,12 +18,47 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 80,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The blue city, a place of dreams and danger, sits atop a cliff, guarded by an angel with a sword.",
-    "checkedAt": "2026-12-30T08:57:46.646Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'Inaccessible to mortals' is a literary phrase.",
+        "quote": "inaccessible to mortals",
+        "rewriteHint": "which no human can reach"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Heading of another section left at the end.",
+        "quote": "EXPERIENCE.",
+        "rewriteHint": "Delete it."
+      }
+    ],
+    "mustKeep": [
+      "A strange blue city on a steep cliff",
+      "A place of dreams, illusions and danger",
+      "An angel with a sword guards the entrance",
+      "Nobody has reached the walls",
+      "The towers disappear in flashes of lightning"
+    ],
+    "doNot": [
+      "do not add new metaphors",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Clear and accessible B2 description. Remove the stray heading 'EXPERIENCE.' at the end and, if wanted, simplify 'inaccessible to mortals'. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.113Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

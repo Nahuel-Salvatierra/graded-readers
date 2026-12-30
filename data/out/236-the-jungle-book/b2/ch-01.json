@@ -30,12 +30,67 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 60,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Father Wolf and his family prepare to hunt for the night, but their plans are disrupted by the arrival of a jackal named Tabaqui, who brings news of a tiger named Shere Khan hunting in their area.",
-    "checkedAt": "2026-12-30T10:48:58.043Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'Rambunctious' is C2.",
+        "quote": "four rambunctious cubs",
+        "rewriteHint": "Say 'four noisy, playful cubs'."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'A small shadow' is called a monkey, but the next paragraph is about the jackal Tabaqui.",
+        "quote": "It was a little monkey, with a bushy tail",
+        "rewriteHint": "Say 'It was Tabaqui, the jackal.'"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "'Her son' and 'He' are confusing: the reader does not know this means Shere Khan's mother.",
+        "quote": "She was referring to her son's disability",
+        "rewriteHint": "Say 'Shere Khan's mother called him Lungri, the Lame One, because he was born with a bad foot.'"
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "'Our village' appears although the story is told about wolves.",
+        "quote": "he had come to our village to cause trouble",
+        "rewriteHint": "Say 'now he had come here to make trouble.'"
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Makes no sense: who searches, who is grateful, and who drove whom away.",
+        "quote": "We were actually grateful to Shere Khan",
+        "rewriteHint": "Make it Father Wolf's angry, ironic speech: 'The men will burn the grass to find him, and we will have to run. Thank you, Shere Khan!'"
+      }
+    ],
+    "mustKeep": [
+      "Father Wolf and Mother Wolf with four cubs",
+      "Tabaqui the jackal, who eats a bone",
+      "It is unlucky to praise children",
+      "Shere Khan is moving his hunting ground",
+      "Shere Khan is called Lungri because of his lame foot",
+      "Father Wolf sends Tabaqui away",
+      "Shere Khan is hunting Man"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not add a new narrator"
+    ],
+    "summary": "The opening is mostly good B2, but the passage about Shere Khan's lame foot and the villagers is garbled: pronouns are unclear, the narrator suddenly says 'our village' and 'we', and the logic is lost. Also replace a few hard words. Leave the clear dialogue.",
+    "checkedAt": "2026-12-30T17:04:37.730Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

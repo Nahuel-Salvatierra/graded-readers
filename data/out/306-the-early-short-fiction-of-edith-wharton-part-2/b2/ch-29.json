@@ -14,12 +14,66 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 67,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Mrs. Leveret's book, \"The Wings of Death\", is discussed at the Lunch Club, with members offering varying opinions on its literary merit and educational value.",
-    "checkedAt": "2026-12-30T08:34:54.823Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Factual error: it is not her book.",
+        "quote": "the discussion about her book, \"The Wings of Death\"",
+        "rewriteHint": "the discussion about the book"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Difficult classical reference.",
+        "quote": "the way Apelles painted Iphigenia's sacrifice without showing Agamemnon's face",
+        "rewriteHint": "like a famous old painter who hid a sad father's face"
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Title is inconsistent.",
+        "quote": "Mrs. Van Vluyck continued",
+        "rewriteHint": "Miss Van Vluyck continued"
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "Unexplained French art term.",
+        "quote": "Prince Rupert's 'Manière Noire'",
+        "rewriteHint": "Prince Rupert's dark style of printing pictures"
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "Abstract wording.",
+        "quote": "a great study of how our choices are determined",
+        "rewriteHint": "a great study of why people make their choices"
+      }
+    ],
+    "mustKeep": [
+      "Mrs. Roby lost the book on a boat in Brazil",
+      "She is reading a Trollope novel",
+      "Mrs. Plinth, Mrs. Leveret, Mrs. Ballinger, Miss Van Vluyck, Laura Glyde",
+      "Mrs. Roby asks if they marry in the end",
+      "Laura Glyde praises the open ending",
+      "Professor Lupton's opinion"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No unexplained art references",
+      "Do not change the order of the discussion"
+    ],
+    "summary": "The dialogue is mostly clear B2. Problems: a few dense cultural references (Apelles, Iphigenia, Agamemnon, 'Manière Noire'), one error saying 'The Wings of Death' is Mrs. Leveret's book, and Miss Van Vluyck sometimes called Mrs. Fix these and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:38.083Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

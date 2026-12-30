@@ -12,9 +12,65 @@
     "approvalPct": 50,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Jerry and his family help Dinah Brown, who needs to visit her ailing mother, by driving her to her home in the countryside on a Sunday.",
-    "checkedAt": "2026-12-30T13:34:30.928Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Stray section title with no punctuation in the middle of the text.",
+        "quote": "The Golden Rule",
+        "rewriteHint": "Format it clearly as a heading or remove it."
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Polly's reply does not make sense as written.",
+        "quote": "Yes, I thought so, but we assumed",
+        "rewriteHint": "I said, 'Oh, we thought she had found someone else.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Wrong speaker: Jerry is Mr. Barker and cannot be reporting this.",
+        "quote": "\"Well,\" Jerry said, \"the truth is",
+        "rewriteHint": "\"Well,\" the servant told me, \"the truth is...\" (Polly reports it)."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "The same exchange is repeated immediately.",
+        "quote": "Polly came up to Jerry, looking very excited",
+        "rewriteHint": "Delete the second copy."
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "'helping a poor animal out of a pit' is an unexplained Bible reference.",
+        "quote": "If helping a poor animal out of a pit",
+        "rewriteHint": "It is not wrong to help someone on a Sunday."
+      },
+      {
+        "index": 50,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Mrs. Briggs asks for Jerry's cab again, but not on Sundays",
+      "the Golden Rule",
+      "Dinah Brown's mother is very ill",
+      "Polly persuades Jerry to help",
+      "Jerry borrows butcher Braydon's light trap",
+      "Jack and Jerry drive into the country",
+      "the young man offers the meadow and dinner"
+    ],
+    "doNot": [
+      "do not repeat lines",
+      "do not mix up who is speaking",
+      "do not lengthen OK sentences",
+      "limit idioms and religious references"
+    ],
+    "summary": "The language is mostly B2, but the structure is broken: Polly's news and Jerry's question appear twice, the report of Mrs. Briggs's servant is wrongly given to Jerry (who talks about himself as Mr. Barker), and a section title sits in the middle of the text without formatting. Fix these errors; the trip to the countryside reads well.",
+    "checkedAt": "2026-12-30T17:04:37.880Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

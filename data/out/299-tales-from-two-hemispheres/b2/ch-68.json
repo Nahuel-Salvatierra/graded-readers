@@ -26,12 +26,58 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 70,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Aasa, a woman with light footsteps, crosses a river and experiences a series of surreal and enchanting events, including hearing a mysterious song and encountering a mysterious old man.",
-    "checkedAt": "2026-12-30T14:52:16.260Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Unnatural grammar and wrong verb use",
+        "quote": "caught the rhythm and whirred it with her wings",
+        "rewriteHint": "followed the rhythm with the sound of its wings"
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "Does not follow from the previous idea",
+        "quote": "she didn't even recognize herself",
+        "rewriteHint": "She had not been in the forest for a long time, and she felt like a different person."
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Repeats the previous sentence",
+        "quote": "Aasa's mind was a mess",
+        "rewriteHint": "Delete it."
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "Unclear who 'his' is, since only a rock has been mentioned",
+        "quote": "The word that was trembling on his lips",
+        "rewriteHint": "The rock seemed to be saying one word: 'Come'."
+      }
+    ],
+    "mustKeep": [
+      "Aasa crosses the stream easily",
+      "She sits on the rock the day after Vigfusson leaves",
+      "She hears a magical song from the water",
+      "Water spirits",
+      "The forest goes silent and calls her name",
+      "She struggles to remember him",
+      "The rock takes the shape of an old man",
+      "She takes his hand and follows",
+      "A wild laugh echoes"
+    ],
+    "doNot": [
+      "do not add new images",
+      "do not lengthen OK sentences",
+      "avoid repeating ideas"
+    ],
+    "summary": "Vocabulary is largely B2 and the dreamlike scene is readable, but some parts are confusing (whose lips, the sudden forest memory) and repetitive. Clarify those and leave the simple description.",
+    "checkedAt": "2026-12-30T17:04:38.051Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

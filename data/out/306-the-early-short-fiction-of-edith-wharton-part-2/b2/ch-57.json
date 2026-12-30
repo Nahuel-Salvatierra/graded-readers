@@ -14,12 +14,54 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The city is a peaceful and prosperous place, surrounded by fertile fields and vineyards, where two people live simple contented lives.",
-    "checkedAt": "2026-12-30T08:57:40.862Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Obscure reference that learners will not know.",
+        "quote": "like a giant statue of the goddess Cybele, sleeping peacefully",
+        "rewriteHint": "like a huge, sleeping goddess"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'Filled with plenty' is unnatural.",
+        "quote": "filled with plenty and prosperity",
+        "rewriteHint": "rich and comfortable"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "The two people appear suddenly with no context.",
+        "quote": "Two people, living in this quiet town, have given up their worries",
+        "rewriteHint": "Imagine two people who live in this quiet town. They have no more worries..."
+      }
+    ],
+    "mustKeep": [
+      "A town by a river",
+      "Fertile fields and vineyards",
+      "A central tower",
+      "Church spires, houses and the large church by the market square",
+      "Two people live contentedly and without worries"
+    ],
+    "doNot": [
+      "do not add new metaphors",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Short descriptive text with mostly B2 grammar. The Cybele comparison is obscure and the last sentence appears without context. Simplify those points and leave the description of the town as it is.",
+    "checkedAt": "2026-12-30T17:04:38.112Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -1,0 +1,50 @@
+{
+  "id": "020-299-tales-from-two-hemispheres-b2-ch-38",
+  "slug": "299-tales-from-two-hemispheres",
+  "gutenbergId": 299,
+  "bookTitle": "299-tales-from-two-hemispheres",
+  "author": "Unknown",
+  "level": "b2",
+  "chapterIndex": 37,
+  "chapterId": "ch-38",
+  "chapterTitle": "Chapter II (2/4)",
+  "originalText": "Ralph quickly backed away from the crowd, spinning around with a few quick turns.\n\nWhen Ralph drove home in his carriage the next morning, he summed up his impressions of Bertha in a few words: intelligent, down-to-earth, a bit innocent, but incredibly attractive.\n\nSome weeks later, Colonel Grim received a new appointment at the fortress of Aggershuus, and he immediately moved to the capital. He was pleased to see that his son was doing well in high society, and he expressed his pride in strong terms. If he had known that Ralph was regularly visiting a merchant's house in a quiet street, he might have been less enthusiastic. But the Colonel suspected nothing, and it was lucky for the family that he didn't. It's possible that Ralph was being cowardly when he never mentioned Bertha's name to his family or his wealthy friends; he felt ashamed of how strongly she affected him, and he sometimes pitied and ridiculed himself for pursuing her. However, it hurt his pride that she never seemed surprised to see him, that she treated him with a casual informality that suited her, and that she went on with her work as if he wasn't there. She would talk to him about his studies and his future, warning him about some of his friends who were getting into trouble. If he tried to compliment her on her looks or her talents, she would look up from her sewing with a serious expression, or answer him in a way that made it clear she wasn't interested in romance. Ralph was constantly worried that she secretly disapproved of him, and that she was trying to make him a better person out of a sense of duty. Day after day, he left her feeling humiliated, weak, and secretly angry at both himself and her. Day after day, he went back to the same experience. Eventually, it became unbearable, and he couldn't take it anymore. He knew that he loved her, and he was no longer willing to live in limbo. Let the consequences be what they may, he was determined to take a stand. And in the end, he thought, his parents would have to give in, because they had no son but him.\n\nBertha was going to move back to her family's home on the coast in a week. Ralph stood in the small, low-ceilinged living room, imagining the scene where they would say their goodbyes. They had been talking about her family, her father, her brothers, and their farm. She had mentioned that if he ever visited that part of the country, he should definitely stop by. Her words had sparked a faint hope in his chest, but it was quickly extinguished by the genuine warmth and friendship they shared.\n\n\"If you were just a regular person, like me,\" she said, her voice sounding almost gentle, \"then I'd be able to talk to you like I would to my own brother; but--\"\n\n\"No, Bertha,\" he interrupted, his voice filled with sudden passion. \"I love you more than anyone else on earth, and if you knew how deeply this love has taken hold of my heart, you might--you might at least not look at me with such disapproval.\"\n\nShe dropped his hand and stood there in silence for a moment.\n\n\"I'm sorry it had to come to this, Mr. Grim,\" she said, struggling to stay calm. \"And I'm probably more to blame than you.\"\n\n\"Blame?\" he repeated. \"Why are you to blame?\"\n\n\"Because I don't love you,\" she admitted, \"although I sometimes worried that this might happen. But then I told myself it couldn't be true.\"\n\nHe took a step towards the door, put his hand on the handle, and looked down.\n\n\"Bertha,\" he began slowly, raising his head, \"you've always disapproved of me, you've looked down on me in your heart, but you thought you'd be doing a good deed if you managed to turn me into a better person.\"\n\n\"You're using strong language,\" she replied hesitantly, \"but there's some truth to what you're saying.\"\n\nThere was a long pause, during which the ticking of the old living room clock grew louder and louder.\n\n\"Then,\" he burst out finally, \"tell me before we part if there's anything I can do to gain--I won't say your love, but at least your respect. What would you do if you were in my shoes?\"",
+  "outFile": "data/out/299-tales-from-two-hemispheres/b2/ch-38.json",
+  "promptFile": "prompts/simplify-b2-fix.txt",
+  "wordlistSample": "ability, abroad, absence, absolute, academic, accept, access, accident, account, accurate, achieve, acknowledge, acquire, across, action, active, actual, adapt, addition, adequate, adjust, admire, admit, adopt, adult, advance, advantage, adventure, advice, affair, affect, afford, agency, agent, agriculture, aim, alcohol, alive, allocate, allowance, alter, alternative, ambition, amount, amuse, analyse, analysis, ancient, anger, announce, annual, anxiety, apart, apologise, apparent, appeal, apply, appoint, appreciate, approach, appropriate, approve, approximate, argue, argument, arise, army, arrange, arrest, article, artificial, ashamed, aspect, assess, assign, assist, associate, assume, assure, atmosphere",
+  "sourceMode": "fix-current",
+  "judgeSummary": "Mostly B2 and coherent. Problems: an unclear opening sentence, one extremely long paragraph with some old-fashioned or hard phrases, and a confusing sentence about hope. Split the long paragraph and fix those phrases; leave the dialogue alone.",
+  "fixNotes": "- [#0] quote: \"spinning around with a few quick turns\" problem: Unclear action. fix: Ralph quickly danced away from the crowd.\n- [#1] quote: \"a casual informality that suited her\" problem: Informality that 'suited her' is dense and hard to follow. fix: that she was relaxed and natural with him\n- [#2] quote: \"he was no longer willing to live in limbo\" problem: 'live in limbo' is an idiom above B2. fix: he did not want to stay in this uncertain situation\n- [#3] quote: \"Let the consequences be what they may\" problem: Archaic structure. fix: Whatever happened, he would act.\n- [#4] quote: \"quickly extinguished by the genuine warmth and friendship\" problem: The logic is unclear: warmth destroying hope is not explained. fix: but her simple friendliness soon showed him that she felt only friendship",
+  "mustKeep": "- Ralph\n- Bertha\n- Colonel Grim\n- Ralph's impression of Bertha\n- The Colonel moves to the capital\n- Ralph secretly visits Bertha\n- Bertha advises him about studies and friends\n- He feels humiliated but loves her\n- Bertha will return to the coast in a week\n- He declares his love\n- She says she does not love him\n- He asks how to earn her respect",
+  "doNot": "- do not lengthen OK sentences\n- do not add new events\n- no old-fashioned phrases",
+  "fidelityErrors": [
+    {
+      "type": "wrong_fact",
+      "severity": "serious",
+      "adapted": "Ralph stood in the small, low-ceilinged living room, imagining the scene where they would say their goodbyes.",
+      "source": "Ralph stood in the little low-ceiled parlor, as she imagined, to bid her good-bye.",
+      "problem": "The farewell really happens; it is Bertha who thinks he has only come to say goodbye."
+    },
+    {
+      "type": "wrong_fact",
+      "severity": "minor",
+      "adapted": "Ralph quickly backed away from the crowd, spinning around with a few quick turns.",
+      "source": "quickly reversing his step, and whirling with many a capricious turn away among the thronging couples.",
+      "problem": "He dances off among the couples rather than backing away from a crowd."
+    },
+    {
+      "type": "missing",
+      "severity": "minor",
+      "adapted": "",
+      "source": "and in everything treated him as if she had been his equal.",
+      "problem": "Her treating him as an equal, which wounds his pride, is left out."
+    },
+    {
+      "type": "missing",
+      "severity": "minor",
+      "adapted": "",
+      "source": "He held her hand in his, and her large confiding eyes shone with an emotion which was beautiful, but was yet not love.",
+      "problem": "This moment is omitted, so she later drops a hand he was never said to be holding."
+    }
+  ]
+}

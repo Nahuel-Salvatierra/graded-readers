@@ -9,12 +9,69 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Thuvia and Carthoris approach the city, where they find a deserted and eerie atmosphere, with no signs of the thousands of bodies that were there just moments before.",
-    "checkedAt": "2026-12-30T10:07:40.985Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Contradicts itself: hours of talking versus a moment ago.",
+        "quote": "We must have been talking for hours, but there were thousands",
+        "rewriteHint": "We only talked for a short time. Nobody could remove all those bodies so quickly."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'Despite their valour in battle' is illogical.",
+        "quote": "brave and honourable people, despite their valour in battle",
+        "rewriteHint": "They seem to be brave and honourable people, and they fight well."
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "The arrows are missing, so 'where had they come from' is confusing.",
+        "quote": "where had the arrows come from, and who had taken them away",
+        "rewriteHint": "Where were the arrows, and who had taken them away?"
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "Incoherent: his father asked him, but the answer comes from 'her'.",
+        "quote": "Carthoris's father had once asked him how Thuvia controlled",
+        "rewriteHint": "Carthoris had once asked Thuvia how she controlled banths, and her answer had amazed him."
+      },
+      {
+        "index": 48,
+        "ok": false,
+        "issue": "'Fawned over' is above B2.",
+        "quote": "The great creatures had fawned over her",
+        "rewriteHint": "The huge animals had been gentle with her"
+      },
+      {
+        "index": 21,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Carthoris",
+      "Thuvia",
+      "thousands of dead bowmen have vanished",
+      "they decide to enter the city",
+      "Thuvia controls the banths with her voice",
+      "she gained this power after being thrown into a banth pit",
+      "dead green men have no arrows or wounds",
+      "they feel watched at the city gate"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no contradictions",
+      "no idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Most sentences are simple enough, but several contradict themselves or make no sense, especially the time remarks and the paragraph about Carthoris's father asking how Thuvia controls banths. Fix these logic errors; leave the banth scene as it is.",
+    "checkedAt": "2026-12-30T17:04:38.146Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

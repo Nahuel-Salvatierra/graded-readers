@@ -22,12 +22,61 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Mr. Pope is informed of the tragic deaths of Mistress Drew and John Hughes, and he reflects on the fleeting nature of life and his own legacy.",
-    "checkedAt": "2026-12-30T15:40:12.072Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Narrator comment is unclear",
+        "quote": "It would be interesting to analyze the turmoil",
+        "rewriteHint": "Say: 'He was very upset.' or delete."
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Duplicate of the previous paragraph",
+        "quote": "Mr. Pope turned sharply, his face looking pale",
+        "rewriteHint": "Delete this paragraph."
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "Confusing comparison",
+        "quote": "it was empty, like a life without children",
+        "rewriteHint": "Say: 'but it was short, and she left no children.'"
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "Repeats that he is at the window",
+        "quote": "eyes were still fixed on the window",
+        "rewriteHint": "Delete."
+      }
+    ],
+    "mustKeep": [
+      "Pope prays to be a brave, good man",
+      "John Gay brings bad news",
+      "Sarah Drew and John Hughes under a haycock",
+      "Lightning kills them both",
+      "Hughes tried to protect her",
+      "Pope goes to the window",
+      "Pope reflects on his work and legacy",
+      "The storm passes"
+    ],
+    "doNot": [
+      "Do not repeat events",
+      "Do not lengthen OK sentences",
+      "Do not add new plot"
+    ],
+    "summary": "Vocabulary and grammar are mostly B2 and the news of the deaths is clear. However, Pope going to the window is told twice and then repeated again, and his long speech has confusing comparisons. Remove the repetitions and simplify the speech.",
+    "checkedAt": "2026-12-30T17:04:37.950Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

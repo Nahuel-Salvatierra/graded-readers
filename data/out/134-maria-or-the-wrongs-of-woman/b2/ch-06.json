@@ -22,12 +22,62 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 40,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Maria, a grieving mother, finds solace in writing and a new purpose in life, but her efforts to connect with her daughter Jemima are met with skepticism and guarded emotions.",
-    "checkedAt": "2026-12-30T09:02:46.848Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Calls the guard Maria's daughter.",
+        "quote": "with her daughter, Jemima, and warn her",
+        "rewriteHint": "Say 'with her daughter and warn her'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Again treats Jemima as the daughter.",
+        "quote": "She saw something in her daughter that she admired",
+        "rewriteHint": "Say 'She saw something in Jemima that she admired'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "The logic about a good day is unclear.",
+        "quote": "but she might just be having a good day",
+        "rewriteHint": "Say 'but Jemima thought this might only be one of her calm days'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'annuity' is above B2 and was not mentioned before.",
+        "quote": "where would the promised annuity come from",
+        "rewriteHint": "Say 'how would Maria pay the money she promised every year?'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Maria grieves for her lost child",
+      "she starts writing her life story for her daughter",
+      "Jemima is her attendant, not her daughter",
+      "Maria wants Jemima's affection",
+      "Jemima was abandoned and grew up alone",
+      "Maria hints at escape and a reward",
+      "Jemima asks about the husband controlling the estate",
+      "Jemima is suspicious and only eases Maria's confinement"
+    ],
+    "doNot": [
+      "never call Jemima Maria's daughter",
+      "do not add new plot events",
+      "do not lengthen OK sentences",
+      "no repeated ideas"
+    ],
+    "summary": "The language is mostly B2, but there is a serious meaning error: Jemima, Maria's guard, is described as her daughter. This makes the second half impossible to understand. Say that Maria writes for her daughter (her lost child) and that Jemima is the attendant whose trust Maria wants to win. Keep the description of Maria's reading and writing.",
+    "checkedAt": "2026-12-30T17:04:37.605Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

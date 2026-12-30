@@ -9,12 +9,54 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 64,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Mary Boynes starts to think about the ghost of Alida again, considering the possibility that her husband may have seen something when they first moved into Lyng.",
-    "checkedAt": "2026-12-30T08:09:45.950Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Wrong meaning: there is no ghost of Alida",
+        "quote": "The ghost of Alida had been a popular topic",
+        "rewriteHint": "Alida's ghost story had been a popular topic"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Confusing image",
+        "quote": "just getting lost in all the other ghostly stuff",
+        "rewriteHint": "Maybe there are so many old things here that nobody notices the ghost."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Unclear logic about wanting to see the ghost",
+        "quote": "wouldn't really be interested in the ghost",
+        "rewriteHint": "Say that Ned would not care much, even if he saw it."
+      },
+      {
+        "index": 30,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Alida told them about the ghost",
+      "Villagers only say 'They say so, Ma'am'",
+      "Mary and Ned joke about the ghost",
+      "Mary wonders if Ned has seen it",
+      "The soft October day",
+      "The hidden panel and stairs to the roof",
+      "The view over the gardens",
+      "Ned suddenly says 'Hello!'"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new idioms",
+      "keep the ghost unnamed"
+    ],
+    "summary": "Language is mostly B2, but the first sentence wrongly calls it 'the ghost of Alida' (Alida is alive; she told them about the ghost). Fix that and the muddled reasoning about the ghost. The roof scene is fine.",
+    "checkedAt": "2026-12-30T17:04:38.055Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

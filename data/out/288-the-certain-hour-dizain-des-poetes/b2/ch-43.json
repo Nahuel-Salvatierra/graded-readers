@@ -18,12 +18,85 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "William Wycherley, a writer and dandy, duels with Robert Minifie over his fiancée Araminta and emerges victorious, but makes a careless mistake that will have consequences.",
-    "checkedAt": "2026-12-30T15:31:25.893Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Contradicts his earlier satisfaction",
+        "quote": "had fought duels before and always felt guilty afterwards",
+        "rewriteHint": "Say he usually felt guilty, but this time he did not because nobody was badly hurt."
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "The question about a dog makes no sense to the reader",
+        "quote": "have you hurt the dog?",
+        "rewriteHint": "Say: 'have you killed the poor boy?'"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Rare, formal wording",
+        "quote": "meet with such inhospitality",
+        "rewriteHint": "Say: 'why is love always treated so badly in this cruel world?'"
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Obscure historical names",
+        "quote": "when John Lackland first wooed Hawisa",
+        "rewriteHint": "Say: 'just as it had been hundreds of years before.'"
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Olivia appears as a new character",
+        "quote": "The little widow, Olivia, moved quickly",
+        "rewriteHint": "Say: 'Olivia, as Lady Drogheda was called, was a small widow...'"
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "French phrase",
+        "quote": "mignonne et piquante",
+        "rewriteHint": "Use 'sweet and lively'."
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "Unexplained and archaic",
+        "quote": "Fiddle-de-dee!",
+        "rewriteHint": "Say 'Nonsense!' and explain that Bessington is where they grew up."
+      }
+    ],
+    "mustKeep": [
+      "William Wycherley",
+      "Araminta Vining, wealthy heiress",
+      "Robert Minifie",
+      "Duel on Teviot Bay, Minifie wounded in the shoulder",
+      "Missing sleeve links",
+      "Olivia, Countess of Drogheda, widow and aunt of Araminta",
+      "Staghound",
+      "Debt of £1500 and £500 fee for arranging the marriage",
+      "Bessington and the boy who went mad there",
+      "Question whether Esau was happy"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No untranslated French",
+      "No obscure historical references",
+      "Do not change the plot"
+    ],
+    "summary": "Much of the narrative is readable at B2, but there are unclear points: the question about 'the dog', the link between Olivia and Lady Drogheda (introduced as if they were two people), obscure references (John Lackland and Hawisa, French phrase, Bessington) and some rare words. Make it clear that Olivia is Lady Drogheda and simplify those references; keep the duel and dialogue that already work.",
+    "checkedAt": "2026-12-30T17:04:37.939Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

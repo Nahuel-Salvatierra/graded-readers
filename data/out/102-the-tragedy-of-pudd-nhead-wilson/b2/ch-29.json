@@ -14,12 +14,72 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 53,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Tom, a thief, disguises himself as a woman and robs his uncle's house, but his plans are foiled by Pudd'nhead Wilson's suspicions.",
-    "checkedAt": "2026-12-30T12:10:39.655Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Idiom.",
+        "quote": "it was right up his alley",
+        "rewriteHint": "Say: because he liked this kind of talk."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'Pension' is the wrong word.",
+        "quote": "her share of his pension",
+        "rewriteHint": "Say: her share of his monthly money."
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Repetitive and unclear about the clothes.",
+        "quote": "He was already dressed in his mother's clothes",
+        "rewriteHint": "Say once: He put on a woman's dress, a veil and black gloves."
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Unclear which disguise he wears now and where he is.",
+        "quote": "changed back into Roxy's old woman disguise",
+        "rewriteHint": "Say simply what he was wearing and where he went."
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "Contradicts what follows: he only later decides to attend.",
+        "quote": "He even went to the party afterwards",
+        "rewriteHint": "Delete this sentence."
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "Repeats the previous paragraph.",
+        "quote": "he decided to attend the party himself",
+        "rewriteHint": "Merge the two paragraphs and say it once."
+      }
+    ],
+    "mustKeep": [
+      "Tom returns to his old habits",
+      "the first robbery paid his gambling debts",
+      "Roxy takes her share and meets him at the haunted house",
+      "he loses money again in St. Louis",
+      "he arrives secretly and dresses as a woman",
+      "Pudd'nhead Wilson sees him at the window",
+      "raids during the party at Patsy Cooper's",
+      "Wilson still wonders who the girl was"
+    ],
+    "doNot": [
+      "do not repeat information",
+      "give events in clear time order",
+      "no idioms",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Sentences are mostly B2, but the sequence of the burglary is very confused: disguises change unclearly, Tom goes to the party twice and events are repeated. Retell the steps once, in order; the first two paragraphs can stay largely as they are.",
+    "checkedAt": "2026-12-30T17:04:37.550Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

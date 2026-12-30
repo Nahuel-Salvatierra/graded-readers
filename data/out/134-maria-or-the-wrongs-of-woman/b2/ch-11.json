@@ -14,12 +14,51 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 78,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Maria receives a note from a mysterious person named Henry Darnford, and they begin exchanging letters, forming a connection and giving her a sense of hope.",
-    "checkedAt": "2026-12-30T09:06:26.349Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'commiseration' is above B2 and repeats 'sympathy'.",
+        "quote": "expressing sympathy and commiseration",
+        "rewriteHint": "Say 'expressing sympathy'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Repeats the storm comparison from the previous paragraph.",
+        "quote": "The noise was like a never-ending storm",
+        "rewriteHint": "Delete the repeated paragraph or keep only one storm image."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "a note falls from a book",
+      "Jemima hesitates to give it to Maria",
+      "Henry Darnford is a prisoner too",
+      "they exchange letters",
+      "Henry bows to her from the garden",
+      "Jemima learns about Maria's family",
+      "screams and songs at night",
+      "Maria's idea about reason and strong emotions"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new plot events",
+      "do not repeat the same image"
+    ],
+    "summary": "Clear, well-paced B2 text. Some later paragraphs repeat the storm image and use a few advanced words. Leave the note, the reply and the dialogue as they are.",
+    "checkedAt": "2026-12-30T17:04:37.609Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

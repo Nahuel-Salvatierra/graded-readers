@@ -18,12 +18,63 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 35,
+    "verdict": "fail",
     "passesUsed": 1,
-    "summary": "Mowgli, a young man-cub, is being hunted by the Bandar-log, and his friends Baloo and Bagheera seek Kaa's help to rescue him.",
-    "checkedAt": "2026-12-30T11:01:48.247Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Wrong character: it is Kaa who lies in the sun.",
+        "quote": "Mowgli lay on a warm rock",
+        "rewriteHint": "Say 'Kaa lay on a warm rock'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'His new coat' makes no sense for a boy; it is Kaa's new skin.",
+        "quote": "admiring his new coat",
+        "rewriteHint": "Say 'He was admiring his new skin.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Wrong name again.",
+        "quote": "when he saw Mowgli's coat",
+        "rewriteHint": "Say 'when he saw Kaa's new skin'."
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Kaa asks Baloo for permission, but the sentence order and speaker are unclear.",
+        "quote": "A blow from you is nothing",
+        "rewriteHint": "Say 'For you, one hit is enough to catch food, but I must wait for days.'"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "'Under his whiskers' and the indirect insult are confusing.",
+        "quote": "Bagheera whispered under his whiskers",
+        "rewriteHint": "Say 'Bagheera said quietly, The monkeys called you a yellow worm.'"
+      }
+    ],
+    "mustKeep": [
+      "Kaa lies in the sun with a new skin",
+      "Kaa is hungry",
+      "Baloo and Bagheera ask for help",
+      "Bagheera says the monkeys called Kaa names",
+      "The Bandar-log have stolen the man-cub",
+      "The monkeys fear Kaa",
+      "Kaa was called 'yellow fish'"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "The first paragraphs call Kaa 'Mowgli', so Mowgli appears to have a new skin and a long body and to be a snake, although he has been kidnapped. This destroys the story. Replace the name with Kaa at the start; most of the later dialogue is acceptable B2.",
+    "checkedAt": "2026-12-30T17:04:37.744Z",
+    "judgeModel": "claude-sonnet-5-6",
+    "failCount": 1,
     "rewriteCount": 1
   }
 }

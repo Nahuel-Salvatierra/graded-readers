@@ -14,12 +14,77 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Roxy, a former nurse, is rejected by her former charge Tom, but she threatens to reveal a secret to his uncle unless he pays her a large sum of money.",
-    "checkedAt": "2026-12-30T12:06:04.301Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Roxy is the old nurse, so she cannot be listening to him talk with her.",
+        "quote": "conversation with his old nurse",
+        "rewriteHint": "Say: Roxy had hoped that Tom would be glad to see her and be kind."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Contradicts his angry shouting.",
+        "quote": "he said firmly, but not unkindly",
+        "rewriteHint": "Say: he said coldly."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Repeats and contradicts again.",
+        "quote": "his voice firm but not unkind",
+        "rewriteHint": "Say: Tom replied angrily."
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "Unclear what 'had the will' means.",
+        "quote": "I've only had the will for three months",
+        "rewriteHint": "Say: My uncle put me back in his will only three months ago."
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "Earlier it was one dollar.",
+        "quote": "Tom held out the five-dollar bill",
+        "rewriteHint": "Use the same amount both times or say he offered more."
+      },
+      {
+        "index": 52,
+        "ok": false,
+        "issue": "Unclear question.",
+        "quote": "Where's there any room for more?",
+        "rewriteHint": "Say: What else could you know?"
+      },
+      {
+        "index": 61,
+        "ok": false,
+        "issue": "Repeats earlier description.",
+        "quote": "Roxy's eyes flashed with anger and resentment",
+        "rewriteHint": "Delete the last paragraph."
+      }
+    ],
+    "mustKeep": [
+      "Roxy asks Tom for a dollar",
+      "Tom refuses angrily",
+      "Roxy reminds him she raised him",
+      "she threatens to tell his uncle",
+      "Tom is afraid",
+      "he offers money",
+      "she says she knows enough to destroy the will"
+    ],
+    "doNot": [
+      "do not repeat information",
+      "no contradictions in tone or amounts",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Most sentences are clear B2, but the opening is nonsense, Tom is described as angry and kind at once, one dollar becomes five and ideas are repeated. Fix these and keep the confrontation as it is.",
+    "checkedAt": "2026-12-30T17:04:37.544Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

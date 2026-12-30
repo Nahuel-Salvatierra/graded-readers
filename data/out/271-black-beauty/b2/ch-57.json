@@ -14,12 +14,60 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 78,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A butcher's horse is driven too fast and becomes exhausted, highlighting the cruelty of some people to animals, but also contrasting with kinder relationships between some children and their animals.",
-    "checkedAt": "2026-12-30T13:39:27.002Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "'costermonger' is rare, old vocabulary.",
+        "quote": "A young costermonger came up our street",
+        "rewriteHint": "A young street seller came up our street"
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "'coal heavers' is unfamiliar.",
+        "quote": "a hat that coal heavers wear",
+        "rewriteHint": "the kind of hat that coal carriers wear"
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "'keep one ear tuned in' is a slightly hard idiom.",
+        "quote": "keep one ear tuned in to his master's voice",
+        "rewriteHint": "listen carefully for his master's voice"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 55,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the butcher scolds his son for driving too hard",
+      "the boy blames last-minute orders",
+      "'Prince Charlie' and his happy pony",
+      "the old coal man and his horse",
+      "Mr. B---- wants Jerry's cab and vote",
+      "Jerry refuses for reasons of conscience"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no poetic metaphors"
+    ],
+    "summary": "Clear, coherent B2 English with natural dialogue and short portraits of horses and owners. A few old trade words (costermonger, coal heavers, leg of mutton) may need simplifying. Leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:37.887Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -18,12 +18,69 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 80,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Mowgli and his friends devise a plan to outsmart Shere Khan, who is waiting to ambush him at the village gate, by splitting the buffalo herd and driving them through a ravine.",
-    "checkedAt": "2026-12-30T11:11:32.278Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Very long sentence with repetition.",
+        "quote": "They know that if one of them died",
+        "rewriteHint": "They know that if a child or a cow died, one kite would fly down. Soon many hungry kites would follow it."
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'Wallows' is a rare noun.",
+        "quote": "take the buffaloes to their wallows",
+        "rewriteHint": "take the buffaloes to their muddy pools"
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "Says the opposite of what is meant.",
+        "quote": "wait for me to sleep",
+        "rewriteHint": "and now I expect everyone else to wait while I sleep"
+      },
+      {
+        "index": 44,
+        "ok": true
+      },
+      {
+        "index": 52,
+        "ok": false,
+        "issue": "It is not clear who the gray head belongs to until later.",
+        "quote": "A huge gray head suddenly appeared",
+        "rewriteHint": "Then Akela's huge gray head came out of the hole."
+      }
+    ],
+    "mustKeep": [
+      "Mowgli",
+      "Gray Brother",
+      "Akela",
+      "Shere Khan",
+      "Tabaqui",
+      "the daily herding routine",
+      "children play while herding",
+      "the dhâk tree signal",
+      "Shere Khan waits in the big dry ravine",
+      "Shere Khan has eaten",
+      "Mowgli plans to drive the herd into the ravine",
+      "Akela splits the herd"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "split very long sentences"
+    ],
+    "summary": "Descriptive passages and dialogue are mostly clear B2. A few sentences are illogical or too long, such as 'wait for me to sleep' and the kite sentence. Fix those; leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.756Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -9,12 +9,66 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 65,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The Lunch Club members are discussing a scandalous incident involving Mrs. Roby, who may have had an affair with Osric Dane.",
-    "checkedAt": "2026-12-30T08:43:32.653Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Speech without quotation marks, so the narrator seems to change.",
+        "quote": "We had all been praising Xingu",
+        "rewriteHint": "\"We had all been praising Xingu, and she said she wanted to learn more,\" Mrs. Leveret added."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Broken phrase structure.",
+        "quote": "(it would never happen, her tone implied)",
+        "rewriteHint": "Her voice showed that this could never happen in her house."
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "'Magnanimity' is C2.",
+        "quote": "her tone dripping with magnanimity",
+        "rewriteHint": "in a very generous voice"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Makes no sense in English.",
+        "quote": "you got along perfectly well with Mrs. Roby in Xingu",
+        "rewriteHint": "you said you agreed completely with Mrs. Roby about Xingu"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "The link with the previous line is unclear.",
+        "quote": "don't think for a second that I'm afraid to take a stand",
+        "rewriteHint": "\"And don't think I'm afraid to act,\" said Mrs. Ballinger."
+      },
+      {
+        "index": 33,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Mrs. Leveret says she saw a signal",
+      "Members are angry",
+      "Mrs. Plinth demands Mrs. Roby's resignation or her own",
+      "She says the President must deal with it",
+      "Members leave",
+      "Mrs. Ballinger begins a letter 'Dear Mrs. Roby'"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Do not finish the letter",
+      "Do not change the ending"
+    ],
+    "summary": "Much of it is clear, but some lines make no sense: a speech of Mrs. Leveret has no quotation marks and uses 'we', and 'you got along perfectly well with Mrs. Roby in Xingu' is confusing. Words like 'magnanimity' are too hard. Fix punctuation and these lines.",
+    "checkedAt": "2026-12-30T17:04:38.092Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

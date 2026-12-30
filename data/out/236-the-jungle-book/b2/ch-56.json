@@ -14,12 +14,61 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 48,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Animals in a square are waiting to be fired on, but they discuss their own way of fighting, which involves working together to move a big gun.",
-    "checkedAt": "2026-12-30T11:44:13.247Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Repeats 'only one way' already said",
+        "quote": "There's only one way to do this",
+        "rewriteHint": "Delete this repeated exchange."
+      },
+      {
+        "index": 57,
+        "ok": false,
+        "issue": "Wrong speaker: Billy is a mule",
+        "quote": "said Billy, the gun bullock",
+        "rewriteHint": "Say 'said Billy'."
+      },
+      {
+        "index": 68,
+        "ok": false,
+        "issue": "Contradicts his claim to be related to Carbine",
+        "quote": "He was a wild horse, after all, with no breeding",
+        "rewriteHint": "Delete the sentence."
+      },
+      {
+        "index": 72,
+        "ok": false,
+        "issue": "Duplicate of the previous paragraph",
+        "quote": "The troop-horse's anger flared up",
+        "rewriteHint": "Delete the duplicated three sentences."
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the camel's square",
+      "troop horse and Dick Cunliffe",
+      "Billy the mule",
+      "gun bullocks",
+      "Two Tails",
+      "young mule",
+      "the quarrel about family",
+      "Carbine and the Melbourne Cup"
+    ],
+    "doNot": [
+      "no repeated sentences",
+      "do not add explanations of every feeling",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Whole passages are duplicated, one speaker is wrongly named and the horse's background contradicts itself. Remove repetitions and fix speakers; the simple dialogue can stay.",
+    "checkedAt": "2026-12-30T17:04:37.790Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

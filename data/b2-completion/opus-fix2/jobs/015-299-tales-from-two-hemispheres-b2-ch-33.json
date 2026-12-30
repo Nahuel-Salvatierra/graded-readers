@@ -1,0 +1,20 @@
+{
+  "id": "015-299-tales-from-two-hemispheres-b2-ch-33",
+  "slug": "299-tales-from-two-hemispheres",
+  "gutenbergId": 299,
+  "bookTitle": "299-tales-from-two-hemispheres",
+  "author": "Unknown",
+  "level": "b2",
+  "chapterIndex": 32,
+  "chapterId": "ch-33",
+  "chapterTitle": "Chapter IV (3/3)",
+  "originalText": "They stood together, connected by family ties, but there was a huge gap between them.\n\nAll night, Thomas and Halvard sat beside their dying mother's bed. Not a word was spoken. As the sun slowly entered the dark room, their mother murmured their names, and they put their hands in hers.\n\n\"My God,\" she whispered, almost inaudibly, \"I've found you both - my father and my son.\" Her face turned deathly pale. She was gone.\n\nTwo days later, when the body was laid out, Thomas stood alone in the room. The windows were covered with white sheets, and a soft light fell on his mother's pale face. She looked younger than before, and her long, wavy hair fell gently over her forehead. Then a middle-aged man with a dull expression and a broad forehead entered the room, approached Thomas, and stood there hesitantly. He moved quietly, his figure bent under the weight of his grief. For a long time, he stared at the body, then he knelt down beside the coffin and burst into tears. After a while, he stood up, took two steps towards Thomas, stopped, and left the room as quietly as he had entered. It was Halvard.\n\nThey dug a grave close to the small red-painted church, and a week later, Halvard was buried beside his daughter.\n\nBut the fresh winds blowing over the Atlantic were calling Thomas to new opportunities in the vast land of the future.",
+  "outFile": "data/out/299-tales-from-two-hemispheres/b2/ch-33.json",
+  "promptFile": "prompts/simplify-b2-fix.txt",
+  "wordlistSample": "ability, abroad, absence, absolute, academic, accept, access, accident, account, accurate, achieve, acknowledge, acquire, across, action, active, actual, adapt, addition, adequate, adjust, admire, admit, adopt, adult, advance, advantage, adventure, advice, affair, affect, afford, agency, agent, agriculture, aim, alcohol, alive, allocate, allowance, alter, alternative, ambition, amount, amuse, analyse, analysis, ancient, anger, announce, annual, anxiety, apart, apologise, apparent, appeal, apply, appoint, appreciate, approach, appropriate, approve, approximate, argue, argument, arise, army, arrange, arrest, article, artificial, ashamed, aspect, assess, assign, assist, associate, assume, assure, atmosphere",
+  "sourceMode": "fix-current",
+  "judgeSummary": "The language is mostly B2, but the story is badly wrong. It says Thomas and Halvard sit beside 'their mother' and that Halvard is buried beside his daughter. Brita's words 'my father and my son' show that her father Bjarne and Thomas are at the bed, and Bjarne is the one buried beside his daughter. Correct these names and relationships; keep the funeral scene where Halvard appears.",
+  "fixNotes": "- [#0] quote: \"Thomas and Halvard sat beside their dying mother's bed\" problem: Wrong person and relationship: Halvard is not Brita's son. fix: Thomas and Bjarne sat beside Brita's bed.\n- [#1] quote: \"their mother murmured their names\" problem: 'their mother' and 'their hands' are wrong for the grandfather. fix: Brita said their names, and they put their hands in hers.\n- [#2] quote: \"Halvard was buried beside his daughter\" problem: Wrong name: the buried man must be her father, Bjarne. fix: Bjarne was buried beside his daughter.\n- [#3] quote: \"when the body was laid out\" problem: 'laid out' for a body may not be understood. fix: when her body was ready for people to see",
+  "mustKeep": "- Brita\n- Thomas, Brita's son\n- Bjarne, Brita's father\n- Halvard\n- Bjarne and Thomas sit with Brita all night\n- Brita says she has found her father and son, then dies\n- Halvard visits the body and cries\n- Halvard leaves without speaking\n- Bjarne is buried beside his daughter a week later\n- Thomas feels called back to America",
+  "doNot": "- do not lengthen OK sentences\n- do not add new events\n- do not change who is related to whom"
+}

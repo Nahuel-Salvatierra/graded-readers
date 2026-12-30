@@ -14,12 +14,64 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Carthoris, the Prince of Helium, is sent to reassure Thuvan Dihn that his daughter's abduction is not a plot by Helium, but instead sets off on a journey to Ptarth.",
-    "checkedAt": "2026-12-30T09:57:29.034Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Very long list of names and titles.",
+        "quote": "were gathered Tardos Mors, the Jeddak of Helium, Mors Kajak, his son",
+        "rewriteHint": "Split into two sentences and put the subject first."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Redundant wording.",
+        "quote": "The soldier fell silent, dead.",
+        "rewriteHint": "The soldier fell dead without a sound."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Unclear what 'it' is and what he does.",
+        "quote": "set the pointer, and took it off again to see how the parts had changed",
+        "rewriteHint": "moved the pointer and then removed the cover again to see how the parts had moved"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'The fair Ptarthian' is archaic.",
+        "quote": "might have kidnapped the fair Ptarthian",
+        "rewriteHint": "might have kidnapped Thuvia"
+      }
+    ],
+    "mustKeep": [
+      "News of Thuvia's abduction; Carthoris is suspected",
+      "John Carter sends Carthoris to Ptarth to avoid war",
+      "A scarred slave kills the other guard",
+      "He uses a copied key to damage both compass dials",
+      "The compass is fixed on a destination chosen by the slave",
+      "Carthoris notices the scar but forgets it",
+      "He suspects Astok, but Astok was in Dusar",
+      "Carthoris sets the pointer on Ptarth"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new explanations of the plot"
+    ],
+    "summary": "Mostly clear B2 narrative. The description of how the compass is damaged is a little confusing, and there are a few redundant or heavy sentences. Simplify those and leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.130Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

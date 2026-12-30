@@ -14,12 +14,70 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The members of the Lunch Club press Osric Dane for her opinion on the book \"Xingu\", which they claim is the subject of one of her latest books.",
-    "checkedAt": "2026-12-30T08:38:41.047Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'The question that came with it' has no clear reference.",
+        "quote": "but the question that came with it made her uncomfortable",
+        "rewriteHint": "but this question came with a smile and made her uncomfortable"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Self-contradictory and hard to understand.",
+        "quote": "they almost forgot the pleasure of watching Mrs. Dane get flustered",
+        "rewriteHint": "They enjoyed watching Mrs. Dane become nervous."
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Wrong name: the champion is Mrs. Roby.",
+        "quote": "thinking that their champion, Mrs. Dane, had lost her footing",
+        "rewriteHint": "afraid that their champion, Mrs. Roby, had made a mistake"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'Pedantic' and the grammar point are unclear.",
+        "quote": "It's a bit pedantic, isn't it?",
+        "rewriteHint": "\"It sounds too formal to say 'the Xingu', doesn't it?\""
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "'Tartly' and 'grudging' are above B2.",
+        "quote": "I can't imagine grudging the time spent",
+        "rewriteHint": "I would never be sorry to spend time on such a subject."
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "Idiom above B2.",
+        "quote": "waiting with bated breath",
+        "rewriteHint": "waiting nervously"
+      }
+    ],
+    "mustKeep": [
+      "Osric Dane is uncomfortable",
+      "Mrs. Roby keeps asking about Xingu",
+      "One of Dane's books is said to be about Xingu",
+      "The others support Mrs. Roby",
+      "Xingu is long, deep, and you have to wade through it",
+      "Topics hard to get to the source of",
+      "A friend says women should not try"
+    ],
+    "doNot": [
+      "Do not reveal what Xingu is",
+      "Do not lengthen OK sentences",
+      "Keep the double meanings about depth, wading and source"
+    ],
+    "summary": "Most sentences are clear B2, but names and logic slip in key places: 'Mrs. Dane' is used where the club's champion should be Mrs. Roby, and one sentence says they enjoy and forget the same pleasure. A few hard expressions (pedantic, grudging, wading, bated breath) need help. Fix these and keep the dialogue.",
+    "checkedAt": "2026-12-30T17:04:38.088Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

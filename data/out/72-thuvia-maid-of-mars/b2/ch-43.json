@@ -18,12 +18,62 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 70,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Carthoris, a giant of a man, is captured by Torquasian warriors and taken to the palace pits, where he is chained and left to face unknown dangers.",
-    "checkedAt": "2026-12-30T10:25:32.407Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "'Bated breath' is an idiom.",
+        "quote": "Carthoris waited with bated breath",
+        "rewriteHint": "Carthoris waited nervously"
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "Repeats the footsteps already described; 'unshod' is rare.",
+        "quote": "footsteps, light and unshod",
+        "rewriteHint": "Delete the repetition and keep only the breaking of the chain."
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "'Rank' breath and 'foul saliva' are advanced.",
+        "quote": "their hot, rank breath",
+        "rewriteHint": "their hot, bad-smelling breath"
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "Idiom.",
+        "quote": "just a hair's breadth from his skin",
+        "rewriteHint": "very close to his skin"
+      }
+    ],
+    "mustKeep": [
+      "Carthoris",
+      "sword blow on the forehead",
+      "Thuvia and Kar Komak are gone",
+      "he goes to Aaanthor for water",
+      "Torquasian warriors ambush him",
+      "he is chained in the palace pits",
+      "Thar Ban and Hortan Gur",
+      "unseen hairy creatures attack him in the dark"
+    ],
+    "doNot": [
+      "do not repeat actions",
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not add new plot events"
+    ],
+    "summary": "The story is understandable, but the footsteps in the dark are described twice and some vocabulary is above B2. Merge the repeated paragraphs and simplify rare words; leave the capture scene as it is.",
+    "checkedAt": "2026-12-30T17:04:38.167Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

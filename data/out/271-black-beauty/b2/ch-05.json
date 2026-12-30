@@ -14,12 +14,55 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 82,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A group of hunters and their dogs chase and kill a hare, but their excitement turns to tragedy when one of the riders is fatally injured and another horse is put down due to a broken leg.",
-    "checkedAt": "2026-12-30T12:49:47.634Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Dogs do not shout",
+        "quote": "shouting \"yo! yo, o, o!\" at the top of their lungs",
+        "rewriteHint": "barking \"yo! yo, o, o!\" very loudly"
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "Rare job word",
+        "quote": "the farrier",
+        "rewriteHint": "the horse doctor"
+      },
+      {
+        "index": 62,
+        "ok": false,
+        "issue": "The animal was a hare, not a rabbit",
+        "quote": "it was all because of one small rabbit",
+        "rewriteHint": "it was all because of one small hare"
+      },
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The hunting dogs are wrongly described as farm dogs",
+        "quote": "The dogs from the neighboring farm",
+        "rewriteHint": "The hunting dogs"
+      }
+    ],
+    "mustKeep": [
+      "the hunt chases a hare",
+      "the hare is killed",
+      "two horses fall at the brook",
+      "young George Gordon dies of a broken neck",
+      "the black horse Rob Roy is shot",
+      "funeral procession",
+      "narrator grows into a handsome black horse with one white foot and a star"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Clear B2 narrative. A few points need care: dogs are said to be 'shouting' and to belong to a neighbouring farm, the hare becomes a 'rabbit' at the end, and 'farrier' is rare. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.833Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

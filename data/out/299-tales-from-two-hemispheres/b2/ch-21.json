@@ -14,12 +14,53 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 79,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Glitter-Brita, a beautiful and charming young woman, lives on a farm with her family and is courted by many young men, but is not yet ready to choose a partner.",
-    "checkedAt": "2026-12-30T14:10:03.289Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "long and abstract sentence",
+        "quote": "like her whole being was singing a gentle melody",
+        "rewriteHint": "Say: In the forest she felt calm and a little mysterious."
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "unclear word in this context",
+        "quote": "rode with the footmen to water the horses",
+        "rewriteHint": "Say: with the farm workers."
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "rare words",
+        "quote": "his flaxen hair hung down over his dull, ox-like eyes",
+        "rewriteHint": "Say: his pale yellow hair hung over his dull eyes."
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Glitter-Brita",
+      "Bjarne",
+      "Grimhild",
+      "Young men visit the house",
+      "Brita refuses to choose a husband",
+      "She goes to the mountain farm in June",
+      "A clumsy young man appears with a bridle",
+      "He mentions the bay mare"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new metaphors"
+    ],
+    "summary": "Clear B2 story with natural dialogue. The mountain description has a long, abstract sentence that could be simplified.",
+    "checkedAt": "2026-12-30T17:04:38.000Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

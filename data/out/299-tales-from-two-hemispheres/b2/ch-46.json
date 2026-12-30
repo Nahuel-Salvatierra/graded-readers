@@ -14,12 +14,79 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Arnfinn Vording returns home from university to his family's parsonage, where he is welcomed by his cousin Inga and bombarded with questions about his life.",
-    "checkedAt": "2026-12-30T14:31:22.526Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'social butterfly' describes a person and is confusing for a ship.",
+        "quote": "was a social butterfly",
+        "rewriteHint": "was a lively and popular visitor"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'gunwale' is well above B2.",
+        "quote": "with a blue line along the gunwale",
+        "rewriteHint": "with a blue line along its side"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Long sentence with a confusing ending.",
+        "quote": "through which the fjord below sent its swift currents and glints of light",
+        "rewriteHint": "Through the trees you could see the fjord shining below. It gave a feeling of peace."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Unclear sentence about the inheritance.",
+        "quote": "He left the small inheritance Arnfinn had received to grow",
+        "rewriteHint": "He saved Arnfinn's small inheritance for the future."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Same information already given in the previous paragraph.",
+        "quote": "had always made fun of Arnfinn's pronunciation and accent",
+        "rewriteHint": "Delete the repeated paragraphs about the accent."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'amusingly unclassical' is hard to understand.",
+        "quote": "amusingly unclassical",
+        "rewriteHint": "\"funny, not like a Greek statue's\""
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The coastal steamer in 1860",
+      "The Rev. Mr. Oddson, the parson",
+      "Arnfinn Vording, his nephew",
+      "Inga and Augusta, the parson's daughters",
+      "Arnfinn's parents died when he was small",
+      "His uncle brought him up and sent him to university",
+      "Inga teases his accent",
+      "Arnfinn likes Inga",
+      "Strand, his unpredictable friend",
+      "A guest room is ready for Strand",
+      "Arnfinn brought Strand's book"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no poetic metaphors",
+      "do not repeat ideas"
+    ],
+    "summary": "Mostly B2, but dense in places: some rare words and odd images ('social butterfly' for a steamer, 'gunwale', 'glazed tiles') and the teasing about Arnfinn's accent is repeated several times. Cut the repetition and simplify those words; keep the rest.",
+    "checkedAt": "2026-12-30T17:04:38.026Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

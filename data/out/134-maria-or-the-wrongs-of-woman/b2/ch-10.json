@@ -18,12 +18,54 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 60,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Maria, who has been thinking about a mysterious man, finally sees him and is drawn to his kind and strong voice.",
-    "checkedAt": "2026-12-30T09:05:37.880Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'on time' has no meaning here.",
+        "quote": "Maria was on time, as usual",
+        "rewriteHint": "Say 'Maria woke early, as usual'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Unclear and illogical.",
+        "quote": "Maybe they'd just met briefly, but that was okay",
+        "rewriteHint": "Say 'She felt she had seen him before, but could not remember where'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Contradicts the previous uncertainty.",
+        "quote": "She remembered everything that had happened between them",
+        "rewriteHint": "Say 'Now she remembered how he had helped her'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Contradictory and hard to understand.",
+        "quote": "or if she did think about her daughter",
+        "rewriteHint": "Say 'Even when she thought about her daughter, she wished the child had a father like him, whom her mother could respect and love'."
+      }
+    ],
+    "mustKeep": [
+      "Maria copies passages from Rousseau",
+      "she watches for the man from her window",
+      "she hears his voice through the half-open window",
+      "she recognises him as someone who helped her in a time of need",
+      "she thinks of him as a father her daughter could have had"
+    ],
+    "doNot": [
+      "do not add new plot events",
+      "do not contradict earlier sentences",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "The words are mostly B2, but the meaning is often confused: Maria cannot place the man, then remembers everything that happened between them, and the last sentence is contradictory. Rewrite so the recognition of his voice is clear and logical. Keep the simple description of her watching him from the window.",
+    "checkedAt": "2026-12-30T17:04:37.608Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -1,0 +1,50 @@
+{
+  "id": "015-299-tales-from-two-hemispheres-b2-ch-09",
+  "slug": "299-tales-from-two-hemispheres",
+  "gutenbergId": 299,
+  "bookTitle": "299-tales-from-two-hemispheres",
+  "author": "Unknown",
+  "level": "b2",
+  "chapterIndex": 8,
+  "chapterId": "ch-09",
+  "chapterTitle": "Chapter V (3/5)",
+  "originalText": "Halfdan was fighting a losing battle against his growing feelings for Edith. The more he tried to resist, the more trapped he felt. It's like a fly caught in a spider's web - as long as it stays still, it might forget its situation, but the moment it tries to escape, it realizes how dangerous it is. Halfdan was doing the same thing, rebelling against his feelings, but eventually giving in to them again. He was so tired of struggling that he just felt numb.\n\nBeing around Edith made him feel like an outsider. She was friendly and sympathetic, but he couldn't shake the feeling that he didn't belong. When he showed her his admiration, she sometimes seemed impatient, like it was nothing special. At other times, she teased him about his \"old-fashioned\" chivalry, saying it would disappear in the American way of life. She called him her Viking, her knight, and her loyal servant, but it was clear she didn't take his feelings seriously.\n\nAs they spent more time together, Halfdan started reading his favorite poets to her, and she began to appreciate them too. They also discovered some American authors together, and they enjoyed discussing them during the long winter afternoons. But Edith couldn't help laughing when she heard Halfdan reading Longfellow's \"Psalm of Life\" and Poe's \"Raven\" with a fake accent, but with a lot of enthusiasm.\n\nEdith had a great sense of humor, and she found it hard to keep a straight face when she heard Halfdan reading those poems. She had known them since she was a child, and it was funny to see him get so carried away with his performances. Edith often felt like she was trying to connect with Halfdan, but it was hard when they didn't share the same interests. She would listen to him talk about the things he loved, and it would strike her as odd. It was like exploring a foreign country, where everything was different from what she was used to. At first, it was even kind of exciting to discover new things about him. But as time went on, it started to feel overwhelming. She would find herself wishing for a break from it all, a chance to talk to someone from her own country.\n\nWhen a friend from back home called, it was like a breath of fresh air. She could relax and feel at ease, knowing that she didn't have to worry about anything new or unexpected coming up in conversation. It was like being in calm waters, where she could swim without feeling like she was in over her head. Halfdan's quick wit and clever words, on the other hand, sometimes made her feel uncomfortable. It was like he was trying too hard to impress her, and it came across as insincere. She associated people like him with being flashy and trying too hard, and it didn't sit well with her.\n\nAs she thought about Halfdan, Edith found herself feeling more and more patriotic. She started to see her country as a real, tangible thing, rather than just an idea. It was like she had been living in a dream world, and suddenly she was back in the real world, where things were clear and easy to understand. She realized that her country was made up of all the little things that added up to who she was, and it felt good to be reminded of that.\n\nEdith often hurt Halfdan's feelings, even when she was being her usual confident self. One day, it was the Fourth of July, and more than a year had passed since Halfdan arrived. A group of young people were waiting for an informal lunch after listening to a patriotic speech. They started singing national songs, and Halfdan's clear voice helped bring the group together.\n\nWhen they finished singing, Edith went up to Halfdan and thanked him warmly. \"We should all be very grateful to you, Mr. Birch,\" she said. \"I'm grateful, and I want to thank you personally.\"\n\nHalfdan looked unhappy. \"Grateful? Why?\" he asked. Edith was taken aback by his reaction. \"For singing our national songs, of course,\" she said. \"Now, won't you sing one of your own? We'd love to hear how a Swedish or Norwegian song sounds.\"\n\n\"Yes, Mr. Birch, do sing a Swedish song,\" several people echoed.",
+  "outFile": "data/out/299-tales-from-two-hemispheres/b2/ch-09.json",
+  "promptFile": "prompts/simplify-b2-fix.txt",
+  "wordlistSample": "ability, abroad, absence, absolute, academic, accept, access, accident, account, accurate, achieve, acknowledge, acquire, across, action, active, actual, adapt, addition, adequate, adjust, admire, admit, adopt, adult, advance, advantage, adventure, advice, affair, affect, afford, agency, agent, agriculture, aim, alcohol, alive, allocate, allowance, alter, alternative, ambition, amount, amuse, analyse, analysis, ancient, anger, announce, annual, anxiety, apart, apologise, apparent, appeal, apply, appoint, appreciate, approach, appropriate, approve, approximate, argue, argument, arise, army, arrange, arrest, article, artificial, ashamed, aspect, assess, assign, assist, associate, assume, assure, atmosphere",
+  "sourceMode": "fix-current",
+  "judgeSummary": "Clear B2 narrative. Some paragraphs are repetitive and full of comparisons but remain understandable.",
+  "fixNotes": "- [#27] quote: \"swim without feeling like she was in over her head\" problem: several mixed water images fix: Say: she felt calm and comfortable.",
+  "mustKeep": "- Halfdan's love for Edith\n- Edith teases him and does not take him seriously\n- They read poets together\n- Edith laughs at his accent\n- She feels more at ease with American friends\n- Edith's growing patriotism\n- Fourth of July lunch\n- Halfdan sings the national songs\n- They ask him to sing a Swedish song",
+  "doNot": "- do not lengthen OK sentences\n- no new comparisons",
+  "fidelityErrors": [
+    {
+      "type": "wrong_fact",
+      "severity": "minor",
+      "adapted": "reading Longfellow's \"Psalm of Life\" and Poe's \"Raven\" with a fake accent",
+      "source": "often with false accent",
+      "problem": "His accent is wrong or faulty, not deliberately faked."
+    },
+    {
+      "type": "wrong_fact",
+      "severity": "minor",
+      "adapted": "When a friend from back home called, it was like a breath of fresh air.",
+      "source": "a call from a gentleman of her own nation",
+      "problem": "The caller is an American gentleman, not a friend from somewhere back home."
+    },
+    {
+      "type": "wrong_fact",
+      "severity": "serious",
+      "adapted": "She associated people like him with being flashy and trying too hard, and it didn't sit well with her.",
+      "source": "she was one of those who associated politics with noisy vulgarity in speech and dress",
+      "problem": "Her distaste for politics is turned into a judgement that people like Halfdan are flashy."
+    },
+    {
+      "type": "invented",
+      "severity": "minor",
+      "adapted": "It was like she had been living in a dream world, and suddenly she was back in the real world",
+      "source": "",
+      "problem": "The dream-world comparison is not in the source and changes the idea."
+    }
+  ]
+}

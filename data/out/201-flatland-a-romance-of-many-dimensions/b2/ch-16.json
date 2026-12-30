@@ -14,12 +14,61 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "In Flatland, a fashion trend of wearing colors based on the number of sides of one's shape spread rapidly, but was resisted by Priests and Women.",
-    "checkedAt": "2026-12-30T05:56:23.089Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "Colour names far above B2.",
+        "quote": "mauve, ultramarine, and burnt umber",
+        "rewriteHint": "'purple, blue and brown'"
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Long sentence with 'careening' and 'aides-de-camp'.",
+        "quote": "careening across the field",
+        "rewriteHint": "'moving quickly across the field as doctors, mathematicians and officers' helpers'"
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'Baton' and the long structure are hard.",
+        "quote": "he threw aside his baton and crown",
+        "rewriteHint": "'he threw away his crown and said he would become an artist'"
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "'Infused with' is above B2.",
+        "quote": "infused with a sense of wonder",
+        "rewriteHint": "'full of wonder'"
+      }
+    ],
+    "mustKeep": [
+      "colour fashion spreads in a year",
+      "Women and Priests stay colourless",
+      "number of sides linked to number of colours",
+      "golden age of colour",
+      "military review",
+      "powerful Circle wants to be an artist",
+      "sight recognition, geometry and feeling decline",
+      "Isosceles stop paying school taxes"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "no rare colour or military words"
+    ],
+    "summary": "The story of the colour fashion is clear, but the description of the military review and a few phrases contain vocabulary well above B2. Simplify that paragraph and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.700Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -9,12 +9,76 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Sir Oliver and the other horses discuss the dangers of blinkers, which can lead to accidents, and Ginger suggests a humorous solution to the problem.",
-    "checkedAt": "2026-12-30T13:00:12.703Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'hazardous' and 'hearse' raise the load",
+        "quote": "A hearse with two horses",
+        "rewriteHint": "A funeral carriage with two horses"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'piped up' and 'mischievous grin' are above B2",
+        "quote": "Merrylegs piped up with a mischievous grin",
+        "rewriteHint": "Merrylegs suddenly said with a playful smile"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Compressed comparison is hard to parse",
+        "quote": "we might as well eat them as the slugs",
+        "rewriteHint": "it is better that we eat them than leave them for the slugs"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Unnatural expression",
+        "quote": "got up our spirits by munching",
+        "rewriteHint": "cheered ourselves up by eating"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'check-reins' is not explained",
+        "quote": "get rid of check-reins on cart-horses",
+        "rewriteHint": "stop people using tight straps that hold horses' heads up"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Sir Oliver",
+      "Ginger",
+      "Merrylegs",
+      "John",
+      "Squire Gordon and his wife",
+      "Farmer Grey",
+      "blinkers cause accidents at night",
+      "hearse falls into the pond",
+      "campaign against check-reins",
+      "the builder beating the bay pony",
+      "the master confronts the man"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no extra idioms",
+      "keep character names"
+    ],
+    "summary": "Generally accessible B2 narrative. Fix a few unnatural or hard phrases (got up our spirits, piped up, the slugs comparison) and support specialist words such as check-reins and hearse. Keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.844Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

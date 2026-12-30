@@ -9,12 +9,62 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator's life is turned upside down after her protector's death, forcing her into poverty and isolation, but she holds onto her love of reading and desire for independence.",
-    "checkedAt": "2026-12-30T09:14:20.266Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Jemima is the narrator, so this interruption is wrong.",
+        "quote": "Jemima spoke up, saying, \"And that's true",
+        "rewriteHint": "Change to 'Maria said' or delete."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'this room' refers to nothing.",
+        "quote": "lock himself away in this room",
+        "rewriteHint": "Say 'in his room'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "No words were reported before.",
+        "quote": "She said it with a hint of disdain",
+        "rewriteHint": "Report what the wife said, or delete."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The wording about the wages and judgement is heavy.",
+        "quote": "it would be against their conscience to recommend",
+        "rewriteHint": "Say 'they said they could not recommend'."
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "she learns from her master's writing",
+      "she hopes to return to respectable society",
+      "her protector dies suddenly",
+      "his heir and wife throw her out",
+      "she gets no reference",
+      "needlework and jobs are hard to find",
+      "five years with a man who loved literature",
+      "an old acquaintance gives her a guinea"
+    ],
+    "doNot": [
+      "do not make Jemima interrupt herself",
+      "do not add new plot events",
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Most sentences are B2, but the narrator is confused: Jemima 'speaks up' inside her own story, and some references such as 'this room' and 'She said it' have nothing to refer to. Fix these. Keep the account of the protector's death and her search for work.",
+    "checkedAt": "2026-12-30T17:04:37.621Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -9,12 +9,65 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 82,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Rikki-tikki, a mongoose, is swept away by a flood and taken in by an English family, where he explores and adapts to his new surroundings.",
-    "checkedAt": "2026-12-30T11:25:02.105Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The story starts with the fight and then goes back without warning.",
+        "quote": "The battle between Rikki-tikki-tavi and Nag",
+        "rewriteHint": "Say that this happens later: 'One day Rikki-tikki would fight Nag, the cobra.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'Cantonment' is a rare word.",
+        "quote": "in the Segowlee cantonment",
+        "rewriteHint": "at the army camp of Segowlee"
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'Bedraggled' is low-frequency.",
+        "quote": "looking very bedraggled",
+        "rewriteHint": "looking very wet and dirty"
+      },
+      {
+        "index": 31,
+        "ok": true
+      },
+      {
+        "index": 53,
+        "ok": false,
+        "issue": "The order of events about the lap and cigar is confusing.",
+        "quote": "a cigar that the big man had left on his lap",
+        "rewriteHint": "He climbed onto the big man's lap to watch him write and burned his nose on his cigar."
+      }
+    ],
+    "mustKeep": [
+      "Rikki-tikki-tavi",
+      "Nag",
+      "Darzee",
+      "Chuchundra",
+      "Teddy",
+      "Teddy's mother",
+      "Teddy's father",
+      "the flood carries Rikki away",
+      "the family saves him",
+      "the motto 'Run and find out'",
+      "he explores the house",
+      "he stays with Teddy at night"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "keep the time order clear"
+    ],
+    "summary": "Clear and well-paced B2 narrative. The opening preview of the fight can confuse the time order, and a few words and one sentence about the cigar are awkward. Adjust those only.",
+    "checkedAt": "2026-12-30T17:04:37.771Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

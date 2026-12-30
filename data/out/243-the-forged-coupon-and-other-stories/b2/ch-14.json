@@ -14,12 +14,53 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 80,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Leo Tolstoy's views on government, violence, and spirituality evolved over time, emphasizing non-violence, love, and universal spiritual truth.",
-    "checkedAt": "2026-12-30T16:15:55.880Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The two parts of the sentence do not connect logically",
+        "quote": "but also a reason why its production is completely banned",
+        "rewriteHint": "In this play, Tolstoy showed his strong dislike of military service. For this reason, the play is completely banned in Russia."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Idiom above B2",
+        "quote": "He had shown his mettle during the siege",
+        "rewriteHint": "He had shown how brave he was during the siege"
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Tolstoy",
+      "the play is banned in Russia because it attacks military service",
+      "Tolstoy was not an Anarchist who used violence",
+      "Hadji Murat",
+      "Nicholas I",
+      "Tolstoy's courage and siege of Sebastopol",
+      "Tolstoy was his own toughest critic",
+      "God is love",
+      "1909 letter to a friend",
+      "Jesus' two principles: love God and love others"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new idioms",
+      "do not remove historical names"
+    ],
+    "summary": "Clear essay prose at a suitable B2 level. The first sentence is illogical ('not only a way... but also a reason why its production is banned') and 'This play' has a weak referent. A few idioms (shown his mettle) are above B2. Leave the rest alone.",
+    "checkedAt": "2026-12-30T17:04:37.811Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

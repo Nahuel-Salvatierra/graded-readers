@@ -22,12 +22,64 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 78,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The town of Dawson's Landing, a charming small community on the Missouri side of the Mississippi River, thrived in 1830 with a strong sense of community and reliance on slavery.",
-    "checkedAt": "2026-12-30T11:49:39.793Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Contradicts the white-washed houses and the comparison is confusing.",
+        "quote": "pink-tinted houses, making them look like they were on fire",
+        "rewriteHint": "Say: The red flowers made the white houses look very bright."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Rare word.",
+        "quote": "the local tinmonger",
+        "rewriteHint": "Say: the man who sold metal goods."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Unclear pronoun and vague meaning.",
+        "quote": "it brought her no comfort",
+        "rewriteHint": "Say: This made her sad."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Vague and odd phrase.",
+        "quote": "doing their jobs",
+        "rewriteHint": "Say: looked after their homes."
+      }
+    ],
+    "mustKeep": [
+      "Dawson's Landing",
+      "Mississippi River, below St. Louis",
+      "year 1830",
+      "town depends on slavery",
+      "York Leicester Driscoll, county judge",
+      "the Judge and his wife have no children",
+      "Mrs Rachel Pratt, widowed sister with no children"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no rare words",
+      "do not repeat information"
+    ],
+    "summary": "Clear, well-organised description at B2 level. A few small problems: a colour contradiction, one rare word, repeated information about the main street and river, and a vague ending about Mrs Pratt. Leave the rest unchanged.",
+    "checkedAt": "2026-12-30T17:04:37.521Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

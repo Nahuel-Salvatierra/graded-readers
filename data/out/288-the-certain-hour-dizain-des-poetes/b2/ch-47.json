@@ -14,12 +14,67 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 52,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A couple and their friends are trapped by a massive wave and reflect on their lives, relationships, and mortality as death approaches.",
-    "checkedAt": "2026-12-30T15:35:00.135Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Formal, unclear wording",
+        "quote": "secured this limited concession",
+        "rewriteHint": "Say: 'They quickly climbed onto it.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Long sentence with rare words",
+        "quote": "destroy a fop and a coquette",
+        "rewriteHint": "Say: 'It seemed silly that the whole sea should be used to kill two vain people.'"
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Very long, broken exclamation",
+        "quote": "Oh, the years that have passed since then",
+        "rewriteHint": "Split into short, complete sentences."
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Unclear who the third one is",
+        "quote": "just the three of us, facing the master of ceremonies",
+        "rewriteHint": "Say: 'just you, me and Death.'"
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "William appears to address himself; speech is garbled",
+        "quote": "encourage me, my handsome William",
+        "rewriteHint": "Give this line to Olivia, or delete the name."
+      }
+    ],
+    "mustKeep": [
+      "Wycherley",
+      "Lady Drogheda (Olivia)",
+      "Narrow ledge above the sand",
+      "Rising tide",
+      "She refused Lord Remon last night",
+      "Memories of Bessington",
+      "Life is a masquerade and Death asks them to unmask",
+      "Mistress Araminta",
+      "Fancy neckcloth and cheese-cakes as their epitaphs",
+      "Wish for one more chance"
+    ],
+    "doNot": [
+      "No heavy irony",
+      "No long exclamations",
+      "Keep speakers clear",
+      "Do not add new plot"
+    ],
+    "summary": "Dense and often confusing for B2: advanced words and irony in the first paragraphs, a very long emotional exclamation, abstract talk about masks and masters of ceremonies, and a garbled speech where William addresses himself. Simplify those parts and fix who says what.",
+    "checkedAt": "2026-12-30T17:04:37.943Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

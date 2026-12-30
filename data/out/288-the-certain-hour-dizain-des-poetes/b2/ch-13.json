@@ -9,12 +9,59 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Raimbaut de Vaquieras returns home after fighting against the Turks and Bulgarians, where he is met with a changed landscape and a complicated reunion with his cousin Guillaume de Baux.",
-    "checkedAt": "2026-12-30T15:05:47.925Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Envoys and nephew appear with no context.",
+        "quote": "the Prince sent envoys to my nephew",
+        "rewriteHint": "'This week the Prince sent messengers to my nephew.' and say why."
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "The reader is not told that the Prince is Guillaume, so this sounds like another person.",
+        "quote": "the Prince arrived with his guests",
+        "rewriteHint": "'Just then, Prince Guillaume arrived with his guests'"
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "'the maker of songs' is an awkward, unclear address.",
+        "quote": "\"the maker of songs.",
+        "rewriteHint": "'my old songwriter'"
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Guillaume de Baux",
+      "Raimbaut de Vaquieras",
+      "old feud now ended",
+      "Lovain of the Great-Tooth defeated",
+      "Biatritz, widow of Prince Conrat",
+      "Raimbaut wrote songs for Biatritz",
+      "Philibert",
+      "Guillaume once stabbed Raimbaut near Calais",
+      "Raimbaut is old and depends on his cousin"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Clear B2 narrative with mostly accessible vocabulary and sentence structure. A few points are confusing: Guillaume is also called the Prince without saying so, the envoys line lacks context, and 'the maker of songs' is awkward. Keep everything else.",
+    "checkedAt": "2026-12-30T17:04:37.909Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

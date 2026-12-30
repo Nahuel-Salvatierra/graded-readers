@@ -18,12 +18,59 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 61,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Sir Thomas and Dr. Herrick engage in a philosophical debate about the nature of reality, with Sir Thomas opposing Dr. Herrick's ideas about exploring the unknown.",
-    "checkedAt": "2026-12-30T15:27:48.428Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Browne is Sir Thomas, so he seems to answer himself.",
+        "quote": "Sir Thomas,\" Browne said",
+        "rewriteHint": "Give this speech to Borsdale or merge it with the previous one."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "The narrator addresses 'you'.",
+        "quote": "You noticed that Browne was troubled",
+        "rewriteHint": "'Borsdale noticed that Sir Thomas was troubled.'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "He refuses and agrees to help in a confusing way.",
+        "quote": "I'm not suggesting that we should try",
+        "rewriteHint": "'I don't think we should explore the unknown, but I will help you.'"
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "Broken, meaningless sentence.",
+        "quote": "I have to insist that it can't be for my own sanity's sake",
+        "rewriteHint": "'but, for the good of my mind, I must believe that it cannot.'"
+      }
+    ],
+    "mustKeep": [
+      "our senses are limited",
+      "animals sense more than humans",
+      "forbidden knowledge",
+      "the caged lark",
+      "John Heydon and Robert Flood",
+      "the Illuminated",
+      "Herrick never married",
+      "crystal of Venetian glass with a bloodstain",
+      "Borsdale reads the manuscript"
+    ],
+    "doNot": [
+      "no second-person narration",
+      "do not lengthen OK sentences",
+      "no new idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Long, abstract speeches with confused speakers: Sir Thomas and 'Browne' talk as if they were two people, the narrator suddenly says 'you', and a key sentence about the curtain is broken. Fix speakers, split speeches and simplify.",
+    "checkedAt": "2026-12-30T17:04:37.935Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

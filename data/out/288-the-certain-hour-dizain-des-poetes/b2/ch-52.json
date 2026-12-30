@@ -14,12 +14,64 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The dwarf, Alexander Pope, discovers the lovers' secret and offers to buy Sarah Drew's freedom from her father, but his condescending manner offends her and causes him to feel wounded and humiliated.",
-    "checkedAt": "2026-12-30T15:38:32.073Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The action is unclear",
+        "quote": "The dwarf made a sharp, twisting motion with his hands",
+        "rewriteHint": "Say: 'Pope twisted his hands so hard that the ring cut his finger.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Unexplained reference",
+        "quote": "a beautiful place called Arcadia",
+        "rewriteHint": "Say: 'I have also lived in a perfect world of love, in my poems.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Speaker and 'my father' do not fit the situation",
+        "quote": "my father thinks you're planning to marry her",
+        "rewriteHint": "Make Sarah say that her father thinks Pope plans to marry her."
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Obscure names",
+        "quote": "Daphne and Corydon",
+        "rewriteHint": "Say 'an old love story'."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Jump in logic",
+        "quote": "trading their immortality for a stronger body",
+        "rewriteHint": "Say: 'would give up their fame to have a stronger body.'"
+      }
+    ],
+    "mustKeep": [
+      "Pope, called the dwarf or hunchback",
+      "Ring from Lord Bolingbroke cuts his finger",
+      "Sarah Drew and John Hughes are in love",
+      "Hughes has no money; Frederick Drew refuses",
+      "Pope's speech to Sarah",
+      "£500 to Hughes so they can marry",
+      "Sarah thanks him and cries",
+      "Pope leaves feeling humiliated"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No classical references",
+      "Keep speakers clear"
+    ],
+    "summary": "Most words are B2, but the situation is confusing: the opening with the ring and 'the dwarf' is unclear, John Hughes speaks about 'my father' and marrying her in a way that does not fit, and the classical references add difficulty. Clarify who refuses help and why; keep Pope's speech and the ending.",
+    "checkedAt": "2026-12-30T17:04:37.947Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

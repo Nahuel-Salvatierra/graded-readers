@@ -14,12 +14,44 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 80,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Halfdan is persuaded by Edith to perform at a concert, despite his initial hesitation, with the help of her mother and friends who will promote his talent.",
-    "checkedAt": "2026-12-30T14:02:58.580Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "contradictory logic",
+        "quote": "The thought of gaining fame and being closer to her",
+        "rewriteHint": "Say: Fame meant nothing to him unless it brought him closer to her."
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 30,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Halfdan Bjerk",
+      "Edith",
+      "Mrs. Van Kirk promotes him",
+      "Three years later he still teaches",
+      "His playing becomes fashionable",
+      "Edith asks him to play in public",
+      "He agrees",
+      "Concert in a week",
+      "Edith asks friends to cheer"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Good B2 narrative and dialogue. One sentence about fame is logically confusing.",
+    "checkedAt": "2026-12-30T17:04:37.991Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

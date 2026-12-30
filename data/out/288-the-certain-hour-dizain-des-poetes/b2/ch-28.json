@@ -22,12 +22,49 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 79,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Eglamore and Graciosa gaze out at a beautiful and wealthy kingdom, its landscape and cities unfolding before them.",
-    "checkedAt": "2026-12-30T15:19:04.631Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'alum' and 'bitumen' are very rare words.",
+        "quote": "hemp, furs, alum, silk, and bitumen",
+        "rewriteHint": "'factories that made rope, furs, silk and other goods'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'barely visible in my hand' is hard to understand.",
+        "quote": "barely visible in my hand just half an hour ago",
+        "rewriteHint": "'this kingdom that I almost held in my hand half an hour ago'"
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "view of the river and fortress",
+      "fields like handkerchiefs",
+      "distant city with factories",
+      "Eglamore",
+      "Graciosa",
+      "happy ending holding hands"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new similes",
+      "do not add new plot events"
+    ],
+    "summary": "Short, clear B2 description and dialogue. Only the list of rare products and the image of the kingdom in his hand may confuse learners. Keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.924Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

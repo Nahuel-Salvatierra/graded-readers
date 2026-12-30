@@ -14,12 +14,45 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 35,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The wolves give Alexander their strength, ideas, and willingness to work hard, but the scene abruptly shifts to a train arriving.",
-    "checkedAt": "2026-12-30T11:47:17.380Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Contradicts the title about elephants and makes no sense",
+        "quote": "The wolves gave the strength of Hercules",
+        "rewriteHint": "Say 'We elephants lent Alexander our great strength'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Wrong subject",
+        "quote": "They shared their clever ideas",
+        "rewriteHint": "Use 'we' for the elephants."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "No link to the sentences before",
+        "quote": "Now, make way for the big guns",
+        "rewriteHint": "Explain that the elephants now pull the big guns."
+      }
+    ],
+    "mustKeep": [
+      "Alexander",
+      "Hercules",
+      "Forty-Pounder gun train",
+      "make way call"
+    ],
+    "doNot": [
+      "no unexplained jumps",
+      "no idioms"
+    ],
+    "summary": "The text is incoherent: the title is about elephants but wolves are the subject, and the last sentence about guns has no connection. Rewrite it as a clear song of the gun-team elephants.",
+    "checkedAt": "2026-12-30T17:04:37.793Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,57 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 70,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Duke Alessandro decides to keep Graciosa as his mistress, manipulating her into disliking him so he won't get bored with her.",
-    "checkedAt": "2026-12-30T15:16:15.727Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The speaker is not identified.",
+        "quote": "I think I'll bring you with me",
+        "rewriteHint": "'\"I think I'll bring you with me, Graciosa,\" said the Duke.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Very long, heavy sentence.",
+        "quote": "In fact, everyone at court was quick to notice",
+        "rewriteHint": "Split into two or three short sentences."
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "Narration is inside the speech because a quotation mark is missing.",
+        "quote": "He thought for a moment, his shoulders twitching",
+        "rewriteHint": "Close the quotation before 'He thought' and open it again before 'Some people say'."
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "Cannon image is unclear.",
+        "quote": "like a cannon blast through the smoke",
+        "rewriteHint": "'his eyes suddenly looked angry.'"
+      }
+    ],
+    "mustKeep": [
+      "Duke Alessandro",
+      "Graciosa",
+      "Count Eglamore",
+      "the pinched look of the Duke",
+      "Alessandro wants Graciosa to dislike him",
+      "rare jewels for slippers",
+      "Eglamore says he loves her",
+      "Eglamore refuses to let the Duke hurt her"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new similes",
+      "do not add new plot events"
+    ],
+    "summary": "Mostly understandable B2 narrative. The opening does not say who is speaking, one paragraph mixes speech and narration because of missing quotation marks, and a few long or odd sentences could be simpler. Keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.922Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -9,12 +9,75 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 64,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A jolly-looking man named Grant buys me, and I begin a new life as a cab horse in London with my driver Jerry and his groom.",
-    "checkedAt": "2026-12-30T13:28:37.925Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Wrong speaker: the horse was lifted, not the owner",
+        "quote": "\"That part was terrible,\" his owner said",
+        "rewriteHint": "\"That part was terrible,\" Captain said"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Jerry is the driver and owner, not a groom",
+        "quote": "Jerry, our groom, kept our stalls spotless",
+        "rewriteHint": "Jerry kept our stalls very clean"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Unclear who 'he' is",
+        "quote": "He said he enjoyed the training",
+        "rewriteHint": "Captain said he enjoyed the training"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'dappled' is C2",
+        "quote": "with a distinctive dappled coat",
+        "rewriteHint": "with light spots on his coat"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'gulp it down' and 'sloped' raise difficulty slightly",
+        "quote": "we'll gulp it down too quickly",
+        "rewriteHint": "we'll drink it too quickly"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Governor Grant",
+      "first hard week in London",
+      "Jerry's kind driving",
+      "movable bars in the stalls",
+      "water and food care",
+      "Sunday rest",
+      "Captain's army training",
+      "Captain's owner the officer",
+      "journey by ship lifted with straps",
+      "relief on reaching land"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no extra idioms",
+      "keep speakers clear"
+    ],
+    "summary": "Language is mostly B2, but Captain's war story is confused: the sea journey is told as if his owner were speaking and had been lifted by straps, when it is Captain. Also Jerry is called 'our groom'. Fix the speaker and these details.",
+    "checkedAt": "2026-12-30T17:04:37.875Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

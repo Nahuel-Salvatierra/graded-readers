@@ -14,12 +14,50 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 81,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "In Flatland, the government and society prioritize a woman's pedigree over her individual qualities, leading to a double standard in how men interact with women.",
-    "checkedAt": "2026-12-30T06:00:24.871Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'Deterrent' is above B2.",
+        "quote": "a strong enough deterrent",
+        "rewriteHint": "'this has not been enough to stop them'"
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "'Theology' and 'women's quarters' may be hard.",
+        "quote": "our theology is different in women's quarters",
+        "rewriteHint": "'even our religious ideas are different in the women's rooms'"
+      }
+    ],
+    "mustKeep": [
+      "pedigrees are required for women",
+      "higher classes care less about them",
+      "risk that the circular class declines",
+      "women denied education for 300 years",
+      "men use different language with women",
+      "examples of 'love' and 'duty'",
+      "theology differs in women's quarters"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not soften the satire"
+    ],
+    "summary": "Clear, logical and well suited to B2. Only a few formal words ('pedigrees', 'deterrent', 'theology') might need support. No major changes are needed.",
+    "checkedAt": "2026-12-30T17:04:37.707Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

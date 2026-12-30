@@ -9,12 +9,67 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 30,
+    "verdict": "fail",
     "passesUsed": 1,
-    "summary": "The false heir, Tom, is pardoned and sold to creditors after a judge rules that he is a valuable slave rather than a person to be punished.",
-    "checkedAt": "2026-12-30T12:47:16.010Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Sudden change to historical background that is not part of the story.",
+        "quote": "Homer Plessy was arrested on June 7, 1892",
+        "rewriteHint": "Delete the historical notes."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Literary commentary, not story; 'soliloquies' is above B2.",
+        "quote": "The novel features soliloquies",
+        "rewriteHint": "Delete."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Broken table with wrong pairs, impossible to read as text.",
+        "quote": "| Dialect word | English equivalent |",
+        "rewriteHint": "Delete the whole table."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Transcription notes are meaningless to a learner.",
+        "quote": "without retaining the spaces in contractions",
+        "rewriteHint": "Delete."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Refers to online features that do not exist in the reader.",
+        "quote": "hover your cursor over the faint silver lines",
+        "rewriteHint": "Delete."
+      }
+    ],
+    "mustKeep": [
+      "the false heir confesses and gets life imprisonment",
+      "the Percy Driscoll estate pays 60% of its debts",
+      "creditors claim Tom as property",
+      "the Governor pardons Tom",
+      "the creditors sell Tom down the river"
+    ],
+    "doNot": [
+      "do not include editorial or e-book notes",
+      "no tables",
+      "do not add new plot events",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Only the first part, about the creditors and the sale of Tom, is story text. The rest is editorial and e-book apparatus: historical notes, a broken dialect table and transcription notes, none of which belongs in a graded reader chapter. Cut everything after the creditors sell Tom down the river and keep the story paragraphs.",
+    "checkedAt": "2026-12-30T17:04:37.595Z",
+    "judgeModel": "claude-sonnet-5-6",
+    "failCount": 1,
     "rewriteCount": 1
   }
 }

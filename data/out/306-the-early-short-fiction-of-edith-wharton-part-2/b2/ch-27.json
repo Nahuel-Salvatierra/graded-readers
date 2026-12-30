@@ -22,12 +22,93 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 45,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Tony and Polixena's emotional confrontation is interrupted by the arrival of a group of authorities, including a captain and a priest, who arrest Tony and his companions.",
-    "checkedAt": "2026-12-30T08:32:48.185Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Unclear what she is giving or why it matters.",
+        "quote": "And I won't get any of the money, you know.",
+        "rewriteHint": "\"This is all I will get. I won't receive any of the money.\""
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "Her mocking repetition is confusing.",
+        "quote": "Oh, my poor boy, my poor love...",
+        "rewriteHint": "Explain that she sadly repeats the words he said to her."
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "The reader never learns what truth he saw.",
+        "quote": "he saw the truth in her face",
+        "rewriteHint": "he understood that she had been part of a trick"
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "Unexplained reference and wrong title for a Protestant minister.",
+        "quote": "scanning the room for the Scarlet Woman",
+        "rewriteHint": "looking around for any wicked women"
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "'Establishment' and the irony are hard here.",
+        "quote": "Not exactly the most respectable establishment",
+        "rewriteHint": "This is not a very good place, is it?"
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "Unknown name and unclear who is being addressed.",
+        "quote": "as for Captain Spavent",
+        "rewriteHint": "\"And that 'Marquess',\" he pointed, \"is an actor I have seen cheating people for years.\""
+      },
+      {
+        "index": 49,
+        "ok": false,
+        "issue": "Nobody has said 'satisfaction'.",
+        "quote": "\"Satisfaction?\" he said.",
+        "rewriteHint": "\"Make it up to us?\" he said."
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "Unclear idiom about hanging.",
+        "quote": "Considering the rope's around your necks",
+        "rewriteHint": "\"You could all be hanged for this, so you are very kind to offer.\""
+      },
+      {
+        "index": 53,
+        "ok": false,
+        "issue": "He seems to accuse Mr. Bracknell of cheating.",
+        "quote": "You're deceiving young people with your tricks",
+        "rewriteHint": "Make clear he is speaking to the actors."
+      }
+    ],
+    "mustKeep": [
+      "Tony says he loves Polixena",
+      "She takes a coral charm from his watch",
+      "She admits the story was a lie",
+      "Her love and the danger were real",
+      "Reverend Ozias Mounce arrives with the captain",
+      "The captain recognises the actors",
+      "Count Rialto apologises",
+      "Tony goes back to the Hepzibah"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No unexplained references",
+      "No idioms",
+      "Do not change the plot"
+    ],
+    "summary": "The climax is very hard to follow: it is not clear that the whole marriage was a trick by actors, the captain's words jump between different people, references such as 'Scarlet Woman', 'Captain Spavent' and 'satisfaction' are unexplained, and Ozias is called a priest. Rewrite so the reader understands who is speaking to whom and that it was a con.",
+    "checkedAt": "2026-12-30T17:04:38.081Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

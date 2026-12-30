@@ -18,12 +18,60 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 81,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A mother struggles with keeping a secret from her son, fearing his reaction and trying to protect him, but it takes a toll on her health and their relationship.",
-    "checkedAt": "2026-12-30T14:16:50.947Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'steel herself' is an idiom above B2.",
+        "quote": "She would often steel herself to tell him the truth",
+        "rewriteHint": "She would often try to be brave and tell him the truth"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Figurative image that may confuse.",
+        "quote": "feeling like she was wrestling with God himself",
+        "rewriteHint": "feeling that she was fighting against God"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'like a master, rather than her son' is unclear.",
+        "quote": "She treated him like a master, rather than her son",
+        "rewriteHint": "She treated him as if he were her boss, not her son."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Brita",
+      "Thomas",
+      "Brita doubts her decision to keep the secret",
+      "She cannot bring herself to tell him",
+      "Her health suffers",
+      "Thomas becomes a business partner at 22",
+      "He buys a house",
+      "Doctors advise travel abroad",
+      "They leave in May",
+      "After England they sail to Norway"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no poetic metaphors"
+    ],
+    "summary": "Clear B2 narrative about the mother's doubts and Thomas's success. Only a few idioms and images are harder ('steel herself', 'wrestling with God', 'took a toll'). Small local changes; leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.009Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

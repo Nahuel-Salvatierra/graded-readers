@@ -9,12 +9,58 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 75,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "In a society where polygons are the elite, only the wealthy and well-educated can master the complex art of recognizing shapes by sight, while others are relegated to touching shapes.",
-    "checkedAt": "2026-12-30T05:55:03.875Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'Impolite to ask someone to feel you' is unclear in context.",
+        "quote": "It's considered impolite to ask someone to \"feel\" you",
+        "rewriteHint": "'In high society you cannot ask to touch other people.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Long, broken comparison about deaf people.",
+        "quote": "Just as people who are deaf and can't speak",
+        "rewriteHint": "'Deaf people who are allowed to use sign language do not learn to read lips well. It is the same with shapes.'"
+      },
+      {
+        "index": 30,
+        "ok": true
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Stray heading with no sentence.",
+        "quote": "Concerning Irregular Figures",
+        "rewriteHint": "Remove it or mark it clearly as the next section title."
+      }
+    ],
+    "mustKeep": [
+      "only rich families can learn sight recognition",
+      "crowds of polygons are confusing",
+      "touching makes sight recognition harder",
+      "touching banned among the educated",
+      "poor children learn by touch",
+      "university failures are rejected",
+      "rebel leaders came from this group",
+      "next section: Irregular Figures"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not soften the satire"
+    ],
+    "summary": "Mostly clear B2 with a good line of argument. The deaf comparison and the polite rule about feeling are confusing, and there is a loose section heading at the end. Fix these only.",
+    "checkedAt": "2026-12-30T17:04:37.696Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

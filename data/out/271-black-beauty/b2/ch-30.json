@@ -14,12 +14,75 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 79,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "John and the narrator are taken to Earlshall Park to meet their new coachman, Mr. York, and prepare for their new roles as carriage horses.",
-    "checkedAt": "2026-12-30T13:13:13.961Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Stray chapter number and heading",
+        "quote": "25 Earlshall",
+        "rewriteHint": "Delete it"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Unclear how John rides one horse and leads the other",
+        "quote": "put the saddle on Ginger and the leading rein on me",
+        "rewriteHint": "John rode Ginger and led me beside them by a rope"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'check-rein' and 'gag-bit' are unexplained",
+        "quote": "the dealer said it was the gag-bit",
+        "rewriteHint": "Explain early: a check-rein holds the head up; a gag-bit is a painful mouthpiece"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'high-strung' is above B2",
+        "quote": "some high-strung horses can be like that",
+        "rewriteHint": "some nervous horses can be like that"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Awkward phrase",
+        "quote": "York told him about what John had said",
+        "rewriteHint": "York told him what John had said"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "John Manly",
+      "Merrylegs goes to the vicarage",
+      "Ginger",
+      "the narrator horse",
+      "Earlshall Park",
+      "Lord W----",
+      "Mr. York the coachman",
+      "John describes both horses",
+      "check-rein and the lady's wishes",
+      "John says goodbye and never returns"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no extra idioms",
+      "keep dialogue format"
+    ],
+    "summary": "Generally clear B2 text. Remove the stray chapter number and name at the start, explain check-rein and gag-bit, and clarify how John travels with the two horses. Keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.859Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

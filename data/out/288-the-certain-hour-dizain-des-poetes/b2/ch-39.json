@@ -14,12 +14,59 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 63,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Sir Thomas Browne and Philip Borsdale discuss the life and theories of poet Robert Herrick, who they believe may have unlocked a secret world.",
-    "checkedAt": "2026-12-30T15:28:42.893Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'associated with swine' is hard and unexplained.",
+        "quote": "Kore, who was associated with swine",
+        "rewriteHint": "'a goddess called Kore, who was connected with pigs'"
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "Confusing comparison about schoolgirls and being all-powerful.",
+        "quote": "giving a lecture to a group of schoolgirls",
+        "rewriteHint": "'He writes about great power as if it were a simple school lesson.'"
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "The Peniel reference is obscure.",
+        "quote": "what Jacob did at Peniel",
+        "rewriteHint": "'what Jacob did in the Bible when he fought with a mysterious being'"
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "The reason does not make sense.",
+        "quote": "there's no need to use metaphors",
+        "rewriteHint": "'They forget that some things can only be shown with symbols.'"
+      }
+    ],
+    "mustKeep": [
+      "Sir Thomas's doubts",
+      "Kore and the mysterious maidens",
+      "Borsdale trusts Herrick's record",
+      "the boy returned",
+      "the cylindrical green room",
+      "the woman with eagle's beak, serpent and knife",
+      "John Dietrick of Ramdin",
+      "Corinnas, Perillas, Myrhas, Electras",
+      "Borsdale asks for help"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "avoid obscure references",
+      "no new idioms",
+      "do not add new plot events"
+    ],
+    "summary": "The language is often readable, but it is full of unexplained classical and biblical references, some logic is unclear and speeches are long. Explain or cut the references and simplify the key ideas; keep the scene in the green room.",
+    "checkedAt": "2026-12-30T17:04:37.936Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

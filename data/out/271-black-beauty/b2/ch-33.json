@@ -14,12 +14,75 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Lady Anne's horse, Lizzie, suddenly gallops away with Lady Anne on board, prompting Blantyre to chase after them on his own horse.",
-    "checkedAt": "2026-12-30T13:16:10.662Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'followed the hounds' is obscure",
+        "quote": "have followed the hounds many times",
+        "rewriteHint": "have gone hunting with dogs many times"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Confusing: they reached the village, yet the house is a mile away",
+        "quote": "The doctor's house was the last one in the village, about a mile away",
+        "rewriteHint": "The doctor's house was the last one in the village, about a mile from home"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Extremely long paragraph",
+        "quote": "He hung my rein on a metal spike",
+        "rewriteHint": "Start new paragraphs when the colts appear and when Blantyre returns"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'furze' and 'heather' are very rare",
+        "quote": "heather, and dark-green furze bushes",
+        "rewriteHint": "rough plants and thick green bushes"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'habit' meaning riding dress is unknown",
+        "quote": "we saw the green habit flying ahead",
+        "rewriteHint": "we saw her green riding dress ahead"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Blantyre",
+      "Lady Anne",
+      "Lizzie",
+      "the narrator Auster",
+      "stop at the doctor's house",
+      "the colt and the whip frighten Lizzie",
+      "Auster calls for help",
+      "the chase",
+      "the woman and road-mender give directions",
+      "rough common"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no extra idioms",
+      "keep horse narrator"
+    ],
+    "summary": "A lively chase that is mostly manageable at B2, but it has very long paragraphs, some rare countryside words and one confusing sentence about the distance. Split the paragraphs and simplify those words.",
+    "checkedAt": "2026-12-30T17:04:37.862Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -12,9 +12,66 @@
     "approvalPct": 50,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Mr. Sheridan and Miss Ogle, who is revealed to be his fiancée, outwit the constables who had mistakenly arrested her for theft.",
-    "checkedAt": "2026-12-30T15:50:06.321Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Starts with 'Because' with no question",
+        "quote": "Because Lord Eiran bought all these smaller diamonds",
+        "rewriteHint": "Say: 'Lord Eiran bought the small diamonds himself,' Miss Ogle explained."
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "Irrelevant and unclear",
+        "quote": "ordinary men can be as refined as gentlemen",
+        "rewriteHint": "Say: 'You three are clearly drunk.'"
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "Nonsense: she is not French",
+        "quote": "As a Frenchman, Esther is probably used",
+        "rewriteHint": "Delete."
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "Duplicated paragraph",
+        "quote": "The constables looked at each other uncertainly",
+        "rewriteHint": "Delete one copy."
+      },
+      {
+        "index": 54,
+        "ok": false,
+        "issue": "Makes no sense",
+        "quote": "I also speak English",
+        "rewriteHint": "Say: 'I understand,' and let her explain she is his wife."
+      }
+    ],
+    "mustKeep": [
+      "Sheridan swaps the Honour of Eiran for sugar cubes",
+      "Miss Ogle objects to taking the small diamonds",
+      "He will pick out only the big stone",
+      "Three constables arrive to arrest Esther Jane",
+      "Angus Howden",
+      "Sheridan says she is his wife",
+      "The constables apologise and leave",
+      "In Scotland a declaration makes them married"
+    ],
+    "doNot": [
+      "Do not repeat paragraphs",
+      "No confusing jokes",
+      "Do not lengthen OK sentences",
+      "Do not add new plot"
+    ],
+    "summary": "The jewel swap at the start is mostly clear, but the scene with the constables is very confusing: nonsense lines about refined men and a Frenchman, odd logic about English, a duplicated paragraph and an explanation that begins with 'Because' with no question. Rewrite the constable dialogue in plain, logical English.",
+    "checkedAt": "2026-12-30T17:04:37.962Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

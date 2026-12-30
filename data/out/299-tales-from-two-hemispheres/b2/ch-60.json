@@ -22,12 +22,48 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 77,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The groom's violinist, Truls, is accused of cursing the wedding with his music, and in the chaos that ensues, the bride is mortally wounded.",
-    "checkedAt": "2026-12-30T14:44:35.895Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Unclear what landed on the touch-hole and why it matters",
+        "quote": "unfortunately, it landed right on the touch-hole",
+        "rewriteHint": "The violin hit the small hole where the cannon is lit, and the cannon fired."
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Ungrammatical, confusing sentence",
+        "quote": "What life had been denied them",
+        "rewriteHint": "Life did not let them be together. I wish death could give them that."
+      }
+    ],
+    "mustKeep": [
+      "Truls",
+      "Borghild",
+      "Syvert Stein",
+      "Truls plays wildly and Borghild cries",
+      "Syvert attacks Truls",
+      "The violin hits the cannon and it fires",
+      "Borghild is wounded",
+      "Truls takes her and jumps into the fjord",
+      "Neither returns",
+      "Narrator's final wish"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new idioms"
+    ],
+    "summary": "Clear, dramatic B2. Make the cannon explosion easier to follow and repair the broken final sentence. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.040Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

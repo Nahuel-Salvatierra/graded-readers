@@ -9,12 +9,59 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A young horse is sold to a kind old gentleman, Mr. Thoroughgood, who buys him for five pounds to nurse him back to health.",
-    "checkedAt": "2026-12-30T13:48:59.878Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "The seller's speech has no opening quotation mark, so the speaker is unclear.",
+        "quote": "The young gentleman is a very knowledgeable person",
+        "rewriteHint": "\"The young gentleman knows a lot, sir...\""
+      },
+      {
+        "index": 58,
+        "ok": false,
+        "issue": "The seller seems to count out money and hand it over, when the buyer pays.",
+        "quote": "the man started to count out the money",
+        "rewriteHint": "The old gentleman counted out the money and gave it to the man."
+      },
+      {
+        "index": 67,
+        "ok": false,
+        "issue": "Willie is the grandson, not the son.",
+        "quote": "Mr. Thoroughgood's son, Willie",
+        "rewriteHint": "Mr. Thoroughgood's grandson, Willie"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 50,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "poor horses and sellers at the fair",
+      "the farmer and his grandson Willie",
+      "the seller praises the horse",
+      "the farmer checks legs, mouth and trot",
+      "Jack is bought for five pounds",
+      "the meadow",
+      "Mr. Thoroughgood gives Willie charge of Jack",
+      "Willie calls him Old Crony"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "keep Willie as the grandson",
+      "do not add new events",
+      "no new idioms"
+    ],
+    "summary": "The language fits B2 and the sale scene is engaging, but a speech is missing its quotation marks, the payment moment mixes up who does what, and Willie is called Mr. Thoroughgood's son although he is the grandson. Fix these three points.",
+    "checkedAt": "2026-12-30T17:04:37.895Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

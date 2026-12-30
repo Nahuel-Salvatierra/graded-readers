@@ -14,12 +14,78 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 65,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A woman, Maria, is being watched by a caregiver who is trying to determine if Maria is sane or suffering from a mental illness.",
-    "checkedAt": "2026-12-30T09:01:07.129Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Unclear meaning, and 'solemnity' is above B2.",
+        "quote": "I've been taught to behave like this",
+        "rewriteHint": "Say 'Life has taught me to be patient,' she said seriously."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Unclear who the woman with the inherited illness is.",
+        "quote": "the woman's illness was inherited",
+        "rewriteHint": "Say 'She was told that Maria's illness ran in her family'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Unclear logic and wording.",
+        "quote": "her good periods made her more trouble",
+        "rewriteHint": "Say 'because after calm periods her attacks were worse'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The reader cannot tell if this is about Maria or the attendant.",
+        "quote": "Maria had learned to look out for herself",
+        "rewriteHint": "Say clearly that this paragraph describes the attendant's past, using her name."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Ambiguous 'she' in several clauses.",
+        "quote": "She didn't know what to make of Maria's words",
+        "rewriteHint": "Say 'The woman did not know what to think'."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Repeats the earlier description almost word for word.",
+        "quote": "was still making the bed and tidying the room",
+        "rewriteHint": "Delete the repeated paragraph."
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Maria",
+      "the woman attendant",
+      "she tells Maria to eat",
+      "Maria says she is grieving, not mad",
+      "Maria eats a little and watches the woman",
+      "she asks the woman to visit often",
+      "only the family's doctor may see her",
+      "madness is said to be inherited",
+      "Maria tells her story",
+      "the woman is interested but suspicious"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new plot events",
+      "make clear who 'she' is",
+      "do not repeat paragraphs"
+    ],
+    "summary": "The dialogue is clear and suits B2. The second half is confusing: it is unclear whose illness is inherited, who 'she' is in several sentences, and what Maria was 'taught'. The last two paragraphs also repeat each other. Keep the opening conversation as it is.",
+    "checkedAt": "2026-12-30T17:04:37.603Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

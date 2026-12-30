@@ -14,12 +14,71 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 64,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Judge Driscoll has a severe reaction to learning that his nephew Tom won a court case against a twin, which challenges his family's honor and reputation.",
-    "checkedAt": "2026-12-30T12:16:59.277Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'They're just using the word wrong' has an unclear subject and reference.",
+        "quote": "If someone is not a little bit cowardly, it's not fair to call them brave. They're just using the word wrong.",
+        "rewriteHint": "Calling a person with no fear at all 'brave' is a wrong use of the word."
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "'take a backseat' is an idiom.",
+        "quote": "your religion had to take a backseat",
+        "rewriteHint": "your religion had to come second"
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "It is not clear what truth this refers to, and the Judge was not on any stage; the events are missing.",
+        "quote": "The man had spoken the truth. The Judge sat in silence",
+        "rewriteHint": "The man explained that Luigi had kicked Tom off the stage at the meeting."
+      },
+      {
+        "index": 49,
+        "ok": false,
+        "issue": "'hasty departure from the stage' and Tom 'running away' do not match being kicked, and contradict the later pride.",
+        "quote": "thinking about Tom's hasty departure from the stage",
+        "rewriteHint": "thinking about Tom flying off the stage after the kick"
+      },
+      {
+        "index": 57,
+        "ok": false,
+        "issue": "'Tom won the case' with 'Actually' is confusing and does not show why this is shameful.",
+        "quote": "Actually, Tom won the case against the twin.",
+        "rewriteHint": "Tom took the twin to court, and he won the case."
+      }
+    ],
+    "mustKeep": [
+      "Judge Driscoll",
+      "Pembroke Howard",
+      "Flea comparison about courage",
+      "Old Virginia families and their code of honor",
+      "Fishing trip and return in the skiff",
+      "News that a twin kicked Tom",
+      "The Judge is proud, expecting Tom to fight",
+      "Tom took the twin to court for assault and battery",
+      "The Judge collapses from shock",
+      "Howard sends the messenger away"
+    ],
+    "doNot": [
+      "Do not lengthen clear sentences",
+      "No poetic metaphors",
+      "Do not change the plot",
+      "Do not remove the code of honor explanation"
+    ],
+    "summary": "Vocabulary and sentences are mostly B2, but the story has serious clarity problems: the heading is just a fragment, the man's report is followed by 'The man had spoken the truth' without any account of what happened, 'Tom taking charge' and 'Tom won the case against the twin' contradict the events (Tom took the twin to court, which shames the Judge). Make the sequence clear: Tom was kicked, he went to court, and the Judge is horrified that he did not challenge Luigi to a duel. Keep the flea comp",
+    "checkedAt": "2026-12-30T17:04:37.558Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

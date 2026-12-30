@@ -14,12 +14,69 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Joe testifies against a man who mistreated horses, and the man is arrested, but the household is soon disrupted by the mistress's illness and the master's decision to leave England.",
-    "checkedAt": "2026-12-30T13:11:53.714Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'his feet' and 'him' seem to mean Joe, not the horse",
+        "quote": "John had taken the time to clean out his feet",
+        "rewriteHint": "John had taken the time to clean my feet and rub me down"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Illogical: the narrator is in the stable",
+        "quote": "We didn't hear anything from the stable for a while",
+        "rewriteHint": "In the stable, we heard no news for a while"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'county magistrate' is hard",
+        "quote": "the master was a county magistrate",
+        "rewriteHint": "the master was also a local judge"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'put down' may be misread",
+        "quote": "he would be put down and buried",
+        "rewriteHint": "he would be killed painlessly and buried"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Joe",
+      "John",
+      "the carter is arrested",
+      "Joe gives evidence",
+      "three happy years",
+      "mistress's illness and move abroad",
+      "Miss Jessie and Flora leave",
+      "Ginger and Beauty sold to the Earl of W----",
+      "Merrylegs goes to the vicar",
+      "John's plan to work with young horses",
+      "the man in London"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no extra idioms",
+      "keep names consistent"
+    ],
+    "summary": "Mostly clear B2 narrative. The opening confuses Joe with the horse, and a few sentences are unclear. Fix those and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.857Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

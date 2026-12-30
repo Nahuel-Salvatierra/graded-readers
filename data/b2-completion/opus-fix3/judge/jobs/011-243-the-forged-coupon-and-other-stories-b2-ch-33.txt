@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 1 (17/19)
+
+TEXT:
+A boy stepped out of the house and was beaten and driven back inside. The people inside started discussing what to do, but couldn't agree.
+
+"We must accept whatever is done to us, and not fight back," the tailor said.
+
+Chouev answered that if they did that, they would all be beaten to death. He grabbed a poker, the metal bar used for the fire, and went out of the house. "Come on!" he shouted. "Let's follow the law of Moses!" He meant the old law of "an eye for an eye". He attacked the peasants and knocked out one man's eye. Meanwhile, all the others managed to slip out of his house and make their way home.
+
+Chouev was put in prison, charged with turning people against the government and insulting religion.
+
+Two years before these events, a strong and attractive young woman named Katia Turchaninova, with an Eastern appearance, came to St. Petersburg from the Don military settlements. She had come to study at the university college for women. In the city she met a student named Turin, the son of a district governor from the Simbirsk province, and fell in love with him.
+
+However, this was not an ordinary kind of love, and she had no wish to become his wife and the mother of his children. He was a dear comrade to her. What joined them most was their shared spirit of rebellion. They hated not only the existing forms of government but also everyone who represented that government. They also both felt that they were better than their enemies in education, intelligence, and morals.
+
+Katia was a gifted student, with a good memory that helped her to learn her lessons easily. She did well in her exams and also read all the newest books. She was certain that she was not meant to have and raise children, and she even thought of such a life with disgust and contempt. She believed that destiny had chosen her to destroy the present government, which was holding back the best abilities of the nation. She would then show the people a better way of life, which she had learned about from the latest foreign writers.
+
+Katia was a good-looking woman, although a little on the plump side. She had a good complexion, shiny black eyes, and thick black hair. Men often had strong feelings for her, but she neither wanted these feelings nor had time to return them. She was too busy spreading her political ideas, which mostly meant just talking. Still, she was not unhappy to be admired. She did not dress too smartly, but she took care of her appearance. She liked admiration because it gave her the chance to show how little she cared about something that other women valued so much.
+
+Katia had strong opinions about how to fight against the government. She went further than most of her comrades, including her friend Turin. She taught that any means were justified in this struggle, even murder. And yet, despite her revolutionary ideas, Katia was a very kind girl at heart. She was ready to sacrifice herself for the happiness of other people, and she was truly pleased when she could do something kind for anyone, whether it was a child, an elderly person, or an animal.
+
+In the summer, Katia went to stay with a friend who was a schoolteacher in a small town on the Volga River. Turin lived near that town, on his father's estate. He often came to see the two young women. They gave each other books to read and had long discussions, sharing their anger about the state of the country. The district doctor, a friend of theirs, would also join them on many occasions.
+
+The Turin estate was near the Liventsov estate, which was managed by Peter Nikolaevich Sventizky. Soon after Peter Nikolaevich had settled there and started enforcing order, young Turin became interested in the peasants on the Liventsov estate. He had noticed that they were independent and determined to protect their rights. He often came to the village to talk to the men and explain his socialist ideas. Above all, he insisted that the land should belong to the whole nation.
+
+After Peter Nikolaevich had been murdered and the killers sent to trial, the revolutionary group in the small town was furious, and its members were not afraid to say so openly. During the trial, the authorities learned about Turin's visits to the village and about how he had been spreading his ideas among the students. The police searched his house and found a few revolutionary leaflets among his things. He was arrested and taken to a prison in St. Petersburg.

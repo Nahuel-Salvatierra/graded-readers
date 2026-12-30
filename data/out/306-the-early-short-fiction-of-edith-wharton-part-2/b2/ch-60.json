@@ -9,12 +9,50 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 80,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Death rejects the supplicants' plea, offering only sleep for sale, and nothing more, in the city of Chartres.",
-    "checkedAt": "2026-12-30T08:58:01.758Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Slightly unclear what is being carried.",
+        "quote": "why we've been given so much to carry",
+        "rewriteHint": "why life has given us so many problems"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Heading of another section left at the end.",
+        "quote": "CHARTRES.",
+        "rewriteHint": "Delete it."
+      }
+    ],
+    "mustKeep": [
+      "The speakers come to Death's door with their life experience",
+      "They want to buy something from Death",
+      "Death refuses",
+      "Death says they can only buy sleep"
+    ],
+    "doNot": [
+      "do not add new metaphors",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Clear B2 text with a simple dialogue. Remove the stray heading 'CHARTRES.' and make the idea of buying from Death a little clearer. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.115Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

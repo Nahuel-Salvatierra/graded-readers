@@ -14,12 +14,47 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 70,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A wolf pack discovers a human baby, a man's cub, who is being protected by the pack's mother, Raksha, from the tiger Shere Khan.",
-    "checkedAt": "2026-12-30T10:49:55.838Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Wrong and confusing: the original idea is that animals who eat humans become weak and lose their teeth.",
+        "quote": "humans who eat other humans become weak",
+        "rewriteHint": "Say 'animals that eat humans become sick and lose their teeth.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Repetitive wording.",
+        "quote": "The fool has been foolish enough",
+        "rewriteHint": "Say 'The fool was silly enough'."
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'Checked himself mid-leap' is hard.",
+        "quote": "the wolf checked himself mid-leap",
+        "rewriteHint": "Say 'the wolf tried to stop in the middle of his jump.'"
+      }
+    ],
+    "mustKeep": [
+      "The Jungle Law about not killing humans",
+      "Shere Khan burns his feet at a woodcutter's fire",
+      "Father Wolf finds a naked man's cub",
+      "Mother Wolf takes the baby among her cubs",
+      "Shere Khan demands the child",
+      "Mother Wolf, called Raksha, defends him"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Lively and mostly B2. There is one clear content error (it is animals that eat humans that lose their teeth, not humans who eat humans) and a few awkward phrases. Fix these and leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.732Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

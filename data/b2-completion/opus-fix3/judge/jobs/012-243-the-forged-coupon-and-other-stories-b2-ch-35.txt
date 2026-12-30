@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 1 (19/19)
+
+TEXT:
+Maria Semenovna felt a bit scared at first. But once she was inside the house, she gave her father and her nephew Fedia the presents she had brought, and patted the dog Treasure, who was whining with joy, and she forgot about her fears. She handed over the money to her father and got to work, as there was always plenty to do.
+
+The man she had met face to face was Stepan.
+
+After killing the innkeeper, he hadn't returned to town. It was strange, but he wasn't sorry about committing the murder. He kept thinking about the murdered man over and over again the next day. He enjoyed the memory of having done it so skillfully and cleverly that no one would ever discover it, and so nothing would stop him from killing other people in the same way. Sitting in the pub, having his tea, he looked around at the people and thought about how he could murder them too.
+
+In the evening, he went to the house of a carter, a man from his village who drove a cart for a living, to spend the night there. The carter wasn't home, so Stepan said he would wait for him and started talking to the carter's wife. But when she moved to the stove and turned her back on him, the idea came into his mind to kill her. At first, he was surprised at himself, and he shook his head, but the next moment he grabbed the knife he had hidden in his boot, knocked the woman down, and cut her throat. When the children started screaming, he killed them too and went away.
+
+He didn't look for another place to spend the night, but left the town at once. In a village some distance away, he went to the inn and slept there. The next day, he returned to the district town, and there he overheard Maria Semenovna talking to the schoolmaster in the street. The way she looked at him frightened him, but he still decided to get into her house secretly and steal the money she had received.
+
+When night fell, he broke the lock and entered the house. The first person to hear his footsteps was the younger daughter, the married one. She screamed. Stepan stabbed her right away with his knife. Her husband woke up and attacked Stepan, grabbing his throat and struggling desperately. But Stepan was the stronger man and overpowered him. After killing him, Stepan, excited from the long fight, stepped into the next room, which was behind a thin wall. That was Maria Semenovna's bedroom. She sat up in bed, looked at Stepan with her mild, frightened eyes, and crossed herself.
+
+Once again, her look scared Stepan. He looked down.
+
+"Where's your money?" he asked, without raising his face.
+
+She didn't answer.
+
+"Where's the money?" Stepan asked again, showing her his knife.
+
+"How can you...," she said.
+
+"You'll see how," Stepan replied.
+
+He came close to her, to grab her hands and stop her from struggling, but she didn't even try to lift her arms or resist. She pressed her hands to her chest and sighed heavily.
+
+"Oh, what a great sin!" she cried. "How can you! Have mercy on yourself. To destroy someone's soul... and worse, your own!"
+
+Stepan couldn't bear her voice any longer, and he cut her throat with his knife. "Stop that talk!" he said. She fell back with a hoarse cry, and the pillow was stained with blood.
+
+He turned away and went through the rooms to gather everything he thought was worth taking. He tied the most valuable things together in a bundle, lit a cigarette, sat down for a while, brushed his clothes, and left the house.
+
+He thought this murder wouldn't matter to him more than the others he'd committed before. But before he could find a place to stay for the night, he suddenly felt so exhausted that he couldn't walk any further. He stepped down into the gutter at the side of the road and lay there for the rest of the night, and the next day, and the next night.

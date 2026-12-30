@@ -14,12 +14,91 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Thuvia of Ptarth is accosted by her suitor Astok, but is rescued by Carthoris, the son of John Carter, Warlord of Mars.",
-    "checkedAt": "2026-12-30T09:50:12.674Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'Sacrilegious' and 'profanation' are far above B2.",
+        "quote": "This was a sacrilegious act, a profanation",
+        "rewriteHint": "This was a terrible crime against something holy"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'Muttered incoherently' is hard.",
+        "quote": "Astok muttered incoherently",
+        "rewriteHint": "Astok said something that nobody could understand"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'Calot' is an unexplained insult.",
+        "quote": "\"Calot!\" she exclaimed",
+        "rewriteHint": "\"You dog!\" she shouted"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Very long sentence with several participle phrases.",
+        "quote": "A dozen guardsmen came racing across the red grass, their long-swords glinting",
+        "rewriteHint": "Split it: A dozen guards ran across the red grass. Their swords shone in the sun..."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Confusing comparison about skin and races.",
+        "quote": "the copper color that marks the red men of Mars from the other dying planet's races",
+        "rewriteHint": "His skin was only a little red, unlike the other red men of Mars."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Heavy and complex phrasing.",
+        "quote": "depositing him in a crumpled heap within the center of the pimalia bush",
+        "rewriteHint": "and he fell into the middle of a flowering bush"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Archaic structure.",
+        "quote": "and what less could one expect of the son of such a father?",
+        "rewriteHint": "I would expect nothing less from your father's son."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Formal phrase far above B2.",
+        "quote": "he's forfeited all claim on my consideration",
+        "rewriteHint": "he has lost all my respect"
+      }
+    ],
+    "mustKeep": [
+      "Thuvia of Ptarth, daughter of Thuvan Dihn",
+      "Astok, Prince of Dusar",
+      "Astok declares his love and grabs Thuvia",
+      "Touching a royal woman is a serious crime",
+      "Thuvia hits him and calls the guards",
+      "Carthoris of Helium arrives first and knocks Astok down",
+      "Carthoris is the son of John Carter and Dejah Thoris",
+      "Carthoris offers to punish Astok",
+      "Thuvia says only her father can judge Astok"
+    ],
+    "doNot": [
+      "no archaic or formal phrases",
+      "do not lengthen OK sentences",
+      "split very long sentences",
+      "do not change the plot"
+    ],
+    "summary": "The action is easy to follow, but several sentences use C1-C2 or archaic language (profanation, forfeited all claim on my consideration, what could one expect) and some are very long or confusing. Simplify these and explain Martian words from context. Keep the simple dialogue.",
+    "checkedAt": "2026-12-30T17:04:38.121Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

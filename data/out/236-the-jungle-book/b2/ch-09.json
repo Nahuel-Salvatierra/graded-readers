@@ -18,12 +18,71 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 38,
+    "verdict": "fail",
     "passesUsed": 1,
-    "summary": "Mowgli, now considered a man, says goodbye to his jungle family and sets out to meet the mysterious things called men, determined to avenge his expulsion.",
-    "checkedAt": "2026-12-30T10:56:54.427Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Wrong speaker: it is Mowgli who speaks to Shere Khan.",
+        "quote": "The tiger, Shere Khan, sneered at Mowgli",
+        "rewriteHint": "Say 'Mowgli spoke to Shere Khan with scorn.'"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Attributes to Shere Khan the idea of wearing his own hide; meaning is destroyed.",
+        "quote": "You're a jungle cat, Mowgli",
+        "rewriteHint": "Say 'Go now, jungle cat! When I next come to the Council Rock, I will have your skin on my head.'"
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "It is unclear who asks; 'Mowgli asked' follows his own crying with repeated questions.",
+        "quote": "\"What's wrong? What's wrong?\" Mowgli asked",
+        "rewriteHint": "Say 'What is happening to me?' Mowgli asked."
+      },
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "Sudden song with no introduction, with repeated 'Once, twice, and again'.",
+        "quote": "The Sambhur's loud call echoed",
+        "rewriteHint": "Cut the song or introduce it as a hunting song."
+      },
+      {
+        "index": 57,
+        "ok": false,
+        "issue": "'Give tongue to it' is archaic and unclear.",
+        "quote": "Give tongue to it!",
+        "rewriteHint": "Delete or say 'Shout!'"
+      },
+      {
+        "index": 62,
+        "ok": false,
+        "issue": "Start of a new story with rare words such as 'bullock', 'toss' and 'gore'.",
+        "quote": "a heavy-browed sambhur can gore you",
+        "rewriteHint": "Say 'a strong deer can hurt you with its horns', or cut the poem."
+      }
+    ],
+    "mustKeep": [
+      "Mowgli threatens Shere Khan and spares Akela",
+      "The wolves run from the fire",
+      "Mowgli cries for the first time",
+      "Bagheera explains tears",
+      "Farewell to Mother Wolf, Father Wolf and the cubs",
+      "Mowgli promises to hang Shere Khan's hide on Council Rock",
+      "He goes down to meet men"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no poetic metaphors",
+      "do not add new verses"
+    ],
+    "summary": "A serious speaker error at the start gives Mowgli's words to Shere Khan, so the scene means the opposite of the story. The end adds unrelated songs and the start of a new story that are very hard to understand. Rewrite the opening speech with the correct speaker and cut or simplify the poems.",
+    "checkedAt": "2026-12-30T17:04:37.739Z",
+    "judgeModel": "claude-sonnet-5-6",
+    "failCount": 1,
     "rewriteCount": 1
   }
 }

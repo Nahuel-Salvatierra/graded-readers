@@ -14,12 +14,68 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 70,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Darnford and Maria try to uncover the truth about his inheritance, but their plans are disrupted by a lawsuit and societal pressures on Maria's reputation.",
-    "checkedAt": "2026-12-30T09:45:44.835Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'Notes' is unclear",
+        "quote": "She regretted giving up the notes",
+        "rewriteHint": "She regretted returning the false bills."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Very confusing sentence",
+        "quote": "everyone thought they were using their marriage as a way to hide",
+        "rewriteHint": "Some other women, who used marriage to hide their own secrets, kept away from her."
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "Abstract comparison",
+        "quote": "like buds full of joy and happiness",
+        "rewriteHint": "Real feelings are full of joy, but they can change."
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Long metaphor, hard to follow",
+        "quote": "like a garden full of beautiful flowers",
+        "rewriteHint": "Such dreams are attractive, but too much of them stops us enjoying life."
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Long image of a lake and valley",
+        "quote": "stuck on one side of a lake",
+        "rewriteHint": "We often want a better life but are afraid to take risks."
+      }
+    ],
+    "mustKeep": [
+      "The reason for Darnford's confinement and his inheritance",
+      "The plan to go to Paris with Jemima",
+      "Mr. Venables' lawsuit against Darnford",
+      "Darnford leaves and Maria stays",
+      "Friends reject Maria",
+      "Society accepts women who pretend",
+      "Maria's growing understanding and remaining doubts"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No poetic metaphors",
+      "No idioms",
+      "Do not add new events"
+    ],
+    "summary": "The plot paragraphs are clear B2. The reflective paragraphs about happiness and imagination are abstract and full of comparisons, and one sentence about the women who avoid Maria is confusing. Simplify these and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.658Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

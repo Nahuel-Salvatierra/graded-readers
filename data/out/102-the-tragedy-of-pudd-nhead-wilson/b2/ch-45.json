@@ -18,12 +18,79 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Tom's mother Roxana devises a plan to keep Tom out of trouble by having him work hard and behave well to avoid losing their inheritance.",
-    "checkedAt": "2026-12-30T12:24:49.105Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'George' is an old exclamation that looks like a name, and 'he' has no clear reference.",
+        "quote": "George, so close to getting out of this trouble",
+        "rewriteHint": "Oh no, I was so close to getting out of this trouble, but she will probably sell me to a slave trader."
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "'sweeten up' is informal slang.",
+        "quote": "sweeten up old Aunt Pratt",
+        "rewriteHint": "be very nice to old Aunt Pratt"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "'those people' has not been introduced.",
+        "quote": "Then you'll make a deal with those people.",
+        "rewriteHint": "Then you'll make a deal with the people you owe money to."
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "The answer is about how long the money lasts for interest, which is unclear.",
+        "quote": "five or six months to pay the interest",
+        "rewriteHint": "I think the money can pay the interest for five or six months."
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "The sentence is left unfinished and then repeated.",
+        "quote": "She said gravely,",
+        "rewriteHint": "Delete it and keep 'Roxana's expression was stern...'"
+      },
+      {
+        "index": 51,
+        "ok": false,
+        "issue": "Missing closing quotation mark, so speech and narration are mixed.",
+        "quote": "and I'll prove it. She paused",
+        "rewriteHint": "Close the quotation after 'I'll prove it.'"
+      }
+    ],
+    "mustKeep": [
+      "Tom",
+      "Roxana",
+      "The will was torn up and then made again",
+      "Tom's debts are bigger than his money",
+      "Tom fears being sold to a slave trader",
+      "Tom must behave perfectly and please Aunt Pratt",
+      "Tom will go to St. Louis and pay creditors ten percent a month",
+      "No stealing, bad company, drinking or gambling",
+      "Roxy will follow him and will reveal he is a slave if he fails",
+      "Her use of the name Chambers",
+      "Tom promises to reform"
+    ],
+    "doNot": [
+      "Do not lengthen clear sentences",
+      "No new idioms",
+      "Do not soften Roxy's threat",
+      "Do not add events"
+    ],
+    "summary": "Most of the dialogue is clear B2. Fix the broken passages: the unfinished 'She said gravely,' followed by a repeated introduction, missing closing quotation marks, the confusing opening thought, the unclear plan with 'those people', and the contradictory line about paying interest. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.569Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

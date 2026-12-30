@@ -14,12 +14,41 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 70,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The cavalry officers care for and train the horses, who then perform beautifully in musical routines to traditional songs.",
-    "checkedAt": "2026-12-30T11:47:29.226Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Unclear what 'Stables' and 'Water' are",
+        "quote": "cavalry songs \"Stables\" and \"Water\"",
+        "rewriteHint": "Say 'the army calls for stable time and water time'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'They' has no clear referent",
+        "quote": "They give us food, care for us",
+        "rewriteHint": "Say 'Our soldiers give us food'."
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Lancers, Hussars, Dragoons",
+      "'Stables' and 'Water'",
+      "Bonnie Dundee",
+      "cavalry horse speaker"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Short and mostly clear. The speaker (a horse) and the song names could be made clearer; nothing else needs changing.",
+    "checkedAt": "2026-12-30T17:04:37.795Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

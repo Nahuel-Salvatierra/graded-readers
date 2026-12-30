@@ -14,12 +14,59 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 63,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Thuvia of Ptarth navigates treacherous landscapes and encounters various dangers, including a banth-god and rival warriors, while searching for her lost love, Carthoris.",
-    "checkedAt": "2026-12-30T10:29:45.919Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'Lothar' is the city; the man is Jav.",
+        "quote": "Although Lothar tried to stand between Thuvia",
+        "rewriteHint": "Although Jav tried to put Thuvia between himself and the banth"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Same wrong name.",
+        "quote": "Lothar let out a blood-curdling scream",
+        "rewriteHint": "Jav let out a terrible scream"
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "Sudden jump in time confuses the reader.",
+        "quote": "When Carthoris finally found her, only to be attacked",
+        "rewriteHint": "Later, when Carthoris finally found her and was attacked by a green warrior, ..."
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "'Metal armor on their belts' does not explain why she lost hope.",
+        "quote": "when she saw the metal armor on their belts",
+        "rewriteHint": "when she saw the Dusar badges on their harnesses"
+      }
+    ],
+    "mustKeep": [
+      "Thuvia of Ptarth",
+      "Komal attacks and kills Jav",
+      "Thuvia looks for the tunnel",
+      "she misses Carthoris",
+      "her doubts about Kulan Tith",
+      "she heads to Aaanthor",
+      "red warriors take her",
+      "Komal is dead",
+      "Astok, Prince of Dusar, is her captor"
+    ],
+    "doNot": [
+      "use correct character names",
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not add new plot events"
+    ],
+    "summary": "The character Jav is wrongly called 'Lothar', which is the city, and the story jumps to the later battle without a clear transition. Fix the name and mark the time change; leave the passages about Thuvia's feelings.",
+    "checkedAt": "2026-12-30T17:04:38.172Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

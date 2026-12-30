@@ -9,12 +9,71 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 57,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Carthoris and Thuvia enter the city of Lothar, where they meet its inhabitants and learn that the city is surprisingly wealthy and well-defended despite being surrounded by the Torquasian horde.",
-    "checkedAt": "2026-12-30T10:08:48.320Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'He seemed to stir her out of her trance' is confusing; no trance was mentioned.",
+        "quote": "he seemed to stir her out of her trance-like state",
+        "rewriteHint": "When Carthoris looked at Thuvia, she seemed to wake from her thoughts."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Unclear who is drawing whom and why.",
+        "quote": "something deep inside her was drawing him in",
+        "rewriteHint": "Carthoris felt that she wanted to be close to him."
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "The meaning of 'before the time of these gates' is unclear.",
+        "quote": "Even cities like ancient Aaanthor were built by people",
+        "rewriteHint": "These gates were even older than the ancient city of Aaanthor."
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Exact duplicate of the earlier exchange about the north-east.",
+        "quote": "Carthoris pointed towards the north-east.",
+        "rewriteHint": "Delete the repeated block."
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "'Wiped out all the other races and only left their own people' does not make sense in context.",
+        "quote": "they wiped out all the other races and only left their own",
+        "rewriteHint": "we believe they have killed all the other peoples."
+      },
+      {
+        "index": 32,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Carthoris",
+      "Thuvia",
+      "the round rolling gate of Lothar",
+      "a fair-skinned, auburn-haired man on the wall",
+      "Carthoris introduces himself as son of John Carter and Dejah Thoris",
+      "the Lotharian knows nothing beyond the valley",
+      "they are let into the rich city",
+      "no soldiers or armed citizens are visible",
+      "Carthoris asks about the bowmen",
+      "the man points down the avenue"
+    ],
+    "doNot": [
+      "do not repeat paragraphs",
+      "do not lengthen OK sentences",
+      "no contradictions",
+      "no idioms"
+    ],
+    "summary": "A whole block of dialogue is duplicated, and several sentences are confusing or illogical. Delete the duplicate and clarify the sentences about the old gates and the green hordes. The description of the city is fine.",
+    "checkedAt": "2026-12-30T17:04:38.147Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

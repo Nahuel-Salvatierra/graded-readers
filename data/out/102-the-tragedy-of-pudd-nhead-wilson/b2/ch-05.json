@@ -9,12 +9,47 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 55,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Adam's temptation by the forbidden apple was driven by his desire for something he shouldn't have, rather than the apple itself.",
-    "checkedAt": "2026-12-30T11:50:48.026Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "The conclusion is unclear and does not follow.",
+        "quote": "he shouldn't have been tempted by the serpent",
+        "rewriteHint": "Say: The mistake was not forbidding the serpent; then Adam would have eaten the serpent instead."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "The message is missing; the text ends after a colon.",
+        "quote": "with a simple message:",
+        "rewriteHint": "Add the words on the sign, for example: David Wilson, Lawyer."
+      }
+    ],
+    "mustKeep": [
+      "Adam wanted the apple only because it was forbidden",
+      "the serpent",
+      "Pudd'nhead Wilson buys a small house",
+      "house next to Judge Driscoll's",
+      "Wilson opens an office and puts up a sign"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no unfinished sentences"
+    ],
+    "summary": "Vocabulary is fine, but the text stops before the sign's message, so the ending is broken. The conclusion of the Adam paragraph is also unclear. Fix these two points and leave the description of the house as it is.",
+    "checkedAt": "2026-12-30T17:04:37.524Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

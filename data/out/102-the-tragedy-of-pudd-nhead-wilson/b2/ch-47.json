@@ -9,12 +9,79 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Tom discovers that Wilson's plan to catch the thief has failed because there is no knife to be caught, and suspects that the strangers are pretending to be the prince's friends.",
-    "checkedAt": "2026-12-30T12:26:40.279Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "'gave her verdict' is unclear because her answer is not told.",
+        "quote": "She thought about it and gave her verdict.",
+        "rewriteHint": "She thought about it and told him her idea."
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "Unclear and unfinished explanation of the hypothetical case.",
+        "quote": "it will give me a starting point to work from",
+        "rewriteHint": "but I want to use it to test an idea"
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "'By Jackson' is an old exclamation that looks like a name.",
+        "quote": "By Jackson, he's got you",
+        "rewriteHint": "Wow, he's got you"
+      },
+      {
+        "index": 61,
+        "ok": false,
+        "issue": "'for a thousand dollars--if I had it' is a confusing bet expression.",
+        "quote": "Tom's right, for a thousand dollars--if I had it.",
+        "rewriteHint": "I would bet a thousand dollars that Tom is right, if I had the money."
+      },
+      {
+        "index": 65,
+        "ok": false,
+        "issue": "Repeated: the same thought appears again in the next paragraph.",
+        "quote": "He threw that idea out. Tom replied:",
+        "rewriteHint": "Keep only one version of Wilson's doubt."
+      },
+      {
+        "index": 69,
+        "ok": false,
+        "issue": "Garbled and repetitive question.",
+        "quote": "Is it nothing to them to pretend to be the prince's friends, without spending a penny?",
+        "rewriteHint": "They can say they are a prince's friends and impress this small town with big rewards, and it costs them nothing."
+      }
+    ],
+    "mustKeep": [
+      "Tom",
+      "Wilson",
+      "Blake",
+      "No one has claimed the rewards",
+      "Wilson promised to catch the thief in three days",
+      "Tom asked Roxana for help with a made-up story",
+      "Five hundred dollar rewards for knife and thief",
+      "A trap through the pawnbrokers",
+      "Tom says the knife does not exist or the twins still have it",
+      "Angelo drew the knife quickly",
+      "Wilson begins to doubt"
+    ],
+    "doNot": [
+      "Do not repeat paragraphs",
+      "Do not lengthen clear sentences",
+      "No idioms",
+      "Do not add events"
+    ],
+    "summary": "Short dialogue lines are fine for B2, but there are repeated and confused passages: Wilson's doubt about the strangers is told twice, the scene about testing Roxana's answer is unclear, and Tom's final speech about what the twins gain is garbled. Delete the repetition and clarify these parts.",
+    "checkedAt": "2026-12-30T17:04:37.572Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

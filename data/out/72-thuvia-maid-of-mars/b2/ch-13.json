@@ -18,12 +18,76 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Thuvia, a captive, is brought to a deserted city on Mars, where she is kept confined and eventually led out to a plaza, unaware of her captors' true intentions.",
-    "checkedAt": "2026-12-30T09:59:26.836Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'A testament to' is advanced and adds little.",
+        "quote": "a testament to the planet's rich history",
+        "rewriteHint": "which showed that the planet had a long history"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Unclear and unnatural warning.",
+        "quote": "it will go terribly wrong – worse than death",
+        "rewriteHint": "something worse than death will happen to you"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Nonsense: the city cannot be haunted by living believers.",
+        "quote": "The city was said to be haunted by many Martians who believed in an old superstition.",
+        "rewriteHint": "Many Martians believed an old superstition about such cities."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Unclear what 'its' refers to and awkward wording.",
+        "quote": "spotted her during its nighttime wanderings",
+        "rewriteHint": "saw her while it was walking around at night"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'Jed' and 'incubator' are not explained.",
+        "quote": "Thar Ban, a jed among the people of Torquas",
+        "rewriteHint": "Thar Ban, a chief of the green people of Torquas"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "He rides a thoat, not a horse, and the sentence repeats the previous paragraph.",
+        "quote": "He had been riding through the night, and his horse was tired.",
+        "rewriteHint": "Delete the repetition, or say his thoat was tired."
+      }
+    ],
+    "mustKeep": [
+      "Thuvia's captors now wear Helium's emblem",
+      "They take her to a dead city",
+      "She waits two days in a palace",
+      "The captors want to lure someone to land",
+      "They leave Thuvia in the plaza and threaten her",
+      "She fears the great white apes",
+      "She hears a noise by a stone pillar",
+      "Thar Ban of Torquas rides towards Aaanthor after a raid"
+    ],
+    "doNot": [
+      "do not repeat information",
+      "no literary or archaic words",
+      "do not lengthen OK sentences",
+      "do not reveal more of the plot"
+    ],
+    "summary": "Much of the text is readable, but there are nonsense and wrong sentences (the city 'haunted by Martians', Thar Ban's 'horse' instead of a thoat), repetition at the end, and several advanced words. Fix these and keep the clear narrative parts.",
+    "checkedAt": "2026-12-30T17:04:38.135Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

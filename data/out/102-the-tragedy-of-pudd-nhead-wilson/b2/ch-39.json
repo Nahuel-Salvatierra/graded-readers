@@ -9,12 +9,65 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 55,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Tom visits Pudd'nhead Wilson, who tries to understand and offer advice on Tom's troubles, which seem to be related to his uncle and a court case.",
-    "checkedAt": "2026-12-30T12:19:28.150Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "The exchange is broken: Wilson's question about Rowena, Tom's answer and Wilson's thought are mixed together.",
+        "quote": "Thrown you out? No, but the old man has,\" Wilson thought to himself.",
+        "rewriteHint": "'Has Rowena - left you?' 'No, but the old man has,' said Tom. Wilson thought to himself, 'The Judge must have discovered something new.'"
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "Very long, repetitive and mixes tenses.",
+        "quote": "why he didn't think of that last night, for one thing, and why he let you take this matter to a court of law",
+        "rewriteHint": "Split it: 'Why didn't he think of a duel last night? And why did he let you go to court?'"
+      },
+      {
+        "index": 55,
+        "ok": false,
+        "issue": "Tom's explanation is incoherent: the clauses do not connect logically.",
+        "quote": "if I got the twins into trouble, I never thought they'd just get a small fine for something so outrageous",
+        "rewriteHint": "I wanted the twins to get into serious trouble, so my uncle would not allow a duel with criminals. I never thought they would only get a small fine."
+      },
+      {
+        "index": 72,
+        "ok": false,
+        "issue": "Illogical: 'he's been making you fight' is followed by scolding with no transition.",
+        "quote": "Well, he's been making you fight the Italian and you've refused.",
+        "rewriteHint": "So he wanted you to fight the Italian, and you refused!"
+      }
+    ],
+    "mustKeep": [
+      "Tom Driscoll",
+      "Pudd'nhead Wilson",
+      "Pudd'nhead Wilson's Calendar sayings",
+      "Tom walks past the haunted house and visits Wilson",
+      "Tom is miserable",
+      "The old man wanted Tom to challenge the Italian and Tom refused",
+      "The Judge was asleep and did not know about the court case",
+      "Wilson is ashamed of Tom for going to court",
+      "Wilson says he would have warned the Judge first",
+      "Tom calls Wilson the biggest fool",
+      "The will has been torn up again"
+    ],
+    "doNot": [
+      "Do not lengthen clear sentences",
+      "No new idioms",
+      "Keep the humour",
+      "Do not add events"
+    ],
+    "summary": "Most single sentences are B2, but key dialogue is garbled: the Rowena exchange mixes speech and thought, Tom's explanation about the court case makes no sense, and Wilson's line about the Italian is illogical. Fix these, explain or simplify the stock market joke if needed, and leave the clear narration alone.",
+    "checkedAt": "2026-12-30T17:04:37.561Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

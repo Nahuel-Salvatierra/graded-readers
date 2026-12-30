@@ -18,12 +18,70 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 57,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Roxy blackmails Tom into giving her money and confessing to his thievery, then reveals her true identity and her past relationship with Tom's father, a wealthy and respected man.",
-    "checkedAt": "2026-12-30T12:08:34.976Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Hard idiom.",
+        "quote": "call it lies and moonshine again",
+        "rewriteHint": "Say: if you call it a lie again."
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Unclear expression.",
+        "quote": "sent away enough stuff",
+        "rewriteHint": "Say: sold enough of the stolen things."
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "'Pension' is the wrong word here.",
+        "quote": "her share of the pension",
+        "rewriteHint": "Say: her share of the money."
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "Nonsense: Tom did not give Roxy a family; she gave these to him.",
+        "quote": "You took me in and gave me a good family",
+        "rewriteHint": "Say: I gave you a good family and a good name and made you a rich white gentleman."
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "Confused: Roxy is complaining about how he treated her.",
+        "quote": "made sure I knew I was a slave",
+        "rewriteHint": "Say: But you treated me badly and always reminded me that I was a slave."
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "Repetition.",
+        "quote": "her body shook with sobs",
+        "rewriteHint": "Say: Roxy began to cry."
+      }
+    ],
+    "mustKeep": [
+      "Roxy threatens to tell the Judge",
+      "her threat about writings is a bluff",
+      "Tom must give her half of fifty dollars a month",
+      "Tom is nearly three hundred dollars in debt",
+      "he has been stealing in disguise",
+      "she will visit the haunted house monthly",
+      "Tom's father was Colonel Cecil Burleigh Essex"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "make clear who did what to whom",
+      "no repeated words"
+    ],
+    "summary": "The money talk and the news about Tom's father are understandable, but Roxy's speech about hating him says the wrong people did the wrong things and cannot be understood. Rewrite that speech and tidy the long confession paragraph.",
+    "checkedAt": "2026-12-30T17:04:37.547Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

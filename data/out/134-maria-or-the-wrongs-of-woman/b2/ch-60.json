@@ -9,12 +9,97 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 42,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A judge rules that a woman's feelings are not a valid excuse for breaking her marriage vows, and she is eventually separated from her husband.",
-    "checkedAt": "2026-12-30T09:48:22.448Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Says the opposite of the intended meaning.",
+        "quote": "too many restrictions on divorce were necessary",
+        "rewriteHint": "'strict limits on divorce were necessary'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Grammar is broken and the meaning contradicts itself.",
+        "quote": "and that she might be entitled to a separation",
+        "rewriteHint": "Split: 'However, he did not think locking her up was right. She could get a separation only if she proved his adultery.'"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'Put into the hands of the court' while the husband gets some back is hard to follow.",
+        "quote": "while her husband will get some of his property back",
+        "rewriteHint": "Say who controls the money in one simple sentence."
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "The second scenario repeats the first one almost word for word, so the reader cannot see any difference.",
+        "quote": "The other possible scenario",
+        "rewriteHint": "Keep only the real differences, or merge the two paragraphs into one."
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "Sudden change to a new outline with no introduction.",
+        "quote": "Maria's husband sues her for damages",
+        "rewriteHint": "Add 'Another of the author's notes says:' before it."
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "'Becomes pregnant again' repeats the pregnancy just mentioned and confuses the order of events.",
+        "quote": "She becomes pregnant again",
+        "rewriteHint": "'This pregnancy ends in a miscarriage.'"
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "'Laudanum' is not explained.",
+        "quote": "she swallows laudanum",
+        "rewriteHint": "'she takes laudanum, a dangerous drug'"
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "'Mourning for its motherless existence' is literary and above B2.",
+        "quote": "mourning for its motherless existence",
+        "rewriteHint": "'crying because it has no mother'"
+      },
+      {
+        "index": 54,
+        "ok": false,
+        "issue": "'Behold' is archaic and 'violent vomiting follows' is abrupt.",
+        "quote": "Behold your child!",
+        "rewriteHint": "'Look, here is your child!' and 'Maria faints and then is very sick.'"
+      }
+    ],
+    "mustKeep": [
+      "judge rejects women's feelings as an excuse",
+      "husband locked Maria in a private asylum",
+      "editor: the story is unfinished",
+      "husband wins damages and goes abroad",
+      "lover is unfaithful",
+      "miscarriage",
+      "Maria takes laudanum",
+      "Jemima brings Maria's child"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "no poetic metaphors",
+      "do not invent an ending"
+    ],
+    "summary": "Single sentences are mostly readable, but the text as a whole is very confusing. The two 'possible scenarios' are almost identical, one sentence says the opposite of what it means, and the fragments at the end jump between events and repeat the pregnancy without marking that they are unfinished notes. Make the two versions distinct or join them, label the notes clearly and fix the hard words.",
+    "checkedAt": "2026-12-30T17:04:37.662Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -22,12 +22,57 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 55,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A woman who has died finds herself in a beautiful, peaceful landscape where she meets the Spirit of Life and reflects on her past life and what truly gives her a sense of wonder.",
-    "checkedAt": "2026-12-30T08:21:22.485Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "List of unfamiliar names is very hard to follow",
+        "quote": "Wallace was a spiritualist, and then there was St. George",
+        "rewriteHint": "Say 'I had read what some famous scientists thought about the soul.'"
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "Repeats the earlier exchange",
+        "quote": "The Spirit's words cut deep.",
+        "rewriteHint": "Delete the repeated question and answer and keep only the house description."
+      },
+      {
+        "index": 63,
+        "ok": false,
+        "issue": "Unclear question",
+        "quote": "what influenced those feelings of wonder",
+        "rewriteHint": "Delete it and keep the simpler question that follows."
+      },
+      {
+        "index": 64,
+        "ok": false,
+        "issue": "Repeated question",
+        "quote": "What makes you feel such a sense of wonder",
+        "rewriteHint": "Keep only one question."
+      }
+    ],
+    "mustKeep": [
+      "She arrives in a bright landscape after death",
+      "The Spirit of Life",
+      "She has never known the fullness of life",
+      "Her marriage was incomplete",
+      "A woman's nature is like a house with many rooms",
+      "Her husband stayed in the family room",
+      "He liked reading about trains and sports",
+      "Flowers, poetry, paintings, sunsets and the sea give her wonder"
+    ],
+    "doNot": [
+      "do not repeat dialogue",
+      "do not lengthen OK sentences",
+      "avoid unexplained names"
+    ],
+    "summary": "Language is mostly B2, but the dialogue about her marriage appears twice and the Spirit's next question is also repeated, which confuses the reader. Remove the repetitions and tidy the name-dropping of scientists. The house-with-rooms image is good.",
+    "checkedAt": "2026-12-30T17:04:38.070Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

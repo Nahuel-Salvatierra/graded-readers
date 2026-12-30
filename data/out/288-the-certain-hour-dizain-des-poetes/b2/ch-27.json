@@ -14,12 +14,65 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 45,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Graciosa and Eglamore confess their love for each other, deciding to leave the duke and his expectations behind to start a new life together.",
-    "checkedAt": "2026-12-30T15:18:55.599Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'Your father' should be her own father.",
+        "quote": "Your father would have been thrilled",
+        "rewriteHint": "'My father would have been very happy'"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Sarcasm before he has said what she is answering.",
+        "quote": "I think my father would have been shocked",
+        "rewriteHint": "Delete this first copy of the paragraph."
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "Repeated paragraph.",
+        "quote": "Graciosa's voice dripped with sarcasm",
+        "rewriteHint": "Delete the second copy or keep only one."
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "'A man' is strange; it should be Eglamore.",
+        "quote": "A man couldn't help but take her",
+        "rewriteHint": "'Eglamore could not stop himself from taking her in his arms.'"
+      },
+      {
+        "index": 58,
+        "ok": false,
+        "issue": "The Duke is lying hurt on the road, so he cannot walk into the forest with Eglamore.",
+        "quote": "Eglamore and the duke turned away",
+        "rewriteHint": "'Eglamore and Graciosa turned away from the road and entered the forest.'"
+      }
+    ],
+    "mustKeep": [
+      "Graciosa says she is a commodity to her father",
+      "Eglamore refused to let the Duke buy her",
+      "Eglamore confesses his love",
+      "Graciosa agrees to go with him",
+      "Eglamore's farewell to Duke Alessandro",
+      "they climb a hill in the forest",
+      "the Duke's attendants find him",
+      "Lorenzino de Medici"
+    ],
+    "doNot": [
+      "do not repeat paragraphs",
+      "do not lengthen OK sentences",
+      "no new idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Serious coherence errors: the sarcastic paragraph appears twice, Eglamore walks into the forest with the duke instead of Graciosa, and several lines say 'your father' or 'a man' where the meaning is different. Remove the repetition, fix who does what and keep the simple love dialogue.",
+    "checkedAt": "2026-12-30T17:04:37.924Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

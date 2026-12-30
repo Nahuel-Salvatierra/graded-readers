@@ -14,12 +14,59 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 55,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Lord Calverley reveals to Lord Bute that the war is over, but then reveals his own plan to take his own life to protect his wife Honoria from the consequences of his own actions.",
-    "checkedAt": "2026-12-30T15:45:00.588Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Speaker is not identified",
+        "quote": "I'm not too worried about Lord Bute",
+        "rewriteHint": "Add 'Calverley said'."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Wrong speaker",
+        "quote": "Lord Bute exclaimed, \"Then Honoria is sick!\"",
+        "rewriteHint": "Replace 'Lord Bute' with 'Lord Ufford'."
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "Horace and the earl seem to be different people",
+        "quote": "Horace turned around. Calverley had seen the earl's face",
+        "rewriteHint": "Say: 'Horace turned around, and Calverley saw the look on his face.'"
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "Unclear memory",
+        "quote": "I ate two that were on her knee",
+        "rewriteHint": "Say: 'two cherries that had fallen into her lap.'"
+      }
+    ],
+    "mustKeep": [
+      "Death of Empress Elizabeth and end of the war",
+      "Calverley completed his mission",
+      "Honoria is ill and another Russian winter would kill her",
+      "She does not know",
+      "Italy",
+      "A trial would keep her in England",
+      "Calverley decides to die",
+      "Lord Ufford (Horace) loves Honoria",
+      "Ufford planned the trap with Umfraville and a letter"
+    ],
+    "doNot": [
+      "Keep speakers clear",
+      "Use one name for Horace/Lord Ufford",
+      "Do not lengthen OK sentences",
+      "Do not add new plot"
+    ],
+    "summary": "The language is mostly B2, but speakers and names are badly confused: Lord Bute speaks although he is not there, Horace and the earl appear to be two different people, and Calverley seems silent while speaking. Fix who says and does what; keep the explanations about Russia and Honoria's illness.",
+    "checkedAt": "2026-12-30T17:04:37.956Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

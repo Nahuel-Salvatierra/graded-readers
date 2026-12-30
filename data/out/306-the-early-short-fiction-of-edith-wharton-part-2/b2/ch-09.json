@@ -14,12 +14,66 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 52,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Mary becomes increasingly worried and uneasy as she tries to determine why her husband, Boyne, has not returned home after leaving with a mysterious visitor.",
-    "checkedAt": "2026-12-30T08:15:15.240Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Very formal and confusing",
+        "quote": "such an unusual order to her attendant",
+        "rewriteHint": "Say 'Only hunger and the wish to talk to her husband could make her ask so many questions.'"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Hard formal phrase",
+        "quote": "the irregularity of Mary's actions",
+        "rewriteHint": "how strange Mary's behaviour was"
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Repeats the lunch and kitchen-maid report already told",
+        "quote": "\"It's past two! Go and find out",
+        "rewriteHint": "Delete this repeated block."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Wrong: nobody sent for Boyne by name in this way; unclear",
+        "quote": "the visitor who had sent for him",
+        "rewriteHint": "the visitor who had come for him"
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "Wrong gender for Trimmle",
+        "quote": "Trimmle said, his expression serious",
+        "rewriteHint": "Trimmle said, her face serious."
+      }
+    ],
+    "mustKeep": [
+      "Trimmle",
+      "Agnes burned her hand",
+      "The kitchen-maid let the gentleman in",
+      "He came about one o'clock",
+      "Boyne left with him without a note",
+      "Mary walks to the village post office",
+      "Boyne is not back",
+      "Trimmle confirms he never returned",
+      "Mary asks who the gentleman was"
+    ],
+    "doNot": [
+      "do not repeat events",
+      "keep Trimmle female",
+      "do not lengthen OK sentences",
+      "no formal vocabulary"
+    ],
+    "summary": "The level is near B2, but a whole exchange about the clock, lunch and the kitchen-maid is told twice, Trimmle changes from woman to man, and some sentences are very formal. Remove the duplicate and fix these.",
+    "checkedAt": "2026-12-30T17:04:38.061Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

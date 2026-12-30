@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter V
+
+TEXT:
+During the week that followed, Strand's confused feelings slowly became clear. After studying them like a scientist, he came to the conclusion that he was in love with Augusta. In a moment of great discouragement, he confessed everything to Arnfinn. He also told him that he had packed his backpack and would set out on his travels again the next morning. Arnfinn begged him to stay, but it was useless. Strand was a very stubborn person, and nobody could ever persuade him to change his mind. He had convinced himself that he was very unattractive to women, and that Augusta, more than any other woman, hated him for some reason he couldn't quite understand. He had little experience of such things, and he couldn't see why she would avoid him if she didn't hate him.
+
+They talked until midnight, and like many passionate young men, they both said things that didn't quite make sense. Strand walked up and down the room with large steps, pouring out the feelings he had hidden for so long. He angrily blamed himself and was full of regret, while Arnfinn sat on the bed and tried to calm him down. Arnfinn told Strand that he wasn't the monster he believed himself to be, but in spite of all his efforts he only made things worse. Strand had a scientific explanation. Nature, he believed, had to keep everything in balance. She had given him more than his fair share of intelligence, and so she had made him unattractive, perhaps to be fair to the rest of humanity.
+
+Early the next morning, soft sunshine was coming through the white curtains in Arnfinn's room, and long lines of shining dust moved through the air toward his pillow. There was a sharp knock at the door, and Strand came in. He had his backpack on his shoulders and his long walking stick in his hand, and he had the look of a man who knows that he is suffering bravely. Arnfinn raised himself on his elbows and rubbed his eyes, trying desperately to wake up. But he could see only an unclear picture of a beard, a blue woolen shirt, and a very large shoe buckle. The figure came to the bed and held out a broad, sunburned hand, and a deep voice said:
+
+"Goodbye, brother."
+
+Arnfinn, who was a heavy sleeper, rubbed his eyes again and managed to say, in a sleepy, complaining voice:
+
+"Why, is it as late as that already?"
+
+The words of goodbye were repeated, but they seemed to come from farther away. The hand closed around Arnfinn's fingers, which could hardly feel it. The door closed behind Strand with a little click, and everything was quiet. But the sunshine kept shining, and the dust kept dancing silently through the room.
+
+About four hours later, Arnfinn woke up with an unclear feeling that something terrible had happened. It seemed to him that he might have slept for two weeks or more. He washed and dressed in a careless hurry, still so sleepy that he hardly knew what he was doing. He rushed up to Strand's room, but it was empty, just as he had expected.
+
+All that afternoon, Inga read "David Copperfield" aloud, but she and Arnfinn often stopped to comfort each other. At times Inga's hand would move up to her eye to wipe away a tear that she wanted to hide. But then she only read faster. David and Agnes, the lovers in the book, were already safely married before Inga or Arnfinn had even noticed how the two had come through all the dangers and difficulties of falling in love.
+
+Augusta asked to be excused from supper. Inga tried to be cheerful, but it was too clear that she was only pretending. Arnfinn's conversation jumped from one subject to another, and when someone happened to speak to him, his answers were completely wrong. In the end, even the good-natured pastor began to complain. The people of Gran Parsonage seemed to share one life and one soul, so one person's trouble immediately disturbed the peace and happiness of the whole household. Now, in some way that nobody could explain, a sadness had settled over them all. Inga shook her wise little head and tried to find a little comfort in one thought. She knew at least some things that Arnfinn did not know, and it would be very unsafe to tell him about them.

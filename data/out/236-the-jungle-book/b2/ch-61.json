@@ -14,12 +14,46 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 35,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The elephant drivers narrowly avoid a cannonball and are reassured by the crew, who then continue moving the heavy artillery through the jungle.",
-    "checkedAt": "2026-12-30T11:47:22.559Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Drivers do not wear harnesses; wrong speaker",
+        "quote": "The elephant drivers, with their harnesses on",
+        "rewriteHint": "Say 'We bullocks in our harness keep away from cannon-balls'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Meaning unclear",
+        "quote": "The news of gunpowder unsettles them all",
+        "rewriteHint": "Say 'The smell of gunpowder frightens us'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Contradicts the title",
+        "quote": "The big elephants, with their heavy loads",
+        "rewriteHint": "Say 'We twenty pairs of bullocks move forward'."
+      }
+    ],
+    "mustKeep": [
+      "cannon-ball danger",
+      "gunpowder",
+      "pulling the guns",
+      "Forty-Pounder train",
+      "make way call"
+    ],
+    "doNot": [
+      "no unexplained jumps",
+      "keep the bullocks as speakers"
+    ],
+    "summary": "The title is about bullocks but the text talks about elephant drivers and elephants, and several sentences do not connect. Rewrite it as a clear song of the gun bullocks.",
+    "checkedAt": "2026-12-30T17:04:37.794Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

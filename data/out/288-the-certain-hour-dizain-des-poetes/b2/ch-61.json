@@ -14,12 +14,70 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 61,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Lord Ufford, a man consumed by guilt and despair, is forced to consider a desperate plan to save his own life by sacrificing his love for Robin.",
-    "checkedAt": "2026-12-30T15:46:06.483Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Confusing paradox",
+        "quote": "She loves you deeply, but in a shallow way",
+        "rewriteHint": "Say: 'She loves you as much as she is able to.'"
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Unexplained Latin",
+        "quote": "Pro honoria!",
+        "rewriteHint": "Explain that it means 'for honour' and sounds like 'for Honoria'."
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Abstract wording",
+        "quote": "that code I once mocked are all conspiring",
+        "rewriteHint": "Say: 'Everything is against me, even the rules of honour I once laughed at.'"
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "Wrong speaker",
+        "quote": "\"I can do nothing,\" Lord Ufford replied",
+        "rewriteHint": "Replace with 'Calverley replied'."
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "Unclear logic",
+        "quote": "because of a strange dream I had a long time ago",
+        "rewriteHint": "Delete or explain simply."
+      },
+      {
+        "index": 66,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Lord Ufford (Horace) and Robert Calverley",
+      "Ufford set a trap because he wanted Honoria",
+      "Robin says he loved Horace most",
+      "Pro honoria joke",
+      "Ufford cannot stop Umfraville",
+      "Honoria laughing among the guests",
+      "Toast to her happiness and broken glasses",
+      "Ufford secretly swapped the glasses",
+      "Calverley is Ufford's cousin and heir"
+    ],
+    "doNot": [
+      "No Latin without explanation",
+      "Keep speakers clear",
+      "Do not lengthen OK sentences",
+      "Do not change the plot"
+    ],
+    "summary": "The climax and the glass swap are understandable, but the speeches are abstract and dramatic, one reply is assigned to the wrong speaker, and the Latin phrase is unexplained. Simplify the emotional speeches and fix the speakers; keep the ending.",
+    "checkedAt": "2026-12-30T17:04:37.957Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

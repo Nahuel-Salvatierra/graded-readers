@@ -14,12 +14,60 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 71,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Roxy, who had been insulted and disrespected by Tom, gives him a chance to beg for forgiveness and offers him a chance to make amends.",
-    "checkedAt": "2026-12-30T12:06:45.462Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Very abstract and it is unclear that this means Roxy.",
+        "quote": "The heir of two centuries of unaddressed insults",
+        "rewriteHint": "Say: Roxy looked down at him with great pleasure. Her people had suffered insults for two hundred years."
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "Unexplained religious image.",
+        "quote": "Now, Gabriel, blow the horn, I'm ready",
+        "rewriteHint": "Say: Now I can die happy!"
+      },
+      {
+        "index": 51,
+        "ok": false,
+        "issue": "Informal, unusual verb.",
+        "quote": "I'm roosting in the haunted house",
+        "rewriteHint": "Say: I'm sleeping in the haunted house."
+      },
+      {
+        "index": 55,
+        "ok": false,
+        "issue": "Idiom, and the link to the bill is unclear.",
+        "quote": "it looks like the bank has gone bust",
+        "rewriteHint": "Say: she checked that the bill was still good, as her bank had failed."
+      }
+    ],
+    "mustKeep": [
+      "Tom begs Roxy to wait",
+      "she makes him get on his knees",
+      "he offers five dollars",
+      "she tells him to come to the haunted house tonight",
+      "climb the ladder; stairs are broken",
+      "she takes the dollar and the whiskey",
+      "Roxy leaves proudly"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no literary metaphors",
+      "no difficult idioms"
+    ],
+    "summary": "The dialogue is mostly clear and dramatic at B2. A few literary or idiomatic lines are too hard and should be simplified; leave the short exchanges unchanged.",
+    "checkedAt": "2026-12-30T17:04:37.545Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -22,12 +22,80 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Rikki-tikki kills Nag, a large cobra, by biting its head, and the big man's shotgun blast finishes off the snake.",
-    "checkedAt": "2026-12-30T11:28:17.091Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'Makeshift sluice' is difficult.",
+        "quote": "a makeshift sluice for the bath water",
+        "rewriteHint": "a small hole where the bath water went out"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Name is misspelled.",
+        "quote": "Nagina was telling her husband",
+        "rewriteHint": "Nagaina was telling her husband"
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "The whole paragraph repeats the previous one.",
+        "quote": "Rikki-tikki was in a tricky situation",
+        "rewriteHint": "Delete this paragraph."
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "Contradictory position of the head and the jar.",
+        "quote": "just out of the water jar",
+        "rewriteHint": "The snake's head was outside the jar, resting against its curved side."
+      },
+      {
+        "index": 58,
+        "ok": false,
+        "issue": "Rare words for objects.",
+        "quote": "the tin dipper, soap dish, and flesh brush",
+        "rewriteHint": "the metal cup, the soap dish and the bath brush"
+      },
+      {
+        "index": 63,
+        "ok": false,
+        "issue": "Informal expression.",
+        "quote": "thought he was a goner",
+        "rewriteHint": "thought he was going to die"
+      },
+      {
+        "index": 38,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Rikki-tikki",
+      "Nag",
+      "Nagaina",
+      "Teddy",
+      "Teddy's father",
+      "the snakes plan to kill the family",
+      "their eggs are in the melon bed",
+      "Nag waits by the water jar",
+      "Rikki attacks Nag's head",
+      "the big man shoots Nag",
+      "Rikki is praised",
+      "Rikki goes to see Darzee"
+    ],
+    "doNot": [
+      "do not repeat paragraphs",
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "spell names consistently"
+    ],
+    "summary": "The action is mostly written at B2, but a whole paragraph is repeated, Nagaina's name is misspelled once and the description of the bite position is confusing. Delete the duplicate and fix these; the rest of the chapter is good.",
+    "checkedAt": "2026-12-30T17:04:37.774Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

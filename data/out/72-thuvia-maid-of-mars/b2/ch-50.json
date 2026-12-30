@@ -18,12 +18,69 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Astok, the Prince of Dusar, is tasked by his father to kill the Princess of Ptarth, Thuvia, but instead falls in love with her and tries to persuade her to marry him.",
-    "checkedAt": "2026-12-30T10:31:44.095Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "A tower cannot loom high above the blue sky.",
+        "quote": "loomed high above the blue sky",
+        "rewriteHint": "rose high into the blue sky"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'Issus' as an exclamation is unexplained and reads like a person being addressed.",
+        "quote": "Issus, no one but he could be trusted",
+        "rewriteHint": "No one except him could be trusted with this terrible task."
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "Redundant repetition of 'blame'.",
+        "quote": "blame everything on Nutus and lay the blame on him",
+        "rewriteHint": "They could blame everything on Nutus."
+      },
+      {
+        "index": 53,
+        "ok": false,
+        "issue": "Thuvia reports things Astok did not say, so the logic is hard to follow.",
+        "quote": "You're saying that only a few people know",
+        "rewriteHint": "Make it her own conclusion: 'So only a few people know I am here, and if I refuse, I will be killed to save Dusar.'"
+      },
+      {
+        "index": 55,
+        "ok": false,
+        "issue": "'You've spoken, Astok' is unclear.",
+        "quote": "You've spoken, Astok.",
+        "rewriteHint": "Delete it or write: 'I understand you, Astok.'"
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Astok, Prince of Dusar",
+      "Nutus the jeddak, Astok's father",
+      "Astok's mother was a slave",
+      "Astok is ordered to kill Thuvia",
+      "Thuvia held in the east tower",
+      "Secret passage to her room",
+      "Astok asks Thuvia to marry him one last time",
+      "Ptarth, Kaol, Dusar, Helium at war",
+      "Thuvia rejects him with contempt"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new idioms",
+      "keep names unchanged"
+    ],
+    "summary": "Mostly clear B2 narration of Astok deciding whether to kill Thuvia. Fix the muddled speech by Thuvia near the end, the illogical tower image, the unexplained exclamation 'Issus' and one redundant sentence. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.174Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

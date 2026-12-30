@@ -22,12 +22,60 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 75,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Osric Dane's unexpected departure from the Lunch Club meeting leaves the other members confused and embarrassed, but also somewhat relieved.",
-    "checkedAt": "2026-12-30T08:39:47.980Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'Flippant' is above B2.",
+        "quote": "Mrs. Roby's flippant comments",
+        "rewriteHint": "Mrs. Roby's careless comments"
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'Prior engagement' is formal.",
+        "quote": "I have a prior engagement to play bridge",
+        "rewriteHint": "I have already promised to play bridge"
+      },
+      {
+        "index": 24,
+        "ok": true
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Unclear whose hands she takes and unusual phrase.",
+        "quote": "grabbing the hands of the other ladies and shaking them goodbye",
+        "rewriteHint": "and quickly shook hands with the other ladies to say goodbye"
+      },
+      {
+        "index": 35,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Mrs. Roby says women should not try to find the source",
+      "Osric Dane is suddenly interested",
+      "Mrs. Ballinger changes the topic to 'The Wings of Death'",
+      "Mrs. Roby leaves to play bridge",
+      "Osric Dane follows her out to ask about Xingu",
+      "The members are confused"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Do not explain Xingu",
+      "Do not change the plot"
+    ],
+    "summary": "Clear B2 narration and dialogue with a logical sequence. A few harder words (flippant, prior engagement) and one unclear handshake sentence could be simplified.",
+    "checkedAt": "2026-12-30T17:04:38.089Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

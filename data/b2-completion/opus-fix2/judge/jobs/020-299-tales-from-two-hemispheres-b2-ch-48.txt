@@ -1,0 +1,61 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter II (2/4)
+
+TEXT:
+"Yes, I know you think I'm childish and never serious," Arnfinn answered with sudden energy, throwing a stone into the valley below. "But my friend Strand, if he ever comes, would be just the man for you. He has as many hobbies as you do. What is more, he has a deep respect for hobbies in general, and he is always kind about other people's."
+
+"Your friend is a great man," Augusta said seriously. "I've read his book, 'The Wading Birds of the Norwegian Highlands.' Only a great man could have written it."
+
+"He's a bit strange, but he's an excellent fellow," Arnfinn said. "I'm sure you would get along very well with him."
+
+Just then, their conversation was interrupted by Hans, the pastor's servant. He had come to tell Augusta that a big tramp was hanging around the barns in the far fields. The man had been sleeping there for the last three nights. Hans thought he was dangerous, at least from the way he looked. It was hardly safe, he said, for the young lady to walk around the fields at night while this man was nearby.
+
+"Why don't you speak to the pastor and have him arrested?" asked Arnfinn, who was losing patience with Hans's long story.
+
+"No, no, don't say anything to Father," Augusta said quickly. "Why should you arrest a poor man who does nothing worse than sleep in our barns?"
+
+"As you say, miss," Hans replied, and he left.
+
+The moon came up over the eastern mountains, as pale as mist. For a few moments it struggled weakly against the sunlight, and then it disappeared.
+
+"It's strange how everything reminds me of Strand tonight," said Arnfinn. "What wonderfully silly speeches he could make to the moon! And I haven't told you, cousin, about a very unusual gift he has. He can attract all kinds of birds and wild animals. He can imitate their voices, and they gather around him without fear, as if he were one of them."
+
+"How lovely!" cried Augusta, suddenly excited. "What a wonderful man your friend must be!"
+
+"Because the wild ducks like him?" Arnfinn asked. "You seem to trust their judgment more than mine."
+
+"Of course I do, at least while you keep joking," she replied. "But seriously, what a beautiful life he must have! Nature shares her secrets with him. It's as if he had a second set of senses, finer than the ordinary ones. His eyes can read the character of every single animal, and his ears can hear all the joy or sadness in the songs of our forest birds."
+
+"I don't know whether he has a second set of senses," Arnfinn said, "but he certainly knows birds and animals very closely, and that gives him a great advantage as a naturalist. I suppose you know that his little book has been translated into French, and that it won the gold medal of the Academy."
+
+"Hush! What's that?" Augusta jumped up and held her hand to her ear.
+
+"Some mountain-cock in love, calling to a female over there among the pine trees," Arnfinn suggested. His cousin's excitement amused him.
+
+"You silly boy! Don't you know that the mountain-cock never calls except at sunrise?"
+
+"Then he must be having a sad time now, in the middle of summer, when the sun hardly sets and there is no real sunrise."
+
+"And so he is," said Augusta. "He only calls in early spring."
+
+The noise had been faint at first, but now it grew louder. It began with many soft, sad sounds that followed each other quickly, like smooth pearls rolling in the bird's throat. Then came a few sharp notes, as if a large bird were snapping its beak shut. After that there was a long, low noise, half like music, mixed with louder cries. At last the same soft, round sounds returned and slowly died away. Suddenly they heard the beating of wings in the air. Two large birds flew over their heads and dropped down among the pine trees, where the sound had come from.
+
+"This is really very strange," Augusta whispered, her eyes wide with wonder. "Let's go nearer and see what it can be."
+
+"I'm sure I can go if you can," answered Arnfinn, not very eagerly. "Give me your hand, and it will be easier for us to climb."

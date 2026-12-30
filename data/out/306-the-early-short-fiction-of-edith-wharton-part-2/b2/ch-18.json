@@ -26,12 +26,88 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A woman and a man, who have been searching for each other on earth, are reunited in a spiritual realm and discuss building a life together.",
-    "checkedAt": "2026-12-30T08:23:19.799Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Specialist art reference.",
+        "quote": "the figure of Victory in the frieze of the Nike Apteros",
+        "rewriteHint": "the figure of Victory on that small Greek temple"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Hard wording for a simple idea.",
+        "quote": "Botticelli and Mantegna are hidden in those flowing folds of her drapery",
+        "rewriteHint": "you can see the style of Botticelli and Mantegna in the folds of her dress"
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "Wrong word: 'incarnation' should be 'carnation', so the sentence makes no sense.",
+        "quote": "the scent of the incarnation, Leonardo",
+        "rewriteHint": "the smell of the carnation reminds us of Leonardo"
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "Unclear comparison.",
+        "quote": "like two fountains in a garden filled with flowers",
+        "rewriteHint": "softly, like the sound of two fountains in a garden"
+      },
+      {
+        "index": 52,
+        "ok": false,
+        "issue": "Literary and difficult words.",
+        "quote": "polished columns and a sculptured cornice",
+        "rewriteHint": "smooth columns and a decorated roof edge"
+      },
+      {
+        "index": 53,
+        "ok": false,
+        "issue": "Rare plant words.",
+        "quote": "groves of laurel and oleander, and thickets of roses",
+        "rewriteHint": "groups of trees, flowers and rose bushes"
+      },
+      {
+        "index": 58,
+        "ok": false,
+        "issue": "Long list of unexplained titles overloads the reader.",
+        "quote": "Shall it be 'Faust' or 'The Vita Nuova'",
+        "rewriteHint": "Keep only two or three titles, for example 'Faust' or 'The Tempest'."
+      },
+      {
+        "index": 61,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The woman",
+      "The Spirit of Life",
+      "The man who is her soulmate",
+      "They share the same thoughts and tastes",
+      "He wants to build a home in the valley",
+      "She pulls her hand away at the word 'home'",
+      "She thinks of slamming doors and creaking boots",
+      "She asks if he remembers anyone on earth",
+      "He says there is no one since he met her"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Do not add new references",
+      "Keep the short interrupted dialogue",
+      "Do not change the plot"
+    ],
+    "summary": "Most of the dialogue and narration is clear B2. Problems: a serious word error ('incarnation' instead of 'carnation'), a dense block of art and literature references and titles, and a few literary phrases. Fix these and leave the simple dialogue unchanged.",
+    "checkedAt": "2026-12-30T17:04:38.072Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

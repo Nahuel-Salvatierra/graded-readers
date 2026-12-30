@@ -14,12 +14,70 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 60,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator was mistreated and belittled by her stepmother, stepsister, and father, leading to feelings of resentment, jealousy, and low self-worth.",
-    "checkedAt": "2026-12-30T09:10:55.667Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Unclear who 'she' is.",
+        "quote": "it was my job to help spoil her",
+        "rewriteHint": "Say 'my job was to help spoil the baby'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Reversed meaning: kindness to Jemima would not make her jealous.",
+        "quote": "stepmother treated me with kindness and affection sometimes",
+        "rewriteHint": "Say 'what made me jealous was seeing her kiss and love the baby'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Jemima's mother is dead, and the sentence makes no sense.",
+        "quote": "My mom spoke up, whining that if anyone could help me",
+        "rewriteHint": "Say 'My stepmother complained that she had tried to help me but failed, because she was too kind'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Idiom that learners may not know.",
+        "quote": "kept to the grindstone all day",
+        "rewriteHint": "Say 'made to work all day'."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'fawning' is above B2.",
+        "quote": "they would say I was fawning",
+        "rewriteHint": "Say 'they would say I was trying too hard to please'."
+      },
+      {
+        "index": 5,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the stepmother takes Jemima home to save money",
+      "Jemima must serve and spoil the baby",
+      "hard chores and no kindness",
+      "the stepmother pushes her away, and once hugs her",
+      "the stepsister gets treats, Jemima gets leftovers",
+      "her father beats her and she starts lying",
+      "she is sent as an apprentice to Wapping",
+      "violence and insults in that house"
+    ],
+    "doNot": [
+      "do not make the dead mother speak",
+      "do not add new plot events",
+      "do not lengthen OK sentences",
+      "no idioms",
+      "make clear who 'she' is"
+    ],
+    "summary": "Vocabulary is mostly B2, but several errors break the meaning: Jemima's dead mother suddenly speaks, the cause of her jealousy is reversed, and the pronoun for the baby and the stepmother is unclear. Fix these and reduce repetition near the end. Keep the childhood examples.",
+    "checkedAt": "2026-12-30T17:04:37.616Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

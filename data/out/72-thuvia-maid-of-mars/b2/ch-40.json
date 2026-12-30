@@ -14,12 +14,63 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 64,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Carthoris encounters a Lotharian named Kar Komak, who has been brought to life by Tario's repeated mental suggestions and is now seeking to escape his creator's control.",
-    "checkedAt": "2026-12-30T10:22:40.249Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Garbled: 'even he had refused to let' makes no sense.",
+        "quote": "He didn't know that even he had refused to let",
+        "rewriteHint": "Carter had refused to let the jeddak of Helium declare war, because he trusted his son."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Speech continues without an opening quotation mark.",
+        "quote": "Tario had been obsessed with bringing me to life",
+        "rewriteHint": "Add quotation marks to show Kar Komak is still speaking."
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "Narrator becomes 'I' instead of Kar Komak.",
+        "quote": "\"No,\" I replied quickly.",
+        "rewriteHint": "\"No,\" Kar Komak replied quickly."
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "'The maid of Lothar' is confusing, since there are no women there.",
+        "quote": "do the same with the maid of Lothar",
+        "rewriteHint": "do the same with the girl in his palace"
+      },
+      {
+        "index": 17,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "John Carter",
+      "Dusarians sabotage the alliance",
+      "Thuvan Dihn declares war",
+      "two fleets head to Helium",
+      "Carthoris follows Thuvia and the banth",
+      "Kar Komak, odwar of the bowmen",
+      "Tario made him real",
+      "he has no love for Tario",
+      "Tario keeps a girl in a secret room"
+    ],
+    "doNot": [
+      "use correct quotation marks",
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not add new plot events"
+    ],
+    "summary": "The political background has a garbled sentence, and Kar Komak's long story loses its quotation marks and mixes narrator and speaker. Fix these; the meeting on the trail is clear.",
+    "checkedAt": "2026-12-30T17:04:38.163Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

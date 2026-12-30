@@ -9,12 +9,59 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 74,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator, a poor and mistreated child, faces abuse and cruelty from various family members and is eventually forced into a situation that results in her becoming pregnant.",
-    "checkedAt": "2026-12-30T09:11:50.304Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Contradicts itself.",
+        "quote": "deep down, I think they were kind",
+        "rewriteHint": "Say 'Perhaps they were not all bad, but they did not care about me'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Strange image.",
+        "quote": "like an egg that had been dropped on the sand",
+        "rewriteHint": "Say 'like an egg left alone on the sand'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'beating around the bush' is an idiom.",
+        "quote": "without beating around the bush",
+        "rewriteHint": "Say 'very directly'."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Jemima steals food and is insulted",
+      "treated cruelly until sixteen",
+      "no mother to love her",
+      "her master forces himself on her",
+      "she becomes pregnant",
+      "he gives her medicine to end the pregnancy",
+      "she hides it",
+      "the mistress discovers them and beats her and blames her"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new plot events",
+      "no idioms",
+      "do not add explicit detail"
+    ],
+    "summary": "A clear first-person account at B2, though the subject is very harsh. Fix the contradiction about people being cruel but kind, the odd image of the egg and a few idioms. Leave the main events as they are.",
+    "checkedAt": "2026-12-30T17:04:37.617Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

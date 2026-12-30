@@ -22,12 +22,84 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 48,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Tony, a young man, becomes embroiled in a mystery involving a noblewoman, Polixena Cador, after a letter from her page is discovered in his possession.",
-    "checkedAt": "2026-12-30T08:27:23.961Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'Agreed with himself' makes no sense here.",
+        "quote": "he agreed with himself that the crowd was just as thick",
+        "rewriteHint": "Tony saw that the crowd inside the cathedral was as big as outside."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'Scabbard' is rare and not explained.",
+        "quote": "from the tip of his scabbard",
+        "rewriteHint": "from the end of his sword case"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "'Rod or stick' is vague and the man is not identified.",
+        "quote": "with a kind of rod or stick",
+        "rewriteHint": "A stern official in a hat, holding a short stick, appeared."
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "Unclear: the man points to the letter and the Count 'confirms suspicions' that are never named.",
+        "quote": "the Count's agitated whisper only confirmed Tony's suspicions",
+        "rewriteHint": "the Count's worried voice showed that the danger was real"
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "Repeats the earlier warning and adds nothing.",
+        "quote": "this could be trouble for all of us",
+        "rewriteHint": "Remove the repeated sentence."
+      },
+      {
+        "index": 48,
+        "ok": false,
+        "issue": "Contradiction: Tony could not understand this man's language.",
+        "quote": "\"You must be responsible for this scandal,\" he said.",
+        "rewriteHint": "The official spoke, and the Count translated: 'You have caused a scandal.'"
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "It says a new man replaced the official, but the official still answers later.",
+        "quote": "a new man had taken the official's place",
+        "rewriteHint": "Another man, thin and poorly dressed, now came to help the official."
+      },
+      {
+        "index": 57,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Tony's sword catches on Polixena Cador's dress",
+      "Polixena has famous beautiful eyes and speaks English",
+      "Her father is a Senator and former ambassador",
+      "Count Rialto",
+      "A boy gives Tony a note",
+      "The note: she is in trouble and asks for help",
+      "A man of the Ten catches Tony",
+      "Tony is taken out into the square",
+      "His request to speak to the ship's mate is refused"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Do not repeat the same warning",
+      "Do not add new characters",
+      "Do not change the plot"
+    ],
+    "summary": "Vocabulary is mostly near B2, but the story is confusing in the second half. 'He agreed with himself' is wrong, the official speaks a language Tony cannot understand and then speaks to him directly, a new man 'takes his place' and then the official is still there, and the warnings are repeated. Make clear who speaks and who holds Tony.",
+    "checkedAt": "2026-12-30T17:04:38.076Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

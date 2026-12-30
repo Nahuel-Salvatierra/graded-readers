@@ -9,12 +9,66 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator, a horse, is overworked and exhausted, but after a fall and subsequent care, is given a chance to recover and is later sold at a horse sale.",
-    "checkedAt": "2026-12-30T13:47:53.169Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Wrong speaker: it is the girl's father, not the cab driver; 'my friend' is never introduced.",
+        "quote": "The cab driver shouted at my friend",
+        "rewriteHint": "The man shouted at his daughter, \"Nonsense, Grace...\""
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'My friend' is confusing.",
+        "quote": "My friend reluctantly got in",
+        "rewriteHint": "The girl got in unhappily"
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "'knacker's' is rare.",
+        "quote": "go to the knacker's",
+        "rewriteHint": "go to the man who kills old horses"
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "'broken-winded' is specialist vocabulary.",
+        "quote": "If he was broken-winded",
+        "rewriteHint": "If his lungs were damaged"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the father orders Grace into the cab",
+      "overloaded cab leaves the station",
+      "Jack collapses on Ludgate Hill",
+      "a kind man helps him to stables",
+      "farrier says it is overwork",
+      "Skinner wants to send him to the knacker",
+      "farrier suggests rest and a horse sale",
+      "Jack recovers and is taken to the sale"
+    ],
+    "doNot": [
+      "do not call the father the cab driver",
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "limit technical horse words"
+    ],
+    "summary": "Most of the chapter is strong B2 English, but the opening is badly confused: the girl's father is called 'the cab driver' and the girl becomes 'my friend'. Some stable words are also hard. Correct the speakers in the first two paragraphs and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.894Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

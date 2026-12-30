@@ -18,12 +18,58 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Lage and his men search for Aasa, who has gone missing, and eventually discover that she has been taken by the mythical Trolds.",
-    "checkedAt": "2026-12-30T14:53:12.596Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'stag' appears suddenly and is a less common word",
+        "quote": "The frightened stag ran back and forth",
+        "rewriteHint": "A frightened deer ran across their path again and again"
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "Above B2 vocabulary",
+        "quote": "a fierce cacophony of howls",
+        "rewriteHint": "a terrible noise of howls, groans and screams"
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "Hard words 'ominously' and 'fissures'",
+        "quote": "loosening in the rocky fissures",
+        "rewriteHint": "The old trees moved dangerously and their roots came loose from the cracks in the rock."
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "'apathy' is above B2",
+        "quote": "deep, hopeless apathy",
+        "rewriteHint": "he was too hopeless to care about anything"
+      }
+    ],
+    "mustKeep": [
+      "Lage searches the forest for Aasa",
+      "A wild laugh",
+      "The Trolds have taken Aasa",
+      "Elsie's plan with the church bell",
+      "The bell is carried on wagons",
+      "Lage rings the bell and the forest screams",
+      "Lage sits in despair until dawn",
+      "The bell rings by itself",
+      "Vigfusson appears"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "avoid C1 words",
+      "no new metaphors"
+    ],
+    "summary": "Gripping and mostly B2. Some words are above level (cacophony, apathy, ominously, fissures) and a few images are dense. Simplify those only.",
+    "checkedAt": "2026-12-30T17:04:38.052Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

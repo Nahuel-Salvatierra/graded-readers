@@ -14,12 +14,63 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 45,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Carthoris and Kar Komak, disguised as slaves, escape the palace by taking control of a drop cage, overpowering the slave operating it.",
-    "checkedAt": "2026-12-30T10:35:47.032Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Describes the companion as a stranger met in Lothar, which hides that he is Carthoris.",
+        "quote": "a young man he had met by the granite cliffs",
+        "rewriteHint": "Kar Komak looked at the warrior beside him and was surprised to see that it was Carthoris."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Creates a third person who does not exist.",
+        "quote": "Behind them walked the young warrior.",
+        "rewriteHint": "Delete."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Very hard to follow and contradicts the opening.",
+        "quote": "would have raised questions about the missing warrior",
+        "rewriteHint": "Explain simply that nobody had noticed that the Dusarian was missing."
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "The passes are searched for and the slave does not start the lift, then both happen again.",
+        "quote": "Carthoris pretended to look for them",
+        "rewriteHint": "Delete the repeated lines and keep one request for passes."
+      },
+      {
+        "index": 38,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Carthoris disguised as a Dusarian warrior with Kar Komak",
+      "A great naval battle near Dusar",
+      "Kulan Tith, Thuvan Dihn and Nutus against Tardos Mors and John Carter",
+      "Talu of Okar sails from the north",
+      "Xodar of the First Born sails from the south",
+      "The Thuria lands at Astok's palace",
+      "A slave asks for passes at the lift",
+      "Kar Komak ties up the slave",
+      "Carthoris follows Astok's lift down"
+    ],
+    "doNot": [
+      "no repeated actions",
+      "do not add a third character",
+      "keep names unchanged",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "The language is mostly B2, but the plot is broken. The opening presents Carthoris as an unknown third young warrior, the next paragraph contradicts this, and the lift scene repeats the passes and the cage starting two or three times. Rewrite the opening and the lift scene; keep the war summary.",
+    "checkedAt": "2026-12-30T17:04:38.180Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

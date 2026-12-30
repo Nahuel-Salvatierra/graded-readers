@@ -14,12 +14,62 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Carthoris engages in a philosophical discussion with Jav about the nature of reality, including the use of suggestion and imagination in the Lotharians' defense and sustenance.",
-    "checkedAt": "2026-12-30T10:12:00.292Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "It is unclear that Jav is the speaker.",
+        "quote": "\"I can almost believe you're telling the truth,\" he said",
+        "rewriteHint": "Write 'Jav said' instead of 'he said'."
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "'Intangible mentality' is too abstract for B2.",
+        "quote": "as an invisible, intangible mentality",
+        "rewriteHint": "only as a mind that cannot be seen or touched"
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "'Assimilation' is above B2.",
+        "quote": "chemical changes during digestion and assimilation",
+        "rewriteHint": "chemical changes when the body digests it"
+      },
+      {
+        "index": 53,
+        "ok": false,
+        "issue": "'Substanceless matter' is a confusing contradiction.",
+        "quote": "from the substanceless matter of the mind",
+        "rewriteHint": "that everything comes from the mind, not from real material"
+      },
+      {
+        "index": 8,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Carthoris",
+      "Jav",
+      "phantom archers exist in enemies' minds",
+      "death by the power of suggestion",
+      "some banths are real",
+      "Jav is a realist",
+      "Tario is an etherealist",
+      "imagined food appears",
+      "realists eat three times a day"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "keep speakers clear",
+      "no idioms"
+    ],
+    "summary": "The dialogue explains a difficult idea in mostly clear B2 English. Make the first speaker clear and simplify a few abstract phrases. Leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:38.152Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

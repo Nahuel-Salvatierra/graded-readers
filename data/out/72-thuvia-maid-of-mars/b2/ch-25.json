@@ -18,12 +18,60 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Carthoris and Thuvia encounter a massive army of archers, but when they turn back, the army has vanished, leading to further confusion and mystery.",
-    "checkedAt": "2026-12-30T10:09:43.848Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 26,
+        "ok": true
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "Very long sentence with a complex simile.",
+        "quote": "He then dropped to the floor and started crawling",
+        "rewriteHint": "Split it: He dropped to the floor and crawled to the throne. He moved like a dog greeting its owner."
+      },
+      {
+        "index": 54,
+        "ok": false,
+        "issue": "A translator's note interrupts the story and confuses the reader.",
+        "quote": "On Mars, the unit of measurement is called an \"ad\"",
+        "rewriteHint": "Remove the whole measurement note from the chapter."
+      },
+      {
+        "index": 58,
+        "ok": false,
+        "issue": "A list of invented units is not useful for the story or for B2 reading.",
+        "quote": "10 sofads = 1 ad",
+        "rewriteHint": "Delete the table of units."
+      }
+    ],
+    "mustKeep": [
+      "Carthoris",
+      "Thuvia",
+      "the army of archers disappears",
+      "there are no soldiers in Lothar",
+      "Jav the guide",
+      "Tario, Jeddak of Lothar",
+      "guards appear at the empty palace",
+      "Jav crawls before the throne",
+      "Carthoris and Thuvia remain standing",
+      "Jav orders them to get down"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no off-story notes",
+      "do not add new plot events"
+    ],
+    "summary": "The story is clear B2 narration and dialogue. The translator's note about Martian measurements at the end is unrelated to the scene and confusing; it should be removed or moved to a footnote. Leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:38.148Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

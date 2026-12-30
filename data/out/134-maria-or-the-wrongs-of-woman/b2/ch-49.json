@@ -18,12 +18,68 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 46,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A woman's abusive husband and his lawyer try to intimidate her into returning home, but she is supported by a sympathetic stranger and her landlady.",
-    "checkedAt": "2026-12-30T09:38:45.222Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Nonsense: she is his wife",
+        "quote": "go home with him and his wife",
+        "rewriteHint": "go home with him as his wife"
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Hard sentence with unclear hint",
+        "quote": "he hadn't taken her hints to cancel the rental",
+        "rewriteHint": "but he had not offered to pay the rent if she lost me as a lodger"
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "Contradiction: the lawyer supports the husband and has already left",
+        "quote": "trying to convince the stranger that I was indeed being mistreated",
+        "rewriteHint": "Delete this repeated part."
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "Repeats the same event again",
+        "quote": "was still trying to convince the stranger",
+        "rewriteHint": "Delete."
+      },
+      {
+        "index": 54,
+        "ok": false,
+        "issue": "Unclear whose word he accepts",
+        "quote": "I think I'll take your word for it",
+        "rewriteHint": "The gentleman told me he believed me."
+      }
+    ],
+    "mustKeep": [
+      "Mr. Venables finds her address",
+      "She locks the door, then opens it",
+      "She refuses to go back",
+      "Mr. Venables brings an attorney",
+      "A gentleman in the house defends her",
+      "The men threaten to prosecute her protectors",
+      "The landlady changes her tone and then sympathises"
+    ],
+    "doNot": [
+      "Do not repeat scenes",
+      "Do not lengthen OK sentences",
+      "No idioms",
+      "Do not add new events"
+    ],
+    "summary": "Individual sentences are B2, but the text is confused: Venables asks her to go home 'with him and his wife', the lawyer's argument is reversed, and the ending repeats the same scene several times after the men have already left. Cut the repetition and fix the contradictions.",
+    "checkedAt": "2026-12-30T17:04:37.651Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -9,12 +9,54 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 75,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Turjun, a panthan, secretly joins the crew of the Thuria, planning to kill Astok and Vas Kor to save Thuvia of Ptarth from certain death.",
-    "checkedAt": "2026-12-30T10:34:47.724Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "The answer does not clearly respond to the question and its meaning is hidden.",
+        "quote": "and I'm not even a high-ranking noble",
+        "rewriteHint": "'I love my life more,' he replied. 'And I am not even a noble of high rank,' he added meaningfully."
+      },
+      {
+        "index": 49,
+        "ok": false,
+        "issue": "The short sentence is abrupt and confusing.",
+        "quote": "The other wasn't Carthoris.",
+        "rewriteHint": "Unfortunately, the other man was not Carthoris."
+      },
+      {
+        "index": 57,
+        "ok": false,
+        "issue": "It is not explicit who kills the warrior.",
+        "quote": "steel fingers closed around his throat",
+        "rewriteHint": "Say that Carthoris's strong fingers closed around his throat."
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Astok and Vas Kor bargain",
+      "Vas Kor demands to be made a jed",
+      "Astok secretly plans to get rid of him later",
+      "They leave on the Thuria, Kalksus follows",
+      "Carthoris as Turjun decides to kill both men only after finding Thuvia",
+      "Vas Kor picks Kar Komak and another warrior",
+      "Turjun kills the other warrior and takes his place",
+      "The Thuria flies north"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "keep names unchanged",
+      "no new events"
+    ],
+    "summary": "Readable B2 narration with good tension. The opening exchange is unclear and a few lines near the boarding are confusing. Fix only those.",
+    "checkedAt": "2026-12-30T17:04:38.179Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

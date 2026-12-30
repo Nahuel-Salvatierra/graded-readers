@@ -14,12 +14,67 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 81,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Brita, a Norwegian emigrant, struggles to provide for her son in America, hiding their past and trying to raise him to be strong and successful.",
-    "checkedAt": "2026-12-30T14:15:18.464Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'matronly' is above B2.",
+        "quote": "cover it with a matronly hood",
+        "rewriteHint": "cover it with a plain hood, like an older woman"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'betrayed' meaning 'showed' is difficult for learners.",
+        "quote": "they betrayed a deep concern",
+        "rewriteHint": "they showed deep worry"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Unexplained folklore names.",
+        "quote": "like the Necken or the Hulder",
+        "rewriteHint": "like the water spirits and forest women of Norway"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'reminiscent of' is rather formal and the sentence is dense.",
+        "quote": "which was reminiscent of a Norseman's love of legendary tales",
+        "rewriteHint": "He loved strange stories, just like the old Norsemen did."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Brita, known as Mrs. Brita",
+      "Thomas, her son",
+      "She works as a milkmaid near New York",
+      "She hides her origin to protect her son",
+      "She moves to Chicago in 1852",
+      "She lives with an Irish widow and works in lumber yards",
+      "Thomas has a strong imagination",
+      "He resembles Brita's father",
+      "He has a quick temper",
+      "Brita wants him to be strong"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "do not add idioms"
+    ],
+    "summary": "Good B2 narrative with clear structure. A few words and references are harder ('matronly', 'betrayed' in the sense of 'showed', 'reminiscent', unexplained 'Necken' and 'Hulder'). Small local fixes only.",
+    "checkedAt": "2026-12-30T17:04:38.007Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

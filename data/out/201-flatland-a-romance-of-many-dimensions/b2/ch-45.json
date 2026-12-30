@@ -14,12 +14,51 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator, trapped in a limited world, struggles with doubt and uncertainty, questioning the reality of their experiences and the truth they've discovered.",
-    "checkedAt": "2026-12-30T08:05:46.469Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'Fanciful' is a low-frequency word.",
+        "quote": "seems just as fanciful",
+        "rewriteHint": "Say 'seems just as imaginary'."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'Fabric of my world' and 'fevered imagination' are literary.",
+        "quote": "the product of a fevered imagination",
+        "rewriteHint": "Say 'seem to be only things I imagined'."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'Fleeting, intangible' and the quoted-style ending are C1-C2.",
+        "quote": "a fleeting, intangible thing",
+        "rewriteHint": "Say 'It is something that disappears quickly and that I cannot touch.'"
+      }
+    ],
+    "mustKeep": [
+      "The narrator is alone in prison",
+      "Comparison with Prometheus",
+      "Hope that his writings reach higher beings",
+      "'Upward, not forwards' keeps returning",
+      "Doubt about what is real",
+      "The vision fades like a dream"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new metaphors"
+    ],
+    "summary": "A short, reflective ending that is mostly understandable at B2. A few literary expressions could be simplified. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.729Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -1,0 +1,43 @@
+{
+  "id": "007-243-the-forged-coupon-and-other-stories-b2-ch-26",
+  "slug": "243-the-forged-coupon-and-other-stories",
+  "gutenbergId": 243,
+  "bookTitle": "243-the-forged-coupon-and-other-stories",
+  "author": "Unknown",
+  "level": "b2",
+  "chapterIndex": 25,
+  "chapterId": "ch-26",
+  "chapterTitle": "Part 1 (10/19)",
+  "originalText": "Fedor Mihailovich was furious when he heard about the incident in the divinity class. He questioned his son, who denied any wrongdoing. Fedor Mihailovich immediately went to see the head of the school and told him what had happened. He was angry with Father Michael's behavior and said he wouldn't let things stay the way they were.\n\nThe head of the school sent for Father Michael, and he got into a heated argument with Smokovnikov. \"A woman falsely accused my son, then took back her words, and you chose to spread lies about an honest boy!\" Smokovnikov said.\n\n\"I didn't lie, and I ask you not to speak to me like that,\" Father Michael replied. \"You're forgetting your position.\" \"Your position means nothing to me,\" Smokovnikov said. Father Michael was so angry that his head started shaking.\n\n\"Enough, gentlemen! Father Michael!\" the director of the school tried to intervene, but they didn't listen. \"As a priest, it's my duty to teach the pupils about their faith and morals,\" Father Michael said.\n\n\"Oh, stop pretending to be a devout person! Stop pretending to believe in God and the Devil,\" Smokovnikov said. \"I won't talk to you, you're beneath me,\" Father Michael said, hurt by Smokovnikov's words. He knew they were true, and it made him even angrier.\n\nMichael Vedensky was studying to be a priest, but he had stopped believing in what he preached a long time ago. He only pretended to believe in God and the Devil because he thought people should force themselves to believe in something. Smokovnikov wasn't shocked by Father Michael's behavior, but he thought it showed how the Church was influencing society. He told all his friends about how his son had been insulted by the priest.\n\nFather Michael was becoming increasingly convinced that many people, both young and old, were being influenced by atheistic ideas. He strongly disapproved of Smokovnikov's lack of faith and people like him. As a result, Michael's own faith became stronger and he felt less need to question it or live according to its principles.\n\nThe arguments he had with Smokovnikov, combined with the criticism he received from his superiors at the school, made Michael decide to take a step he had been considering since his wife's death: becoming a monk. He remembered that some of his former classmates had followed the same path, with one becoming a bishop and another on his way to becoming one.\n\nAt the end of the term, Michael Vedensky left his job at the school, took the name of Missael, and soon found a new position as the head of a seminary in a town on the Volga River.\n\nMeanwhile, Vassily, the school's yard-porter, was walking down a southern road. He traveled during the day and at night, he would find shelter in a peasant's cottage, thanks to the kindness of a policeman. Everywhere he went, he was given bread, and sometimes he was even invited to join the family for dinner. In a village in the Orel district, where he had stayed for the night, Vassily heard that a merchant was looking for strong men to work as watchmen for his fruit crops. Vassily was tired of traveling and didn't want to go back to his hometown, so he went to the merchant and agreed to work as a watchman for five roubles a month.",
+  "outFile": "data/out/243-the-forged-coupon-and-other-stories/b2/ch-26.json",
+  "promptFile": "prompts/simplify-b2-fix.txt",
+  "wordlistSample": "ability, abroad, absence, absolute, academic, accept, access, accident, account, accurate, achieve, acknowledge, acquire, across, action, active, actual, adapt, addition, adequate, adjust, admire, admit, adopt, adult, advance, advantage, adventure, advice, affair, affect, afford, agency, agent, agriculture, aim, alcohol, alive, allocate, allowance, alter, alternative, ambition, amount, amuse, analyse, analysis, ancient, anger, announce, annual, anxiety, apart, apologise, apparent, appeal, apply, appoint, appreciate, approach, appropriate, approve, approximate, argue, argument, arise, army, arrange, arrest, article, artificial, ashamed, aspect, assess, assign, assist, associate, assume, assure, atmosphere",
+  "sourceMode": "fix-current",
+  "judgeSummary": "Readable B2 narrative. The sentence saying Michael 'was studying to be a priest' contradicts the fact that he is already a priest, and Vassily is wrongly called the school's yard-porter. Fix these and leave the rest.",
+  "fixNotes": "- [#19] quote: \"was studying to be a priest\" problem: Contradiction: he is already a priest fix: Michael Vedensky was a priest, but he had stopped believing in what he preached a long time ago.\n- [#30] quote: \"Vassily, the school's yard-porter\" problem: Wrong employer for Vassily fix: Vassily, the former yard-porter,",
+  "mustKeep": "- Fedor Mihailovich complains to the head of the school\n- quarrel between Smokovnikov and Father Michael\n- Michael no longer truly believes\n- Michael becomes a monk named Missael\n- head of a seminary on the Volga\n- Vassily walks south\n- Vassily becomes a fruit watchman for five roubles a month",
+  "doNot": "- do not lengthen OK sentences\n- no idioms",
+  "fidelityErrors": [
+    {
+      "type": "wrong_fact",
+      "severity": "minor",
+      "adapted": "\"You're forgetting your position.\"",
+      "source": "You forget what is due to my cloth.",
+      "problem": "The priest means respect due to his own position, not Smokovnikov's."
+    },
+    {
+      "type": "wrong_fact",
+      "severity": "minor",
+      "adapted": "Michael Vedensky was studying to be a priest, but he had stopped believing in what he preached a long time ago.",
+      "source": "Michael Vedensky carried on his studies in the academy for priests, and that is why, for a long time past, he ceased to believe",
+      "problem": "He had already studied and was a priest; his studies caused the loss of faith."
+    },
+    {
+      "type": "wrong_fact",
+      "severity": "serious",
+      "adapted": "Meanwhile, Vassily, the school's yard-porter, was walking down a southern road.",
+      "source": "MEANWHILE the yard-porter Vassily was marching on the open road down to the south.",
+      "problem": "Vassily never worked for the school, so he is linked to the wrong place."
+    }
+  ]
+}

@@ -22,12 +22,64 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A poet reflects on his past love and how it inspired his creative work, but now he feels his emotions and writing have been diminished.",
-    "checkedAt": "2026-12-30T15:21:47.257Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'Hecuba' is an obscure reference.",
+        "quote": "I don't love you any more than I do Hecuba",
+        "rewriteHint": "'I don't love you any more than a woman in an old story.'"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Unclear comparison of sonnets and formal statements.",
+        "quote": "sonnets are a more natural way to express yourself",
+        "rewriteHint": "'But poems are a better way to show feelings than plain statements.'"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "Abstract image.",
+        "quote": "like a god playing music on a tiny instrument",
+        "rewriteHint": "'My feelings were much too big for a small man like me.'"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'conjure up' is hard.",
+        "quote": "trying to conjure up a great poet",
+        "rewriteHint": "'trying to bring back a great poet'"
+      },
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "Abstract, long image.",
+        "quote": "a broken instrument that had been discarded",
+        "rewriteHint": "'I was alive, but I could not write beautiful things any more.'"
+      }
+    ],
+    "mustKeep": [
+      "he says he no longer loves her",
+      "Fate made an ordinary man a great poet",
+      "the girl of seventeen who teased him",
+      "his plays came from his pain",
+      "his long illness took away his poetry",
+      "she says he is lying",
+      "birds and bees in the garden"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new similes",
+      "avoid obscure references",
+      "do not add new plot events"
+    ],
+    "summary": "The vocabulary is mostly accessible, but the ideas are abstract and several passages are hard to follow, with very long speeches and obscure references. Shorten the speeches, state ideas directly and remove unclear images. Keep the simpler lines.",
+    "checkedAt": "2026-12-30T17:04:37.927Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

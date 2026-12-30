@@ -14,12 +14,68 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 83,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Mowgli, a wolf-raised boy, arrives at a village and is taken in by a woman named Messua, who hopes he is her long-lost son.",
-    "checkedAt": "2026-12-30T11:08:49.535Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "The last clause is confusing.",
+        "quote": "the last person in the world to call those bites",
+        "rewriteHint": "But Mowgli would never call them bites, because he knew what a real bite was."
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Double negative is harder than needed.",
+        "quote": "he's not unlike your boy",
+        "rewriteHint": "he looks a lot like your boy"
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "Unclear gesture.",
+        "quote": "under the palm of her hand",
+        "rewriteHint": "she shaded her eyes with her hand and looked closely at him"
+      },
+      {
+        "index": 44,
+        "ok": true
+      },
+      {
+        "index": 53,
+        "ok": false,
+        "issue": "Repeats the same thought from a few lines before.",
+        "quote": "I need to learn how to talk like them",
+        "rewriteHint": "Delete the repetition and keep: 'There was a lot to learn, but he was determined.'"
+      }
+    ],
+    "mustKeep": [
+      "Mowgli",
+      "Messua",
+      "Messua's husband is not yet introduced",
+      "the priest",
+      "Nathoo",
+      "Mowgli leaves the wolves' cave and reaches a village",
+      "he shows he is hungry",
+      "the villagers see his bite scars",
+      "Messua takes him into her hut",
+      "Mowgli decides to learn the language",
+      "he quickly learns words"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "avoid repeating the same thought"
+    ],
+    "summary": "Clear, well-organised B2 narrative. A few phrases are awkward or harder than needed, and Mowgli's thought about learning the language is repeated. Fix only those points.",
+    "checkedAt": "2026-12-30T17:04:37.753Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

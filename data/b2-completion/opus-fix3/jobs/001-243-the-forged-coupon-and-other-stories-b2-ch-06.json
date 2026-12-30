@@ -1,0 +1,57 @@
+{
+  "id": "001-243-the-forged-coupon-and-other-stories-b2-ch-06",
+  "slug": "243-the-forged-coupon-and-other-stories",
+  "gutenbergId": 243,
+  "bookTitle": "243-the-forged-coupon-and-other-stories",
+  "author": "Unknown",
+  "level": "b2",
+  "chapterIndex": 5,
+  "chapterId": "ch-06",
+  "chapterTitle": "The Forged Coupon (6/15)",
+  "originalText": "People who have lived in the same place for a long time tend to have a strong connection to their surroundings. This is different from people who have moved around a lot. For them, patriotism is just a feeling, but for others it's a vital part of their lives.\n\nLeo Tolstoy didn't believe in this kind of patriotism, but it's the driving force behind his famous novel \"War and Peace\". He also used this feeling in his stories about ordinary people, and he had a special gift for writing in the way that ordinary Russians speak. He could make his descriptions of the Russian countryside not just beautiful, but also meaningful. I think Tolstoy was more in touch with nature than any other writer, except maybe Henry David Thoreau. While Thoreau was interested in the usual things that plants and animals do, Tolstoy was more spiritual. He thought that nature was a guide to understanding God.\n\nTolstoy often puts his characters in touch with nature, and he gives them the same sense of wonder that he feels. For him, nature is a way of understanding the world. In one scene from \"War and Peace\", Prince Andrei is standing next to an old oak tree in the spring. He's a practical person who doesn't usually think about feelings, but he's touched by the tree's age and its scars.\n\nThe old oak seems to be saying, \"Don't believe in all that nonsense about spring and love and happiness. It's all just a fantasy. Look at those poor fir trees over there - they're always the same. And look at my own branches - they're twisted and damaged. I don't believe in your hopes or your illusions.\"\n\nAs Prince Andre continues to think about his conversation with Natasha, he can't help but look back at the oak tree that had struck a chord with him.\n\nHe passes by the same spot six weeks later, and the oak tree still looks the same. \"That oak tree is right,\" he says to himself. \"We should leave illusions to the young. The rest of us know what life is really like - it doesn't have much to offer us.\"\n\nBut today is a different day. The sun is shining, and there's a storm brewing in the air. A light shower has made the dust on the road sparkle, and the grass in the ditch is looking particularly green. The left side of the wood is still in the shade, but the right side is being blown by the wind, making the flowers and leaves glisten in the sunlight. Everywhere, the air is filled with the sweet songs of nightingales.\n\nAs Prince Andre walks, he notices the oak tree on his left. It's transformed - its branches are no longer bare, and its leaves are a vibrant green. The tree's former stern appearance has given way to a lush, blooming dome that's swaying gently in the breeze. \"That's the tree I was thinking of,\" Prince Andre says to himself, feeling a sense of wonder. \"It's as if it's been reborn.\"\n\nHe feels a surge of joy at the sight of the tree, and it reminds him of the beauty of spring and new life. \"No, my life can't end at thirty-one,\" he says to himself. \"I need to share what I feel with others. Pierre and that young woman, Natasha, they need to know me too. My life should touch theirs, and theirs should touch mine.\"\n\nLev Tolstoy often wrote about his love of nature in letters to his wife and close friends, and in his personal diary. When he looks up at the sky while driving his sleigh, he feels a sense of awe and wonder. He describes the stars as enchanting and the winter sky as breathtaking.\n\nHowever, to see Tolstoy's love of nature in all its beauty, we need to read his novels \"The Cossacks\" and \"Conjugal Happiness\". These stories are full of vivid descriptions of rural life, which give them a charming and idyllic feel.\n\nWhat's interesting is that Tolstoy's love of nature didn't stop him from feeling unhappy and uncertain about life. In \"The Cossacks\", the main character Olenine, who is based on Tolstoy himself, struggles with doubts and uncertainty even when he's surrounded by the beauty of nature. In \"Conjugal Happiness\", the hero Serge accepts that love can be unfulfilling, despite being surrounded by the sights and sounds of nature.",
+  "outFile": "data/out/243-the-forged-coupon-and-other-stories/b2/ch-06.json",
+  "promptFile": "prompts/simplify-b2-fix.txt",
+  "wordlistSample": "ability, abroad, absence, absolute, academic, accept, access, accident, account, accurate, achieve, acknowledge, acquire, across, action, active, actual, adapt, addition, adequate, adjust, admire, admit, adopt, adult, advance, advantage, adventure, advice, affair, affect, afford, agency, agent, agriculture, aim, alcohol, alive, allocate, allowance, alter, alternative, ambition, amount, amuse, analyse, analysis, ancient, anger, announce, annual, anxiety, apart, apologise, apparent, appeal, apply, appoint, appreciate, approach, appropriate, approve, approximate, argue, argument, arise, army, arrange, arrest, article, artificial, ashamed, aspect, assess, assign, assist, associate, assume, assure, atmosphere",
+  "sourceMode": "fix-current",
+  "judgeSummary": "Clear B2 prose with a vivid example. Make the names consistent and simplify a few idioms.",
+  "fixNotes": "- [#17] quote: \"Prince Andre ... struck a chord\" problem: Name spelled differently and idiom fix: Use 'Prince Andrei' and 'that had moved him'.\n- [#33] quote: \"a lush, blooming dome\" problem: Hard wording fix: Say 'a round top full of green leaves'.\n- [#41] quote: \"Lev Tolstoy\" problem: Name changes from Leo to Lev fix: Say 'Leo Tolstoy'.",
+  "mustKeep": "- Tolstoy\n- War and Peace\n- Thoreau\n- Prince Andrei and the oak tree\n- Natasha and Pierre\n- The Cossacks\n- Conjugal Happiness\n- Olenine and Serge",
+  "doNot": "- keep names consistent\n- no new idioms\n- do not lengthen OK sentences",
+  "fidelityErrors": [
+    {
+      "type": "nonsense",
+      "severity": "serious",
+      "adapted": "This is different from people who have moved around a lot. For them, patriotism is just a feeling, but for others it's a vital part",
+      "source": "patriotism with them has a deep and vital meaning, which is expressed unconsciously in their lives",
+      "problem": "The referents are garbled and seem to reverse who feels patriotism deeply."
+    },
+    {
+      "type": "invented",
+      "severity": "serious",
+      "adapted": "As Prince Andre continues to think about his conversation with Natasha, he can't help but look back at the oak tree",
+      "source": "And after thus exercising his imagination, Prince Andre still casts backward glances as he passes by",
+      "problem": "At the first sight of the oak there is no conversation with Natasha; he meets Natasha only later."
+    },
+    {
+      "type": "wrong_fact",
+      "severity": "serious",
+      "adapted": "He passes by the same spot six weeks later, and the oak tree still looks the same. \"That oak tree is right,\"",
+      "source": "Six weeks later he returns homeward the same way, roused from his melancholy torpor by his recent meeting with Natasha.",
+      "problem": "Six weeks later the oak is transformed; the gloomy thought belongs to the first visit."
+    },
+    {
+      "type": "missing",
+      "severity": "serious",
+      "adapted": "",
+      "source": "roused from his melancholy torpor by his recent meeting with Natasha",
+      "problem": "The cause of Andrei's change of mood, his meeting with Natasha before returning, is left out."
+    },
+    {
+      "type": "missing",
+      "severity": "minor",
+      "adapted": "",
+      "source": "ready to find in the aged oak by the roadside, in early spring, an animate embodiment of his own despondency",
+      "problem": "The idea that the oak reflects Andrei's own despondency is left out."
+    }
+  ]
+}

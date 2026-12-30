@@ -9,12 +9,56 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator recounts her experiences as a young woman, struggling with poverty, harassment, and exploitation, but eventually finding opportunities for education and self-improvement.",
-    "checkedAt": "2026-12-30T09:13:28.087Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Unclear what order was given.",
+        "quote": "one of them had given the order to the others",
+        "rewriteHint": "Say 'one of them told the others to chase me'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'hung out' is modern slang.",
+        "quote": "in the area I hung out in",
+        "rewriteHint": "Say 'where I usually walked'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Unclear logic.",
+        "quote": "his desires had become very demanding because he was weak",
+        "rewriteHint": "Say 'but he was weak and could not control his desires'."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Jemima values independence on the streets",
+      "watchmen take money and threaten her",
+      "she returns to work as a servant",
+      "a gentleman near Hampstead hires her",
+      "she becomes his mistress",
+      "she learns by reading and listening to his friends"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new plot events",
+      "no slang or idioms"
+    ],
+    "summary": "Mostly understandable at B2. Simplify the unclear description of the gentleman's desires and a few confusing lines about the watchmen. Leave the reading and dinner conversations as they are.",
+    "checkedAt": "2026-12-30T17:04:37.620Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

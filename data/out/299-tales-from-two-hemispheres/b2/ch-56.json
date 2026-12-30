@@ -22,12 +22,57 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "At a harvest party, Truls and Borghild's complicated emotions are revealed through their interactions and the music Truls plays on his violin.",
-    "checkedAt": "2026-12-30T14:41:26.500Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Saying is unclear in context",
+        "quote": "What's a faint heart supposed to do?",
+        "rewriteHint": "A shy man gets nothing. If nobody offers you something, you take it."
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "'treble' is a specialised music word",
+        "quote": "A clear, trembling treble answered",
+        "rewriteHint": "A woman's high, clear voice answered."
+      },
+      {
+        "index": 48,
+        "ok": false,
+        "issue": "Reply does not make sense",
+        "quote": "And mine are as rough as thorns",
+        "rewriteHint": "And mine have thorns, like a rose."
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "Script-like layout with many speakers in one line is hard to follow",
+        "quote": "Syvert - The lively reel is moving quickly",
+        "rewriteHint": "Put each singer on a separate line and use simpler words than 'reel'."
+      }
+    ],
+    "mustKeep": [
+      "Truls",
+      "Borghild",
+      "Syvert Stein",
+      "Harvest party at Skogli",
+      "Truls warns Borghild she is playing with a life",
+      "Syvert dances with Borghild",
+      "Truls plays the violin",
+      "Syvert and Borghild sing a duet"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no archaic words",
+      "keep the song short and clear"
+    ],
+    "summary": "The prose is good B2. The weak part is the long song, written as a dense script with odd lines; simplify and lay it out more clearly. Fix a few unclear sentences.",
+    "checkedAt": "2026-12-30T17:04:38.036Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

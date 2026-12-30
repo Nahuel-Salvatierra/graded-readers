@@ -14,12 +14,80 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 67,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Kotick, a white seal, encounters a group of Sea Cows, unusual marine mammals, and follows them to a safe place where they live, deciding it's suitable for him too.",
-    "checkedAt": "2026-12-30T11:21:53.876Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Strange image.",
+        "quote": "curling up his impressive mustache",
+        "rewriteHint": "Kotick smiled proudly."
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'Swell' meaning large waves is not common.",
+        "quote": "fell asleep on the swell that comes into Copper Island",
+        "rewriteHint": "fell asleep on the gentle waves near Copper Island"
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Repeats the earlier exclamation almost exactly.",
+        "quote": "What are these creatures?",
+        "rewriteHint": "Delete this paragraph."
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "'Extra joint' is confusing without context.",
+        "quote": "an extra joint in your front flipper",
+        "rewriteHint": "I know you can bend your front flippers very well, but there is no need to show me."
+      },
+      {
+        "index": 48,
+        "ok": false,
+        "issue": "Kotick is a seal, not a walrus.",
+        "quote": "when he was a young walrus",
+        "rewriteHint": "when he was a young seal"
+      },
+      {
+        "index": 54,
+        "ok": true
+      },
+      {
+        "index": 57,
+        "ok": false,
+        "issue": "It is not clear why the Sea Cows hold meetings.",
+        "quote": "stopping to hold awkward meetings",
+        "rewriteHint": "sometimes stopping to bow to each other for a long time"
+      }
+    ],
+    "mustKeep": [
+      "Kotick",
+      "the old seal",
+      "Matkah",
+      "the Sea Cows",
+      "the old seal's story of a white seal",
+      "Kotick asks for one more year",
+      "a female seal waits for him",
+      "Kotick goes west after halibut",
+      "he sleeps near Copper Island",
+      "he finds strange animals eating seaweed",
+      "they cannot talk",
+      "Kotick follows them north"
+    ],
+    "doNot": [
+      "do not repeat sentences",
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "keep facts about the characters consistent"
+    ],
+    "summary": "The text is mostly readable, but it has a serious error (Kotick is called a young walrus), a question repeated almost word for word, and some odd images such as a curling mustache. Fix these and leave the rest of the narration.",
+    "checkedAt": "2026-12-30T17:04:37.768Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

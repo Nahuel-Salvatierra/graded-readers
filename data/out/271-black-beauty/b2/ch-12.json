@@ -14,12 +14,68 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A horse recounts its experiences of being mistreated and sold multiple times, developing a mistrust of humans and a tendency to defend itself.",
-    "checkedAt": "2026-12-30T12:56:22.666Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "No sign that Ginger is the narrator",
+        "quote": "The dealer had bought me after breaking me in",
+        "rewriteHint": "\"After breaking me in,\" said Ginger, \"a dealer bought me.\""
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "A question in quotes suddenly appears inside unquoted narration",
+        "quote": "\"Didn't your master care about your well-being?\"",
+        "rewriteHint": "Put all of Ginger's story in quotation marks."
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Repeats the question's words",
+        "quote": "I don't think he really cared about my well-being",
+        "rewriteHint": "\"I don't think he did,\" she said."
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Technical word not explained",
+        "quote": "a ride without a check-rein",
+        "rewriteHint": "a ride without the tight strap that holds the head up"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "Contradictory wording",
+        "quote": "couldn't guarantee that I was free from bad habits, so he didn't",
+        "rewriteHint": "My owner could not say that I had no bad habits, so he said nothing about them."
+      },
+      {
+        "index": 2,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Ginger is sold to London",
+      "tight bearing rein and two bits",
+      "she kicks free of the carriage",
+      "sold at Tattersall's",
+      "kind country master",
+      "rough new groom whom she bites",
+      "arrives at Birtwick believing men are enemies",
+      "James's kindness after she nips him"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "keep the speaker clear"
+    ],
+    "summary": "Vocabulary and grammar are fine, but Ginger's story is told mostly without quotation marks, then switches to dialogue, so it is hard to know who is 'I'. Some ideas are repeated and horse terms like 'check-rein' are not explained.",
+    "checkedAt": "2026-12-30T17:04:37.841Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,75 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 52,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Roxana, a fugitive slave, returns to her home in St. Louis, where she is reunited with her former owner's servant, Tom, and learns that her master is offering a $100 reward for her capture.",
-    "checkedAt": "2026-12-30T12:32:51.402Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "The bell and gong signals cannot be understood by a learner.",
+        "quote": "I thought to myself, \"Set her back outside\" - I recognized that music.",
+        "rewriteHint": "I knew from the signals that the boat was getting ready to leave."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'out of the woods' is an idiom.",
+        "quote": "I'm out of the woods",
+        "rewriteHint": "I'm safe now"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'when I arrived' is unclear about the place.",
+        "quote": "when I arrived, I went straight to our old house",
+        "rewriteHint": "when we arrived in St. Louis, I went straight to our old house"
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "'the sale of me' is wrong inside Tom's thoughts and makes no sense.",
+        "quote": "there's something suspicious about the sale of me",
+        "rewriteHint": "there's something suspicious about the sale"
+      },
+      {
+        "index": 58,
+        "ok": false,
+        "issue": "Unclear answer about following.",
+        "quote": "He thought he might be. That's what he hoped.",
+        "rewriteHint": "He thought you might be in St. Louis. He hopes to find you."
+      },
+      {
+        "index": 80,
+        "ok": false,
+        "issue": "'Fold your hand' is meaningless here.",
+        "quote": "Fold your hand and show it to me.",
+        "rewriteHint": "Put your hand on your heart and swear it."
+      }
+    ],
+    "mustKeep": [
+      "The Grand Mogul leaves for St. Louis",
+      "Roxana passes her old plantation",
+      "Sally Jackson, now head maid",
+      "Roxana gets twenty dollars and clothes",
+      "On Monday she sees her master giving out a reward handbill",
+      "The master suspects the sale and has asked Tom to help find her",
+      "Tom is torn between betraying her and paying",
+      "Roxana asks Chambers if he has seen the man",
+      "One hundred dollar reward bill",
+      "Tom leaves out the part naming Thomas Driscoll",
+      "Roxana says Tom is lying"
+    ],
+    "doNot": [
+      "No ship signal jargon",
+      "Do not lengthen clear sentences",
+      "No idioms",
+      "Do not add events"
+    ],
+    "summary": "The text is confusing in key places: the boat signals are impossible to follow, speech starts without quotation marks, Tom's thought says 'the sale of me' as if he were Roxy, and several lines of dialogue make no sense. Simplify the departure, mark speakers and fix these errors. Keep the clear short dialogue.",
+    "checkedAt": "2026-12-30T17:04:37.578Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

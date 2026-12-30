@@ -14,12 +14,83 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 75,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Kaa, a massive python, arrives and silences the monkeys with his powerful presence, allowing Bagheera and Baloo to escape.",
-    "checkedAt": "2026-12-30T11:05:27.744Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'Infamous' and the long series of exclamations are slightly awkward.",
+        "quote": "you infamous monkeys",
+        "rewriteHint": "you terrible monkeys"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "The monkeys could not follow into the tank, so this is contradictory.",
+        "quote": "with the monkeys shouting in the tank",
+        "rewriteHint": "with the monkeys shouting around the tank"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Grammatically awkward phrase.",
+        "quote": "moving quickly and determined to kill",
+        "rewriteHint": "moving quickly and ready to kill"
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "'Battering ram' and 'lance' are hard words.",
+        "quote": "a heavy lance or battering ram",
+        "rewriteHint": "a very heavy weapon, like a big log used to break doors"
+      },
+      {
+        "index": 38,
+        "ok": true
+      },
+      {
+        "index": 51,
+        "ok": false,
+        "issue": "'Screenwork' is rare and 'still dancing' has no earlier context.",
+        "quote": "still dancing in the summerhouse",
+        "rewriteHint": "Mowgli, jumping with excitement, put his head out through a hole in the marble screen."
+      },
+      {
+        "index": 55,
+        "ok": false,
+        "issue": "Informal idiom.",
+        "quote": "Kaa wasn't having it",
+        "rewriteHint": "Kaa did not agree."
+      }
+    ],
+    "mustKeep": [
+      "Mowgli",
+      "Bagheera",
+      "Baloo",
+      "Kaa",
+      "Mang the Bat",
+      "Hathi the Wild Elephant",
+      "Bagheera reaches the water tank",
+      "Baloo arrives and fights",
+      "Bagheera gives the Snake's Call",
+      "Kaa attacks and the monkeys flee in terror",
+      "old stories make monkeys fear Kaa",
+      "Kaa silences the city"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "prefer common words over rare ones"
+    ],
+    "summary": "A lively and generally understandable B2 action chapter. A few points are confusing: monkeys seem to be inside the tank, 'screenwork' is rare, and Mowgli is suddenly 'dancing'. Some vocabulary is demanding but manageable. Fix only those unclear sentences.",
+    "checkedAt": "2026-12-30T17:04:37.749Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

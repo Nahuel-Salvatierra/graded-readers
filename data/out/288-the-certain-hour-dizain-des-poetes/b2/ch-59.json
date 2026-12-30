@@ -9,12 +9,70 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 64,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Lord Ufford offers Calverley a choice: drink a poison that will make his death appear as a heart attack, or accept a life of exile as a convict.",
-    "checkedAt": "2026-12-30T15:44:06.547Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Contradictory",
+        "quote": "I must admit, I took the necklace",
+        "rewriteHint": "Say: 'They will say I took the necklace.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Repeats the previous line",
+        "quote": "And Pevensey will stick to his story",
+        "rewriteHint": "Delete."
+      },
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "Obscure reference",
+        "quote": "like some unreasonable enemy of the Borgias",
+        "rewriteHint": "Say: 'like a man poisoned in an old story.'"
+      },
+      {
+        "index": 48,
+        "ok": false,
+        "issue": "Long and complex",
+        "quote": "have fat, greasy men pay a shilling",
+        "rewriteHint": "Split: 'People would pay to watch me hang. I understand why you prefer my death now.'"
+      },
+      {
+        "index": 65,
+        "ok": false,
+        "issue": "Unclear sentence",
+        "quote": "Or you could live among other convicts",
+        "rewriteHint": "Say: 'But I did not think you would choose that life.'"
+      }
+    ],
+    "mustKeep": [
+      "Lord Ufford (Horace)",
+      "Robert Calverley",
+      "Umfraville's plan to have him arrested as a thief",
+      "Necklace and the death sentence at Tyburn",
+      "Toast to the family honor",
+      "Vial of 'Florence water' poison",
+      "Ufford loves Robin",
+      "Calverley wants to live",
+      "Offer of exile or pardon through Lord Bute"
+    ],
+    "doNot": [
+      "Do not repeat lines",
+      "No obscure references",
+      "Do not lengthen OK sentences",
+      "Do not change the plot"
+    ],
+    "summary": "The main scene with the poisoned toast is mostly readable B2, but a line about Pevensey is repeated and assigned to the wrong speaker, and some references and long speeches are confusing (Borgias, The Vassal of Spalatro, the final offer of exile). Fix these and keep the clear dialogue.",
+    "checkedAt": "2026-12-30T17:04:37.955Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

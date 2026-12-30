@@ -14,12 +14,55 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 74,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Sir Thomas Browne arrives in Devon to discuss Cardinal Alioneri with Master Philip Borsdale, who is also concerned about the disappearance of Dr. Robert Herrick.",
-    "checkedAt": "2026-12-30T15:25:55.277Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Convoluted reasoning.",
+        "quote": "a way to protect himself",
+        "rewriteHint": "'Borsdale had another reason: he believed it was dangerous to think Herrick was sane.'"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'without the risk of being met with disappointment' is unclear.",
+        "quote": "without the risk of being met with disappointment",
+        "rewriteHint": "'Sir Thomas Browne was not likely to be disappointed, because he had not come to see Herrick.'"
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "Cryptic remark.",
+        "quote": "intelligent people don't overuse certain words",
+        "rewriteHint": "'clever people do not use the word \"coincidence\" too often'"
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "question of Robert Herrick's sanity",
+      "Sir Thomas Browne",
+      "Philip Borsdale",
+      "Dr. Herrick and his pig Corinna",
+      "Dean Prior and Totnes",
+      "Cardinal Alioneri and the wax image",
+      "Herrick disappeared last night",
+      "Prudence Baldwin",
+      "chalk patterns and incense"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Mostly clear B2 narrative. A few lines are cryptic or awkward, especially the opening argument about sanity and the remark about 'certain words'. Keep the clear description and dialogue.",
+    "checkedAt": "2026-12-30T17:04:37.932Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

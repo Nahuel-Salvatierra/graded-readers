@@ -18,12 +18,51 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 81,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Carthoris successfully mounts a wild thoat and escapes from the Torquasians, eventually entering a cultivated area and seeking refuge with a local nation.",
-    "checkedAt": "2026-12-30T10:28:02.453Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'The argument' and the logic of this sentence are unclear.",
+        "quote": "distracted by the real cause of the argument",
+        "rewriteHint": "If nothing distracted them, they could keep fighting for a long time."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Repeats the previous paragraph.",
+        "quote": "The second bull was still squealing and furious",
+        "rewriteHint": "Delete this sentence."
+      },
+      {
+        "index": 30,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Carthoris",
+      "Kar Komak",
+      "thoats are controlled by the mind",
+      "they escape on two thoats",
+      "they ride two nights and a day",
+      "Carthoris removes his insignia",
+      "the walled farmland by the waterway",
+      "a young man offers them food"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Clear B2 narration with good explanations. One sentence repeats information about the second bull. No major rewrite needed.",
+    "checkedAt": "2026-12-30T17:04:38.171Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

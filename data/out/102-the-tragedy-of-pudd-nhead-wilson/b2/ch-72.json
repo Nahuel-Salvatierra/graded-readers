@@ -9,12 +9,40 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 8,
+    "verdict": "fail",
     "passesUsed": 1,
-    "summary": "The original 1894 version of the book had a hyphenated \"barber-shop\" which was likely a printing error, transcribed as \"barber shop\".",
-    "checkedAt": "2026-12-30T12:47:36.216Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Publishing detail, not story.",
+        "quote": "In the 1899 edition, the publisher",
+        "rewriteHint": "Delete."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Typesetting detail that means nothing to a learner.",
+        "quote": "was hyphenated between two lines for spacing",
+        "rewriteHint": "Delete."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Transcriber's comment.",
+        "quote": "we have transcribed the word",
+        "rewriteHint": "Delete."
+      }
+    ],
+    "doNot": [
+      "do not include editorial or typesetting notes",
+      "only include story text"
+    ],
+    "summary": "This is a transcriber's note about the hyphen in 'barber shop', not a story chapter. It has no reading value for a graded reader and should be removed.",
+    "checkedAt": "2026-12-30T17:04:37.597Z",
+    "judgeModel": "claude-sonnet-5-6",
+    "failCount": 1,
     "rewriteCount": 1
   }
 }

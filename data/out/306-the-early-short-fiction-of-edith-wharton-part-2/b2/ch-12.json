@@ -14,12 +14,56 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 75,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Mary Boyne meets Mr. Parvis, who reveals that her husband's success in the Blue Star Mine was actually due to outsmarting and cheating a young man named Robert Elwell.",
-    "checkedAt": "2026-12-30T08:17:53.745Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'futility' is above B2",
+        "quote": "felt the futility of trying to break its silence",
+        "rewriteHint": "felt that it was useless to try"
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Starts abruptly and the meaning is unclear",
+        "quote": "I don't say it wasn't a straightforward business",
+        "rewriteHint": "\"I'm not saying the deal was completely fair, or unfair. It was business,\" said a man."
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Idiom",
+        "quote": "without beating around the bush",
+        "rewriteHint": "without wasting time"
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "Idiom",
+        "quote": "It's a dog-eat-dog world out there",
+        "rewriteHint": "It's a hard world where people fight to win."
+      }
+    ],
+    "mustKeep": [
+      "Mary refuses to leave Lyng",
+      "She believes Boyne is gone",
+      "The house keeps its secret",
+      "Mr. Parvis visits",
+      "Parvis's name was on the letter",
+      "He asks about Bob Elwell's family",
+      "Boyne made money by outsmarting Robert Elwell",
+      "Parvis calls it survival of the fittest"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "avoid idioms"
+    ],
+    "summary": "Good B2 narrative. A few idioms and a sudden, unclear opening line by the visitor could be smoothed. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.065Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,74 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 55,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Thuvia is rescued by Carthoris, who kills Tario, and together they attempt to escape the city of Lothar after Thuvia's kidnapping.",
-    "checkedAt": "2026-12-30T10:15:34.700Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "The reader cannot tell that she stabbed him.",
+        "quote": "she quickly moved her right hand",
+        "rewriteHint": "she pulled out her dagger and stabbed him in the side."
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "Repeats the pool of blood and empty room already described.",
+        "quote": "A small pool of blood had formed on the marble",
+        "rewriteHint": "Delete this repeated paragraph."
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "Repeats the same questions; 'guards' is confused with bowmen.",
+        "quote": "Where were the guards who had been there",
+        "rewriteHint": "Delete the repeated questions."
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "Unclear time and logic.",
+        "quote": "Since they'd been thrown together, she'd barely spoken",
+        "rewriteHint": "Since they had met again, she had not said much to him."
+      },
+      {
+        "index": 55,
+        "ok": false,
+        "issue": "'A sense of welcome towards a man' is unnatural.",
+        "quote": "such a strong sense of welcome towards a man",
+        "rewriteHint": "had never been so happy to see a man"
+      },
+      {
+        "index": 62,
+        "ok": false,
+        "issue": "She has a dagger, not a sword.",
+        "quote": "Thuvia held up her sword",
+        "rewriteHint": "Thuvia held up her dagger"
+      }
+    ],
+    "mustKeep": [
+      "Thuvia",
+      "Tario",
+      "Carthoris",
+      "Thuvia says Carthoris would defend her",
+      "Thuvia stabs Tario",
+      "bowmen appear and vanish",
+      "Thuvia tries to escape",
+      "she doubts Carthoris because of the kidnapping",
+      "she is engaged to Kulan Tith",
+      "Carthoris arrives and suggests leaving"
+    ],
+    "doNot": [
+      "do not repeat paragraphs",
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not add new plot events"
+    ],
+    "summary": "The English is mostly simple, but key actions are unclear and several paragraphs repeat each other. Say clearly that Thuvia stabs Tario with her dagger, delete the duplicated questions and pool of blood, and fix the sword/dagger confusion. Keep the opening dialogue.",
+    "checkedAt": "2026-12-30T17:04:38.157Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

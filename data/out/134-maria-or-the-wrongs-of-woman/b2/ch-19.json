@@ -14,12 +14,61 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A young woman, Jemima, is thrown out of her mistress's house and struggles to survive on the streets, eventually resorting to prostitution and crime.",
-    "checkedAt": "2026-12-30T09:12:38.617Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'she' has no clear reference at the start.",
+        "quote": "and she said I couldn't stay another night",
+        "rewriteHint": "Say 'my mistress said'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Confusing idea.",
+        "quote": "not even if I was being chased by shame",
+        "rewriteHint": "Say 'even in my shame, I could not go to my father's house'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Unclear logic.",
+        "quote": "he had been calmed down by his wife's anger earlier",
+        "rewriteHint": "Say 'and his wife's anger had already frightened him'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'depravity' is above B2.",
+        "quote": "scenes of misery and depravity",
+        "rewriteHint": "Say 'scenes of misery and bad behaviour'."
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Jemima is thrown out of the house",
+      "she cannot return to her father",
+      "a shop boy brings her half a pound",
+      "the master threatens her with the house of correction",
+      "she takes the medicine and is ill",
+      "she begs with a poor woman",
+      "poverty forces her into selling herself",
+      "she admits stealing from drunk men"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new plot events",
+      "do not add explicit detail"
+    ],
+    "summary": "Mostly clear B2 narrative. A few sentences have unclear logic, and Jemima's speech is only marked with quotation marks at the end. Keep the events and the rest of the wording.",
+    "checkedAt": "2026-12-30T17:04:37.619Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

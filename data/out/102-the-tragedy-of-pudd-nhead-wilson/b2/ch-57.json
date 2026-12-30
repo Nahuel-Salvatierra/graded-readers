@@ -9,12 +9,71 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 55,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Count Luigi demands that Pudd'nhead Wilson deliver a duel challenge to Judge Driscoll, who refuses to fight Luigi due to his reputation as an assassin.",
-    "checkedAt": "2026-12-30T12:35:35.479Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'That's what I mean' has no reference and 'someone like you' is addressed to the wrong person.",
+        "quote": "\"That's what I mean,\" he said.",
+        "rewriteHint": "The Judge said, 'On the field of honour, I will not fight a man like him.'"
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Wrong person: Tom is the Judge's nephew, not Luigi's.",
+        "quote": "believe Luigi's nephew's story more than Wilson's",
+        "rewriteHint": "believe his nephew's story more than Wilson's"
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "No speaker or quotation marks for Wilson's reply.",
+        "quote": "It's not a matter of philosophy, it's just a fact.",
+        "rewriteHint": "'It's not philosophy,' said Wilson, 'it's just a fact."
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "Reverses the meaning and has no speaker.",
+        "quote": "you have to kill Judge Driscoll on sight, and he'll expect you to take care of that for him",
+        "rewriteHint": "'Here the rule is that Judge Driscoll must kill you when he sees you, and he will expect to do it,' said Wilson."
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "'that will be enough' is meaningless.",
+        "quote": "if you're the one who gets killed by his bullet, that will be enough",
+        "rewriteHint": "If you kill him first, he will also be satisfied."
+      }
+    ],
+    "mustKeep": [
+      "Luigi challenges Judge Driscoll",
+      "Wilson carries the challenge",
+      "The Judge refuses to duel with an assassin",
+      "Luigi is angry that the Judge believes Tom",
+      "The Judge and his late wife adopted Tom and are blind to his faults",
+      "Childless couples and their animals",
+      "Wilson warns Luigi the Judge will attack him on sight",
+      "Luigi says he will defend himself",
+      "The twins walk at night",
+      "Tom arrives and walks to the Judge's house unseen"
+    ],
+    "doNot": [
+      "Do not lengthen clear sentences",
+      "No idioms",
+      "Do not add events",
+      "Mark every speaker"
+    ],
+    "summary": "Much of the text is readable, but there are serious meaning errors: 'Luigi's nephew' instead of the Judge's nephew, the warning says Luigi must kill the Judge when it should say the Judge will try to kill Luigi, and several speeches have no speaker. Fix these; the opening narration and Wilson's explanation can mostly stay.",
+    "checkedAt": "2026-12-30T17:04:37.581Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

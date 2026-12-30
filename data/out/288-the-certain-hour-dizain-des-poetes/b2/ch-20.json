@@ -18,12 +18,51 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 65,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Alessandro de Medici's poetry expresses his desire for luxury, beauty, and power, reflecting the artificial and decadent tastes of his time.",
-    "checkedAt": "2026-12-30T15:11:57.190Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Abstract and unclear.",
+        "quote": "the common ideas that people think about were no longer new",
+        "rewriteHint": "'He lived in a complicated time, when people were bored with simple ideas.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The poem starts without any introduction.",
+        "quote": "Let me have beautiful women and men",
+        "rewriteHint": "Add: 'This is one of his poems:' before it."
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "The sudden mention of heaven is confusing.",
+        "quote": "I can enter heaven whenever I choose",
+        "rewriteHint": "'And let me be sure that I can go to heaven when I want.'"
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Alessandro de Medici",
+      "his liking for the artificial",
+      "wish for beautiful people, gardens and music",
+      "Solomon, Samson, Absalom",
+      "translated by D.G. Rossetti"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no poetic metaphors",
+      "do not add new ideas"
+    ],
+    "summary": "Words are mostly easy, but the text is hard to follow: an abstract introduction is followed by a poem with no lead-in, and some ideas are not explained. Add a clear introduction to the poem, make the opening concrete and keep the simple poem lines.",
+    "checkedAt": "2026-12-30T17:04:37.917Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

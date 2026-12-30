@@ -22,12 +22,70 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 54,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The artist reflects on his experience painting a portrait of a man who had passed away, and how it revealed his own limitations and lack of skill.",
-    "checkedAt": "2026-12-30T08:47:23.940Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Phrasal expression unclear to learners.",
+        "quote": "as I began to block in his features",
+        "rewriteHint": "as I began to paint the main lines of his face"
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "Idiom.",
+        "quote": "That really got under my skin.",
+        "rewriteHint": "That really annoyed me."
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Idiom.",
+        "quote": "had always gone with the flow",
+        "rewriteHint": "had always done what was easy"
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "Wrong name: in the memory he is talking to Stroud, not Rickham.",
+        "quote": "\"Hang on, Rickham,\" I said",
+        "rewriteHint": "\"Wait, Stroud,\" I said in my mind."
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "Stroud never watched him paint before; this contradicts the story.",
+        "quote": "thinking about how Stroud used to watch me paint",
+        "rewriteHint": "I imagined how Stroud would watch me paint."
+      },
+      {
+        "index": 51,
+        "ok": false,
+        "issue": "Wrong name again.",
+        "quote": "If I could have painted your face, Rickham",
+        "rewriteHint": "Make clear whose doubtful face he means, or remove the name."
+      }
+    ],
+    "mustKeep": [
+      "Jack tells Rickham the story",
+      "He goes to paint Stroud after his death",
+      "He feels Stroud is watching and judging him",
+      "He loses confidence",
+      "The donkey sketch is Stroud's last work",
+      "Jack understands he never truly knew how to paint"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No idioms",
+      "Do not invent past meetings",
+      "Do not change the plot"
+    ],
+    "summary": "The first half is clear, but the second half mixes up people: Jack speaks to 'Rickham' when he is remembering speaking to the dead Stroud, and says Stroud used to watch him paint, which never happened. Quotation marks for the story are also inconsistent. Correct names and time, and keep the good narration.",
+    "checkedAt": "2026-12-30T17:04:38.096Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

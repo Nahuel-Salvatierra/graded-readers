@@ -14,12 +14,71 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Tom teases Wilson about his palmistry skills, but the twins defend Wilson and eventually persuade Tom to let them read his palm.",
-    "checkedAt": "2026-12-30T12:12:36.151Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Hard idioms in a very long sentence.",
+        "quote": "a genius of the first water",
+        "rewriteHint": "Say: Dave is a real genius, but the village does not take him seriously."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Idiom.",
+        "quote": "worth the price of admission or your money back",
+        "rewriteHint": "Say: it is really worth it."
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Long and playful in a way that is hard to follow.",
+        "quote": "fifty or sixty thousand things that won't",
+        "rewriteHint": "Say: He will tell you many things that will happen, and many more that won't."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Unusual verb.",
+        "quote": "Wilson winced under this teasing",
+        "rewriteHint": "Say: Wilson felt hurt by this teasing."
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Repeats the question just asked.",
+        "quote": "\"It's like magic,\" he said, \"but how did they",
+        "rewriteHint": "Delete this paragraph."
+      },
+      {
+        "index": 42,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Wilson and the twins give fingerprints",
+      "Tom says twins' prints are the same",
+      "Tom mocks Wilson's palm reading",
+      "Luigi defends palmistry",
+      "their past was read correctly",
+      "some predictions came true",
+      "Luigi writes a secret prediction on paper"
+    ],
+    "doNot": [
+      "no difficult idioms",
+      "do not repeat lines",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Most dialogue is clear B2, but Tom's long mocking speech is full of hard idioms and one question about the predictions appears twice. Simplify that speech and delete the duplicate; leave the rest unchanged.",
+    "checkedAt": "2026-12-30T17:04:37.553Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

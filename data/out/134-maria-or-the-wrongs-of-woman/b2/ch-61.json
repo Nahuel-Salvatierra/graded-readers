@@ -22,12 +22,58 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 78,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Maria is reunited with her child, but struggles to come to terms with the hardships she has faced and the injustice of the society she lives in.",
-    "checkedAt": "2026-12-30T09:48:46.408Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'Left you to search' is ambiguous about who searched.",
+        "quote": "so I left you to search for the child",
+        "rewriteHint": "'so I went away to look for the child without telling you'"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'Teaching all the way' is unclear.",
+        "quote": "whom Jemima had been teaching all the way",
+        "rewriteHint": "'whom Jemima had taught this word on the way'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Sudden change from the story to a comment, with no signal.",
+        "quote": "Some readers might wonder",
+        "rewriteHint": "Add 'The editor adds this comment:' before the paragraph."
+      }
+    ],
+    "mustKeep": [
+      "Maria is revived",
+      "Jemima",
+      "husband and brother deceived Maria",
+      "Jemima rescued the child",
+      "the child says 'Mummy'",
+      "'I'll live for my child!'",
+      "editor's comment on brief hints",
+      "author's aim: show women's suffering under unfair laws"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not add new events"
+    ],
+    "summary": "The text is clear and well suited to B2. Only a few points need care: one unclear phrase, a confusing opening to Jemima's speech and an unmarked change from the story to the editor's comments. Leave the other sentences as they are.",
+    "checkedAt": "2026-12-30T17:04:37.664Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,50 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 83,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Carthoris demonstrates his \"controlling destination compass\" to Thuvan Dihn, showcasing its features and safety measures, including an \"obstacle avoidance system\".",
-    "checkedAt": "2026-12-30T09:53:16.410Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'Body servants' is unusual.",
+        "quote": "Several officers and body servants",
+        "rewriteHint": "Several officers and personal servants"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'Forward' meaning rude is uncommon.",
+        "quote": "The forward servant moved closer",
+        "rewriteHint": "The bold servant moved closer"
+      },
+      {
+        "index": 3,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Carthoris's controlling destination compass",
+      "Thuvan Dihn watches on the palace roof",
+      "An eager, forward servant",
+      "The obstacle avoidance system",
+      "The servant says one problem remains",
+      "The servant has a scar on his cheek",
+      "The servant says an enemy could tamper with it",
+      "Carthoris shows the key that protects the device"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add idioms"
+    ],
+    "summary": "Clear and well-structured B2 text. The technical explanation is understandable. Only a few expressions (forward, body servants, radium generator detail) might be simplified. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.124Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

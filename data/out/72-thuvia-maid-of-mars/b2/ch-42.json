@@ -14,12 +14,55 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 77,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The Prince of Helium and his companions rush to Thuvia's aid as she faces a desperate situation with the Torquasians and Dusarians attacking from both sides.",
-    "checkedAt": "2026-12-30T10:24:12.986Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Confusing: 'catch up or return' is unclear.",
+        "quote": "If he waited for Kar to catch up or return",
+        "rewriteHint": "If he waited for Kar, the Torquasians would reach Thuvia first."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Repeats the same memory told in the previous paragraph.",
+        "quote": "Thuvia's face grew hot as she remembered the words",
+        "rewriteHint": "Her face grew hot. She had not scolded him then, and she did not scold him now."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'It was a close call' is idiomatic and unclear here.",
+        "quote": "Even so, it was a close call",
+        "rewriteHint": "Even so, he arrived only just in time."
+      }
+    ],
+    "mustKeep": [
+      "Carthoris",
+      "Thuvia of Ptarth",
+      "Kar Komak",
+      "Dusarian warships arrive",
+      "'Be brave, my princess'",
+      "Thuvia is promised to another man",
+      "Carthoris apologizes and declares love",
+      "fight with green warriors",
+      "Komal joins the battle"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Mostly clear B2 narration. The remembered words 'Be brave, my princess' are repeated more than needed, and one sentence about Kar catching up is confusing. Leave the action as it is.",
+    "checkedAt": "2026-12-30T17:04:38.166Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

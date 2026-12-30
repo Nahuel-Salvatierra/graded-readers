@@ -14,12 +14,84 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The author, a mother, writes memoirs to her child, sharing her life experiences and lessons learned from her own childhood and parenting.",
-    "checkedAt": "2026-12-30T09:19:16.263Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "The sentence makes no sense",
+        "quote": "Wisdom is often just being stuck in a sad and lonely place",
+        "rewriteHint": "Too much caution can leave you sad and lonely."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'It' has no clear meaning",
+        "quote": "It was the first time I felt real happiness",
+        "rewriteHint": "Nature gave me my first real happiness and shaped my imagination."
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Idiom",
+        "quote": "She spoiled him rotten",
+        "rewriteHint": "She gave him everything he wanted."
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "Confusing contrast",
+        "quote": "Some of the experiences that shaped my mind were quite different",
+        "rewriteHint": "Some experiences were painful, but I prefer to talk about the happy ones."
+      },
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "Unclear comparison",
+        "quote": "it would be like reliving a happy memory",
+        "rewriteHint": "Taking you to a green meadow to pick flowers would remind me of my childhood."
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "Meaning is unclear",
+        "quote": "even though that time of year only happens once",
+        "rewriteHint": "although the spring of my life will never come again."
+      },
+      {
+        "index": 49,
+        "ok": false,
+        "issue": "Calling Robert the favourite child confuses readers, since the eldest brother was described without a name",
+        "quote": "a brother named Robert",
+        "rewriteHint": "Say that Robert was the eldest brother mentioned before."
+      }
+    ],
+    "mustKeep": [
+      "The narrator writes memoirs to her daughter",
+      "Advice to think for herself and be true to herself",
+      "Born in a beautiful part of England",
+      "Father was a naval captain who retired",
+      "Strict, controlling father",
+      "Obedient mother",
+      "Eldest brother is spoiled and selfish",
+      "Robert",
+      "Two younger sisters"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No poetic metaphors",
+      "No idioms",
+      "Do not add new events"
+    ],
+    "summary": "Vocabulary and sentence structure are mostly suitable for B2 and the story is easy to follow. A few sentences make little sense (the one about wisdom, the meadow memory, spring happening once) and should be simplified. Leave the family description as it is.",
+    "checkedAt": "2026-12-30T17:04:37.625Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -18,12 +18,54 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 74,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The Prince of Dusar, Astok, secretly confided in Vas Kor about his orders to kill a woman, likely Nutus's daughter, and bring her body back to Dusar.",
-    "checkedAt": "2026-12-30T10:33:47.129Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'Him' and 'He' are unclear, so it is hard to know who does not see whom.",
+        "quote": "He didn't see him bend down",
+        "rewriteHint": "The warrior did not see Turjun go to Vas Kor's cabin and bend down to listen at the air vent."
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "Awkward possessive structure.",
+        "quote": "The listener at the ventilator's expression",
+        "rewriteHint": "As Turjun listened, his expression changed from curiosity to horror."
+      },
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "The thought is not marked as Vas Kor's ambition and seems unconnected.",
+        "quote": "He should be a jed, at least.",
+        "rewriteHint": "Surely, he thought, this secret should make him a jed at least."
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Carthoris as Turjun on watch",
+      "The flier Thuria lands beside the cruiser Kalksus",
+      "Vas Kor of Dusar",
+      "Astok, Prince of Dusar, comes aboard",
+      "Turjun listens at the ventilation grille",
+      "Nutus ordered Astok to kill Thuvia",
+      "Astok asks Vas Kor to do it for him",
+      "Astok whispers where Thuvia is held"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "keep names unchanged",
+      "no idioms"
+    ],
+    "summary": "A clear, well-paced B2 scene. A few sentences have confusing pronouns or awkward structure, especially around the eavesdropping. Fix only those.",
+    "checkedAt": "2026-12-30T17:04:38.178Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

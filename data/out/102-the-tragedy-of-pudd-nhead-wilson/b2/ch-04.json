@@ -9,12 +9,47 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Mr. Wilson, later known as Pudd'nhead, was initially unfairly labeled as foolish but eventually gained popularity and kept the nickname.",
-    "checkedAt": "2026-12-30T11:50:40.093Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Unclear why an incident would lead to his appointment.",
+        "quote": "the incident that had led to his appointment",
+        "rewriteHint": "Say: People were still talking about his strange joke."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "A reaction does not label someone; wording is slightly abstract.",
+        "quote": "The initial reaction to the incident had unfairly labeled him",
+        "rewriteHint": "Say: Because of that first day, people unfairly thought he was stupid."
+      }
+    ],
+    "mustKeep": [
+      "Mr. Wilson",
+      "justice of the peace",
+      "nickname Pudd'nhead",
+      "people came to like him",
+      "nickname stayed for twenty years"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not repeat information"
+    ],
+    "summary": "Language is clear and suitable for B2. The link between the incident and his appointment is confusing, and the last paragraph repeats that the nickname stayed. These are minor points to tighten.",
+    "checkedAt": "2026-12-30T17:04:37.523Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -9,12 +9,62 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator, a Square from Flatland, struggles to explain the concept of a third dimension to his fellow Flatlanders, who misunderstand it as brightness or length.",
-    "checkedAt": "2026-12-30T05:50:09.931Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Long sentence with 'infer', which may be hard for B2.",
+        "quote": "you see a plane and you infer a solid",
+        "rewriteHint": "'you see a flat shape and you guess that it is a solid object'"
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'Extra-cubes' is an unexplained invented word.",
+        "quote": "cubes, and extra-cubes",
+        "rewriteHint": "Remove 'extra-cubes' or explain it as four-dimensional cubes."
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "Confusing: physically larger people are also described as the majority.",
+        "quote": "especially those who are physically larger than the rest of us",
+        "rewriteHint": "Say clearly who complained, for example 'especially many women in Flatland'."
+      },
+      {
+        "index": 34,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "lines are infinitely thin in Flatland",
+      "brightness is mistaken for a third dimension",
+      "Chief Circle's visit to the State Prison",
+      "the Square is imprisoned",
+      "comparison with a fourth dimension",
+      "accusation that the Square dislikes women",
+      "the Square's views changed during seven years in prison",
+      "historians ignore women and ordinary people"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not simplify away the geometry argument"
+    ],
+    "summary": "The text explains an abstract idea in clear B2 English. A few phrases are confusing or slightly above level, such as 'extra-cubes', 'infer' and the description of the people who complained. Make only small changes there and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.666Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

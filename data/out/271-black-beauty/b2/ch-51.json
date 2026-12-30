@@ -9,12 +9,62 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 55,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Jerry refuses to get a seven-days' license to drive Mrs. Briggs to church, prioritizing his family's Sundays off and his own well-being over extra income.",
-    "checkedAt": "2026-12-30T13:33:21.514Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'job order' is unnatural.",
+        "quote": "no job order had come from Mrs. Briggs",
+        "rewriteHint": "Mrs. Briggs had not asked for his cab."
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "The whole paragraph is repeated word for word.",
+        "quote": "The men looked at Truman with a mix",
+        "rewriteHint": "Delete the second copy."
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "'If these men aren't better' refers to nothing clear.",
+        "quote": "If these men aren't better",
+        "rewriteHint": "If some churchgoers behave badly, it is because they are not truly religious."
+      },
+      {
+        "index": 54,
+        "ok": false,
+        "issue": "Very long sentence with confusing quoted speech inside.",
+        "quote": "if you're always waiting for a fare",
+        "rewriteHint": "Split it: If you wait there on Sunday, people will use your cab. They think that if you don't take them, someone else will."
+      },
+      {
+        "index": 8,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Jerry and Polly discuss Mrs. Briggs's request",
+      "Polly does not want a seven-days' licence",
+      "three weeks without work from Mrs. Briggs",
+      "'Do your best, and leave the rest'",
+      "Truman defends the day of rest",
+      "Larry mocks them",
+      "Jerry defends real religion",
+      "Jones complains about churchgoers"
+    ],
+    "doNot": [
+      "do not repeat paragraphs",
+      "shorten long speeches",
+      "no idioms",
+      "keep each speaker's opinion"
+    ],
+    "summary": "A whole paragraph is printed twice, which breaks the text. The argument about Sunday work also has unclear links and a very long, tangled speech. Delete the repeated paragraph and simplify Jerry's last argument; the family conversation at the start is fine.",
+    "checkedAt": "2026-12-30T17:04:37.879Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

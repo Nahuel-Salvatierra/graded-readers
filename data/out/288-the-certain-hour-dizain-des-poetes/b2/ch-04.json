@@ -14,12 +14,57 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 60,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Felix Kennaston, the Toy-Maker, creates imaginative but useless toys, which are mocked and trampled by people who ignore his presence.",
-    "checkedAt": "2026-12-30T14:57:33.898Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'These questions' has no antecedent and the Muse/Sphinx image is obscure.",
+        "quote": "when the Muses pass on their riddles to the Sphinx",
+        "rewriteHint": "These questions seem harmless in art, but they become serious in real life."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'This is what happens when they're put into practice' is vague.",
+        "quote": "This is what happens when they're put into practice",
+        "rewriteHint": "In real life, people must act, decide and take responsibility."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Repeats the previous paragraph.",
+        "quote": "Felix continued working from morning to evening",
+        "rewriteHint": "Delete this sentence."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Felix Kennaston, the Toy-Maker",
+      "he works from dawn till dusk",
+      "he makes useless but loved toys",
+      "he gives them away",
+      "people mock him and trample the toys",
+      "he is a writer content with his work"
+    ],
+    "doNot": [
+      "no mythological riddles without explanation",
+      "do not repeat the same event",
+      "no poetic metaphors",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "The Toy-Maker story is simple and suitable, but the opening refers to 'these questions' that were never asked and uses obscure Muse and Sphinx images. The mocking of Felix is also repeated three times. Rewrite the opening plainly and remove the repetition.",
+    "checkedAt": "2026-12-30T17:04:37.902Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

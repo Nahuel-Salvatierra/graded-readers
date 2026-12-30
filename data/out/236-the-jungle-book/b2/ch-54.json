@@ -9,12 +9,60 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 60,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A mule battery and various other animals in a military camp discuss and calm down a young mule who was frightened by a mysterious disturbance in the camp.",
-    "checkedAt": "2026-12-30T11:42:00.318Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "Wrong animals: these should be bullocks",
+        "quote": "The gun mules were chewing their cud",
+        "rewriteHint": "Say 'The gun bullocks were chewing their cud'."
+      },
+      {
+        "index": 61,
+        "ok": false,
+        "issue": "Mules have no horns",
+        "quote": "the mules just clicked their horns",
+        "rewriteHint": "Say 'the bullocks just clicked their horns'."
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "Long and hard sentence",
+        "quote": "that pull the heavy siege guns",
+        "rewriteHint": "Split: 'Two large white bullocks came. They pull the big guns.'"
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Unexplained measure",
+        "quote": "a fourteen-hand mule",
+        "rewriteHint": "Say 'a big mule'."
+      },
+      {
+        "index": 1,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Billy the mule",
+      "the camel",
+      "the troop horse",
+      "the young mule",
+      "the gun bullocks",
+      "loose camels caused panic",
+      "the narrator"
+    ],
+    "doNot": [
+      "do not add events",
+      "no unexplained military terms",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Dialogue is lively but there are factual confusions: the speakers who chew cud are called mules and mules click horns. Some sentences are very long with military words. Fix the speakers and shorten those sentences.",
+    "checkedAt": "2026-12-30T17:04:37.788Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,66 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Jerry and his horse navigate through busy London streets to deliver a young man to the South-Eastern Railway station on time for a 12 o'clock train.",
-    "checkedAt": "2026-12-30T13:31:24.363Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'on the same wavelength' is a hard idiom here.",
+        "quote": "on the same wavelength",
+        "rewriteHint": "understand each other well"
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "The horse refers to himself as 'his horse', which is confusing.",
+        "quote": "and his horse was a great asset too",
+        "rewriteHint": "and he knew that he could rely on me too"
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "Jerry drives a cab, not a cart.",
+        "quote": "stuck his head out of the cart",
+        "rewriteHint": "stuck his head out of the cab"
+      },
+      {
+        "index": 57,
+        "ok": false,
+        "issue": "Wrong speaker: the horse cannot talk to the passenger.",
+        "quote": "I said to the young man",
+        "rewriteHint": "Jerry said to the young man"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "young man falls and is helped into a shop",
+      "he must catch the 12 o'clock train",
+      "Jerry and Jack race through London",
+      "traffic jam at Cheapside",
+      "clear run over London Bridge",
+      "arrival at 11:58",
+      "Jerry refuses the extra half-crown",
+      "Jerry talks to himself"
+    ],
+    "doNot": [
+      "do not let the horse speak aloud to people",
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "limit idioms"
+    ],
+    "summary": "Clear and lively B2 English for most of the chapter. There is one serious error: the horse narrator appears to speak to the young man, although the words belong to Jerry. There are also small slips (cart instead of cab, the horse praising itself in the third person) and a few harder idioms. Fix those and leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.877Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

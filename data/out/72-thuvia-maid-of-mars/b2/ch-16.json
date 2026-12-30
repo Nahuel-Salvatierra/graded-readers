@@ -18,12 +18,65 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 74,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Carthoris follows a banth into a dark cave, hoping to find the green man and his captive, and is prepared to risk his life to save the woman he loves.",
-    "checkedAt": "2026-12-30T10:01:55.055Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The green man was fleeing towards the mountains, not from them.",
+        "quote": "the same ones the green man had been fleeing from",
+        "rewriteHint": "the same ones the green man had been riding towards"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Confusing way to refer to Thuvia.",
+        "quote": "the red man's heart's desire",
+        "rewriteHint": "the woman Carthoris loved"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'Black loam' is rare.",
+        "quote": "wildflowers bloomed among the black loam",
+        "rewriteHint": "wildflowers grew in the dark soil"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'Invisible spoor' is above B2.",
+        "quote": "sniffing at the invisible spoor",
+        "rewriteHint": "following a smell that only it could notice"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'Foreboding' is advanced.",
+        "quote": "within its dark and foreboding interior",
+        "rewriteHint": "inside that dark and frightening place"
+      }
+    ],
+    "mustKeep": [
+      "Carthoris follows on foot towards the mountains of Torquas",
+      "No trail can be found",
+      "He sees a banth, a Martian lion",
+      "He follows it along the cliff and it disappears",
+      "He finds a cave entrance behind a boulder",
+      "He enters the dark cave to save the woman he loves"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add metaphors"
+    ],
+    "summary": "Mostly clear B2 narrative with good suspense. Fix the wrong phrase 'fleeing from' about the mountains and the confusing 'heart's desire' phrase, and simplify a few literary words. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.140Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

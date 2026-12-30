@@ -9,12 +9,87 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Kotick, a young white seal, sets out on a quest to find a safe island for seals to live, away from human danger, after witnessing the killing of his friends.",
-    "checkedAt": "2026-12-30T11:21:00.816Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "A long list of unknown bird names.",
+        "quote": "the Chickies, Gooverooskies, Epatkas",
+        "rewriteHint": "As a result, all the sea birds started shouting with him."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "The noise comes from birds, not people.",
+        "quote": "the noise of people yelling and screaming",
+        "rewriteHint": "the noise of the birds screaming"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "Unclear which storm structure and cliffs are meant.",
+        "quote": "struggling against strong black cliffs",
+        "rewriteHint": "A fierce storm almost threw him against high black cliffs."
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "Limmershin is called an albatross and the list is unclear.",
+        "quote": "The albatross, Limmershin, gave Kotick",
+        "rewriteHint": "Say: 'Limmershin later gave me a long list of the islands Kotick visited.'"
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "'Imaginary islands' is introduced in an unclear way.",
+        "quote": "tease him about his imaginary islands",
+        "rewriteHint": "laughed at him for looking for an island that did not exist"
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "Very long sentence with many place names.",
+        "quote": "he went to the Georgia Islands, the Orkneys",
+        "rewriteHint": "Mention only two or three places and say he visited many other islands."
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "'The Horn' is not explained.",
+        "quote": "headed back around the Horn",
+        "rewriteHint": "swam back around the south of South America"
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Kotick",
+      "Sea Vitch",
+      "Sea Cow",
+      "Sea Catch",
+      "Matkah",
+      "Limmershin",
+      "the birds mock Sea Vitch",
+      "the other seals do not support Kotick",
+      "Kotick leaves to find a safe island",
+      "humans have been on every island",
+      "he returns to Novastoshnah between journeys",
+      "he meets a dying old seal"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "no long lists of names",
+      "keep characters consistent"
+    ],
+    "summary": "Much of the journey is clear B2, but there are confusing points: long lists of unexplained bird and place names, birds described as 'people', Limmershin suddenly called an albatross, and unclear sentences about the islands and the storm. Simplify the lists and fix those contradictions; keep the family dialogue.",
+    "checkedAt": "2026-12-30T17:04:37.766Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

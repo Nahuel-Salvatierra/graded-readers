@@ -9,12 +9,87 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Kotick, a young seal, returns to his home in Novastoshnah after learning to hunt and survive in the ocean, but finds his friends being driven away by seal hunters.",
-    "checkedAt": "2026-12-30T11:18:59.231Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Rare fish names.",
+        "quote": "how to catch the rockling",
+        "rewriteHint": "how to catch small fish that lived among the seaweed"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Rare bird name.",
+        "quote": "the albatross and man-of-war hawk",
+        "rewriteHint": "the big sea birds"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'Fathoms' is an unfamiliar unit.",
+        "quote": "ten fathoms deep in the water",
+        "rewriteHint": "about twenty metres under the water"
+      },
+      {
+        "index": 28,
+        "ok": true
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "'Roll the speaker over' is unclear.",
+        "quote": "about to roll the speaker over",
+        "rewriteHint": "about to push that young seal over"
+      },
+      {
+        "index": 49,
+        "ok": false,
+        "issue": "Illogical: 'looked like ... which was true' does not work.",
+        "quote": "looked like he'd been covered in oil and soot",
+        "rewriteHint": "Kerick Booterin was very dirty, covered in oil and soot."
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "Negative ethnic generalisation.",
+        "quote": "Aleuts aren't known for their cleanliness",
+        "rewriteHint": "Delete this sentence."
+      },
+      {
+        "index": 62,
+        "ok": false,
+        "issue": "Idiom may be unfamiliar.",
+        "quote": "still learning the ropes",
+        "rewriteHint": "still learning how to do the job"
+      }
+    ],
+    "mustKeep": [
+      "Kotick",
+      "Matkah",
+      "the holluschickie",
+      "Kerick Booterin",
+      "Patalamon",
+      "Kotick learns deep-sea fishing",
+      "he returns north to Novastoshnah",
+      "the Fire-dance",
+      "the question about his white coat",
+      "the seal-hunters see Kotick",
+      "they think he may be Zaharrof's ghost",
+      "the men drive young seals to be killed"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "replace rare sea words",
+      "no insulting generalisations"
+    ],
+    "summary": "The narrative is mostly followable at B2, but it contains several rare sea words, one illogical sentence and a negative generalisation about an ethnic group that is unsuitable for learning material. Fix those and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.764Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

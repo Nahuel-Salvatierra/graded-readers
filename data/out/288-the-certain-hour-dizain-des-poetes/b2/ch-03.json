@@ -14,12 +14,61 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The story describes the human condition, where conflicting desires and fears, or a \"double soul,\" cause individuals to struggle and be unhappy.",
-    "checkedAt": "2026-12-30T14:57:13.619Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "It is unclear what mocking the outside world and ignoring the inside means.",
+        "quote": "mock the world outside while ignoring the world within",
+        "rewriteHint": "they often laugh at other people but never look at themselves"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'clutter the earth' is difficult and odd.",
+        "quote": "certain people who clutter the earth",
+        "rewriteHint": "certain other people"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "The reason does not make sense.",
+        "quote": "afraid of the night because the bright sunlight",
+        "rewriteHint": "Even in bright daylight they are anxious, because they are already afraid of the night."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "The link between gods needing happiness and creating conflict is contradictory.",
+        "quote": "the gods need us to be happy",
+        "rewriteHint": "the gods need to be entertained"
+      },
+      {
+        "index": 9,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the gods created humans",
+      "humans have five senses",
+      "the gods enjoy human quarrels",
+      "the double soul: two people in one",
+      "one side hopes, the other fears",
+      "love: one worships, the other quotes Schopenhauer",
+      "the gods created this mix of desires and fears"
+    ],
+    "doNot": [
+      "do not add new characters",
+      "no poetic metaphors",
+      "no formatting underscores",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Most words and sentences are within B2, but the text is a very abstract allegory and some logic is unclear, especially why the 'double soul' fears the night because of daylight. Underscore marks also spoil the text. Make the idea of two voices inside one person explicit and remove the marks.",
+    "checkedAt": "2026-12-30T17:04:37.900Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

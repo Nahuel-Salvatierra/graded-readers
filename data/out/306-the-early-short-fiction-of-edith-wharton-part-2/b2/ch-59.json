@@ -18,12 +18,58 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 64,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Our past sorrows may not be valuable in life, but accumulated strength gained from them can be passed on to future generations if we live long enough.",
-    "checkedAt": "2026-12-30T08:57:54.658Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The comparison is not explained.",
+        "quote": "like Robinson Crusoe with useless wealth",
+        "rewriteHint": "like Robinson Crusoe, who had money on his island but could not use it"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "The money metaphor is confused and contradicts the question.",
+        "quote": "we can't use them to buy wisdom in a world that doesn't understand our currency",
+        "rewriteHint": "In the next world, our suffering may have no value."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "It is unclear what 'that' refers to.",
+        "quote": "But that's not how it works.",
+        "rewriteHint": "State clearly which idea is wrong."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "The logic is unclear: the heirs do not receive the wisdom.",
+        "quote": "Those who might inherit our wisdom and experience are born, and they create their own new sorrows.",
+        "rewriteHint": "The people who come after us cannot receive our experience. They must suffer and learn for themselves."
+      }
+    ],
+    "mustKeep": [
+      "People near death are like Robinson Crusoe with useless wealth",
+      "Past sorrows seem to have no use after death",
+      "The wisdom gained from pain is lost when we die",
+      "Time can make pain valuable",
+      "The next generations suffer their own new sorrows"
+    ],
+    "doNot": [
+      "do not add new metaphors",
+      "do not lengthen OK sentences",
+      "no abstract unexplained ideas"
+    ],
+    "summary": "Words are mostly B2, but the ideas are abstract and hard to follow. The money metaphor is confused and the last sentence does not clearly show the contrast. Explain the idea in shorter, more direct sentences.",
+    "checkedAt": "2026-12-30T17:04:38.114Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

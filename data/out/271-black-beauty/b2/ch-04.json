@@ -14,12 +14,42 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 91,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator, a young colt, recalls his idyllic childhood on a farm with his mother, Duchess, and their kind master, who taught him to be gentle and kind.",
-    "checkedAt": "2026-12-30T12:48:51.492Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 56,
+        "ok": false,
+        "issue": "Article error",
+        "quote": "My mother and a old riding horse",
+        "rewriteHint": "My mother and an old riding horse"
+      }
+    ],
+    "mustKeep": [
+      "narrator is a young black horse called Darkie",
+      "mother Duchess, called Pet",
+      "her advice to be gentle",
+      "kind master",
+      "Old Daniel",
+      "Dick throws stones and is dismissed",
+      "the hunt for a hare"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Natural, coherent narrative at a comfortable B2 level. Only a small article error ('a old riding horse') and a few horse words that context explains. No real rewrite needed.",
+    "checkedAt": "2026-12-30T17:04:37.832Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

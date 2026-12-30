@@ -9,12 +9,62 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A worn-out old horse named Ginger, a former friend of the narrator, shares a heartbreaking story of mistreatment and suffering at the hands of cruel owners.",
-    "checkedAt": "2026-12-30T13:38:26.678Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Ginger is a horse, not a woman.",
+        "quote": "The woman spoke up",
+        "rewriteHint": "Ginger said"
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "Same error: 'The woman replied' refers to Ginger.",
+        "quote": "The woman replied",
+        "rewriteHint": "Ginger replied"
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "'its tongue was slowly dropping with blood' is not correct English.",
+        "quote": "its tongue was slowly dropping with blood",
+        "rewriteHint": "blood was slowly dripping from its tongue"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 45,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "a worn-out chestnut mare at the park is Ginger",
+      "she recognises Black Beauty",
+      "she was sold again and again to worse owners",
+      "she wishes she were dead",
+      "Black Beauty is her only friend",
+      "later a dead chestnut horse passes in a cart",
+      "the small gray pony like Merrylegs"
+    ],
+    "doNot": [
+      "always call Ginger by name or 'she', never 'the woman'",
+      "do not lengthen OK sentences",
+      "do not soften the sad events",
+      "no new idioms"
+    ],
+    "summary": "The language is mostly clear and emotional at a B2 level, but the mare Ginger is twice called 'the woman', which completely confuses a learner. One sentence about the dead horse's tongue is wrong. Fix these errors and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.886Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

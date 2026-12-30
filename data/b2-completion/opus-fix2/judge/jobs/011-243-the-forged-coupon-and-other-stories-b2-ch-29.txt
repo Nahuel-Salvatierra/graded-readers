@@ -1,0 +1,65 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 1 (13/19)
+
+TEXT:
+The men who had murdered Ivan Mironov stood trial, and Stepan Pelageushkine was one of them. He faced a more serious charge than the others, because all the witnesses said that he was the one who had broken Ivan's head with a stone.
+
+In court, Stepan didn't try to hide anything. He just explained that his last two horses had been stolen, and that he had reported this to the police. At that time it was quite easy to find stolen horses with the help of professional thieves among the gipsies. But the police officer wouldn't even let him try, and no search was ordered.
+
+"There was nothing else we could do with a man like him," said Stepan. "He had ruined us all."
+
+"But why didn't the others attack him?" he was asked. "It was you alone who broke his head."
+
+"That's not true," Stepan replied. "We all attacked him together. The village agreed to kill him. I only gave the final blow. Why make a man suffer more than necessary?"
+
+The judges were shocked by how calmly Stepan told the story of his crime. He described how the peasants had attacked Ivan Mironov, and how he himself had given the final blow. Stepan didn't really see anything terrible in this murder. During his time in the army, he had once been ordered to shoot a soldier, and he felt no more horror now about killing Ivan Mironov.
+
+"A dead man is a dead man, that's all," he thought. "It was him today, and it might be me tomorrow."
+
+Stepan was sentenced to just one year in prison, which was a light punishment for what he had done. His peasant clothes were taken away and put in the prison store, and he was given a prison uniform and warm boots.
+
+Stepan had never had much respect for the authorities, but now he was sure that all the officials and all the rich people were robbers who lived off the poor. The only exception was the Czar, the ruler of Russia. Stepan believed that he alone was fair and felt pity for the peasants.
+
+In prison, Stepan made friends with men who were being sent far away or had been sentenced to hard labour, and their stories confirmed his views. One man had been sentenced to hard labour because he had shown that his superiors were thieves. Another had hit an official who had unfairly taken a peasant's property. A third had forged banknotes. Rich people and merchants could do whatever they liked, Stepan thought, and nothing happened to them. But a poor peasant was sent to rot in prison for a small reason, or for no reason at all.
+
+Stepan's wife visited him while he was in prison. Her life without him was already miserable, but things got even worse when their cottage was destroyed by fire. She lost everything and had to beg with her children. Her suffering made Stepan even more bitter.
+
+He got on very badly with everyone in the prison and was rude to them all. One day he almost killed the cook with an axe, and an extra year was added to his sentence. During that year, he received the news that his wife was dead and that he no longer had a home.
+
+When Stepan's time in prison finally came to an end, he was taken to the prison store and given back his own clothes.
+
+"Where am I supposed to go now?" he asked the prison officer, as he put them on.
+
+"Home, of course," the officer replied.
+
+"I don't have a home," Stepan said. "I'll have to live on the road. Robbery won't be a pleasant job."
+
+"In that case, you'll soon be back here."
+
+"I'm not so sure of that," said Stepan.
+
+He left the prison and, in spite of everything, took the road to his own village. He had nowhere else to go.
+
+On his way, he stopped for the night at an inn that had a bar. The innkeeper, a fat man from the town called Vladimir, knew Stepan. He thought that Stepan had gone to prison through bad luck, and he agreed to let him stay for the night. Vladimir was rich, and he had persuaded his neighbour's wife to leave her husband and live with him. She lived in his house as his wife and also helped him with the business.
+
+Stepan knew all about this. He knew how the innkeeper had wronged the peasant, her husband, and how the woman had left him. Now he saw her sitting at the table in an expensive dress, looking very hot as she drank her tea. She invited Stepan to have tea with her, as if she were doing him a great favour. There were no other guests that night, and Stepan was given a place to sleep in the kitchen.
+
+Matrena, for that was the woman's name, cleared the table and went to her room. Stepan lay down on top of the large, flat kitchen stove, but he couldn't sleep. Pieces of wood had been put there to dry, and they made cracking sounds under him as he turned from side to side.
+
+He couldn't stop thinking about Vladimir's fat belly, which stuck out under the belt of his shirt. The shirt had lost its colour from being washed so many times. Wouldn't it be good to make a clean cut in that belly with a knife? And he could kill Matrena too, he thought.

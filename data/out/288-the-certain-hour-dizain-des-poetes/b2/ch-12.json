@@ -9,12 +9,62 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 48,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Raimbaut de Vaquerias writes an aubade, a poem expressing longing and devotion to a friend who has left him.",
-    "checkedAt": "2026-12-30T15:04:03.037Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Abstract and confusing idea.",
+        "quote": "thinking about things beyond the world around them",
+        "rewriteHint": "'In Raimbaut's time, people who dreamed too much often lost touch with real life.'"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Unclear what becomes mysterious.",
+        "quote": "made their relationships and ideas seem mysterious and unreal",
+        "rewriteHint": "'So their love stories seemed strange and unreal.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The poem starts without any introduction, so the reader does not know who is speaking.",
+        "quote": "My dear friend, since we parted",
+        "rewriteHint": "Add a short lead-in: 'Here is one of his dawn songs:'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Staying awake until nightfall makes no sense in a song about waiting for dawn.",
+        "quote": "stay awake until nightfall",
+        "rewriteHint": "'stay awake all night'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "The reason for stopping the song and prayer is unclear.",
+        "quote": "Now I'm supposed to stop singing and praying",
+        "rewriteHint": "'I will not stop singing and praying, although it is almost dawn.'"
+      }
+    ],
+    "mustKeep": [
+      "Raimbaut de Vaquerias",
+      "people who think too much lose touch with reality",
+      "an aubade (dawn song)",
+      "speaker prays for the friend to return",
+      "dawn is near",
+      "F. York Powell's version"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no poetic metaphors",
+      "do not add new plot events"
+    ],
+    "summary": "The words are mostly easy, but the text is hard to understand. An abstract introduction jumps to a poem with no transition, the speaker is unclear, and the second stanza contradicts itself. Introduce the song clearly and make the dawn situation logical.",
+    "checkedAt": "2026-12-30T17:04:37.909Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

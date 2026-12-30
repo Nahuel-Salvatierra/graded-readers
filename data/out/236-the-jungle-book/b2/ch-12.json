@@ -14,12 +14,54 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 70,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The Bandar-log, a mischievous tribe of monkeys, capture Mowgli and take him on a wild ride through the jungle's treetops.",
-    "checkedAt": "2026-12-30T10:59:44.494Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Long, confusing sentence about leaving dead monkeys.",
+        "quote": "leaving the dead monkeys for the Jungle People to see",
+        "rewriteHint": "Split it and say 'They even fought each other and left dead monkeys where others could see them.'"
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "Bagheera is male in this story.",
+        "quote": "baring her teeth",
+        "rewriteHint": "Say 'showing his teeth'."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'A flurry of branches' is difficult.",
+        "quote": "a flurry of branches in the face",
+        "rewriteHint": "Say 'many branches hit his face'."
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "'A sight to behold' is literary.",
+        "quote": "was a sight to behold",
+        "rewriteHint": "Say 'was amazing to watch'."
+      }
+    ],
+    "mustKeep": [
+      "The Monkey People's habits",
+      "Their plan to keep Mowgli to build shelters",
+      "Mowgli sleeps between Bagheera and Baloo",
+      "The monkeys kidnap Mowgli",
+      "Baloo roars and Bagheera climbs",
+      "Monkeys carry him through the treetops"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "The narrative is mostly B2 but has very long paragraphs, a few harder words and a gender error for Bagheera. Fix these and leave the action.",
+    "checkedAt": "2026-12-30T17:04:37.742Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

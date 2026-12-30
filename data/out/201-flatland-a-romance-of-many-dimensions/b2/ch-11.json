@@ -9,12 +9,67 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "In Flatland, individuals with specific angles are used as educational tools, but their accuracy and precision decrease over time due to handling.",
-    "checkedAt": "2026-12-30T05:53:54.736Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'Examples of angles' does not tell the reader these are living people.",
+        "quote": "you can find examples of angles",
+        "rewriteHint": "'you can find living people who are used to show angles'"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'Provided by nature herself' and 'scale or alphabet of angles' are abstract.",
+        "quote": "serving as a scale or alphabet of angles",
+        "rewriteHint": "'Students use them to learn all the angles, like an alphabet.'"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'Your sense' is missing which sense.",
+        "quote": "using your sense to recognize someone",
+        "rewriteHint": "'using the sense of touch to recognise someone'"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Same missing word: the quotation makes no sense.",
+        "quote": "using your sense to recognize someone is universal",
+        "rewriteHint": "'recognition by feeling is universal'"
+      },
+      {
+        "index": 26,
+        "ok": true
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Hats have not been mentioned and distort the idea of shapes.",
+        "quote": "a person with a triangle-shaped hat",
+        "rewriteHint": "'a Triangle and a Pentagon'"
+      }
+    ],
+    "mustKeep": [
+      "angle specimens kept in classrooms",
+      "fed only for a month in well-run states",
+      "School Board expense debate",
+      "recognition by touch versus sight",
+      "sight recognition used by higher classes",
+      "fog makes recognition possible",
+      "merchant (triangle) and doctor (pentagon) example"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not soften the satire"
+    ],
+    "summary": "Grammar and vocabulary are mostly B2, but key words are missing or wrong: 'examples' are really people, 'your sense' should be 'the sense of touch', and the merchant and doctor are given hats instead of shapes. Fix these so the reader can follow.",
+    "checkedAt": "2026-12-30T17:04:37.694Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -18,12 +18,65 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 38,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Mary Boyne recalls a conversation with Alida Stair about a house in Dorsetshire called Lyng, which she and her husband had been considering.",
-    "checkedAt": "2026-12-30T08:07:42.553Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "A list of titles and dates is not readable story text",
+        "quote": "THE FULNESS OF LIFE..................December 1893",
+        "rewriteHint": "Delete the whole contents and verse list."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Ned and Edward are the same man; the two Americans are Mary and her husband",
+        "quote": "The two Americans, Ned and Edward Boyne",
+        "rewriteHint": "The two Americans, Mary and Ned Boyne, were looking for..."
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Repeats the suggestion already told and changes Alida from friend to cousin",
+        "quote": "That was when their cousin Alida suggested",
+        "rewriteHint": "Delete the repeated part and keep 'their friend Alida'."
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'enumerate' and 'remoteness' are formal",
+        "quote": "began to enumerate all the ways",
+        "rewriteHint": "began to list all the ways"
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "'retrospect' is hard",
+        "quote": "could only be enjoyed in retrospect",
+        "rewriteHint": "that you could only enjoy afterwards"
+      }
+    ],
+    "mustKeep": [
+      "Mary Boyne remembers a talk in the library",
+      "Alida Stair",
+      "The garden in Pangbourne",
+      "Lyng in Dorsetshire",
+      "The Americans Mary and Ned (Edward) Boyne want an old, uncomfortable house",
+      "The house is cheap and remote",
+      "The ghost that nobody knows is a ghost until long afterward",
+      "Mary says 'one says to oneself, THAT WAS it?'"
+    ],
+    "doNot": [
+      "no contents lists or dates",
+      "do not repeat events",
+      "keep names and relationships consistent",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Remove the front matter (collection title, contents list, poem titles and dates), which is not reading text. The story then says 'two Americans, Ned and Edward Boyne' (it is Mary and her husband), mixes up whether Alida is a friend or cousin, and tells the house suggestion twice. Rewrite it as one clear sequence.",
+    "checkedAt": "2026-12-30T17:04:38.053Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

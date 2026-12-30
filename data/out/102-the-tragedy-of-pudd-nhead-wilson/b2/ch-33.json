@@ -14,12 +14,73 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 55,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Angelo tells a story about a knife with a bloody history, which he claims was used by Luigi to kill a man, and Tom reacts with surprise and guilt.",
-    "checkedAt": "2026-12-30T12:14:10.189Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "The joke is unclear: 'the Gaikowar was one person short' does not say that someone was killed.",
+        "quote": "the Gaikowar was one person short",
+        "rewriteHint": "Luigi had used the knife, and the Gaikowar had one servant fewer."
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "This paragraph and the next one appear twice.",
+        "quote": "Tom thought to himself, \"I'm glad I came here.",
+        "rewriteHint": "Delete the second copy of Tom's thought and of Wilson's interruption."
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "Illogical and repetitive: the knife 'had a fortune worth a lot of money', and the servant could not plan to steal it while thinking it was a normal knife.",
+        "quote": "The knife had a fortune worth a lot of money, and he thought it was just a normal knife.",
+        "rewriteHint": "The sheath was worth a fortune because of its jewels."
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "'dirk' is a rare word above B2.",
+        "quote": "attack me with a dirk",
+        "rewriteHint": "attack me with a dagger"
+      },
+      {
+        "index": 55,
+        "ok": false,
+        "issue": "Names are confused: the text says 'spoken to Wilson' although Tom insulted Luigi, so the meaning makes no sense.",
+        "quote": "about the way Tom had spoken to Wilson than about the insult they had given Luigi",
+        "rewriteHint": "The twins were more worried about how bad Wilson felt than about the insult to Luigi."
+      }
+    ],
+    "mustKeep": [
+      "Angelo",
+      "Luigi",
+      "Tom",
+      "Wilson (Pudd'nhead)",
+      "Knife given to Luigi by the Gaikowar of Baroda",
+      "Ivory handle and jewelled sheath with Luigi's name and family crest",
+      "Tom secretly thinks he would have sold the knife cheaply",
+      "Native servant attacked at night to steal the knife and Luigi killed him",
+      "Wilson offers to read Tom's palm; Tom pulls his hand back",
+      "Tom insults Luigi as a murderer, then apologizes",
+      "The twins start to argue and Tom encourages it",
+      "A knock at the door interrupts"
+    ],
+    "doNot": [
+      "Do not repeat paragraphs",
+      "Do not lengthen sentences that are already clear",
+      "Do not add new plot details",
+      "Do not add poetic language"
+    ],
+    "summary": "Most sentences are clear B2, but two paragraphs are duplicated word for word (Tom's thought about the knife and Wilson's interruption), which must be removed. Also fix a few confusing or illogical lines: the 'one person short' joke, the knife/fortune sentence, and the sentence about whom the twins felt bad for, which mixes up names. Leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:37.556Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

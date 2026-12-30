@@ -9,12 +9,70 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Maria, a mother locked in a prison-like house, struggles to cope with her child's absence and her husband's cruel plans, but slowly finds the strength to think of escape.",
-    "checkedAt": "2026-12-30T09:00:26.575Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Abstract, roundabout opening.",
+        "quote": "created by the power of imagination",
+        "rewriteHint": "Say 'Stories often describe frightening places and castles full of ghosts'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Unclear question.",
+        "quote": "what did these imaginary places mean to Maria",
+        "rewriteHint": "Say 'But these were nothing compared with the real house where Maria sat in despair'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Contradicts the fact that the child is not with her.",
+        "quote": "grateful that she could still feed her child",
+        "rewriteHint": "Say 'Her body still had milk for her baby, but who would now give the child love and care?'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The meaning is confusing.",
+        "quote": "thinking about how to make her suffering worse",
+        "rewriteHint": "Say 'she had only thought about her pain and hidden her anger behind scorn'."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Arms are suddenly tied, and the reader was not told before.",
+        "quote": "her arms, which were tied up",
+        "rewriteHint": "Explain earlier that her arms were tied, and say when they were freed."
+      },
+      {
+        "index": 5,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Maria is locked in a prison-like house",
+      "her child has been taken from her",
+      "memories of the child's first smile",
+      "two days of strong emotion before she calms down",
+      "her husband's selfish plans",
+      "her arms are tied",
+      "small window, neglected garden and ruined building",
+      "she shouted at the master of the house",
+      "she decides to plan an escape"
+    ],
+    "doNot": [
+      "do not add new plot events",
+      "do not repeat the same idea",
+      "do not lengthen OK sentences",
+      "no poetic metaphors"
+    ],
+    "summary": "Mostly B2 vocabulary, but the text is repetitive and has confusing points: Maria is said to be still able to feed a child who is not with her, and her arms are tied although she then walks to the window and looks out freely. Fix these and the abstract opening. Leave the description of the garden and the building mostly as it is.",
+    "checkedAt": "2026-12-30T17:04:37.601Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

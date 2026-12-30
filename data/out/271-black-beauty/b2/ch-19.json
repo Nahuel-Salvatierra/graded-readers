@@ -14,12 +14,94 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 55,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A boy named Bill cruelly treats his pony, but the pony eventually throws him into a thorn hedge, teaching Bill a lesson about treating animals with respect.",
-    "checkedAt": "2026-12-30T13:03:05.202Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "The thought comes with no reason, and it runs directly into words John says aloud.",
+        "quote": "\"Maybe this boy is a liar as well as being cruel,\" John thought to himself.",
+        "rewriteHint": "John said, 'A cruel boy may also tell lies, so we'll go home by Farmer Bushby's place.'"
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "It is not clear what is for the best; John has not yet explained anything.",
+        "quote": "\"I think it's for the best,\" John said.",
+        "rewriteHint": "'Your son is not badly hurt,' John said. 'And this may teach him a lesson.'"
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "Mr. Manly appears suddenly, although John is the one talking to Mr. Bushby. The reader cannot follow who is speaking.",
+        "quote": "Mr. Manly was talking to Mr. Bushby about his son, Bill.",
+        "rewriteHint": "Use John as the speaker: 'Then John told Mr. Bushby what his son, Bill, had done.'"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "Mr. Manly describes John's action as his own.",
+        "quote": "But I didn't help him out of the hedge because I didn't want to interfere.",
+        "rewriteHint": "Give this line to John."
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "Mr. Bushby and the farmer are the same person, so the sentence makes no sense.",
+        "quote": "Mr. Bushby tried to comfort her, but the farmer stopped her.",
+        "rewriteHint": "She wanted to run to Bill, but the farmer stopped her."
+      },
+      {
+        "index": 46,
+        "ok": true
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "The logic is muddled: 'we didn't care' does not clearly answer the boy's claim to be better.",
+        "quote": "we didn't care if our parents were farmers or laborers",
+        "rewriteHint": "We told him it didn't matter whether a boy's father was a farmer or a worker."
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "James's speech is one very long block and its quotation mark is never closed.",
+        "quote": "He ended up lying on the floor. I was angry, but I was also a bit scared",
+        "rewriteHint": "Split the speech into shorter paragraphs and close the quotation after the last sentence about the teacher."
+      }
+    ],
+    "mustKeep": [
+      "John",
+      "Beauty (narrator)",
+      "The boy Bill whips and kicks his pony at a gate",
+      "The pony throws Bill into a thorn hedge",
+      "John refuses to help Bill",
+      "John and Beauty go to Farmer Bushby's and report what happened",
+      "Mr. Bushby stops his wife from going to Bill",
+      "James's story about Bill pulling wings off flies",
+      "James slapped Bill and the teacher punished Bill",
+      "Teacher's talk about cruelty",
+      "John: there is no true faith without love"
+    ],
+    "doNot": [
+      "Do not rewrite sentences that are already clear",
+      "Do not add new events",
+      "Do not add idioms or poetic language",
+      "Do not change character names"
+    ],
+    "summary": "Vocabulary and sentence structure mostly suit B2, but the story is incoherent in the middle. John is replaced by 'Mr. Manly' without explanation, Mr. Manly claims to have done what John did, and 'Mr. Bushby tried to comfort her, but the farmer stopped her' treats one man as two. James's long speech has no closing quotation mark. Fix these points, make the speaker consistent, and split the long speech into paragraphs. Leave the other sentences alone.",
+    "checkedAt": "2026-12-30T17:04:37.847Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

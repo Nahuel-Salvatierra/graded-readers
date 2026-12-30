@@ -18,12 +18,60 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator's uncle's health problems led to a stalker, Mr. Venables, harassing her, but her uncle's intervention and later death led to a new threat from her brother.",
-    "checkedAt": "2026-12-30T09:40:38.715Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Unclear sentence",
+        "quote": "if we were together again",
+        "rewriteHint": "he thought that if I lived with him again, I might give him the money."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Unclear and sudden",
+        "quote": "When I fell, he saw my blood",
+        "rewriteHint": "When I fell and he saw that I was bleeding, he left me alone."
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "Strange image",
+        "quote": "lying on a worn-out column",
+        "rewriteHint": "sitting on an old stone column"
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Illogical conclusion",
+        "quote": "safely invested in stocks and bonds, so there was no reason",
+        "rewriteHint": "the money had been legally left to my child, so my brother had no right to it."
+      }
+    ],
+    "mustKeep": [
+      "She is chased from three lodgings",
+      "Mr. Venables wants the uncle's money",
+      "She faints at an inn",
+      "The uncle writes and plans a trip to Italy",
+      "Nightmares about Venables",
+      "The baby is born",
+      "The brother says the uncle has died and left money to the child"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No idioms",
+      "Do not add new events"
+    ],
+    "summary": "Clear and mostly B2 narrative. A few sentences have unclear logic (the blood, the invested money). Fix only those.",
+    "checkedAt": "2026-12-30T17:04:37.653Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

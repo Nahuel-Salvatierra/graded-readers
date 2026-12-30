@@ -14,12 +14,53 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 70,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Leo Tolstoy's experiences as a soldier influenced his writing, particularly in \"War and Peace\", where he portrayed the bravery and loyalty of ordinary soldiers.",
-    "checkedAt": "2026-12-30T16:05:21.774Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'innocents' is not explained",
+        "quote": "one of these \"innocents\"",
+        "rewriteHint": "Say 'these simple holy people'."
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Confusing: real help cannot happen inside stories",
+        "quote": "tried to help them in stories like",
+        "rewriteHint": "Say 'He described such attempts in stories like'."
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "Unclear image",
+        "quote": "challenging the storm that was hitting them",
+        "rewriteHint": "Say 'as if they were not afraid of the enemy fire'."
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Tolstoy",
+      "Yasnaya Polyana",
+      "Aunt Alexandra",
+      "Grisha",
+      "Turkey and Crimea",
+      "Prince Andrei and Pierre",
+      "Timokhine",
+      "Plato"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no poetic metaphors"
+    ],
+    "summary": "Readable B2 with clear dialogue. Clarify the 'innocents' and the odd idea that he helped peasants inside stories.",
+    "checkedAt": "2026-12-30T17:04:37.800Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

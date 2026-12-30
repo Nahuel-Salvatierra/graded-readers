@@ -9,12 +9,46 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 79,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Boyne's wife becomes increasingly uneasy as she questions him about a newspaper article accusing him of wrongdoing, but he reassures her that it's an old case that's been withdrawn.",
-    "checkedAt": "2026-12-30T08:12:14.866Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 49,
+        "ok": false,
+        "issue": "Stray section number interrupts the text",
+        "quote": "III",
+        "rewriteHint": "Delete it or mark it clearly as a new section."
+      },
+      {
+        "index": 57,
+        "ok": false,
+        "issue": "Idiom may confuse in this context",
+        "quote": "wanted to clear the air",
+        "rewriteHint": "wanted to remove all doubts"
+      }
+    ],
+    "mustKeep": [
+      "Mary asks about the accusation",
+      "Boyne and the Blue Star company",
+      "Elwell, a man Boyne once helped",
+      "The lawsuit has been withdrawn",
+      "Boyne learned this from a letter",
+      "He reassures her",
+      "Next morning Mary feels secure"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "no new metaphors"
+    ],
+    "summary": "Clear, natural B2 dialogue. Remove the stray section number 'III' and tidy one or two vague phrases. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.058Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

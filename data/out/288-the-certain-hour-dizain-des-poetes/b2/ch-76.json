@@ -14,12 +14,70 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 69,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Paul Vanderhoffen, a prince, confesses his love to a woman, Mildred Claridge, who reveals she has broken off her engagement to marry him instead.",
-    "checkedAt": "2026-12-30T15:56:28.404Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Mildred's speech starts with no quotation marks or speaker",
+        "quote": "In the German state of Saxe-Kesselberg, there's a rule",
+        "rewriteHint": "Add quotation marks and 'Mildred explained'."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "unexplained character",
+        "quote": "reassure the Prince of Lueminster",
+        "rewriteHint": "Explain that he is Sophia's father."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "contradictory meaning",
+        "quote": "a statement that was obvious but not necessarily true",
+        "rewriteHint": "Say: He spoke very formally."
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "unclear reference to a governess",
+        "quote": "her strict governess, who he had jokingly compared to a crocodile",
+        "rewriteHint": "Introduce the governess clearly or remove her."
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "literary allusion that sounds odd",
+        "quote": "tell sad stories about kings who have died",
+        "rewriteHint": "Say: I can only feel sorry for myself."
+      },
+      {
+        "index": 41,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Paul Vanderhoffen",
+      "Mildred Claridge",
+      "Augustus",
+      "Sophia",
+      "Lord Brudenel",
+      "Prince of Lueminster",
+      "Saxe-Kesselberg rule: marrying a commoner removes the right to the throne",
+      "Mildred suggests he marry someone of lower rank",
+      "Paul admits he loves a particular woman",
+      "Mildred has broken off her engagement to Brudenel"
+    ],
+    "doNot": [
+      "do not leave speech without a speaker",
+      "do not lengthen OK sentences",
+      "no literary allusions"
+    ],
+    "summary": "Language is mostly B2 and the main idea is clear, but the opening speech has no quotation marks or speaker, a few references are unexplained, and some sentences are contradictory. Fix attribution and those sentences; keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.972Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

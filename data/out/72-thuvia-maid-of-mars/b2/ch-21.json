@@ -18,12 +18,81 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 45,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Carthoris, the Prince of Helium, claims to have been searching for Thuvia, who was abducted from Ptarth, and offers to help find her and clear his name.",
-    "checkedAt": "2026-12-30T10:06:33.439Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "It is unclear why his presence suggests this and whose thought it is.",
+        "quote": "he knew more about her disappearance than he was letting on",
+        "rewriteHint": "She wondered if he knew more about her kidnapping than he said."
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Wrong pronouns and unclear meaning.",
+        "quote": "Whoever took you wanted to make it look like",
+        "rewriteHint": "The people who took me wanted to blame you. When they were safe, they put on their own uniforms again."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Incorrect conditional grammar.",
+        "quote": "If it would have been okay with you",
+        "rewriteHint": "If you had wanted it too"
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "Third mention of the same tension; repetitive.",
+        "quote": "Thuvia could sense a slight tension in his body",
+        "rewriteHint": "Keep this idea only once."
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "Confusing and contradicts Carthoris's earlier confession of love.",
+        "quote": "hurt by Carthoris' indifference",
+        "rewriteHint": "Say simply that she was sad he seemed not to care."
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "Carthoris asks and then 'he' answers his own question.",
+        "quote": "\"I don't know,\" he replied.",
+        "rewriteHint": "Delete this reply or make Thuvia the speaker once."
+      },
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "Duplicates the previous reply.",
+        "quote": "\"I don't know either,\" Thuvia said",
+        "rewriteHint": "\"I don't know,\" Thuvia said."
+      }
+    ],
+    "mustKeep": [
+      "Carthoris, Prince of Helium",
+      "Thuvia of Ptarth",
+      "Carthoris was accused of her abduction",
+      "his compass was tampered with",
+      "abductors wore Helium uniforms",
+      "Carthoris says he loves Thuvia",
+      "Thuvia is promised to Kulan Tith",
+      "Thuvia remains cold",
+      "neither knows where they are",
+      "auburn-haired, fair-skinned archers"
+    ],
+    "doNot": [
+      "do not repeat sentences or ideas",
+      "keep speakers and pronouns clear",
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Single words are at B2, but the dialogue and logic are badly confused: wrong pronouns, a question answered by the same speaker, contradictory emotions and several repeated sentences. Rewrite the unclear exchanges and delete duplicates; keep the clear explanation of Carthoris's journey.",
+    "checkedAt": "2026-12-30T17:04:38.144Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

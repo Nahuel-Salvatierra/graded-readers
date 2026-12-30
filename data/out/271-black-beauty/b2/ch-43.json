@@ -9,12 +9,68 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 84,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A lazy and arrogant groom, Alfred Smirk, neglects his duties, causing problems for his master and a horse, leading to the horse's poor health.",
-    "checkedAt": "2026-12-30T13:25:16.730Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'lime' in this sense is unclear",
+        "quote": "He put down some lime",
+        "rewriteHint": "He put down some white powder to stop the smell"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'thrush' is specialist vocabulary",
+        "quote": "a bad case of thrush",
+        "rewriteHint": "a bad foot infection called thrush"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'liniment' is rare",
+        "quote": "apply a special liniment",
+        "rewriteHint": "put a special liquid medicine on them"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'didn't agree with me' can be misread",
+        "quote": "but it didn't agree with me",
+        "rewriteHint": "but it was bad for me"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Alfred Smirk",
+      "his vanity and laziness",
+      "dirty stable and bad smell",
+      "bricklayer",
+      "damp straw hurts the feet",
+      "lack of exercise",
+      "horse medicine",
+      "the farrier finds thrush",
+      "orders to clean the stall",
+      "Beauty is sold again"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no extra idioms",
+      "keep horse narrator"
+    ],
+    "summary": "Clear, well-structured B2 text with natural dialogue. Only a few specialist words (lime, thrush, liniment) need support. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.872Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

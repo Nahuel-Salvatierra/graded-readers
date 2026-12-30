@@ -14,12 +14,92 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 52,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator recalls a moment of pure happiness she experienced in the Church of Or San Michele in Florence, where she felt a deep connection to the art and history surrounding her.",
-    "checkedAt": "2026-12-30T08:22:11.560Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Abstract, long metaphor that is hard to follow.",
+        "quote": "a few individuals who had touched that chord and brought out a single note",
+        "rewriteHint": "a few people who woke a small part of the feeling that has always been inside me"
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Several specialist architecture words together.",
+        "quote": "the inlaid steps, the fluted columns, and the intricate carvings on the shrine",
+        "rewriteHint": "the decorated steps, the tall columns and the detailed shapes cut into the shrine"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Cultural reference and abstract wording.",
+        "quote": "reminiscent of the columns in the Parthenon, but with a more mysterious and complex tone",
+        "rewriteHint": "like old Greek columns, but more mysterious"
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Very specialist terms.",
+        "quote": "the carvings on its tabernacle",
+        "rewriteHint": "the carvings around the statue"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Acanthus and runic symbols are far above B2.",
+        "quote": "the acanthus leaves from Greece, and the runic symbols from the North",
+        "rewriteHint": "leaves from Greek art and old signs from the North"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Figurative and dense.",
+        "quote": "swept up in the turbulent waters of the Middle Ages",
+        "rewriteHint": "Then I felt I was living in the wild, creative Middle Ages."
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "Unexplained references and a confusing image of the city 'beneath them'.",
+        "quote": "the stories of the Decameron, while the city of Florence suffered beneath them",
+        "rewriteHint": "the laughter of ladies telling stories while people in Florence suffered below"
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "Narrator changes to 'I' although the woman is 'she', so it is unclear who speaks.",
+        "quote": "\"Tell me what you mean,\" I begged.",
+        "rewriteHint": "\"Tell me what you mean,\" she begged."
+      }
+    ],
+    "mustKeep": [
+      "The woman",
+      "The Spirit of Life",
+      "She has never been truly in love",
+      "Church of Or San Michele in Florence",
+      "Rainy spring evening in Easter week",
+      "The light and the shrine of Orcagna",
+      "Her vision of history moving like a river",
+      "She wanted someone to share the experience",
+      "Her husband saw nothing and wanted dinner",
+      "The Spirit says she will find what she missed"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No dense art or architecture vocabulary",
+      "No extended metaphors",
+      "Do not change the plot"
+    ],
+    "summary": "The opening and ending dialogue is mostly clear, but the long description in the church is C1: art and architecture terms (inlaid, fluted, tabernacle, acanthus, runic), many cultural references and long metaphors about the river of time. The last line suddenly changes to 'I begged' in a third-person story. Simplify the description, cut or gloss references, and fix the narrator error. Keep the dialogue that already works.",
+    "checkedAt": "2026-12-30T17:04:38.071Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

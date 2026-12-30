@@ -14,12 +14,81 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Toomai, a young boy, participates in wild elephant drives and catches the attention of Petersen Sahib, who may have plans for him.",
-    "checkedAt": "2026-12-30T11:33:33.630Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "'Brick elephant lines' is not understandable.",
+        "quote": "the brick elephant lines",
+        "rewriteHint": "Is it not enough that you work in the elephant stables?"
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "'Keddah' is not explained.",
+        "quote": "head of the Keddah operations",
+        "rewriteHint": "He was in charge of catching elephants."
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "The speakers are mixed up and the exchange makes no sense.",
+        "quote": "\"What's going to happen?\" he asked",
+        "rewriteHint": "Toomai asked, 'What will happen?' His father shook his head and said, 'The worst thing.'"
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "Hard place and people names without context.",
+        "quote": "The Assamese jungle people",
+        "rewriteHint": "The people who live in this jungle"
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "Unclear rhetorical question.",
+        "quote": "treated like dirt in the Keddah",
+        "rewriteHint": "Our family should not have to do such low work."
+      },
+      {
+        "index": 60,
+        "ok": false,
+        "issue": "'Inventoried' is a low-frequency word.",
+        "quote": "the team inventoried the worn-out",
+        "rewriteHint": "the team counted the old and lost blankets, ropes and other things"
+      }
+    ],
+    "mustKeep": [
+      "Little Toomai",
+      "Big Toomai",
+      "Kala Nag",
+      "Petersen Sahib",
+      "Toomai loves the elephant drives",
+      "he helps during the final drive",
+      "he throws a rope to a driver",
+      "the hunters complain to Petersen Sahib",
+      "the father is angry",
+      "Toomai must clean Kala Nag",
+      "Toomai hopes something will come of it",
+      "the camp prepares to return to the plains"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "split very long speeches",
+      "mark speakers clearly",
+      "explain special words once"
+    ],
+    "summary": "The opening description is good B2, but the dialogue with Big Toomai is garbled (the father both asks and fails to answer the question), followed by a very long, confusing speech with unfamiliar terms. Rewrite that conversation clearly and in shorter paragraphs; keep the descriptive parts.",
+    "checkedAt": "2026-12-30T17:04:37.778Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

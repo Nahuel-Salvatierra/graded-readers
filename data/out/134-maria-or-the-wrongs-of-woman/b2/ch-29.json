@@ -14,12 +14,96 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 40,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Peggy's husband Daniel was killed in battle, leaving her to care for their children alone and struggle to make a living in London.",
-    "checkedAt": "2026-12-30T09:21:40.464Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Unnatural expression",
+        "quote": "I had a big fondness for my nurse",
+        "rewriteHint": "I was very fond of my nurse, old Mary."
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Unclear passive about being forced into the navy",
+        "quote": "pressed into service in the river",
+        "rewriteHint": "he had been forced to join the navy on the river"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Should be the children's father, not Peggy's",
+        "quote": "her father didn't get to see how clever her children",
+        "rewriteHint": "their father didn't get to see how clever Molly and Jacky were"
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "Wrong person: it is the children's father who died",
+        "quote": "Her father was heartbroken",
+        "rewriteHint": "Delete, or write: Peggy was heartbroken."
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Mary and Peggy are confused",
+        "quote": "I had heard all about Mary's situation from her",
+        "rewriteHint": "Say that the narrator heard about Peggy's situation from Mary."
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "The shop belongs to Peggy, not Mary",
+        "quote": "Mary was able to manage the shop",
+        "rewriteHint": "Peggy was able to manage the shop."
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "Wrong name for the victim of the theft",
+        "quote": "included Mary's own clothes",
+        "rewriteHint": "included Peggy's own clothes"
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "Wrong name",
+        "quote": "Mary was very upset about the theft",
+        "rewriteHint": "Peggy was very upset about the theft."
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "The sentence makes no sense",
+        "quote": "She was now with Mary, and had just shared her story",
+        "rewriteHint": "Peggy had just told this story to Mary, who immediately told me."
+      }
+    ],
+    "mustKeep": [
+      "Old Mary, the narrator's nurse",
+      "Peggy, Mary's younger sister",
+      "Daniel, Peggy's sailor husband",
+      "Molly and Jacky",
+      "Daniel is pressed into service and later killed",
+      "Peggy returns to the country",
+      "The uncle helps rent a cottage and set up a small business",
+      "Laundry work",
+      "Soldiers steal the washing",
+      "Peggy must repay two shillings a week and cannot pay rent",
+      "The house belongs to Mr. Venables' estate"
+    ],
+    "doNot": [
+      "Keep Mary and Peggy clearly separate",
+      "Do not add new events",
+      "Do not lengthen OK sentences",
+      "No idioms"
+    ],
+    "summary": "Individual words are mostly B2, but Mary and Peggy are confused throughout the second half, a 'father' appears where the children's father is meant, and the ending is meaningless. A learner cannot follow who lost the husband, who runs the shop or who was robbed. Fix the names and the last paragraph; the first two paragraphs are largely fine.",
+    "checkedAt": "2026-12-30T17:04:37.628Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

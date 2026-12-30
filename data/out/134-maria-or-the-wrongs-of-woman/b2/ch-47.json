@@ -9,12 +9,69 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 45,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator, a woman who had fled her abusive husband, tries to find a safe place to live while evading her husband's pursuit.",
-    "checkedAt": "2026-12-30T09:36:44.449Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Repeats the previous paragraph",
+        "quote": "I had been in a daze for a few days",
+        "rewriteHint": "Delete one of the two paragraphs."
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "Meaningless confession",
+        "quote": "done the same thing to her husband to spare him the pain",
+        "rewriteHint": "She had told her husband about me, to avoid trouble."
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "Completely wrong name",
+        "quote": "The landlady's husband, Mr. Venables, was a wealthy man",
+        "rewriteHint": "The landlady's husband was worried about the law."
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "'Master' has no clear meaning",
+        "quote": "Master might have had his fun",
+        "rewriteHint": "He said that husbands may behave badly, but men are like that."
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "Unnatural expression",
+        "quote": "how I had affected him",
+        "rewriteHint": "what he had decided"
+      }
+    ],
+    "mustKeep": [
+      "She avoids pursuers and looks for lodging",
+      "A shopkeeper she once helped hides her",
+      "The landlady's violent husband and son Johnny",
+      "She is ill for two weeks",
+      "She writes to her uncle's friend and plans to go to Lisbon",
+      "A newspaper advertisement says she ran away",
+      "The landlady's husband is afraid of the law",
+      "She asks to stay one more day"
+    ],
+    "doNot": [
+      "Do not repeat paragraphs",
+      "Keep character names correct",
+      "Do not lengthen OK sentences",
+      "No idioms"
+    ],
+    "summary": "The language level is suitable, but the story breaks down: a paragraph is repeated, the landlady's husband is called 'Mr. Venables', and the confession about the newspaper makes no sense. Fix these; the first part about finding a place to hide can stay.",
+    "checkedAt": "2026-12-30T17:04:37.648Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

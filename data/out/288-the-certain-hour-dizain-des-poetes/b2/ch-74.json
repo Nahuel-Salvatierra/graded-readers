@@ -9,12 +9,83 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 57,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Paul Vanderhoffen is interrupted by a duel, but instead of shooting, he engages in a philosophical conversation with his opponent, Herr Heinrich Obendorf.",
-    "checkedAt": "2026-12-30T15:54:59.801Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "unnatural, confusing structure",
+        "quote": "He wished it wasn't like arguing with a force of nature",
+        "rewriteHint": "Say: Arguing with her was like arguing with a storm."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "it is unclear who is speaking to whom and the quotation is not closed",
+        "quote": "So, you're going to marry into the Brudenel family",
+        "rewriteHint": "Say who Paul is talking about or to, and close the quotation."
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "abrupt and unclear transition",
+        "quote": "using a dueling pistol to his advantage",
+        "rewriteHint": "Say: At that moment, a man hiding in the bushes shot at him."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "it is not explained that he was only pretending",
+        "quote": "\"And so----!\" Vanderhoffen repeated, still lying on the ground",
+        "rewriteHint": "Say that Vanderhoffen was not hurt and grabbed the man."
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "long quotation never closed; abstract ending",
+        "quote": "aren't as kind as they should be",
+        "rewriteHint": "Close the quotation and say the memories hurt."
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "obscure historical names",
+        "quote": "Oh, Brutus, Ravaillac, Damiens!",
+        "rewriteHint": "Replace with: You foolish killer!"
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "meaningless expression",
+        "quote": "Just be a duck and leave me alone",
+        "rewriteHint": "Say: Just be kind and leave me alone."
+      }
+    ],
+    "mustKeep": [
+      "Paul Vanderhoffen",
+      "Heinrich Obendorf",
+      "Augustus",
+      "Lady John Claridge",
+      "Brudenel",
+      "Heleigh",
+      "The hidden man shoots at Paul with a duelling pistol",
+      "Paul pretends to be hit, then takes the second pistol",
+      "Heinrich was following Augustus's orders",
+      "Paul and Augustus were childhood playmates",
+      "Paul warns that they are now enemies",
+      "Paul must choose between prison and death"
+    ],
+    "doNot": [
+      "do not use literary or historical allusions",
+      "do not leave quotations open",
+      "do not leave speakers unclear",
+      "no idioms"
+    ],
+    "summary": "Vocabulary is mostly B2, but the scene is hard to follow: speeches have no clear listener, one quotation is never closed, the shooting and fake death are confusing, and there are obscure allusions and one nonsense phrase. Make speakers and actions explicit and remove the allusions; leave the simple narrative sentences alone.",
+    "checkedAt": "2026-12-30T17:04:37.970Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

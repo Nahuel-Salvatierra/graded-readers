@@ -26,12 +26,46 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 80,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Mrs. Boyne remembers a man who spoke to her in the garden, and she realizes that he is the same man who has been visiting her husband's old house.",
-    "checkedAt": "2026-12-30T08:20:00.513Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 53,
+        "ok": false,
+        "issue": "Unclear image",
+        "quote": "Her white stare continued to travel past him",
+        "rewriteHint": "She kept looking past him, her eyes empty."
+      },
+      {
+        "index": 72,
+        "ok": false,
+        "issue": "Hard abstract image",
+        "quote": "Their two whispers seemed to be searching",
+        "rewriteHint": "They both spoke very quietly, trying to understand each other."
+      },
+      {
+        "index": 84,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Mary recognises Elwell's portrait",
+      "Elwell died the day before Boyne disappeared",
+      "Boyne's unfinished letter",
+      "Elwell tried to kill himself on 20 October",
+      "She saw him first that day from the roof",
+      "He came back two months later and Ned went with him",
+      "She told him where to go",
+      "Alida's words that she would understand long afterwards"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new metaphors"
+    ],
+    "summary": "Strong, clear B2 ending. Only a few unusual images need simplifying.",
+    "checkedAt": "2026-12-30T17:04:38.067Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

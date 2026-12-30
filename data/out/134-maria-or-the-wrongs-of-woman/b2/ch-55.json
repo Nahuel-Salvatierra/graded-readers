@@ -18,12 +18,60 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 74,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Maria escapes her abusive master with Jemima's help, but soon faces a new challenge when she discovers her baby has been buried and her uncle's money is being embezzled.",
-    "checkedAt": "2026-12-30T09:44:58.678Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'Him' is unclear; it seems to mean Darnford",
+        "quote": "or she'd have to go back to him",
+        "rewriteHint": "or she would have to go back to her husband"
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "Unclear who speaks",
+        "quote": "\"What business do you have with me?\"",
+        "rewriteHint": "Say clearly who asks and why, or remove the line."
+      },
+      {
+        "index": 53,
+        "ok": false,
+        "issue": "Unclear reference to the nurse's child",
+        "quote": "A little dress that the nurse's child was wearing",
+        "rewriteHint": "Then she saw that the nurse's child was wearing a little dress."
+      },
+      {
+        "index": 68,
+        "ok": false,
+        "issue": "Confusing: two different lawyers",
+        "quote": "his agent, the lawyer, agreed to leave her alone",
+        "rewriteHint": "his agent agreed to leave her alone"
+      }
+    ],
+    "mustKeep": [
+      "The master has run away",
+      "Jemima helps Maria escape and asks for her help",
+      "Maria writes to Darnford to meet at a hotel",
+      "A strange man tries to stop them",
+      "Maria visits her baby's grave and buys the little dress",
+      "Forged bills and the agreement with Venables' agent",
+      "Maria and Darnford live together with Jemima as housekeeper"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No idioms",
+      "Do not add new events"
+    ],
+    "summary": "The escape and its results are told in clear B2 English. A few points are confusing (the strange man's lines, 'go back to him', the lawyer as agent). Simplify those only.",
+    "checkedAt": "2026-12-30T17:04:37.657Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

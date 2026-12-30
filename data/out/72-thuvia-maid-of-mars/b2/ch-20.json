@@ -9,12 +9,78 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Carthoris, a warrior, fights to protect Thuvia and avenge a blow struck against her, amidst a chaotic battle between the city's defenders and the invading Torquasians.",
-    "checkedAt": "2026-12-30T10:05:41.168Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Run-on sentence with a comma splice.",
+        "quote": "she couldn't help but think of John Carter, the way Carthoris fought",
+        "rewriteHint": "Split it: She thought of John Carter. Carthoris fought just like his father."
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'Battling with him for control of Thuvia' is confusing.",
+        "quote": "they were battling with him for control of Thuvia",
+        "rewriteHint": "they fought Carthoris to keep Thuvia"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Repeats the earlier leap onto the rostrum; 'rostrum' is also a rare word.",
+        "quote": "As Carthoris leaped onto the rostrum",
+        "rewriteHint": "Delete the repeated action and use 'platform'."
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "'Fray' is above B2.",
+        "quote": "leaped into the fray",
+        "rewriteHint": "joined the fight"
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "Repeats information given just before and after.",
+        "quote": "The platform was surrounded by the chaos of the battle",
+        "rewriteHint": "Delete this sentence."
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Third version of the same idea.",
+        "quote": "The platform where Thuvia and Carthoris stood was in the midst",
+        "rewriteHint": "Keep only: Somehow they had not been hit."
+      }
+    ],
+    "mustKeep": [
+      "Carthoris",
+      "Thuvia of Ptarth",
+      "Hortan Gur",
+      "Thar Ban",
+      "bowmen with auburn hair and banths leave the city",
+      "Carthoris challenges Hortan Gur on the platform",
+      "Hortan Gur leaves to fight the archers",
+      "the Torquasians are driven back",
+      "arrows seem to kill instantly",
+      "Carthoris asks where they are"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no repeated sentences",
+      "no run-on sentences",
+      "do not add new plot events"
+    ],
+    "summary": "Vocabulary is mostly B2, but several paragraphs repeat the same information (the platform surrounded by battle appears three times), one sentence is a run-on and some actions are confusing. Remove the repetitions and clarify who fights whom; leave the clear battle description as it is.",
+    "checkedAt": "2026-12-30T17:04:38.143Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

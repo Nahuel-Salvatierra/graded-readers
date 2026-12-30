@@ -14,12 +14,56 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator has a dream in which he visits Pointland, a non-dimensional world, and encounters a creature that is blissfully unaware of its own limitations.",
-    "checkedAt": "2026-12-30T08:01:25.510Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Unclear: the story about attraction to the south is not explained and sounds like a truth, not an excuse.",
+        "quote": "our country's attraction to the south",
+        "rewriteHint": "Say 'My wife was surprised by my excuse that a pull to the south had made me fall.'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'Twenty human diagonals' is strange and unexplained.",
+        "quote": "about twenty human diagonals away",
+        "rewriteHint": "Say 'very close to it'."
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "This exchange repeats what the Guide has just said.",
+        "quote": "What does it mean by 'it'?",
+        "rewriteHint": "Delete the repeated paragraph."
+      },
+      {
+        "index": 56,
+        "ok": false,
+        "issue": "'Sweet rebellion that leads to triumph' is poetic and unclear.",
+        "quote": "It's a sweet rebellion that leads to triumph",
+        "rewriteHint": "Say 'Even disagreement only makes it stronger.'"
+      }
+    ],
+    "mustKeep": [
+      "Wife thinks the narrator is ill",
+      "He repeats 'upward, yet not northward'",
+      "Dream with the Sphere",
+      "Pointland, the Abyss of No Dimensions",
+      "The Point is happy and talks about itself",
+      "Narrator insults the Point",
+      "The King of Pointland remains happy"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not repeat exchanges",
+      "no idioms"
+    ],
+    "summary": "Much of the text is good B2, but one exchange about 'it' is repeated, the opening about attraction to the south is confusing, and a few expressions are odd. Remove the repetition and clarify these points.",
+    "checkedAt": "2026-12-30T17:04:37.725Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -22,12 +22,60 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 81,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Ralph reunites with Bertha on the beach, and they cautiously catch up on each other's lives, both having undergone significant personal growth.",
-    "checkedAt": "2026-12-30T14:27:26.812Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Odd and unclear detail.",
+        "quote": "trying not to make eye contact",
+        "rewriteHint": "Delete this phrase."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "A loud voice does not fit the scene and the question is awkward.",
+        "quote": "his voice loud and deep",
+        "rewriteHint": "he said in a deep voice. \"Have I been away so long only to get such a cold welcome?\""
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'when she was looking out for him' is unclear after he has left.",
+        "quote": "how she had felt when she was looking out for him",
+        "rewriteHint": "how she had felt when she worried about him"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Ralph",
+      "Bertha",
+      "Ralph walks along the beach to her house",
+      "He sees her under a maple tree",
+      "She is happy but holds back",
+      "She says he has changed",
+      "She blamed herself for judging him",
+      "He says he owes everything to her words",
+      "She had prayed and worried for him",
+      "She feels she has lost something now he is independent"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "do not add idioms"
+    ],
+    "summary": "Accessible B2 narrative and dialogue. Fix a few odd details (not making eye contact while approaching, a loud voice in a tender moment, an unnecessary repeated feeling). Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.023Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

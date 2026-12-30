@@ -14,12 +14,69 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 65,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator, a horse, is taken to a new home and is recognized by the groom, Joe Green, who had accidentally injured him in the past.",
-    "checkedAt": "2026-12-30T13:50:05.510Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'This is our goal' has no clear meaning.",
+        "quote": "This is our goal",
+        "rewriteHint": "He is doing well"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Stray section title inside the text.",
+        "quote": "My Last Home",
+        "rewriteHint": "Format it as a heading or remove it."
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'trimmed my legs and fetlocks' is unclear and specialist.",
+        "quote": "trimmed my legs and fetlocks",
+        "rewriteHint": "cut the long hair on my legs"
+      },
+      {
+        "index": 48,
+        "ok": false,
+        "issue": "A character talks about the book that the reader is reading.",
+        "quote": "like the horse in that book, 'Black Beauty'",
+        "rewriteHint": "\"He's just like Black Beauty.\""
+      },
+      {
+        "index": 52,
+        "ok": false,
+        "issue": "Repeats the examination in the next sentence.",
+        "quote": "started examining me carefully",
+        "rewriteHint": "Keep only one description of the examination."
+      },
+      {
+        "index": 30,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Jack recovers over the winter",
+      "trial in the phaeton in spring",
+      "need for a kind home",
+      "visit to Miss Blomefield, Miss Ellen and the pale lady",
+      "worry about his injured knees",
+      "trial is accepted",
+      "the groom Joe Green recognises Black Beauty",
+      "white star, white foot, knot on the neck and patch on the back"
+    ],
+    "doNot": [
+      "do not mention a book about Black Beauty",
+      "do not repeat the examination",
+      "do not lengthen OK sentences",
+      "limit technical horse and carriage words"
+    ],
+    "summary": "Much of the chapter reads well at B2, but the groom refers to a book called 'Black Beauty' inside the story, which breaks the logic. The opening line is odd, a section title is loose in the text, the neck examination is repeated and some horse words are hard. Fix these.",
+    "checkedAt": "2026-12-30T17:04:37.896Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -9,12 +9,55 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Miss Ogle, a member of the League of Philanthropic Thieves, convinces Mr. Sheridan to join her organization by proposing a test of his skills.",
-    "checkedAt": "2026-12-30T15:48:23.172Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "Unclear logic",
+        "quote": "needed a document to prove their love",
+        "rewriteHint": "Say: 'A man in love does not need to read a report first.'"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "Meaning seems reversed",
+        "quote": "worried that you might think burglary was a suitable career",
+        "rewriteHint": "Say: 'worried that you would never accept burglary as a career.'"
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "Circular comparison",
+        "quote": "as stubborn as someone who refuses to budge",
+        "rewriteHint": "Say: 'I will not change my mind.'"
+      }
+    ],
+    "mustKeep": [
+      "Miss Ogle",
+      "Mr. Sheridan",
+      "League of Philanthropic Thieves",
+      "Inspired by Rousseau's ideas",
+      "Money taken from Sir Alexander McRae",
+      "Money helps people in need",
+      "Sheridan asks to join",
+      "Test: steal something worth £10,000",
+      "Trip to Bemerside for the crystal",
+      "The diamond is her main goal"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Do not change the plot"
+    ],
+    "summary": "Clear B2 dialogue and narrative on the whole. A few lines are illogical or odd (document to prove love, burglary worry, the closing stubbornness comparison). Fix only those.",
+    "checkedAt": "2026-12-30T17:04:37.960Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

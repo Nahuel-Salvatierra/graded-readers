@@ -9,12 +9,67 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator and a horse named Smith are injured in a fall, and after waiting for help, they are eventually found by a group of men who take Smith's body and lead the narrator home for treatment.",
-    "checkedAt": "2026-12-30T13:19:06.730Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Wrong pronoun: Robert did not get ridden",
+        "quote": "out of his mind to ride me over these rough stones",
+        "rewriteHint": "out of his mind to ride this horse over these rough stones"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Hard word",
+        "quote": "a few low notes from a nightingale",
+        "rewriteHint": "a few soft songs from a night bird"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Susan is not introduced as Smith's wife",
+        "quote": "Poor Susan was worried sick",
+        "rewriteHint": "Poor Susan, his wife, was very worried"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'poultice' is C2",
+        "quote": "put a special poultice on my injured foot",
+        "rewriteHint": "put a soft warm medicine on my injured foot"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Smith falls and dies",
+      "the narrator's injured knees and foot",
+      "the quiet April night",
+      "Ginger arrives with the dog-cart",
+      "Robert",
+      "Ned",
+      "Susan's worry",
+      "Smith rode without a shoe",
+      "Robert wraps the hoof and leads the horse home"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no poetic metaphors",
+      "keep horse narrator"
+    ],
+    "summary": "Atmospheric and mostly clear B2 narrative. Fix one wrong pronoun in Robert's speech and simplify a few hard words. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.865Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

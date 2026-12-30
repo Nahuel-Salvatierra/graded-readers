@@ -18,12 +18,68 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 84,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "John rides Beauty through the night to deliver a message to Dr. White, who is needed to care for his mistress, Mrs. Gordon, who is ill.",
-    "checkedAt": "2026-12-30T13:08:48.329Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'oblige' is above B2",
+        "quote": "I was more than happy to oblige",
+        "rewriteHint": "I was very happy to do it"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'spur' and 'fully in control' are confusing here",
+        "quote": "I was fully in control",
+        "rewriteHint": "I wanted to run"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'thrown up' can be misread",
+        "quote": "A window was thrown up",
+        "rewriteHint": "Someone quickly opened a window"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'been sent for' is unclear",
+        "quote": "My son has just been sent for",
+        "rewriteHint": "Someone has just called my son to a patient"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Beauty",
+      "John",
+      "the squire",
+      "Mrs. Gordon is very ill",
+      "note for Dr. White",
+      "toll-gate",
+      "grandfather who won at Newmarket",
+      "the church clock strikes three",
+      "Dr. White's horse is exhausted",
+      "Dr. White rides Beauty back"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no extra idioms",
+      "keep first-person horse narrator"
+    ],
+    "summary": "Clear, lively B2 narrative with good sentence control. Only a few expressions are slightly hard or unclear. Make small fixes and leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.855Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

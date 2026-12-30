@@ -14,12 +14,44 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator learns about three-dimensional objects, specifically a cube, and begins to understand concepts like light, shade, and perspective, but still has questions about the Sphere's inner workings.",
-    "checkedAt": "2026-12-30T07:57:58.751Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "'Explain the Sphere's explanation' is clumsy and repetitive.",
+        "quote": "tedious to explain the Sphere's explanation",
+        "rewriteHint": "Say 'It would be boring to repeat the Sphere's explanation to someone from Space.'"
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "'My miserable downfall - and it's a pretty unjust one' mixes formal and informal style.",
+        "quote": "it's a pretty unjust one",
+        "rewriteHint": "Say 'and it was very unfair'."
+      }
+    ],
+    "mustKeep": [
+      "The Sphere and the narrator",
+      "The Sphere builds a cube from stacked square cards",
+      "Cube: six sides and eight solid angles",
+      "Narrator learns light, shade and perspective",
+      "Narrator announces his later downfall",
+      "Narrator asks to see inside the Sphere"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add idioms"
+    ],
+    "summary": "Clear B2 explanation and dialogue. Only a few awkward or harder expressions need small fixes. Leave the rest alone.",
+    "checkedAt": "2026-12-30T17:04:37.723Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

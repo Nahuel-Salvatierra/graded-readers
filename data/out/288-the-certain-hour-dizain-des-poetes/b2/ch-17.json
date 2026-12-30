@@ -30,12 +30,66 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 56,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Raimbaut discovers Guillaume de Baux stabbed and Béatrice claiming to have killed the assassin, but Makrisi reveals a sinister plot to deceive Raimbaut.",
-    "checkedAt": "2026-12-30T15:09:44.686Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "The name Béatrice differs from Biatritz used elsewhere, and 'the Cavalier' is unexplained.",
+        "quote": "This is Béatrice, the Cavalier",
+        "rewriteHint": "'This is Biatritz, my Fair Knight, whom I have loved all my life.'"
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "Makrisi has not said anything false yet in this exchange, so the accusation is confusing.",
+        "quote": "The man is lying, Raimbaut",
+        "rewriteHint": "Put this line after Makrisi's explanation."
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "'in part, Raimbaut's own flesh' is very hard to understand.",
+        "quote": "this battered man was, in part, Raimbaut's own flesh",
+        "rewriteHint": "'The dead man had once been like a brother, almost a part of Raimbaut.'"
+      },
+      {
+        "index": 48,
+        "ok": false,
+        "issue": "Broken logic.",
+        "quote": "The thought of Raimbaut would never again trouble",
+        "rewriteHint": "'Guillaume de Baux would never think about Raimbaut again.'"
+      },
+      {
+        "index": 60,
+        "ok": false,
+        "issue": "Abstract image for a voice.",
+        "quote": "a smooth, paper-like quality",
+        "rewriteHint": "'Makrisi's voice became soft and calm.'"
+      }
+    ],
+    "mustKeep": [
+      "Guillaume de Baux stabbed to death",
+      "Biatritz lighting candles",
+      "ambush planned in the marsh",
+      "Makrisi stabbed the Prince",
+      "Belhs Cavaliers (Raimbaut's name for Biatritz)",
+      "childhood apple memory",
+      "Zoraida hanged herself on Walburga's Eve",
+      "Makrisi loved Zoraida",
+      "Makrisi plans Raimbaut's death"
+    ],
+    "doNot": [
+      "use one spelling for Biatritz",
+      "do not lengthen OK sentences",
+      "no metaphors",
+      "do not add new plot events"
+    ],
+    "summary": "The vocabulary is mostly manageable but the story is confusing: the woman's name changes between Béatrice and Biatritz, 'Belhs Cavaliers' is not explained, Biatritz calls Makrisi a liar before he speaks, and the apple memory is very unclear. Use one name, order the dialogue logically and rewrite the memory simply.",
+    "checkedAt": "2026-12-30T17:04:37.913Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -26,12 +26,68 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 82,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Halvard, a gentle and sincere man, forms a connection with Brita, who initially treats him with superiority, but eventually shows kindness and understanding towards him.",
-    "checkedAt": "2026-12-30T14:11:01.652Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'Bjarne's daughter' inside the name is a Norwegian naming style that can confuse learners.",
+        "quote": "my name is Brita Bjarne's daughter Blakstad",
+        "rewriteHint": "I am Brita Blakstad, Bjarne's daughter."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Unnatural image for a feeling.",
+        "quote": "A feeling of guilt went through her veins.",
+        "rewriteHint": "She suddenly felt guilty."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'faltered' as a speech verb is above B2.",
+        "quote": "\"Halvard,\" she faltered",
+        "rewriteHint": "she said in an unsteady voice"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Old-fashioned expression that is hard to understand.",
+        "quote": "God bless your silly talk",
+        "rewriteHint": "What silly things you say!"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Brita",
+      "Halvard Hedinson Ullern",
+      "Brita Bjarne's daughter Blakstad",
+      "Halvard is looking for a bay mare",
+      "Brita reacts strongly to his name",
+      "Brita feels superior at first, then sympathetic",
+      "Halvard returns the next evening",
+      "He says she is good-looking",
+      "Brita apologises for hurting him",
+      "She is the first who does not make him feel stupid"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "keep the dialogue simple",
+      "do not add idioms"
+    ],
+    "summary": "Clear, well-paced B2 narrative with natural dialogue. Only a few local points could be improved: a confusing patronymic name, an unnatural guilt image, 'faltered' and an old-fashioned exclamation. Leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:38.002Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

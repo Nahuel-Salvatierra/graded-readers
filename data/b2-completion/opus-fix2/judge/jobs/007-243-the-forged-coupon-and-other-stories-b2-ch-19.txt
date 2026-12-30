@@ -1,0 +1,79 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 1 (3/19)
+
+TEXT:
+"I've only got fifty kopeks in cash," said Mahin. "But what are you afraid of? You don't think we want to cheat you and give you bad money, do you?"
+
+"Oh, no, nothing like that," replied the woman behind the counter.
+
+"You'd better give it back to me," Mahin said. "We can cash it somewhere else."
+
+"How much do I have to give you back?" she asked. "Eleven roubles and something."
+
+She made a quick calculation on the counter, opened the desk and took out a ten-rouble note. Then she looked for change, and added six twenty-kopek coins and two five-kopek pieces.
+
+"Please wrap up the frame," Mahin said, taking the money in a relaxed manner.
+
+"Yes, sir," she replied. She wrapped the frame and tied the parcel with string.
+
+Mitia only felt at ease when they heard the doorbell ring behind them and they were back out on the street.
+
+"Here are ten roubles for you, and let me have the rest," Mahin said to him. "I'll pay you back."
+
+Mahin left for the theatre, and Mitia went to see Grouchetsky, to repay the money he had borrowed from him.
+
+An hour after the boys left, Eugene Mihailovich, the shop owner, came home and started counting the money that the shop had taken that day.
+
+"You careless fool! You absolute idiot!" he shouted at his wife, when he saw the coupon and noticed that it was forged.
+
+"But I've often seen you accept coupons, Eugene, and they were twelve-rouble ones, just like this," his wife answered. She felt ashamed and hurt, and she was almost in tears. "I really don't know how they managed to trick me. They were schoolboys in uniform. One of them was quite handsome, and he looked like such a gentleman."
+
+"A gentleman! You're a fool, that's what you are!" Eugene went on scolding her while he counted the cash. "When I accept coupons, I check what's written on them. You probably only looked at the boys' pretty faces. You'd better behave yourself at your age."
+
+His wife couldn't take it any more and flew into a rage.
+
+"That's just like you men! You blame everyone else, but when you lose fifty-four roubles at cards, it doesn't matter at all."
+
+"That's a different matter," said Eugene.
+
+"I don't want to talk to you," said his wife, and she went to her room.
+
+There she started thinking about the past. She remembered how her family had opposed the marriage, because they thought that her husband was far below her in social position. She was the one who had insisted on marrying him. Then she thought about the child she had lost, and how little her husband had seemed to care.
+
+At that moment she hated him so much that she wished he was dead. But her own wish frightened her, and she quickly got dressed to go out. When her husband came from the shop into their rooms, she was gone. She had not waited for him. She had gone to visit some friends, who had invited them both to a party that evening. The host was a French teacher at the school, a Polish man who had adopted Russian ways, and he lived there with his wife.
+
+At the party, the guests had tea and cakes, and then they sat down at several tables to play a card game called whist.
+
+Eugene's wife was playing with the host, an officer, and a very silly old lady in a wig, a widow who owned a music shop. The old lady loved cards and was surprisingly good at the game, but Eugene's wife was winning all the time. The best cards kept coming to her. She had a plate with grapes and a pear beside her, and she was in an excellent mood.
+
+"And where's Eugene Mihailovich? Why is he so late?" asked the hostess, who was playing at another table.
+
+"He's probably busy with his accounts," replied Eugene's wife. "He has to pay the people who supply the shop, and buy firewood." She remembered their quarrel and frowned, and her hands shook with anger.
+
+"Oh, there he is! We were just talking about you," the hostess said to Eugene, who came in at that moment. "Why are you so late?"
+
+"I was busy," Eugene answered cheerfully, rubbing his hands together. His wife was surprised when he came over to her and said, "You know, I managed to get rid of the coupon."
+
+"No! Really?"
+
+"Yes, I used it to pay a peasant for a cartload of firewood."
+
+Then Eugene told everyone how two dishonest schoolboys had cheated his wife. He sounded very angry about it, and his wife added more details to the story.
+
+"Well, now let's get to work," he said. When his turn came, he took his place at one of the whist tables and began to shuffle the cards.

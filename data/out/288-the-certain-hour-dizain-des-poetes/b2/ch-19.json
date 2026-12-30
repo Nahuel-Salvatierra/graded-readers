@@ -18,12 +18,63 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 70,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Raimbaut de Vaquieras is forced to leave Venaissin due to his loyalty to the deceased Guillaume, despite being offered a reward by the new lord, Dona Biatritz.",
-    "checkedAt": "2026-12-30T15:11:46.438Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'Unkennel' is very rare.",
+        "quote": "Unkennel, dog!",
+        "rewriteHint": "'Come out of your hole, you dog!'"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "The chest and his disappointment are unexplained.",
+        "quote": "he saw that a chest was being carried in",
+        "rewriteHint": "'Then he saw the Prince's body on a chest, and he looked disappointed.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Confusing threat.",
+        "quote": "cheated me out of a peaceful life",
+        "rewriteHint": "'Someone has killed him before I could! If it was a nobleman, I will fight him!'"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Ironic 'good fortune' sentence is slightly abstract.",
+        "quote": "he wasn't used to good fortune smiling on him",
+        "rewriteHint": "'because he was not used to being lucky.'"
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Mahi de Vernoil",
+      "Lovain's soldiers take the chateau",
+      "Philibert and friends killed",
+      "Raimbaut is offered Venaissin",
+      "Raimbaut gives his rights to de Vernoil",
+      "loyalty oath to Guillaume",
+      "Makrisi disappears",
+      "Dona Biatritz / Belhs Cavaliers",
+      "they will go to Montferrat",
+      "sunrise ending"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new idioms",
+      "do not add new plot events"
+    ],
+    "summary": "A mostly readable B2 ending. A few lines are confusing or too advanced (the shouted insults, the chest, De Vernoil's duel threat) and Raimbaut's long speech would be easier in shorter paragraphs. Keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.916Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

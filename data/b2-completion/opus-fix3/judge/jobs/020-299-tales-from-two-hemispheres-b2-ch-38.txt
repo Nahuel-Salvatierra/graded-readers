@@ -1,0 +1,57 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter II (2/4)
+
+TEXT:
+"Don't worry about that," he answered. He quickly changed direction, and with many sudden turns he danced away with her among the crowded couples.
+
+When Ralph drove home in his carriage early the next morning, he summed up his impressions of Bertha in a few words: intelligent, delightfully natural, a little inexperienced, but terribly pretty.
+
+Some weeks later, Colonel Grim, Ralph's father, was given a post at the fortress of Aggershuus, and he immediately moved to the capital. He saw that his son was much admired in the best society, and he said very strongly how pleased he was. But if he had known how regularly Ralph was visiting the house of an ordinary merchant in a quiet street, he would certainly have praised him less. The Colonel suspected nothing, and it was lucky for the peace of the family that he did not.
+
+Ralph never mentioned Bertha's name to his family or to his upper-class friends. Perhaps this was cowardly. To be honest, he was ashamed of the power she had over him. Sometimes he pitied himself, and sometimes he laughed at himself, for running after a girl who would bring him so little glory.
+
+Still, it hurt his pride that she never seemed surprised to see him. She received him simply and without ceremony, although this manner suited her very well. She always went on with her work as if he were not there, and in everything she treated him as if they were equals. She talked to him almost like a sister about his studies and his future career. He had told her about the wild adventures of some of his friends, and she warned him seriously against them. If he dared to say something nice about her beauty or her talents, she looked up gravely from her sewing, or she answered in a way that made any talk of love seem impossible.
+
+Ralph was always troubled by the thought that she secretly disapproved of him. He suspected that she was only trying to make him a better man because she felt it was right. Day after day he left her feeling humiliated and discouraged, and secretly angry both with himself and with her. And day after day he came back, only to go through the same thing again.
+
+At last he could bear it no longer. He wanted to know the truth, whatever the result might be, because anything was better than this terrible uncertainty. He could no longer doubt that he loved her. His parents could be as angry as they liked. For once, he was going to make his own decision. And in the end, he thought, they would have to accept it, because they had no other son.
+
+Bertha was going to return to her home on the coast in a week. Ralph stood in the small parlor with its low ceiling. Bertha imagined that he had come only to say goodbye. They had been speaking of her father, her brothers and the farm, and she had said that if he ever came to that part of the country, she hoped he would visit them. Her words gave him a little hope. But she spoke so openly, and in such a friendly way, that the same words also destroyed that hope. He held her hand in his, and her large, trusting eyes shone with a beautiful feeling, but it was not love.
+
+"If only you had been born a peasant like me," she said, in a voice that sounded almost tender, "then I would like to talk to you as I would to my own brother, but..."
+
+"No, not a brother, Bertha," he cried, with sudden passion. "I love you more than I have ever loved anyone on earth. If you knew how deeply this love has taken hold of my heart, you would perhaps... you would at least not look at me with such disapproval."
+
+She dropped his hand and stood silent for a moment.
+
+"I'm sorry that it has come to this, Mr. Grim," she said, clearly struggling to stay calm. "And perhaps I am more to blame than you."
+
+"Blame?" he murmured. "Why are you to blame?"
+
+"Because I don't love you, although I was sometimes afraid that this might happen. But then I told myself that it could not be true."
+
+He took a step toward the door, put his hand on the handle, and looked down.
+
+"Bertha," he began slowly, raising his head, "you have always disapproved of me. You have despised me in your heart, but you thought you would be doing a good deed if you managed to make a man of me."
+
+"You use strong language," she answered, hesitating, "but there is some truth in what you say."
+
+Again there was a long pause, and the ticking of the old parlor clock seemed to grow louder and louder.
+
+"Then," he burst out at last, "tell me before we part if there is nothing I can do to win... I won't say your love, but only your respect. What would you do if you were in my place?"

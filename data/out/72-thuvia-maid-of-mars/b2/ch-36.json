@@ -9,12 +9,56 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Jav shows Carthoris and Thuvia the past glory of Lothar, a city once full of people, but now mostly empty, and then they face a group of archers sent by Tario to capture them.",
-    "checkedAt": "2026-12-30T10:19:38.239Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Makes no sense: Komal is the banth that is already with them.",
+        "quote": "a massive banth, which they assumed belonged to Komal",
+        "rewriteHint": "They passed two Lotharians. When the men saw the huge banth, Komal, they ran."
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'The martial spirit' and the long ending are formal.",
+        "quote": "the martial spirit of the Lotharians disappeared",
+        "rewriteHint": "the Lotharians lost their will to fight"
+      },
+      {
+        "index": 63,
+        "ok": false,
+        "issue": "'Utan' is an unexplained invented military term.",
+        "quote": "utan after utan marched out of the gate",
+        "rewriteHint": "company after company marched out of the gate"
+      }
+    ],
+    "mustKeep": [
+      "Jav",
+      "Carthoris",
+      "Thuvia",
+      "Komal the banth",
+      "Jav shows Lothar's past",
+      "the Lotharians never learned to fight",
+      "they escape through the gate",
+      "Tario sends phantom archers",
+      "Carthoris suggests Jav use his own archers",
+      "battle between the two imaginary armies"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Mostly clear B2 narration. Fix the confusing sentence about two Lotharians and a banth that 'belonged to Komal', and explain or replace 'utan'. Leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:38.160Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

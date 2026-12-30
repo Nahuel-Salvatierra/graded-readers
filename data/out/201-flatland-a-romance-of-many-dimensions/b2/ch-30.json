@@ -22,12 +22,55 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A grandfather is initially dismissive of his grandson's idea that 3^3 has a meaning in geometry, but a mysterious figure appears and explains the concept.",
-    "checkedAt": "2026-12-30T07:51:13.951Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "'Made our blood run cold' is fine, but the description of the parts 'fading away too quickly' is unclear.",
+        "quote": "The parts of the figure were fading away too quickly",
+        "rewriteHint": "Say 'Its shape and brightness kept changing very quickly.'"
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "The wife's remark does not logically explain why she needs no sight.",
+        "quote": "A straight line feels the same as a circle",
+        "rewriteHint": "Say 'I can tell by feeling whether someone is a woman or a circle.'"
+      },
+      {
+        "index": 53,
+        "ok": false,
+        "issue": "'Shouldn't be put out' is an idiom that is easy to misunderstand.",
+        "quote": "our visitor shouldn't be put out",
+        "rewriteHint": "Say 'our visitor should not have to leave the room.'"
+      }
+    ],
+    "mustKeep": [
+      "The narrator (a Square)",
+      "His grandson, the little Hexagon",
+      "The grandson's idea that 3 cubed has a meaning in geometry",
+      "The narrator sends the boy to bed",
+      "The hourglass and the end of the millennium",
+      "The mysterious voice",
+      "The wife's jealousy and belief that the stranger is a woman",
+      "The stranger is a Circle made of many circles",
+      "The wife leaves and the new millennium begins"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add idioms",
+      "do not remove the geometry explanation"
+    ],
+    "summary": "The narrative and dialogue are mostly clear B2 English. A few expressions are confusing, especially the wife's last remark and 'put out'. The mathematical notation could be written in words. Leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:37.713Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

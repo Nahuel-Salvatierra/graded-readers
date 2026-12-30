@@ -9,12 +9,86 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 52,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The protagonist secretly helps Peggy, a woman in trouble, by giving her a mattress and intervening on her behalf with a lawyer and a wealthy family.",
-    "checkedAt": "2026-12-30T09:22:32.257Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Illogical and repetitive",
+        "quote": "lost her belongings, including her goods, because her husband had demanded them",
+        "rewriteHint": "Peggy could lose her belongings because the landlord demanded the rent."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'Daniel in trouble' does not fit, since Daniel died",
+        "quote": "if Daniel hadn't been in trouble",
+        "rewriteHint": "if Daniel had not died"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Strange and unexplained bribe",
+        "quote": "new feathers to keep her quiet",
+        "rewriteHint": "I gave her a small present so she would not tell anyone."
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Very long and confused sentence",
+        "quote": "I described how hard it would be for her to leave her children",
+        "rewriteHint": "Split into short sentences and make clear who cries, who promises and who accepts."
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "Idiom",
+        "quote": "turn a deaf ear",
+        "rewriteHint": "refuse to listen"
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "Wrong name; the tenant is Peggy",
+        "quote": "walk to town with Mary",
+        "rewriteHint": "walk to town with Peggy"
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Wrong person",
+        "quote": "my sister's distress",
+        "rewriteHint": "Peggy's distress"
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "Unclear position",
+        "quote": "a gentle tap on my shoulder from behind Charlotte's chair",
+        "rewriteHint": "George, standing behind Charlotte's chair, gently touched my shoulder."
+      }
+    ],
+    "mustKeep": [
+      "Peggy risks losing her home and customers",
+      "The narrator secretly gives Peggy a mattress",
+      "The uncle will protect the narrator",
+      "The narrator visits the lawyer to delay the rent",
+      "The lawyer kisses the narrator",
+      "The narrator goes to Mr. Venables' house",
+      "Miss Venables and the heir give money",
+      "George secretly gives a guinea"
+    ],
+    "doNot": [
+      "Keep Mary and Peggy clearly separate",
+      "Do not add new events",
+      "Do not lengthen OK sentences",
+      "No idioms"
+    ],
+    "summary": "Sentence level is suitable, but the story has serious confusion: Mary and Peggy are mixed up, Mary becomes 'my sister', the first sentence about losing belongings is illogical, and the episode about the sister and feathers is unclear. Fix names and these sentences; keep the clear narrative of the dawn and the dinner.",
+    "checkedAt": "2026-12-30T17:04:37.629Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

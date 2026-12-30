@@ -9,12 +9,83 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 34,
+    "verdict": "fail",
     "passesUsed": 1,
-    "summary": "Chambers is struggling with financial and personal problems, feeling trapped and unlucky, and seeks comfort and advice from his lover Roxy.",
-    "checkedAt": "2026-12-30T12:23:00.861Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'Land' is unknown and the idea does not connect with the rest.",
+        "quote": "I thought I could easily persuade Land to do what I wanted",
+        "rewriteHint": "Say clearly who Tom means and what he wanted, or remove it."
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "The reference of 'he' and 'this' is completely unclear.",
+        "quote": "If he tells me about this, that's okay, but if he doesn't",
+        "rewriteHint": "If my uncle tells me about the will, that's fine; if not, I won't mention it."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "No opening quotation mark, so it is unclear that Tom is speaking; ivory and bone are reversed.",
+        "quote": "When I thought these stones were just glass and this bone was ivory",
+        "rewriteHint": "\"When I thought these stones were glass and this ivory was just bone, I didn't care about them."
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "Repeats the previous paragraph.",
+        "quote": "He was still trying to calm down when he thought about Roxy.",
+        "rewriteHint": "Delete this paragraph."
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "Wrong character name: this is Tom.",
+        "quote": "Chambers had heard a few gunshots",
+        "rewriteHint": "Tom had heard a few gunshots"
+      },
+      {
+        "index": 55,
+        "ok": false,
+        "issue": "Wrong name and speech is shown as thought; the last clause contradicts itself.",
+        "quote": "Chambers exclaimed to himself",
+        "rewriteHint": "Tom thought. 'If the twin had killed him, I would be out of trouble now.'"
+      },
+      {
+        "index": 63,
+        "ok": false,
+        "issue": "Wrong name again.",
+        "quote": "Chambers laughed and started telling Roxy",
+        "rewriteHint": "Tom laughed and started telling Roxy"
+      }
+    ],
+    "mustKeep": [
+      "Tom has found the new will and wants to reform",
+      "He cannot sell Luigi's Indian knife because of Wilson",
+      "The jewels and ivory handle are now useless to him",
+      "Tom is jealous of Wilson",
+      "He must not tell Roxy about the knife",
+      "He goes to see Roxy",
+      "He sees the duelists returning",
+      "The Judge fought a duel with one of the twins",
+      "Tom understands why the Judge changed his will",
+      "Tom tells Roxy the Judge was ashamed of his cowardice",
+      "Roxy becomes angry"
+    ],
+    "doNot": [
+      "Call him Tom in the narration",
+      "Do not repeat sentences",
+      "No idioms",
+      "Do not add events"
+    ],
+    "summary": "The text does not make sense in important places. Tom is repeatedly called 'Chambers' in the second half, the first paragraph refers to an unknown 'Land' and ideas that do not connect, the long speech has no opening quotation mark, the ivory and bone are reversed, and the decision to visit Roxy is repeated. It needs a careful rewrite against the source.",
+    "checkedAt": "2026-12-30T17:04:37.566Z",
+    "judgeModel": "claude-sonnet-5-6",
+    "failCount": 1,
     "rewriteCount": 1
   }
 }

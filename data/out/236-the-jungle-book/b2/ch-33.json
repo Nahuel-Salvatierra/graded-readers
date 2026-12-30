@@ -9,12 +9,80 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Kotick, a young seal, witnesses the slaughter of his friends by humans and is led to a mysterious island by a wise old sea lion in search of a safe haven.",
-    "checkedAt": "2026-12-30T11:19:57.849Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "It is not clear which herd he follows.",
+        "quote": "Kotick decided to follow the herd",
+        "rewriteHint": "Kotick decided to follow the young seals that the men were driving away."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "The comparison with a train in a tunnel is odd here.",
+        "quote": "as loud as a train in a tunnel",
+        "rewriteHint": "but he could still hear the loud noise of the seals behind him"
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "'Flipper-overhead' is unclear.",
+        "quote": "flipper-overhead, and rocked there",
+        "rewriteHint": "he jumped into the cool sea and floated there, breathing hard"
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "Sea Vitch appears with no introduction and contradicts the later journey to find him.",
+        "quote": "The old walrus, Sea Vitch, looked at Kotick",
+        "rewriteHint": "Make this advice come from the sea lion: 'Go to Walrus Islet and ask old Sea Vitch, the walrus.'"
+      },
+      {
+        "index": 62,
+        "ok": false,
+        "issue": "Unfinished idiom.",
+        "quote": "Well, I'll be...",
+        "rewriteHint": "'What a surprise!' he said."
+      },
+      {
+        "index": 64,
+        "ok": false,
+        "issue": "No jokes have been told before this.",
+        "quote": "any more of Sea Vitch's jokes",
+        "rewriteHint": "Kotick did not want to waste time."
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Kotick",
+      "Patalamon",
+      "Kerick",
+      "Zaharrof's spirit",
+      "the sea lion",
+      "Sea Vitch",
+      "the long walk to the killing grounds",
+      "the men kill the young seals",
+      "Kotick runs back to the sea in horror",
+      "the sea lion says to find an island without humans",
+      "Kotick goes to Walrus Islet",
+      "Sea Vitch tells him to find out"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "introduce each character before they speak",
+      "no unfinished expressions"
+    ],
+    "summary": "The language level is mostly B2, but the story is hard to follow in places. The walrus Sea Vitch appears suddenly in the middle of the talk with the sea lion, then Kotick travels to find him, which is contradictory. The opening and some expressions are also unclear. Fix the transitions and speakers; keep the description of the killing and the other clear sentences.",
+    "checkedAt": "2026-12-30T17:04:37.765Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

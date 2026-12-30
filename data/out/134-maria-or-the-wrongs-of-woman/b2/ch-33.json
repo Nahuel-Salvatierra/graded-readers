@@ -14,12 +14,76 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 71,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator reflects on her hasty marriage and the realization that her husband's kindness is overshadowed by his flaws and self-serving nature.",
-    "checkedAt": "2026-12-30T09:25:20.018Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'Them' has no clear reference",
+        "quote": "to give them each £1,000",
+        "rewriteHint": "to give each of my sisters £1,000"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Idiom",
+        "quote": "wasn't the sharpest tool in the shed",
+        "rewriteHint": "was not very clever"
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Unclear meaning",
+        "quote": "your natural goodness can turn sour",
+        "rewriteHint": "you can lose your good qualities"
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Confusing information about who received the money",
+        "quote": "the five thousand pounds my uncle had given me",
+        "rewriteHint": "the five thousand pounds my uncle had just paid to my husband"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Unclear reference",
+        "quote": "it had just been paid to me at the right time",
+        "rewriteHint": "the money arrived just in time"
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "Literary quotation is hard to understand",
+        "quote": "Hearts like ours were paired, not matched",
+        "rewriteHint": "We were joined as a couple, but we were not a good match."
+      }
+    ],
+    "mustKeep": [
+      "The narrator marries and moves to London",
+      "Her sister cannot come with her",
+      "Molly, Peggy's daughter, goes with her",
+      "She asks her uncle for £1,000 for each sister",
+      "The husband's limitations and extravagance",
+      "Five thousand pounds from the uncle cover business losses",
+      "Mrs. Siddons at the theatre",
+      "She begins to regret the early marriage",
+      "The husband boasts about wealth"
+    ],
+    "doNot": [
+      "No idioms",
+      "Do not lengthen OK sentences",
+      "Do not add new events"
+    ],
+    "summary": "Generally clear B2 language. A few idioms, an unclear 'them' in the request for money, and a confusing sentence about the business losses should be simplified. The rest can stay.",
+    "checkedAt": "2026-12-30T17:04:37.633Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -9,12 +9,62 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 65,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator is unable to paint a portrait of a deceased man, but his assistant Grindle completes the task, which brings a sense of closure.",
-    "checkedAt": "2026-12-30T08:47:44.069Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Confusing condition: he is already dead.",
+        "quote": "It was too late to paint him even if he were still alive.",
+        "rewriteHint": "It was too late. I could not paint him, not even if he had been alive."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Repeats the previous disappointment.",
+        "quote": "She was very upset that she wouldn't get the portrait",
+        "rewriteHint": "Join this with the earlier sentence about her disappointment."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'Let me off the job' is idiomatic.",
+        "quote": "she wouldn't let me off the job",
+        "rewriteHint": "she would not allow me to leave the work"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "The meaning is very unclear.",
+        "quote": "When the one thing that brings me close to him is that I knew when to stop?",
+        "rewriteHint": "\"No. The only thing I share with him is that I knew when to stop.\""
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "The last sentence is abstract.",
+        "quote": "The Strouds were just a one-time thing",
+        "rewriteHint": "Painters like Stroud are very rare, but painters like us will always exist."
+      }
+    ],
+    "mustKeep": [
+      "Jack could not paint Stroud",
+      "He suggested Victor Grindle",
+      "Grindle painted the portrait",
+      "Jack knew when to stop",
+      "Grindle now paints what Jack would have painted",
+      "The Strouds are rare; Jack's kind of art continues"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Do not repeat information",
+      "Do not change the ending"
+    ],
+    "summary": "The words are B2, but the story is told without quotation marks at first, ideas about Mrs. Stroud's disappointment are repeated, and the final lines about the irony are very unclear. Remove repetition and make the ending plain.",
+    "checkedAt": "2026-12-30T17:04:38.097Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

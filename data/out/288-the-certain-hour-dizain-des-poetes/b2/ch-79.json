@@ -9,12 +9,51 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 77,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "John Charteris, a well-known alumnus, gives a lively Commencement Address, but later reveals that he made it up to sound impressive.",
-    "checkedAt": "2026-12-30T15:58:22.808Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "unclear exaggeration",
+        "quote": "superlatives that might have been too good for paradise itself",
+        "rewriteHint": "Say: he praised it far too much."
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "confusing sentence",
+        "quote": "he seemed to be thinking that it had only been a few minutes",
+        "rewriteHint": "Say: He spoke to her as if they had met only minutes ago."
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "John Charteris",
+      "Pauline Romeyne",
+      "Commencement Address at King's College",
+      "Fairhaven",
+      "Charteris is now a successful author",
+      "He slips away from the dance",
+      "Statue of Lord Penniston",
+      "Pauline congratulates him",
+      "He admits the speech was empty words"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new metaphors"
+    ],
+    "summary": "Clear narrative at about B2. A few long or odd sentences and some formal words could be simplified, especially the line about him facing Pauline after many years.",
+    "checkedAt": "2026-12-30T17:04:37.974Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

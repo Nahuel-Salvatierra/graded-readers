@@ -9,12 +9,76 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 57,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Thar Ban, a tall, green-skinned warrior, rescues Thuvia, a red woman, from her red abductors in the city of Aaanthor on the planet Barsoom.",
-    "checkedAt": "2026-12-30T10:00:20.337Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Repeats the previous paragraph about moisture.",
+        "quote": "And even if the moss is dry, it still contains some moisture",
+        "rewriteHint": "Delete this sentence."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Makes no sense; he is one of the Torquasians.",
+        "quote": "The world of Barsoom was full of dangers, and the Torquasians were no exception.",
+        "rewriteHint": "Barsoom was full of dangers, even for the men of Torquas."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'Hidden by its barrel' is nonsense.",
+        "quote": "its white belly hidden by its barrel",
+        "rewriteHint": "its white belly was hard to see"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'Monoliths' and 'ersite shaft' are hard.",
+        "quote": "behind the stone wall of the ersite shaft",
+        "rewriteHint": "behind the tall black stone"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Awkward and unclear description of the movement.",
+        "quote": "a huge thoat that was slowly leaving the avenue and onto the orange-colored moss",
+        "rewriteHint": "a huge thoat that was walking from the avenue onto the orange moss"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Wrong: they are chasing the man who is taking her, not a rescuer.",
+        "quote": "chasing after the man who had tried to rescue her",
+        "rewriteHint": "chasing after the green warrior who was taking her away"
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Thar Ban lets his thoat eat ochre moss",
+      "He is a huge green warrior with tusks and many weapons",
+      "He sees a red woman and a red warrior in the plaza",
+      "Thuvia sees the green warrior and is grabbed",
+      "A small flier comes down with a man she cannot recognise",
+      "Thar Ban shoots three red warriors",
+      "He escapes with Thuvia down the Avenue of Quays",
+      "Carthoris runs after him and the men of Dusar interfere"
+    ],
+    "doNot": [
+      "do not repeat information",
+      "no contradictions",
+      "do not lengthen OK sentences",
+      "no rare words"
+    ],
+    "summary": "Sentences are mostly simple, but there are serious logic errors: the abductors are described as chasing the man who tried to rescue Thuvia, when they chase her kidnapper; some descriptions are nonsense; and the moss information is repeated. Fix these and keep the clear action.",
+    "checkedAt": "2026-12-30T17:04:38.137Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

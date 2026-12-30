@@ -18,12 +18,60 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Halfdan walks through the cold winter evening, remembering his past with Edith, and waits anxiously for her to appear at her window.",
-    "checkedAt": "2026-12-30T14:07:44.864Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "the sentence does not make sense",
+        "quote": "This kept startling him, reminding him of Edith",
+        "rewriteHint": "Say: Many things on the way reminded him of Edith."
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "archaic poetry",
+        "quote": "And cure my deadly smart!",
+        "rewriteHint": "Say: And cure my terrible pain."
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "unclear contradiction",
+        "quote": "But then he shivered at the thought",
+        "rewriteHint": "Say: But he shivered with cold."
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "reader cannot tell this is imagined",
+        "quote": "She was getting closer, and she touched his cheek",
+        "rewriteHint": "Say: He began to dream that she was coming closer."
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Halfdan returns to New York in January",
+      "Memories of Edith in the streets",
+      "The statue of Faust argument",
+      "He waits outside her house",
+      "Heine's poem about a wax heart",
+      "Edith closes the window without seeing him",
+      "It begins to snow",
+      "He imagines Edith touching him"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new metaphors"
+    ],
+    "summary": "Mostly B2, but the move from reality to hallucination at the end is not marked, and there are some confusing sentences and an archaic poem.",
+    "checkedAt": "2026-12-30T17:04:37.996Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

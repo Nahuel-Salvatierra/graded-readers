@@ -18,12 +18,77 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 55,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A horse named Bayard recounts its experiences in battle, including a particularly intense and traumatic day when its master was injured.",
-    "checkedAt": "2026-12-30T13:29:30.539Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "The captain is still speaking but there are no quotation marks, so the narrator appears to change.",
+        "quote": "I and my noble master had been in many battles",
+        "rewriteHint": "Put this in quotation marks: \"My noble master and I had been in many battles...\""
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "The story continues without quotation marks after 'go on'.",
+        "quote": "It was an autumn morning",
+        "rewriteHint": "Open the captain's quotation here and keep it to the end."
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "'champing of our bits' is above B2.",
+        "quote": "champing of our bits",
+        "rewriteHint": "biting the metal in our mouths"
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "'arched my crest' is a specialist expression.",
+        "quote": "I arched my crest proudly",
+        "rewriteHint": "I lifted my neck proudly"
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "The horse carries the master, so it cannot be behind him.",
+        "quote": "I was right behind him",
+        "rewriteHint": "I carried him forward, with the other riders behind us."
+      },
+      {
+        "index": 52,
+        "ok": false,
+        "issue": "Same logic error: the rider cannot be in front of his horse.",
+        "quote": "My master was right in front of me",
+        "rewriteHint": "My master sat on my back, shouting to the other riders."
+      },
+      {
+        "index": 5,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the old captain (horse, called Bayard) tells the story",
+      "the noble master",
+      "life in a foreign country with harsh weather",
+      "autumn morning before daybreak",
+      "master smooths Bayard's mane and says they will do their duty",
+      "charge against the enemy cannons",
+      "master is shot and falls",
+      "Bayard is left alone without a rider"
+    ],
+    "doNot": [
+      "do not leave the captain's speech without quotation marks",
+      "do not place the rider in front of his own horse",
+      "do not add new battle events",
+      "do not use rare horse or military words",
+      "do not repeat the same information"
+    ],
+    "summary": "Most sentences are readable at B2, but the narration is confusing: the old captain's story slips out of quotation marks, so the reader cannot tell who 'I' is. In the charge, the master is said to be in front of the horse that is carrying him, which is impossible. Some words are above B2 and several ideas repeat. Fix the speaker framing and the rider/horse logic; keep the clear battle sentences.",
+    "checkedAt": "2026-12-30T17:04:37.876Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

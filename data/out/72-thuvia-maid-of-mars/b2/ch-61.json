@@ -9,12 +9,53 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Carthoris decides to leave Thuvia and join Kar Komak, but Thuvia confesses her love for him, prompting Kulan Tith to grant her freedom to be with Carthoris.",
-    "checkedAt": "2026-12-30T10:40:14.316Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'Fleet' and 'of the past' are confusing for learners.",
+        "quote": "The fleet bowmen of the past",
+        "rewriteHint": "The fast bowmen from the ancient city"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'Fighting and forgetfulness' is abstract.",
+        "quote": "There will be fighting and forgetfulness.",
+        "rewriteHint": "In battle, I will be able to forget."
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "Pronouns are wrong and the sentence makes no sense.",
+        "quote": "if you had married me without loving her",
+        "rewriteHint": "In fact, Thuvia, I would have blamed you if you had married me without loving me."
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The bowmen chase the green men west",
+      "Carthoris says goodbye to Thuvia",
+      "Carthoris plans to leave with Kar Komak",
+      "Thuvia confesses she loves Carthoris",
+      "Kulan Tith overhears",
+      "Kulan Tith releases Thuvia from the engagement",
+      "He will celebrate their marriage"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "keep names unchanged",
+      "no poetic metaphors"
+    ],
+    "summary": "A clear and mostly B2 ending, but Kulan Tith's key sentence is wrong and reads as if Carthoris might marry him without loving 'her'. The opening 'fleet bowmen of the past' is also confusing. Fix those; leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.187Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

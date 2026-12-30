@@ -22,12 +22,70 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 65,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Mr. Charteris has a deep emotional moment with Pauline Romeyne, but she suddenly leaves him, leaving him to reflect on his life and priorities.",
-    "checkedAt": "2026-12-30T16:01:45.792Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "very abstract",
+        "quote": "the Dream isn't about mocking it or trying to imitate it",
+        "rewriteHint": "Say: The Dream is something we must live, not only write about."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "abstract and hard",
+        "quote": "the Dream that I've lost and parodied so poorly",
+        "rewriteHint": "Say: the Dream that I lost and copied badly in my books."
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "redundant and odd",
+        "quote": "then she suddenly left him, saying those words",
+        "rewriteHint": "Say: and then she suddenly left."
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "no link to the story",
+        "quote": "Paul Verille wrote a poem",
+        "rewriteHint": "Explain why the poem appears here."
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "hard vocabulary",
+        "quote": "only platitudes to preach",
+        "rewriteHint": "Say: you only repeat old ideas."
+      },
+      {
+        "index": 29,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "John Charteris",
+      "Pauline Romeyne",
+      "The Dream",
+      "Pauline leaves him",
+      "He imagines marrying her in September",
+      "Anne Willoughby",
+      "Rudolph Musgrave wakes him",
+      "It was all a dream: Pauline is Mrs Ashmeade with children",
+      "Music and dancing inside",
+      "Paul Verille's poem about copying old love poetry"
+    ],
+    "doNot": [
+      "no abstract metaphors",
+      "do not introduce a poem without explanation",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "The waking scene is clear, but the opening speech is abstract, one quotation is left open, and the closing poem uses hard vocabulary and appears with no explanation. Simplify the speech and the poem and introduce the poem; keep the comic ending.",
+    "checkedAt": "2026-12-30T17:04:37.978Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,88 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 80,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Julia and her husband Clement discuss their open marriage agreement, which allows them to leave each other if they choose, and Clement reveals his intention to leave her.",
-    "checkedAt": "2026-12-30T08:53:22.390Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Past perfect is wrong here; the action happens now in the story.",
+        "quote": "She had made a desperate effort to gather her thoughts.",
+        "rewriteHint": "She made a great effort to organise her thoughts."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'Hairsplitting' is above B2.",
+        "quote": "This is just hairsplitting.",
+        "rewriteHint": "You are only arguing about small details."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Abstract, formal wording is hard to follow.",
+        "quote": "why do you refuse to recognize its validity now?",
+        "rewriteHint": "why don't you accept it now?"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Stray section number interrupts the story.",
+        "quote": "III",
+        "rewriteHint": "Delete it or replace it with a simple scene break."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'Smoldered' is above B2.",
+        "quote": "The fire still smoldered on the hearth",
+        "rewriteHint": "The fire was still burning slowly in the fireplace"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'Temporize or evade' is C1/C2 vocabulary.",
+        "quote": "no attempts to temporize or evade",
+        "rewriteHint": "she had not tried to delay or avoid anything"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Unnatural phrase.",
+        "quote": "a gift from their wedding anniversary",
+        "rewriteHint": "a present for their wedding anniversary"
+      },
+      {
+        "index": 8,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Julia",
+      "Clement Westall",
+      "Julia hates the talk that married people may leave each other",
+      "Julia left Arment for that reason",
+      "Westall claims their agreement to set each other free",
+      "Julia acknowledges the agreement",
+      "The jade cup, an anniversary gift",
+      "The other woman is Una Van Sideren",
+      "Julia wishes him good luck",
+      "Julia is left alone and has kept her word"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new metaphors",
+      "do not change the plot or the order of the dialogue"
+    ],
+    "summary": "Mostly clear B2 dialogue and narration. Simplify a few hard words (hairsplitting, temporize, evade, smoldered, mantel-shelf, faltered), fix one wrong tense and remove the stray section number. Leave the rest unchanged.",
+    "checkedAt": "2026-12-30T17:04:38.104Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

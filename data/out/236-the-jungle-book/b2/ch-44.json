@@ -26,12 +26,80 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 64,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Rikki-tikki, a brave mongoose, saves a family from a cobra threat and is hailed as a hero by the garden's birds and animals.",
-    "checkedAt": "2026-12-30T11:31:34.093Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Long poetic line with unclear structure.",
+        "quote": "Over and under, he weaves his music",
+        "rewriteHint": "Darzee makes music and builds nests with the same care."
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Unclear and ungrammatical image.",
+        "quote": "with eyes that shine like red",
+        "rewriteHint": "with shining red eyes"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "The poem starts without saying who is speaking.",
+        "quote": "I'll remember what I used to be",
+        "rewriteHint": "Add a line saying this is an elephant's song."
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "The age information is confusing.",
+        "quote": "so he must have been caught nearly seventy years ago",
+        "rewriteHint": "He was caught at twenty, so now he was almost ninety years old."
+      },
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "'Shell' and 'bayonets' may be hard.",
+        "quote": "The bayonets pricked him",
+        "rewriteHint": "The sharp knives on the guns hurt him a little in soft places."
+      },
+      {
+        "index": 54,
+        "ok": false,
+        "issue": "Too many unfamiliar terms in one sentence.",
+        "quote": "cold, epilepsy, starvation, and heatstroke",
+        "rewriteHint": "die from cold, illness, hunger and heat"
+      }
+    ],
+    "mustKeep": [
+      "Rikki-tikki",
+      "Teddy",
+      "the Coppersmith bird",
+      "Darzee",
+      "Nag and Nagaina are dead",
+      "the family thanks Rikki",
+      "Darzee's Chant",
+      "Toomai of the Elephants",
+      "Kala Nag",
+      "Radha Pyari",
+      "Kala Nag's long service to the government",
+      "he disciplines a young elephant"
+    ],
+    "doNot": [
+      "no poetic metaphors",
+      "do not join stories without a clear break",
+      "do not lengthen OK sentences",
+      "keep numbers consistent"
+    ],
+    "summary": "The prose sections are mostly clear, but Darzee's song and the opening poem of the next story are confusing, with poetic images and unclear speakers, and the new story starts without a clear break. There are also illogical details about Kala Nag's age. Simplify the songs and clarify the dates.",
+    "checkedAt": "2026-12-30T17:04:37.776Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

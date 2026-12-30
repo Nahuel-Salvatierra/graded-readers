@@ -9,12 +9,65 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 81,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Rikki-tikki, a brave mongoose, kills Nagaina's eggs to prevent the birth of deadly cobras and then confronts Nagaina, who has entered the house.",
-    "checkedAt": "2026-12-30T11:29:22.416Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "'Scatterbrain' is informal and rare.",
+        "quote": "Darzee was a bit of a scatterbrain",
+        "rewriteHint": "Darzee was not very good at thinking clearly."
+      },
+      {
+        "index": 49,
+        "ok": true
+      },
+      {
+        "index": 58,
+        "ok": false,
+        "issue": "Long sentence with a difficult structure.",
+        "quote": "it might be some comfort to you",
+        "rewriteHint": "Before you die, you should know that I will also deal with the boy."
+      },
+      {
+        "index": 65,
+        "ok": false,
+        "issue": "'Piping sorrowfully' is rare.",
+        "quote": "piping sorrowfully",
+        "rewriteHint": "making sad sounds"
+      },
+      {
+        "index": 67,
+        "ok": false,
+        "issue": "Rare words 'litter' and 'bantam'.",
+        "quote": "about the size of bantam eggs",
+        "rewriteHint": "about the size of small chicken eggs, lying in the warm dead leaves"
+      }
+    ],
+    "mustKeep": [
+      "Rikki-tikki",
+      "Darzee",
+      "Darzee's wife",
+      "Nagaina",
+      "Teddy",
+      "Teddy's parents",
+      "Darzee sings about Nag's death",
+      "the eggs are in the melon bed",
+      "the wife pretends her wing is broken",
+      "Rikki destroys the eggs",
+      "Nagaina goes to the veranda",
+      "Nagaina threatens Teddy"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "replace rare words"
+    ],
+    "summary": "Clear, lively B2 narrative with good dialogue. A few rare words (scatterbrain, bantam, piping, litter) and one long threat from Nagaina could be simplified. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.775Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

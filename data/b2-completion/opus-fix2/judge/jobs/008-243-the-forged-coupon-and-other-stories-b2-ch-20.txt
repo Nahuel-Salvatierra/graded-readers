@@ -1,0 +1,69 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 1 (4/19)
+
+TEXT:
+Eugene Mihailovich had actually used the coupon to buy some firewood from a peasant named Ivan Mironov. Ivan had thought of starting a business with the seventeen roubles he had. He hoped to earn another eight roubles, and to use the twenty-five roubles to buy a good, strong horse. He would need a new horse in the spring for work in the fields and for driving on the roads, as his old one was almost worn out.
+
+Ivan's business plan was to buy a large pile of wood, called a cord, from the stores and divide it into five cartloads. He then drove around the town and sold each load at the price the stores charged for a quarter of a cord. On that unlucky day, Ivan set out very early with half a load, which he quickly sold. He loaded up again, but this time he could not find a customer.
+
+All day he had the bad luck to meet experienced townspeople who knew all the tricks of the peasants. They wouldn't believe that Ivan had really brought the wood from the country, as he told them. He was getting hungry, and he felt cold in his old, torn coat. By evening it was freezing. He had treated his horse without pity, because he was hoping to sell it soon to a man who killed old horses. Now it refused to move another step.
+
+So Ivan was ready to sell the firewood at a loss when he met Eugene Mihailovich, who was on his way home from the tobacco shop.
+
+"Buy my cartload of firewood, sir," Ivan said. "I'll give it to you cheap. My poor horse is tired and can't go any farther."
+
+"Where are you from?" Eugene asked.
+
+"I'm from the country, sir," Ivan replied. "This firewood is from our place. It's good, dry wood, I assure you."
+
+"Good wood, indeed! I know your tricks. Well, what's your price?"
+
+Ivan started by asking a high price, but then he reduced it, and finally he sold the cartload for just what it had cost him.
+
+"I'm giving it to you cheap, sir, just to please you," Ivan said. "And besides, I'm glad it's not far to your house," he added.
+
+Eugene Mihailovich didn't argue much about the price. He was happy to pay a bit extra, because he was looking forward to using the coupon and getting rid of it.
+
+Ivan Mironov struggled to get his cart into the courtyard, but he finally managed it by pulling the cart himself. The yard-porter, who looked after the building, was out, so Ivan had to unload the firewood alone and stack it in the shed.
+
+At first Ivan did not want to accept the coupon. But Eugene insisted, and he looked like a very important person, so in the end Ivan agreed.
+
+Ivan went up the back stairs to the servants' room, crossed himself in front of the icon, the holy picture on the wall, and wiped the ice from his beard. Then he turned up the bottom of his coat, took a leather wallet out of his pocket, and gave Eugene the change: eight roubles and fifty kopeks.
+
+Ivan carefully folded the coupon and put it in his wallet. Then he politely thanked the gentleman for his kindness, as was the custom. Outside, he beat his half-frozen horse with the handle of his whip. He had already decided that the poor animal would die soon. Then he went off to a pub.
+
+There Ivan ordered vodka and tea, and paid eight kopeks for them. After the tea he felt warm and comfortable, and he started chatting cheerfully with a yard-porter who was sitting at his table. As they talked, Ivan told him more and more about his life.
+
+He said that he came from a village called Vassilievsky, twelve miles from the town. His family had given him his own share of the land, because he wanted to live apart from his father and brothers. He had a wife and two children, and the elder boy went to school and didn't help him with his work yet. Ivan was staying in a rented room in town. The next day he was going to the horse fair to look for a good horse, and perhaps to buy one.
+
+He added that he now had almost twenty-five roubles, just one rouble short, and that half of it was a coupon. He took the coupon out of his wallet and showed it to his new friend.
+
+The yard-porter couldn't read, but he said that people in his building had given him coupons like that to change, and that they were good. However, there were also forged ones, so he advised Ivan to change it at the counter at once, to be safe.
+
+Ivan gave the coupon to the waiter and asked for change. But the waiter didn't bring the change. Instead, he came back with the manager, a bald man with a shiny face, who was holding the coupon in his fat hand.
+
+"Your money is no good," the manager said. He showed Ivan the coupon, but he clearly did not intend to give it back.
+
+"The coupon must be all right. I got it from a gentleman," Ivan said.
+
+"It's bad, I tell you," the manager replied. "The coupon is forged."
+
+"Forged? Give it back to me."
+
+"I won't," said the manager. "You people have to be punished for tricks like this. Of course, you did it yourself, you and some of your dishonest friends."

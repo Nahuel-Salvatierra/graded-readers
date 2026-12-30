@@ -9,12 +9,61 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A horse recounts its miserable life as a cab horse, overworked and mistreated by its drivers, until a young girl's concern for its well-being almost leads to its rescue.",
-    "checkedAt": "2026-12-30T13:46:58.425Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'even if it's uphill' is unclear as a thought.",
+        "quote": "even if it's uphill",
+        "rewriteHint": "especially when we go uphill"
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "'bran mash with niter' is very specialist.",
+        "quote": "the good bran mash with niter",
+        "rewriteHint": "the good warm food"
+      },
+      {
+        "index": 65,
+        "ok": false,
+        "issue": "The girl means that the adults are wrong.",
+        "quote": "I'm sure we're wrong",
+        "rewriteHint": "I'm sure this is wrong."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 50,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Jakes lets the rein out",
+      "a dark stable damages Jack's eyes",
+      "sold to Nicholas Skinner",
+      "hard Sundays with rough customers",
+      "whip and exhaustion",
+      "a family with heavy luggage",
+      "the young girl begs for a second cab"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no new idioms"
+    ],
+    "summary": "Good B2 narrative with clear cause and effect. A few small problems: a girl says 'we're wrong' when she means her father is wrong, and some items of stable vocabulary are hard. Fix only those.",
+    "checkedAt": "2026-12-30T17:04:37.893Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

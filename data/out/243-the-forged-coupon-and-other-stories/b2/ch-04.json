@@ -14,12 +14,53 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 70,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The passage describes Tolstoy's friendship with a countess and his letters to her, which provide insight into his personality, thoughts, and feelings during a period of his life.",
-    "checkedAt": "2026-12-30T16:07:06.340Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Unexplained nickname",
+        "quote": "our little Bismarck",
+        "rewriteHint": "Say 'a statesman we call our little Bismarck'."
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Tolstoy starts speaking with no quotation marks",
+        "quote": "As a child, I believed",
+        "rewriteHint": "Add 'He wrote:' and quotation marks."
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "Hard word",
+        "quote": "complex ideas like metaphysics",
+        "rewriteHint": "Say 'deep questions about life and the universe'."
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Tolstoy",
+      "Countess Alexandra",
+      "M. Stakhovich",
+      "the Emperor and 'little Bismarck'",
+      "loss of faith at fourteen",
+      "Caucasus years",
+      "live for others",
+      "Russian and English temperaments"
+    ],
+    "doNot": [
+      "mark all quotations clearly",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Mostly accessible B2. A first-person passage starts without quotation marks and the Bismarck joke is unexplained; fix those.",
+    "checkedAt": "2026-12-30T17:04:37.802Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,97 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 42,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Maria's concern for her daughter's well-being leads her to persuade Jemima, a woman who has also experienced hardship, to help her protect her child from a difficult future.",
-    "checkedAt": "2026-12-30T09:18:10.831Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Ungrammatical and confusing ending of the promise",
+        "quote": "she knows you as her second mother and herself as your support",
+        "rewriteHint": "I'll teach her to see you as her second mother and to support you."
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Jemima has no mother here; she is speaking to Maria",
+        "quote": "Jemima told her mother that she would leave early",
+        "rewriteHint": "Jemima told Maria that she would leave early the next morning."
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "Repeats the earlier sentence and again mentions a mother",
+        "quote": "The next evening, Jemima told her mother",
+        "rewriteHint": "Delete this sentence."
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "Wrong name and impossible: Jemima has not gone yet",
+        "quote": "eager to hear all the details about Maria's daughter",
+        "rewriteHint": "Delete, or move after Jemima returns."
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "Contradicts the story order; no news has arrived yet",
+        "quote": "as she asked Jemima all about her child",
+        "rewriteHint": "Before Jemima leaves, Maria describes her child to help Jemima recognise her."
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "Unclear who 'the strict woman' and 'her' are",
+        "quote": "didn't want to displease her",
+        "rewriteHint": "Say clearly that another, strict guard was looking after Maria that day."
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "Idiomatic phrase for learners",
+        "quote": "moving of their own accord",
+        "rewriteHint": "seemed to be moving by themselves"
+      },
+      {
+        "index": 55,
+        "ok": false,
+        "issue": "Unclear and unnatural request",
+        "quote": "Don't go to the trouble of getting me ready",
+        "rewriteHint": "You don't need to prepare me for the news."
+      },
+      {
+        "index": 70,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Maria",
+      "Jemima",
+      "Darnford",
+      "Jemima's story upsets Maria",
+      "Maria asks Jemima to help rescue her daughter",
+      "The house is near London",
+      "Jemima goes to London",
+      "Maria's daughter is dead",
+      "Darnford sends kind letters",
+      "Maria gives Darnford her memoirs written for her daughter"
+    ],
+    "doNot": [
+      "Do not repeat events",
+      "Do not add new events",
+      "Do not lengthen OK sentences",
+      "Keep names and pronouns consistent",
+      "No poetic metaphors"
+    ],
+    "summary": "Most sentences are at B2 level, but the middle of the text is incoherent: Jemima tells 'her mother' she is leaving, this is repeated twice, Maria hears news about her daughter before Jemima returns, and then waits for Jemima again. Remove the duplicated and contradictory passages and fix who speaks to whom. Keep the clear opening and ending.",
+    "checkedAt": "2026-12-30T17:04:37.624Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

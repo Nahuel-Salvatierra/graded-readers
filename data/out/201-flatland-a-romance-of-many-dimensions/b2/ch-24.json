@@ -14,12 +14,48 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The author is concerned that women's education is being restricted, which may be detrimental to their intelligence and understanding of mathematical concepts.",
-    "checkedAt": "2026-12-30T06:00:30.724Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'Forget their old language, except for repeating it at home' is confusing.",
+        "quote": "except for repeating it at home",
+        "rewriteHint": "'They must stop using their old language, except when they are at home.'"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'Not a problem, but could be a danger' sounds contradictory.",
+        "quote": "I'm not suggesting that women reading books is a problem",
+        "rewriteHint": "'I am not suggesting that women should read books, because that could be dangerous.'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "children taken from mothers at three",
+      "new scientific language",
+      "ancestors were more intelligent",
+      "danger if women learn to read",
+      "request to review rules on women's education"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not change the narrator's opinion"
+    ],
+    "summary": "Short and mostly clear B2. The part about the old language is confusing, and the view on women reading contradicts itself slightly. Clarify those two points only.",
+    "checkedAt": "2026-12-30T17:04:37.708Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

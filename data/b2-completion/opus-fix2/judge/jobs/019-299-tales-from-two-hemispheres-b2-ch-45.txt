@@ -1,0 +1,67 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter V (3/3)
+
+TEXT:
+At the dinner table, Bertha's father again gave his guest the same cold, suspicious look. When the meal was over, he stood up suddenly and called his daughter into another room. Soon Ralph could hear the father's angry voice all through the house. Now and then it was interrupted by a woman's sobs and by quiet, passionate begging. When Bertha came back into the room, her eyes were very red, and he saw that she had been crying. She put a shawl around her shoulders and made a sign to Ralph to follow her. She led the way in silence until they reached a small, thick wood near the beach. Bertha sat down on a bench between two trees, and Ralph took his seat beside her.
+
+"Ralph, I hardly know what to say to you," Bertha began with a clear effort. "But there is something I must tell you. My father wants you to leave us at once."
+
+"And you, Bertha?" Ralph asked.
+
+"Well, yes, I want it too," she said.
+
+She saw how much her words shocked and hurt him, and she tried hard to speak again. Her lips were trembling, and her eyes filled with tears that did not fall, but she could not say a word.
+
+"Well, Bertha, if you want me to go too, I won't stay," Ralph answered, and his voice shook a little. "Goodbye."
+
+He stood up quickly, turned his face away and held out his hand to her, but she did not take it. In his confusion he started to button his coat, and he walked slowly away.
+
+"Ralph," Bertha said.
+
+He turned around sharply, and before he knew it, she was sobbing on his chest.
+
+"Ralph, I couldn't let you leave me like that," she said, and her tears made it difficult for her to speak. "It's hard enough already. It's hard enough..."
+
+"What is hard, my love?" Ralph asked.
+
+She raised her head suddenly and looked at him with a sweet mixture of hope, doubt and confusion.
+
+"Ah, no, you don't love me," she whispered sadly.
+
+"Why would I come to find you after all these years, my dear, if I didn't want to make you my wife?" Ralph asked. "Why would I..."
+
+"Yes, I know," she interrupted, and began to cry again. "You are too good and honest to throw me away now. You have seen how much I have longed for you all these years, and how desperately I hold on to you even now. But you can't hide your feelings, Ralph. I saw from the first moment that you didn't love me anymore."
+
+"Don't be such an unreasonable child," he protested weakly. "I don't love you with the wild, foolish passion of the past, but I care for you very deeply. My heart grows warm when I see your sweet face. I'll do everything I can to make you as happy as you could be with a man who..."
+
+"With a man who doesn't love me," she said, finishing his sentence.
+
+Her whole body suddenly shook, and she held him more tightly.
+
+"Ah, no," she continued after a while, sinking back onto the bench. "It's hopeless to force a heart that isn't willing. I won't accept any sacrifice from you. You owe me nothing, because you have been honest and fair with me. I'll be a stronger woman, or at least a better one, because of what you gave me. And also because of what you couldn't give me, even though you wanted to."
+
+"But Bertha, it isn't true that I owe you nothing," Ralph cried, looking at her sadly. "Six years ago, when I first told you of my love, you couldn't return it. You sent me out into the world, and you even refused to accept any promise for the future."
+
+"And you came back as the kind of man I had hoped you would become," she answered. "But while I had almost been standing still, you had outgrown me. You had outgrown your old self too, and with it, your love for me. That love belonged to the man you used to be, not to the man you are now. It's a sad story, but it's true."
+
+She spoke seriously now, and her voice was steadier. But her eyes stayed fixed on his face, as if she were longing to find some small sign that she was wrong. He understood that look correctly, and it hurt him like a sharp sword. He made a brave effort to give her the answer she wanted, but his face felt as hard as stone. All he could do was cry out against his fate and say how unlucky they both were.
+
+Towards evening, Ralph was sitting in an open boat, listening to the steady sound of the oars. The boatmen were rowing him out to the nearest place where the steamer stopped. The great, calm mountains lifted their heads among the sunny clouds, and the cool, deep water of the fjord seemed to open to make room for their huge reflections. Ralph felt as if he were floating in the middle of endless blue space, and this feeling gave him strength. He tried to face bravely a thought that had seemed too sad and confusing to accept only a short time before.
+
+In that hour, he looked without fear at the great distance that separates the New World, America, from the Old World, Europe. He had hoped to build a bridge across it, but sadly, no such bridge can be built.

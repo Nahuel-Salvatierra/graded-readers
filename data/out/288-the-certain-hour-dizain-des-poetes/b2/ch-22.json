@@ -9,12 +9,57 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 61,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Guido, a merchant, candidly expresses his feelings and flaws to Graciosa, a noble's daughter, revealing his conflicted emotions about loving her despite her imperfections.",
-    "checkedAt": "2026-12-30T15:13:38.033Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "The ironic joke about the tax collector is very hard to follow.",
+        "quote": "no duke with a tax collector as dedicated",
+        "rewriteHint": "'A duke who is rich is always considered handsome.'"
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Guido repeats the question but then Graciosa is said to ask it.",
+        "quote": "Guido repeated her question",
+        "rewriteHint": "'\"What would I do if I were Duke?\" Guido repeated. Graciosa waited for a serious answer.'"
+      },
+      {
+        "index": 58,
+        "ok": false,
+        "issue": "The narrator suddenly addresses 'you'.",
+        "quote": "You saw that her lips were trembling",
+        "rewriteHint": "'Her lips were trembling; she was worried about marrying a stranger.'"
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "'a crystal seller' is unclear here.",
+        "quote": "It's not a big deal that a crystal seller",
+        "rewriteHint": "'It does not matter that a simple jewel seller dared to love a lord's daughter.'"
+      }
+    ],
+    "mustKeep": [
+      "Graciosa",
+      "Guido the merchant",
+      "Count Eglamore's unknown origins",
+      "Eglamore runs the Duke's business",
+      "Graciosa will marry a marquis or baron",
+      "Guido says he may love her",
+      "Guido lists her faults, including a limp"
+    ],
+    "doNot": [
+      "no second-person narration",
+      "do not lengthen OK sentences",
+      "no new idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Much is readable, but speakers get mixed up around the 'What would you do if you were Duke' question, the narrator suddenly uses 'you', and the opening joke is very hard to understand. Fix these and keep Guido's clear speech.",
+    "checkedAt": "2026-12-30T17:04:37.919Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

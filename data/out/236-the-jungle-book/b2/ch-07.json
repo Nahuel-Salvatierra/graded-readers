@@ -14,12 +14,64 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 69,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Mowgli, a human raised by wolves, returns to the jungle and helps Akela, the Lone Wolf, by taking over the fire-making task, and later confronts Shere Khan, who seeks to take over the Pack's leadership.",
-    "checkedAt": "2026-12-30T10:54:57.745Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Timing is unclear: watched the fire, saw things at night and then in the morning.",
+        "quote": "feed it with black lumps at night",
+        "rewriteHint": "Say 'During the night he saw the farmer's wife put black lumps on the fire.'"
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "'Up for grabs' is an idiom.",
+        "quote": "the leadership of the Pack was up for grabs",
+        "rewriteHint": "Say 'the Pack needed a new leader'."
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "'Fawning on' is C2.",
+        "quote": "Are we all just fawning on this cattle butcher?",
+        "rewriteHint": "Say 'Must we all try to please this cattle killer?'"
+      },
+      {
+        "index": 51,
+        "ok": false,
+        "issue": "Duplicated sentence: 'Akela slowly raised his old head' appears twice.",
+        "quote": "Akela slowly raised his old head",
+        "rewriteHint": "Keep only one of them."
+      },
+      {
+        "index": 72,
+        "ok": false,
+        "issue": "Says the opposite: Shere Khan wants to be given the child.",
+        "quote": "Take him away from me, and I'll leave you alone",
+        "rewriteHint": "Say 'Give him to me, and I will leave you alone.'"
+      }
+    ],
+    "mustKeep": [
+      "Akela misses the Sambhur",
+      "Mowgli takes a fire pot from a village boy",
+      "He feeds the fire",
+      "Bagheera tells him Akela missed",
+      "Akela is the Dead Wolf at the Council",
+      "Mowgli challenges Shere Khan",
+      "Akela offers to fight one by one",
+      "Shere Khan demands the man-cub"
+    ],
+    "doNot": [
+      "do not repeat sentences",
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Mostly lively B2 narrative, but one line about Akela raising his head is duplicated, Shere Khan's demand 'Take him away from me' says the opposite of what is meant, and some details are confused. Fix these only.",
+    "checkedAt": "2026-12-30T17:04:37.737Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

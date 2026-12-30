@@ -18,12 +18,48 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 58,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Lord Ufford is disillusioned by the harsh realities of life, as exemplified by the contrast between the puppeteer's skillful presentation and the reality of his puppets.",
-    "checkedAt": "2026-12-30T15:41:00.924Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'These satirical poems' have not been mentioned",
+        "quote": "when he read these satirical poems",
+        "rewriteHint": "Say: 'when he read some poems that made fun of people,' and explain the effect simply."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "No connection with the previous paragraph",
+        "quote": "Why do people fawn over a beautiful wife",
+        "rewriteHint": "Introduce it: 'One poem asked: ...' and use 'praise' for 'fawn over'."
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Point of the comparison is unclear",
+        "quote": "not so different from a duke, or a prince",
+        "rewriteHint": "Say that powerful people also hide the truth behind a beautiful show."
+      }
+    ],
+    "mustKeep": [
+      "Lord Ufford, disillusioned and easy-going",
+      "He reads satirical poems",
+      "Question about a beautiful wife and her husband",
+      "The puppeteer image: Queen of Sheba and Solomon",
+      "Puppeteer compared to a duke or prince",
+      "Signature: Horace Calverley, petition to the Duke of Ormskirk"
+    ],
+    "doNot": [
+      "Do not add new plot",
+      "No unexplained metaphors",
+      "Do not lengthen OK sentences"
+    ],
+    "summary": "Single sentences are mostly readable, but the text does not hang together: 'these satirical poems' were never introduced, the question about the wife comes from nowhere, and the puppet metaphor is not explained. Add an introduction and make the links clear.",
+    "checkedAt": "2026-12-30T17:04:37.952Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

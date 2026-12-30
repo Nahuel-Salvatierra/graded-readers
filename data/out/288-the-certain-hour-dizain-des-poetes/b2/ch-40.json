@@ -14,12 +14,65 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 57,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A man, possibly insane, enters a room and kills Robert Herrick, but the incident's significance and the man's motivations are left unclear and debated by the witnesses.",
-    "checkedAt": "2026-12-30T15:29:56.259Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The speaker should be Sir Thomas, not Herrick.",
+        "quote": "said Herrick",
+        "rewriteHint": "'said Sir Thomas'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Only two men are present.",
+        "quote": "Then the three of them sat down",
+        "rewriteHint": "'Then the two men sat down'"
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "The sentence contradicts itself.",
+        "quote": "He didn't move towards the knife, but instead",
+        "rewriteHint": "'At first he did not move, but something seemed to pull him towards the knife.'"
+      },
+      {
+        "index": 56,
+        "ok": false,
+        "issue": "Confusing and contradictory argument.",
+        "quote": "being abnormal is just one of many forms",
+        "rewriteHint": "'Perhaps it proves that strange people are already well controlled.'"
+      },
+      {
+        "index": 59,
+        "ok": false,
+        "issue": "Repeats the previous idea and is unclear.",
+        "quote": "Borsdale was being provocative, as he often was",
+        "rewriteHint": "Delete this sentence."
+      }
+    ],
+    "mustKeep": [
+      "Sir Thomas Browne agrees to help",
+      "knife with a bone handle",
+      "smoke in the room",
+      "knife cuts the painting",
+      "naked man appears",
+      "he cries in Russian, 'Out of the lowest hell'",
+      "he stabs himself",
+      "Borsdale sees it as a warning",
+      "ordinary life outside the window"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new similes",
+      "do not add new plot events"
+    ],
+    "summary": "Much of the action is readable, but it opens with the wrong speaker (Herrick instead of Sir Thomas), mentions three people, contradicts itself about the knife and ends with confusing talk about abnormal people. Fix these errors and keep the clear final scene.",
+    "checkedAt": "2026-12-30T17:04:37.937Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

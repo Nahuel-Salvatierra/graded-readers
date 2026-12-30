@@ -18,12 +18,59 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 81,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Halfdan, a Norwegian immigrant, is helped by a former acquaintance, Gustav, who gets him a job interview with Mr. Van Kirk, a wealthy businessman.",
-    "checkedAt": "2026-12-30T13:54:25.739Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "wrong meaning of 'trading'",
+        "quote": "remembered trading with him",
+        "rewriteHint": "Say: remembered playing and swapping things with him."
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "'it' wrongly refers to hair covered by a beard",
+        "quote": "it was now covered in a thick red beard",
+        "rewriteHint": "Say: and now he had a thick red beard."
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "grammar error",
+        "quote": "I don't want to be a trouble",
+        "rewriteHint": "Say: I don't want to be any trouble."
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 51,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Halfdan Bjerk",
+      "Gustav Olson",
+      "Mr. Van Kirk",
+      "Halfdan is fined for vagrancy",
+      "He sells newspapers",
+      "Gustav was a childhood neighbour",
+      "Gustav takes him to an office",
+      "Halfdan cannot do book-keeping",
+      "He can play piano and violin",
+      "Van Kirk sends him to teach at his house"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Good B2 narrative and dialogue. Only minor grammar and logic slips and two Latin exam names need attention.",
+    "checkedAt": "2026-12-30T17:04:37.983Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

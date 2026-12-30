@@ -18,12 +18,77 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 60,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator's life is marked by tension at home and a desire for connection, which is initially fulfilled by a friendship with the Venables family's eldest daughter.",
-    "checkedAt": "2026-12-30T09:20:47.424Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "Sentence repeats the previous paragraph",
+        "quote": "We visited the Venables family regularly",
+        "rewriteHint": "Delete this repeated paragraph."
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Exact repetition",
+        "quote": "if my home had been more welcoming",
+        "rewriteHint": "Delete."
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "Repeats and confuses the information about George",
+        "quote": "didn't want to join the family business",
+        "rewriteHint": "Merge with the previous paragraph and say it once."
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "Unclear: who is the only one who did their duty",
+        "quote": "your mother, who was the only one who tried",
+        "rewriteHint": "This will help you understand why I was the only parent who tried to do my duty."
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "Advanced vocabulary",
+        "quote": "rather unsavory habits",
+        "rewriteHint": "some bad habits"
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "Difficult, formal phrasing",
+        "quote": "I'd invested him with all these virtues",
+        "rewriteHint": "I imagined he had all these good qualities, and I thought I was in love."
+      }
+    ],
+    "mustKeep": [
+      "The uncle brings books",
+      "The eldest brother works for a lawyer and takes control of the family",
+      "The Venables family moves to the village",
+      "The narrator befriends the eldest daughter",
+      "George Venables",
+      "Mr. Venables retires because of bad health",
+      "George joins the guards",
+      "George has bad habits in London",
+      "The narrator idealises George and believes she loves him"
+    ],
+    "doNot": [
+      "Do not repeat sentences or events",
+      "Do not lengthen OK sentences",
+      "No idioms",
+      "Do not add new events"
+    ],
+    "summary": "The language is mostly clear B2, but one paragraph is repeated almost word for word, and the information about George and the family business is given twice. Delete the repetitions and clarify the sentence about duty. The other sentences can stay.",
+    "checkedAt": "2026-12-30T17:04:37.627Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

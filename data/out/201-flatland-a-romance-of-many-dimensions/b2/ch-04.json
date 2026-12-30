@@ -9,12 +9,61 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator describes the world of Flatland, a two-dimensional world where inhabitants see only straight lines and have a unique way of navigating and understanding their environment.",
-    "checkedAt": "2026-12-30T05:50:18.647Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'Like shadows' is placed so that it is unclear what is compared.",
+        "quote": "They can't rise above or sink below it, like shadows",
+        "rewriteHint": "'They are like shadows, but with hard, bright edges. They cannot move above or below the surface.'"
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "Contradiction: looking from directly above the table is said to show both the full shape and a straight line.",
+        "quote": "when you're looking at him from the side or from directly above the table",
+        "rewriteHint": "'Figures 2 and 3 show him when your eye is close to the level of the table. At table level, you only see a straight line.'"
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "Placeholder text that is not part of the story.",
+        "quote": "[ASCII approximation follows]",
+        "rewriteHint": "Remove both bracketed placeholders."
+      },
+      {
+        "index": 59,
+        "ok": false,
+        "issue": "'RO and OF' refer to a picture the reader cannot see.",
+        "quote": "The northern sides, RO and OF",
+        "rewriteHint": "'The two northern sides form the roof.'"
+      }
+    ],
+    "mustKeep": [
+      "Flatland is a flat surface",
+      "only straight lines can be seen",
+      "coin on a table example",
+      "Triangle tradesman example",
+      "sailors seeing a distant coast",
+      "attraction to the South and rain from the North",
+      "no windows; the mystery of light",
+      "pentagon houses; squares and triangles banned"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not remove examples"
+    ],
+    "summary": "Clear, concrete B2 English that explains Flatland well. The triangle figures paragraph contradicts itself and leftover illustration placeholders interrupt the text. Fix those and leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.668Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

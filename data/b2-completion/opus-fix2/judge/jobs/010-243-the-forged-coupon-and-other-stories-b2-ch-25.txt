@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 1 (9/19)
+
+TEXT:
+Prokofy was a proud man who thought he was better than other people. Being in prison was a great humiliation for him. When he got out, he was deeply depressed and felt that there was nothing left in life to be proud of. He was also extremely bitter, not just against Peter Nikolaevich, but against the whole world.
+
+After his imprisonment, Prokofy changed. Everyone around him noticed that he had become careless and lazy. He started drinking, and he was soon caught stealing clothes from a woman's house and ended up back in prison.
+
+Peter Nikolaevich never got his grey horses back. All he discovered was the skin of one of them, Beauty, which was found somewhere on his land. The thieves had escaped without any punishment, and this made him even angrier. Now he couldn't talk about the peasants, or even look at them, without anger. Whenever he could, he treated them harshly.
+
+Once he had got rid of the coupon, Eugene Mihailovich forgot all about it. But his wife, Maria Vassilievna, couldn't forgive herself for being tricked, or her husband for his cruel words. Most of all, she was furious with the two boys who had cheated her so cleverly. From that day on, she looked closely at all the schoolboys she saw in the streets.
+
+One day she met Mahin, but she didn't recognise him, because he made a face that completely changed his appearance. But two weeks after the trick with the coupon, she met Mitia Smokovnikov face to face, and she knew him right away.
+
+Maria Vassilievna let him walk past her, then turned around and followed him. When she arrived at his house, she asked whose son he was. The next day she went to the school. In the hall she met the priest, Michael Vedensky, who taught religion there. He asked her what she wanted, and she explained that she wished to see the head of the school.
+
+"He's not feeling very well," the priest replied. "Can I help you, or give him your message?"
+
+Maria Vassilievna decided that she might as well tell the priest about the problem.
+
+Michael Vedensky was a widower and a very ambitious man. A year before, he had met Mitia Smokovnikov's father at a social gathering and had argued with him about religion. Smokovnikov had easily won the argument on every point, and had made the priest look quite ridiculous. Since then, the priest had decided to pay special attention to Smokovnikov's son. He found that the boy was as uninterested in religion as his father. So he began to treat him unfairly, and he even made him fail his examinations.
+
+When Maria Vassilievna told him what young Smokovnikov had done to her, the priest couldn't help feeling a secret satisfaction. He saw the boy's actions as proof that people who don't follow the Church's rules are wicked. He decided to use this great opportunity to warn people without faith about the dangers that threatened them. At least, he wanted to believe that this was his only reason. But deep down, he only wanted revenge on the proud man who did not believe in God.
+
+"Yes, it's very sad indeed," said Father Michael, touching the cross on his chest and moving his hands over its smooth sides. "I'm very glad you trusted me with this. As a servant of the Church, I will speak seriously to the young man, but of course with the greatest kindness."
+
+"I will certainly do it in the way that is right for a priest," Father Michael told himself. He really thought that he had forgotten the bad feeling between himself and the boy's father. He firmly believed that he cared only about the boy's soul.
+
+The next day, Father Michael gave a religion lesson to Mitia Smokovnikov's class. He told the boys the story of the forged coupon, and added that the guilty person was a pupil at the school.
+
+"It was a very wicked thing to do," he said, "but denying it is even worse. If it's true that one of you did this, let the guilty one confess."
+
+As he spoke, he looked hard at Mitia Smokovnikov. The other boys followed his gaze, and they all turned to Mitia too. Mitia blushed. He felt extremely uncomfortable, and large drops of sweat appeared on his face. Finally, he burst into tears and ran out of the classroom.
+
+Mitia's mother noticed that he was upset, and she found out the truth. She ran at once to the photographer's shop and paid Maria Vassilievna the twelve roubles and fifty kopeks for the forged coupon. She made Maria promise to say that Mitia was not guilty. She also begged her son to hide the truth from everybody and, above all, not to tell his father.

@@ -18,12 +18,91 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 57,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Julia confronts Arment about her husband's sudden departure, revealing that he has left her for another woman and seeking his help to understand the situation.",
-    "checkedAt": "2026-12-30T08:56:32.277Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Readers will think a real woman and a slave are in the room; they are works of art.",
+        "quote": "The old contadina was still leaning against the chimney breast, and the Greek slave was still blocking the doorway",
+        "rewriteHint": "The same painting and the same statue were still in their places."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'Control Arment's actions' is illogical.",
+        "quote": "Julia's main focus was on trying to control Arment's actions",
+        "rewriteHint": "Julia mainly wanted to make Arment listen to her."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Sudden, unclear sentence.",
+        "quote": "she could see him trying to shut her down",
+        "rewriteHint": "she saw that he did not want to listen"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Repeats the earlier 'guarded' sentence.",
+        "quote": "Julia couldn't help but notice that Arment's expression had become guarded.",
+        "rewriteHint": "Delete the repetition."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "The memory is confused and does not explain why she laughed.",
+        "quote": "she had thought he was trying to get her to give him money or sympathy",
+        "rewriteHint": "He had the same careful look as a man who is afraid someone will ask him for money."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'Working on the scenery' makes no sense.",
+        "quote": "his slow movements when he was working on the scenery",
+        "rewriteHint": "Say she used to laugh at how slow he was."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Meaning is unclear: 'just as I was leaving you'.",
+        "quote": "Just as I was leaving you.",
+        "rewriteHint": "In the same way that I left you."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'Obligated' is formal and less common.",
+        "quote": "You weren't obligated to give me one either",
+        "rewriteHint": "You didn't have to give me one either"
+      }
+    ],
+    "mustKeep": [
+      "Julia",
+      "John Arment, her first husband",
+      "Westall",
+      "The drawing room is unchanged",
+      "Julia fears Arment will not listen",
+      "Arment says she does not look well",
+      "Julia says her husband left her this morning for another woman",
+      "Arment suggests the law and says she does not have to give a divorce",
+      "Julia says Arment did give her one"
+    ],
+    "doNot": [
+      "do not repeat sentences or ideas",
+      "do not lengthen OK sentences",
+      "no personification",
+      "do not change the order of the dialogue"
+    ],
+    "summary": "The dialogue is mostly clear, but several narrative parts make no sense: unexplained art objects that sound like real people, a repeated and confused memory about a donation, and an odd reference to scenery. Rewrite those parts simply and remove repetition. Keep the clear dialogue.",
+    "checkedAt": "2026-12-30T17:04:38.107Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

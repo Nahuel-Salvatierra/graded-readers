@@ -26,12 +26,63 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 61,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A woman criticizes a poet for his pretentious behavior, but he defends himself, and they eventually have a tender and emotional conversation about their past relationship.",
-    "checkedAt": "2026-12-30T15:20:52.712Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "The idea that criticism was an apology is confusing.",
+        "quote": "the criticism he was being given was actually an apology",
+        "rewriteHint": "'and he understood that her criticism was also a kind of apology.'"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Confusing mixed comparison.",
+        "quote": "your words were like a group of powerful leaders",
+        "rewriteHint": "'your words were beautiful and strong, like bird songs.'"
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "The reference to Guinevere and Charlemagne makes no sense here.",
+        "quote": "Guinevere was probably a young girl",
+        "rewriteHint": "'Yes,' he sighed. 'That was a very long time ago.'"
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Unclear logic about falling short of him.",
+        "quote": "That shows how much I fall short of you",
+        "rewriteHint": "'Those are simple words. You would find better ones.'"
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "Cryptic remark.",
+        "quote": "a child who's been burned by fire",
+        "rewriteHint": "'I was hurt so badly that I am afraid to talk about love.'"
+      }
+    ],
+    "mustKeep": [
+      "the woman says she never loved him like other women",
+      "his wish for rich patrons",
+      "Pembroke and Southampton",
+      "she loved his voice from the balcony",
+      "their shared plays",
+      "her husband, a captain",
+      "his lonely life in the village"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no poetic metaphors",
+      "do not add new plot events"
+    ],
+    "summary": "Parts of the dialogue are clear, but some lines make little sense (Guinevere and Charlemagne, the magician's leaders singing like birds, the burned child), quotation marks are missing and speeches are very long. Simplify the images and split the speeches.",
+    "checkedAt": "2026-12-30T17:04:37.926Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

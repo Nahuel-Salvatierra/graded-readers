@@ -9,12 +9,71 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A writer and a woman discuss the difficulties of their potential marriage and the compromises he may have to make for financial stability.",
-    "checkedAt": "2026-12-30T15:57:12.817Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "confusing: he speaks of himself in the third person",
+        "quote": "This is just a matter between you and Paul Vanderhoffen",
+        "rewriteHint": "Say: You would be marrying me, Paul Vanderhoffen, a poor writer."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "quotation not closed",
+        "quote": "you were meant for great things",
+        "rewriteHint": "Close the quotation."
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "the logic is unclear",
+        "quote": "that's why I'm not blushing very much",
+        "rewriteHint": "Say why she is not embarrassed in plain words."
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "the sentence makes no sense",
+        "quote": "\"If you ever let me,\" he said with a hint of knowing",
+        "rewriteHint": "Say: 'If you ever let me write poetry,' he said."
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "obscure image",
+        "quote": "a burial in his own carriage, with a bill for taxes",
+        "rewriteHint": "Say: Prince Fribble will become a boring man who pays his taxes."
+      },
+      {
+        "index": 30,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Paul Vanderhoffen",
+      "Mildred Claridge",
+      "Lord Brudenel",
+      "Paul is a poor writer who stutters",
+      "He warns her about gossip and money problems",
+      "He has a job at the Admiralty Court",
+      "Mildred chooses Paul over a rich life",
+      "He is asked to write about bishops and the Corn Laws",
+      "Mildred advises him to take the paid work",
+      "Prince Fribble"
+    ],
+    "doNot": [
+      "do not leave quotations open",
+      "no obscure images",
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Much of the dialogue is clear B2, but one quotation is never closed, Paul's final speech is broken and full of obscure images, and a few lines are illogical. Rewrite those parts; keep the simple exchanges.",
+    "checkedAt": "2026-12-30T17:04:37.973Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

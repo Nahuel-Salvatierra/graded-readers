@@ -14,12 +14,62 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 55,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The townspeople are discussing the twins and their Indian knife, while Tom's mother sends him to St. Louis with a heavy bag of stolen goods.",
-    "checkedAt": "2026-12-30T12:27:47.660Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Sudden present tense after a story told in the past.",
+        "quote": "The townspeople are starting to talk about the twins",
+        "rewriteHint": "The townspeople started to talk about the twins and their Indian knife."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "An unknown narrator 'I' appears.",
+        "quote": "I've heard many people discussing it today.",
+        "rewriteHint": "Delete this sentence, or make it part of someone's speech."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Contradicts itself and makes no sense.",
+        "quote": "I'm going to make sure you don't get a bad influence from your mother.",
+        "rewriteHint": "I'm your mother, and I'm going to make sure no bad people influence you."
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "It says Tom will be with her now, but she is sending him away first.",
+        "quote": "Now, you're going to be with me, and I'll set a good example.",
+        "rewriteHint": "Soon I'll be there with you to watch you."
+      }
+    ],
+    "mustKeep": [
+      "People doubt whether the Indian knife exists",
+      "Tom's good behaviour wins back his aunt and uncle",
+      "Roxy is pleased and begins to feel affection",
+      "She tells Tom to go to St. Louis and will follow",
+      "She smashes her whisky bottle",
+      "Roxy's use of the name Chambers",
+      "Tom takes a boat with his bag of stolen goods",
+      "Another thief robs him while he sleeps"
+    ],
+    "doNot": [
+      "Keep past-tense narration",
+      "Do not lengthen clear sentences",
+      "No idioms",
+      "Do not add events"
+    ],
+    "summary": "Vocabulary is easy, but the text has clear problems of sense: the first paragraph shifts to the present and to an unknown 'I', and Roxy's farewell speech contradicts itself (she warns Tom about bad influence 'from your mother' and says he will now be with her, while sending him away). Rewrite these two parts and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.573Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

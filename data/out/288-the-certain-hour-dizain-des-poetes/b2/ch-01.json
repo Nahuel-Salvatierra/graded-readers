@@ -9,12 +9,31 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 52,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Criticism of a piece of writing reflects the critic's reaction to the world at that moment, not an objective assessment.",
-    "checkedAt": "2026-12-30T14:56:51.048Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Nested relative clauses and repeated 'reaction' and 'it' make the sentence very hard to process.",
+        "quote": "can only describe the reaction it has at a particular time",
+        "rewriteHint": "A writer shows how they see the world at one moment. A critic, even a very confident one, can only say how that writing makes them feel at another moment."
+      }
+    ],
+    "mustKeep": [
+      "criticism is limited to one moment",
+      "it describes a reaction to a text",
+      "the text itself is the writer's reaction to the world at that time"
+    ],
+    "doNot": [
+      "do not add new ideas",
+      "no abstract chains of clauses",
+      "no idioms"
+    ],
+    "summary": "The whole text is one long, abstract sentence with a reaction inside another reaction. The words are not very hard, but the meaning is difficult to follow for a B2 learner. Split it into two or three short sentences and keep the idea.",
+    "checkedAt": "2026-12-30T17:04:37.898Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

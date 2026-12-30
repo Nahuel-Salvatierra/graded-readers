@@ -22,12 +22,42 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 83,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The protagonist experiences a mysterious and unsettling episode, and Edith's kindness and concern help him recover, but he ultimately departs with a sense of sadness and finality.",
-    "checkedAt": "2026-12-30T14:05:18.165Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "formal wording",
+        "quote": "He didn't misinterpret her kindness",
+        "rewriteHint": "Say: He knew it was only kindness."
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Halfdan feels dizzy and collapses",
+      "Edith revives him with perfume",
+      "She offers a room",
+      "He refuses",
+      "He says they will probably never meet again",
+      "Edith kisses him",
+      "He leaves"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Clear, emotional B2 text. Only a few formal phrases could be simpler.",
+    "checkedAt": "2026-12-30T17:04:37.994Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

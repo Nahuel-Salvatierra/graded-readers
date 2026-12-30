@@ -18,12 +18,41 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 85,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Lage, desperate to save his daughter, visits the god Asathor, who is weakened by the church bells, and then seeks help from King Olaf.",
-    "checkedAt": "2026-12-30T14:47:23.822Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'writhe and foam' is difficult and unclear",
+        "quote": "started to writhe and foam",
+        "rewriteHint": "started to twist in pain, with foam at his mouth"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Unnatural phrase",
+        "quote": "The king's bishop gave them baptism",
+        "rewriteHint": "The king's bishop baptised them."
+      }
+    ],
+    "mustKeep": [
+      "Lage",
+      "Asathor looks weak because of the church bells",
+      "Brynhild",
+      "Lage calls to the White Christ",
+      "Asathor disappears into the mountain and promises to return",
+      "Lage takes his family south to King Olaf",
+      "They are baptised"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Short, simple and clear B2 text. Only two minor wording points.",
+    "checkedAt": "2026-12-30T17:04:38.043Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

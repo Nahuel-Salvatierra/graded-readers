@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Truls, The Nameless. (4/6)
+
+TEXT:
+He turned his back on her and started to walk down the slope.
+
+"For God's sake, stay, Truls," she begged, stretching out her arms towards him. "Please, tell me everything."
+
+In one jump he was back by her side, leaning over her, and in a rough, passionate whisper he told her the secret of his life. For a moment she looked straight into his face. Then, in a few quick words, she promised him her love, her loyalty and everything she had. In the quiet of that summer night, they planned their escape together. They would go to a greater and freer land, where no old prejudice would stop two people like them from marrying.
+
+They would wait patiently and silently until spring, and then they would sail to America. In spring, fresh winds would blow in from the ocean and bring the travelling birds that make the people of Norway long for distant places. The American ships would come too, giving courage and strength to tired people and hope to the hopeless.
+
+During that winter, Truls and Borghild hardly saw each other. The village was full of rumours, and after Christmas it was said for certain that the proud girl of Skogli had been promised in marriage to Syvert Stein. Most people believed that the families had arranged the match, and that Borghild had hardly been asked what she wanted. Others said that she had firmly refused any proposal from Stein's family. When this did not help, she had cried for three days and three nights and refused to eat.
+
+When this story reached the pastor, he said it was nonsense. "Borghild has always been a proper and well-behaved girl," he said. "She knows that she must respect her father and mother, as the Bible teaches, so that she may have a good and long life."
+
+But Borghild sat alone at her window, high up under the roof, and looked longingly towards the ocean. The glaciers were shining, the rivers were rising, and the buds of the forest were opening. Great white sails were beginning to appear far away on the western horizon.
+
+People who liked to make fun of Truls called him "the Nameless". He was not an important man in the valley, so nobody was shocked when he sold his cow, his gun and his dog one fine morning. He put sixty silver dollars in a leather bag and sewed it to the belt he wore around his waist.
+
+That same night, someone was heard playing wild music in the small group of birch trees above the great house at Skogli. At first it sounded like a cry of pain, and then like a fierce, daring laugh. Then it became low and sad, as if the player's heart were broken. The people made the sign of the cross and whispered a prayer, but Borghild sat at her window and listened to the strange music for a long time. Midnight came, but she did not move.
+
+At midnight the music stopped. Light from the windows of the hall and the kitchen shone out into the damp air, and all around it was dark. Inside, the servants were busy making beer, baking and washing, because in a week there was going to be a wedding on the farm.
+
+The week passed, and the wedding day came. Truls had not closed his eyes all night, and before the sun was up he walked slowly down to the beach. White seabirds were flying in great circles around the bare rocks of the calm fjord. High above the noisy crowd, an osprey, a large bird that hunts fish, was sailing across the blue sky. Suddenly, as quick as thought, it dropped down on a big fish that had come up to look at the rising sun.
+
+The huge fish fought for a moment at the surface. Then, with a powerful stroke of its tail that sent water flying through the air, it dived back down. The osprey gave a loud scream and beat its broad wings fiercely. For several minutes the fight was hidden by flying water and a growing cloud of excited ducks and seagulls. When the birds flew away, the osprey had disappeared, and the water was shining calmly again in the morning sun. Truls stood looking at the place for a long time, and many strange thoughts ran through his head.
+
+"Hello, fiddler!" shouted two young men who had come to prepare the wedding boats. "You're up early today. Here, take this small bucket. Come and help us empty the water out of the boats."
+
+Truls took the bucket and looked at it as if he had never seen such a thing before. He moved around heavily, hardly knowing what he was doing, but always feeling his own great unhappiness. His arms and legs seemed half frozen, and there was a dull pain in his head and chest. In fact, it was everywhere and nowhere.

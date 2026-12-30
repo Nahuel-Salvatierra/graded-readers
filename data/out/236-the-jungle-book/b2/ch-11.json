@@ -30,12 +30,51 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Mowgli's desire to join the Monkey People, who had taken him in and promised to be his tribe, is met with disapproval from Baloo and Bagheera.",
-    "checkedAt": "2026-12-30T10:58:56.783Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "Ironic phrases without explanation are very confusing.",
+        "quote": "The stillness of a mountain stream!",
+        "rewriteHint": "Say 'The Monkey People have no pity! That is as false as saying the summer sun is cold.'"
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "The question is illogical.",
+        "quote": "Why haven't I been taken among the Monkey People?",
+        "rewriteHint": "Say 'Why have you never taken me to the Monkey People?'"
+      },
+      {
+        "index": 72,
+        "ok": false,
+        "issue": "Bagheera speaks about Baloo but addresses Baloo at the end.",
+        "quote": "Baloo should have warned you about them, Baloo",
+        "rewriteHint": "Say 'I still think you should have warned him, Baloo.'"
+      }
+    ],
+    "mustKeep": [
+      "Baloo is proud of the Master Words",
+      "Mowgli talks about having his own tribe",
+      "Mowgli has been with the Bandar-log",
+      "Monkey People have no law or leader",
+      "Jungle animals ignore them",
+      "Nuts fall from the trees"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Mostly clear B2 dialogue. A few sentences are confusing, especially Baloo's ironic exclamations and one line where Bagheera addresses the wrong name. Fix these and leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.741Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -18,12 +18,54 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 74,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Graciosa, a 16-year-old girl, encounters a merchant named Guido who is selling precious jewels and seems to be sizing her up for a potential match with the Duke.",
-    "checkedAt": "2026-12-30T15:12:48.108Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Guido is named before he is introduced.",
+        "quote": "Guido rode into view on his gray horse",
+        "rewriteHint": "'One day, a man called Guido rode up on a grey horse and asked for an inn.'"
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "Quotation marks are missing, so direct speech is unclear.",
+        "quote": "Duke Alessandro, he said with a hint of amusement",
+        "rewriteHint": "'\"Duke Alessandro,\" he said, ... \"is a true lover of beauty.\"'"
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "Confusing idea about a creative rut and the Duke finding it puzzling.",
+        "quote": "can be stuck in such a creative rut",
+        "rewriteHint": "'I don't understand why such a clever man writes such strange poems.'"
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Graciosa, Balthazar's youngest daughter, 16, with a slight limp",
+      "1533",
+      "the forest and the highway",
+      "Guido, a jewel merchant",
+      "topaz from Mount Zabarca",
+      "Count Eglamore, the Duke's favourite",
+      "plot by the Marquis of Cibo",
+      "Duke Alessandro and his songs"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Clear and engaging B2 narrative for most of its length. Guido appears suddenly, one reply is missing quotation marks and his remark about the Duke's poetry is muddled. A few rare words could be simpler. Keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.918Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

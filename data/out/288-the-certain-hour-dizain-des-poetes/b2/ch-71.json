@@ -14,12 +14,58 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 67,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Prince Hilary, who was next in line for the throne, faked his own death and reinvented himself as Paul Vanderhoffen, a charming and impoverished tutor.",
-    "checkedAt": "2026-12-30T15:52:33.568Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Awkward word order",
+        "quote": "The news of the Crown Prince's death, Hilary",
+        "rewriteHint": "Say: 'The death of Crown Prince Hilary...'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Unclear how he can be delighted and dead",
+        "quote": "Prince Hilary was delighted with the situation",
+        "rewriteHint": "Say first: 'In fact, Hilary was alive.'"
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Confusing joke about helping himself",
+        "quote": "help his new friend, Paul Vanderhoffen, get settled",
+        "rewriteHint": "Say: 'start his new life as Paul Vanderhoffen.'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Change to speech without quotation marks",
+        "quote": "He's a great person to have at a dinner party",
+        "rewriteHint": "Add quotation marks and 'the Earl said'."
+      }
+    ],
+    "mustKeep": [
+      "Crown Prince Hilary, called Prince Fribble",
+      "He is officially dead and attends his funeral",
+      "He takes the name Paul Vanderhoffen",
+      "Saxe-Kesselberg and Prince Augustus as new ruler",
+      "Two years later, tutor recommended by the Earl of Brudenel",
+      "Lady John Claridge",
+      "Popular poet with no money",
+      "Tutor to Percival",
+      "Daughter engaged to Lord Brudenel"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Mark direct speech",
+      "Do not add new plot"
+    ],
+    "summary": "Most sentences are B2, but the key idea that Prince Hilary faked his death and became Paul Vanderhoffen is told confusingly, and the Earl's words appear without quotation marks. State the fake death plainly and mark the speech.",
+    "checkedAt": "2026-12-30T17:04:37.966Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

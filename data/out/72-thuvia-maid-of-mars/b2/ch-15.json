@@ -14,12 +14,79 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 65,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Carthoris of Helium fights off three attackers and then pursues Thar Ban, who has taken Thuvia, in a damaged flier.",
-    "checkedAt": "2026-12-30T10:01:09.831Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'Leniency' is above B2.",
+        "quote": "Perhaps some leniency could be expected",
+        "rewriteHint": "Perhaps he would not punish them so badly"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'Lifeblood staining' and 'after just one pass' are literary.",
+        "quote": "his lifeblood staining the ochre moss, after just one pass at Carthoris",
+        "rewriteHint": "One attacker fell dead almost at once."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "A man who was cut down cannot be the one who shoots; it should be the man who ran away.",
+        "quote": "The red warrior who had been cut down turned and saw Carthoris taking off.",
+        "rewriteHint": "The warrior who had run away saw Carthoris taking off."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Technical detail that is hard to understand.",
+        "quote": "allowing daylight to strike the powder phial inside",
+        "rewriteHint": "and light reached the explosive inside the bullet"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'Minaret' and 'quarry' are hard here.",
+        "quote": "a tall minaret blocked his view of the quarry",
+        "rewriteHint": "a tall tower stopped him from seeing the flier"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "No control lever was mentioned before.",
+        "quote": "Carthoris carefully examined the damaged control lever.",
+        "rewriteHint": "Say first that a control lever was also damaged."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Nautical vocabulary far above B2.",
+        "quote": "The list to port became more and more alarming, until Carthoris was almost bow-down",
+        "rewriteHint": "The flier leaned more and more to the left, and its front pointed almost straight down."
+      }
+    ],
+    "mustKeep": [
+      "The Dusarians want to capture Carthoris",
+      "Carthoris kills two and the third runs away",
+      "He is wounded",
+      "The attackers wore the insignia of his own followers",
+      "He flies after Thar Ban",
+      "A rifle shot damages the flier",
+      "Thar Ban heads north-west to the mountains",
+      "The damaged flier moves slowly and tilts",
+      "Carthoris lands at nightfall"
+    ],
+    "doNot": [
+      "no technical or nautical words",
+      "do not lengthen OK sentences",
+      "do not add idioms"
+    ],
+    "summary": "The fight is mostly clear, but the shooter is wrongly described as the man who was cut down, a damaged lever appears without introduction, and the flier damage uses many technical words. Fix the logic and simplify the technical part.",
+    "checkedAt": "2026-12-30T17:04:38.139Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

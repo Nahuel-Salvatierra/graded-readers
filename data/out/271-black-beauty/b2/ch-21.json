@@ -9,12 +9,61 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 78,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "James, a young groom, and his master's party stop at a hotel for the night, where James meets a friendly hostler who shares his expertise and experiences with horses.",
-    "checkedAt": "2026-12-30T13:05:07.460Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'Head hotel staff member' is clumsy and unnatural.",
+        "quote": "The head hotel staff member was a friendly, energetic man",
+        "rewriteHint": "The man in charge of the stables was friendly and full of energy."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Figurative expression, and a voice cannot naturally 'drip with experience'. 'Hostler' may also be unknown to learners.",
+        "quote": "his voice dripping with pride and experience",
+        "rewriteHint": "The little old stableman spoke to me proudly."
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "'The Goodwood' is unclear to learners.",
+        "quote": "when he had an accident at the Goodwood",
+        "rewriteHint": "when he had an accident at the Goodwood races."
+      },
+      {
+        "index": 32,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "James drives the master and mistress on a journey of about forty-six miles",
+      "Beauty (narrator) and Ginger",
+      "Overnight stop at a hotel in the market square",
+      "The little old hostler with a crooked leg",
+      "The hostler was once a jockey and broke his knee falling from Larkspur",
+      "He can judge a groom from the horse",
+      "Squire Gordon of Birtwick Park",
+      "The squire's son died in a riding accident",
+      "The horse that died was Beauty's brother",
+      "Life is worth more than catching a fox"
+    ],
+    "doNot": [
+      "Do not rewrite clear sentences",
+      "Do not add new events",
+      "Do not add idioms or poetic language",
+      "Do not change names or numbers"
+    ],
+    "summary": "Clear, well-paced B2 narrative with mostly natural sentences and dialogue. Only a few things could be smoothed: the clumsy phrase 'hotel staff member', the less common word 'hostler', the wording 'at the Goodwood', and one figurative expression. Leave the rest unchanged.",
+    "checkedAt": "2026-12-30T17:04:37.850Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

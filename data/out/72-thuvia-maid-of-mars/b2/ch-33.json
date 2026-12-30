@@ -14,12 +14,74 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 65,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Carthoris and Thuvia are caught in a trap in the great chamber of Lothar, with no apparent way to escape the guards summoned by Tario.",
-    "checkedAt": "2026-12-30T10:16:52.741Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Garbled reasoning that makes no sense.",
+        "quote": "Can it be that they're right? We're right",
+        "rewriteHint": "Perhaps we realists were right after all! We argued about this for ages."
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "'Knave' is archaic.",
+        "quote": "Stop lying, knave!",
+        "rewriteHint": "Stop lying, you villain!"
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "Archaic word order in the quoted words.",
+        "quote": "Now shall Jav come into his own",
+        "rewriteHint": "Now Jav will get what he deserves. Now Jav will be Jeddak."
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "'Articulate intelligibly' is too formal.",
+        "quote": "he managed to articulate intelligibly",
+        "rewriteHint": "he managed to speak clearly"
+      },
+      {
+        "index": 53,
+        "ok": false,
+        "issue": "'Arras' is a rare word.",
+        "quote": "the arras behind which he had disappeared",
+        "rewriteHint": "the curtains where he had disappeared"
+      },
+      {
+        "index": 66,
+        "ok": false,
+        "issue": "Long, ironic and formal sentence.",
+        "quote": "no indication that they have any idea of over-exerting",
+        "rewriteHint": "they don't seem to be hurrying to obey their Jeddak."
+      }
+    ],
+    "mustKeep": [
+      "Carthoris",
+      "Thuvia of Ptarth",
+      "Jav",
+      "Tario",
+      "Jav thinks Tario is dead and claims the throne",
+      "Tario wakes and accuses Jav",
+      "Carthoris slaps Tario",
+      "Tario escapes behind a stone door",
+      "all doors are closed",
+      "Jav says they are going to die"
+    ],
+    "doNot": [
+      "no archaic language",
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not add new plot events"
+    ],
+    "summary": "The action is easy to follow, but some speeches use archaic or very formal English and one of Jav's lines is garbled. Modernise those lines and replace rare words; keep the rest.",
+    "checkedAt": "2026-12-30T17:04:38.157Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

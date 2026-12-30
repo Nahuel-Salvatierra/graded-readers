@@ -9,12 +9,79 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 32,
+    "verdict": "fail",
     "passesUsed": 1,
-    "summary": "A cab driver's horse, Captain, is severely injured in an accident caused by a drunk driver, and the driver eventually dies after a failed attempt to quit drinking.",
-    "checkedAt": "2026-12-30T13:42:21.626Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The chapter starts with a girl never mentioned before, so the accident is hard to picture.",
+        "quote": "One young girl was knocked down",
+        "rewriteHint": "The cart first knocked down a young girl in the street."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'fly' meaning a small carriage is unknown to learners.",
+        "quote": "The fly had to be mended",
+        "rewriteHint": "The cab had to be repaired"
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "Jerry's answer has no quotation marks, so the horse seems to be an alcoholic.",
+        "quote": "It took me several weeks of hard work",
+        "rewriteHint": "Put Jerry's whole story in quotation marks and start with 'Jerry said'."
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "The horse narrator or Jerry is unclear after the story.",
+        "quote": "Grant was impressed by my story",
+        "rewriteHint": "Grant was impressed by Jerry's story"
+      },
+      {
+        "index": 49,
+        "ok": false,
+        "issue": "These sentences are about Captain but follow 'Grant', so they read as if a man is put down.",
+        "quote": "he was getting on in years",
+        "rewriteHint": "Start a new section: Captain, meanwhile, was getting old."
+      },
+      {
+        "index": 57,
+        "ok": false,
+        "issue": "The narrator 'I' takes Harry to get new shoes, which is impossible to follow.",
+        "quote": "I took Harry to the forge",
+        "rewriteHint": "Harry took me to the blacksmith for new shoes."
+      },
+      {
+        "index": 61,
+        "ok": false,
+        "issue": "It was not the horse that had to find a horse for Jerry.",
+        "quote": "I had to find a new horse for Jerry",
+        "rewriteHint": "Jerry had to find a new horse."
+      }
+    ],
+    "mustKeep": [
+      "the accident with a drunk brewer's driver",
+      "Captain is badly hurt",
+      "Jerry urges the governor to stop drinking",
+      "Jerry tells how he gave up drink with Polly's help, ten years free",
+      "Governor Grant tries to quit",
+      "Captain cannot recover and is put down",
+      "Jerry looks for a new horse from a nobleman's stables"
+    ],
+    "doNot": [
+      "do not change narrator without quotation marks",
+      "never mix Grant with Captain",
+      "do not lengthen OK sentences",
+      "keep the horse as the main narrator"
+    ],
+    "summary": "The second half is badly broken. The narrator changes from the horse to Jerry without quotation marks, and then the governor (Grant) is confused with the horse Captain: the man appears to break down, be seen by a farrier and risk being sold. The story cannot be understood. Restore the speakers and clearly separate Jerry's story about drink from the fate of Captain.",
+    "checkedAt": "2026-12-30T17:04:37.889Z",
+    "judgeModel": "claude-sonnet-5-6",
+    "failCount": 1,
     "rewriteCount": 1
   }
 }

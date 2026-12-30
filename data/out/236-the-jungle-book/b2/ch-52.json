@@ -18,12 +18,55 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 70,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Little Toomai witnesses the secret dance of the elephants at night and is honored by the elephant catchers and the elephants themselves.",
-    "checkedAt": "2026-12-30T11:39:48.963Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "Makes little sense",
+        "quote": "sat at the entrance of a long-forgotten day",
+        "rewriteHint": "Say 'sat at his door, long ago'."
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Archaic form of address",
+        "quote": "My lords in the chains",
+        "rewriteHint": "Say 'Great elephants in chains'."
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "Rare compound",
+        "quote": "the crashing trumpet-peal",
+        "rewriteHint": "Say 'the loud trumpet call'."
+      },
+      {
+        "index": 3,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Little Toomai",
+      "Big Toomai",
+      "Petersen Sahib",
+      "Machua Appa",
+      "70 tracks at the clearing",
+      "the feast",
+      "new name Toomai of the Elephants",
+      "the elephants' salute",
+      "the Shiv song"
+    ],
+    "doNot": [
+      "no archaic language",
+      "no poetic metaphors",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "The narrative is readable B2. The ceremonial speech and the song at the end contain archaic or unclear wording that should be simplified.",
+    "checkedAt": "2026-12-30T17:04:37.786Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

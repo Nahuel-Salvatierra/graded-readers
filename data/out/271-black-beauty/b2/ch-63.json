@@ -14,12 +14,57 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 65,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator, a horse, is sold to a new owner and moves to the countryside with his owner, Harry, to live in a cottage with a garden and a henhouse.",
-    "checkedAt": "2026-12-30T13:44:52.418Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Direct speech without quotation marks.",
+        "quote": "We're all going to move to the countryside, Harry exclaimed",
+        "rewriteHint": "\"We're all going to move to the countryside!\" Harry exclaimed."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Harry replies to his own news, so the speakers are confused.",
+        "quote": "That sounds like a great opportunity,\" Harry said",
+        "rewriteHint": "Give the first speech to Polly or Dolly, or remove 'That sounds like a great opportunity'."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "The link between the move and the horse's age is unclear.",
+        "quote": "I'm not as young as I used to be",
+        "rewriteHint": "Start with: I was worried about who would buy me."
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the family will move to the countryside",
+      "Mrs. Fowler offers a cottage and a job as coachman",
+      "Harry wants to be a groom or gardener",
+      "the cab and horses will be sold",
+      "Grant takes Hotspur",
+      "Jerry never sees Jack again after New Year's Eve",
+      "Polly and the children say goodbye"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not change the sad farewell",
+      "no new idioms"
+    ],
+    "summary": "The vocabulary and sentences are comfortably B2, but the opening dialogue is broken: the first speech has no quotation marks and Harry then seems to answer his own news. The ending of the chapter is clear and moving. Fix the punctuation and the speakers.",
+    "checkedAt": "2026-12-30T17:04:37.892Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

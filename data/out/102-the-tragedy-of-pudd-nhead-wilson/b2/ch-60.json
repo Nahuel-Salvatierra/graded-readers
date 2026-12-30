@@ -14,12 +14,65 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Detective Wilson investigates the murder of old Rooper, but the case is proving difficult to solve due to lack of evidence.",
-    "checkedAt": "2026-12-30T12:38:27.091Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Wrong name: 'old Rooper' does not exist in the story.",
+        "quote": "why someone would want to kill old Rooper",
+        "rewriteHint": "why someone would want to kill old Judge Driscoll"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'especially the young women' is irrelevant and confusing for the Judge.",
+        "quote": "he got along well with everyone, especially the young women",
+        "rewriteHint": "and most people got along well with him"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "The contrast 'But now... it seemed like a different story' is unclear.",
+        "quote": "But now, with the twins claiming that they had lost their knife, it seemed like a different story.",
+        "rewriteHint": "But the twins had said that their knife was stolen, and now it had appeared next to the body."
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'revived' is unusual for a will.",
+        "quote": "a chance to get the old will revived",
+        "rewriteHint": "a chance to be put back in the will"
+      }
+    ],
+    "mustKeep": [
+      "Wilson is puzzled by the mysterious girl",
+      "Judge Driscoll is the victim",
+      "Wilson's collection of fingerprints from women and girls",
+      "No print matches",
+      "Luigi's knife",
+      "The town says it told Wilson so",
+      "Wilson's reasons why Tom cannot be guilty",
+      "The case of the twins looks almost hopeless",
+      "Wilson keeps collecting prints",
+      "Tom says he never saw the girl",
+      "People believe Tom is grieving"
+    ],
+    "doNot": [
+      "Do not lengthen clear sentences",
+      "No idioms",
+      "Do not add events",
+      "Do not introduce new names"
+    ],
+    "summary": "The language is mostly B2, but the victim is called 'old Rooper' instead of Judge Driscoll, which destroys the sense. Also fix a few confused sentences about the knife and about Tom's motives. Keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.585Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

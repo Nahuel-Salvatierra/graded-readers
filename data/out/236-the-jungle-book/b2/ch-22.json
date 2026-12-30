@@ -22,12 +22,55 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 87,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Mowgli, a young boy raised by wolves, learns about human ways and customs in a nearby village, while also facing challenges and surprises.",
-    "checkedAt": "2026-12-30T11:09:47.446Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "The idiom and the promise are not explained.",
+        "quote": "There are two sides to that",
+        "rewriteHint": "'He is not the only one with a plan,' said Mowgli. 'I have made a promise too.'"
+      },
+      {
+        "index": 35,
+        "ok": true
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "'Low-caste' needs a little support and the tense shifts.",
+        "quote": "the potter is a low-caste man",
+        "rewriteHint": "the potter belonged to a low social class, and his donkey was even lower"
+      }
+    ],
+    "mustKeep": [
+      "Mowgli",
+      "Gray Brother",
+      "Messua's husband",
+      "Shere Khan",
+      "Buldeo",
+      "the priest",
+      "the village head-man",
+      "Shere Khan plans to kill Mowgli",
+      "Mowgli learns village customs",
+      "he helps the potter and his donkey",
+      "he is given the job of herding buffaloes",
+      "Buldeo tells jungle stories under the fig-tree"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "leave clear sentences unchanged"
+    ],
+    "summary": "Natural, clear B2 text with a logical flow and accessible vocabulary. Only a couple of expressions may puzzle learners, such as 'two sides to that' and the caste remark. No major rewrite is needed.",
+    "checkedAt": "2026-12-30T17:04:37.754Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

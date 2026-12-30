@@ -14,12 +14,35 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 71,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The author and their friends enjoy exploring the mountain by choosing their own route and navigating challenging terrain.",
-    "checkedAt": "2026-12-30T11:47:36.144Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Confusing comparison with a vehicle",
+        "quote": "like a driver who's struggling to get his vehicle",
+        "rewriteHint": "Say 'bad luck to any mule that cannot carry its load'."
+      },
+      {
+        "index": 2,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "mules climbing the hill",
+      "path hidden by rocks",
+      "leader lets them choose the route",
+      "life on the mountain is fun"
+    ],
+    "doNot": [
+      "do not add modern images",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Simple and readable. One comparison about a driver and vehicle is confusing, and ideas repeat a little.",
+    "checkedAt": "2026-12-30T17:04:37.795Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

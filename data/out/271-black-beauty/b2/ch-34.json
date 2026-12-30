@@ -9,12 +9,75 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 70,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Lizzie falls off her horse and is injured, prompting a man to ride to the doctor and a commotion ensues as news of the accident spreads.",
-    "checkedAt": "2026-12-30T13:17:10.385Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'excavation' and 'clods' are hard",
+        "quote": "the earth from the excavation",
+        "rewriteHint": "the earth that had been dug out"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Ungrammatical instruction",
+        "quote": "Your life will be safe, and ride to the doctor's",
+        "rewriteHint": "You will be safe. Ride to the doctor's"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'Gee up' and 'detour' raise difficulty",
+        "quote": "with a \"Gee up\" and a clap on my sides",
+        "rewriteHint": "telling me to go and tapping my sides"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Wrong horse: he is praising the narrator",
+        "quote": "he was sure Ginger knew Annie was in danger",
+        "rewriteHint": "he told Lord George that he was sure I knew Annie was in danger"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'him' is unclear after the wrong name",
+        "quote": "I couldn't have held him back",
+        "rewriteHint": "I couldn't have held this horse back"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Blantyre",
+      "Lady Anne",
+      "Lizzie falls",
+      "Auster jumps the ditch",
+      "turf cutters help",
+      "a man rides to the doctor and the hall",
+      "Ginger fetches Lord George",
+      "Lady Anne is not dead",
+      "Ginger coughs after hunting",
+      "Lady Anne recovers"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no extra idioms",
+      "keep horse narrator"
+    ],
+    "summary": "Mostly accessible B2 narrative. Fix the broken instruction to the man, the confusion where Blantyre says Ginger knew about the danger when he means the narrator, and a few hard words.",
+    "checkedAt": "2026-12-30T17:04:37.863Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

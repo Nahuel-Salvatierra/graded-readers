@@ -9,12 +9,92 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 45,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Julia Arment decides to leave her unhappy marriage, feeling trapped and suffocated by her husband's personality and unable to continue living a life she no longer wants.",
-    "checkedAt": "2026-12-30T08:51:24.821Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Legal and formal vocabulary.",
+        "quote": "the laws were quite lenient",
+        "rewriteHint": "the law there made divorce easy"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Illogical and abstract.",
+        "quote": "it seemed that the seeds of divorce were present in every marriage",
+        "rewriteHint": "it seemed that divorce could happen in any marriage"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Unclear question.",
+        "quote": "evidence of Mrs. Arment's complete lack of self-interest",
+        "rewriteHint": "Did this show that she did not care about money?"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Idiom and complex irony.",
+        "quote": "in a tongue-in-cheek defense of their marriage",
+        "rewriteHint": "once, as a joke, she said"
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Abstract word.",
+        "quote": "what a high price she had paid for that immunity",
+        "rewriteHint": "how much she had paid for that small advantage"
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Very advanced vocabulary.",
+        "quote": "a kind of sporadic sharpness",
+        "rewriteHint": "he was sometimes surprisingly clever"
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Scientific, abstract comparison.",
+        "quote": "some unexpected deviation in form or function",
+        "rewriteHint": "Delete the comparison or say: it is annoying when someone does not fit your idea of them."
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "Dense wording.",
+        "quote": "limited intellectual abilities, but also a reflection of his emotional shallowness",
+        "rewriteHint": "he was not very clever and did not feel things deeply"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "'Introspection' is above B2.",
+        "quote": "these moments of introspection were rare",
+        "rewriteHint": "she did not often think about it so carefully"
+      }
+    ],
+    "mustKeep": [
+      "A quiet divorce based on desertion",
+      "Julia left a rich husband for a poorer one",
+      "Clement Westall is a rising lawyer",
+      "John Arment was impossible to live with",
+      "He was selfish without knowing it, like a child",
+      "Julia felt trapped",
+      "She believed people should be free to leave"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No idioms",
+      "No long abstract sentences",
+      "Do not add new events"
+    ],
+    "summary": "This is C1-C2: very long abstract paragraphs with words such as lenient, tongue-in-cheek, immunity, sporadic, deviation and introspection. Split into short paragraphs, use concrete language and remove the hardest abstractions while keeping the facts of the first marriage.",
+    "checkedAt": "2026-12-30T17:04:38.102Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

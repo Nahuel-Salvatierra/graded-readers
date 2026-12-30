@@ -22,12 +22,51 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 82,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "In Flatland, Women are invisible and their presence can cause injury or death, so strict laws regulate their behavior and movement in public.",
-    "checkedAt": "2026-12-30T05:51:50.751Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'St. Vitus's Dance' may be unknown, although it is partly explained.",
+        "quote": "such as St. Vitus's Dance",
+        "rewriteHint": "Keep the general explanation and remove the name, or add 'a disease that causes sudden movements'."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "A 'stinging tail' has not been mentioned before and confuses the image of a line.",
+        "quote": "pull back their stinging tail",
+        "rewriteHint": "'pull back their sharp end'"
+      },
+      {
+        "index": 26,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "women are dangerous to collide with",
+      "separate east door for women",
+      "peace cry",
+      "death for women with involuntary movements",
+      "back-swaying law",
+      "leaders limit the number of rules",
+      "swaying fashion among Circle ladies",
+      "other classes imitate it"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not soften the satire"
+    ],
+    "summary": "Clear, well organised and at B2 level. The 'stinging tail' image and a few small points could be explained better. Keep the rest unchanged.",
+    "checkedAt": "2026-12-30T17:04:37.681Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

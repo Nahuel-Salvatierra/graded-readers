@@ -9,12 +9,45 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 77,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A grandfather tries to explain three dimensions to his grandson, but his attempts are met with confusion and frustration, leading to a downward spiral of unhappiness.",
-    "checkedAt": "2026-12-30T08:04:25.000Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "'Movable square' and 'trailed off' together are slightly hard.",
+        "quote": "I trailed off, shaking the square around",
+        "rewriteHint": "Say 'I stopped, and moved the square around without purpose.'"
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "Unclear explanation of why diagrams are impossible.",
+        "quote": "they're all connected in a straight line",
+        "rewriteHint": "Say 'we can only draw lines on a flat surface.'"
+      }
+    ],
+    "mustKeep": [
+      "The narrator and his grandson",
+      "The town crier announces the Council's decision",
+      "The grandson bursts into tears and denies everything",
+      "The square moved 'upward, not northward'",
+      "The book 'From Flatland to Thoughtland'",
+      "His life becomes difficult",
+      "Eleven months after Spaceland he imagines a Cube"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Clear, well structured B2 narrative. Only small logic points could be improved. Leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:37.728Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

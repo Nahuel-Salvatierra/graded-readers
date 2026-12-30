@@ -14,12 +14,77 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 42,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The slave Roxy's devotion to her son Tom, whom she believes to be her master, leads her to lose sight of her own identity and her child's true status.",
-    "checkedAt": "2026-12-30T11:56:55.432Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The joke cannot be understood without the story, and is wrong.",
+        "quote": "They got to keep the children",
+        "rewriteHint": "Say: In the Bible story, bears ate the children, so the bears got more than the prophet did."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Wrong child: this behaviour belongs to Tom.",
+        "quote": "When Chambers was old enough to start moving",
+        "rewriteHint": "Use Tom here."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Wrong child again, and 'His father' adds confusion.",
+        "quote": "Chambers was particularly obsessed with the tongs",
+        "rewriteHint": "Use Tom here."
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "They are not twins.",
+        "quote": "Chambers' twin brother Tom",
+        "rewriteHint": "Say: Tom, not Chambers, was the favourite."
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "Rare word.",
+        "quote": "clabber without sugar",
+        "rewriteHint": "Say: sour milk without sugar."
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "Hard word and contradicts the earlier description of Chambers.",
+        "quote": "Roxy described Tom as \"fractious\"",
+        "rewriteHint": "Say: Tom was difficult and bossy, but Chambers was quiet and well-behaved."
+      },
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "Repeats the previous paragraph.",
+        "quote": "Roxy lost sight of her own identity",
+        "rewriteHint": "Merge the last two paragraphs and say this once."
+      }
+    ],
+    "mustKeep": [
+      "the real heir is now called Chambers",
+      "Roxy's son is now called Tom",
+      "Tom is bad-tempered and spoiled",
+      "the 'Awnt it' and tongs scenes",
+      "Chambers is meek, healthy and poorly fed",
+      "Roxy treats her own son as her master"
+    ],
+    "doNot": [
+      "do not mix up Tom and Chambers",
+      "do not call them twins",
+      "do not repeat information",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Sentences are mostly B2, but the names Tom and Chambers are mixed up: Chambers is described as the badly behaved, spoiled child and then as meek and neglected. The bear joke is also unintelligible. Fix the names and the joke, and shorten the repeated final paragraphs.",
+    "checkedAt": "2026-12-30T17:04:37.532Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

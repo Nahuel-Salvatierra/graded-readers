@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Forged Coupon (8/15)
+
+TEXT:
+Many people will think that "What then must we do?" is the best result of this period of confusion and inner struggle in Tolstoy's life. Certainly, no other book has ever shown its author's soul more sincerely. It is one of the world's few living books, not because of its practical advice, but because of its deep love for people and its wish to help them.
+
+The book belongs to the time when Tolstoy tried several times to help the poor in practical ways. These attempts disappointed him, but they were "of use to his soul", because they taught him how deep the causes of human misery are. He saw the slums of Moscow, full of people who could no longer be saved. He also saw the plains of Samara, where hunger and disease ruled. His public requests brought in a lot of money, and he worked there himself without rest, but the suffering continued. All this made him even more certain that money has no power to end misery. Our own charities may seem to prove him wrong, but in Russia this was true, and it still is.
+
+Russian society is like a sea without tides. It is dark and still, but from time to time it is broken by terrible storms that achieve nothing. Every step forward is followed by a step back, and the progress of each generation can hardly be seen.
+
+But in the peaceful years after the Crimean War, the idea of progress deeply moved the Russian people. When Alexander II became Czar, their hopes rose high.
+
+The plan to free the serfs, the peasants who belonged to the landowners, was only one of many reforms that people were discussing. The nation woke up and repeated the cry of Herzen, a patriot living in exile: "Now or never!" There was new interest in education, and about forty schools for peasant children were opened, following the model of Tolstoy's school at Yasnaya Polyana (1861). Literature was also full of new life. A brilliant group of young writers appeared, including Dostoevsky, Nekrassov and Saltykov, who became famous across Europe.
+
+Unfortunately, this hopeful time did not last long. The officials around the Czar became afraid and quickly used new, cruel measures to keep their power. Many schools were closed, including Tolstoy's, and the new freedom of the newspapers was ended by very strict censorship, which meant that officials controlled everything that was printed.
+
+For the last sixty years, this sad history has repeated itself. The government cruelly punishes people and ignores their rights, and then the people strike back with violence. Each voice of protest is silenced in a prison cell or in the snows of Siberia, but new voices always rise again. People have asked for political freedom, a constitutional government, better education for more people, a free press and fairer treatment of the poor. The rulers have coldly refused.
+
+The whole civilised world knows how they have answered these requests. But, like Pharaoh in the Bible, whose refusal to listen brought disasters on Egypt, they have brought great troubles on their country. Russia has some of the richest farmland in the world, but terrible famines keep returning, followed by disease and riots. The shameful end of the war with Japan showed that even the great spirit of the Russian soldiers had been damaged by their corrupt leaders. What can a few kind people do in such a situation? And what good is it to give money to a people whose spirit is close to breaking?
+
+In these conditions, we can understand why Tolstoy hated money and said that it could not cure human suffering. It was also logical that he decided to give up his own property. Shortly before the great famine of 1892, he divided his estates between his wife and children, which partly calmed his mind.
+
+At this important time, he also discovered the writings of Henry George, an American who wanted to change society. They encouraged him to think above all about the question of who should own the land. He began with "Social Problems", and its main ideas and its clear, new arguments caught his attention. The book impressed him deeply. As soon as he had finished it, he got George's earlier book, "Progress and Poverty", which explains the most important part of his revolutionary ideas.

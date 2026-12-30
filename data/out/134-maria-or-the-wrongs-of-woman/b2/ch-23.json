@@ -14,12 +14,61 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 70,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator recounts a series of unfortunate events, including the death of a pregnant woman and their own struggles with poverty, illness, and mistreatment in a hospital.",
-    "checkedAt": "2026-12-30T09:16:03.099Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Invented, absurd amount that confuses the meaning.",
+        "quote": "let alone a million pounds",
+        "rewriteHint": "Delete 'let alone a million pounds'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "The sum is confusing and does not match the five shillings.",
+        "quote": "what I used the three and six-pence for",
+        "rewriteHint": "Say 'but I do not remember how I spent most of it'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'But my heart didn't break' is unclear next to the guilt that follows.",
+        "quote": "But my heart didn't break",
+        "rewriteHint": "Say 'At first I felt numb'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Unclear how practising on the poor helps the rich, stated too briefly.",
+        "quote": "it was all for the benefit of the wealthy",
+        "rewriteHint": "Say 'so that they could later treat rich patients better'."
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "a shopkeeper takes Jemima in",
+      "she advises him to throw out his pregnant partner",
+      "the woman drowns herself",
+      "Jemima feels guilt and falls ill",
+      "she injures her leg",
+      "she needs a recommendation and money for hospital",
+      "she is sent out before recovering",
+      "the hospital neglects poor patients"
+    ],
+    "doNot": [
+      "do not add new plot events",
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "A strong, mostly clear B2 narrative. Fix the absurd mention of a million pounds, the confusing sum of money and a few unclear lines. Leave the story of the drowned woman and the hospital as they are.",
+    "checkedAt": "2026-12-30T17:04:37.623Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

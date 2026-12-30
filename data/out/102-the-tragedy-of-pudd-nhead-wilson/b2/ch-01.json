@@ -9,12 +9,86 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 52,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The passage is a preface to Mark Twain's novel Pudd'nhead Wilson, which explores themes of identity, class, and morality through the story of a clever and witty man.",
-    "checkedAt": "2026-12-30T11:48:30.255Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The logic is broken: donkeys are praised, then the text jumps to calling someone an idiot.",
+        "quote": "we all know donkeys are intelligent and kind animals",
+        "rewriteHint": "Say: Calling someone a donkey is an insult, even though donkeys are clever and kind animals."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Does not follow from the previous sentence.",
+        "quote": "People are often left feeling unsure of themselves.",
+        "rewriteHint": "Say: An insult like this can make people lose confidence."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Unclear structure and unfamiliar names.",
+        "quote": "He still works in a horse-feed shed, owned by Macaroni Vermicelli",
+        "rewriteHint": "Say: He now works in a small shop that sells food for horses, in a back street in Florence."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Very dense and nonsensical for a learner: Ghibelline attacks, chestnut cake as protection.",
+        "quote": "to protect herself from Ghibelline attacks",
+        "rewriteHint": "Split it and drop or explain the Ghibelline reference; say Dante liked to sit there and watch the tower being built."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Phrasal expression that may be unclear.",
+        "quote": "Hicks was a bit rusty on the law, but he brushed up",
+        "rewriteHint": "Say: Hicks had forgotten some of the law, so he studied it again."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Unexplained names.",
+        "quote": "busts of Cerretani senators",
+        "rewriteHint": "Say: statues of the heads of old Italian senators."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "The family logic is impossible to follow.",
+        "quote": "my ancestors are relatively young compared to these ancient",
+        "rewriteHint": "Say clearly that the author jokes that these old senators are now like members of his family."
+      },
+      {
+        "index": 8,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Mark Twain addresses the reader",
+      "Pudd'nhead Wilson",
+      "theme: ridicule can ruin people",
+      "small American town",
+      "Pudd'nhead's Calendar",
+      "William Hicks checked the law chapters",
+      "written near Florence, January 2nd, 1893"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no unexplained historical names",
+      "no confusing jokes or irony",
+      "do not repeat the theme"
+    ],
+    "summary": "Most sentences are readable, but the opening idea is incoherent (the donkey example does not connect to ridicule) and the second half has dense, confusing historical references and family logic that a B2 learner cannot follow. Fix those; leave the plain description of the theme and setting alone, and remove repeated statements of the theme.",
+    "checkedAt": "2026-12-30T17:04:37.519Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

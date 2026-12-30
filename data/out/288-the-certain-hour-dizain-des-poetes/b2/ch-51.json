@@ -14,12 +14,62 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Alexander Pope, a famous poet, is struggling with his isolation and decides to take a step back from his writing to experience life and possibly pursue a relationship with Sarah Drew.",
-    "checkedAt": "2026-12-30T15:37:40.365Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Odd and unclear",
+        "quote": "Gay's comment was uncalled-for, as Pope realized later",
+        "rewriteHint": "Delete, or say: 'Later, Pope thought the comment was unfair.'"
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "Abstract, advanced wording",
+        "quote": "ended up with a posthumous reputation in libraries",
+        "rewriteHint": "Say: 'were only famous in libraries after their death, and they paid a high price.'"
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Unclear meaning",
+        "quote": "make connections with people who didn't truly understand them",
+        "rewriteHint": "Say: 'Their only friends were readers who did not really know them.'"
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "'His state' does not appear anywhere in the poem",
+        "quote": "struggling with the phrase \"his state\"",
+        "rewriteHint": "Include 'his state' in the poem text, shown as a quotation."
+      }
+    ],
+    "mustKeep": [
+      "John Gay",
+      "Alexander Pope, disabled writer",
+      "Lord Harcourt's home in Nuneham Courtney",
+      "Sarah Drew found Pope with a hurt ankle",
+      "Pope says he loves her",
+      "Visit to Frederick Drew",
+      "Pope decides to live, not only write",
+      "Pope writes a poem",
+      "He sees Sarah hugged by John Hughes"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No long abstract reflections",
+      "Do not add new plot"
+    ],
+    "summary": "The beginning is clear B2. The later parts become abstract (loneliness, posthumous reputation, the imagined person), the time order jumps, and the poem is paraphrased in prose so that 'his state' refers to words that never appear. Simplify the reflective paragraphs and include the phrase in the poem.",
+    "checkedAt": "2026-12-30T17:04:37.946Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

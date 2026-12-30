@@ -9,12 +9,51 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 81,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Carthoris, the Prince of Helium, decides to defy Tario's orders and leave to help the Princess of Ptarth, who is in danger, after hearing a faint cry for help.",
-    "checkedAt": "2026-12-30T10:13:37.023Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "First-person speech starts with no quotation marks or speaker.",
+        "quote": "It was all that was necessary.",
+        "rewriteHint": "\"That was all we needed,\" Jav continued."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'Beyond bowshot' is a rare expression.",
+        "quote": "retreated beyond bowshot",
+        "rewriteHint": "moved too far away for our arrows"
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 36,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Jav created the plan",
+      "Torquasians use rifles",
+      "Jav is second in command to Tario",
+      "Tario is jealous of Jav",
+      "Carthoris worries about Thuvia",
+      "Tario ordered Carthoris to stay",
+      "Carthoris remembers Jav's secret hint",
+      "a woman cries for help",
+      "Carthoris rushes out with his sword"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new plot events"
+    ],
+    "summary": "Clear B2 narration and dialogue. Only the opening, which continues Jav's speech without quotation marks, may confuse readers. Leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:38.155Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

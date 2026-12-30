@@ -14,12 +14,50 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 80,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Alexander Pope falls in love with a beautiful milkmaid named Sarah, and plans to marry her, despite his friends' disapproval of his choice.",
-    "checkedAt": "2026-12-30T15:36:54.859Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Sarcasm with rare words",
+        "quote": "the dandies from Oxford, with their long legs and smirking faces",
+        "rewriteHint": "Say: 'those fashionable young men from Oxford would all love you.'"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "'Gentry' is a rare word",
+        "quote": "You gentry are always talking about love",
+        "rewriteHint": "Say 'You rich people'."
+      }
+    ],
+    "mustKeep": [
+      "The brown country girl, Sarah",
+      "Alexander Pope, sickly and hunched",
+      "The pastorelle conversation",
+      "Pope lets her leave",
+      "He plans to ask her father",
+      "John Gay arrives",
+      "Gay thinks marrying a milkmaid is poor judgment",
+      "Pope says 'I love her'"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Do not change the plot"
+    ],
+    "summary": "Clear, natural B2 dialogue and narrative. A few items (pastorelle, gentry, the sarcastic remark about beef-eating gentlemen) are harder but understandable. Only small simplifications are needed.",
+    "checkedAt": "2026-12-30T17:04:37.945Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

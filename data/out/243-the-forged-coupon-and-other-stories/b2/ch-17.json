@@ -14,12 +14,53 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 85,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Fedor Mihailovich, the president of the local Income Tax Department, scolds his 15-year-old son for asking for more money, leading to a tense and emotional confrontation.",
-    "checkedAt": "2026-12-30T16:18:29.160Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'minute' in this sense is rare and confusing",
+        "quote": "a ridiculous minute from the Governor",
+        "rewriteHint": "a ridiculous official note from the Governor"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Old-fashioned expression",
+        "quote": "Be off, you silly boy!",
+        "rewriteHint": "Go away, you silly boy!"
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "'writing books' is confusing here",
+        "quote": "studying his grammar and writing books",
+        "rewriteHint": "studying his grammar and doing exercises in his notebooks"
+      },
+      {
+        "index": 50,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Fedor Mihailovich Smokovnikov",
+      "the Governor's note suggesting he is corrupt",
+      "15-year-old son asks for money in advance",
+      "coupon for 2 roubles 50 kopeks plus 50 kopeks",
+      "son owes money to a friend, Petia Grouchetsky",
+      "father shouts at the son",
+      "silent dinner",
+      "son smokes and feels hatred for his father"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new idioms"
+    ],
+    "summary": "Natural, clear narrative at B2. Only a few points are confusing: 'a ridiculous minute' (meaning an official note), 'writing books', and the old expression 'Be off'. Leave everything else alone.",
+    "checkedAt": "2026-12-30T17:04:37.813Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

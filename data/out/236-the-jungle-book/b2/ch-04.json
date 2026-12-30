@@ -14,12 +14,53 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 55,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The wolf pack decides to accept Mowgli as one of their own after Bagheera offers a freshly killed bull in exchange for the cub's life.",
-    "checkedAt": "2026-12-30T10:51:37.690Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "These are Baloo's words, but Akela says them and asks the question himself.",
+        "quote": "Akela asked, \"Is this a man's cub? I speak on behalf",
+        "rewriteHint": "Say 'Baloo said, \"The man's cub? I speak for the man's cub.\"'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Asks permission after already speaking, with no clear request.",
+        "quote": "I'm asking for your permission",
+        "rewriteHint": "Say 'May I speak?' before Bagheera's explanation."
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "'Completely absorbed' is slightly formal.",
+        "quote": "still completely absorbed in the pebbles",
+        "rewriteHint": "Say 'still busy playing with the pebbles'."
+      }
+    ],
+    "mustKeep": [
+      "Baloo speaks for the man's cub",
+      "Akela asks for a second voice",
+      "Bagheera the black panther",
+      "Bagheera offers a freshly killed bull",
+      "The wolves accept",
+      "Mowgli plays with pebbles",
+      "Akela and Bagheera talk about the future",
+      "Mowgli joins the Seeonee Pack"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "The language is B2, but the opening gives Baloo's speech to Akela, so the whole scene is incoherent. Also Bagheera asks permission only after speaking. Fix the speakers and order; leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.734Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

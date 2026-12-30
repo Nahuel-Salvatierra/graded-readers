@@ -9,12 +9,64 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 58,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "David Wilson, a scientist, observes and takes fingerprints of Roxy, a slave, and her two children, who are both five months old, as part of his research.",
-    "checkedAt": "2026-12-30T11:52:31.723Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'31 parts white' makes no sense without the total.",
+        "quote": "She had a child who was 31 parts white",
+        "rewriteHint": "Say: Only one of her child's thirty-two great-great-great-grandparents was black."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Illogical: the point is that the father can tell them apart only by clothes.",
+        "quote": "but even the father of the white child could tell them apart",
+        "rewriteHint": "Say: The white child's father could tell them apart only by their clothes."
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "Roxy's answer contradicts itself and cannot be understood.",
+        "quote": "one of them isn't just a black child",
+        "rewriteHint": "Say: Thank you. Mine is a fine little boy too, even if he is black."
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "Odd and confusing to group slaves with animals without showing irony.",
+        "quote": "He treated his slaves and other animals with kindness",
+        "rewriteHint": "Say: He was usually kind to his slaves."
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "Contradiction: three servants, then four people are listed.",
+        "quote": "There were three of them, including Roxy",
+        "rewriteHint": "Say: There were four of them: Roxy, a man, a woman and a 12-year-old boy."
+      }
+    ],
+    "mustKeep": [
+      "Roxy, a slave who looks white",
+      "babies Thomas à Becket Driscoll and Valet de Chambre (Chambers)",
+      "only their clothes tell them apart",
+      "Wilson takes fingerprints of Roxy and both babies",
+      "again on September 3rd",
+      "September 4th: money is missing",
+      "Mr. Driscoll threatens to sell the thief"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no contradictions",
+      "explain racial rules simply",
+      "no idioms"
+    ],
+    "summary": "Most sentences are easy enough, but several ideas are confusing or contradictory: the racial fraction, Roxy's answer about the babies, how the babies are told apart and the number of servants. Fix these; keep the clear descriptions and the fingerprint scene.",
+    "checkedAt": "2026-12-30T17:04:37.526Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

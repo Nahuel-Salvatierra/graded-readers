@@ -18,12 +18,57 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 77,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Tom plans to rob his uncle's safe but his plan goes awry when he is caught and kills his uncle in a struggle.",
-    "checkedAt": "2026-12-30T12:36:50.345Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "'benefactor' is a harder word.",
+        "quote": "his eyes fixed on his benefactor's face",
+        "rewriteHint": "his eyes fixed on the old man's face"
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "'stair-foot' is unusual.",
+        "quote": "Tom jumped for the stair-foot",
+        "rewriteHint": "Tom jumped to the bottom of the stairs"
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "Buttoning a hat under a coat makes no sense.",
+        "quote": "putting on his coat and buttoning his hat under it",
+        "rewriteHint": "putting on his coat and hiding his hat under it"
+      }
+    ],
+    "mustKeep": [
+      "Tom prepares the girl's clothes and blackens his face",
+      "He plans to steal the safe key",
+      "He takes the Indian knife",
+      "The Judge is asleep on the sofa with the cash-box",
+      "The Judge wakes and grabs Tom",
+      "Tom stabs him",
+      "He drops the notes and the knife",
+      "The twins rush in and stand by the body",
+      "Tom leaves by the back stairs in disguise",
+      "Mrs. Pratt and neighbours arrive"
+    ],
+    "doNot": [
+      "Do not lengthen sentences",
+      "No new idioms",
+      "Do not soften or change the murder",
+      "Do not add events"
+    ],
+    "summary": "A clear and exciting chapter at B2 level. Only small fixes are needed: the odd phrase about buttoning the hat under the coat, 'stair-foot', 'benefactor' and the very long sentences in the escape paragraphs. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.583Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

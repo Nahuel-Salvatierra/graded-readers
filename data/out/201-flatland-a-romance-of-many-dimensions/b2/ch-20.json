@@ -14,12 +14,58 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The Circles, who rule Flatland, restored balance by killing off excess population and abolishing Colour, which was previously used by the lower classes.",
-    "checkedAt": "2026-12-30T05:58:27.664Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'Spared' means not killed, so the sentence contradicts itself.",
+        "quote": "They spared the Working Men, but killed off",
+        "rewriteHint": "'They did not destroy all the Working Men, but they killed many of them.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Very long sentence with several causes at the end.",
+        "quote": "thoroughly cleaned up of the excess population",
+        "rewriteHint": "Split into two or three short sentences."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'Possessed it was prohibited from doing so' is nonsense.",
+        "quote": "anyone who possessed it was prohibited from doing so",
+        "rewriteHint": "'and nobody was allowed to own it'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Circles use their victory",
+      "irregular Triangles tried without measurement",
+      "excess population removed",
+      "Colour abolished and banned",
+      "only the Chief Circle knows how to make it",
+      "one factory, workers replaced yearly",
+      "move on to the discovery of Space",
+      "Circles or Priests control everything"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not add violent detail"
+    ],
+    "summary": "Generally clear B2 with a good structure. Two sentences do not make sense (workers 'spared' but killed; people with Colour 'prohibited from doing so') and the first paragraph has a very long sentence. Fix these and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.705Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

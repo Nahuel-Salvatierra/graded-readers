@@ -9,12 +9,52 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 82,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Wilson examines Luigi's palm and discovers a prediction that Luigi had killed someone, which Luigi reveals was a heroic act to save his brother's life.",
-    "checkedAt": "2026-12-30T12:13:14.563Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Old-fashioned exclamation.",
+        "quote": "Great Scott!",
+        "rewriteHint": "Say: Good heavens!"
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "Slightly unclear idea.",
+        "quote": "A person's own hand can be their greatest enemy",
+        "rewriteHint": "Say: Our own hands can betray our secrets."
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "Wrong idea: Luigi did not give up his life.",
+        "quote": "Sacrificing one's own life to save a brother's",
+        "rewriteHint": "Say: Risking your life to save your brother is heroic."
+      }
+    ],
+    "mustKeep": [
+      "Wilson reads Luigi's palm",
+      "he describes personality and past",
+      "he hesitates about a sensitive matter",
+      "prediction: Luigi would kill a person, and it happened",
+      "Tom is shocked",
+      "Angelo says Luigi did it to save him",
+      "Luigi says it was also self-preservation"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new idioms"
+    ],
+    "summary": "Clear, dramatic and well-ordered B2 text with accessible dialogue. Only a few small wording points; leave the rest unchanged.",
+    "checkedAt": "2026-12-30T17:04:37.554Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

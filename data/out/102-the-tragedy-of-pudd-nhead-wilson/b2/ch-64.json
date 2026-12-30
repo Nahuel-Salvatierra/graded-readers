@@ -14,12 +14,55 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 82,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The detective re-examines fingerprints and becomes puzzled, but then suddenly remembers a crucial piece of information from a dream.",
-    "checkedAt": "2026-12-30T12:41:38.523Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'swig' is informal and less common.",
+        "quote": "He took a swig of cold whisky",
+        "rewriteHint": "He drank some cold whisky"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "It is unclear why his eye would see the difference without comparing.",
+        "quote": "He didn't need to - his trained eye would spot the difference.",
+        "rewriteHint": "He didn't need to - he already knew from experience that they matched or not."
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'slept fitfully' is above B2.",
+        "quote": "He slept fitfully for an hour",
+        "rewriteHint": "He slept badly for an hour"
+      }
+    ],
+    "mustKeep": [
+      "Wilson drinks whisky and returns to work",
+      "Tom's prints on Roxy's glass",
+      "Tom's prints at age twelve and at seven months",
+      "The baby's prints do not match",
+      "Wilson takes two more glass plates",
+      "He sleeps for an hour and has a dream",
+      "Wilson discovers the truth",
+      "No one has suspected it for 23 years"
+    ],
+    "doNot": [
+      "Do not lengthen sentences",
+      "Do not reveal the secret",
+      "No idioms",
+      "Do not add events"
+    ],
+    "summary": "Clear, well-paced B2 narrative. Only small optional changes: 'swig', 'stumped' and 'slept fitfully' are a bit harder, and the opening remark about not comparing the prints could be made clearer. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.590Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

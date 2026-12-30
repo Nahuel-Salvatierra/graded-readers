@@ -14,12 +14,85 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 48,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator, a Flatlander, visits the King of Lineland, a two-dimensional world, to teach him about higher dimensions, but their conversation ends in chaos.",
-    "checkedAt": "2026-12-30T06:02:57.529Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Confusing: it says the body was 'still invisible, as I had been for a while' while he stands in front of the King.",
+        "quote": "my body still invisible, as I had been for a while",
+        "rewriteHint": "Say 'I stood outside Lineland, where the King could not see me.'"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Making a drawing of himself makes no sense in this scene.",
+        "quote": "I had made a long, detailed drawing of myself",
+        "rewriteHint": "Replace with 'I had described everything in detail.'"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'Line beyond the one my senses show me' is abstract and hard to follow.",
+        "quote": "a movement beyond what I experience every day",
+        "rewriteHint": "Split: 'You want me to believe in another line. I cannot see it or feel it.'"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'Pinnacle of existence' is C1 vocabulary.",
+        "quote": "the pinnacle of existence",
+        "rewriteHint": "Say 'You think you are the most perfect being.'"
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'Infer' is C1 and the sentence is long.",
+        "quote": "infer the existence of straight lines",
+        "rewriteHint": "Say 'You guess that straight lines exist, but I can see them.'"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'Not a big deal' is an idiom used in an odd way.",
+        "quote": "I'm not a big deal among the nobles",
+        "rewriteHint": "Say 'I am not very important among the nobles.'"
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "'Cut through me diagonally' is unclear.",
+        "quote": "cut through me diagonally",
+        "rewriteHint": "Say 'as if he wanted to cut me in two.'"
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "The sentence about the sons and wife is repeated exactly.",
+        "quote": "My four sons and two grandsons had gone to their rooms",
+        "rewriteHint": "Delete the second copy."
+      }
+    ],
+    "mustKeep": [
+      "The narrator (a Square)",
+      "The King of Lineland",
+      "King demands proof in words or gestures and calls it magic",
+      "Narrator insults the King and says he is a line made of lines",
+      "The King and his subjects attack with a huge noise",
+      "Narrator wakes at the breakfast bell",
+      "Last day of the 1999th year, at home with his wife",
+      "His grandson and the lesson about 3 squared"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not repeat sentences",
+      "no idioms"
+    ],
+    "summary": "Much of the vocabulary is acceptable, but the opening is incoherent (the narrator 'made a drawing of myself' while invisible), one whole sentence is repeated, and there are some C1 words and very long sentences. Fix the opening, delete the duplicate and simplify the hard sentences.",
+    "checkedAt": "2026-12-30T17:04:37.713Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

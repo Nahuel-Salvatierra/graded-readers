@@ -14,12 +14,64 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Carthoris, Prince of Helium, and his companion Thuvia are captured by the ruler of Lothar, Tario, who accuses them of being impostors.",
-    "checkedAt": "2026-12-30T10:10:56.828Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Confusing: the people were not sitting at the front.",
+        "quote": "except for the four of them sitting at the front",
+        "rewriteHint": "except for the four of them"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "His sword was already drawn in the first sentence.",
+        "quote": "Carthoris' sword flashed out of its scabbard",
+        "rewriteHint": "Carthoris raised his sword"
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "'It was in her best interest to leave her' makes no sense.",
+        "quote": "it was in her best interest to leave her",
+        "rewriteHint": "it was best for her if he left"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'Accentuated' is formal and the phrase is long.",
+        "quote": "which was accentuated by the traditional",
+        "rewriteHint": "which the princess's armour clearly showed"
+      },
+      {
+        "index": 15,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Carthoris, Prince of Helium",
+      "Thuvia, Princess of Ptarth",
+      "Jav",
+      "Tario, the last jeddak",
+      "phantom archers appear and vanish",
+      "Carthoris's sword strikes nothing",
+      "Carthoris refuses to crawl",
+      "Tario notices Thuvia is a woman",
+      "Jav takes Carthoris away",
+      "Thuvia looks at him with contempt",
+      "Jav doubts Carthoris is real"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Mostly clear B2 narration and dialogue. Fix a few confusing sentences: the four people 'sitting at the front', the illogical 'leave her', and the repeated drawing of the sword. Leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:38.151Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

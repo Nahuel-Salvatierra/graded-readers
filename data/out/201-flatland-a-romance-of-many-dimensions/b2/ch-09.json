@@ -9,12 +9,58 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 65,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "In Flatland, people identify one another using hearing, feeling, or a formal introduction, as visual recognition is impossible due to their two-dimensional nature.",
-    "checkedAt": "2026-12-30T05:52:51.398Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "The quoted introduction has no 'feel' in it, so it does not show the custom.",
+        "quote": "Allow me to introduce you to my friend",
+        "rewriteHint": "'Allow me to ask you to feel and be felt by my friend Mr. So-and-so.'"
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "Refers to a phrase that never appeared, and the 'short' form is the same as before.",
+        "quote": "the phrase \"be felt by\" is dropped",
+        "rewriteHint": "After fixing the long formula, give the short one: 'Let me ask you to feel Mr. So-and-so.'"
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "The special meaning of 'to feel' is very hard to follow.",
+        "quote": "to recommend for the purpose of feeling and being felt",
+        "rewriteHint": "'They use \"to feel\" to mean \"to introduce two people so that they can feel each other\".'"
+      }
+    ],
+    "mustKeep": [
+      "women have no chance to improve their status",
+      "three methods of recognition",
+      "hearing for the lower classes",
+      "voices can be faked",
+      "feeling as the second method",
+      "formal introduction with feeling",
+      "shorter slang forms among young and upper classes",
+      "'let me feel Mr. Jones'"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not remove the feeling formulas"
+    ],
+    "summary": "The first part is good B2, but the last paragraphs about introductions do not make sense: they say the phrase 'be felt by' is dropped although it never appeared, and the short version is the same as the first one. Rewrite the introduction formulas so each step is visibly different.",
+    "checkedAt": "2026-12-30T17:04:37.692Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

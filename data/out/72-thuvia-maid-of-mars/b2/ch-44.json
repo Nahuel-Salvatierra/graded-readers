@@ -14,12 +14,65 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Carthoris and Kar Komak, two captives, are rescued by a group of archers who arrive just in time to distract their ape captors and save them from being killed.",
-    "checkedAt": "2026-12-30T10:26:25.759Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Very confusing: attackers 'moving on the chain'.",
+        "quote": "moving back and forth on the chain that held him",
+        "rewriteHint": "Some attackers pulled the chain until it broke."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Contradictory explanation of the hairy chests.",
+        "quote": "unsure about the identity of his attackers earlier because",
+        "rewriteHint": "He had been confused because they wore strips of hairy skin like green warriors' harnesses."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "It is strange that Kar Komak says these people killed 'their god, Komal'.",
+        "quote": "killed their god, Komal",
+        "rewriteHint": "killed the great banth, Komal"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Carthoris did not point at anything.",
+        "quote": "in the direction Carthoris was pointing",
+        "rewriteHint": "Kar Komak looked up and saw a huge ape"
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "'The demon' does not exist in the scene.",
+        "quote": "He was joined by the apes and the demon",
+        "rewriteHint": "The apes also turned and stared towards the noise."
+      }
+    ],
+    "mustKeep": [
+      "Carthoris",
+      "Kar Komak",
+      "great white apes",
+      "apes wear strips of hide like harnesses",
+      "the red girl was taken away in a ship",
+      "an ape approaches with a club",
+      "Carthoris asks Kar Komak to create archers",
+      "phantom archers attack the apes"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "keep events logical",
+      "no idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Several sentences make no sense: attackers moving on the chain, the reason for not recognising the apes, a gesture that never happened and a 'demon' that appears from nowhere. Fix these; keep the dialogue with Kar Komak.",
+    "checkedAt": "2026-12-30T17:04:38.168Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

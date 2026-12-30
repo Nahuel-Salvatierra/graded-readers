@@ -18,12 +18,85 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 30,
+    "verdict": "fail",
     "passesUsed": 1,
-    "summary": "Tony is accused of writing secretly to Polixena, the Senator's daughter, who is engaged to marry the Marquess Zanipolo.",
-    "checkedAt": "2026-12-30T08:29:09.468Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Wrong person: they should react to seeing Tony.",
+        "quote": "As soon as they saw the Senator, they all grabbed their swords",
+        "rewriteHint": "As soon as they saw Tony, they took hold of their swords and shouted."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Roles are reversed: the Count is speaking to Tony, who has no daughter.",
+        "quote": "Your grievance against Tony is that he's been caught",
+        "rewriteHint": "\"The Senator is angry because you were caught writing secretly to his daughter,\" the Count said."
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "'You're not happy about it' is addressed to the wrong person.",
+        "quote": "and you're not happy about it",
+        "rewriteHint": "and so her father is very angry"
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "The logic of the reply is unclear.",
+        "quote": "it's Polixena's problem, not mine",
+        "rewriteHint": "\"I have done nothing wrong. She said herself that she had never seen me before.\""
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "The meaning of 'excuse' here is unclear.",
+        "quote": "we don't use a lady's reputation as an excuse",
+        "rewriteHint": "In Venice, a man does not defend himself by blaming a lady."
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "Formal and unclear.",
+        "quote": "how to behave in matters of etiquette",
+        "rewriteHint": "how we should behave"
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "Wrong speaker: these words belong to Tony, not the Count.",
+        "quote": "\"I assumed,\" said the Count, \"that men of good sense",
+        "rewriteHint": "\"I thought,\" said Tony, \"that sensible men behave the same way everywhere.\""
+      },
+      {
+        "index": 47,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The Senator enters with six nobles",
+      "Polixena is crying",
+      "Count Rialto translates",
+      "The Senator accuses Tony of writing secretly to Polixena",
+      "She is engaged to Marquess Zanipolo",
+      "The Marquess rejects her",
+      "Tony says they have never met",
+      "Tony swears the letter does not harm her honour",
+      "The Count asks Tony to show the letter to her father"
+    ],
+    "doNot": [
+      "Do not change who speaks",
+      "Do not lengthen OK sentences",
+      "No formal legal language",
+      "Do not add new events"
+    ],
+    "summary": "The plot cannot be followed. The men get angry when they see the Senator (it should be Tony), the Count speaks to Tony as if Tony were the Senator ('your daughter'), and Tony's final speech is given to the Count. Rewrite the dialogue with the correct speakers and pronouns, and simplify formal words.",
+    "checkedAt": "2026-12-30T17:04:38.078Z",
+    "judgeModel": "claude-sonnet-5-6",
+    "failCount": 1,
     "rewriteCount": 1
   }
 }

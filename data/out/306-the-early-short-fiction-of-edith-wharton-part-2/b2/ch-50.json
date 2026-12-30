@@ -9,12 +9,105 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 58,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A woman, struggling to cope with her emotions and a difficult situation, tries to regain control and make sense of her life.",
-    "checkedAt": "2026-12-30T08:54:26.701Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "The front door closed only recently, so 'a long time ago' is confusing.",
+        "quote": "the sound of the front door closing a long time ago",
+        "rewriteHint": "Say she remembered hearing the front door close, and it seemed long ago."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Unclear sentence.",
+        "quote": "was it a dinner at home or out?",
+        "rewriteHint": "She could not remember if they were eating at home or going out."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Repeats the earlier 'like a joke' and does not make clear sense.",
+        "quote": "But \"her room\" felt like a joke.",
+        "rewriteHint": "But the words 'her room' now seemed strange to her."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Contradicts the feeling that she was away; she has not left the house.",
+        "quote": "in the short time she'd been away",
+        "rewriteHint": "in the last few hours"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Confusing: the previous text is about her husband leaving, not her wanting to leave him.",
+        "quote": "if she wanted to break free from her relationship with Westall",
+        "rewriteHint": "Say clearly that she once used this idea to leave her first husband."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Unclear and seems to contradict her belief in freedom.",
+        "quote": "she could use the law to keep Westall tied to her",
+        "rewriteHint": "She had thought that marriage would keep Westall with her."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Vague image that adds no meaning.",
+        "quote": "she'd built a machine that was now running out of control",
+        "rewriteHint": "Her own ideas were now working against her."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Illogical: glass and metal and staring objects are unclear.",
+        "quote": "Everything seemed to be staring at her.",
+        "rewriteHint": "She felt that everyone could see her."
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "She pays the driver here and then goes back to pay him again.",
+        "quote": "She took a dollar out of her purse and handed it to him.",
+        "rewriteHint": "Delete this payment and keep only the later one."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'Hansom' is rare and the text also calls it a taxi.",
+        "quote": "The hansom rattled up Fifth Avenue",
+        "rewriteHint": "The cab moved noisily up Fifth Avenue"
+      }
+    ],
+    "mustKeep": [
+      "Julia",
+      "Westall, who has left her",
+      "Julia feels numb in her own house",
+      "The clock strikes ten and eleven",
+      "Julia goes upstairs",
+      "She realises she is trapped by her own ideas about freedom",
+      "She goes to Mrs. Van Sideren's house to warn the girl",
+      "The ladies are out",
+      "She walks alone into the crowds of Broadway"
+    ],
+    "doNot": [
+      "do not repeat the same idea",
+      "do not add new metaphors",
+      "do not lengthen OK sentences",
+      "no vague abstract paragraphs"
+    ],
+    "summary": "Vocabulary is mostly B2, but the text has contradictions and confusing logic. The taxi payment happens twice. The middle paragraphs are vague, repetitive and unclear about which husband and which law Julia means. Make those parts short and concrete; keep the clear opening and street scenes.",
+    "checkedAt": "2026-12-30T17:04:38.105Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

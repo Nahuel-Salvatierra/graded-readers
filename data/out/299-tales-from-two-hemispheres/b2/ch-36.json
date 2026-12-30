@@ -9,12 +9,54 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 80,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Ralph, a young man, develops a crush on a girl named Bertha, but she disappears from his life after he returns to the country, and he later attends university.",
-    "checkedAt": "2026-12-30T14:21:28.991Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Latin names and 'ode' with 'Lalage' are unfamiliar without help.",
+        "quote": "he did enjoy reading an ode by Horace",
+        "rewriteHint": "he enjoyed a love poem by the Roman poet Horace, and changed the woman's name, Lalage, to Bertha"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Two contrast words make the logic confusing.",
+        "quote": "However, he rarely attended lectures, but he was often spotted",
+        "rewriteHint": "He rarely attended lectures, but he was often seen at the theatre."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Ralph",
+      "Bertha",
+      "The Colonel",
+      "They introduce themselves",
+      "Bertha is a farmer's daughter living in a boarding house",
+      "His father learns of the exam failure",
+      "The Colonel blames the Academy officials",
+      "Ralph returns to the country and loses touch with Bertha",
+      "He replaces 'Lalage' with Bertha in Horace's ode",
+      "He returns three years later and enters university",
+      "He is popular and often at the theatre"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "do not add idioms"
+    ],
+    "summary": "Clear B2 narrative. Minor issues: unexplained Latin references and one double contrast ('However ... but'). Leave the other sentences as they are.",
+    "checkedAt": "2026-12-30T17:04:38.016Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

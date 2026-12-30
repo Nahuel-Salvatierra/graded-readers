@@ -26,12 +26,68 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 65,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator learns that in the King's world, marriages are determined by a ritual dance where men and women with complementary voices are matched, resulting in triplets with a mix of male and female children.",
-    "checkedAt": "2026-12-30T06:01:28.837Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Says the narrator lived in this world, which is not true.",
+        "quote": "I had to live in a world",
+        "rewriteHint": "'A life limited to a single point and a straight line seemed very dull to me.'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "'Two partners' then 'a man and two women' is confusing.",
+        "quote": "gets married to two partners - a man and two women",
+        "rewriteHint": "'every marriage has three people: one man and two women'"
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Says the eye can see a straight line, which is presented as impossible although it is normal.",
+        "quote": "the human eye can see a straight line",
+        "rewriteHint": "'or that a straight line is curved'"
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "'Sing our most beautiful, rich voices' is wrong usage.",
+        "quote": "sing our most beautiful, rich voices",
+        "rewriteHint": "'sing in our most beautiful, rich voices'"
+      },
+      {
+        "index": 48,
+        "ok": false,
+        "issue": "Triplets followed by a question about twins is confusing without explanation.",
+        "quote": "Does one woman always have twins?",
+        "rewriteHint": "'So one of the two women always has twins?'"
+      }
+    ],
+    "mustKeep": [
+      "narrator finds the King's life dull",
+      "question about wives and children",
+      "marriage through sound and hearing",
+      "men have two voices",
+      "one man marries two women",
+      "weekly dance of 101 counts",
+      "children born as triplets",
+      "King's anger"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not change the numbers"
+    ],
+    "summary": "The dialogue is mostly B2 and lively, but some key facts are wrong or confusing: the narrator did not have to live in this world, marriage to 'two partners - a man and two women' is three people, and the comparison about the eye is backwards. Fix these and the quotation marks.",
+    "checkedAt": "2026-12-30T17:04:37.710Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

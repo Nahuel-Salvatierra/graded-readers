@@ -14,12 +14,64 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 86,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Mowgli, a jungle-trained boy, becomes frustrated and hungry among the mischievous and chaotic Bandar-log monkeys in their abandoned city.",
-    "checkedAt": "2026-12-30T11:03:29.485Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'Shapeless block ... idol' is somewhat hard.",
+        "quote": "a shapeless block of stone that had once been an idol",
+        "rewriteHint": "a broken block of stone that had once been a statue of a god"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Low-frequency word 'scuffling'.",
+        "quote": "cry in scuffling crowds",
+        "rewriteHint": "fight and shout in noisy groups"
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 30,
+        "ok": true
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "Repeats an earlier passage almost exactly.",
+        "quote": "The monkeys started calling out again",
+        "rewriteHint": "Shorten to: 'Soon the monkeys started boasting again, as they always did.'"
+      }
+    ],
+    "mustKeep": [
+      "Mowgli",
+      "Bandar-log",
+      "Baloo",
+      "the ruined palace and city",
+      "the monkeys pretend to be like men",
+      "the monkeys boast about themselves",
+      "Mowgli tries to work with vines",
+      "the monkeys fail to bring him food",
+      "Mowgli calls the Hunting Call with no answer",
+      "Mowgli decides to return to his jungle"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "do not oversimplify the descriptions"
+    ],
+    "summary": "Clear, coherent B2 text with good descriptions and a logical sequence. A few words such as 'idol', 'scuffling' and 'nook and cranny' are challenging but understandable in context. The ending repeats the earlier boasting passage almost word for word; it could be shortened, but the rest should be left alone.",
+    "checkedAt": "2026-12-30T17:04:37.746Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -18,12 +18,79 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 78,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Rikki-tikki, a young mongoose, encounters Nag, a large black cobra, and Nagaina, his mate, in the garden and engages in a fierce battle.",
-    "checkedAt": "2026-12-30T11:26:05.806Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Rare words.",
+        "quote": "He scampered up and down the garden",
+        "rewriteHint": "He ran up and down the garden"
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'Stopped balancing' means the opposite of the intended meaning.",
+        "quote": "he stopped balancing in the wind",
+        "rewriteHint": "he stopped and swayed gently in the wind"
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "'Hook-and-eye fastening' is obscure.",
+        "quote": "like a hook-and-eye fastening",
+        "rewriteHint": "It looked like a small metal clip for closing clothes."
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "'Fledglings' is rare.",
+        "quote": "eating fledglings from nests",
+        "rewriteHint": "eating baby birds from their nests"
+      },
+      {
+        "index": 62,
+        "ok": false,
+        "issue": "'Haunches' is rare.",
+        "quote": "sat back on his haunches",
+        "rewriteHint": "sat back on his back legs"
+      },
+      {
+        "index": 67,
+        "ok": false,
+        "issue": "It was Nagaina who struck, not Nag, so this is confusing.",
+        "quote": "Since Nag had missed its strike",
+        "rewriteHint": "Delete this clause or say 'Since Nagaina had missed him'."
+      },
+      {
+        "index": 41,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Rikki-tikki",
+      "Darzee and his wife",
+      "Nag",
+      "Nagaina",
+      "Teddy",
+      "a baby bird was eaten by Nag",
+      "Nag shows his hood",
+      "Darzee warns Rikki-tikki",
+      "Nagaina attacks from behind",
+      "Rikki bites her but not hard enough",
+      "snakes disappear into the grass",
+      "Teddy comes to pet Rikki"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "replace rare words"
+    ],
+    "summary": "An engaging and mostly clear B2 chapter. A few rare words, one wrong phrase about Nag 'stopped balancing' and confusion about which cobra struck need fixing. Leave the dialogue and the rest of the narration.",
+    "checkedAt": "2026-12-30T17:04:37.772Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

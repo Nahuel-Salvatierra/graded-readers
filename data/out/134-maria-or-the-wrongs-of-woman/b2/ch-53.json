@@ -14,12 +14,80 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 55,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator, a woman with a baby, is kidnapped by a maid who puts her to sleep and then steals her baby, leading to a series of terrifying events.",
-    "checkedAt": "2026-12-30T09:43:16.625Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Contradiction: the uncle is dead",
+        "quote": "I was able to persuade him to leave her £2,000",
+        "rewriteHint": "I was able to arrange for her to receive £2,000."
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Uncommon word",
+        "quote": "old enough to be weaned",
+        "rewriteHint": "old enough to stop drinking my milk"
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "Uses 'they' and 'them' for the baby, unlike elsewhere",
+        "quote": "they would be safe once we were on the boat",
+        "rewriteHint": "she would be safe"
+      },
+      {
+        "index": 53,
+        "ok": false,
+        "issue": "Unclear who 'the conductor' is",
+        "quote": "jump out of the conductor's arms",
+        "rewriteHint": "jump out of the man's arms"
+      },
+      {
+        "index": 56,
+        "ok": false,
+        "issue": "Uncommon word",
+        "quote": "from one of the recesses",
+        "rewriteHint": "from a dark corner"
+      },
+      {
+        "index": 65,
+        "ok": false,
+        "issue": "Repeats the previous paragraph",
+        "quote": "will be told by my mother if she ever manages to escape",
+        "rewriteHint": "Delete this paragraph."
+      },
+      {
+        "index": 67,
+        "ok": false,
+        "issue": "Sudden change of narrator with no signal",
+        "quote": "The story I'm about to tell",
+        "rewriteHint": "Start with 'Editor's note:' and say that the story was planned in three parts."
+      }
+    ],
+    "mustKeep": [
+      "She plans to go to Italy",
+      "The sister receives £2,000",
+      "The lawyer proposes reconciliation and asks for money",
+      "She offers £500",
+      "She leaves for Dover with a new maid",
+      "The maid drugs her and takes the baby",
+      "She arrives at a half-ruined mansion used as a prison",
+      "The memoirs end here",
+      "The editor's note about the fragments"
+    ],
+    "doNot": [
+      "Do not repeat paragraphs",
+      "Do not lengthen OK sentences",
+      "No idioms",
+      "Mark the editor's note clearly"
+    ],
+    "summary": "The kidnapping scene is mostly vivid and readable, but there are contradictions (persuading the dead uncle), a repeated paragraph at the end, a confusing editor's note with no introduction and some hard words. Fix these and keep the journey and the prison arrival.",
+    "checkedAt": "2026-12-30T17:04:37.655Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

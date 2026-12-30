@@ -18,12 +18,58 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A young woman, a stranger to the city, asks Jerry for directions to St. Thomas' Hospital to take her sick child, and he offers to drive her there safely.",
-    "checkedAt": "2026-12-30T13:40:22.974Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "The narrator is a horse and cannot ask Dolly a question.",
+        "quote": "\"What's wrong, Dolly?\" I asked.",
+        "rewriteHint": "\"What's wrong, Dolly?\" Jerry asked."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'blue' as a political colour is not explained; 'ragamuffin' is hard.",
+        "quote": "a little 'blue' ragamuffin",
+        "rewriteHint": "Explain that blue is the colour of one party, and use 'dirty little girl'."
+      },
+      {
+        "index": 53,
+        "ok": false,
+        "issue": "'a heavy child' sounds odd and unclear.",
+        "quote": "a young woman with a heavy child",
+        "rewriteHint": "a young woman carrying a big, heavy boy"
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 30,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Dolly is covered in mud by boys",
+      "Harry defends his sister",
+      "'blue' is a party colour",
+      "Jerry forbids election arguments",
+      "busy election day with many fares",
+      "Jerry feeds Jack and eats Polly's pie",
+      "a young mother needs to get her sick boy to St. Thomas' Hospital",
+      "Jerry offers to drive her"
+    ],
+    "doNot": [
+      "do not let the horse speak to people",
+      "do not lengthen OK sentences",
+      "no new idioms"
+    ],
+    "summary": "The vocabulary and sentences fit B2 well, but the horse narrator seems to speak to Dolly, which breaks the story's logic. A few phrases are unclear without context, especially the meaning of 'blue'. Fix those and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.887Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

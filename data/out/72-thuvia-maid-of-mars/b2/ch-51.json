@@ -14,12 +14,50 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 60,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Thuvia refuses to be intimidated by Astok, who leaves her and later plots with a naval officer to capture Vas Kor.",
-    "checkedAt": "2026-12-30T10:31:59.059Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Contradicts the previous lines and confuses the reader about where Astok is.",
+        "quote": "When Astok returned, he was gone again",
+        "rewriteHint": "Delete the sentence and write: 'Then Thuvia was alone.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'Alone for a short time' sets up a return that makes no sense.",
+        "quote": "Thuvia was alone for a short time",
+        "rewriteHint": "He left again, and this time he did not come back."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Thuvia refuses and looks towards Ptarth",
+      "Astok brings food and drink",
+      "Astok warns he will return with her executioner",
+      "Astok speaks to a naval officer half an hour later",
+      "Vas Kor has gone south to the waterway by Torquas",
+      "Hal Vas is Vas Kor's son",
+      "Astok flies off in his fastest flier"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "keep names unchanged",
+      "do not add new events"
+    ],
+    "summary": "Language level is fine for B2, but the sequence of Astok leaving and returning is incoherent: he returns and is 'gone again, this time for good' with nothing happening. Fix that paragraph; leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.175Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

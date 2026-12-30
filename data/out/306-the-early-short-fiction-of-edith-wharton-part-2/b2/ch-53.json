@@ -9,12 +9,66 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 82,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A woman visits her former lover, Arment, to forgive herself for not understanding him and to say goodbye, but Arment's reluctance to let her go is evident.",
-    "checkedAt": "2026-12-30T08:57:03.834Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Long abstract sentence that is hard to follow.",
+        "quote": "If we don't recognize the inner law of love, the obligation that comes from being loved as well as loving",
+        "rewriteHint": "Love also has its own rule: if someone loves us, we have a duty to them. If we forget this, we can hurt people."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'Deep, wordless connection' is unclear for eyes.",
+        "quote": "her eyes fixed on his with a deep, wordless connection",
+        "rewriteHint": "looking deep into his eyes without speaking"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'A sense of finality' is abstract.",
+        "quote": "feeling a sense of finality",
+        "rewriteHint": "feeling that everything was finished"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'Fall back' is unclear here.",
+        "quote": "She heard Arment fall back.",
+        "rewriteHint": "She heard Arment step back."
+      },
+      {
+        "index": 5,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Julia",
+      "John Arment",
+      "Julia says the law cannot replace the inner law of love",
+      "Westall is leaving her because he is tired",
+      "Arment admits he did not understand",
+      "Julia asks Arment to forgive her",
+      "Arment says there is nothing to forgive",
+      "They shake hands",
+      "Julia leaves and the footman lets her out"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add idioms",
+      "do not change the dialogue order"
+    ],
+    "summary": "Clear B2 dialogue with a strong ending. Only the first speech about the law and the 'inner law of love' is abstract and could be simpler, plus one or two small phrases. Leave the rest unchanged.",
+    "checkedAt": "2026-12-30T17:04:38.108Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

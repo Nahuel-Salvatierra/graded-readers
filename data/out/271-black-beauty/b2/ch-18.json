@@ -22,12 +22,66 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator, a horse named Beauty, and her master narrowly avoid disaster when a tree falls across their path and a bridge collapses, but ultimately arrive safely at home.",
-    "checkedAt": "2026-12-30T13:01:57.482Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Illogical phrase",
+        "quote": "I won't deny it, but I was terrified",
+        "rewriteHint": "I must admit that I was terrified."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Wrongly says the master is John; they are two people",
+        "quote": "My master, John, jumped out of the dog-cart",
+        "rewriteHint": "My master and John jumped out of the cart and ran to me."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'rushing to my head' can be misread",
+        "quote": "rushing to my head",
+        "rewriteHint": "running to stand by my head"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Beauty",
+      "the master",
+      "John",
+      "the fallen oak",
+      "the long way round",
+      "broken wooden bridge",
+      "Beauty refuses to cross",
+      "toll-gate man's warning",
+      "mistress's worry",
+      "James sent on Justice",
+      "supper and rest"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no extra idioms",
+      "keep first-person horse narrator"
+    ],
+    "summary": "Clear, well-paced B2 narrative. One important error confuses the master with John, and one opening phrase is illogical. Fix those and leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.846Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,65 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 57,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Mr. Sheridan confesses his love to Miss Ogle, revealing his genuine emotions and sincerity, which surprises and frightens her.",
-    "checkedAt": "2026-12-30T15:50:59.607Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Speaker is not identified",
+        "quote": "I have to admit that today's work",
+        "rewriteHint": "Add 'Mr. Sheridan said'."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Confusing question",
+        "quote": "outside of a mental hospital",
+        "rewriteHint": "Say: 'Do not say that you are worth very little.'"
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Contradicts her generosity",
+        "quote": "You, who refuse to give even a little comfort",
+        "rewriteHint": "Say: 'Will you refuse comfort only to me?'"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "Unexplained phrase and references",
+        "quote": "To the one hunger that really matters",
+        "rewriteHint": "Say: 'Love is the hunger that matters most,' and drop Aristotle and Samson."
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "Convoluted argument",
+        "quote": "she's been tested against them all",
+        "rewriteHint": "Say: 'I have known many women, so I know she is the best.'"
+      }
+    ],
+    "mustKeep": [
+      "The diamond was pawned long ago; this is a cheap copy",
+      "The constables were Eiran and two footmen",
+      "Sheridan says he has stolen her hand",
+      "The long mirror",
+      "His speech about beggars and comfort",
+      "He has loved many women before",
+      "He says 'I love you'",
+      "Miss Ogle is frightened but happy"
+    ],
+    "doNot": [
+      "Mark every speaker",
+      "No abstract reasoning",
+      "Do not lengthen OK sentences",
+      "Do not add new plot"
+    ],
+    "summary": "Vocabulary is largely B2, but speakers are not marked at the start, several sentences are illogical, and the long love speech is abstract and hard to follow. Attribute the lines, shorten the speech and remove references that are not explained.",
+    "checkedAt": "2026-12-30T17:04:37.963Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

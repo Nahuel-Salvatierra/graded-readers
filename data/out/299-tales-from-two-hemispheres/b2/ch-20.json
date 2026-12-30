@@ -9,12 +9,51 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 80,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The families of Bjarne Blakstad and Hedin Ullern have a long-standing feud, but its origins have been forgotten and their interactions are now tense but polite.",
-    "checkedAt": "2026-12-30T14:09:06.748Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "repetitive description",
+        "quote": "He had a large, clean-shaven face",
+        "rewriteHint": "Join it with the previous sentence without repeating 'face'."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "rare word",
+        "quote": "His breeches were fastened",
+        "rewriteHint": "Say: His short trousers were fastened."
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 41,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Bjarne Blakstad",
+      "Hedin Ullern",
+      "The family feud",
+      "The church greeting",
+      "The old quarrel about guns in church",
+      "Thorgerda and their son Halvard",
+      "Brita and Grimhild",
+      "Brita is called Glitter-Brita",
+      "The bridal crown"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Well-structured B2 narrative. A few less common words and some repetition could be eased.",
+    "checkedAt": "2026-12-30T17:04:37.999Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

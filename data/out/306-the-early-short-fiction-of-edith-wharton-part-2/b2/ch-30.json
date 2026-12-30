@@ -14,12 +14,67 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The Lunch Club members, particularly Mrs. Plinth and Mrs. Leveret, are anxious about discussing a new book, \"The Wings of Death\", at their meeting.",
-    "checkedAt": "2026-12-30T08:35:55.243Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Comparison with customs is hard to follow.",
+        "quote": "like being searched for hidden goods at customs",
+        "rewriteHint": "like having her bags searched at a border"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Conflicts with the next sentences.",
+        "quote": "Mrs. Leveret arrived early at Mrs. Ballinger's house",
+        "rewriteHint": "Choose one: she arrives early, or she is late."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Contradicts 'arrived early'.",
+        "quote": "because she was running late for the Lunch Club",
+        "rewriteHint": "Mrs. Leveret was nervous before the Lunch Club."
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "Archaic Bible English without explanation.",
+        "quote": "Canst thou draw out Leviathan with a hook?",
+        "rewriteHint": "Keep the quote but add that it asks if you can catch a sea monster with a hook."
+      },
+      {
+        "index": 27,
+        "ok": true
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "The metaphor is unclear.",
+        "quote": "the captain was telling her that there was no danger",
+        "rewriteHint": "She felt as nervous as a passenger on a ship in a storm."
+      }
+    ],
+    "mustKeep": [
+      "Mrs. Plinth dislikes giving her opinion",
+      "Mrs. Roby does not fit the group",
+      "Mrs. Leveret's book 'Appropriate Allusions'",
+      "The Leviathan quote",
+      "Mrs. Ballinger chooses the Book of the Day",
+      "Her table shows many different books",
+      "Miss Van Vluyck arrives"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No new references",
+      "Do not change the plot"
+    ],
+    "summary": "Much of the text is good B2, but Mrs. Leveret 'arrived early' and then is 'running late', which confuses the reader. There are also an archaic Bible quote and a few references without context. Fix the contradiction, gloss the quote and leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.085Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

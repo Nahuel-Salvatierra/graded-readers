@@ -14,12 +14,42 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 77,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Leo Tolstoy, despite his inner isolation, became a spiritual leader who sought to understand and share love, humility, and hard work with others.",
-    "checkedAt": "2026-12-30T16:13:40.977Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Unclear without context",
+        "quote": "We shouldn't all go to meet each other",
+        "rewriteHint": "Say 'We should not look for truth only in groups'."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "loneliness",
+      "visitors to Yasnaya Polyana",
+      "love first",
+      "the temple image",
+      "Soutaev",
+      "faith, love and hard work",
+      "Father Serge",
+      "Chertkov"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Clear, well-organised B2 prose with some abstract ideas. Only minor wording could be simplified.",
+    "checkedAt": "2026-12-30T17:04:37.808Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

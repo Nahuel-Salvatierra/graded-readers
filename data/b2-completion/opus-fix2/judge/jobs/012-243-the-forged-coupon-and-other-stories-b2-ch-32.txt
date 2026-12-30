@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 1 (16/19)
+
+TEXT:
+"This all comes from weakness of spirit and a lack of knowledge," said the bishop. "You are an educated man, and I rely on you. Go to the village, call the people of the church together, and convince them of their mistake."
+
+"If Your Grace wishes me to go, and gives me your blessing, I'll do my best," Father Missael replied. He was very pleased with the task. He was always glad of a chance to show how strong his faith was. When he tried to convince others, he was mainly trying to convince himself that he truly believed.
+
+"Do your best. I'm very worried about my people," said the bishop, slowly taking a cup in his soft white hands from the servant who had brought in the tea.
+
+"Why is there only one kind of jam? Bring another," he told the servant. Then he turned to Father Missael again. "I'm really very worried," he went on.
+
+Father Missael wanted to prove how dedicated he was. But he was not a rich man, so he asked for money to pay for his journey. He was also afraid that the rough villagers might be unfriendly to him. So he asked the bishop to get him an order from the governor of the province, so that the local police would help him if necessary.
+
+The bishop agreed, and Missael got ready with the help of his servant and his cook. They gave him a case full of wine and a basket of food, as he was going to such a lonely place. With everything he needed, he set off for the village, and he enjoyed feeling that his task was important. All his doubts about his faith disappeared, and he was now fully convinced that it was real.
+
+He did not think about the true reasons for his beliefs, because he simply accepted them as facts. Instead, he thought about the arguments that people used against the Church's forms of worship.
+
+The village priest and his wife received Father Missael with great respect. The day after he arrived, the villagers were invited to come to the church. Missael wore a new silk robe with a large cross on his chest, and his long hair was carefully combed. He stood high above the people, with the village priest beside him. The priest's helpers and the choir stood a little way behind, and police officers guarded the side entrances. The dissenters, the people who had turned away from the Church, also came, in their dirty sheepskin coats.
+
+After the service, Missael gave a sermon. He told the dissenters to return to the Church, their mother, and threatened them with the pains of hell if they didn't. He promised full forgiveness to those who were sorry.
+
+At first, the dissenters remained silent. But when they were asked questions, they answered. They said that their main reason for leaving was that the Church worshipped gods made of wood. The Bible did not order this, they said. In fact, it was against it.
+
+Missael asked if they really thought that the holy icons, the religious pictures in the church, were just pieces of wood.
+
+"Just look at the back of any icon you choose," Chouev answered, "and you'll see what they're made of."
+
+When they were asked why they had turned against the priests, they answered with words from the Bible: "You received it for free, so you must give it to others for free." But the priests, they said, wanted payment for the sacraments, the holy ceremonies of the Church.
+
+Missael kept trying to argue with them, using the Bible. But the tailor and Ivan Chouev calmly and firmly disagreed, and used the Bible too, because they knew it extremely well.
+
+Missael became angry and threatened them with punishment by the authorities. They simply replied that Jesus had said, "They have persecuted me, so they will persecute you too."
+
+The discussion led to nothing, and everything would have been fine if Father Missael had not preached again at the service the next day. This time, he strongly attacked the wicked people who were leading believers away from the Church, and he said that they deserved the worst punishment.
+
+As the peasants came out of the church, they began to discuss whether they should teach the dissenters a lesson for disturbing the community. That same day, Missael was having dinner at the village priest's house with the police inspector. Just as he was enjoying some salmon and other fish, violent trouble broke out in the village. A crowd of peasants had gone to Chouev's cottage, and they were waiting for the dissenters to come out so that they could beat them.
+
+There were about twenty dissenters, men and women, in the cottage. Missael's sermon and the threats of the peasants had made them angry, in a way that they had never felt before. It was almost evening, and the women had to go and milk the cows, but the peasants were still standing at the door, waiting.

@@ -22,12 +22,61 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Maria observes the people in the place where she is trapped, reflecting on the destructive power of human emotions and the devastating effects of weakness and chaos.",
-    "checkedAt": "2026-12-30T09:03:45.312Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Long abstract question.",
+        "quote": "What's the point of looking at a damaged column",
+        "rewriteHint": "Say 'Ruined buildings are less sad than ruined minds'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Modern idiom that does not fit the story.",
+        "quote": "it's like a ticking time bomb",
+        "rewriteHint": "Say 'they can become dangerous at any moment'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Sudden change to present tense.",
+        "quote": "Maria is allowed to walk with Jemima",
+        "rewriteHint": "Say 'Maria was allowed to walk'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'palpable' is above B2.",
+        "quote": "fills Maria's heart is palpable",
+        "rewriteHint": "Say 'is very strong'."
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Maria watches other patients from her window",
+      "thoughts on the ruin of human minds",
+      "evening walks with Jemima if she stays quiet",
+      "six weeks have passed",
+      "Jemima seems to hold something back",
+      "Jemima brings books from the guard of the man next door",
+      "Maria feels sympathy for the unknown owner"
+    ],
+    "doNot": [
+      "do not add new plot events",
+      "do not lengthen OK sentences",
+      "no modern idioms",
+      "keep past tense"
+    ],
+    "summary": "Understandable and largely suited to strong B2 readers. A few abstract sentences, advanced words and one idiom could be simplified, and the tense shifts to the present in the middle. Leave the book delivery scene as it is.",
+    "checkedAt": "2026-12-30T17:04:37.606Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

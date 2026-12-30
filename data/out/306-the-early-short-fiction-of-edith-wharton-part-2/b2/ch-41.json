@@ -9,12 +9,67 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 75,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator discovers that Jack, a wealthy and charming man, has abandoned his life as an artist, but a small sketch of a donkey on his wall hints at a deeper story.",
-    "checkedAt": "2026-12-30T08:46:27.239Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Very long, heavily layered sentence.",
+        "quote": "As he stood there, his hands in the pockets of his velvety coat",
+        "rewriteHint": "Split into two or three sentences."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Idiom and abstract word.",
+        "quote": "my diagnosis hit a snag",
+        "rewriteHint": "I realised my idea about him might be wrong."
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'Knick-knacks' is above B2.",
+        "quote": "no knick-knacks",
+        "rewriteHint": "no small ornaments"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'Dabble' is above B2.",
+        "quote": "Don't you ever dabble in painting anymore?",
+        "rewriteHint": "Don't you ever paint a little now?"
+      },
+      {
+        "index": 31,
+        "ok": true
+      },
+      {
+        "index": 37,
+        "ok": false,
+        "issue": "'Recluse' is above B2.",
+        "quote": "such a stubborn recluse",
+        "rewriteHint": "a man who always stayed away from people"
+      }
+    ],
+    "mustKeep": [
+      "Jack shows off his house",
+      "His plain private room, not a studio",
+      "He says he never paints now",
+      "The sketch of a donkey by Stroud",
+      "Mrs. Stroud gave it to him",
+      "She asked him to paint Stroud after his death",
+      "Jack offers to tell the story"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Do not reveal the story early",
+      "Keep the dialogue"
+    ],
+    "summary": "Mostly clear B2 with strong dialogue. The opening sentence is very long and some words and idioms (knick-knacks, dabble, etching, recluse, hit a snag) are harder but manageable.",
+    "checkedAt": "2026-12-30T17:04:38.095Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

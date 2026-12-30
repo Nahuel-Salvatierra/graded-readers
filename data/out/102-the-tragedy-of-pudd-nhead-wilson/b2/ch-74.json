@@ -9,12 +9,47 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 5,
+    "verdict": "fail",
     "passesUsed": 1,
-    "summary": "The author corrected spelling errors and punctuation issues on three pages of the text, improving its clarity and accuracy.",
-    "checkedAt": "2026-12-30T12:47:48.052Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Editor's note, not story.",
+        "quote": "I made the following changes",
+        "rewriteHint": "Delete."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Refers to page numbers that do not exist in the reader.",
+        "quote": "On Page 131, I changed",
+        "rewriteHint": "Delete."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Punctuation correction note.",
+        "quote": "I changed the comma to a period",
+        "rewriteHint": "Delete."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Spelling correction note.",
+        "quote": "I corrected the spelling of",
+        "rewriteHint": "Delete."
+      }
+    ],
+    "doNot": [
+      "do not include editorial change lists",
+      "only include story text"
+    ],
+    "summary": "This is a list of an editor's corrections to page numbers and spellings, not a story chapter. Nothing should be rewritten; remove this chapter from the reader.",
+    "checkedAt": "2026-12-30T17:04:37.599Z",
+    "judgeModel": "claude-sonnet-5-6",
+    "failCount": 1,
     "rewriteCount": 1
   }
 }

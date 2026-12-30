@@ -1,0 +1,69 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter II (1/4)
+
+TEXT:
+Two months passed, and then it was time for the great annual ball that the students gave at the start of the second semester. Ralph was an important person that evening. First, he came from a great family, and second, he was the most handsome man of his year. He wore a large gold star on his chest, because his fellow students had made him a "Knight of the Golden Boar," and colorful ribbons in his buttonhole.
+
+The ball was a wonderful event, and everyone was in high spirits, especially the ladies. Ralph danced without stopping, twirled his soft mustache, and said pleasant but empty things. It was almost midnight, and people were just moving out to supper, when he caught sight of a pair of dark blue eyes. They made his face go red and his heart beat faster. But when he looked again, the eyes were gone, although his heart kept pounding. He put his hand on his chest and looked secretly at the lady next to him, but she seemed happy and had noticed nothing. She was enjoying her delicious ice cream.
+
+The meal seemed endless, but at last it was over. Ralph stood up, led his partner back to the ballroom, and quickly excused himself. He looked around the big hall, searching for the eyes he remembered so well. After a while, he found them in a distant corner, half hidden behind a crowd of people walking past. A moment later, he was standing next to Bertha.
+
+"You must have been hiding on purpose, Miss Bertha," he said, after they had greeted each other. "I didn't see you all evening until a few moments ago."
+
+"But I saw you the whole time," she replied honestly. "I recognized you as soon as I walked into the hall."
+
+"If I had known you were here," said Ralph, feeling pleasantly important, "I promise you would have been the very first person I looked for."
+
+She raised her big, serious eyes to his, as if asking whether he really meant it. But she didn't say anything.
+
+"Good heavens!" thought Ralph. "She takes everything so seriously."
+
+"You look so serious, Miss Bertha," he said after a moment. "I remember a happy little girl with blonde hair who threw me her German book across the yard. I can still hear her cheerful laugh. It is not easy for me to believe that this serious young lady is my merry friend of three years ago."
+
+"In other words, you are disappointed that I am not the same as I used to be," said Bertha.
+
+"No, not exactly that, but..."
+
+Ralph stopped and looked confused. She was so serious that a joke did not seem right, and he could not think of anything else to say.
+
+"But what?" asked Bertha, who was not going to help him.
+
+"Have you ever lost an old friend?" he asked suddenly.
+
+"Yes. Why do you ask?"
+
+Ralph's face lit up, because he had just had a good idea.
+
+"Then you will understand how I feel," he answered. "I loved my old memory of you. Now I have lost it, and I can't help feeling sorry. But I don't mean that the new Bertha will be less interesting than the old one."
+
+She gave him another serious, questioning look and then began to study the stone in her bracelet.
+
+"I suppose you will laugh at me," she began, and her face suddenly turned red. "But this is my first ball. I rushed into it without thinking, and now I feel lost. I want to leave, but I cannot. I feel so lonely. I hardly know anybody here except my cousin, who invited me, and I don't think I really know him either."
+
+"Well, since you are here now and cannot leave," replied Ralph, as the orchestra began to play a lovely waltz by Strauss, "there is no point in fighting it. Come, let us be brave and dance together. It is easier to be unhappy when you have company."
+
+He offered her his arm. She stood up, a little uncertainly, and went with him.
+
+"I am afraid," she whispered, as they joined the line of couples moving down the long hall, "that you have asked me to dance only because I said I felt lonely. If that is true, I would prefer to go back to my seat."
+
+"What an unfair thing to say!" cried Ralph.
+
+He liked her modest and innocent way of talking. It was completely new to him and, he had to admit, just a little bit like a country girl's. His mood improved, and he began to enjoy his role as an experienced man of the world. Feeling generous and rather superior, he chatted freely and cheerfully with his pretty partner from the country.
+
+"If your dancing is as perfect as your German exercises were," she said, laughing, as they moved out onto the dance floor, "then I expect to enjoy our meeting very much."

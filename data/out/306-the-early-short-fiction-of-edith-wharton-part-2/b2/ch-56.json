@@ -14,12 +14,51 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 83,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A poet attempts to create a beautiful and meaningful work, inspired by great poets of the past, but feels unworthy of their legacy.",
-    "checkedAt": "2026-12-30T08:57:33.935Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'Intricately' is slightly above B2.",
+        "quote": "intricately designed with rhymes and rhythms",
+        "rewriteHint": "carefully made with rhymes and rhythms"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'Vessel' is a literary word.",
+        "quote": "into such a vessel",
+        "rewriteHint": "into a cup like this"
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The speaker is a poet",
+      "The sonnet is a perfect form, like a delicate cup",
+      "Petrarch, Shakespeare and Shelley",
+      "The speaker feels unworthy",
+      "The speaker pours their tears into the cup anyway"
+    ],
+    "doNot": [
+      "do not add new metaphors",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Clear and accessible B2 text about writing a sonnet. The images are explained well enough. Only a few words are slightly literary (sacred, vessel, intricately). Little change is needed.",
+    "checkedAt": "2026-12-30T17:04:38.111Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

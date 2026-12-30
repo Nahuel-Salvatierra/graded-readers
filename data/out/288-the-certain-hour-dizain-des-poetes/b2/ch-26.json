@@ -14,12 +14,64 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 63,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Eglamore and the Duke engage in a duel, but Graciosa intervenes and convinces Eglamore to spare the Duke's life and escape instead.",
-    "checkedAt": "2026-12-30T15:18:00.001Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "The logic about mothers and the woods is unclear.",
+        "quote": "Mothers smile at their daughters just because",
+        "rewriteHint": "'At court, mothers are happy when I notice their daughters.'"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Eglamore was not crying before.",
+        "quote": "Eglamore slowly got up, still crying",
+        "rewriteHint": "Delete 'still crying'."
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "Graciosa's words are unclear.",
+        "quote": "He saved your life",
+        "rewriteHint": "'He did not kill you when you fell. He let you live.'"
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Broken, meaningless sentence.",
+        "quote": "You might think he just said that out of boredom",
+        "rewriteHint": "'You may think he only talked like that because he was bored, but I know him. His wild ideas are cruel.'"
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Very hard idea about pleasure and God.",
+        "quote": "unless it's forbidden by God",
+        "rewriteHint": "'and then he will only enjoy things that are wicked.'"
+      }
+    ],
+    "mustKeep": [
+      "Duke Alessandro and Count Eglamore fight",
+      "Eglamore falls and loses his sword",
+      "Eglamore stabs the Duke",
+      "Graciosa stops the sword",
+      "Duke is unconscious but alive",
+      "Eglamore wants to kill him to protect Graciosa",
+      "Graciosa urges him to escape with the jewels",
+      "the border is two miles away"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new idioms",
+      "do not add new plot events"
+    ],
+    "summary": "The fight is mostly clear, but Eglamore's key speech contains a broken sentence, he is 'still crying' although he never cried, and some exchanges are illogical. Repair these sentences and split the long speeches; keep the clear action.",
+    "checkedAt": "2026-12-30T17:04:37.923Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

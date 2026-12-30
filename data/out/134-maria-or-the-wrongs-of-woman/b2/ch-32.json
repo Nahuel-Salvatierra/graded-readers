@@ -14,12 +14,86 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator recounts their difficult childhood, including their mother's illness and death, and their subsequent struggles with their father's behavior and a forced marriage.",
-    "checkedAt": "2026-12-30T09:24:07.815Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The sentence makes no sense",
+        "quote": "didn't become the person I'm hesitant to describe",
+        "rewriteHint": "Perhaps your father, shaped by the world, would not have become so bad."
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Unclear what 'it' refers to",
+        "quote": "my mother seemed to understand it",
+        "rewriteHint": "my mother seemed to understand how much I did for her."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Unclear whose behaviour is meant",
+        "quote": "changes in her behavior",
+        "rewriteHint": "changes in the servant's behaviour"
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "Confusing alternative",
+        "quote": "even gloomier or more chaotic",
+        "rewriteHint": "even sadder and more disorganised"
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "George is not the uncle; this completely confuses the story",
+        "quote": "George, my uncle, was still visiting us",
+        "rewriteHint": "George was still visiting us."
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "Unclear idea",
+        "quote": "jealous of her own power",
+        "rewriteHint": "wanted to keep all the power for herself"
+      },
+      {
+        "index": 78,
+        "ok": false,
+        "issue": "Idiom",
+        "quote": "get the better of me",
+        "rewriteHint": "control me"
+      },
+      {
+        "index": 84,
+        "ok": false,
+        "issue": "Idiom",
+        "quote": "My emotions are all over the place",
+        "rewriteHint": "I feel very confused"
+      }
+    ],
+    "mustKeep": [
+      "Mr. Venables senior and the mother die the same summer",
+      "Robert neglects the mother but receives her savings",
+      "The father's mistress, later housekeeper",
+      "The narrator must look after her sisters",
+      "The father borrowed money from the uncle",
+      "The uncle suggests she marry George Venables",
+      "The uncle secretly promises George five thousand pounds",
+      "The narrator later escapes the marriage but is now imprisoned"
+    ],
+    "doNot": [
+      "Do not add new events",
+      "Do not lengthen OK sentences",
+      "No idioms",
+      "No poetic metaphors"
+    ],
+    "summary": "Most of the narrative is readable at B2, but the first paragraph is very confusing, George is wrongly called 'my uncle', and several sentences have unclear references or illogical meaning. Fix these sentences and leave the rest, which is clear.",
+    "checkedAt": "2026-12-30T17:04:37.631Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

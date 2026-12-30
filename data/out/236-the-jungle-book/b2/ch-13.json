@@ -9,12 +9,52 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 71,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Mowgli is kidnapped by the Bandar-log, prompting Baloo and Bagheera to come up with a plan to rescue him with the help of Kaa the Rock Snake.",
-    "checkedAt": "2026-12-30T11:00:53.588Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "The message is wrong: Rann must tell Baloo of the Seeonee Pack and Bagheera of the Council Rock.",
+        "quote": "Tell Baloo about the Seeonee Pack",
+        "rewriteHint": "Say 'Tell Baloo of the Seeonee Pack and Bagheera of the Council Rock where I am.'"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'Rookie' is American slang.",
+        "quote": "Baloo's no rookie",
+        "rewriteHint": "Say 'Baloo is not a beginner'."
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Strange nonsense cries may confuse learners.",
+        "quote": "Arulala! Wahooa!",
+        "rewriteHint": "Say 'Oh, poor me!'"
+      }
+    ],
+    "mustKeep": [
+      "Mowgli asks Rann the Kite to mark his trail",
+      "Message for Baloo and Bagheera",
+      "Baloo and Bagheera chase the monkeys",
+      "Bagheera says make a plan",
+      "Baloo blames himself",
+      "The Bandar-log fear Kaa",
+      "They go to find Kaa the Rock Python"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Mostly understandable B2 adventure. Mowgli's message to Rann is confused, and a few informal or odd expressions should be simplified. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.743Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

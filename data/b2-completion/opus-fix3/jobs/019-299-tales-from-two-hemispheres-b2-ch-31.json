@@ -1,0 +1,36 @@
+{
+  "id": "019-299-tales-from-two-hemispheres-b2-ch-31",
+  "slug": "299-tales-from-two-hemispheres",
+  "gutenbergId": 299,
+  "bookTitle": "299-tales-from-two-hemispheres",
+  "author": "Unknown",
+  "level": "b2",
+  "chapterIndex": 30,
+  "chapterId": "ch-31",
+  "chapterTitle": "Chapter IV (1/3)",
+  "originalText": "June can be a powerful and dramatic month in Norway's fjord-valleys. The glaciers are unstable and send massive avalanches of rocks and ice tumbling down into the valleys. The rivers swell and burst their banks, creating a loud and chaotic scene as they rush over the mountainsides. Meanwhile, tiny streams join in, chattering and babbling over the moss-covered roots of the birch trees. But as the month's turmoil subsides, June's voice becomes softer and more soothing, bringing peace and comfort to the ear and the heart.\n\nIt was during this calmer period that Brita and her son, Thomas, returned to the valley where they had lived 25 years earlier. Brita felt a mix of emotions as she saw the snow-capped mountains and the peaceful green valley where she had grown up. The valley was still a beautiful and sheltered place, surrounded by the mighty mountains. Thomas, too, felt a sense of wonder and sympathy as he took in the breathtaking view.\n\nThe family soon found a farm-house to rent, about a 30-minute walk from Blakstad. They settled in for the summer, and Brita was happy to be back in the area where she had grown up. However, she was careful to keep her true identity hidden, even from the people she had known as a young woman. She had fled the area suddenly 25 years ago, and she didn't want anyone to recognize her. For Thomas's sake, she kept quiet about her past, feeling guilty for not being honest.\n\nOne morning, two Sundays after they arrived, Brita woke up early and asked Thomas to join her on a walk through the valley. The air was filled with the scent of fresh leaves and wildflowers, and the warm sun shone down on them.\n\nAs they walked, the dew sparkled on the grass, and the crickets sang a gentle melody. The air seemed to shimmer and move in waves, like a living thing. Brita leaned on Thomas's arm, her heart racing with emotions she couldn't quite explain.\n\n\"Are you feeling okay, Mum?\" Thomas asked, his voice full of concern. \"Maybe we should sit down for a bit.\"\n\n\"Let's take a break on that rock,\" Brita replied, trying to sound calm. \"I'll be fine, don't worry about me.\"\n\nHe spread his light jacket on the stone and carefully sat her down. She lifted her veil and looked up at the big red-roofed house. Its dark outlines stood out against the darkening pine forest. Was he still alive, the man whose life she had ruined? He had once driven her out into the night, his words like a curse. How would he react if she went back? She knew him, and the thought of meeting him made her shiver. But wasn't the blame hers? Could she leave this valley, could she die in peace, without asking for his forgiveness? The house on the other side of the valley was where it had all started. What had happened to him? Did he still remember those happy summer days, so long ago? She had never asked the people she lived with about him, but now a sudden weakness had taken over, and she felt that today would decide her fate. She couldn't bear the uncertainty any longer.\n\nThomas stood beside her, looking anxious and worried. He knew she had kept secrets from him, but he trusted her. He didn't think he had the right to know what was going on. He felt like he'd never loved her more than in this moment, when she needed him most. A strong tenderness filled his heart, and he bent down to kiss her pale face. The emotions she'd been holding back burst out in a flood of tears. She buried her face in her lap and cried silently for a long time.\n\nThe church bells started ringing in the valley below, and the sound floated up to them. It brought back memories of her childhood and youth. She remembered being the happy, lively Glitter-Brita, wearing her shiny brooches, walking to church with the other kids from the parish.",
+  "outFile": "data/out/299-tales-from-two-hemispheres/b2/ch-31.json",
+  "promptFile": "prompts/simplify-b2-fix.txt",
+  "wordlistSample": "ability, abroad, absence, absolute, academic, accept, access, accident, account, accurate, achieve, acknowledge, acquire, across, action, active, actual, adapt, addition, adequate, adjust, admire, admit, adopt, adult, advance, advantage, adventure, advice, affair, affect, afford, agency, agent, agriculture, aim, alcohol, alive, allocate, allowance, alter, alternative, ambition, amount, amuse, analyse, analysis, ancient, anger, announce, annual, anxiety, apart, apologise, apparent, appeal, apply, appoint, appreciate, approach, appropriate, approve, approximate, argue, argument, arise, army, arrange, arrest, article, artificial, ashamed, aspect, assess, assign, assist, associate, assume, assure, atmosphere",
+  "sourceMode": "fix-current",
+  "judgeSummary": "Mostly accessible B2 text. The opening description uses difficult, personified language, and there is a confusing detail (a darkening forest on a sunny morning). Simplify those points and keep the rest.",
+  "fixNotes": "- [#0] quote: \"tiny streams join in, chattering and babbling\" problem: Difficult words used to personify streams. fix: small streams also run noisily over the roots of the birch trees\n- [#1] quote: \"as the month's turmoil subsides, June's voice becomes softer\" problem: 'turmoil subsides' and June's 'voice' are hard and figurative. fix: But later in June, everything becomes calmer and quieter\n- [#2] quote: \"against the darkening pine forest\" problem: Contradicts the sunny morning. fix: against the dark pine forest\n- [#3] quote: \"Was he still alive, the man whose life she had ruined?\" problem: Very long chain of questions makes the paragraph heavy. fix: Make this a separate, shorter paragraph: Was her father, whose life she had ruined, still alive?",
+  "mustKeep": "- Brita\n- Thomas\n- They return to the Norway valley after 25 years\n- June in the fjord valleys\n- Brita hides her identity\n- They rent a farmhouse near Blakstad\n- They take a Sunday walk\n- Brita rests on a stone and looks at the red-roofed house\n- She thinks about the man she hurt and wants forgiveness\n- Thomas kisses her and she cries\n- Church bells remind her of being Glitter-Brita",
+  "doNot": "- do not lengthen OK sentences\n- do not add new events\n- no poetic metaphors",
+  "fidelityErrors": [
+    {
+      "type": "wrong_fact",
+      "severity": "serious",
+      "adapted": "The house on the other side of the valley was where it had all started. What had happened to him?",
+      "source": "on the opposite side of the valley, lay the home of him who had been the cause of all her misery",
+      "problem": "The second man, who caused her misery, is lost, so 'him' reads as the same man whose life she ruined."
+    },
+    {
+      "type": "invented",
+      "severity": "minor",
+      "adapted": "and Brita was happy to be back in the area where she had grown up.",
+      "source": "",
+      "problem": "Her happiness at being back is added."
+    }
+  ]
+}

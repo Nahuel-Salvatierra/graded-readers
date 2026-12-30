@@ -14,12 +14,80 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 32,
+    "verdict": "fail",
     "passesUsed": 1,
-    "summary": "Roxy, a former slave who had taken care of Tom as a child, visits him after learning that his inheritance has been restored, but he is still bitter towards her.",
-    "checkedAt": "2026-12-30T12:05:05.694Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Dialect phrase that nobody said and cannot be understood.",
+        "quote": "'Clah to goodness I ain't'",
+        "rewriteHint": "Say: Roxy asked, \"What do you mean?\""
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Wrong relationship: the old master is Tom's uncle.",
+        "quote": "Marse Tom's father had to pay",
+        "rewriteHint": "Say: Tom's uncle, the Judge, had to pay."
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Unnatural and very hard insult.",
+        "quote": "miserable imitation of a slave that I bore",
+        "rewriteHint": "Say: Take that back, you bad boy!"
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "Repeated in the next paragraph.",
+        "quote": "It's none of my business, I suppose",
+        "rewriteHint": "Say this only once."
+      },
+      {
+        "index": 54,
+        "ok": false,
+        "issue": "Impossible: the wrong names make the action unclear.",
+        "quote": "looked at Tom with a stern expression",
+        "rewriteHint": "Say: Tom looked at Chambers angrily, and Chambers turned pale."
+      },
+      {
+        "index": 58,
+        "ok": false,
+        "issue": "The victim is never named.",
+        "quote": "The other young man was now visibly shaking",
+        "rewriteHint": "Say: Chambers was shaking."
+      },
+      {
+        "index": 67,
+        "ok": false,
+        "issue": "Calls Roxy Tom's mother with no warning, which confuses the secret.",
+        "quote": "Tom's mother came in",
+        "rewriteHint": "Say: Roxy came in."
+      }
+    ],
+    "mustKeep": [
+      "Chambers tells Roxy that Tom gambles",
+      "Judge pays Tom's debts and disinherits him",
+      "later forgives him and restores the will",
+      "Roxy hoped to get money from the inheritance",
+      "Tom comes home",
+      "Tom beats and kicks Chambers",
+      "Roxy comes in and admires Tom",
+      "Tom is cold and impatient"
+    ],
+    "doNot": [
+      "no dialect spelling",
+      "make every speaker clear",
+      "use names instead of 'the victim' or 'the other man'",
+      "do not repeat sentences"
+    ],
+    "summary": "The dialogue is incoherent: lines answer things nobody said, sentences are repeated, speakers are confused and the man Tom beats is never named. Rewrite the whole chapter with clear speakers and one action at a time.",
+    "checkedAt": "2026-12-30T17:04:37.543Z",
+    "judgeModel": "claude-sonnet-5-6",
+    "failCount": 1,
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,65 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 69,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A woman decides to wait for her husband in the afterlife, rather than stay with her new soulmate, because she cannot imagine living without him.",
-    "checkedAt": "2026-12-30T08:24:19.957Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Wrong person: the text says the Spirit's husband and 'me' instead of the woman's husband and 'you'.",
+        "quote": "\"My husband thought he'd found his soulmate in me on earth",
+        "rewriteHint": "\"Your husband thought he had found his soulmate in you on earth, and even eternity cannot change that mistake.\""
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "Unusual household words for learners.",
+        "quote": "run out of stamps and visiting cards",
+        "rewriteHint": "run out of stamps and cards with his name"
+      },
+      {
+        "index": 52,
+        "ok": false,
+        "issue": "Idiom that may be misread as asking for help.",
+        "quote": "How can I help myself?",
+        "rewriteHint": "What else can I do?"
+      },
+      {
+        "index": 58,
+        "ok": false,
+        "issue": "Old-fashioned expression.",
+        "quote": "I dare say you'll find someone else",
+        "rewriteHint": "I'm sure you'll find someone else"
+      },
+      {
+        "index": 65,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The woman",
+      "The Spirit of Life",
+      "Her husband believes she is his soulmate",
+      "His boots creak and he slams doors",
+      "He reads detective novels",
+      "He is helpless without her",
+      "She refuses to go with her soulmate",
+      "She waits alone at the threshold for her husband"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Do not change the ending",
+      "Keep the short dialogue"
+    ],
+    "summary": "The language is clear B2, but there is a serious error: the Spirit says 'My husband thought he'd found his soulmate in me' when it must be 'Your husband ... in you'. This breaks the meaning of the key moment. Fix it and a few minor old-fashioned phrases; leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:38.073Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

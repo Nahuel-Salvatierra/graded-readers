@@ -18,12 +18,56 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The Lunch Club members, still upset about their encounter with Osric Dane, discuss and decide to learn more about the subject of Xingu that Mrs. Roby had introduced.",
-    "checkedAt": "2026-12-30T08:40:54.930Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Wrong speaker: the remark was Miss Van Vluyck's.",
+        "quote": "Mrs. Ballinger's comment brought a slight awkwardness",
+        "rewriteHint": "Miss Van Vluyck's comment made the group a little uncomfortable"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Abstract idea that is hard to follow.",
+        "quote": "a polite way to cancel their debt to Mrs. Roby",
+        "rewriteHint": "a polite way to say they owed Mrs. Roby nothing more"
+      },
+      {
+        "index": 34,
+        "ok": true
+      },
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "'With a hint of meaning' is unclear.",
+        "quote": "Laura Glyde added, with a hint of meaning",
+        "rewriteHint": "Laura Glyde added, with a knowing look"
+      }
+    ],
+    "mustKeep": [
+      "Mrs. Plinth blames the lack of preparation",
+      "Mrs. Ballinger says they knew more than Osric Dane",
+      "Surprise that Fanny Roby knew about Xingu",
+      "Osric Dane was very interested",
+      "They agree to discuss it privately",
+      "Mrs. Plinth asks for a copy"
+    ],
+    "doNot": [
+      "Do not explain Xingu",
+      "Do not lengthen OK sentences",
+      "Keep the hints that they think the subject is improper"
+    ],
+    "summary": "Readable B2 with natural dialogue. One sentence attributes a remark to the wrong speaker, and a few phrases are abstract, but the scene is easy to follow.",
+    "checkedAt": "2026-12-30T17:04:38.090Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

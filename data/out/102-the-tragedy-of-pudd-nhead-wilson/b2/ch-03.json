@@ -12,9 +12,83 @@
     "approvalPct": 50,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "David Wilson, a young lawyer from New York, makes a comment about killing his half of a dog, leading the locals to question his sanity and intelligence.",
-    "checkedAt": "2026-12-30T11:50:32.545Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Comment from outside the story.",
+        "quote": "but he's not a significant character in this story",
+        "rewriteHint": "Delete this comment."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Nonsense: Percy, the father, is still alive.",
+        "quote": "children were eventually left without parents",
+        "rewriteHint": "Say: and several of the family's children died."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Repeats what was already said about Roxana.",
+        "quote": "Roxana was a young slave who had given birth",
+        "rewriteHint": "Merge with the previous mention and say it only once."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Sounds as if he has only one eye.",
+        "quote": "a bright blue eye",
+        "rewriteHint": "Say: bright blue eyes."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "The reasoning is impossible to follow.",
+        "quote": "If the man hadn't thought he'd be responsible",
+        "rewriteHint": "Say: He must think that if he kills his half, the other half will stay alive."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Confused argument about halves and ends.",
+        "quote": "it wouldn't matter whose half it was",
+        "rewriteHint": "Say: If he kills one half, the whole dog will die, and the other owner will be angry."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Rare slang.",
+        "quote": "a bit of a numbskull",
+        "rewriteHint": "Say: a stupid man."
+      },
+      {
+        "index": 8,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Pembroke Howard, lawyer and friend of the Judge",
+      "Percy Driscoll, the Judge's younger brother",
+      "two boys born on February 1, 1830",
+      "Roxana, 20-year-old slave, cares for both babies",
+      "Mrs. Driscoll dies within a week",
+      "David Wilson arrives from New York, studied law",
+      "joke: I would kill my half of the dog",
+      "townspeople call him a pudd'nhead"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not repeat information",
+      "no comments about the story itself"
+    ],
+    "summary": "Vocabulary and sentences are mostly B2, but the meaning breaks down: Percy's children are said to lose their parents while he is alive, Roxana's duties are repeated three times, and the discussion about half a dog is garbled. Fix the logic and cut repetition; leave the descriptions of Howard and Wilson mostly as they are.",
+    "checkedAt": "2026-12-30T17:04:37.522Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

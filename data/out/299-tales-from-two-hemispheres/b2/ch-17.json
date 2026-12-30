@@ -14,12 +14,41 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 82,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Halfdan becomes increasingly homesick and obsessed with Edith, leading him to make the difficult decision to return to New York and her.",
-    "checkedAt": "2026-12-30T14:06:50.968Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "unexplained political names",
+        "quote": "Charles Sumner or Carl Schurz",
+        "rewriteHint": "Say: respected American politicians."
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 30,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Halfdan in Norway",
+      "Old friends talk about marriage and careers",
+      "They misunderstand American democracy",
+      "He visits a clergyman in the North",
+      "He longs for Edith at Christmas",
+      "He returns via Bergen and Hull to New York"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Clear and well-paced B2 text. The American political names are unfamiliar but do not block understanding.",
+    "checkedAt": "2026-12-30T17:04:37.996Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

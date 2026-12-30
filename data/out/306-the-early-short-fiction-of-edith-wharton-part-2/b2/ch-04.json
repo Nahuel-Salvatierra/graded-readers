@@ -14,12 +14,50 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 74,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Mary's husband rushes out to investigate a suspicious man, but later claims it was just Peters, a tradesman, and Mary is left with doubts and a growing sense of unease.",
-    "checkedAt": "2026-12-30T08:10:35.441Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "Unnatural and unclear phrase",
+        "quote": "in the long, narrow perspective of the lines",
+        "rewriteHint": "far away between the long rows of trees"
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "Tense and idea are muddled",
+        "quote": "that the man approaching her wasn't Peters",
+        "rewriteHint": "For a moment she thought it was the stranger she had seen from the roof two months before."
+      },
+      {
+        "index": 54,
+        "ok": false,
+        "issue": "Her reply does not clearly connect to what happened",
+        "quote": "but I just can't remember things sometimes",
+        "rewriteHint": "Say 'I can never remember that it might be you.'"
+      }
+    ],
+    "mustKeep": [
+      "A man in grey on the lime avenue",
+      "Ned rushes down",
+      "Ned says he thought it was Peters",
+      "Stable drains",
+      "Walk up Meldon Steep",
+      "Mary later doubts the explanation",
+      "Ned's worried look",
+      "A dark figure outside the library window",
+      "It is her husband"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new metaphors"
+    ],
+    "summary": "Good B2 narrative. Clarify the muddled moment when the figure appears at the end and a few odd phrases. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.056Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

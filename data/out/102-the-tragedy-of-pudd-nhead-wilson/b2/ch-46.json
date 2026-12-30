@@ -14,12 +14,65 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The town of Dawson's Landing is thrown into chaos by a series of unexpected events, including a robbery, a duel, and the arrival of a wealthy family.",
-    "checkedAt": "2026-12-30T12:25:42.643Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'long shot' is an idiom.",
+        "quote": "but it was a long shot",
+        "rewriteHint": "but at first he did not seem likely to win"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "'the final straw' means something bad, which contradicts the joy.",
+        "quote": "That was the final straw.",
+        "rewriteHint": "That was the best news of all."
+      },
+      {
+        "index": 48,
+        "ok": false,
+        "issue": "There was no apology, and the order of Blake's feelings is confused.",
+        "quote": "Blake felt a bit better after Tom's apology",
+        "rewriteHint": "Delete this sentence; it repeats what was said before."
+      },
+      {
+        "index": 65,
+        "ok": false,
+        "issue": "The remark is illogical and the intended joke is lost.",
+        "quote": "old people don't usually live long when they're being hunted",
+        "rewriteHint": "But the old woman may die of old age before you catch her."
+      }
+    ],
+    "mustKeep": [
+      "Dawson's Landing",
+      "The twins' reception, robbery, kick and duel",
+      "Wilson becomes a lawyer and a candidate for mayor",
+      "The twins are very popular and will run for the council",
+      "Tom resents the twins",
+      "The thief is still not found",
+      "Constable Blake",
+      "Tom mocks Blake as a country detective",
+      "The old woman thief",
+      "Tom suggests a detective from St. Louis",
+      "Blake says he will catch her within a month"
+    ],
+    "doNot": [
+      "Do not lengthen clear sentences",
+      "No idioms",
+      "Do not add events",
+      "Keep Tom's mocking tone"
+    ],
+    "summary": "The vocabulary and grammar are mostly B2. Fix the logic errors: 'That was the final straw' is used for good news, Blake feels better after an apology that never happens, the same feeling is told twice, and Tom's last remark does not make sense. Simplify a few idioms. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.570Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

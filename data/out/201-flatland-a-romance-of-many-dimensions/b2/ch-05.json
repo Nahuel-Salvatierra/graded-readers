@@ -9,12 +9,58 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 77,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "In the fictional world of Flatland, people are classified by the number of sides of their geometric shapes, with more sides indicating higher social status.",
-    "checkedAt": "2026-12-30T05:50:45.314Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'About three hundred years later' than 'my time' is confusing for a living narrator.",
+        "quote": "about three hundred years later, the law changed again",
+        "rewriteHint": "Give the period clearly, for example 'Three hundred years after the first law, ...'."
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "The exception is stated in an indirect way.",
+        "quote": "the rule that children will have more sides than their parents doesn't always apply",
+        "rewriteHint": "'However, this rule does not work for everyone.'"
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "'To prove it' has an unclear reference.",
+        "quote": "why we need a certificate to prove it",
+        "rewriteHint": "'why a certificate is needed to prove that a triangle has equal sides'"
+      },
+      {
+        "index": 38,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "square houses replaced by pentagonal ones",
+      "women are straight lines",
+      "isosceles workers and soldiers",
+      "equilateral middle class",
+      "narrator is a square",
+      "nobility: polygons and priestly circles",
+      "a son gets one more side than his father",
+      "certificate and effort needed to become equilateral"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not change the class order"
+    ],
+    "summary": "Well suited to B2, with a clear description of the classes. The time references about square houses are confusing and a few sentences are repetitive or unclear. Change only those.",
+    "checkedAt": "2026-12-30T17:04:37.670Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

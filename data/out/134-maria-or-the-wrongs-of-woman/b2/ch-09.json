@@ -18,12 +18,53 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Maria, a prisoner, reads a book and is deeply moved by a woman's story, and then becomes distracted by a stranger's arrival and her own romantic daydreams.",
-    "checkedAt": "2026-12-30T09:05:22.084Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Muddled logic.",
+        "quote": "Sleep didn't seem to be an option, but instead of",
+        "rewriteHint": "Say 'Maria could not sleep, so she got up and opened her window'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'She rushed to Rousseau' may be read as a real person.",
+        "quote": "She rushed to Rousseau",
+        "rewriteHint": "Say 'She quickly went back to Rousseau's book'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "The reader cannot tell what letter this is or why it matters.",
+        "quote": "she had read a passionate letter, written in a familiar hand",
+        "rewriteHint": "Say simply that a letter in the novel moved her, or explain whose letter it is."
+      },
+      {
+        "index": 3,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Jemima asks if Maria speaks French",
+      "a new woman sings and then talks wildly",
+      "she had a jealous old husband and lost her mind",
+      "Jemima brings Rousseau's Heloise",
+      "Maria watches the dawn from her window",
+      "she sees a man from behind with two attendants",
+      "she compares him with Saint Preux"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new plot events",
+      "no idioms"
+    ],
+    "summary": "Mostly clear B2 narrative. The last paragraph about Saint Preux and the letter is confusing, and a couple of sentences have muddled logic. Leave the singing woman episode and the window description as they are.",
+    "checkedAt": "2026-12-30T17:04:37.608Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

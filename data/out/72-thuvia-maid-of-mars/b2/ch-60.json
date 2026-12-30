@@ -9,12 +9,61 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 55,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The _Thuria_ crashes to the ground, but its crew, led by Carthoris, use the opportunity to launch a surprise attack on the green warriors.",
-    "checkedAt": "2026-12-30T10:39:43.931Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Refers to an announcement that the text never shows.",
+        "quote": "made his announcement",
+        "rewriteHint": "'It is Carthoris, Prince of Helium!' he shouted back."
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "This paragraph repeats the previous one.",
+        "quote": "suddenly surrounded by a hail of arrows",
+        "rewriteHint": "Delete this paragraph."
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "Unclear and understated.",
+        "quote": "held that many people comfortably",
+        "rewriteHint": "It was impossible for such a small ship to hold so many people."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Technical phrase is hard to understand.",
+        "quote": "the repulsive ray tanks could be pierced",
+        "rewriteHint": "the tanks that kept the ship in the air could be damaged"
+      },
+      {
+        "index": 2,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Carthoris risks everything to save Kulan Tith",
+      "The Thuria is hit and crashes beside the Kaolian ship",
+      "Carthoris reveals his identity",
+      "Kar Komak seems to freeze",
+      "Phantom bowmen of Lothar pour from below deck",
+      "The bowmen drive the green men away",
+      "Kar Komak joins the chase"
+    ],
+    "doNot": [
+      "no repeated paragraphs",
+      "keep names unchanged",
+      "do not lengthen OK sentences",
+      "no difficult idioms"
+    ],
+    "summary": "Much of the battle is readable, but the defeat of the green warriors on deck is told twice, Carthoris's announcement is mentioned but never given, and some lines are confusing. Remove the duplicate and clarify those points.",
+    "checkedAt": "2026-12-30T17:04:38.186Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

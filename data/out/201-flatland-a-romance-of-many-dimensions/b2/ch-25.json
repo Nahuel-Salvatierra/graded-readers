@@ -26,12 +26,70 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 58,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator has a dream about a one-dimensional world called Lineland, where inhabitants are trapped in a straight line and have limited understanding of the world beyond.",
-    "checkedAt": "2026-12-30T06:01:05.120Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'A puzzle that had been puzzling me' is awkward repetition.",
+        "quote": "a puzzle that had been puzzling me",
+        "rewriteHint": "'a difficult geometry problem'"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Placeholders are not part of the story.",
+        "quote": "[Illustration 6]",
+        "rewriteHint": "Remove both placeholders."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Unreadable diagram of symbols with a sentence stuck at the end.",
+        "quote": "Women A boy Men The KING",
+        "rewriteHint": "Remove the diagram and keep a normal sentence about the King's eyes."
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "The speaker has not been introduced and nobody had called them a woman aloud.",
+        "quote": "\"I'm not a woman,\" the small line said.",
+        "rewriteHint": "'When I called one of them \"Madam\", he answered: \"I am not a woman.\"'"
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "Embedded quotation is hard to follow and 'seeing no man' is old-fashioned.",
+        "quote": "\"seeing no man\" as he put it",
+        "rewriteHint": "'He said he saw nobody, but heard a voice inside his own body.'"
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "The final paragraph repeats the previous one.",
+        "quote": "He thought that his world was the only one that existed",
+        "rewriteHint": "Remove the repeated paragraph."
+      }
+    ],
+    "mustKeep": [
+      "last day before the summer holidays, 1999",
+      "dream of Lineland",
+      "lines and points moving on one line",
+      "women are points, men are lines",
+      "the King believes his line is the universe",
+      "voice seems to come from inside him",
+      "nobody can pass anyone"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "no diagrams or symbols in the text"
+    ],
+    "summary": "Many sentences are readable, but a broken ASCII diagram mixed with narrative makes the middle unreadable, the King's first words appear without introduction, and the last two paragraphs repeat each other. Remove the diagram, introduce the King and cut the repetition.",
+    "checkedAt": "2026-12-30T17:04:37.709Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

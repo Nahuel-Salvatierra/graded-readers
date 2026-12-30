@@ -18,12 +18,90 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 57,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Carthoris confesses his love to Thuvia, who reveals she is promised to Kulan Tith, causing Carthoris to leave in silence, heartbroken.",
-    "checkedAt": "2026-12-30T09:52:15.618Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Opening quotation mark is missing.",
+        "quote": "Thuvia of Ptarth, I love you! Carthoris exclaimed",
+        "rewriteHint": "Add quotation marks around the spoken words."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Illogical: the thought and the question do not match.",
+        "quote": "what did you do that made me think you felt the same way?",
+        "rewriteHint": "was I wrong to think you felt the same way?"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Strange question that does not fit the conversation.",
+        "quote": "Do the women of Helium usually fall in love with their men?",
+        "rewriteHint": "Do women in Helium fall in love with men who never tell them their feelings?"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Says her words are a knife, but the words that follow are Carthoris's.",
+        "quote": "Thuvia's expression was calm, but her words were like a knife to the heart.",
+        "rewriteHint": "Her answer hurt him deeply, but he tried to sound brave."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Repeats the question already asked and answered.",
+        "quote": "\"Do you love Kulan Tith?\" he asked, his voice barely above a whisper.",
+        "rewriteHint": "Ask the question only once."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Unclear what 'it' refers to.",
+        "quote": "didn't ask her to explain, but he was aware of it",
+        "rewriteHint": "did not ask her to explain, but he noticed her sadness"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Garbled sentence about loyalty and his father.",
+        "quote": "like the loyalty he would have for a friend, just like his father John Carter of Virginia",
+        "rewriteHint": "Like his father, John Carter of Virginia, he believed loyalty to a friend came first."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Confusing idea about a love that accepts another man.",
+        "quote": "My love is a kind that can accept Kulan Tith as well",
+        "rewriteHint": "I love you so much that I can accept Kulan Tith, if you love him."
+      },
+      {
+        "index": 8,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Carthoris declares his love to Thuvia",
+      "Thuvia says she is promised to Kulan Tith, Jeddak of Kaol",
+      "Kulan Tith is a friend of both families",
+      "Carthoris asks if she loves him; she only says she is promised",
+      "Carthoris kisses a piece of her jewellery and wishes Kulan Tith happiness",
+      "He leaves; Thuvia lies on the bench with her face hidden",
+      "Carthoris arrived alone in a small flier",
+      "He tells Thuvan Dihn about his new air compass"
+    ],
+    "doNot": [
+      "do not repeat questions or answers",
+      "do not add new metaphors",
+      "keep speakers clear",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Vocabulary is mostly B2, but the dialogue is repetitive and sometimes illogical. The same question and answer about love appear twice, the speaker is confused in places, and the loyalty sentence makes no sense. Remove repetition and fix who says what; keep the final farewell and the compass part.",
+    "checkedAt": "2026-12-30T17:04:38.123Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

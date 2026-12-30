@@ -9,12 +9,58 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Modern novelists should write about everyday topics and themes that readers can relate to, making it easier for them to become invested in the story.",
-    "checkedAt": "2026-12-30T16:02:53.036Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Says theme is less important than style, then says theme is crucial.",
+        "quote": "subject matter is not as important as its style",
+        "rewriteHint": "In great literature style matters most, but in books for entertainment the theme matters more."
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Repeats the previous sentence almost exactly.",
+        "quote": "They need to write books that will interest people",
+        "rewriteHint": "Delete this paragraph."
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "'trigger our preconceptions' is difficult.",
+        "quote": "often trigger our preconceptions",
+        "rewriteHint": "often connect with opinions we already have"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "literature is what people reread",
+      "entertaining books need a serious, relevant theme",
+      "the friend who bought every Williamson novel about cars",
+      "novels must appeal to people who read only for fun",
+      "readers do not want too much mental effort",
+      "familiar social themes engage readers' prejudices",
+      "readers want to care and take sides"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not repeat ideas",
+      "no idioms",
+      "do not add new examples"
+    ],
+    "summary": "The sentences and vocabulary are suitable for B2 and the main idea is clear, though it is repetitive and the first paragraph seems to contradict itself about style and theme. Fix that paragraph and trim the repetition; leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.906Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -18,12 +18,73 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 57,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "John Charteris and Pauline reminisce about their past and the stories he writes, which often idealize a carefree youth, while also sharing disturbing and unclear memories of their time together.",
-    "checkedAt": "2026-12-30T16:00:08.815Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "makes no sense here",
+        "quote": "the phrase \"if only\" holds a lot of value",
+        "rewriteHint": "Say: That is why people often say 'if only'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "unexplained joke",
+        "quote": "I've only robbed six churches so far",
+        "rewriteHint": "Say: I have not done anything very bad."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "illogical verb",
+        "quote": "He wanted to add more",
+        "rewriteHint": "Say: He added."
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "first-person speech without quotation marks",
+        "quote": "I have to warn you, the memories",
+        "rewriteHint": "Put it in quotation marks and add 'he said'."
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "dream image unclear",
+        "quote": "a small patch of courtplaster on your lips",
+        "rewriteHint": "Say: a small plaster on your lip."
+      },
+      {
+        "index": 54,
+        "ok": false,
+        "issue": "unnatural song language",
+        "quote": "I cry a reward for a Yesterday",
+        "rewriteHint": "Say: I offer a reward to find Yesterday."
+      }
+    ],
+    "mustKeep": [
+      "John Charteris",
+      "Pauline Romeyne",
+      "Charteris says his books show a better world than the real one",
+      "He says people want pleasant stories",
+      "He describes strange mixed memories",
+      "The dead old man at Pauline's feet",
+      "The rising sea and the boat",
+      "The courtplaster on her lips",
+      "His song about Yesterday",
+      "Pauline says the laughter is worth little"
+    ],
+    "doNot": [
+      "do not drop quotation marks",
+      "no unexplained jokes",
+      "do not use very long paragraphs"
+    ],
+    "summary": "The text switches to first-person speech with no quotation marks, has very long paragraphs and contains unclear opening lines and dreamlike images that a B2 reader cannot follow. Add quotation marks and speakers, split the paragraphs and simplify the images.",
+    "checkedAt": "2026-12-30T17:04:37.976Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

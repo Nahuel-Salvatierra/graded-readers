@@ -18,12 +18,75 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 45,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The passage is a collection of descriptions of various characters, places, and things from the Barsoom series by Edgar Rice Burroughs.",
-    "checkedAt": "2026-12-30T10:45:55.527Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "A fragment used as a sentence.",
+        "quote": "The Black Pirates of Barsoom.",
+        "rewriteHint": "Delete it or format it as a heading."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "A fragment used as a sentence.",
+        "quote": "Calot, the Dog.",
+        "rewriteHint": "Delete it or format it as a heading."
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Factual error that contradicts the entry about Carthoris.",
+        "quote": "She is the daughter of John Carter",
+        "rewriteHint": "She is the wife of John Carter."
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'Multi-faceted' and 'at will' are above B2.",
+        "quote": "Its eyes were huge and multi-faceted",
+        "rewriteHint": "Its huge eyes had thousands of small parts, which it could close when it wanted."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'Bristly' and 'fangs' make the description heavy.",
+        "quote": "thick, bristly mane",
+        "rewriteHint": "thick, rough hair around its neck"
+      },
+      {
+        "index": 68,
+        "ok": false,
+        "issue": "Unclear definition.",
+        "quote": "Omad is a man with only one name.",
+        "rewriteHint": "An Omad is a man who has only one name."
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Barsoom is Mars",
+      "John Carter, Dejah Thoris and their son Carthoris",
+      "Astok and Nutus of Dusar",
+      "Kulan Tith, Jeddak of Kaol",
+      "Meanings of Jed, Jeddak, Padwar, Dwar, Panthan",
+      "Apt and Banth descriptions",
+      "Black Pirates are the First Born"
+    ],
+    "doNot": [
+      "do not add new entries",
+      "keep names unchanged",
+      "no heading fragments as sentences",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "A glossary, not narrative: a dense list of invented names and titles with loose headings written as sentences, and a clear factual error making Dejah Thoris John Carter's daughter (she is his wife). Turn headings into real headings, fix the error and simplify hard descriptive words.",
+    "checkedAt": "2026-12-30T17:04:38.188Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

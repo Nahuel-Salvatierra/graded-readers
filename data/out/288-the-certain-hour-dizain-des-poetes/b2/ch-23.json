@@ -22,12 +22,72 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 43,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Graciosa's conversation with Guido is interrupted by Count Eglamore, who is revealed to be a suspect in several crimes and a rival to Graciosa's family.",
-    "checkedAt": "2026-12-30T15:14:23.446Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Ungrammatical and unclear.",
+        "quote": "he'd have you in danger",
+        "rewriteHint": "'you would be in danger'"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "The speaker and the meaning are unclear.",
+        "quote": "Most women have these awkward feelings",
+        "rewriteHint": "Say clearly that the Duke is speaking and what feelings he means."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Graciosa suddenly talks to Eglamore although no one has revealed who he is.",
+        "quote": "looked at Eglamore with a mixture of curiosity",
+        "rewriteHint": "First add: 'Then she understood that Guido was really Count Eglamore.'"
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "'your father' and 'your cousins' are wrong; she means her own family.",
+        "quote": "your father would be happy, and your cousins",
+        "rewriteHint": "'my father would be happy, and my cousins'"
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "The glove action is repeated.",
+        "quote": "as he handed his gloves to Guido to hold",
+        "rewriteHint": "Delete this action."
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "'sullen servant' and the contrast are unclear.",
+        "quote": "to me you seem like a sullen servant",
+        "rewriteHint": "'but to me you only look like an unhappy servant.'"
+      }
+    ],
+    "mustKeep": [
+      "Graciosa trusts Guido less than she likes him",
+      "painted young man in white interrupts",
+      "he hands his gloves to Guido/Eglamore",
+      "Guido is really Count Eglamore",
+      "Marquis of Cibo",
+      "Eglamore's enemies at court",
+      "marriage would protect Eglamore",
+      "accusations of Eglamore's crimes are false"
+    ],
+    "doNot": [
+      "do not repeat actions",
+      "do not lengthen OK sentences",
+      "no new idioms",
+      "do not add new plot events"
+    ],
+    "summary": "The story is very confusing. It is never clearly said that Guido is Eglamore or who the painted intruder is, Graciosa's marriage speech talks about the wrong family, and the glove action is repeated. Make identities and speakers explicit and remove repetition.",
+    "checkedAt": "2026-12-30T17:04:37.920Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -18,12 +18,75 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 78,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A horse fair is described, where a horse is bought by a kind and experienced man for 24 pounds and 10 pence.",
-    "checkedAt": "2026-12-30T13:26:13.470Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'just out of the marshes' is unclear",
+        "quote": "just out of the marshes",
+        "rewriteHint": "who had just come from the wet fields"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'haggling' is above B2",
+        "quote": "There was a lot of haggling going on",
+        "rewriteHint": "People were arguing about prices"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Very long paragraph",
+        "quote": "There was one man who caught my attention",
+        "rewriteHint": "Split it when the man offers money"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Confusing expression of price",
+        "quote": "Twenty-four and ten pence",
+        "rewriteHint": "Twenty-four pounds and ten pence"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Greeting and question are unclear",
+        "quote": "\"Halloo!\" a voice replied. \"Do you have a good one?\"",
+        "rewriteHint": "\"Hello!\" a voice replied. \"Did you find a good horse?\""
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the horse fair",
+      "worn-out horses",
+      "Beauty's broken knees",
+      "buyers examine him",
+      "the small grey-eyed man",
+      "the rough-looking man",
+      "price of twenty-four pounds",
+      "inn and food",
+      "journey to London",
+      "greeting 'governor'"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no extra idioms",
+      "keep horse narrator"
+    ],
+    "summary": "Vivid and mostly accessible B2 description and bargaining. A few hard words and one very long paragraph could be improved. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.873Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

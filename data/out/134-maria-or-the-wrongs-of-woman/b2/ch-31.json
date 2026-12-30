@@ -14,12 +14,39 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 85,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator falls in love with someone they perceive as kind and caring, but their perception is later proven to be flawed.",
-    "checkedAt": "2026-12-30T09:22:40.229Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'It' has no clear reference",
+        "quote": "It was all so subtle",
+        "rewriteHint": "His gesture was so discreet that he seemed even more kind and caring."
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The narrator falls in love",
+      "The money in the pocket",
+      "She imagines George is perfect",
+      "Being good and doing good are not the same"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No poetic metaphors"
+    ],
+    "summary": "A short, clear passage with B2 vocabulary and structures. Only the reference in one sentence ('It was all so subtle') is vague. The rest can stay as it is.",
+    "checkedAt": "2026-12-30T17:04:37.630Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,63 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 58,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Mowgli learns from Bagheera that he must eventually leave the jungle and return to his human family, as the other animals are jealous of his intelligence and abilities.",
-    "checkedAt": "2026-12-30T10:53:47.053Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Bagheera's speech appears as narration without quotation marks or a speaker.",
+        "quote": "Mowgli was being foolish",
+        "rewriteHint": "Add 'Bagheera said' and put the whole paragraph in quotation marks."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "The meaning is lost: it should say nobody knows he has this mark.",
+        "quote": "Only one person in the jungle knows I'm a panther",
+        "rewriteHint": "Say 'Nobody in the jungle knows that I, Bagheera, have this mark of a collar.'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Says Bagheera was born in a palace and his mother died in a cage without saying he lived in one.",
+        "quote": "born in a palace in Oodeypore",
+        "rewriteHint": "Say 'I was born in a cage at the king's palace.'"
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "Confusing contrast between pot and fire.",
+        "quote": "the Red Flower was a small pot of fire",
+        "rewriteHint": "Say 'The Red Flower is fire. Men keep it in small pots. Take one of these pots.'"
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "The question about Shere Khan's fault does not follow.",
+        "quote": "are you sure it's Shere Khan's fault?",
+        "rewriteHint": "Say 'Are you sure Shere Khan is behind all this?'"
+      }
+    ],
+    "mustKeep": [
+      "Bagheera warns that Akela is old",
+      "The bald spot under Bagheera's chin",
+      "Bagheera was born in a cage at Oodeypore",
+      "He broke the lock and escaped",
+      "Wolves cannot meet Mowgli's eyes",
+      "Mowgli must get the Red Flower",
+      "Mowgli swears to pay Shere Khan back",
+      "Mowgli returns to Mother Wolf"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Vocabulary is suitable, but the story logic is weak: the first speech has no speaker or quotation marks, the line about who knows Bagheera's mark is garbled, and the Red Flower explanation is confused. Fix these and keep the clear dialogue.",
+    "checkedAt": "2026-12-30T17:04:37.736Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

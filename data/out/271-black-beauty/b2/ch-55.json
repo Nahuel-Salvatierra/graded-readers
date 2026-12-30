@@ -9,12 +9,79 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 40,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A struggling cab driver, Seedy Sam, describes the hardships of his job, including overwork, low pay, and mistreatment by employers, to a sympathetic governor.",
-    "checkedAt": "2026-12-30T13:37:32.762Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Sam is answering the governor, not turning to the police.",
+        "quote": "The driver turned to the police",
+        "rewriteHint": "Sam turned to the governor and said"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Should be shillings; pounds makes the whole account absurd.",
+        "quote": "pay 18 pounds a day",
+        "rewriteHint": "pay eighteen shillings a day"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Same money error.",
+        "quote": "nine pounds a day",
+        "rewriteHint": "nine shillings a day"
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "The paragraph about Jerry and the governor is printed twice, and the second version makes no sense.",
+        "quote": "The conversation between the governor and Jerry had been quiet",
+        "rewriteHint": "Delete this paragraph."
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "The governor speaks to Sam, not to Jerry.",
+        "quote": "The governor turned to Jerry",
+        "rewriteHint": "The governor turned to Sam"
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "It is Sam's place that is taken, not Jerry's.",
+        "quote": "a new man took Jerry's place",
+        "rewriteHint": "a new man took Sam's place"
+      },
+      {
+        "index": 54,
+        "ok": false,
+        "issue": "The wife's message refers to 'his father', which is confusing.",
+        "quote": "his father was in a high fever",
+        "rewriteHint": "her husband had a high fever and couldn't go out"
+      }
+    ],
+    "mustKeep": [
+      "Seedy Sam protests to Governor Gray about the high daily cost of cabs",
+      "he has six children and works very long hours",
+      "horses suffer because drivers must earn money",
+      "the governor accepts his argument and stops mentioning the police",
+      "another man takes Sam's place",
+      "Sam falls ill with fever",
+      "Sam dies, talking about Skinner and having no Sundays",
+      "'a warning for us all'"
+    ],
+    "doNot": [
+      "do not mix pounds and shillings",
+      "do not repeat paragraphs",
+      "split very long speeches",
+      "do not confuse speaker names"
+    ],
+    "summary": "Serious coherence errors make this chapter very hard to follow: money amounts mix pounds and shillings, a paragraph is repeated, speakers and names are confused (the police, Sam, Jerry, the sick man's father), and the main speech is one enormous block. Correct the money and the speakers, delete the duplicate and split the long speech.",
+    "checkedAt": "2026-12-30T17:04:37.884Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

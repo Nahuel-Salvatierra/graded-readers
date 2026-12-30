@@ -9,12 +9,42 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 90,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A young horse is trained by its master to carry a rider and wear a harness, and learns to adapt to various new equipment and experiences.",
-    "checkedAt": "2026-12-30T12:50:41.084Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "The wordplay does not make sense",
+        "quote": "and they were indeed blinkers",
+        "rewriteHint": "These were called blinkers. With them I couldn't see to the left or right."
+      }
+    ],
+    "mustKeep": [
+      "Squire Gordon examines the horse at four",
+      "master trains him himself",
+      "bit and bridle",
+      "saddle",
+      "iron shoes at the blacksmith",
+      "harness, blinkers and crupper",
+      "stay at a farm near a railway"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Very clear explanation of horse training at B2. Horse equipment words are explained in context. Only the wordplay about 'blinkers' is confusing.",
+    "checkedAt": "2026-12-30T17:04:37.834Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -9,12 +9,58 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 77,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Jemima recounts her struggles with poverty, including being sent to a workhouse and later becoming an overseer's assistant, where she witnessed suffering and exploitation.",
-    "checkedAt": "2026-12-30T09:16:48.181Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Unclear and left after what is not explained.",
+        "quote": "going back to the same old story",
+        "rewriteHint": "Say 'Again I could not find a job or any way to make a living'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'turning a blind eye' is an idiom.",
+        "quote": "turning a blind eye to the suffering",
+        "rewriteHint": "Say 'ignoring the suffering'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Sentence fragment that is hard to follow.",
+        "quote": "A coffin carried by a few rough-looking men",
+        "rewriteHint": "Say 'The coffin is carried by rough men who look like thieves hiding a body'."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Jemima steals and spends six months in prison",
+      "she is sent to the workhouse",
+      "Maria talks about pauper funerals",
+      "Darnford criticises empty charity",
+      "the overseer opens a private asylum",
+      "Jemima works there for four years for forty pounds a year",
+      "Jemima leaves, moved by Maria's kindness",
+      "Maria promises to tell Darnford her story"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new plot events",
+      "no idioms"
+    ],
+    "summary": "Clear and coherent B2 text with good dialogue. Only a few sentences are unclear or idiomatic. Leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:37.624Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

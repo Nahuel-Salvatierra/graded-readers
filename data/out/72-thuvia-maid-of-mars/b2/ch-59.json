@@ -9,12 +9,53 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 60,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The Thuria, piloted by Thuvia, escapes from Astok's men and heads towards Ptarth, but encounters a stranded airship and its crew in need of rescue.",
-    "checkedAt": "2026-12-30T10:38:42.711Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "The whole paragraph repeats the one before it.",
+        "quote": "Carthoris lowered the Thuria a few hundred feet",
+        "rewriteHint": "Delete this paragraph."
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "There are three people on board, so 'two against the enemy' is confusing.",
+        "quote": "They were only two",
+        "rewriteHint": "There were only two men to fight."
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Joining a battle bringing peace is unexplained.",
+        "quote": "it could bring peace to the warring nations",
+        "rewriteHint": "If they could reach the leaders, they might bring peace."
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The Thuria escapes from Astok",
+      "Carthoris sets course for Ptarth",
+      "Kar Komak sees a grounded ship attacked by green warriors",
+      "The ship flies the flag of Kulan Tith, Jeddak of Kaol",
+      "Kulan Tith is engaged to Thuvia",
+      "Carthoris decides to rescue his rival",
+      "Boarding equipment and ropes are lowered"
+    ],
+    "doNot": [
+      "no repeated paragraphs",
+      "keep names unchanged",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Language is suitable for B2, but one paragraph about looking at the airship is repeated almost completely, and a few details are confusing. Delete the duplicate and fix the small logic problems.",
+    "checkedAt": "2026-12-30T17:04:38.184Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

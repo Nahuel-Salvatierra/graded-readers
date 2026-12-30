@@ -26,12 +26,78 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 52,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The protagonist is transported to a new world, Spaceland, where he sees the internal structure of a sphere, a being composed of multiple circles, and is eventually returned to his own world, Flatland.",
-    "checkedAt": "2026-12-30T07:55:38.797Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'Frustrated like this' is used in a formal, unusual sense.",
+        "quote": "can't be frustrated like this",
+        "rewriteHint": "Say 'must not be stopped like this'."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'Is it come to this' is archaic grammar.",
+        "quote": "Is it come to this?",
+        "rewriteHint": "Say 'So it has come to this?'"
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "'Conjectured' is C2.",
+        "quote": "imagined, conjectured, or dreamed of",
+        "rewriteHint": "Say 'imagined, guessed or dreamed of'."
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "Very literary words and long sentence.",
+        "quote": "prostrated myself mentally ... consummate loveliness",
+        "rewriteHint": "Say 'In my mind I bowed to my guide and asked: How can I see inside you but not see your heart?'"
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "'Behold' is archaic.",
+        "quote": "to behold my internal parts",
+        "rewriteHint": "Say 'to see my inside'."
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "'Baffled', 'enigmatic' and 'adoration' together are too hard.",
+        "quote": "baffled by my Teacher's enigmatic words",
+        "rewriteHint": "Say 'My Teacher's strange words confused me.'"
+      },
+      {
+        "index": 54,
+        "ok": false,
+        "issue": "'His voice arrested me' and 'behold' are literary.",
+        "quote": "His voice arrested me again",
+        "rewriteHint": "Say 'His voice stopped me: Look at your house.'"
+      }
+    ],
+    "mustKeep": [
+      "The Sphere",
+      "The narrator (a Square)",
+      "Narrator attacks and calls for help",
+      "Sphere takes him out of his plane into three dimensions",
+      "Narrator sees a new world",
+      "He cannot see the Sphere's inside",
+      "A Sphere is many circles in one",
+      "They look at his pentagonal house from above"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no archaic words",
+      "do not add poetic language"
+    ],
+    "summary": "The first part is mostly fine, but the second half is full of C1-C2 literary vocabulary (prostrated, consummate, discern, conjectured, enigmatic) and long sentences. Simplify those and leave the action scenes alone.",
+    "checkedAt": "2026-12-30T17:04:37.720Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -18,12 +18,84 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 60,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The passage describes a haunting and melancholic coastal landscape, where the narrator contemplates finding solace in a place where time stands still and memories are forgotten.",
-    "checkedAt": "2026-12-30T08:58:52.095Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Stray section numbers.",
+        "quote": "I / II",
+        "rewriteHint": "Remove them or use simple scene breaks."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Heavy literary description.",
+        "quote": "its dark silhouettes towering over the sea",
+        "rewriteHint": "its dark rocks rise high above the sea"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Confusing: the sun is caught in the middle of the sky during sunset.",
+        "quote": "In the middle of the sky, the sun is caught, shining brightly in the valleys below.",
+        "rewriteHint": "The sun still shines on the valleys below."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Unclear compound expression.",
+        "quote": "a strange, wind-carved beauty",
+        "rewriteHint": "a strange beauty shaped by the wind"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'Devastation' has no clear cause.",
+        "quote": "casting a silver glow over the devastation below",
+        "rewriteHint": "giving a silver light to the empty land below"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Contradicts the golden light.",
+        "quote": "It's a place where the sun never rises",
+        "rewriteHint": "It seems like a place where a new day never begins"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'Specter' is above B2 and the image is abstract.",
+        "quote": "to be a shadow of my former self, a specter without a past",
+        "rewriteHint": "to become like a ghost with no past"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'You' appears suddenly with no explanation.",
+        "quote": "If I meet you there",
+        "rewriteHint": "Say who the speaker is talking to."
+      }
+    ],
+    "mustKeep": [
+      "A rocky coast at sunset",
+      "Red light and storm clouds",
+      "The evening star",
+      "A forgotten land where time stops",
+      "The speaker wants to escape painful memories and regrets",
+      "The speaker asks if they will recognise someone's steps there"
+    ],
+    "doNot": [
+      "no poetic metaphors",
+      "do not lengthen OK sentences",
+      "do not add new images",
+      "no contradictions"
+    ],
+    "summary": "A very poetic text with many images and some contradictions, which is hard for B2 readers. Remove the stray section numbers, make the images concrete and consistent, and simplify the final questions.",
+    "checkedAt": "2026-12-30T17:04:38.120Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

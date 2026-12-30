@@ -14,12 +14,61 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 57,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Merrylegs teaches a group of boys a lesson about treating horses with kindness and respect after they whip him with sticks during a ride.",
-    "checkedAt": "2026-12-30T12:57:20.274Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "The Blomefields are introduced with no context",
+        "quote": "Mr. Blomefield's family was quite big",
+        "rewriteHint": "Our vicar, Mr. Blomefield, had a big family with lots of boys and girls."
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "Duplicated exchange",
+        "quote": "\"What?\" I said, shocked. \"You threw the children off?",
+        "rewriteHint": "Keep only one version of this exchange."
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Contradiction: the narrator did not see it",
+        "quote": "I was shocked when I saw Merrylegs throw",
+        "rewriteHint": "Delete this paragraph."
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "Merrylegs's speech has no quotation marks",
+        "quote": "Of course not, I wouldn't do something like that",
+        "rewriteHint": "Add quotation marks to every paragraph he speaks."
+      },
+      {
+        "index": 1,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Ginger becomes gentle",
+      "John's 'Birtwick horseballs' joke",
+      "Blomefield children ride Merrylegs",
+      "Merrylegs lets the boys fall off",
+      "he never hurt the girls",
+      "boys used big sticks",
+      "James is angry",
+      "Ginger says she would have kicked them"
+    ],
+    "doNot": [
+      "do not repeat paragraphs",
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "The language suits B2, but the key exchange about throwing the children is written twice, one version wrongly says the narrator saw it happen, and Merrylegs's long reply has no quotation marks. Keep one version and mark the speech.",
+    "checkedAt": "2026-12-30T17:04:37.842Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

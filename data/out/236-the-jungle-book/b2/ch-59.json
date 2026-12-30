@@ -14,12 +14,53 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A grand parade and review of British troops took place, showcasing their military might and discipline, impressing the Amir of Afghanistan.",
-    "checkedAt": "2026-12-30T11:47:13.436Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "A horse has reins, not 'reins of the neck'",
+        "quote": "grabbed the reins of his horse's neck",
+        "rewriteHint": "Say 'grabbed his horse's reins'."
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Wrong idea",
+        "quote": "fight his way out of the English men and women",
+        "rewriteHint": "Say 'fight his way through the English men and women'."
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Dialect and non-standard grammar",
+        "quote": "the battery mul’ ... For to get out",
+        "rewriteHint": "Say 'the mule' and 'to get out of the rain'."
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the narrator and Vixen",
+      "Viceroy and Amir",
+      "the parade",
+      "Two Tails",
+      "Billy",
+      "the troop horse",
+      "the old chief and native officer",
+      "obedience up to the Empress"
+    ],
+    "doNot": [
+      "no dialect spelling",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Clear B2 ending. A few odd phrases and the dialect song line should be fixed; leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.792Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -9,12 +9,59 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Jerry, a cab driver, refuses to drive on Sundays, citing his need for rest and his commitment to his Christian faith.",
-    "checkedAt": "2026-12-30T13:32:22.002Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Contradicts the later statement that he refused the money, and answers no question.",
+        "quote": "A lot more than I usually get",
+        "rewriteHint": "Remove it, or have Jerry say: 'You are wrong about that.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Jerry turned the money down, so it cannot keep him going.",
+        "quote": "The extra money will keep me going",
+        "rewriteHint": "Delete this sentence."
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "Opening quotation mark is missing.",
+        "quote": "I'm glad to oblige the lady, sir",
+        "rewriteHint": "\"I'm happy to help the lady, sir, but...\""
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 38,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "drivers tease Jerry about extra money",
+      "Jerry turned down the half-crown",
+      "Larry and his whip",
+      "Governor Gray's advice about luck and common sense",
+      "Mr. Briggs asks Jerry to drive Mrs. Briggs to church on Sundays",
+      "Jerry has only a six-days' licence",
+      "Jerry refuses to give up his Sundays",
+      "Mr. Briggs walks away"
+    ],
+    "doNot": [
+      "do not change Jerry's refusal",
+      "do not lengthen OK sentences",
+      "no new idioms",
+      "keep the dialogue format"
+    ],
+    "summary": "Vocabulary and sentences suit B2, but the opening contradicts itself: Jerry says the extra money will help him, then says he refused it. His first answer also replies to no clear question, and one speech is missing its opening quotation mark. Fix these; the dialogue about Sundays is fine.",
+    "checkedAt": "2026-12-30T17:04:37.878Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

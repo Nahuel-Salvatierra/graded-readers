@@ -18,12 +18,70 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 47,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Paul Vanderhoffen is threatened by Georges Desmarets, who claims his cousin, Duke Augustus, is trying to eliminate him to secure a marriage.",
-    "checkedAt": "2026-12-30T15:54:09.354Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Unexplained 'we'",
+        "quote": "We were discussing countries abroad",
+        "rewriteHint": "Say: 'The two men talked about other countries.'"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Contradicts itself and obscure",
+        "quote": "like one of the Four Evangelists",
+        "rewriteHint": "Say: 'He thinks he is a saint.'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Obscure name replaces the person",
+        "quote": "what did this cunning Machiavelli do next",
+        "rewriteHint": "Say: 'what did you do next?'"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Unclear",
+        "quote": "had the Machiavelli killed while he was talking nonsense",
+        "rewriteHint": "Say: 'planned to have the politician killed.'"
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "Makes no sense",
+        "quote": "I wouldn't even think it of someone who acts with integrity",
+        "rewriteHint": "Say: 'I would not be surprised if Duke Augustus had you murdered in your sleep.'"
+      },
+      {
+        "index": 49,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Paul Vanderhoffen was Prince Hilary",
+      "Cousin Augustus is now duke",
+      "Georges Desmarets was dismissed over money",
+      "Desmarets told the princess's father the truth",
+      "Desmarets wants Vanderhoffen to claim the throne",
+      "Attack on Vanderhoffen last night",
+      "Heinrich Obendorf has the job of killing him",
+      "Vanderhoffen keeps his agreement",
+      "He walks to Mildred Claridge's home"
+    ],
+    "doNot": [
+      "No hints in place of names",
+      "Keep speakers clear",
+      "Do not lengthen OK sentences",
+      "Do not add new plot"
+    ],
+    "summary": "The story of the plot cannot be followed: it is told through hints about 'the politician' and 'Machiavelli', speakers are mixed up and several sentences make no sense. Say plainly who did what and who speaks; the final part about Mildred is clear and can stay.",
+    "checkedAt": "2026-12-30T17:04:37.969Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

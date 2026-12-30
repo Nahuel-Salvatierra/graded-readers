@@ -18,12 +18,56 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 70,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Julia Westall's husband questions her about her changing views on marriage and her daughter's exposure to his ideas, leading to a tense conversation.",
-    "checkedAt": "2026-12-30T08:50:22.368Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "Wrong preposition changes the meaning.",
+        "quote": "adjusted the lamp on his elbow",
+        "rewriteHint": "moved the lamp beside his elbow"
+      },
+      {
+        "index": 57,
+        "ok": false,
+        "issue": "The reply does not fit what came before.",
+        "quote": "\"Your words are very kind, but I think you're overestimating",
+        "rewriteHint": "\"I think you underestimate the effect of your speeches,\" she said."
+      },
+      {
+        "index": 58,
+        "ok": false,
+        "issue": "'The pages he was cutting' is unclear for modern readers.",
+        "quote": "the pages he was cutting",
+        "rewriteHint": "the new magazine whose pages he was opening with a knife"
+      },
+      {
+        "index": 63,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "They discuss their ideas about marriage",
+      "The Van Sideren circle",
+      "Julia worries about Una",
+      "Westall says Una can look after herself",
+      "He says he would like to know her better",
+      "Julia's first marriage was difficult"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Do not change the dialogue order",
+      "Do not change the plot"
+    ],
+    "summary": "Clear B2 dialogue that is easy to follow. A few details are confusing (a lamp 'on his elbow', the magazine exchange, 'your words are very kind'), which are worth a small fix.",
+    "checkedAt": "2026-12-30T17:04:38.101Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

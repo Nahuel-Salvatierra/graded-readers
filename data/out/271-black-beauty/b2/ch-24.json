@@ -9,12 +9,78 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "John shares his life story with James, who is leaving to make his own way in the world, and expresses his disagreement with the saying \"Everyone looks after themselves and takes care of number one.\"",
-    "checkedAt": "2026-12-30T13:07:54.708Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Duplicate answer to James",
+        "quote": "I don't think it's right to just think about yourself",
+        "rewriteHint": "Delete it and keep the longer reply that follows"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Idiom above B2",
+        "quote": "teach me the ropes",
+        "rewriteHint": "teach me the work"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Rare phrase",
+        "quote": "there was a catch in his voice",
+        "rewriteHint": "his voice shook a little"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Unclear idiom",
+        "quote": "looked down in the mouth that morning",
+        "rewriteHint": "looked unhappy that morning"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Second description of the same moment",
+        "quote": "James looked down at his boots that morning",
+        "rewriteHint": "Merge with the sentence before"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Confusing: James is gone, but the timing is not clear",
+        "quote": "exercising him while James was away",
+        "rewriteHint": "After James left, John exercised him for a few days"
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "John",
+      "James",
+      "Nelly",
+      "the kind mistress",
+      "old Norman",
+      "John's orphan story",
+      "debate about selfishness",
+      "Joe Green starts work",
+      "Merrylegs",
+      "James says goodbye"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "limit idioms",
+      "keep names consistent"
+    ],
+    "summary": "Language level is mostly B2, but repeated lines confuse the reader: John replies twice to the question about looking after number one, and James's sad look is described twice. Remove the repeats, simplify a few idioms and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.854Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

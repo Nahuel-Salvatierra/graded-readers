@@ -14,12 +14,63 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 48,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Mr. Wycherley proposes to Olivia on a boat, revealing his love for her and wanting to leave his old life behind with its societal expectations and masks.",
-    "checkedAt": "2026-12-30T15:35:55.704Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Meaningless sentence",
+        "quote": "I agree with what prayer must say",
+        "rewriteHint": "Say: 'I cannot think what prayer to say,' he replied."
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Wrong speaker and addressee",
+        "quote": "Mr. Wycherley, his companion said with a sharp tone",
+        "rewriteHint": "Say: 'Mr. Wycherley,' Araminta said sharply, 'the way your...' and check who is being criticised."
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Unclear why the young man praises her here",
+        "quote": "I had admired you, Miss Vining",
+        "rewriteHint": "Make clear that Minifie admires her courage."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'He' seems to refer to Minifie",
+        "quote": "He turned to Olivia",
+        "rewriteHint": "Say: 'Wycherley turned to Olivia.'"
+      },
+      {
+        "index": 46,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Wycherley",
+      "Olivia, Lady Drogheda",
+      "Mr. Minifie rescues them by boat",
+      "Araminta and Minifie are eloping to Milanor",
+      "Araminta rejects Wycherley",
+      "Debt of £1500 to her brother-in-law",
+      "Bessington",
+      "Clergyman at Milanor",
+      "Olivia hesitates about country life",
+      "She finally agrees to marry him"
+    ],
+    "doNot": [
+      "Name the speaker clearly",
+      "Do not lengthen OK sentences",
+      "Do not change the plot"
+    ],
+    "summary": "Words are mostly B2, but the story cannot be followed well: the first line is meaningless, Araminta's speech is wrongly attributed and addressed to Mr. Wycherley, and 'He turned to Olivia' seems to mean Minifie when it is Wycherley. Fix speakers and the opening; keep the clear final exchange.",
+    "checkedAt": "2026-12-30T17:04:37.943Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

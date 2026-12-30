@@ -22,12 +22,74 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 67,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Roxy, a slave mother, contemplates killing her child to prevent it from being sold down the river, but ultimately decides to switch the babies.",
-    "checkedAt": "2026-12-30T11:54:20.163Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "The joke about Adam is unclear without saying it is ironic.",
+        "quote": "the first person to make our lives better",
+        "rewriteHint": "Say: We should thank Adam, because he brought death into the world."
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Unclear who 'you' and 'him' are.",
+        "quote": "God was kind to you, but not to him",
+        "rewriteHint": "Say: God was kind to that white baby, but not to you."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Says the opposite of the intended meaning.",
+        "quote": "Killing my child won't save it",
+        "rewriteHint": "Say: Killing my child will save him from being sold down the river."
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Very confusing way of speaking about herself and the baby.",
+        "quote": "my poor baby's mother has to kill you",
+        "rewriteHint": "Say: Your poor mother has to kill you to save you."
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Sounds as if she is in the river already and wants to be taken out.",
+        "quote": "I won't be taken out of the river",
+        "rewriteHint": "Say: I don't want people to pull my body out of the river in this old dress."
+      },
+      {
+        "index": 32,
+        "ok": true
+      },
+      {
+        "index": 48,
+        "ok": false,
+        "issue": "The point of the joke is unclear.",
+        "quote": "This baby is dressed too fancy for this place",
+        "rewriteHint": "Say that she does not want the people in heaven to notice how poorly the baby is dressed."
+      }
+    ],
+    "mustKeep": [
+      "Roxy fears her baby will be sold down the river",
+      "she decides to drown herself with the baby",
+      "she puts on her new Sunday dress",
+      "she dresses the baby in Tommy's white gown",
+      "she sees the babies look the same",
+      "she swaps their clothes and the coral necklace",
+      "she puts her own child in Tommy's cradle"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "make clear which baby is meant",
+      "no contradictions"
+    ],
+    "summary": "Most of the scene is clear B2 narration, but Roxy's long speech has serious errors: one sentence says the opposite of what she means, and it is often unclear which baby she is talking to or about. Fix those lines; leave the dress scene and the swap mostly unchanged.",
+    "checkedAt": "2026-12-30T17:04:37.528Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

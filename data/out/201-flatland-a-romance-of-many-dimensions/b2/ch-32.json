@@ -14,12 +14,64 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 48,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A stranger from space attempts to convince a Square from Flatland that he has a third dimension, which the Square struggles to comprehend.",
-    "checkedAt": "2026-12-30T07:52:57.419Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "This exchange repeats the earlier one about breadth and length almost exactly.",
+        "quote": "I've already explained that a woman is broad",
+        "rewriteHint": "Delete the repeated paragraph."
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "The Stranger starts speaking without quotes or a label, so 'I' seems to be the narrator.",
+        "quote": "I'm not just a flat shape, but a three-dimensional being",
+        "rewriteHint": "Add 'The Stranger continued:' and quotation marks."
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "'Intersect' is difficult.",
+        "quote": "When I intersect with your two-dimensional world",
+        "rewriteHint": "Say 'When I pass through your flat world'."
+      },
+      {
+        "index": 55,
+        "ok": false,
+        "issue": "'Irrefutable' is C1-C2 vocabulary.",
+        "quote": "irrefutable proof of my claims",
+        "rewriteHint": "Say 'clear proof that I am right'."
+      },
+      {
+        "index": 60,
+        "ok": false,
+        "issue": "Leftover illustration markers that are not part of the story.",
+        "quote": "[Illustration 8] [ASCII approximation follows]",
+        "rewriteHint": "Delete both markers."
+      }
+    ],
+    "mustKeep": [
+      "The Stranger (a Sphere)",
+      "The narrator (a Square)",
+      "Family affairs are not enough proof",
+      "Woman seen as a line with length and breadth",
+      "Height as the third dimension",
+      "The Sphere is made of many circles, up to 13 inches wide",
+      "Lineland comparison",
+      "The Sphere rises and his circle shrinks"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not repeat exchanges",
+      "keep the narrator consistent"
+    ],
+    "summary": "The vocabulary is mostly manageable, but the text is very confusing. It switches from 'The Square' to an unmarked first-person speech by the Stranger, repeats one exchange almost word for word, and ends with leftover illustration markers. Fix speakers, remove the repetition and markers, and simplify a few hard words.",
+    "checkedAt": "2026-12-30T17:04:37.716Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -18,12 +18,72 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 80,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Mowgli sings a song to the pack, reminding them of their freedom and unity, and they agree to hunt with him again.",
-    "checkedAt": "2026-12-30T11:14:59.213Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Odd image of running to someone's feet.",
+        "quote": "rushed over to Mowgli's bare feet",
+        "rewriteHint": "Bagheera ran up to Mowgli"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Rare word 'slivers'.",
+        "quote": "four slivers of bamboo",
+        "rewriteHint": "four small pieces of bamboo"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'Scrappy' is confusing here.",
+        "quote": "thin and scrappy",
+        "rewriteHint": "thin and weak"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Incorrect article before a name.",
+        "quote": "The Gray Brother and Akela",
+        "rewriteHint": "Gray Brother and Akela"
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "This comment about the song comes after the story has ended.",
+        "quote": "Mowgli's song was a lively one",
+        "rewriteHint": "Delete it or move it to the moment when Mowgli sings."
+      }
+    ],
+    "mustKeep": [
+      "Mowgli",
+      "Bagheera",
+      "Akela",
+      "Gray Brother",
+      "the four cubs",
+      "Shere Khan's skin on the Council Rock",
+      "the pack has no leader",
+      "Mowgli keeps his promise and sings",
+      "the pack asks Akela and Mowgli to lead",
+      "Mowgli decides to hunt alone",
+      "the cubs join him",
+      "he later marries"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "leave clear sentences unchanged"
+    ],
+    "summary": "Short, mostly clear B2 ending. A few words and phrases are awkward ('slivers', 'scrappy', 'The Gray Brother'), and the last line about the song appears out of place after the ending. Adjust those only.",
+    "checkedAt": "2026-12-30T17:04:37.760Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

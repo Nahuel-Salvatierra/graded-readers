@@ -14,12 +14,61 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Darnford visits Maria in her room, sharing stories about his past and revealing a vulnerable side, as they begin to form a deeper connection.",
-    "checkedAt": "2026-12-30T09:07:06.787Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Wrong pronoun: it should be Darnford, a man.",
+        "quote": "She had rescued her from a difficult situation",
+        "rewriteHint": "Say 'He had rescued her'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'on his face' is repeated in one sentence.",
+        "quote": "with a mix of emotions on his face",
+        "rewriteHint": "Say 'looked around the room with mixed feelings'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "The meaning is vague.",
+        "quote": "they didn't let their emotions overflow",
+        "rewriteHint": "Say 'they both stayed calm'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The meaning is unclear.",
+        "quote": "I was taught to love by someone I'm not proud of",
+        "rewriteHint": "Say 'My first lover was a woman I am not proud of'."
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Darnford bribes the head of the house to visit Maria",
+      "he had helped Maria once before",
+      "their first conversation is awkward",
+      "books reveal their feelings",
+      "his parents loved horses and gambling",
+      "he went to Eton",
+      "he spent his inheritance and joined the army",
+      "he was wounded and captured in America"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new plot events",
+      "no idioms"
+    ],
+    "summary": "Mostly clear B2 narrative and speech. Fix the wrong pronoun that makes Darnford a woman, the repeated phrase about his face and the vague lines about emotions. Leave Darnford's life story as it is.",
+    "checkedAt": "2026-12-30T17:04:37.610Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

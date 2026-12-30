@@ -14,12 +14,58 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 75,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator's mother died shortly after giving birth to her, and she was left to be cared for by a neglectful nurse in a damp cellar.",
-    "checkedAt": "2026-12-30T09:09:58.298Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'drummed into her' is an idiom.",
+        "quote": "had been drummed into her so strongly",
+        "rewriteHint": "Say 'had been taught to her so strongly'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Wrong and confusing: it refers to the month after the birth.",
+        "quote": "during my mum's month of pregnancy",
+        "rewriteHint": "Say 'during the days when my mum was giving birth and recovering, she demanded complete silence'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Quotation marks stop although Jemima is still speaking.",
+        "quote": "The nurse who took care of me was a hard woman",
+        "rewriteHint": "Continue the quotation marks to the end of her speech."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Jemima tells her story",
+      "her parents were servants who had an affair",
+      "her father refused to marry her mother",
+      "the mother died nine days after the birth",
+      "the strict employer did not care",
+      "Jemima was given to a cheap, hard nurse",
+      "neglected childhood in a cellar",
+      "her father married another servant and opened a shop"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new plot events",
+      "no idioms"
+    ],
+    "summary": "A clear and moving first-person story at B2. Fix the confusing sentence about the employer and the 'month of pregnancy', and keep the quotation marks to the end of Jemima's speech. Leave the childhood description as it is.",
+    "checkedAt": "2026-12-30T17:04:37.614Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

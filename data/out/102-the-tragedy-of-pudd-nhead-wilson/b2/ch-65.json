@@ -9,12 +9,70 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Pudd'nhead Wilson presents a new theory in court, arguing that the murder was motivated by robbery rather than revenge.",
-    "checkedAt": "2026-12-30T12:42:51.740Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Missing closing quotation mark, so speech and narration run together.",
+        "quote": "I have other evidence, and it's stronger. This piqued",
+        "rewriteHint": "Close the quote after 'stronger.' and begin 'This made the court curious' as narration."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'him' is unclear and the logic is confusing.",
+        "quote": "trying to save Count Luigi by killing him",
+        "rewriteHint": "Say 'trying to save Count Luigi's life by killing the judge'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Makes the defence lawyer accuse his own side, which is incoherent.",
+        "quote": "the brothers were in the room for a different reason",
+        "rewriteHint": "Say that another person, a thief, may have been in the room to steal something."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Continues the same confusion about the brothers stealing.",
+        "quote": "could be a sign of their true intentions",
+        "rewriteHint": "Remove, or say that the real thief's plan must be examined."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Howard is not introduced, so the learner does not know who he is.",
+        "quote": "Howard's expression remained impassive",
+        "rewriteHint": "Say 'Howard, the lawyer for the State, showed no emotion'."
+      },
+      {
+        "index": 5,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Pudd'nhead Wilson",
+      "worked all night enlarging his fingerprint records",
+      "pantograph",
+      "Tom Driscoll mocks the records",
+      "Howard",
+      "Judge Driscoll",
+      "the accused brothers, Count Luigi",
+      "Wilson accepts that the knife prints are the murderer's",
+      "Wilson argues the motive was robbery"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new plot events",
+      "keep every speech inside clear quotation marks",
+      "no new idioms"
+    ],
+    "summary": "Vocabulary and sentence length are mostly suitable for B2. Fix the missing closing quotation marks, the unclear pronoun about who was killed, and the last paragraph, where the defence lawyer seems to accuse the accused brothers of going there to steal, which makes no sense. Leave the narration about Wilson's preparation as it is.",
+    "checkedAt": "2026-12-30T17:04:37.590Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

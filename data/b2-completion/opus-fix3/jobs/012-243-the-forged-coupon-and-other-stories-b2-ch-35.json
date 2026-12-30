@@ -1,0 +1,43 @@
+{
+  "id": "012-243-the-forged-coupon-and-other-stories-b2-ch-35",
+  "slug": "243-the-forged-coupon-and-other-stories",
+  "gutenbergId": 243,
+  "bookTitle": "243-the-forged-coupon-and-other-stories",
+  "author": "Unknown",
+  "level": "b2",
+  "chapterIndex": 34,
+  "chapterId": "ch-35",
+  "chapterTitle": "Part 1 (19/19)",
+  "originalText": "Maria Semenovna felt a bit scared at first, but once she was inside the house, giving her father and nephew Fedia the presents she had brought, and patting the dog Treasure, who was whining with joy, she forgot about her fears. She handed over the money to her father and got to work, as there was always plenty to do.\n\nThe man she met face to face was Stepan. After killing the innkeeper, he didn't return to town. It was strange, but he wasn't sorry about committing the murder. He kept thinking about the murdered man over and over again the next day, and he enjoyed the memory of having done it so skillfully and cleverly that no one would ever discover it. He wouldn't be caught, and he could keep killing people in the same way. Sitting in the pub, having his tea, he looked around at the people and thought about how he could kill them too. In the evening, he went to a carter's house, a man from his village, to spend the night. The carter wasn't home, so he waited for him and started talking to the carter's wife. But when she turned her back on him, the idea came into his mind to kill her. At first, he was surprised by himself, and he shook his head, but the next moment he grabbed the knife he had hidden in his boot, knocked the woman down, and cut her throat. When the children started screaming, he killed them too and left the town. He didn't look for another place to stay, but left the town right away. In a nearby village, he went to the inn and slept there. The next day, he returned to the district town, and there he overheard Maria Semenovna talking to the schoolmaster in the street. Her expression frightened him, but he decided to sneak into her house and steal the money she had received.\n\nWhen night fell, he broke the lock and entered the house. The first person to hear his footsteps was the younger daughter, the married one. She screamed. Stepan stabbed her right away with his knife. Her husband woke up and attacked Stepan, grabbing his throat and struggling desperately. But Stepan was the stronger man and overpowered him. After killing him, Stepan, excited from the long fight, stepped into the next room behind a partition. That was Maria Semenovna's bedroom. She sat up in bed, looked at Stepan with her mild, frightened eyes, and crossed herself.\n\nOnce again, her expression scared Stepan. He looked down. \"Where's your money?\" he asked, without raising his face. She didn't answer. \"Where's the money?\" he asked again, showing her his knife. \"How can you...,\" she said. \"You'll see how,\" Stepan replied. He came closer to her, to grab her hands and stop her from struggling, but she didn't even try to lift her arms or resist; she pressed her hands to her chest and sighed heavily. \"Oh, what a great sin!\" she cried. \"How can you! Have mercy on yourself. To destroy someone's soul... and worse, your own!\"\n\nStepan couldn't take her crying anymore, and he quickly pulled out a knife. \"Stop that!\" he shouted. She fell back with a hoarse scream, and the pillow was covered in blood. He turned away, and started going through the rooms to gather everything he thought was valuable. He made a pile of the most important things, lit a cigarette, sat down for a bit, smoothed out his clothes, and left the house.\n\nHe thought this murder wouldn't bother him more than the others he'd done before. But before he could find a place to stay for the night, he felt completely exhausted and couldn't walk any further. He sat down in the gutter and stayed there for the rest of the night, and the next day, and the next night.",
+  "outFile": "data/out/243-the-forged-coupon-and-other-stories/b2/ch-35.json",
+  "promptFile": "prompts/simplify-b2-fix.txt",
+  "wordlistSample": "ability, abroad, absence, absolute, academic, accept, access, accident, account, accurate, achieve, acknowledge, acquire, across, action, active, actual, adapt, addition, adequate, adjust, admire, admit, adopt, adult, advance, advantage, adventure, advice, affair, affect, afford, agency, agent, agriculture, aim, alcohol, alive, allocate, allowance, alter, alternative, ambition, amount, amuse, analyse, analysis, ancient, anger, announce, annual, anxiety, apart, apologise, apparent, appeal, apply, appoint, appreciate, approach, appropriate, approve, approximate, argue, argument, arise, army, arrange, arrest, article, artificial, ashamed, aspect, assess, assign, assist, associate, assume, assure, atmosphere",
+  "sourceMode": "fix-current",
+  "judgeSummary": "Clear B2 narrative with short, direct sentences and good dialogue. One paragraph is very long and contains a repeated idea about leaving the town, and Stepan 'pulls out' a knife he is already holding. Small fixes only.",
+  "fixNotes": "- [#16] quote: \"He didn't look for another place to stay, but left\" problem: Repeats that he left the town fix: Delete this sentence.\n- [#47] quote: \"he quickly pulled out a knife\" problem: The knife was already in his hand fix: he quickly raised the knife\n- [#3] quote: \"The man she met face to face was Stepan\" problem: Very long paragraph begins here fix: Divide this section into shorter paragraphs.",
+  "mustKeep": "- Maria Semenovna comes home to her father and Fedia\n- dog Treasure\n- Stepan kills a carter's wife and children\n- he overhears her about the money\n- he kills her sister, the husband and Maria Semenovna\n- her words 'Have mercy on yourself'\n- he takes valuables\n- he collapses in the gutter",
+  "doNot": "- do not lengthen OK sentences\n- no idioms",
+  "fidelityErrors": [
+    {
+      "type": "repeated",
+      "severity": "minor",
+      "adapted": "he killed them too and left the town. He didn't look for another place to stay, but left the town right away.",
+      "source": "He did not look out for another place to spend the night, but at once left the town.",
+      "problem": "Stepan's leaving the town is told twice."
+    },
+    {
+      "type": "wrong_fact",
+      "severity": "serious",
+      "adapted": "Stepan couldn't take her crying anymore, and he quickly pulled out a knife. \"Stop that!\" he shouted.",
+      "source": "Stepan could not stand her voice any longer, and drew his knife sharply across her throat.",
+      "problem": "Cutting Maria Semenovna's throat, her murder, is replaced by merely pulling out a knife."
+    },
+    {
+      "type": "wrong_fact",
+      "severity": "minor",
+      "adapted": "He sat down in the gutter and stayed there",
+      "source": "He stepped down into the gutter and remained lying there",
+      "problem": "Stepan lies in the gutter rather than sitting."
+    }
+  ]
+}

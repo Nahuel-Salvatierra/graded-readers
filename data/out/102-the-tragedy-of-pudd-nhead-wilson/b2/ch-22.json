@@ -9,12 +9,57 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 75,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Roxy, a 35-year-old chambermaid, loses her savings and struggles to find a new place to live after the bank where she kept her money goes bankrupt.",
-    "checkedAt": "2026-12-30T12:04:01.517Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Vague and not connected to the story.",
+        "quote": "important to think about the importance of things",
+        "rewriteHint": "Delete it, or state the idea simply."
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "The reference is unclear.",
+        "quote": "made a mistake by trusting one black person",
+        "rewriteHint": "Say who she trusted and what happened, or say: She had decided never to depend on anyone again."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "No first visit to the bank was mentioned.",
+        "quote": "She returned to the bank an hour later",
+        "rewriteHint": "Say: She went to the bank, and an hour later she came out looking worried."
+      },
+      {
+        "index": 30,
+        "ok": true
+      },
+      {
+        "index": 45,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Roxy works on the Grand Mogul for eight years",
+      "rheumatism makes her stop",
+      "she saves money in a New Orleans bank",
+      "the bank fails",
+      "officials collect money for her",
+      "she returns to Dawson's Landing",
+      "Tom is often in St. Louis",
+      "old master gives him fifty dollars a month"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no vague general remarks"
+    ],
+    "summary": "Mostly clear and well-ordered B2 narration. A few points need small fixes: the unclear remark about trusting a black person, the sudden return to the bank and an opening paragraph with a vague idea. Leave the rest unchanged.",
+    "checkedAt": "2026-12-30T17:04:37.543Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

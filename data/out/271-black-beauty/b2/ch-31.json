@@ -9,12 +9,78 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 70,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Ginger, a carriage horse, is mistreated by being over-checked and eventually rebels, causing a chaotic scene, but is eventually freed by the groom.",
-    "checkedAt": "2026-12-30T13:14:11.883Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Too many rare words",
+        "quote": "a drab uniform with scarlet breeches",
+        "rewriteHint": "a dull uniform with bright red short trousers"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'coddling' is C2",
+        "quote": "no more of this coddling and nonsense",
+        "rewriteHint": "no more of this silly softness"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'terret' is specialist jargon",
+        "quote": "York removed the terret to shorten the rein",
+        "rewriteHint": "York unfastened the rein to make it shorter"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'winch', 'trace' and 'unhitch' are too hard",
+        "quote": "Cut the trace here, if you can't unhitch it",
+        "rewriteHint": "Cut the strap if you can't undo it"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'near leg' is horse jargon",
+        "quote": "hitting me hard on my near leg",
+        "rewriteHint": "hitting me hard on my left leg"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Very long paragraph",
+        "quote": "York came over to us and tightened our reins",
+        "rewriteHint": "Split into two or three paragraphs"
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Ginger",
+      "York",
+      "my lady",
+      "the narrator horse",
+      "check-rein tightened notch by notch",
+      "the narrator's physical strain",
+      "trip to the Duchess of B----",
+      "Ginger rears and kicks",
+      "York sits on her head",
+      "the narrator is freed with a sore leg"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no extra idioms",
+      "keep first-person horse narrator"
+    ],
+    "summary": "The story is clear and engaging, but the accident scene is full of harness jargon (terret, trace, winch, unhitch) and some rare words. Simplify those and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.860Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

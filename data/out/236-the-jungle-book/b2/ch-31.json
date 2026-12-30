@@ -9,12 +9,73 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Kotick, a young seal, learns to navigate the dangers of the sea and eventually becomes confident in his swimming abilities.",
-    "checkedAt": "2026-12-30T11:17:53.976Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The speech starts without saying who is speaking.",
+        "quote": "You shouldn't go swimming until you're six weeks old",
+        "rewriteHint": "Start with: Matkah told Kotick, 'You shouldn't go swimming...'"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "It is physically unclear to be hit by your own flippers.",
+        "quote": "your head might get hit by your flippers",
+        "rewriteHint": "your back flippers might go up and your head might go under the water"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Strange form of address that confuses readers.",
+        "quote": "They're as bad as it gets, dear rat",
+        "rewriteHint": "Killer whales are the worst, my dear."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'Mange' is a rare word.",
+        "quote": "don't get mange",
+        "rewriteHint": "don't get a skin disease"
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "'Comber' is a very rare word.",
+        "quote": "on top of a big comber",
+        "rewriteHint": "on top of a big wave"
+      },
+      {
+        "index": 44,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Kotick",
+      "Matkah",
+      "the holluschickie",
+      "Sea Pig",
+      "mother's warnings about the sea",
+      "Kotick almost drowns",
+      "he learns to swim in a shallow pool",
+      "he plays with friends",
+      "the Killer Whale's fin",
+      "the seals leave St. Paul's in October",
+      "Matkah teaches him to sleep in the sea",
+      "porpoises explain tingling tails and storms"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "name who is speaking",
+      "no unusual idioms"
+    ],
+    "summary": "Most of the narration about Kotick learning to swim is clear B2. The opening speech has no speaker and includes a strange phrase ('dear rat'), and some words and idioms are harder. Fix the opening and those phrases; leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.763Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

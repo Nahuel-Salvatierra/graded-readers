@@ -9,12 +9,65 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 55,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The old man reflects on his life, love, and art, acknowledging his own flaws and the role of his loved ones, including his daughter Judith, in shaping his legacy.",
-    "checkedAt": "2026-12-30T15:24:10.712Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "The narrator becomes 'I'; the woman should be speaking.",
+        "quote": "\"Yes, that's true,\" I said",
+        "rewriteHint": "'\"Yes, that's true,\" she said.'"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Latin phrase is not explained.",
+        "quote": "Solvitur ambulando, my dear",
+        "rewriteHint": "Delete it, or say 'Time solves problems, my dear.'"
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "There is no speaker, so it is unclear who says this.",
+        "quote": "The truth is that I'm exactly what I claimed",
+        "rewriteHint": "Add 'he replied' and put it in quotation marks."
+      },
+      {
+        "index": 53,
+        "ok": false,
+        "issue": "'vine clinging to a trellis' is hard.",
+        "quote": "like a vine clinging to a trellis",
+        "rewriteHint": "'held yours very tightly'"
+      },
+      {
+        "index": 63,
+        "ok": false,
+        "issue": "Meaningless line.",
+        "quote": "You should be either a man or a woman",
+        "rewriteHint": "'You should be kinder!'"
+      }
+    ],
+    "mustKeep": [
+      "Hamnet's death",
+      "hardships calm with age",
+      "Job",
+      "Judith's way of thinking",
+      "she left him ill and Judith cared for him",
+      "the woman lost her boy",
+      "his poems will be remembered",
+      "even ordinary people have some greatness"
+    ],
+    "doNot": [
+      "no first-person narrator",
+      "do not lengthen OK sentences",
+      "no foreign phrases",
+      "do not add new plot events"
+    ],
+    "summary": "The speakers are confused: the narrator suddenly says 'I said', a speech starts with no speaker, and 'You should be either a man or a woman' makes no sense. Latin and difficult images add to the problem. Mark speakers clearly and simplify these lines.",
+    "checkedAt": "2026-12-30T17:04:37.928Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -9,12 +9,61 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 77,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Jerry and the narrator, a horse, enjoy a leisurely walk in a meadow after a dinner together, and later face harsh winter weather together.",
-    "checkedAt": "2026-12-30T13:35:24.778Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The reason does not make sense: having dinner together is why he would stay, not walk.",
+        "quote": "since they were having dinner together",
+        "rewriteHint": "Jerry thanked him but said he had brought his own food and would rather walk in the meadow."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'hawthorn' and 'long sprigs of ivy' are above B2.",
+        "quote": "picking flowers and hawthorn by the brook",
+        "rewriteHint": "picking wild flowers by the small stream"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'roughed up' has an unfamiliar technical meaning here.",
+        "quote": "our shoes would be roughed up",
+        "rewriteHint": "our shoes were made rougher"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 35,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Jack enjoys the meadow",
+      "Jerry reads, sings and picks flowers for Dolly",
+      "Jack has not been in a field since leaving Ginger at Earlshall",
+      "hard winter for horses and cabmen",
+      "Jerry avoids the Rising Sun pub",
+      "Polly sends hot food with Dolly",
+      "the kind gentleman waits for Jerry to finish his soup"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no poetic metaphors"
+    ],
+    "summary": "Good B2 chapter with clear descriptions of the meadow, the winter and life on the cab stand. The first sentence is illogical and a few plant and horse terms are hard. Fix only those.",
+    "checkedAt": "2026-12-30T17:04:37.882Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

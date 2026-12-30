@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 1 (6/19)
+
+TEXT:
+Vassily, the yard-porter, had received another ten roubles from his master. He was completely calm, and he said with a smile that he knew nothing about Ivan Mironov. When he was asked to take the oath, he felt some fear inside, but he hid it and repeated the words that the old priest of the court read out to him. He swore on the holy Cross and the Gospel that he was telling the whole truth.
+
+The court decided against Ivan Mironov and ordered him to pay five roubles for the costs. Eugene Mihailovich generously paid this money for him. Before letting Ivan go, the judge gave him a stern warning. He told him to be more careful in the future and not to accuse respectable people. He also said that Ivan should be thankful that he did not have to pay the costs himself. He was lucky, too, that nobody had taken him to court for slander, which means telling lies that damage a person's name. For that, he would have spent three months in prison.
+
+"I offer my humble thanks," said Ivan Mironov. He shook his head and left the court with a heavy sigh.
+
+Everything seemed to have ended well for Eugene Mihailovich and Vassily. But it only looked that way. Something had happened that nobody noticed, and it was much more important than everything that people had seen.
+
+Vassily had left his village and moved to the city over two years ago. As time passed, he sent less and less money to his father, and he did not ask his wife, who had stayed at home, to join him. He didn't need her. In the city, he could have as many wives as he wanted, and much better ones than that clumsy village woman.
+
+Every year, Vassily learned more about the ways of city people and forgot the customs of the country. There, everything was rough, grey, poor and untidy. Here, everything seemed refined, clean, rich and well organised. He became more and more certain that country people lived like wild animals and had no idea what life was, and that only city life was real. He read books by clever writers and went to performances at the Peoples' Palace. In the country, people could not even dream of such wonders.
+
+In the country, old men said, "Obey the law, live with your wife, work, don't eat too much, and don't care about fine clothes." But in the city, the clever and educated people, who knew what the law really was, only followed their own pleasures. And their lives were better for it.
+
+Before the business of the forged coupon, Vassily could not really believe that rich people lived without any moral law. But after it, he began to change his mind. Then he lied under oath, and although he had been afraid, nothing bad happened to him. In fact, he earned ten roubles from it. Now he was completely certain that there were no moral laws at all, and that the only thing to do was to follow his own interests and pleasures. This became his rule in life.
+
+So when he bought goods for the people who lived in the house, he kept as much of their money for himself as he could. But this did not cover all his expenses. Then he started stealing money and all kinds of valuable things whenever he had the chance. One day, he stole a purse full of money from Eugene Mihailovich, but he was found out. Eugene Mihailovich did not hand him over to the police, but he fired him immediately.
+
+Vassily did not want to go back to his village, so he stayed in Moscow with his girlfriend and looked for a new job. He found one as a yard-porter at a grocer's shop, but the pay was low. The very next day, he was caught stealing bags. The grocer didn't call the police, but gave him a good beating and threw him out. After that, Vassily could not find work, and his money was soon gone. He had to sell all his clothes and walked around almost in rags. His girlfriend left him. But he stayed cheerful, and when spring came, he started to walk home.
+
+Peter Nikolaevich Sventizky was a short man who wore black glasses, because he had weak eyes and was in danger of going completely blind. He got up at dawn, as usual, and had a cup of tea. Then he put on his short fur coat, which had black sheep fur around the edges, and went to check the work on his estate.

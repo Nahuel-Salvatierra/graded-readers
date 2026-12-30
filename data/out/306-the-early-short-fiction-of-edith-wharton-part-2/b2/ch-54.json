@@ -18,12 +18,73 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 48,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A mother senses her child's impending pain and sorrow, and another mother might feel sympathy, but Jesus' resurrection offers hope.",
-    "checkedAt": "2026-12-30T08:57:13.415Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Nonsense: it says 'your mother' while speaking to the Mother.",
+        "quote": "Your mother looks worried, Mother.",
+        "rewriteHint": "You look worried, Mother Mary."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Confusing comparison and no context for Calvary.",
+        "quote": "like a dark shadow falling on Calvary",
+        "rewriteHint": "perhaps she is thinking of Calvary, the hill where her son will die"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'She', 'you' and 'your' are mixed up.",
+        "quote": "It's as if she can see the sadness in your eyes, even though you're smiling.",
+        "rewriteHint": "Use only 'you' for Mary and remove the contradiction."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Unclear who is crying and when.",
+        "quote": "she's guessing that she'll be crying bitter tears when the bad times come",
+        "rewriteHint": "You know that you will cry bitterly when that day comes."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'Her', 'she' and 'her' refer to different people and confuse the reader.",
+        "quote": "If another mother sees her and feels a pang of sympathy",
+        "rewriteHint": "If another mother looks at this painting and feels sorry for you"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'Attached to her' is unclear.",
+        "quote": "who's also very attached to her",
+        "rewriteHint": "who also loves her very much"
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "A painting of the Madonna by Botticelli in the Louvre",
+      "The speaker talks to the Virgin Mary",
+      "Mary looks sad and worried",
+      "She seems to foresee the death of her son at Calvary",
+      "Another mother looking at the painting may think of her own child",
+      "Tell that mother that Jesus came back to life"
+    ],
+    "doNot": [
+      "do not use unclear pronouns",
+      "do not add new metaphors",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Words are simple, but the meaning is very hard to follow. The first sentence is nonsense, and 'you', 'she' and 'her' keep changing without explanation. A rewriter must make clear that the speaker talks to the Virgin Mary in a painting, and say who each pronoun means.",
+    "checkedAt": "2026-12-30T17:04:38.109Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

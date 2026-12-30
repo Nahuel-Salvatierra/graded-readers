@@ -14,12 +14,68 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 78,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator and their companions experience a fire in their stable, and the aftermath of the fire is a central focus of the passage.",
-    "checkedAt": "2026-12-30T13:06:58.425Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "The sentence is very long and chains many actions, so it is hard to follow.",
+        "quote": "At first, no one knew how the fire had started, but eventually a man said",
+        "rewriteHint": "Split it: 'At first, no one knew how the fire had started. Then a man said...'"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'Under hostler' is an old, unfamiliar term.",
+        "quote": "Then the under hostler said",
+        "rewriteHint": "Then the second stableman said"
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "'He and James' is unclear, and James is the person speaking.",
+        "quote": "Before he and James left us for the night",
+        "rewriteHint": "Before John and James left us for the night"
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "Nobody has mentioned six weeks, so the reaction is confusing.",
+        "quote": "Six weeks? That's a long time before he'll be useful.",
+        "rewriteHint": "Add to John's line that Joe will have six weeks' training, e.g. 'He will have six weeks to learn.'"
+      },
+      {
+        "index": 26,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The horses escape to a large hotel",
+      "The master goes to the mistress and leaves James in charge",
+      "Screams of the horses left in the burning stable",
+      "Dick Towler and his pipe probably caused the fire",
+      "John Manly's rule: no pipes in the stable",
+      "Two horses died",
+      "The coachman at the friend's house praises James",
+      "Return home to John",
+      "Little Joe Green, fourteen and a half, will replace James",
+      "John is not afraid of hard work"
+    ],
+    "doNot": [
+      "Do not rewrite clear sentences",
+      "Do not add new events",
+      "Do not add idioms or poetic language",
+      "Do not change names or ages"
+    ],
+    "summary": "Clear B2 narrative with natural dialogue and manageable sentences. One real gap: James asks 'Six weeks?' although nobody has mentioned six weeks. A few smaller points (a very long sentence about the pipe, the phrase 'under hostler', 'Before he and James left us') could be simplified. Leave everything else unchanged.",
+    "checkedAt": "2026-12-30T17:04:37.853Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,67 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 75,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Carthoris's flier takes him to a deserted Martian city, where he discovers that his compass has been tampered with and he is lost, but he soon finds himself in a desperate rescue mission.",
-    "checkedAt": "2026-12-30T09:58:25.231Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'Repulsive rays' and 'hurtling moons' are unusual.",
+        "quote": "surrounded by the hurtling moons",
+        "rewriteHint": "under the fast-moving moons"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Repeats the same description used just before.",
+        "quote": "casting a golden glow over the vast, barren plain",
+        "rewriteHint": "shining on the dry land"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'Promontory' is above B2.",
+        "quote": "a massive promontory came into view",
+        "rewriteHint": "a large piece of high land came into view"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Ptarth is not Carthoris's home city.",
+        "quote": "the bustling streets and air patrol of his home city",
+        "rewriteHint": "the busy streets and air patrol of Ptarth"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Long sentence with advanced words.",
+        "quote": "preying on the weak and the unwary",
+        "rewriteHint": "attacking people who were weak or careless"
+      }
+    ],
+    "mustKeep": [
+      "Carthoris takes off for Ptarth and sleeps",
+      "He wonders if Thuvia loves someone else",
+      "He wakes over a dead sea bed near a ruined city",
+      "The compass has been tampered with on both dials",
+      "He is south-west of Helium",
+      "A green warrior drags a red woman across the plaza",
+      "Carthoris dives to help her"
+    ],
+    "doNot": [
+      "do not repeat descriptions",
+      "do not lengthen OK sentences",
+      "do not add metaphors"
+    ],
+    "summary": "Generally clear B2 narrative. Fix the mistake calling Ptarth Carthoris's home city, reduce the repeated descriptions of the barren plain and the empty city, and simplify a few words. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.132Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

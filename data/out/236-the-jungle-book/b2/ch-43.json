@@ -12,9 +12,73 @@
     "approvalPct": 50,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Rikki-tikki, a brave mongoose, outsmarts and kills Nagaina, a deadly cobra, to protect Teddy and the garden from her evil plans.",
-    "checkedAt": "2026-12-30T11:30:30.238Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Hard rhetorical question.",
+        "quote": "What price for a snake's egg?",
+        "rewriteHint": "What will you give me for this egg?"
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "Wrong character; Nagaina is alive and in front of him.",
+        "quote": "I caught Nagaina by the hood",
+        "rewriteHint": "I caught Nag by the hood"
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Contradicts the story.",
+        "quote": "She was dead before the big man killed her",
+        "rewriteHint": "Nag was dead before the big man shot him."
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "It is unclear who forgot the egg after the previous paragraph.",
+        "quote": "He had forgotten the egg",
+        "rewriteHint": "Rikki-tikki had forgotten the egg."
+      },
+      {
+        "index": 64,
+        "ok": false,
+        "issue": "The paragraph is repeated.",
+        "quote": "The grass stopped swaying, and Darzee said",
+        "rewriteHint": "Delete the duplicated paragraph."
+      },
+      {
+        "index": 69,
+        "ok": false,
+        "issue": "Rikki-tikki does not sing; this is illogical.",
+        "quote": "He sang a sad song, making it up",
+        "rewriteHint": "Darzee was still singing his sad song when the grass moved again."
+      }
+    ],
+    "mustKeep": [
+      "Rikki-tikki",
+      "Nagaina",
+      "Nag",
+      "Teddy",
+      "Teddy's father",
+      "Darzee",
+      "Darzee's wife",
+      "Rikki shows the last egg",
+      "the father pulls Teddy to safety",
+      "Nagaina takes the egg and flees",
+      "Rikki follows her into the hole",
+      "Rikki wins and comes out"
+    ],
+    "doNot": [
+      "do not repeat paragraphs",
+      "do not confuse Nag and Nagaina",
+      "do not lengthen OK sentences",
+      "no new plot events"
+    ],
+    "summary": "The language is mostly simple, but serious errors break understanding: Rikki says he caught Nagaina in the bathroom and that she died, although she is standing in front of him (it was Nag); a paragraph about Darzee's death song is repeated; and Rikki is said to sing a sad song. Correct these facts and delete the duplicate.",
+    "checkedAt": "2026-12-30T17:04:37.775Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

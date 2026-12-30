@@ -14,12 +14,52 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 75,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Carthoris and Kar Komak attempt to escape the city, but their plan is complicated by the need to retrieve thoats and navigate through a room filled with sleeping warriors.",
-    "checkedAt": "2026-12-30T10:27:13.294Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "The text never says that Carthoris strikes or kills this man.",
+        "quote": "Before Carthoris could strike, a savage grunt escaped",
+        "rewriteHint": "Carthoris struck him, and the man gave a loud cry as he fell dead."
+      },
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "'Cleft skull' is rare vocabulary.",
+        "quote": "touched the cleft skull with his hand",
+        "rewriteHint": "touched the broken head with his hand"
+      },
+      {
+        "index": 25,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Carthoris",
+      "Kar Komak",
+      "the archers are illusions",
+      "Carthoris goes to get thoats",
+      "sleeping green warriors",
+      "he takes two short swords",
+      "a warrior wakes",
+      "the Torquasians think the Tharks attack",
+      "they fight each other"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Clear B2 action narrative. One important step is missing: the reader never learns that Carthoris kills the warrior who woke up. Add that briefly and leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.169Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

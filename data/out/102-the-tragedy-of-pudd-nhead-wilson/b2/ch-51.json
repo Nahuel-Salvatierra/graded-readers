@@ -14,12 +14,72 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The election campaign in Dawson's Landing heats up, with Judge Driscoll delivering a devastating speech that ultimately leads to the twins' defeat.",
-    "checkedAt": "2026-12-30T12:29:54.401Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "The epigraph is illogical and mixes present tense with a dead artist.",
+        "quote": "In Rome, people initially mourn the death of Michelangelo, but soon they wish they had seen him create something.",
+        "rewriteHint": "Rewrite so the idea of too much of a good thing is clear, for example that visitors to Rome hear so much about Michelangelo that they are glad he is dead."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'torrent of ridicule' is advanced.",
+        "quote": "He poured out a torrent of ridicule",
+        "rewriteHint": "He made fun of them again and again"
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'charlatans' and 'sideshows' are rare words.",
+        "quote": "adventurers, charlatans, and people who worked in sideshows",
+        "rewriteHint": "adventurers, cheats and circus performers"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'derision' is above B2.",
+        "quote": "using endless derision",
+        "rewriteHint": "laughing at them again and again"
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "'organ-grinders' is an obscure image.",
+        "quote": "organ-grinders who had lost their monkey",
+        "rewriteHint": "street musicians who had lost their monkey"
+      }
+    ],
+    "mustKeep": [
+      "Election campaign with the twins",
+      "The twins' popularity falls",
+      "Rumours that the knife was never seen",
+      "Judge Driscoll and Tom campaign against them",
+      "Tom behaves well and is trusted with money from the safe",
+      "The Judge's speech mocks the twins",
+      "He hints the reward is a trick",
+      "Wilson wins and the twins lose",
+      "Tom returns to St. Louis",
+      "A new duel challenge from Count Luigi is expected",
+      "The twins hide from society"
+    ],
+    "doNot": [
+      "Do not lengthen clear sentences",
+      "No new idioms",
+      "Do not add events",
+      "Keep the calendar epigraphs"
+    ],
+    "summary": "The main story is clear and suitable for B2. The first epigraph about Rome and Michelangelo does not make sense and should be rewritten, and the Judge's speech has several rare words (charlatans, derision, sideshows, organ-grinders, torrent) that could be simpler. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.575Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

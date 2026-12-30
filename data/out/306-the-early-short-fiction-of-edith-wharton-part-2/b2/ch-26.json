@@ -18,12 +18,81 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 52,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Polixena, a noblewoman, reveals to Tony that she is being forced to marry a violent man and asks him to rescue her, offering to save him in return.",
-    "checkedAt": "2026-12-30T08:31:46.752Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'Getting a bit wild' is unclear.",
+        "quote": "Tony said, getting a bit wild",
+        "rewriteHint": "Tony said, becoming excited"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "She is described as reciting before the next paragraph repeats it.",
+        "quote": "like she was reciting a lesson",
+        "rewriteHint": "Keep this sentence only once."
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "Repeats the previous sentence almost word for word.",
+        "quote": "Polixena was crying, her body shaking with sobs, as she spoke",
+        "rewriteHint": "Delete it and start directly with her words."
+      },
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "The offer to pay is not explained, so the plan is unclear.",
+        "quote": "You'd promise them a ransom to get me out of here?",
+        "rewriteHint": "\"You are rich. If you promise them money, they will let you go.\""
+      },
+      {
+        "index": 48,
+        "ok": false,
+        "issue": "Means the opposite of what is intended and contradicts 'get me out'.",
+        "quote": "I hope I never see your face again.",
+        "rewriteHint": "\"No, so that you can leave. Then I will never see you again.\""
+      },
+      {
+        "index": 76,
+        "ok": false,
+        "issue": "Cultural reference without explanation.",
+        "quote": "Dr. Tillotson's sermons",
+        "rewriteHint": "a book of religious lessons"
+      },
+      {
+        "index": 85,
+        "ok": false,
+        "issue": "'On my money' is unclear.",
+        "quote": "\"On my money?\" he taunted her",
+        "rewriteHint": "\"With my money?\" he asked bitterly."
+      },
+      {
+        "index": 90,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Polixena says Tony must not think badly of her",
+      "The Marquess is violent and needs money",
+      "Tony's wealth can free him",
+      "Polixena will marry the Marquess",
+      "Tony offers to marry her",
+      "The priest has been sent for",
+      "Tony's father is a merchant in Massachusetts"
+    ],
+    "doNot": [
+      "Do not repeat sentences",
+      "Do not lengthen OK sentences",
+      "Do not change the plot"
+    ],
+    "summary": "Vocabulary is mostly B2, but the text is confusing: a sentence about reciting a lesson is repeated, Polixena says 'I hope I never see your face again' (it should be that they will never meet again), and her plan about paying money is unclear. Remove repetition, make the ransom plan clear and keep the short dialogue.",
+    "checkedAt": "2026-12-30T17:04:38.080Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

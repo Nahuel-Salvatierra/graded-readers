@@ -14,12 +14,49 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The protagonist in Flatland asks his teacher, a Sphere, to take him to the Fourth Dimension, where he can see the insides of solid objects.",
-    "checkedAt": "2026-12-30T07:59:30.069Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Very long sentence with 'vantage point' and nested ideas.",
+        "quote": "from that vantage point",
+        "rewriteHint": "Split it and say 'from there, I will be able to see inside your body.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'Literally turn my insides out' is a hard idiomatic joke.",
+        "quote": "literally turn my insides out",
+        "rewriteHint": "Say 'do you want me to open my body for you?'"
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "Very long sentence with several clauses.",
+        "quote": "just like the realm of Flatland existed",
+        "rewriteHint": "Split into three shorter sentences, one for each comparison."
+      }
+    ],
+    "mustKeep": [
+      "The narrator and the Sphere",
+      "Narrator wants a higher dimension with many spheres in one",
+      "Narrator wants to see inside the Sphere",
+      "Sphere says a Fourth Dimension is a fantasy",
+      "Argument from analogy",
+      "Moving cube makes a shape with sixteen corners",
+      "Series 2, 4, 8, 16"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not remove the analogy steps",
+      "no idioms"
+    ],
+    "summary": "The dialogue is mostly clear B2. The first speech and the analogy paragraph are very long and could be split. Leave the short exchanges as they are.",
+    "checkedAt": "2026-12-30T17:04:37.724Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

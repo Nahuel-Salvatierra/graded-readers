@@ -9,12 +9,56 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 71,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A once-thriving church now stands empty, its beauty and history a poignant reminder of a fading faith and dwindling congregation.",
-    "checkedAt": "2026-12-30T08:58:10.736Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Contradictory wording about light.",
+        "quote": "lit up beautifully in the dim light",
+        "rewriteHint": "The light in the church is soft and beautiful."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "A floor cannot be 'covered' with a few women; sentence is illogical.",
+        "quote": "it's now covered with a few old women who are like familiar friends of the church",
+        "rewriteHint": "Now only a few old women kneel on it. They are like old friends of the church."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Doors with eyes is confusing.",
+        "quote": "watching over the people with calm and peaceful eyes",
+        "rewriteHint": "seeming to watch calmly over the people"
+      }
+    ],
+    "mustKeep": [
+      "A huge church like a flower",
+      "A large choir with stained glass windows",
+      "Candlelight",
+      "A worn floor",
+      "A few old women still pray there",
+      "Faith is disappearing",
+      "Carvings and three large doors remain"
+    ],
+    "doNot": [
+      "do not add new metaphors",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Mostly understandable B2 description. Fix the odd phrase about the floor being 'covered' with old women, and the doors with eyes. Avoid repeating 'church' and leave the other sentences.",
+    "checkedAt": "2026-12-30T17:04:38.117Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

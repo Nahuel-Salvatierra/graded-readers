@@ -22,12 +22,71 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 55,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Tony escapes from his captors with the help of a young servant girl, who leads him to a hidden courtyard where he meets Polixena, who has been trying to contact the English Ambassador.",
-    "checkedAt": "2026-12-30T08:28:18.531Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "No such person has been introduced; wording is confusing and insensitive.",
+        "quote": "struck out at the black man's chest",
+        "rewriteHint": "hit the man in the black suit in the chest"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'His pursuers were closing in' conflicts with escaping into an empty alley and the crowd is vague.",
+        "quote": "the crowd was getting more aggressive",
+        "rewriteHint": "the people chasing him were getting angrier and closer"
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Polixena is already in the room, and she cannot 'burst into' it.",
+        "quote": "Polixena burst into the room, her voice rising in alarm.",
+        "rewriteHint": "\"My letter?\" Polixena cried, turning to the young maid."
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "'Launched into a rapid-fire exchange' is idiomatic.",
+        "quote": "launched into a rapid-fire exchange",
+        "rewriteHint": "began to talk very fast with her"
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "The maid's action is unclear after the disguise is mentioned.",
+        "quote": "the maid was the same person who had handed him the letter",
+        "rewriteHint": "the maid had dressed as a boy to give him the letter"
+      },
+      {
+        "index": 50,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Tony escapes from his captors",
+      "A young servant girl lets him through a gate",
+      "Polixena is surprised and embarrassed to see him",
+      "The maid disguised as a boy gave him the note",
+      "The letter was meant for the English Ambassador",
+      "Polixena told the maid to choose the most handsome foreigner",
+      "Polixena fears her father is coming"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Do not change the dialogue order",
+      "Do not add new events"
+    ],
+    "summary": "Sentences are mostly B2, but there are serious logic errors: Polixena 'bursts into the room' when she is already there, and 'the black man's chest' appears with no black man in the story (probably the man in black) and is confusing and insensitive. Fix these and a few phrases; keep the rest.",
+    "checkedAt": "2026-12-30T17:04:38.077Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

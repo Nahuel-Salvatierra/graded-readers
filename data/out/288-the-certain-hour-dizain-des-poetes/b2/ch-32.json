@@ -14,12 +14,60 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 69,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "A woman and a poet, who is also a father, share a moment of mutual understanding and empathy about their shared experiences of loss and the nature of humanity.",
-    "checkedAt": "2026-12-30T15:22:36.782Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The condition is illogical.",
+        "quote": "I would have paid any price for fame if I'd known",
+        "rewriteHint": "'If I had known I was going to be famous, I would have accepted anything.'"
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "Unfamiliar idiom.",
+        "quote": "the difference between a B and a bull's foot",
+        "rewriteHint": "'she cannot even recognise the letters.'"
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "Herod is not Judith's grandfather.",
+        "quote": "even Herod, her grandfather, is kind",
+        "rewriteHint": "'even a cruel man like Herod would be kind to her.'"
+      },
+      {
+        "index": 62,
+        "ok": false,
+        "issue": "The sheep comparison does not fit.",
+        "quote": "like a sheep trying to defend itself",
+        "rewriteHint": "'like a frightened sheep that does not know what to do.'"
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the dark lady wants to be remembered",
+      "Judith, his daughter, who cannot read",
+      "Quincy",
+      "Judith's creed that all will turn out well",
+      "Troilus and Timon",
+      "he now thinks people are weak, not wicked",
+      "both lost a son"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Much of the dialogue is good B2, but the first line is illogical, Herod is wrongly called Judith's grandfather, and a few idioms and comparisons are confusing. Fix these and split the two long speeches; keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.928Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

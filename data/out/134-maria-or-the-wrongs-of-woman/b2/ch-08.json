@@ -14,12 +14,53 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Maria discovers a mysterious writer's marginal notes in a book and becomes obsessed with finding the writer, whom she believes is unfairly imprisoned.",
-    "checkedAt": "2026-12-30T09:04:32.088Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Wrong word; it seems to mean a meal.",
+        "quote": "when she brought her slipper",
+        "rewriteHint": "Say 'when she brought her supper'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Ungrammatical.",
+        "quote": "the morning was cold and the end of September",
+        "rewriteHint": "Say 'it was a cold morning at the end of September'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Unclear general statement.",
+        "quote": "how it's hard for women to avoid being romantic",
+        "rewriteHint": "Say 'women with little to do easily start to dream about romance'."
+      },
+      {
+        "index": 3,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Dryden's Fables and Paradise Lost",
+      "notes in the margins and on a pamphlet",
+      "Maria imagines their writer",
+      "Jemima says he is about thirty-five and walks with two guards",
+      "Maria insists he is not mad",
+      "she hopes he might help her escape",
+      "she watches for him early but he does not come"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new plot events",
+      "one speaker per paragraph"
+    ],
+    "summary": "Clear narrative and dialogue at B2. Fix the wrong word 'slipper', the ungrammatical sentence about the September morning and the split dialogue paragraphs. Leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:37.607Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

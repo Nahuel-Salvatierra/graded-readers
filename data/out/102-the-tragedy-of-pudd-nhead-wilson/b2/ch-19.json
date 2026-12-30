@@ -18,12 +18,69 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 58,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The twins, Angelo and Luigi, share their remarkable and tragic past with Aunt Patsy, revealing their noble upbringing and struggles after their parents' death.",
-    "checkedAt": "2026-12-30T12:01:24.990Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Repetitive and unclear link to the story.",
+        "quote": "Habits are hard to break, and it's not something",
+        "rewriteHint": "Say: Habits are hard to change. It takes time and effort."
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Contradiction: the parents are said to die and then to prevent a sale.",
+        "quote": "We could have been sold to the highest bidder",
+        "rewriteHint": "Say clearly that before they died, the parents refused to let anyone buy the boys."
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "The speech suddenly loses its speaker and quotation marks.",
+        "quote": "The rest of the story isn't particularly important",
+        "rewriteHint": "Put this in quotation marks and say the blond twin continued."
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "Wrong name; this is Aunt Patsy Cooper.",
+        "quote": "\"Mrs. Dawson, the house is packed",
+        "rewriteHint": "Say: Mrs. Cooper."
+      },
+      {
+        "index": 46,
+        "ok": false,
+        "issue": "Same wrong name.",
+        "quote": "This was a proud moment for Mrs. Dawson",
+        "rewriteHint": "Say: Mrs. Cooper."
+      },
+      {
+        "index": 57,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Calendar saying about the undertaker",
+      "twins win over the family at breakfast",
+      "Aunt Patsy asks about their childhood",
+      "noble family from Florence",
+      "father lost everything in a war",
+      "parents died; twins exhibited in a Berlin museum",
+      "they escaped at twelve and travelled",
+      "Nancy says the house is full",
+      "reception in the parlor"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "keep names correct",
+      "mark all direct speech"
+    ],
+    "summary": "The vocabulary is suitable, but the widow is suddenly called Mrs. Dawson, the twins' story has a contradiction and part of their speech has no quotation marks. Fix these; leave the breakfast and reception scenes mostly unchanged.",
+    "checkedAt": "2026-12-30T17:04:37.540Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

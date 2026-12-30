@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter II (1/4)
+
+TEXT:
+The Oddsons were certainly a happy family, although they didn't always agree with each other. Their father, a kind and gentle pastor with traditional beliefs, was a peaceful man. He often wondered privately which of his ancestors could have given him two daughters with such strong and different characters.
+
+Augusta, the elder daughter, wanted to reform everything, as Arnfinn used to say. She wished to improve the whole world, from the government down to farming tools and the jars in which people preserved food. The long winters at the parsonage were empty of events, and she had more energy than she could use. As long as she spent it on accepted causes, like the Zulu Mission, which sent Christian teachers to Africa, the pastor thought it was harmless enough, although her enthusiasm sometimes seemed to him a little extreme.
+
+But sometimes, in her own innocent way, Augusta asked him very puzzling questions that tested both his patience and his traditional faith. Then, deep in his heart, he couldn't help wishing that she were more like other young girls, and worried less about the fate of humanity.
+
+But the pastor was a loving father, and the next moment he often felt sorry for this unkind thought, and thanked God for making her so beautiful, so pure, and so noble-hearted.
+
+Augusta was the same age as Arnfinn, but from early on she had treated him like an older sister. She had comforted him during all the troubles of his boyhood, and had eagerly given him her sympathy, as it was her nature to do. When life called him away to a place where her words of comfort could not reach him, she had felt lost and lonely. But when she once mentioned this to her father, he gave her a long lecture and convinced her that her feeling was unchristian. Inga joked that Augusta would feel much better if someone soon found the open Polar Sea. At that time, Augusta dreamed of this ice-free sea, which some people believed lay in the far north.
+
+Now she had been forced to forget the Polar Sea, and many other things that were much closer and dearer to her. Arnfinn was with her once more, but he was no longer a child, and he no longer came to her for help and sympathy. He was man enough, it seemed, not to need her comfort anymore, but still boy enough to be ashamed that he had ever needed it.
+
+It was the third Sunday after Arnfinn's return, and he and Augusta were climbing the hillside to the "Giant's Hood," a spot with a wide view of the fjord. From there they could see the low sun throwing a long path of fiery light across the water. It was Inga's week in the kitchen, so it was her sister who went with Arnfinn. When they reached the top of the hill, Augusta sat down on a flat rock, and the young student threw himself down on the grass at her feet.
+
+The strong light of the late sun fell on Augusta's face, though she was not aware of it. Arnfinn lay looking up at her and wondered at her rare beauty. But he saw only her clear features and their perfect form. He was too shallow to recognize the strong and heroic soul behind them. That soul had long struggled to express itself, and Arnfinn had been there, but he had been blind and had noticed nothing.
+
+"Goodness, how beautiful you are, cousin!" Arnfinn exclaimed, without thinking, and he hit his leg with his thin walking stick. "It's a pity you weren't born a queen. You would be able to do almost anything, even discover the Polar Sea!"
+
+"I thought you were looking at the sun, Arnfinn," Augusta replied, smiling although she didn't really want to.
+
+"And so I am, cousin," Arnfinn said, laughing, and he gave his boot another hard slap.
+
+"That compliment is rather old," Augusta said.
+
+"But the opportunity was too tempting," he answered.
+
+"Never mind, I won't ask you to try again," said Augusta. "Turn around and look at that wonderful purple glow over the forests below. Isn't it glorious?"
+
+"No, please don't let us be serious," said Arnfinn. "I've seen the sun a thousand times before, but I've seen very little of you lately. Somehow, since I came back this time, you seem to keep me at a distance. You no longer tell me about your great plans to end war and to improve humanity. Why don't you tell me if you've managed to convince the peasants that cleanliness is one of the most important virtues, that hawthorn hedges are prettier than wooden fences, and that salted meat is very hard to digest?"
+
+"You know from long experience what happens to my reforms," she answered, with the same sad, sweet smile. "I'm afraid there must be something completely wrong with my methods. And I also know that your goals and mine are no longer the same, if they ever were. I don't want to be unkind and force you to pretend an interest that you don't feel."

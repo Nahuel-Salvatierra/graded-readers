@@ -14,12 +14,89 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 35,
+    "verdict": "fail",
     "passesUsed": 1,
-    "summary": "Tom manipulates the community into doubting the twins' innocence by spreading false information and using his uncle's influence to further his own agenda.",
-    "checkedAt": "2026-12-30T12:27:33.634Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Blake is a man, and the instruction makes no sense.",
+        "quote": "You find Blake and see if she can help us.",
+        "rewriteHint": "Ask Blake to find the knife. If he can't, search the twins' room!"
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'the scheme would have found it' is nonsense.",
+        "quote": "If it had been stolen, the scheme would have found it",
+        "rewriteHint": "If it had been stolen, my plan would have found it."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'those two men' is unclear.",
+        "quote": "when he met those two men",
+        "rewriteHint": "when he met Wilson and Blake"
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "No reason is given for leaving, and it conflicts with the previous lines.",
+        "quote": "Since I'm leaving and might not see you again",
+        "rewriteHint": "Since you are going to risk your life again, I must be honest with you."
+      },
+      {
+        "index": 57,
+        "ok": false,
+        "issue": "The Judge was not the one pretending; the line is illogical.",
+        "quote": "I know it wasn't easy for you to pretend to be afraid, uncle",
+        "rewriteHint": "It wasn't easy for me to pretend to be afraid, uncle."
+      },
+      {
+        "index": 69,
+        "ok": false,
+        "issue": "Unnamed 'his assistant' and 'old man' appear suddenly.",
+        "quote": "Absolutely,\" his assistant replied.",
+        "rewriteHint": "Name the speakers: the Judge and Tom."
+      },
+      {
+        "index": 72,
+        "ok": false,
+        "issue": "'final nail in their coffin' is an idiom.",
+        "quote": "the final nail in their coffin",
+        "rewriteHint": "the thing that will finish them"
+      },
+      {
+        "index": 78,
+        "ok": false,
+        "issue": "'parting shot' is an idiom and the sentence is incomplete in meaning.",
+        "quote": "take a parting shot at them, and did",
+        "rewriteHint": "say one last unkind thing about them"
+      }
+    ],
+    "mustKeep": [
+      "Tom",
+      "Wilson",
+      "Blake",
+      "Wilson begins to doubt the twins",
+      "Tom enjoys making the twins look foolish",
+      "Tom behaves well all week",
+      "Tom tells the Judge that Luigi is a murderer and that Wilson saw it in his palm",
+      "Tom says this is why he did not fight",
+      "The Judge believes him",
+      "The Judge plans to defeat the twins in the election"
+    ],
+    "doNot": [
+      "Do not use unnamed characters",
+      "Do not lengthen clear sentences",
+      "No idioms",
+      "Do not add events"
+    ],
+    "summary": "The plot cannot be followed. Blake is called 'she', the reason the twins still have the knife is nonsense, Tom's speech to the Judge contradicts itself, and at the end an unnamed old man and assistant appear with no introduction. The whole chapter needs rewriting against the source, keeping names and roles clear.",
+    "checkedAt": "2026-12-30T17:04:37.573Z",
+    "judgeModel": "claude-sonnet-5-6",
+    "failCount": 1,
     "rewriteCount": 1
   }
 }

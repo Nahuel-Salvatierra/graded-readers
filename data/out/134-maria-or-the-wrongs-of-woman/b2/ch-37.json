@@ -18,12 +18,68 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 74,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator returns to her hometown and reconnects with her roots, but her visit is complicated by her husband's sudden change in behavior and her own fading feelings for him.",
-    "checkedAt": "2026-12-30T09:28:20.879Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Hard word and phrase",
+        "quote": "heard the rookery and felt a sentimental pang",
+        "rewriteHint": "heard the birds in the tall trees and felt emotional"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Uncommon word",
+        "quote": "above the old elms in the rookery",
+        "rewriteHint": "above the old trees full of birds"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Formal vocabulary",
+        "quote": "turned into devotional feelings",
+        "rewriteHint": "turned into religious feelings"
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Uncommon word",
+        "quote": "pray with such fervour",
+        "rewriteHint": "pray with all my heart"
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "Abstract image",
+        "quote": "it was like my soul was filling the universe",
+        "rewriteHint": "I felt part of the whole world."
+      }
+    ],
+    "mustKeep": [
+      "The narrator and her uncle visit her father",
+      "She stops her brother taking the property",
+      "The walk through the countryside",
+      "Memories of her mother's grave",
+      "Return to London",
+      "The husband becomes attentive and apologises",
+      "She suspects he wants her uncle's money",
+      "Her love for him has gone"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No poetic metaphors",
+      "Do not add new events"
+    ],
+    "summary": "Sentences are clear and suitable for B2. The descriptive paragraphs are repetitive and use a few hard words (rookery, fervour, devotional). Simplify those words and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.637Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

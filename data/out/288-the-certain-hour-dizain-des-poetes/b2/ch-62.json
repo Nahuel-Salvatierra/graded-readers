@@ -14,12 +14,48 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 78,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The poet dies, and Calverley, who has just become the new Earl of Ufford, is suddenly faced with a new life and conflicting emotions.",
-    "checkedAt": "2026-12-30T15:46:21.963Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Unnatural phrasing",
+        "quote": "He looked down from staring at his wife",
+        "rewriteHint": "Say: 'He stopped looking at his wife and looked down.'"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Unclear comparison",
+        "quote": "more tender than he had been just a short time ago",
+        "rewriteHint": "Say: 'He had not shown his friend this kindness while he was alive.'"
+      }
+    ],
+    "mustKeep": [
+      "The poet falls and dies",
+      "Calverley is now Lord Ufford, protected by law",
+      "His future with his wife",
+      "He remembers and mourns his friend",
+      "He kisses his friend's cheek",
+      "The party invites him to dance"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Do not change the plot"
+    ],
+    "summary": "Short, clear B2 narrative with a readable ending. Only two small points need attention.",
+    "checkedAt": "2026-12-30T17:04:37.958Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

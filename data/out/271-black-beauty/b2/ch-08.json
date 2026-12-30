@@ -9,12 +9,62 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 60,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Black Beauty meets Ginger, a temperamental horse, and Merrylegs, a friendly horse, in the stable and learns about Ginger's past and the kindness of the stable's staff.",
-    "checkedAt": "2026-12-30T12:52:46.413Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Third person in a first-person story, and the name is only given at the end",
+        "quote": "Black Beauty was standing in the stable",
+        "rewriteHint": "I was standing in my stable when a mare came in."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Ginger is not yet named and 'lady horse' is unnatural",
+        "quote": "The lady horse didn't say anything else",
+        "rewriteHint": "The mare didn't say anything else."
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "The meaning is unclear",
+        "quote": "it's all Ginger's own fault that she didn't stay in her box",
+        "rewriteHint": "it is Ginger's own fault that she lost the loose box"
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "The same exchange is told twice",
+        "quote": "As we walked through the park, the Squire",
+        "rewriteHint": "Delete this paragraph and keep the first meeting."
+      },
+      {
+        "index": 3,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Ginger resents losing the box",
+      "Merrylegs explains her biting",
+      "Ginger bit James",
+      "John Manly the coachman",
+      "ride over the common",
+      "John praises the new horse",
+      "Squire rides him",
+      "Mrs. Gordon suggests Ebony and Blackbird",
+      "the name Black Beauty"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "keep first-person narration"
+    ],
+    "summary": "Vocabulary is fine, but the chapter opens in third person with a name the horse has not yet received, one question to John is repeated, and the point about Ginger's box is garbled. Fix these and keep the dialogue.",
+    "checkedAt": "2026-12-30T17:04:37.837Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

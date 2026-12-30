@@ -9,12 +9,90 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 45,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Wilson uses fingerprints to identify individuals in the courtroom, proving the innocence of two men accused of murder and revealing a crucial aspect of fingerprint development.",
-    "checkedAt": "2026-12-30T12:45:23.142Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The meaning is unclear.",
+        "quote": "became visible to the right people",
+        "rewriteHint": "Say 'and several people pressed their fingers on the two panes of glass'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "The example about leaves is confusing.",
+        "quote": "for example, the leaves of a tree outside",
+        "rewriteHint": "Say 'The marks were easy to see against the dark leaves outside'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "The reader does not know whose card is compared with the knife.",
+        "quote": "take another one. \"Compare it carefully",
+        "rewriteHint": "Name the card, for example 'A's card at twelve years old', or remove this step."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The judge says the line that belongs to Wilson.",
+        "quote": "We've been considering this claim",
+        "rewriteHint": "Give the speech to Wilson."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Contradicts the earlier 'identical' result with no explanation.",
+        "quote": "They don't even look similar",
+        "rewriteHint": "Say clearly that the accused twins' prints do not match the knife, before any other card is tested."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "The judge declares innocence in the middle of the trial and leads the test.",
+        "quote": "I'm not concerned with them anymore",
+        "rewriteHint": "Have Wilson say 'These men are innocent'."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'five months and seven months apart' is wrong and confusing.",
+        "quote": "taken five months and seven months apart",
+        "rewriteHint": "Say 'taken at five months and at seven months'."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'eight months apart' is wrong.",
+        "quote": "the one taken eight months apart",
+        "rewriteHint": "Say 'the one taken at eight months'."
+      },
+      {
+        "index": 8,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Wilson identifies the twins' prints on the window panes",
+      "prints of Justice Robinson, Constable Blake, John Mason and the sheriff",
+      "children A and B at five and seven months",
+      "the accused twins' prints do not match the knife",
+      "the twins are innocent",
+      "another card matches the knife",
+      "babies' prints at eight months no longer match the earlier ones",
+      "Tom is nervous"
+    ],
+    "doNot": [
+      "do not give Wilson's lines to the judge",
+      "do not add new plot events",
+      "do not lengthen OK sentences",
+      "label every fingerprint card clearly"
+    ],
+    "summary": "The language level is suitable, but the events are incoherent. Halfway through, the judge takes over the fingerprint demonstration and speaks Wilson's lines, and the jury first says the prints are identical and then that they do not look similar, with no clear explanation of which card is which. Rewrite the second half so Wilson leads the test and each card is clearly named. Keep the window-pane demonstration.",
+    "checkedAt": "2026-12-30T17:04:37.593Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

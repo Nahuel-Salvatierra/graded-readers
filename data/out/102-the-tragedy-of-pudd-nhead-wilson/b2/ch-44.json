@@ -14,12 +14,85 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 48,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Tom's mother, Roxana, reveals that she was actually injured in a duel between the twins, and that she had been hiding the truth from Tom.",
-    "checkedAt": "2026-12-30T12:23:57.647Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Confusing: it is unclear which man made the insults; the logic is broken.",
+        "quote": "he would make sure his mother knew exactly how he felt about this man",
+        "rewriteHint": "Tom thought that if his father were alive and near, he would kill him for giving him black blood."
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'Essex blood' appears with no explanation.",
+        "quote": "This is not just about your Essex blood",
+        "rewriteHint": "This is not only about your father's family, the Essex family."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "The family tree is impossible to follow.",
+        "quote": "His great-great-grandmother was Pocahontas, the Native American queen, and her husband was a king from Africa",
+        "rewriteHint": "Later in our family came Pocahontas, the Native American queen, and her husband, an African king."
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "'thimbleful of them' is meaningless here.",
+        "quote": "enough to paint a whole thimbleful of them",
+        "rewriteHint": "Yes, it is enough to stain his whole small soul."
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "Wrong name 'Oxana' and unclear change from speech to narration.",
+        "quote": "The woman, Oxana, was sitting in the dark",
+        "rewriteHint": "Roxy explained that she had been sitting in the dark, half asleep."
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "'missing a sash' is a rare building term.",
+        "quote": "which was missing a sash",
+        "rewriteHint": "which had no window frame"
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "'getting worked on' is unclear.",
+        "quote": "the brown one, getting worked on by Doctor Claypool",
+        "rewriteHint": "the darker one, being treated by Doctor Claypool"
+      }
+    ],
+    "mustKeep": [
+      "Roxana (Roxy), Tom's mother",
+      "She is furious that Tom refuses to fight",
+      "Her harsh words about Tom's one part of black blood",
+      "Claimed ancestors Captain John Smith and Pocahontas",
+      "Roxy's nose is scratched by a bullet",
+      "She watched the duel from a window",
+      "One of the twins was wounded in the hand",
+      "Judge Driscoll was not wounded but lost some hair",
+      "Doctor Claypool, Wilson and Howard were there",
+      "Roxy shows Tom the bullet"
+    ],
+    "doNot": [
+      "Spell the name Roxana or Roxy consistently",
+      "Do not lengthen clear sentences",
+      "No new idioms",
+      "Do not change what the characters believe"
+    ],
+    "summary": "Much of the dialogue is readable, but there are serious clarity errors: the name changes from Roxana to 'Oxana', the family tree is garbled, the paragraph about Tom's anger mixes up father and mother, and the account of the duel is confusing. Fix these and simplify odd images such as the 'thimbleful'. Keep the clear dialogue.",
+    "checkedAt": "2026-12-30T17:04:37.567Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

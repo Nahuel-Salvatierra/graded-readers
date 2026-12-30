@@ -18,12 +18,44 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 81,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The farm of Kvaerk was located in a unique and challenging spot, with harsh weather conditions and steep cliffs surrounding it.",
-    "checkedAt": "2026-12-30T14:46:11.591Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'cave in' usually means collapse, which confuses the image",
+        "quote": "the rock seemed to cave in",
+        "rewriteHint": "the rock curved inwards"
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Not clear that the rope moves the wheat to stop frost",
+        "quote": "dragging a rope between them to keep the crops moving",
+        "rewriteHint": "pulling a rope over the wheat to shake it, so that frost could not settle"
+      }
+    ],
+    "mustKeep": [
+      "Kvaerk farm under a rock arch above a cliff",
+      "The valley, river and forest below",
+      "Narrow path along the rock",
+      "Crops are kept moving with a rope against frost",
+      "Aasa grew up with the legends",
+      "The servants tell the history of Kvaerk"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new metaphors"
+    ],
+    "summary": "Clear, well-paced B2 description. Only a few small points of clarity; leave most of it as it is.",
+    "checkedAt": "2026-12-30T17:04:38.042Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -9,12 +9,91 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 32,
+    "verdict": "fail",
     "passesUsed": 1,
-    "summary": "A series of mysterious thefts occurs in the town, with several residents reporting stolen items, including a silver watch and a gold ring.",
-    "checkedAt": "2026-12-30T12:20:42.360Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Wrong name and unclear subject for the scene.",
+        "quote": "David Driscoll was getting worked up about something.",
+        "rewriteHint": "Say clearly who is upset, for example 'Judge Driscoll was very upset,' as part of what Tom tells Wilson."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Nonsense: riding horses to show off sights has no link with losing the watch.",
+        "quote": "He had taken his horses for a ride around town, showing off the sights",
+        "rewriteHint": "Remove it, or say that he could not find his father's old silver watch."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Sudden change to first person with no speech marks.",
+        "quote": "When I arrived, he was sweating about it.",
+        "rewriteHint": "Put this in Tom's speech: 'When I arrived,' said Tom, 'he was very worried about it.'"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'Score another one on the list' is unclear.",
+        "quote": "Score another one on the list.",
+        "rewriteHint": "That's one more theft."
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "'mysterious girl' has no context and the sentence does not make sense.",
+        "quote": "Wilson thought about the mysterious girl, but she didn't come to mind.",
+        "rewriteHint": "Wilson thought about the strange girl he had seen, but he did not mention her."
+      },
+      {
+        "index": 49,
+        "ok": false,
+        "issue": "'slave drivers' is the wrong idea; these are cart drivers.",
+        "quote": "some slave drivers told me",
+        "rewriteHint": "some cart drivers told me"
+      },
+      {
+        "index": 64,
+        "ok": false,
+        "issue": "The previous five-line exchange about the dagger is repeated.",
+        "quote": "Tom's eyes widened in surprise. \"Is that dagger gone too?\"",
+        "rewriteHint": "Delete the repeated exchange."
+      },
+      {
+        "index": 68,
+        "ok": false,
+        "issue": "'big score' and repeated 'why can't she sell it' are duplicates.",
+        "quote": "Well, that was a big score",
+        "rewriteHint": "Delete this duplicate."
+      }
+    ],
+    "mustKeep": [
+      "Tom",
+      "Wilson",
+      "Judge Driscoll's old silver watch is missing",
+      "Tom's silver pencil-case and gold ring",
+      "Justice Robinson, Buckstone and constable Jim Blake",
+      "Many houses near Patsy Cooper's were robbed during the party",
+      "Blake suspects an old woman in a black veil with a basket",
+      "She was seen on the ferry-boat",
+      "Count Luigi's Indian dagger is stolen",
+      "The thief cannot sell or pawn it without being recognized",
+      "The twins told police and pawnshops",
+      "Buckstone asks about a reward"
+    ],
+    "doNot": [
+      "Do not switch narrator",
+      "Do not repeat dialogue",
+      "Do not lengthen clear sentences",
+      "Do not add new events"
+    ],
+    "summary": "The text is badly broken. The narrator jumps between third and first person, the opening about the horses and the watch is incoherent, a whole block of dialogue about the dagger is repeated, and there are wrong references ('mysterious girl', 'slave drivers', 'that dagger' before it is introduced to Tom twice). Rewrite the opening as a consistent third-person scene, delete the repeated lines and fix the references.",
+    "checkedAt": "2026-12-30T17:04:37.562Z",
+    "judgeModel": "claude-sonnet-5-6",
+    "failCount": 1,
     "rewriteCount": 1
   }
 }

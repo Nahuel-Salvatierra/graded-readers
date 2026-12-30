@@ -14,12 +14,71 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A mother, Roxana, sacrifices her freedom to save her son from debtors by selling herself into slavery, but she soon realizes she is being taken further south.",
-    "checkedAt": "2026-12-30T12:29:08.333Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'winced inwardly' is a harder expression.",
+        "quote": "He winced inwardly",
+        "rewriteHint": "Inside, he felt disgust"
+      },
+      {
+        "index": 61,
+        "ok": false,
+        "issue": "Placing a paper 'somewhere in Kentucky' makes no sense.",
+        "quote": "put it somewhere in Kentucky",
+        "rewriteHint": "write that it was made somewhere in Kentucky"
+      },
+      {
+        "index": 69,
+        "ok": false,
+        "issue": "Unclear who the farmer is talking to and why she would be happy without knowing where she is.",
+        "quote": "The farmer said that Roxy wouldn't know where she was at first",
+        "rewriteHint": "Tom told Roxy the farm was near, and the farmer said that when she found out the truth, she would already be happy there."
+      },
+      {
+        "index": 82,
+        "ok": false,
+        "issue": "'lavished' is above B2.",
+        "quote": "Roxy lavished tears and loving hugs on Tom",
+        "rewriteHint": "Roxy cried and hugged Tom many times"
+      },
+      {
+        "index": 88,
+        "ok": false,
+        "issue": "'pension' is the wrong word for money from his uncle.",
+        "quote": "he would add half of his pension to it",
+        "rewriteHint": "he would add half of his monthly allowance to it"
+      }
+    ],
+    "mustKeep": [
+      "Roxana and Tom",
+      "Tom is in despair over his debts",
+      "Tom is uncomfortable with her affection because she is black",
+      "Roxy offers to be sold to pay the gamblers",
+      "Tom must buy her back in a year",
+      "Tom forges a bill of sale",
+      "He sells her to an Arkansas cotton farmer for about six hundred dollars",
+      "Roxy is deceived",
+      "Tom plans to save money and soon sleeps well",
+      "Roxy realises the boat is going down the river"
+    ],
+    "doNot": [
+      "Do not lengthen clear sentences",
+      "Do not soften the betrayal",
+      "No new idioms",
+      "Do not add events"
+    ],
+    "summary": "A clear and largely B2 chapter with a strong story. Improve the muddled paragraph about what the farmer said, the instruction about placing the paper in Kentucky, and a few harder words such as 'winced', 'lavished' and 'pension'. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.574Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

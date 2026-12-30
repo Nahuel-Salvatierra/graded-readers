@@ -18,12 +18,52 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator is held captive in an unknown location, trying to piece together their situation and recall events that led to their imprisonment.",
-    "checkedAt": "2026-12-30T09:08:07.101Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Darnford's speech has no quotation marks or speaker tag.",
+        "quote": "I spent a week in a state of confusion",
+        "rewriteHint": "Put his story in quotation marks."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'you' is unclear.",
+        "quote": "sailing towards you",
+        "rewriteHint": "Say 'sailing towards England' or make clear he means Maria."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Narrator suddenly becomes Maria in the first person.",
+        "quote": "Darnford left me alone for a few moments",
+        "rewriteHint": "Say 'Darnford left Maria alone, and she thought about what he had said'."
+      },
+      {
+        "index": 3,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Darnford was confused for a week in London",
+      "he was attacked at night and carried away in a coach",
+      "he woke up in this prison",
+      "his captors would not explain",
+      "he can sometimes hear the sea",
+      "Maria thinks about his words"
+    ],
+    "doNot": [
+      "do not switch narrator without a clear sign",
+      "do not add new plot events",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "Sentences are easy enough for B2, but the narrator changes without warning from Darnford to Maria, and Maria is called 'I'. It is also unclear who 'you' is. Mark Darnford's speech with quotation marks and keep Maria in the third person. Keep the account of the attack.",
+    "checkedAt": "2026-12-30T17:04:37.612Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

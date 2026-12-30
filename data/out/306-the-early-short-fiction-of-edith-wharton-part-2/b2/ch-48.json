@@ -14,12 +14,64 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 64,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Julia's husband, Westall, reveals that he plans to continue giving public talks, contradicting Julia's earlier assumption that he would stop if their marriage ended.",
-    "checkedAt": "2026-12-30T08:52:17.288Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Formal and complex.",
+        "quote": "with a somewhat impulsive haste",
+        "rewriteHint": "she quickly told him her opinions"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "No speaker or introduction for the theory.",
+        "quote": "People grow at different rates",
+        "rewriteHint": "Start with: 'Their idea was this: people grow at different speeds.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Very long and abstract.",
+        "quote": "humiliating compromises and pretend to be something we're not",
+        "rewriteHint": "Split into short sentences about not pretending in a bad marriage."
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "The doctor's medicine appears suddenly.",
+        "quote": "She took the nerve tonic every day",
+        "rewriteHint": "The doctor gave her a medicine for her nerves. She took it every day."
+      },
+      {
+        "index": 46,
+        "ok": true
+      },
+      {
+        "index": 49,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Julia met Westall during her anger",
+      "They agreed about marriage and divorce",
+      "They promised to separate if love ended",
+      "Julia's feelings changed over ten years",
+      "She takes a nerve tonic",
+      "The note from Mrs. Van Sideren",
+      "She asks if he will keep giving talks"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No long abstract paragraphs",
+      "Do not change the plot"
+    ],
+    "summary": "The last part is clear B2, but the long second paragraph of abstract theory has no quotation marks or speaker, so it is hard to know whose ideas these are, and it is dense. Introduce it as Westall's or their old theory and shorten it; leave the final scene.",
+    "checkedAt": "2026-12-30T17:04:38.103Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -9,12 +9,57 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator, a horse, is rescued from a difficult life and finds a happy home with a kind groom and gentle owners.",
-    "checkedAt": "2026-12-30T13:50:27.478Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The speaker is the groom Joe Green, not a farmer.",
+        "quote": "The farmer looked at me and said",
+        "rewriteHint": "Joe looked at me and said"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'a low chair' as a carriage is unclear to learners.",
+        "quote": "I was put into a low chair",
+        "rewriteHint": "I was harnessed to a small, low carriage"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'over the moon' is an idiom.",
+        "quote": "She'll be over the moon",
+        "rewriteHint": "She'll be delighted"
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Joe remembers Black Beauty and John Manly",
+      "Miss Ellen tries him out",
+      "Mrs. Gordon will be told",
+      "Miss Lavinia agrees and they keep him",
+      "he is called Black Beauty again",
+      "a promise never to sell him",
+      "he dreams of the orchard at Birtwick"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "keep the quiet ending"
+    ],
+    "summary": "A short, warm ending in clear B2 English. The first speaker is wrong: it should be Joe, not 'the farmer'. 'Low chair' also needs explaining. Fix those two points only.",
+    "checkedAt": "2026-12-30T17:04:37.897Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

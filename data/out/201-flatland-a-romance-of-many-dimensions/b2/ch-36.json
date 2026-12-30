@@ -14,12 +14,60 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 60,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator's Guide takes him on a journey through the air, allowing him to see the secrets of the earth, including his hometown and the city of Flatland.",
-    "checkedAt": "2026-12-30T07:56:22.062Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Leftover illustration markers that are not part of the story.",
+        "quote": "[Illustration 9] [ASCII approximation follows]",
+        "rewriteHint": "Delete both markers."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'Scullery' is a rare word.",
+        "quote": "the scullery was below",
+        "rewriteHint": "Say 'the small kitchen room was below'."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Meaningless symbols and repeated words.",
+        "quote": "===--- ---===### Policeman Policeman",
+        "rewriteHint": "Delete the whole line."
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "'Omniscience' is C2; it is explained only partly.",
+        "quote": "a quality they call omniscience",
+        "rewriteHint": "Say 'the power to know everything'."
+      }
+    ],
+    "mustKeep": [
+      "The narrator sees his family from above",
+      "The wife worried in the hallway",
+      "The two chests of gold and tablets",
+      "They rise and see his town and the inside of the earth",
+      "Narrator says he feels like a god",
+      "The Sphere rejects omniscience as proof of goodness",
+      "They approach the General Assembly Hall"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "remove non-story symbols",
+      "no idioms"
+    ],
+    "summary": "The prose is mostly good B2, but leftover illustration markers and a line of garbage symbols break the text. Delete them and simplify a few words. Leave the dialogue as it is.",
+    "checkedAt": "2026-12-30T17:04:37.721Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

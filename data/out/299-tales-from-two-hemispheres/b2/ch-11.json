@@ -14,12 +14,46 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 81,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Halfdan, a cultured and dignified foreigner, wins over Edith's family and friends with his good manners and unique charm, despite being different from typical Americans.",
-    "checkedAt": "2026-12-30T14:02:06.708Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "hard word use",
+        "quote": "loved to be the patron of young men",
+        "rewriteHint": "Say: loved to help young men."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "figurative and long",
+        "quote": "had wrapped herself around his heart",
+        "rewriteHint": "Say: had won his heart."
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Edith",
+      "Halfdan",
+      "Edith's mother invites him to parties",
+      "He is seen as a family member",
+      "He lacks American ambition",
+      "Olson succeeds without making him jealous",
+      "He tells the children fairy stories",
+      "Clara's affection"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Clear B2 description. One very long paragraph could be split, and a few expressions simplified.",
+    "checkedAt": "2026-12-30T17:04:37.991Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,51 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 83,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Carthoris and Thuvia are trapped in a room with a sinking floor, and they are swept towards a mysterious opening as the floor gives way beneath them.",
-    "checkedAt": "2026-12-30T10:17:29.562Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'Almost imperceptible' is above B2.",
+        "quote": "the movement was almost imperceptible",
+        "rewriteHint": "the movement was very hard to notice"
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "Poetic image that is hard to understand.",
+        "quote": "fearless eyes drinking in her own fear",
+        "rewriteHint": "fearless eyes that looked into her frightened ones"
+      },
+      {
+        "index": 27,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Carthoris",
+      "Thuvia",
+      "Jav",
+      "tense silent waiting",
+      "Jav screams to Komal",
+      "the floor sinks like a funnel",
+      "Carthoris holds Thuvia",
+      "the three fall with the couch into darkness"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no poetic metaphors",
+      "do not add new plot events"
+    ],
+    "summary": "Clear and engaging B2 narration. The first two paragraphs slightly conflict about Carthoris sitting and then moving, and a couple of words are advanced. No major rewrite needed.",
+    "checkedAt": "2026-12-30T17:04:38.158Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

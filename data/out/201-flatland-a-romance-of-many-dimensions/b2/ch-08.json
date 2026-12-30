@@ -18,12 +18,56 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "In Flatland, women are seen as emotionally unstable and lacking in mental abilities due to their shape, causing problems in their relationships and daily lives.",
-    "checkedAt": "2026-12-30T05:52:14.801Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'Not conducive to' is above B2.",
+        "quote": "their shape is not conducive to thinking clearly",
+        "rewriteHint": "'their shape does not help them think clearly'"
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Confusing image: light interrupted by conversation.",
+        "quote": "Even the light can't shine without being interrupted",
+        "rewriteHint": "'There is never a moment without talking.'"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Hard to follow: 'the danger of a woman's silence' needs explanation.",
+        "quote": "they'd rather deal with the danger of a woman's silence",
+        "rewriteHint": "'some men say a silent, dangerous woman is better than one who never stops talking'"
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "The last sentences repeat the previous paragraph almost exactly.",
+        "quote": "the danger of a woman's silence is better than the constant noise",
+        "rewriteHint": "Remove the repeated paragraph."
+      }
+    ],
+    "mustKeep": [
+      "women have no sharp corners and poor memory",
+      "danger of an angry woman",
+      "lower-class military families' mistakes",
+      "destruction controls population and prevents revolutions",
+      "fragile peace in wealthy homes",
+      "women must face their husbands",
+      "constant talking in wealthy homes"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "do not soften the satire"
+    ],
+    "summary": "Readable B2 English overall. The final paragraphs repeat the same idea and state it confusingly, and 'not conducive' is above level. Fix these and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.691Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

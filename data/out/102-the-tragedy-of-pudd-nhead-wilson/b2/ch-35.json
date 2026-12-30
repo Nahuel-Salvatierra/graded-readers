@@ -18,12 +18,63 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 73,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A chaotic scene erupts at a Sons of Liberty meeting, but is quickly brought under control by a rapid response from the village firefighters.",
-    "checkedAt": "2026-12-30T12:15:24.338Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The sentence is illogical: 'splashed with someone else' does not mean having a person thrown on you.",
+        "quote": "don't like to be splashed with someone else when they're not causing any trouble",
+        "rewriteHint": "People usually don't like it when a stranger is thrown on top of them while they are doing nothing wrong."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "The equal-shares explanation is abstract and hard to follow.",
+        "quote": "everyone got a fair share - morally and politically",
+        "rewriteHint": "the town liked to give both drinkers and non-drinkers an equal number of places."
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'man the engine' is a less familiar use of 'man'.",
+        "quote": "to man the engine and the ladders",
+        "rewriteHint": "to work the fire engine and the ladders"
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "'stampede' is a harder word.",
+        "quote": "the stampede from the windows kept going",
+        "rewriteHint": "people kept rushing out of the windows"
+      }
+    ],
+    "mustKeep": [
+      "Tom Driscoll is thrown from row to row",
+      "Sons of Liberty",
+      "The drunk crowd becomes violent",
+      "Torches fall and someone shouts Fire",
+      "People escape through windows and doors",
+      "The fire brigade arrives quickly",
+      "Half the firefighters drink and half do not",
+      "Firefighters soak the crowd and flood the hall",
+      "Villagers insure against the fire brigade, not against fires"
+    ],
+    "doNot": [
+      "Do not remove the humour about the firefighters",
+      "Do not lengthen clear sentences",
+      "No new idioms",
+      "Do not add events"
+    ],
+    "summary": "The action is clear and mostly suitable for B2. The opening sentence is confusing and should be rewritten, and a few items (stampede, man the engine, morally and politically) could be simpler. The last paragraph is very long and could be split. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.557Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

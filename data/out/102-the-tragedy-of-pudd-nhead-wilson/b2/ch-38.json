@@ -9,12 +9,55 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 60,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator plans to pay off debts and quit gambling to avoid detection by someone who could expose his financial troubles.",
-    "checkedAt": "2026-12-30T12:18:06.147Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "The aside and 'the one thing that's easiest for him to find out about' are confusing; 'him' has not been identified.",
+        "quote": "from my point of view, anyway - because it's the one thing that's easiest for him to find out about",
+        "rewriteHint": "It's my biggest problem, because it is the fault that my uncle can discover most easily."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The meaning is wrong: the uncle did not lend money and find it 'expensive'.",
+        "quote": "He thought it was expensive to lend me two hundred dollars once.",
+        "rewriteHint": "Once he thought it was a lot of money when he had to pay a two hundred dollar debt for me."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Contradictory: it was not worth it, and 'everything he owned' cost to Tom is unclear.",
+        "quote": "But it was worth it to me, because it cost me everything he owned.",
+        "rewriteHint": "But it was much more expensive for me, because I lost all his property: he took me out of his will."
+      }
+    ],
+    "mustKeep": [
+      "Tom is thinking to himself",
+      "He will pay debts with money from his last robbery",
+      "He must stop gambling",
+      "His uncle once reacted badly to a two hundred dollar gambling debt",
+      "He now owes three hundred dollars",
+      "His uncle must never find out",
+      "Tom promises not to gamble while his uncle is alive",
+      "This is his last chance"
+    ],
+    "doNot": [
+      "Do not lengthen clear sentences",
+      "No idioms",
+      "Keep it as Tom's inner thoughts",
+      "Do not add new events"
+    ],
+    "summary": "Vocabulary is fine, but the middle of the first paragraph does not make sense: the two hundred dollars, who paid what, and what it cost Tom are contradictory. Explain clearly that the uncle once paid Tom's two hundred dollar gambling debt and then removed him from the will, so it cost Tom the whole fortune. Also clarify the unclear 'from my point of view' aside. Keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.560Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

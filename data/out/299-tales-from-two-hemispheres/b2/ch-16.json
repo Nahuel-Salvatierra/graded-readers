@@ -14,12 +14,52 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 77,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Halfdan Bjerk, still reeling from a traumatic event, returns to his homeland in Norway, but feels disconnected and regretful, especially about leaving Edith behind.",
-    "checkedAt": "2026-12-30T14:06:16.821Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "very long sentence",
+        "quote": "So, one morning, with the warm May sun shining",
+        "rewriteHint": "Split it into three sentences."
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "unclear meaning",
+        "quote": "seemed to be taking no responsibility at all",
+        "rewriteHint": "Say: Halfdan did nothing to help."
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "hard name",
+        "quote": "a large black-hulled Cunarder",
+        "rewriteHint": "Say: a large black ship."
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Halfdan Bjerk",
+      "Olson, junior partner at Remsen, Van Kirk and Co.",
+      "Halfdan is depressed after December",
+      "Olson cares for him",
+      "Olson may love Edith",
+      "Halfdan sails to Norway",
+      "He misses Edith and New York"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add rare words"
+    ],
+    "summary": "Readable B2 narrative. Long paragraphs and some long sentences should be split.",
+    "checkedAt": "2026-12-30T17:04:37.995Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

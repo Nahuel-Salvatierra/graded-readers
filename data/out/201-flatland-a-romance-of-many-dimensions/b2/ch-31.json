@@ -14,12 +14,60 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A Stranger, a perfect Circle, attempts to explain the concept of a third dimension, or height, to a Square, who is skeptical and confused.",
-    "checkedAt": "2026-12-30T07:52:02.562Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'Peace-cry' is an invented term that is not explained.",
+        "quote": "my wife's Peace-cry",
+        "rewriteHint": "Say 'the warning cry that women must make'."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'Cut-throat' is an old, low-frequency word.",
+        "quote": "a burglar or a cut-throat",
+        "rewriteHint": "Say 'a thief or a murderer'."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Spoken reply has no speaker label, so it reads as narration that suddenly changes tense.",
+        "quote": "I'm a Square, and I'm feeling a bit awkward",
+        "rewriteHint": "Add 'I:' and quote it as the narrator's answer."
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Says the third dimension is 'height, breadth, and length', which is confusing.",
+        "quote": "a third one - height, breadth, and length",
+        "rewriteHint": "Say 'a third one: height, as well as length and breadth.'"
+      }
+    ],
+    "mustKeep": [
+      "The narrator (a Square)",
+      "The Stranger, a perfect Circle",
+      "Narrator fears he is a burglar",
+      "Narrator feels him to check his shape",
+      "Stranger says he comes from Space",
+      "Third dimension: height",
+      "Stranger saw the sons and grandsons from above"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add idioms",
+      "keep the STRANGER / I dialogue format"
+    ],
+    "summary": "Mostly short, clear dialogue at B2. Fix the paragraph of the narrator's speech that has no speaker label and the muddled list of three dimensions. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.715Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -9,12 +9,74 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "In a society where Circles are actually Polygons with many sides, social status is determined by the number of sides, and those with more sides have more power and influence.",
-    "checkedAt": "2026-12-30T05:59:11.584Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'I shouldn't say it's difficult' does not follow; the text said 'almost impossible'.",
+        "quote": "But I shouldn't say it's difficult",
+        "rewriteHint": "'In fact, nobody tries to feel them.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "An 'edge' of three feet contradicts edges of less than an inch.",
+        "quote": "The average edge of a Circle is three feet long",
+        "rewriteHint": "'The distance all the way round a Circle is about three feet.'"
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "The explanation of the rule is illogical.",
+        "quote": "the descendant of an Equilateral Triangle would always have more sides",
+        "rewriteHint": "'If that rule applied, the number of sides would only depend on how many generations had passed.'"
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'Art' means medical skill here and will be misread.",
+        "quote": "art plays a significant role",
+        "rewriteHint": "'medicine plays an important role'"
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Surgery cannot increase the number of ancestors.",
+        "quote": "instantly increase the number of their ancestors",
+        "rewriteHint": "'jump ahead several generations and gain a higher social status'"
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "'Added to the long list of tombstones' is unclear.",
+        "quote": "added to the long list of tombstones",
+        "rewriteHint": "'the child has usually died'"
+      }
+    ],
+    "mustKeep": [
+      "Circles are polygons with very many sides",
+      "Circles hide their true edges",
+      "the chief Circle is assumed to have 10,000 sides",
+      "higher polygons have fewer children",
+      "surgery can skip generations",
+      "only about one in ten survives",
+      "Circles' teaching: 'Focus on your shape'"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "keep the numbers consistent"
+    ],
+    "summary": "The topic is readable, but several sentences are wrong or confusing: a Circle's 'edge' of three feet should be the whole perimeter, the rule about generations does not make sense, and some phrases say the opposite of what is meant. Correct these and keep the clear parts.",
+    "checkedAt": "2026-12-30T17:04:37.705Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

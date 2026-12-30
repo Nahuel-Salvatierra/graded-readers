@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IV (1/3)
+
+TEXT:
+June is warm and gentle, but in the fjord valleys of Norway it often arrives with the strength of a giant. The glaciers move and make deep noises, as if they were angry at their own weakness. They send huge avalanches of stones and ice down into the valleys. The rivers grow and rush noisily down the mountainsides, and a thousand small streams join in, running over the moss-covered roots of the birch trees. But later in the month, when this struggle is over, everything becomes calmer and quieter. Then June brings rest and comfort to the ear and to the troubled heart.
+
+It was during this calmer time that Brita and her son Thomas returned to the valley from which they had fled twenty-five years earlier. Brita felt many strange and strong emotions when she saw the great snow-capped mountains again. Between them lay the calm, green valley of her childhood, safe and sheltered. Even Thomas was moved when he saw this wonderful view, though he did not quite know why.
+
+They soon found a farmhouse to rent, about half an hour's walk from Blakstad, and settled there for the summer, as Brita wished. She had known the farm people well when she was young. But they never imagined that she was the merry girl who had once surprised the whole parish by suddenly running away. She longed to open her heart to them, but she did not say a word that might show who she really was. She felt guilty for not being honest, but for her son's sake she kept silent.
+
+Then one day, on the second Sunday after their arrival, she got up early in the morning and asked Thomas to go with her on a walk up through the valley. There was a feeling of Sunday peace in the air. A soft summer wind, full of the smell of fresh leaves and wildflowers, blew gently in their faces. The sun shone on the wet grass, the crickets sang softly, and the warm air seemed to tremble on the path in front of them.
+
+Brita leaned on her son's arm and walked slowly up through the flowering meadows. She hardly knew where she was going. Her heart was beating violently, and she often had to stop and press her hands against her chest, as if to calm her feelings.
+
+"You are not well, Mother," said Thomas. "It was careless of me to let you tire yourself like this."
+
+"Let us sit down on this stone," she answered. "I shall soon be better. Don't look at me so anxiously. Really, I am not sick."
+
+He spread his light summer coat on the stone and carefully helped her to sit down. She lifted her veil and looked up at the large house with the red roof. Its dark shape was hard to see clearly against the dark pine forest behind it.
+
+Was her father still alive? She had destroyed his hopes, and he had once driven her out into the night, almost with a curse on his lips. How would he receive her if she went back? She knew him, and she trembled at the very thought of meeting him. But wasn't she the guilty one? Could she leave this valley, and could she die in peace, without falling at his feet and begging him to forgive her?
+
+And there, on the opposite side of the valley, was the home of another man, the man who had been the cause of all her misery. What had happened to him? Did he still remember those long, happy summer days, so very long ago?
+
+She had not dared to ask the people she lived with any questions. But now she suddenly felt weak, and she was sure that this day must decide her future. She could no longer bear the pain of not knowing.
+
+Thomas stood at her side and looked at her with worry and wonder. He knew that she had hidden many things from him, but he was sure that she had good and serious reasons. He did not want to question her about things that he perhaps had no right to know. He felt that he had never loved her as much as he did now, when she seemed to need him most, and a great tenderness filled his heart. Suddenly he bent down, took her pale, thin face between his hands, and kissed her.
+
+All the emotions that she had held back for so long now came out in a flood of tears. She buried her face in her lap and wept silently for a long time.
+
+Then the church bells began to ring down in the valley, and the slow, powerful sound floated calmly up to them. It woke so many forgotten memories of her childhood and youth! She remembered the time when she was the merry Glitter-Brita, who wore her shining brooches and walked to church among the brightly dressed boys and girls of the parish.

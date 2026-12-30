@@ -14,12 +14,65 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 53,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Paul Vanderhoffen, a tutor at Leamington Manor, discusses the decline of monarchies with a former advisor to the ruler of Saxe-Kesselberg, Georges Desmarets.",
-    "checkedAt": "2026-12-30T15:53:21.489Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'This' has no clear referent",
+        "quote": "had definitely noticed this",
+        "rewriteHint": "Say: 'The tutor had noticed that Mildred was attractive.'"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Narrator suddenly becomes 'I'",
+        "quote": "As I walked in, I saw another obstacle",
+        "rewriteHint": "Continue the tutor's speech in quotation marks, without walking in."
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "Speech is not marked",
+        "quote": "There's no need to mention names, your highness",
+        "rewriteHint": "Add quotation marks."
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "Meaning is unclear",
+        "quote": "As if anyone can talk for half an hour",
+        "rewriteHint": "Say: 'You talk for half an hour and say nothing sensible!'"
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Contradictory and unclear",
+        "quote": "I try to be rational, even when it's not necessary",
+        "rewriteHint": "Say: 'I am a dreamer, so I do things that normal people would not do.'"
+      }
+    ],
+    "mustKeep": [
+      "Paul Vanderhoffen loves Mildred Claridge",
+      "He writes and sells poems",
+      "The ruler quarrels with Georges Desmarets",
+      "Desmarets knows about Prince Hilary's death",
+      "Meeting in an open field in September",
+      "Vanderhoffen refuses to be grand duke",
+      "Complaints about monarchs",
+      "Vanderhoffen says he is not a highness"
+    ],
+    "doNot": [
+      "Use third person consistently",
+      "Mark speakers clearly",
+      "Do not lengthen OK sentences",
+      "Do not add new plot"
+    ],
+    "summary": "The opening is readable, but the conversation is very confusing: the narration jumps between 'the tutor' and 'I', the tutor's speech has no clear limits, and one reply by Georges makes no sense. Use third person, mark the speech and simplify the long argument about kings.",
+    "checkedAt": "2026-12-30T17:04:37.967Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

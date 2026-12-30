@@ -9,12 +9,56 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Katia Turchaninova attempts to assassinate the minister, but misses and is caught, and the minister and others try to uncover a non-existent conspiracy behind the attempt.",
-    "checkedAt": "2026-12-30T16:34:33.760Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "It is not clear who 'him' is",
+        "quote": "Katia Turchaninova followed him to the city",
+        "rewriteHint": "Katia Turchaninova followed Turin to the city"
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Very long sentence with many actions",
+        "quote": "They did everything to earn their pay",
+        "rewriteHint": "Split into two or three sentences."
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "Unnatural expression",
+        "quote": "just enough to cover the gaps",
+        "rewriteHint": "only enough to pay what we need"
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "Wrong pronoun: the friend is a man",
+        "quote": "As she looked at her, she collided",
+        "rewriteHint": "As she was still looking at him, she walked into a tall man"
+      }
+    ],
+    "mustKeep": [
+      "Katia visits Turin in prison",
+      "gendarme officer's offer",
+      "she buys a gun and shoots at the minister but misses",
+      "police invent a conspiracy",
+      "minister refuses mercy",
+      "Katia in prison",
+      "Maria Semenovna collects her pension and meets the schoolmaster",
+      "a tall man with long arms follows her"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Good B2 narrative overall. The opening 'him' is unclear, and in the last paragraph the schoolmaster is called 'her'. A few long sentences could be split. Fix only these.",
+    "checkedAt": "2026-12-30T17:04:37.830Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

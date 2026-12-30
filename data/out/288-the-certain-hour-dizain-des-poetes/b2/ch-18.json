@@ -26,12 +26,81 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 52,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Raimbaut and Biatritz, aware of their impending torture and execution, decide to take their own lives rather than face a terrible fate.",
-    "checkedAt": "2026-12-30T15:10:45.302Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Narrator 'I' is wrong; Makrisi should be speaking.",
+        "quote": "\"Is that enough?\" I asked the gentleman",
+        "rewriteHint": "'\"Do you think that was enough for me?\" Makrisi asked.'"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "It is unclear what he could have done.",
+        "quote": "I could have done that anytime",
+        "rewriteHint": "'I could have killed you at any time in the last ten years.'"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'the point of the joke' is confusing.",
+        "quote": "that's not the point of the joke",
+        "rewriteHint": "'But that is not the best part of my plan.'"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Biatritz is not Raimbaut's sister.",
+        "quote": "your sister, Biatritz",
+        "rewriteHint": "'your lady, Biatritz'"
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "'Oh, blind men' and digging the grave are unclear.",
+        "quote": "Oh, blind men, be careful",
+        "rewriteHint": "Remove the appeal and say simply that his heart is breaking."
+      },
+      {
+        "index": 49,
+        "ok": false,
+        "issue": "The meaning is contradictory.",
+        "quote": "I wouldn't grant it to you, dear",
+        "rewriteHint": "'I would not give this right to anyone else, not even to myself.'"
+      },
+      {
+        "index": 62,
+        "ok": false,
+        "issue": "'his emotions spent' is hard.",
+        "quote": "his emotions spent",
+        "rewriteHint": "'feeling empty'"
+      }
+    ],
+    "mustKeep": [
+      "Makrisi explains his trap",
+      "Prince of Orange murdered",
+      "water torture by Sire Philibert",
+      "Biatritz to be torn apart by four horses",
+      "Biatritz asks Raimbaut to kill her",
+      "Raimbaut first refuses, then agrees",
+      "childhood in Montferrat",
+      "Belhs Cavaliers",
+      "dawn approaching",
+      "sword behind the tapestry"
+    ],
+    "doNot": [
+      "no first-person narrator",
+      "do not lengthen OK sentences",
+      "no new idioms",
+      "do not add new plot events"
+    ],
+    "summary": "The chapter opens with a broken first-person line that does not show Makrisi is speaking, calls Biatritz Raimbaut's sister, and has a key reply about the right to kill her that makes no sense. Fix these, split the long torture speech and keep the simpler dialogue.",
+    "checkedAt": "2026-12-30T17:04:37.914Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

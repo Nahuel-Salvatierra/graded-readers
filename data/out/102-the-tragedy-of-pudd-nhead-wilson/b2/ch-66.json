@@ -9,12 +9,91 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 48,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The accused's lawyer presents evidence that suggests Tom Driscoll was the thief who killed the victim in self-defense while trying to steal a cash box.",
-    "checkedAt": "2026-12-30T12:43:42.773Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'the men' and the situation appear without context.",
+        "quote": "rushed to the room where the men were standing",
+        "rewriteHint": "Open Wilson's quoted speech and say 'the two accused men'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Confusing double negative.",
+        "quote": "Let's not assume they're not intelligent enough",
+        "rewriteHint": "Say 'We should believe they are intelligent enough to think clearly'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "The logic is not explained and seems to contradict the rest of the paragraph.",
+        "quote": "which suggests the knife wasn't stolen",
+        "rewriteHint": "Say 'The prosecution says this shows that the knife was never stolen'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The speaker refers to himself as 'the lawyer' in the future tense.",
+        "quote": "The lawyer will soon ask to be sworn in",
+        "rewriteHint": "Say 'Soon I will ask to speak as a witness'."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Vague and unclear meaning.",
+        "quote": "shared in a way that might not have been safe",
+        "rewriteHint": "Say 'but the person who heard about it may not have been safe to trust'."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Unclear who 'he' is.",
+        "quote": "looked away when he mentioned this possibility",
+        "rewriteHint": "Say 'looked away when Wilson said this'."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Narration about 'the lawyer' mixes with his speech.",
+        "quote": "The lawyer was watching Tom Driscoll's reaction",
+        "rewriteHint": "End the quote and write 'Wilson watched Tom's reaction'."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Speech starts with no quotation marks.",
+        "quote": "Now I'll move on to the evidence",
+        "rewriteHint": "Put it in quotation marks as Wilson's words."
+      },
+      {
+        "index": 8,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Mrs. Pratt heard nothing until just after the cry",
+      "the accused stayed in the room",
+      "reward offered for the knife",
+      "a thief may have been in Judge Driscoll's room before Tom",
+      "Misses Clarkson saw a man dressed as a woman",
+      "Tom Driscoll reacts",
+      "cash box with three thousand dollars",
+      "strips of glass with fingerprints",
+      "fingerprints never change"
+    ],
+    "doNot": [
+      "do not switch between 'the lawyer' and 'I' for Wilson",
+      "do not add new plot events",
+      "use quotation marks for all speech",
+      "do not use double negatives"
+    ],
+    "summary": "Words and sentences are mostly B2, but the text is very hard to follow. Wilson's courtroom speech has lost its quotation marks and jumps between 'I', 'the lawyer' and narration, so the reader cannot tell who is speaking or whether events are past or future. Rewrite it as one clear quoted speech by Wilson with short past-tense narration between parts. Keep the final list about fingerprints mostly as it is.",
+    "checkedAt": "2026-12-30T17:04:37.591Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

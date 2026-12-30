@@ -9,12 +9,53 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 63,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The animals in the passage discuss their experiences and fears about being in the army, and the troop-horse and Billy the mule try to calm them down.",
-    "checkedAt": "2026-12-30T11:46:27.028Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 55,
+        "ok": false,
+        "issue": "Speech tag repeated in one line",
+        "quote": "said the troop-horse.",
+        "rewriteHint": "Keep only one 'said the troop-horse'."
+      },
+      {
+        "index": 56,
+        "ok": false,
+        "issue": "Unmarked speech; reader cannot tell it is Billy",
+        "quote": "I'll leave you now.",
+        "rewriteHint": "Use quotation marks and add 'said Billy'."
+      },
+      {
+        "index": 49,
+        "ok": false,
+        "issue": "Archaic expression",
+        "quote": "May I be flogged with my own pad-chains!",
+        "rewriteHint": "Say 'I can't believe it!'."
+      },
+      {
+        "index": 8,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "orders and obedience",
+      "Billy",
+      "the troop horse",
+      "Two Tails",
+      "the young mule",
+      "Vixen",
+      "the bullocks fear white men",
+      "farewells before the parade"
+    ],
+    "doNot": [
+      "always mark who is speaking",
+      "do not lengthen OK sentences"
+    ],
+    "summary": "The first half is clear, but near the end the speaker changes with no quotation marks or name, so the reader is lost. A speech tag is also duplicated. Fix speaker attribution and keep the rest.",
+    "checkedAt": "2026-12-30T17:04:37.791Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

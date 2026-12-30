@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Forged Coupon (15/15)
+
+TEXT:
+Leo Tolstoy's life's work was a great attempt to separate truth from lies, to make the complicated ways of modern life simpler, and to show that many of them are useless. Other realist writers with the same talent have come and gone, and people hardly remember them. Even his three great novels, "Anna Karenina", "War and Peace" and "Resurrection", might one day be forgotten.
+
+But Tolstoy's teaching has stronger foundations. It has moved the hearts of thousands of people who are not interested in even the best psychological writing. He taught people to go beyond the limits of reason, to rise above everyday life, and to find the meaning of life in love.
+
+His mission was to examine our deepest moral problems and to give new life to dying ideals, until people saw them again as real hopes. The spiritual joy he wrote about was not an exaggeration. People could see it in the man himself, and it was the source of the high idealism that made him not only "the Conscience of Russia" but the conscience of the whole civilised world.
+
+Idealism is a big idea that people understand and express in many different ways. Our ideals are shaped by the life that produces them, and when that life is full of trouble, they carry the mark of it. We can see this mark in everything Tolstoy said, from the simplest ideas to the most complex. He suffered, and his spiritual experiences sometimes made it hard for him to see clearly, but this does not make his ideal less true. He admitted that nobody could reach it. Still, it was a perfect state that we must always try to come closer to, without being discouraged when we partly fail.
+
+"There is nothing wrong in not living up to the ideal which you have made for yourself," he wrote. "But it is wrong if, when you look back, you cannot see that you have made even the smallest step towards your ideal."
+
+It is impossible to say how much Tolstoy's ideas will influence future generations. But in the future, when people forget what belonged only to him or to his nation, his main ideas will remain. They are the light that he received from the great spiritual teachers who lived before him in other times and countries.
+
+Tolstoy could understand people of every kind, so he felt very close to the minds of these teachers. In the case of Jean-Jacques Rousseau, he was so close that others have compared the two men in order to show that Tolstoy only followed an old path. But their ideas are similar in only two main ways. Both men doubted that art and science could make people happy and good, and both wanted to create a true feeling of brotherhood among all people. In everything else, their messages to humanity were as different as their lives, and they had very different effects.
+
+Rousseau's beautiful language had an almost magical effect on his followers. It filled them with extreme passion and made them want to join together against the enemies of freedom. Tolstoy's call is deeper. It goes straight to the heart, and asks each person to examine their own conscience and to give their life value through work, so that afterwards they can sleep in peace.
+
+The strong feeling that he wakes in us does not come from musical language or from clever descriptions of the senses. It comes from seeing an eternal truth, which is built on love, faith, courage and self-sacrifice.
+
+C. HAGBERG WRIGHT.
+
+NOTE: For reasons completely outside the editor's control, some of these translations were done in a hurry, and there was not enough time to correct them. The translators were chosen by an agent of the executor, the person responsible for Tolstoy's papers after his death, and not by the editor.

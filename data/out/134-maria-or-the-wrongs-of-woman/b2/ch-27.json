@@ -14,12 +14,93 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 57,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator's uncle, a charismatic and intense man, shares his bitter experiences with unrequited love, influencing the narrator's views and values.",
-    "checkedAt": "2026-12-30T09:20:03.328Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Strange and confusing idea",
+        "quote": "bad feelings that might have come from eating the wrong food",
+        "rewriteHint": "and forget our bad moods."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Illogical connection",
+        "quote": "but he'd had a good education because of it",
+        "rewriteHint": "He had studied to be a priest, so he was well educated."
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Unclear passive sentence",
+        "quote": "A regular exchange of letters was kept up",
+        "rewriteHint": "He wrote regularly to the woman he loved."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Abstract and unclear",
+        "quote": "His other feelings were overshadowed by his love",
+        "rewriteHint": "He thought about her more than anything else."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Confusing, especially because this friend later betrays him",
+        "quote": "just as he would expect from someone in the same situation",
+        "rewriteHint": "He believed this friend was loyal and trustworthy."
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "The same event is told again",
+        "quote": "My uncle's arrival in England was a bitter blow",
+        "rewriteHint": "Delete the repeated paragraph."
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Difficult word",
+        "quote": "his relations fawned over him",
+        "rewriteHint": "his relatives flattered him"
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "'However' creates a false contrast",
+        "quote": "However, when I started to talk",
+        "rewriteHint": "But when I learned to talk, he began to notice me."
+      },
+      {
+        "index": 46,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "The mother showed little interest in education",
+      "The heath and fresh air",
+      "The uncle was the narrator's teacher",
+      "He went to India as a nobleman's secretary",
+      "He exchanged letters with the woman he loved through a friend",
+      "He inherited money and returned to England",
+      "His mistress and friend were together",
+      "He vowed never to marry",
+      "He taught the narrator independence",
+      "He said true love does not exist"
+    ],
+    "doNot": [
+      "Do not repeat events",
+      "Do not lengthen OK sentences",
+      "No idioms",
+      "No poetic metaphors",
+      "Do not add new events"
+    ],
+    "summary": "Vocabulary is mostly B2, but the uncle's betrayal is told twice in a row, and several sentences are illogical or unclear (the priest education, the loyal friend, the letters). Delete the repeated paragraph and state the betrayal simply. Keep the final part about the uncle's influence.",
+    "checkedAt": "2026-12-30T17:04:37.626Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

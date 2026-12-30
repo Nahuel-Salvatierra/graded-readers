@@ -9,12 +9,60 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The narrator's husband's friend is revealed to be a cruel and heartless man who abandoned his lover and child after seducing her.",
-    "checkedAt": "2026-12-30T09:27:36.549Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Wrong idea: the event reveals the husband's nature, not a friend's",
+        "quote": "the true nature of my husband's friend",
+        "rewriteHint": "the true nature of my husband"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Muddled sequence",
+        "quote": "They were leaving, but they would be back",
+        "rewriteHint": "She was about to leave and said she would return when my husband was home."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Confusing expression",
+        "quote": "mixed with the wrinkles of pain",
+        "rewriteHint": "and her face showed pain"
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Unclear reference",
+        "quote": "I don't know how those people who took care of her",
+        "rewriteHint": "I don't know how the people who looked after her before could be so careless."
+      },
+      {
+        "index": 32,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "An old woman collects money",
+      "The husband does not care about the sick child",
+      "The narrator talks to the woman and the little girl",
+      "The child is Mr. Venables' daughter with a servant",
+      "The mother died in hospital",
+      "The woman receives three shillings a week",
+      "The narrator gives money and promises more"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Do not add new events",
+      "No idioms"
+    ],
+    "summary": "The story is clear and mostly B2. A few sentences are wrong or muddled ('my husband's friend', the departure and return of the woman). Fix only those.",
+    "checkedAt": "2026-12-30T17:04:37.636Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

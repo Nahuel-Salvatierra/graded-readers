@@ -14,12 +14,62 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Halfdan's interactions with Edith and the Van Kirk family lead to him becoming a favorite among them, with Edith and Clara particularly fond of him.",
-    "checkedAt": "2026-12-30T13:58:48.773Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'She' is unclear after mentioning several people",
+        "quote": "She was really good at music",
+        "rewriteHint": "Say: Clara was really good at music."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "unnatural structure",
+        "quote": "felt a good sign that this friendly girl",
+        "rewriteHint": "Say: felt it was a good sign that the friendly girl was there."
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "abrupt narrator comment",
+        "quote": "It's time to focus on the important parts",
+        "rewriteHint": "Delete it."
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "long sentence with hard words",
+        "quote": "slouch hat, and a scarf, giving off a slightly shabby",
+        "rewriteHint": "Split it and say: looking poor but proud."
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Edith",
+      "Halfdan",
+      "Mrs. Van Kirk",
+      "Clara",
+      "Mr. Van Kirk",
+      "Edith criticises the way men treat women",
+      "Halfdan thanks her for her honesty",
+      "Clara recognises him",
+      "He becomes a favourite of the family",
+      "Edith calls him a true genius"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not use unclear pronouns"
+    ],
+    "summary": "Mostly accessible B2 text. An unclear 'she', a narrator interruption and some long sentences could be improved.",
+    "checkedAt": "2026-12-30T17:04:37.988Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

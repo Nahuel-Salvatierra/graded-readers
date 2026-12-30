@@ -18,12 +18,63 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Augusta encounters Strand on the beach, and he reveals that he has been struggling with inner turmoil and has returned to the Parsonage seeking a fresh start.",
-    "checkedAt": "2026-12-30T14:39:40.065Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "Unnatural action that is hard to picture",
+        "quote": "fidgeting with his head and arms",
+        "rewriteHint": "Say 'moving his head and arms nervously'."
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "Wrong pronoun: the next part shows the sick person is Strand, so the meaning is confusing",
+        "quote": "Her face was flushed with a high fever",
+        "rewriteHint": "His face was red with fever."
+      },
+      {
+        "index": 55,
+        "ok": false,
+        "issue": "Unclear how this follows from the story of hope and love",
+        "quote": "The only excuse he could think of was that he loved",
+        "rewriteHint": "Say 'The only reason he could give was the true one: he loved the pastor's daughter.'"
+      },
+      {
+        "index": 76,
+        "ok": false,
+        "issue": "Confusing for learners",
+        "quote": "earning his second and third degrees",
+        "rewriteHint": "Say 'pass his second and third university exams'."
+      }
+    ],
+    "mustKeep": [
+      "Augusta",
+      "Strand",
+      "Augusta watches gulls four weeks after Strand leaves",
+      "Strand comes back and catches her",
+      "He confesses his love",
+      "The song about women's smiles and frowns",
+      "Arnfinn",
+      "Inga",
+      "The pastor",
+      "The pastor makes Arnfinn finish his degrees first"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new poetic metaphors",
+      "keep pronouns clear"
+    ],
+    "summary": "Language is mostly clear B2. Fix the confused passage on the beach where 'Her face was flushed with a high fever' should clearly refer to Strand, and a few odd phrases. Leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:38.034Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

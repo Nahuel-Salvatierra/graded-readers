@@ -9,12 +9,61 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 85,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Peter Nikolaevich's estate is burglarized, with three horses stolen, prompting him to vow to no longer be kind to the peasants who he believes betrayed him.",
-    "checkedAt": "2026-12-30T16:24:21.319Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Awkward wording",
+        "quote": "initially a waste of land with three hundred acres",
+        "rewriteHint": "which at first was three hundred acres of poor, unused land"
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "Rare horse-keeping term",
+        "quote": "the two loose boxes for the grey horses",
+        "rewriteHint": "the two separate spaces for the grey horses"
+      },
+      {
+        "index": 51,
+        "ok": false,
+        "issue": "Old-fashioned use of 'I say'",
+        "quote": "I say, Proshka, bring the lantern!",
+        "rewriteHint": "Hey, Proshka, bring the lamp!"
+      },
+      {
+        "index": 57,
+        "ok": false,
+        "issue": "Rare word",
+        "quote": "Yes, the brigands!",
+        "rewriteHint": "Yes, those thieves!"
+      },
+      {
+        "index": 0,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Peter Nikolaevich Sventizky",
+      "worked at Customs and bought an estate",
+      "married to a noble orphan, no children",
+      "the estate became a model farm",
+      "he was fair to his peasants",
+      "three horses stolen",
+      "Stepan and Proshka",
+      "Peter was on guard and probably slept",
+      "Peter Nikolaevich decides to stop being kind"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Clear, well-structured B2 narrative. Only a few dated or rare expressions (brigands, loose boxes, 'I say') and one awkward phrase about the land. Leave the rest alone.",
+    "checkedAt": "2026-12-30T17:04:37.820Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

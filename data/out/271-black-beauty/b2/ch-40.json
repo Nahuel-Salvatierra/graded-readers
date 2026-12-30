@@ -9,12 +9,85 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 70,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "A horse named Rory is injured in a collision with another horse and carriage, and later a horse named Peggy shares her story of developing a troubled gait due to being whipped to go faster.",
-    "checkedAt": "2026-12-30T13:22:38.661Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'cockneys' is unexplained",
+        "quote": "The cockneys who ride us",
+        "rewriteHint": "The city people from London who drive us"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Order of actions makes little sense",
+        "quote": "they whip us first and then slam on the brakes",
+        "rewriteHint": "they whip us and then suddenly stop"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "A horse does not ride with another horse",
+        "quote": "Rory was a good horse who often rode with me",
+        "rewriteHint": "Rory was a good horse who often pulled the carriage with me"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'haunches' and 'shaft' are hard",
+        "quote": "thrown onto its haunches",
+        "rewriteHint": "pushed back onto its back legs"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'dun coat' is unknown",
+        "quote": "with a beautiful dun coat",
+        "rewriteHint": "with a beautiful light brown coat"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'it' has no clear meaning",
+        "quote": "But how do you explain it",
+        "rewriteHint": "But why does this happen to you"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Slang",
+        "quote": "this one was a bit of a lowlife",
+        "rewriteHint": "this one was not a good man"
+      },
+      {
+        "index": 7,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "careless London-style drivers",
+      "Rory",
+      "the collision at the corner",
+      "Rory's chest wound",
+      "Rory sold to a coal cart",
+      "Peggy",
+      "her awkward jumping pace",
+      "short legs",
+      "kind young clergyman",
+      "farmer who drove too fast"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no slang",
+      "keep horse narrator"
+    ],
+    "summary": "Mostly understandable B2 narrative, but there is slang and horse vocabulary (cockneys, haunches, dun, lowlife) and some unclear links. Simplify those and keep the events.",
+    "checkedAt": "2026-12-30T17:04:37.870Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -1,0 +1,57 @@
+{
+  "id": "009-243-the-forged-coupon-and-other-stories-b2-ch-30",
+  "slug": "243-the-forged-coupon-and-other-stories",
+  "gutenbergId": 243,
+  "bookTitle": "243-the-forged-coupon-and-other-stories",
+  "author": "Unknown",
+  "level": "b2",
+  "chapterIndex": 29,
+  "chapterId": "ch-30",
+  "chapterTitle": "Part 1 (14/19)",
+  "originalText": "He kept thinking to himself, \"I should leave tomorrow, but I'll deal with them first.\" But then Ivan Mironov's face popped into his mind, and he couldn't shake off the image of the innkeeper's big belly and Matrena's sweaty neck. He knew he had to kill both of them.\n\nHe heard the cock crow for the second time.\n\nHe thought, \"I have to do it now, or it'll be daylight soon.\" The previous evening, he had seen a knife and an axe in the room. He got down from the stove, took the knife and axe, and went out of the kitchen door. Just then, he heard the innkeeper's entrance door unlock. The innkeeper was going out into the courtyard.\n\nBut Stepan's plans didn't work out. He couldn't use the knife, so he swung the axe and split the innkeeper's head in two. The man fell to the ground.\n\nStepan went into the bedroom. Matrena jumped out of bed and stood by it, frozen. Stepan used the same axe to kill her too.\n\nThen he lit a candle, took the money from the desk, and left the house.\n\nIn a small town, a few miles away from the rest, lived a retired official who had turned to drinking. He lived with his two daughters and his son-in-law in their own house. The married daughter had a troubled life and was also addicted to drinking. It was her older sister, Maria Semenovna, a 50-year-old woman with a worn face, who kept the family going. She had a pension of 250 roubles a year, and they managed to live on that.\n\nMaria Semenovna did all the household chores, took care of her father, who was weak from drinking, and looked after her sister's child. She was in charge of cooking and washing for the family. No matter what needed to be done, she was expected to do it, and she was constantly scolded by her family members. Her brother-in-law even beat her when he was drunk. Despite all this, Maria Semenovna was patient and efficient. She helped the poor by giving them her own clothes and looking after the sick.\n\nA village tailor who was lame and crippled was working in Maria Semenovna's house at the time. He was repairing her father's coat and fixing her fur jacket, which she needed for winter when she went to the market. The tailor was a clever man who had a keen eye for detail. As a tailor, he had seen many different people and was fond of thinking deeply about things. His sedentary life meant he had a lot of time for reflection.\n\nAs he finished a week's work at Maria Semenovna's, he couldn't help but wonder about her life. One day, she walked into the kitchen where he was sitting, and began to ask him how he was doing. He told her about the trouble he'd had with his brother, and how he now lived on his own small plot of land, separate from his brother's.\n\n\"I thought I'd be better off that way,\" he said. \"But now I'm just as poor as before.\"\n\n\"It's better not to change, just accept life as it comes,\" Maria Semenovna said. \"Take life as it comes,\" she repeated.\n\nThe lame tailor looked at her in surprise. \"I don't understand you, Maria Semenovna,\" he said. \"You do all the work, and you're so kind to everyone, but they don't appreciate it, do they?\"\n\nMaria Semenovna didn't say a word in response.\n\n\"I'm sure you've read in books that we'll be rewarded in heaven for the good we do here,\" the tailor said.\n\n\"We don't know that for sure,\" she replied. \"But we should try to do our best.\"\n\n\"Is that what the books say?\" he asked.\n\n\"Yes, it is,\" she said, and started reading to him from the Sermon on the Mount. The tailor was deeply impressed. When he finished his work and went home, he couldn't stop thinking about Maria Semenovna, what she'd said and what she'd read to him.\n\nThe tailor's thoughts about Maria Semenovna stayed with him for a while. But his own life was not going well. He had a lot of problems with the people around him, and they didn't seem to like him either. In fact, things had gotten so bad that Peter Nikolaevich Sventizky had come to the conclusion that he couldn't get along with the people in his village.\n\nThe village elder, Liventsov, was looking for someone to manage his vast estate. The Marshal of the Nobility suggested Peter Nikolaevich Sventizky as the most capable person in the area to oversee the land. Liventsov's estate was enormous, but it was losing money because the peasants were taking all the profits for themselves.\n\nLiventsov was desperate to find a solution, so he asked Peter Nikolaevich to take charge. Peter agreed, but first he rented out his own land to someone else. He then moved his family to the Liventsov estate, which was located in a distant province near the Volga River.",
+  "outFile": "data/out/243-the-forged-coupon-and-other-stories/b2/ch-30.json",
+  "promptFile": "prompts/simplify-b2-fix.txt",
+  "wordlistSample": "ability, abroad, absence, absolute, academic, accept, access, accident, account, accurate, achieve, acknowledge, acquire, across, action, active, actual, adapt, addition, adequate, adjust, admire, admit, adopt, adult, advance, advantage, adventure, advice, affair, affect, afford, agency, agent, agriculture, aim, alcohol, alive, allocate, allowance, alter, alternative, ambition, amount, amuse, analyse, analysis, ancient, anger, announce, annual, anxiety, apart, apologise, apparent, appeal, apply, appoint, appreciate, approach, appropriate, approve, approximate, argue, argument, arise, army, arrange, arrest, article, artificial, ashamed, aspect, assess, assign, assist, associate, assume, assure, atmosphere",
+  "sourceMode": "fix-current",
+  "judgeSummary": "Most sentences are clear B2. The end is confusing: the tailor's problems suddenly turn into Sventizky's problems with no section break. Fix that link and a few small points; keep the rest.",
+  "fixNotes": "- [#37] quote: \"A village tailor who was lame and crippled\" problem: Repetitive words fix: A lame village tailor\n- [#57] quote: \"\"Take life as it comes,\" she repeated\" problem: Repeats the same phrase fix: Delete this repetition.\n- [#70] quote: \"In fact, things had gotten so bad that Peter Nikolaevich\" problem: The sentence jumps from the tailor to Sventizky and makes no sense fix: End the tailor's section, add a break, then write: Meanwhile, Sventizky could no longer get along with the people in his village.",
+  "mustKeep": "- Stepan kills the innkeeper and Matrena with an axe\n- he takes the money\n- Maria Semenovna, 50, supports her family\n- lame tailor\n- she reads from the Sermon on the Mount\n- Liventsov's estate loses money\n- Peter Nikolaevich Sventizky moves to manage it near the Volga",
+  "doNot": "- do not lengthen OK sentences\n- no idioms",
+  "fidelityErrors": [
+    {
+      "type": "wrong_fact",
+      "severity": "minor",
+      "adapted": "\"I should leave tomorrow, but I'll deal with them first.\"",
+      "source": "“I had better go from here to-morrow, bother them all!”",
+      "problem": "Stepan's wish to leave and forget them is turned into a decision to deal with them first."
+    },
+    {
+      "type": "invented",
+      "severity": "serious",
+      "adapted": "But his own life was not going well. He had a lot of problems with the people around him, and they didn't seem to like him either.",
+      "source": "",
+      "problem": "Nothing says the tailor had problems with people; this invented passage wrongly links him to Sventizky's story."
+    },
+    {
+      "type": "wrong_fact",
+      "severity": "serious",
+      "adapted": "Peter Nikolaevich Sventizky had come to the conclusion that he couldn't get along with the people in his village.",
+      "source": "PETER NIKOLAEVICH SVENTIZKY’S views of the peasantry had now changed for the worse",
+      "problem": "The new chapter about the landowner Sventizky is presented as a consequence of the tailor's troubles."
+    },
+    {
+      "type": "missing",
+      "severity": "serious",
+      "adapted": "",
+      "source": "they felled twenty-seven oaks in his forest, and burnt a barn which had not been insured",
+      "problem": "The peasants' attacks on Sventizky's property, the reason for his hostility, are omitted."
+    },
+    {
+      "type": "wrong_fact",
+      "severity": "serious",
+      "adapted": "The village elder, Liventsov, was looking for someone to manage his vast estate.",
+      "source": "the landowner, Liventsov, was trying to find a manager for his estate",
+      "problem": "Liventsov is a landowner, not a village elder."
+    }
+  ]
+}

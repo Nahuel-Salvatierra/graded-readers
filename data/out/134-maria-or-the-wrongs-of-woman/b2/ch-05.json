@@ -14,12 +14,68 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Maria, a woman trapped in a small space, finds comfort and inspiration in the kindness of her attendant, Jemima, who also struggles with her own hardships.",
-    "checkedAt": "2026-12-30T09:01:59.676Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Confusing simile.",
+        "quote": "like a ray of light breaking through the gloom",
+        "rewriteHint": "Say 'because even this visit would break the boredom'."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Abstract and repetitive explanation.",
+        "quote": "It's like a master sense that helps us",
+        "rewriteHint": "Say 'It helps us understand the world'."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'protect her situation' is not natural.",
+        "quote": "Jemima's main goal was to protect her situation",
+        "rewriteHint": "Say 'keep her job'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Strange comparison.",
+        "quote": "or someone with a serious moral problem",
+        "rewriteHint": "Say 'or treated as a bad person'."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Contradicts the kindness in the previous sentence and seems to be about the wrong person.",
+        "quote": "She was weighed down by her daily struggles",
+        "rewriteHint": "Say 'Maria was still unhappy and bored'."
+      },
+      {
+        "index": 5,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Maria is bored and trapped",
+      "Jemima is her guard",
+      "Jemima has suffered and become hard",
+      "Maria's child was taken away",
+      "Jemima decides to help without risking her job",
+      "Jemima saves her wages and cannot easily find other work",
+      "Jemima brings books and writing materials"
+    ],
+    "doNot": [
+      "do not add new plot events",
+      "do not lengthen OK sentences",
+      "no unclear comparisons",
+      "make clear who 'she' is"
+    ],
+    "summary": "Much of the story about Jemima is understandable at B2, but there are several confusing comparisons and abstract lines, and the last paragraph seems to say Jemima is the unhappy one when it should be about Maria. Fix those and keep the scene where Jemima decides to help.",
+    "checkedAt": "2026-12-30T17:04:37.604Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

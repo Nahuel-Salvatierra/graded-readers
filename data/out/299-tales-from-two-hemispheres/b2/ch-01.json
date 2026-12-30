@@ -14,12 +14,59 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 79,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Halfdan Bjerk, a young Norwegian with artistic and intellectual talents, emigrates to America in search of a better life and a republic where everyone is equal.",
-    "checkedAt": "2026-12-30T13:51:33.099Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "Latin term and hard idea",
+        "quote": "known as studiosi perpetui",
+        "rewriteHint": "Say: These 'permanent students'."
+      },
+      {
+        "index": 45,
+        "ok": false,
+        "issue": "awkward and long",
+        "quote": "said goodbye to him with a confident \"farewell\"",
+        "rewriteHint": "Say: his story would end here."
+      },
+      {
+        "index": 48,
+        "ok": false,
+        "issue": "formal wording",
+        "quote": "his conviction was not tinged with bitterness",
+        "rewriteHint": "Say: but he was not bitter."
+      },
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Halfdan Bjerk",
+      "He arrives from Norway at Castle Garden",
+      "He is registered for Nebraska",
+      "He believes in republics",
+      "His widowed mother gave music lessons",
+      "He is talented in many arts",
+      "He fails to progress at university",
+      "His mother dies leaving debts",
+      "He sells her belongings and sails to America"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms",
+      "no new metaphors"
+    ],
+    "summary": "Clear, well-ordered narrative suitable for B2. A few academic terms and awkward phrases could be simplified.",
+    "checkedAt": "2026-12-30T17:04:37.980Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

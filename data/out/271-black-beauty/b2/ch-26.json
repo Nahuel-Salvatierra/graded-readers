@@ -14,12 +14,78 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 61,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The narrator, a horse named Beauty, falls ill after a long ride and is cared for by John, who is deeply concerned about his well-being.",
-    "checkedAt": "2026-12-30T13:09:58.502Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Repetitive use of 'break'",
+        "quote": "But taking a break really helped",
+        "rewriteHint": "The rest helped, and soon we were in the park."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Very long paragraph is tiring to read",
+        "quote": "I was relieved to be home",
+        "rewriteHint": "Start a new paragraph here and another before 'He rubbed my legs'"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Logic is unclear",
+        "quote": "He thought I was too hot, so I wouldn't like it",
+        "rewriteHint": "He thought I was too hot and would not like it."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Line is repeated",
+        "quote": "Then Thomas Green spoke up in a low voice:",
+        "rewriteHint": "Keep only one of the two lines"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Meaning is unclear",
+        "quote": "I'm really hurting myself",
+        "rewriteHint": "I'm really hurting too."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Unfinished and illogical final sentence",
+        "quote": "John's voice was almost a shock as he answered,",
+        "rewriteHint": "Delete it or complete it with John's surprised answer"
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Beauty",
+      "Dr. White",
+      "Joe Green",
+      "no blanket and cold water",
+      "John returns and cares for Beauty",
+      "lung inflammation",
+      "mistress is saved",
+      "Mr. Bond the horse doctor",
+      "Thomas Green asks John to be kind to Joe",
+      "John's reply about Joe's ignorance"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no extra idioms",
+      "keep first-person horse narrator"
+    ],
+    "summary": "Most sentences are simple enough, but the text ends in the middle of a sentence, Thomas's opening line is repeated, and the first part is one huge paragraph with repetitive wording. Fix these and a few unclear sentences; keep the events.",
+    "checkedAt": "2026-12-30T17:04:37.856Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

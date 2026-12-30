@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Forged Coupon (10/15)
+
+TEXT:
+Tolstoy was always kind to the women who came to him for help and advice. One of them was Miss Jane Addams, an American who worked to help the poor. She spoke with feeling about his influence.
+
+"My short meeting with Tolstoy has had a deep effect on me," she said. "It was not so much what he said, but his life, his gentleness and his soul. I am sure you will understand when I say that I learned more about his philosophy from our conversations than from our books."
+
+People who want to change the world often feel closer to strangers than to their own family. This happened to Tolstoy too. His ideals were very different from his wife's, and this affected their marriage. They understood each other less and less, and in the end they also grew apart physically.
+
+This situation caused Tolstoy great pain, and he wrote about it in his diary. I have been allowed to read a large part of it, but some pages are too private to use here. The diary has taught me a lot about Tolstoy's ideas, his reasons and his way of life. It has explained many things, changed some of my opinions about him and made me admire him more.
+
+The diary speaks about many delicate subjects, such as his relations with his wife and family. It also gives the true reasons why he finally left his home, and explains why he did not leave earlier. However, I do not think that this is the right time to publish these details, because they concern people who are still alive.
+
+About sixteen years before his death, Tolstoy wrote a farewell letter to his wife. He tried to control his feelings, but his pain is clear in every part of it. In the end he did not leave at that time, because he could not be sure that it was the right thing to do. The letter has already been published abroad, but I give it here because it shows us his character and the way his mind worked. This is more important than the sudden actions by which people too often judged him.
+
+This is the letter:
+
+"I have suffered for a long time, dear Sophie, because my life does not agree with my beliefs.
+
+"I cannot force you to change your life or your habits. Until now, I have not had the strength to leave you either. The children are still very young, and I thought they would lose any influence I may have on them. Above all, I did not want to make you sad.
+
+"But I cannot continue to live as I have lived for the last sixteen years. Sometimes I have fought with you and made you angry, and sometimes I have given in to the influences and pleasures that are all around me, and that I am used to. Now I have decided to do what I have wanted to do for a long time: to go away.
+
+"When Hindus reach the age of sixty, they go to live in the forest. Every old and religious man wants to give the last years of his life to God, and not to jokes, gossip and tennis. I am now seventy, and I am the same. With all my soul I want calm, and I want to be alone. Perhaps I will not find perfect peace. But at least I want to end this terrible conflict between my whole life and my conscience.
+
+"If I had gone away openly, you would all have begged me to stay, and there would have been long discussions. I would have become less sure, and perhaps I would not have left at all. But I must go, and so I thought I had to leave secretly.
+
+"Please forgive me if this hurts you. And you especially, Sophie, let me go. Do not look for me, do not be angry with me and do not blame me. I have left you, but this does not mean that I have any complaint against you. I know that you were not able to think and see things as I do. So you could not change your life for something that you did not believe in.
+
+"I do not blame you for that. On the contrary, I remember with love and gratitude the thirty-five long years of our life together. I remember the first half especially. You were a brave and loving mother, and you did what you believed was your duty. You have given a great deal of love, and you have made some heavy sacrifices.
+
+"But during the last fifteen years we have gone different ways. I cannot believe that I am the guilty one. I know that I have changed, but not because of you or the world. I simply could not do anything else. I cannot judge you because you did not follow me. I thank you for what you have given me, and I will always remember it with love.
+
+"Goodbye, my dear Sophie. I love you."
+
+Tolstoy wanted to live alone, but he never could. However, his spirit became more alone every year, as the spirit of every leader must. In the end, he lived in his own house, but he was not really a part of it.

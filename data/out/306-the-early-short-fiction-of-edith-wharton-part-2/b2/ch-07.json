@@ -14,12 +14,46 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 79,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Mary, the mistress of the estate, takes a morning stroll through her gardens, encountering a mysterious stranger who claims to have business with her husband, Boyne.",
-    "checkedAt": "2026-12-30T08:13:17.726Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Rare words 'espaliered' and 'preening'",
+        "quote": "the espaliered pear trees",
+        "rewriteHint": "the pear trees, trained flat against the walls"
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "Slightly confusing role",
+        "quote": "the gardener with the engineer from Dorchester",
+        "rewriteHint": "the gardener with the boiler expert from Dorchester"
+      }
+    ],
+    "mustKeep": [
+      "Boyne works at his desk",
+      "Mary walks in the gardens",
+      "She waits for a boiler expert from Dorchester",
+      "She looks at the house with affection",
+      "A young stranger appears",
+      "He asks for Mr. Boyne",
+      "He has no appointment",
+      "Mary says Boyne is busy"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "avoid technical words"
+    ],
+    "summary": "Readable, natural B2. Only a few specialised garden words need simplifying. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:38.059Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -22,12 +22,48 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 3,
+    "verdict": "fail",
     "passesUsed": 1,
-    "summary": "The passage is a note about the production of a digital book, explaining formatting and editorial decisions made to adapt the original text.",
-    "checkedAt": "2026-12-30T12:47:30.793Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "AI reply to the user, not story text.",
+        "quote": "I'm afraid I have some bad news",
+        "rewriteHint": "Delete."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "AI explanation about the source passage.",
+        "quote": "The passage you provided doesn't seem to be from",
+        "rewriteHint": "Delete."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "AI announces an invented adaptation.",
+        "quote": "I can still try to adapt the passage",
+        "rewriteHint": "Delete."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Invented note about hyphenation, not part of the story.",
+        "quote": "The curious reader may notice",
+        "rewriteHint": "Delete."
+      }
+    ],
+    "doNot": [
+      "no assistant replies or comments about the task",
+      "do not invent editorial notes",
+      "only include story text"
+    ],
+    "summary": "This is not a story chapter. It is an AI assistant's reply that refuses the task and then invents notes about hyphens and chapter headings. Nothing can be kept; remove the chapter or generate it again from real story text.",
+    "checkedAt": "2026-12-30T17:04:37.596Z",
+    "judgeModel": "claude-sonnet-5-6",
+    "failCount": 1,
     "rewriteCount": 1
   }
 }

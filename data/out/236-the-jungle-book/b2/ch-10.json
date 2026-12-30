@@ -9,12 +9,45 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Mowgli, a young boy raised by wolves, learns the Law of the Jungle from Baloo, a bear, and Bagheera, a panther.",
-    "checkedAt": "2026-12-30T10:57:57.267Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'Check on his pet' and 'recite' are slightly confusing for a boy.",
+        "quote": "to check on his pet",
+        "rewriteHint": "Say 'to see how his favourite was doing'."
+      },
+      {
+        "index": 51,
+        "ok": false,
+        "issue": "Error: Mowgli is on Bagheera's back, and Bagheera is a panther, not a bear.",
+        "quote": "drumming his heels on the bear's glossy skin",
+        "rewriteHint": "Say 'on the panther's shiny fur'."
+      }
+    ],
+    "mustKeep": [
+      "Events happened before Mowgli left the Pack",
+      "Baloo teaches the Law",
+      "The Hunting Verse",
+      "Wood and Water Laws and the Strangers' Hunting Call",
+      "Bagheera worries Baloo hits too hard",
+      "Secret words for the Hunting People, birds and snakes",
+      "Mowgli plays on Bagheera's back and makes faces at Baloo"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no idioms"
+    ],
+    "summary": "Clear and lively B2 narrative. One error calls Bagheera 'the bear', and a few expressions could be simpler. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.740Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

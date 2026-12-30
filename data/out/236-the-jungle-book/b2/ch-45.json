@@ -9,12 +9,73 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 75,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Kala Nag, a massive and skilled elephant, is part of a team that captures wild elephants in the Garo hills for the Indian Government.",
-    "checkedAt": "2026-12-30T11:32:37.267Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'Stumps' and 'corral' make the meaning harder.",
+        "quote": "using his stumps to control",
+        "rewriteHint": "using his short tusks to control the wild elephants"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'Sickle cut' is obscure.",
+        "quote": "a quick sickle cut",
+        "rewriteHint": "a fast sideways cut with his tusks"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Very long sentence with a confusing family chain.",
+        "quote": "the son of Black Toomai, who had taken him",
+        "rewriteHint": "Big Toomai was Kala Nag's driver. His father, Black Toomai, had taken the elephant to Abyssinia. His grandfather had seen Kala Nag caught."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Rare words 'ankus' and 'goad'.",
+        "quote": "the heavy iron ankus, the elephant goad",
+        "rewriteHint": "the heavy iron stick used to guide elephants"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "'Mahouts' is not explained.",
+        "quote": "we mahouts are the ones",
+        "rewriteHint": "we elephant drivers are the ones"
+      },
+      {
+        "index": 27,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Kala Nag",
+      "Big Toomai",
+      "Little Toomai",
+      "Black Toomai",
+      "Toomai of the Elephants",
+      "Kala Nag helps catch wild elephants in the Garo hills",
+      "he is huge and skilled",
+      "three generations of the family have cared for him",
+      "Little Toomai will be his driver",
+      "Little Toomai dreams of processions and the jungle",
+      "Big Toomai prefers the barracks",
+      "Little Toomai loves camp life"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "split very long sentences",
+      "explain special words once"
+    ],
+    "summary": "Generally clear B2 description and dialogue. One sentence about Big Toomai's family line is very hard to follow, and words such as ankus, stockade, stumps and sickle cut need support. Fix these and leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.777Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

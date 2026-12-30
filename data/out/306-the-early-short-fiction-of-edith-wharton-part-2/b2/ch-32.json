@@ -14,12 +14,65 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 72,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The members of the literary club struggle to engage in a meaningful discussion with Osric Dane, a writer, about her book and its themes.",
-    "checkedAt": "2026-12-30T08:37:40.438Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Redundant wording.",
+        "quote": "a sense of relief at this, and you could almost hear them breathe a sigh of relief",
+        "rewriteHint": "The ladies seemed so relieved that you could almost hear them sigh."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Very advanced references.",
+        "quote": "defining agnosticism as a heresy of the Early Church",
+        "rewriteHint": "giving completely wrong meanings to difficult words or wrong jobs to famous people"
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'Jab' in a figurative sense may be unclear.",
+        "quote": "a subtle jab",
+        "rewriteHint": "a hidden insult"
+      },
+      {
+        "index": 37,
+        "ok": true
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "'Momentary lapse' is formal.",
+        "quote": "hide her momentary lapse",
+        "rewriteHint": "hide that she had forgotten something"
+      }
+    ],
+    "mustKeep": [
+      "Mrs. Ballinger describes the club's goals",
+      "Osric Dane asks what 'ethics' and 'objective' mean",
+      "Members ask about 'The Wings of Death'",
+      "The cerebellum remark",
+      "Mrs. Ballinger cannot remember the topic",
+      "Mrs. Roby suggests 'Xingu'",
+      "The others pretend to know it",
+      "Osric Dane looks annoyed and confused"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Do not explain what Xingu is",
+      "Do not change the dialogue order"
+    ],
+    "summary": "Mostly clear B2 dialogue and narration. A few hard references (agnosticism, heresy, Professor Froude, cerebellum) and some redundant wording could be simplified, but the scene is easy to follow overall.",
+    "checkedAt": "2026-12-30T17:04:38.087Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

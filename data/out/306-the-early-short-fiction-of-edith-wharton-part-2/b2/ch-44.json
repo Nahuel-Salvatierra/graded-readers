@@ -18,12 +18,68 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 65,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Julia Westall is surprised and concerned when her husband's unconventional ideas about marriage are enthusiastically adopted by a young girl, Una Van Sideren.",
-    "checkedAt": "2026-12-30T08:48:37.841Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Stands alone without showing who says it.",
+        "quote": "The marriage law of the new era will be",
+        "rewriteHint": "Put it in quotation marks and say Westall is speaking."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'Lay-figure' is very rare.",
+        "quote": "created by a lay-figure and an easel",
+        "rewriteHint": "created by a wooden model and a painting stand"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'Lured' and 'charade' are hard.",
+        "quote": "lured Westall into participating in her charade",
+        "rewriteHint": "persuaded Westall to join her little show"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Very dense and abstract.",
+        "quote": "just as avant-garde as a painter who depicted an unrealistic landscape",
+        "rewriteHint": "just as modern as a painter who painted strange landscapes"
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "'Nuances' and 'grasp' are advanced.",
+        "quote": "unsophisticated and wouldn't be able to grasp the nuances",
+        "rewriteHint": "too simple to understand the details"
+      },
+      {
+        "index": 45,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Westall gives talks on 'The New Ethics'",
+      "The Van Sideren studio",
+      "Julia Westall's strong views on marriage",
+      "She now dislikes making the ideas public",
+      "Young Una Van Sideren listens",
+      "Una takes the ideas seriously",
+      "Julia says she does not always believe them",
+      "Julia asks for tea"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No rare art words",
+      "Do not change the dialogue"
+    ],
+    "summary": "The story is logical, but the narration about the Van Siderens and Julia's ideas uses many C1 words and abstract ideas (lay-figure, charade, avant-garde, unsophisticated, nuances) in long sentences. Simplify those paragraphs and keep the dialogue with Una.",
+    "checkedAt": "2026-12-30T17:04:38.098Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

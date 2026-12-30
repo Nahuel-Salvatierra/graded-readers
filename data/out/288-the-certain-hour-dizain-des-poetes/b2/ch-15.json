@@ -17,9 +17,64 @@
     "approvalPct": 50,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Raimbaut and Biatritz reflect on their past love and the cruelty of their master Guillaume de Baux, who is watching the execution of Lovain.",
-    "checkedAt": "2026-12-30T15:07:48.498Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The chapter opens in the middle of a speech with no speaker.",
+        "quote": "I'm not a negotiator",
+        "rewriteHint": "Say who is speaking: 'I am not a man who makes deals,' said Guillaume."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "The execution is described as happening after the execution.",
+        "quote": "After the execution, near Lovain's burning house",
+        "rewriteHint": "'During the execution, near Lovain's burning house, a rope was tied under Lovain's arms...'"
+      },
+      {
+        "index": 36,
+        "ok": false,
+        "issue": "This paragraph duplicates the previous one.",
+        "quote": "Biatritz was a striking figure, dressed in all white",
+        "rewriteHint": "Delete the whole repeated paragraph."
+      },
+      {
+        "index": 40,
+        "ok": false,
+        "issue": "'Pearls are a symbol of tears, we read' is unclear.",
+        "quote": "Pearls are a symbol of tears, we read",
+        "rewriteHint": "'Books say that pearls mean tears.'"
+      },
+      {
+        "index": 42,
+        "ok": false,
+        "issue": "Going mad making Satan cruel is a confusing comparison.",
+        "quote": "if Satan were to go mad",
+        "rewriteHint": "'Even the devil is not as cruel as Guillaume de Baux!'"
+      }
+    ],
+    "mustKeep": [
+      "Raimbaut de Vaquieras",
+      "Guillaume de Baux",
+      "Lovain's execution in boiling oil",
+      "Madona Biatritz in the Ladies' Court",
+      "pearls dropped into the well",
+      "the necklace won at the Montferrat tournament",
+      "Zoraida not mentioned",
+      "Biatritz's son died as a baby",
+      "Mourzoufle",
+      "Enrico Dandolo and King Boniface"
+    ],
+    "doNot": [
+      "do not repeat paragraphs",
+      "do not lengthen OK sentences",
+      "no new idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Serious coherence errors: one paragraph about Biatritz is repeated almost word for word, and the execution is described after the words 'After the execution'. The opening lines also lack context and some dialogue is hard to follow. Remove the duplicate, fix the order of events and simplify the unclear lines.",
+    "checkedAt": "2026-12-30T17:04:37.911Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

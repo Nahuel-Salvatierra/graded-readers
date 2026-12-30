@@ -18,12 +18,59 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 76,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Tom Driscoll's uncle disowns him after learning he failed to challenge a man who insulted him, and Tom vows to regain his uncle's favor and inheritance.",
-    "checkedAt": "2026-12-30T12:17:52.691Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The chapter opens with a reply and no indication of who is speaking.",
+        "quote": "I'm really sorry I said it, Mr. Howard",
+        "rewriteHint": "Add 'the man in the skiff said' to show the speaker."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "'beneath contempt' is an advanced expression.",
+        "quote": "You're beneath contempt!",
+        "rewriteHint": "I have no respect for you!"
+      },
+      {
+        "index": 57,
+        "ok": false,
+        "issue": "Wrong meaning: here 'secretary' is a desk, not a person; also 'lament' is a hard word.",
+        "quote": "He repeated his lament to his secretary, who was sitting in the corner, and then he pulled out a piece of paper from a drawer.",
+        "rewriteHint": "Still complaining, he went to his writing desk in the corner and took a paper out of a drawer."
+      }
+    ],
+    "mustKeep": [
+      "The messenger insists the news is true",
+      "Judge Driscoll",
+      "Howard",
+      "Tom",
+      "Tom took Luigi to court; Wilson defended Luigi and lost",
+      "Five dollar fine",
+      "The Judge calls Tom a coward",
+      "Tom refuses at first to challenge Luigi because he is afraid",
+      "The Judge tears up his will",
+      "Howard will be the Judge's second",
+      "A new will is to be drafted",
+      "Tom wants to win back his uncle's favour"
+    ],
+    "doNot": [
+      "Do not lengthen clear sentences",
+      "Do not soften the Judge's anger",
+      "No new events",
+      "No idioms"
+    ],
+    "summary": "Clear dialogue and narration at B2 level. Fix one serious word error (a 'secretary' cannot be a person sitting in the corner here; it is a writing desk), the start of the chapter where the speaker is unclear, and a few harder words such as 'lament' and 'beneath contempt'. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.559Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

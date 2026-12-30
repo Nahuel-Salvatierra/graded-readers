@@ -9,12 +9,74 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 79,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Horses discuss the cruelty of humans, specifically the docking of dogs' tails and ears, and the use of blinkers on horses, attributing both practices to human fashion.",
-    "checkedAt": "2026-12-30T12:59:20.567Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'shear' in this sense is above B2",
+        "quote": "they shear their ears to a point",
+        "rewriteHint": "they cut their ears into a point"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Repetitive and confusing: 'gone' used twice for pain and ears",
+        "quote": "the pain was gone and the soft part of their ears was gone forever",
+        "rewriteHint": "the pain went away, but the soft part of their ears was lost forever"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'disfigure' is C1/C2",
+        "quote": "hurt and disfigure God's creatures",
+        "rewriteHint": "hurt and spoil the bodies of God's creatures"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The two ideas are joined without clear logic",
+        "quote": "he had a fiery temper and what he said shocked me",
+        "rewriteHint": "Split: 'He had a quick temper. What he said shocked me.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Technical horse term",
+        "quote": "said Justice, the roan cob",
+        "rewriteHint": "said Justice, the strong brown-and-white horse"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Sir Oliver",
+      "Ginger",
+      "Merrylegs",
+      "Justice",
+      "the narrator horse",
+      "tail docking as cruel fashion",
+      "Skye and her puppies' tails and ears cut",
+      "Merrylegs says masters here are kind",
+      "discussion of blinkers"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "keep the dialogue format",
+      "no extra idioms"
+    ],
+    "summary": "Mostly clear B2 dialogue with manageable sentence structure. A few low-frequency words (shear, disfigure, roan cob, blinkers) and some repetition could be eased. Leave the rest as it is.",
+    "checkedAt": "2026-12-30T17:04:37.844Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

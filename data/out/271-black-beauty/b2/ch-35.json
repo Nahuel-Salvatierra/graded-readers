@@ -9,12 +9,75 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 78,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Reuben Smith, a skilled but troubled stable manager, is fired for being drunk on the job, but is later rehired and fails to take care of the narrator, a horse, while drunk.",
-    "checkedAt": "2026-12-30T13:18:08.411Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'subordinate' and 'drinking binge' are hard",
+        "quote": "rather in a subordinate position",
+        "rewriteHint": "but only an assistant"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Redundant",
+        "quote": "promised to stay sober and keep his promise",
+        "rewriteHint": "promised not to drink again"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'refurbished' is above B2; the trip with the carriage is unclear",
+        "quote": "The family's carriage needed to be refurbished",
+        "rewriteHint": "The family's carriage needed repairs, so Smith would drive it to the workshop"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Idiom",
+        "quote": "If Smith was in his right mind",
+        "rewriteHint": "If Smith had been sober"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Meaning is unclear",
+        "quote": "cutting into my inside",
+        "rewriteHint": "cutting into the soft part of my foot"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Reuben Smith",
+      "York",
+      "his drinking problem",
+      "he was fired and given a second chance",
+      "Colonel Blantyre",
+      "the trip to town",
+      "loose nail in the shoe",
+      "Smith refuses to fix it",
+      "Smith rides drunk",
+      "the shoe falls off on sharp stones"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "do not add new events",
+      "no extra idioms",
+      "keep horse narrator"
+    ],
+    "summary": "Clear B2 narrative with mostly simple sentences. A few redundant or unclear phrases and some harder words should be fixed; leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.864Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

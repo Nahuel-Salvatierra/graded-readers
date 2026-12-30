@@ -9,12 +9,83 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 74,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Rikki-tikki, a mongoose, battles and defeats Karait, a deadly snake, but then must navigate the attention and praise of the family and a conversation with a timid muskrat named Chuchundra.",
-    "checkedAt": "2026-12-30T11:27:09.845Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'If only he had known' with 'was taking' is confusing.",
+        "quote": "If only he had known, he was taking",
+        "rewriteHint": "He did not know it, but he was taking a huge risk."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Unclear action.",
+        "quote": "the snake's head followed close behind",
+        "rewriteHint": "and the snake tried to bite him as he jumped"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'Struck out too far' is not explained.",
+        "quote": "Karait had struck out too far",
+        "rewriteHint": "Karait had stretched too far to bite"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "Hard structure that confuses learners.",
+        "quote": "might just as well have petted Teddy",
+        "rewriteHint": "For him, it was as strange as praising Teddy for playing in the dust."
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "Sudden change to the present tense.",
+        "quote": "Chuchundra is a sad little creature",
+        "rewriteHint": "Chuchundra was a sad little animal."
+      },
+      {
+        "index": 54,
+        "ok": false,
+        "issue": "Unfamiliar interjection.",
+        "quote": "H'sh!",
+        "rewriteHint": "Shh!"
+      },
+      {
+        "index": 65,
+        "ok": false,
+        "issue": "'Sluice' is rare.",
+        "quote": "crawling into the bath-room sluice",
+        "rewriteHint": "crawling into the bathroom through the water hole"
+      }
+    ],
+    "mustKeep": [
+      "Rikki-tikki",
+      "Karait",
+      "Teddy",
+      "Teddy's mother",
+      "Teddy's father",
+      "Chuchundra",
+      "Chua",
+      "Rikki kills Karait",
+      "the family thanks him",
+      "Rikki meets Chuchundra at night",
+      "Chuchundra hints that a snake is near",
+      "Rikki hears a snake entering the bathroom"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no new plot events",
+      "keep tenses consistent",
+      "split very long paragraphs"
+    ],
+    "summary": "Mostly clear B2 action and dialogue. A few sentences are confusing (the snake's head following, Karait striking 'too far', the comment about Teddy's mother) and there are shifts in tense. Fix those only.",
+    "checkedAt": "2026-12-30T17:04:37.773Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

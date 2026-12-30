@@ -9,12 +9,53 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 66,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The passage describes Mr. Wycherley's corruption and flaws, as well as the themes of the play \"The Plain Dealer\", which critiques societal hypocrisy.",
-    "checkedAt": "2026-12-30T15:30:25.863Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Contradiction with no explanation",
+        "quote": "His writing was incredibly mean-spirited, but he was also incredibly kind",
+        "rewriteHint": "Say: 'His writing was often cruel, but as a person he was very kind.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Sudden change to first person with no framing",
+        "quote": "I'm the Plain Dealer, and I'm performing today",
+        "rewriteHint": "Add first: 'At the start of his play, the main character says:' and use quotation marks."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'It' has no clear referent",
+        "quote": "It shows that women who seem perfect",
+        "rewriteHint": "Say: 'This play shows that women who seem perfect...'"
+      }
+    ],
+    "mustKeep": [
+      "Mr. Wycherley",
+      "King Charles' court",
+      "Humble man corrupted by the court",
+      "Generous and compassionate but flawed",
+      "The Plain Dealer speaks to the audience",
+      "The judges who influence the ladies",
+      "The play shows life as it is"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Do not switch speaker without saying so",
+      "Do not add new plot"
+    ],
+    "summary": "Vocabulary and sentence length are mostly B2, but the ideas are hard to follow. The first paragraph calls his writing mean-spirited and kind without explaining the contrast. The second paragraph moves without warning to a first-person theatre speech, and the last sentence has an unclear 'It'. Add a short framing sentence and fix these links; leave the simple sentences alone.",
+    "checkedAt": "2026-12-30T17:04:37.938Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

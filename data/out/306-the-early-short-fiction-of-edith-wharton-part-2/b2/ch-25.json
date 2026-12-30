@@ -14,12 +14,88 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 65,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Tony is forced to marry Polixena, the daughter of the Marquess, after the Count reveals that he must make amends for a perceived wrong.",
-    "checkedAt": "2026-12-30T08:30:24.912Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Wrong collocation and complex structure.",
+        "quote": "drawing his hand on his sword",
+        "rewriteHint": "put his hand on his sword and shouted angrily"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Formal, advanced vocabulary.",
+        "quote": "youth and proximity have led to reckless behavior",
+        "rewriteHint": "young people who are close often do careless things"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Very long sentence with hard phrases.",
+        "quote": "were hardly likely to dispel suspicion",
+        "rewriteHint": "Its words would not prove that he was innocent. Split the sentence."
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Formal, long and hard to follow.",
+        "quote": "Such modesty becomes your youth and inexperience",
+        "rewriteHint": "It is nice that you are so modest, but it changes nothing."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "C2 expression.",
+        "quote": "labouring under a misapprehension",
+        "rewriteHint": "you still do not understand"
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "Unclear invented title.",
+        "quote": "the chaplain of the Illustriousness will be here",
+        "rewriteHint": "the Senator's priest will be here"
+      },
+      {
+        "index": 35,
+        "ok": false,
+        "issue": "Formal wording.",
+        "quote": "leave you in the custody of your betrothed",
+        "rewriteHint": "let you wait here with your future wife"
+      },
+      {
+        "index": 50,
+        "ok": true
+      },
+      {
+        "index": 58,
+        "ok": false,
+        "issue": "'Wrench' is less common.",
+        "quote": "If I could wrench a bar out of that window",
+        "rewriteHint": "If I could pull a bar out of that window"
+      }
+    ],
+    "mustKeep": [
+      "Tony refuses to show private letters",
+      "The Senator is furious",
+      "The Count says Tony must marry Polixena within the hour",
+      "Polixena asks her father for mercy",
+      "Tony is locked in with Polixena",
+      "She wrote to the Ambassador to escape a marriage",
+      "The window and court are guarded"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "No formal legal phrases",
+      "Do not change the plot"
+    ],
+    "summary": "The story is coherent and much of it is B2, but several formal old expressions are C1-C2 ('labouring under a misapprehension', 'the Illustriousness', 'proximity', 'such modesty becomes your youth') and some sentences are very long. Simplify those and keep the clear dialogue.",
+    "checkedAt": "2026-12-30T17:04:38.078Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

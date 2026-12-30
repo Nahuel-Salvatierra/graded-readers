@@ -9,12 +9,76 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 52,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "The trial of the accused murderer continues, with the prosecution presenting evidence and the defense team attempting to raise doubts about the case.",
-    "checkedAt": "2026-12-30T12:39:55.798Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Garbled: it sounds as if the prosecutor received and refused the challenge.",
+        "quote": "he had been told that the defence team had brought a challenge from the person accused of murder",
+        "rewriteHint": "Howard said that just before he died, Judge Driscoll told him that Wilson had brought him a challenge from Luigi."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Wrong person refuses to fight.",
+        "quote": "The prosecutor had refused to fight",
+        "rewriteHint": "The Judge had refused to fight"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'call them to testify' is unclear.",
+        "quote": "the prosecutor wouldn't call them to testify",
+        "rewriteHint": "he would not need to call witnesses to prove it"
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Contradictory and wrong: witnesses cannot confirm the twins were innocent.",
+        "quote": "saying that the twins had been with them and had been innocent of any wrongdoing",
+        "rewriteHint": "saying that her story was true and that the twins had said they were innocent"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'stay of proceedings' is legal jargon.",
+        "quote": "a stay of proceedings should be granted",
+        "rewriteHint": "the trial should be stopped for a time"
+      },
+      {
+        "index": 32,
+        "ok": false,
+        "issue": "Repeats an earlier sentence.",
+        "quote": "Aunt Patsy tried to smile and say goodnight",
+        "rewriteHint": "Delete this final sentence."
+      }
+    ],
+    "mustKeep": [
+      "Howard says the Judge refused a challenge from Luigi but was ready to meet him otherwise",
+      "Luigi had been warned he must fight or be killed",
+      "Mrs. Pratt heard footsteps and found the twins over the body",
+      "Rogers and Buckstone",
+      "The twins asked to be checked for blood and none was found",
+      "The newspaper advertisement describes the knife",
+      "Wilson's witnesses, the Misses Clarkson",
+      "A veiled young woman left by the back gate",
+      "Wilson asks to postpone",
+      "Tom feels safe and laughs at Wilson",
+      "The clothes have been burned",
+      "Aunt Patsy is sad"
+    ],
+    "doNot": [
+      "Do not repeat sentences",
+      "No heavy legal jargon",
+      "Do not lengthen clear sentences",
+      "Do not add events"
+    ],
+    "summary": "The trial is partly clear, but the first paragraph is badly garbled (who challenged whom and who refused to fight), the witnesses' evidence says the twins had been with them and were innocent, and Aunt Patsy's goodnight is repeated at the end. Rewrite these parts with clear roles and simpler legal language. Tom's thoughts are good.",
+    "checkedAt": "2026-12-30T17:04:37.588Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

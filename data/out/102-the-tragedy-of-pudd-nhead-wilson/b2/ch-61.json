@@ -18,12 +18,72 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 74,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "The trial of the twins for murder begins, with the State presenting a case against them and the defense struggling to find evidence to support their clients.",
-    "checkedAt": "2026-12-30T12:39:12.333Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The pencil example is hard to follow.",
+        "quote": "people might claim she used a knife, but if we look at the pencil itself, we might think she used her teeth",
+        "rewriteHint": "she may say she used a knife, but the pencil looks as if she used her teeth"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'confederate' is a rare word here.",
+        "quote": "calling the accomplice a \"confederate\" in private",
+        "rewriteHint": "calling this person his \"helper\" in private"
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "'I'll lift that roof' is an idiom.",
+        "quote": "I'll lift that roof",
+        "rewriteHint": "I'll shout louder than anyone"
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "'main defendant at the bar' is legal jargon.",
+        "quote": "the main defendant at the bar",
+        "rewriteHint": "the main accused man"
+      },
+      {
+        "index": 41,
+        "ok": false,
+        "issue": "'cross-examination' is a specialised legal word.",
+        "quote": "the cross-examination was brief",
+        "rewriteHint": "Wilson asked them very few questions"
+      }
+    ],
+    "mustKeep": [
+      "Pudd'nhead Wilson's Calendar",
+      "The twins in jail visited by their lawyer and Aunt Patsy",
+      "Trial day",
+      "Wilson has not found the accomplice",
+      "Mrs. Pratt, Tom and Pembroke Howard",
+      "Chambers and Roxy at the back",
+      "Roxy's bill of sale and monthly money from Tom",
+      "Roxy wants the twins hanged",
+      "Howard states the motive: revenge and self-defence",
+      "The judge's earlier remark about the knife",
+      "People feel sorry for Wilson"
+    ],
+    "doNot": [
+      "Do not lengthen clear sentences",
+      "No new idioms",
+      "Do not add events",
+      "Do not change who is who"
+    ],
+    "summary": "A mostly clear courtroom chapter at B2 level. The calendar example about the pencil is a little confused, and several legal words (confederate, defendant at the bar, cross-examination) and a few long sentences could be made simpler. Leave the rest.",
+    "checkedAt": "2026-12-30T17:04:37.587Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

@@ -9,12 +9,42 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
+    "approvalPct": 70,
+    "verdict": "pass",
     "passesUsed": 1,
-    "summary": "Sheridan, a talented playwright, preferred to be seen as a statesman and stylish figure rather than a writer, but his work and personality reveal his true nature.",
-    "checkedAt": "2026-12-30T15:46:34.127Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The face belongs to nobody the reader knows",
+        "quote": "Look at this face",
+        "rewriteHint": "Add first: 'Now look at the portrait of a young woman he loved.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Figurative and slightly odd",
+        "quote": "her lips will rebel",
+        "rewriteHint": "Say: 'she will refuse to talk about anything that is not fun or romantic.'"
+      }
+    ],
+    "mustKeep": [
+      "Sheridan, playwright who preferred to seem a statesman",
+      "Most brilliant playwright of his time",
+      "A playful, clever woman's face",
+      "She is young and does not like serious talk"
+    ],
+    "doNot": [
+      "Do not lengthen OK sentences",
+      "Do not add new plot"
+    ],
+    "summary": "Language is B2 and sentences are manageable. The weak point is that the woman whose face is described is never identified, so the change from Sheridan to 'this face' is abrupt. One short linking sentence would help.",
+    "checkedAt": "2026-12-30T17:04:37.958Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

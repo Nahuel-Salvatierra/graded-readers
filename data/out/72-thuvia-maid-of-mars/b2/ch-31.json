@@ -26,12 +26,70 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
     "passesUsed": 1,
-    "summary": "Thuvia of Ptarth is hypnotized by Tario, the Jeddak of Lothar, into believing she has known him her whole life and loves him, but she eventually breaks free from the spell.",
-    "checkedAt": "2026-12-30T10:14:37.105Z",
-    "judgeModel": "provisional",
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Answers an offer that nobody has made.",
+        "quote": "My beauty is not something to be bought or sold",
+        "rewriteHint": "I will not use my beauty to win power for anyone."
+      },
+      {
+        "index": 57,
+        "ok": false,
+        "issue": "Narrator comment is confusing and breaks the story.",
+        "quote": "It's unclear what triggered the sudden release",
+        "rewriteHint": "Suddenly, something broke the spell."
+      },
+      {
+        "index": 58,
+        "ok": false,
+        "issue": "Speculation about a message is unclear.",
+        "quote": "It might have been Tario's expression or a message",
+        "rewriteHint": "Perhaps it was the look on Tario's face."
+      },
+      {
+        "index": 60,
+        "ok": false,
+        "issue": "'As she had always known him' says the opposite of the meaning.",
+        "quote": "Thuvia saw Tario as she had always known him",
+        "rewriteHint": "Thuvia saw Tario as he really was."
+      },
+      {
+        "index": 63,
+        "ok": false,
+        "issue": "'Long-dormant' is above B2.",
+        "quote": "awakened long-dormant emotions",
+        "rewriteHint": "woken feelings he had not had for a very long time"
+      }
+    ],
+    "mustKeep": [
+      "Thuvia of Ptarth",
+      "Carthoris",
+      "Tario, Jeddak of Lothar",
+      "Tario believes Jav created her",
+      "Tario realises she is a real woman",
+      "Tario hypnotises her",
+      "Thuvia briefly believes she loves him",
+      "the spell breaks",
+      "Tario tries to kiss her and offers to make her queen"
+    ],
+    "doNot": [
+      "do not lengthen OK sentences",
+      "no narrator doubts",
+      "no idioms",
+      "do not add new plot events"
+    ],
+    "summary": "Most sentences are at B2, but the hypnosis passage is confusing: the narrator says it is unclear what happened and one sentence says the opposite of what is meant. Clarify the breaking of the spell; leave the earlier dialogue as it is.",
+    "checkedAt": "2026-12-30T17:04:38.156Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }
