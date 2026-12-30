@@ -1,0 +1,29 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: After The Dance (5/5)
+
+TEXT:
+“Do you think I decided that what I had seen was wicked? Oh, no. It was done with such confidence, and everyone accepted it as necessary, so they surely knew something that I did not know. That is what I thought, and I tried to understand it. But I never could, then or afterwards. And because I could not understand it, I could not enter the service as I had planned. I don't mean only the army: I did not enter the Civil Service either. And so I have been of no use at all, as you can see.”
+
+“Yes, we know how useless you've been,” said one of us. “Tell us, rather, how many people would be of any use at all if it hadn't been for you.”
+
+“Oh, that's complete nonsense,” said Ivan Vasilievich, truly annoyed.
+
+“Well, and what about the love affair?” we asked.
+
+“My love? It grew weaker from that day. She often looked dreamy and thoughtful, and then I immediately remembered the colonel on the parade ground. I felt so awkward and uncomfortable that I began to see her less often. So my love came to nothing. Yes, such chances happen, and they change and direct a man's whole life,” he said, to sum up. “And you say . . .”

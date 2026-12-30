@@ -1,0 +1,31 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: There Are No Guilty People (2/6)
+
+TEXT:
+The old butler, Stephen, hurried into the room on bent legs. He was a father with six grandchildren, and he had served in that house for thirty years. He was carrying the boots Volgin had taken off the night before, now freshly polished, a well-brushed suit and a clean shirt. The guest thanked him, and asked what the weather was like and whether his hosts had slept well. (The blinds were closed, so that the sun would not stop anyone from sleeping until eleven o'clock if they wished.)
+
+He looked at his watch, saw that it was still early, and began to wash and dress. His water was ready, and everything was properly laid out for him: his soap, his toothbrush and hairbrushes, his nail scissors and files. He washed his hands and face without hurrying, cleaned and shaped his nails, pushed back the skin with the towel, and sponged his stout white body from head to foot. Then, standing in front of the mirror, he brushed his curly beard, which was beginning to turn grey, with two English brushes, parting it down the middle. With a large tortoiseshell comb he combed his hair, which was already getting thin.
+
+He put on his underwear, his socks, his boots, his trousers with their elegant braces, and his waistcoat. Then he sat down without his coat in an easy chair to rest after dressing. He lit a cigarette and began to think where he should walk that morning: to the park or to Littleports (what a funny name for a wood!). He thought he would go to Littleports. Then he had to answer Simon Nicholaevich's letter, but there was enough time for that.
+
+He got up with a determined air and took out his watch. It was already five minutes to nine. He put the watch into his waistcoat pocket with his purse. In the purse was all that was left of the hundred and eighty roubles he had taken for his journey and for small expenses during his two weeks with his cousin. He put his cigarette case and electric lighter into his trouser pocket, and two clean handkerchiefs into his coat pockets. Then he left the room. As usual, he left the mess he had made for Stephen, an old man of over fifty, to clear up. Stephen expected Volgin to "remunerate" him, as he said, meaning to pay him for it, and he was so used to the work that it did not disgust him at all. Volgin glanced at a mirror, felt satisfied with his appearance, and went into the dining room.
+
+There breakfast was ready, thanks to the efforts of the housekeeper, the footman and the under-butler, who had got up at dawn to run home and sharpen his son's scythe, a long blade for cutting grass. On a spotless white cloth stood a shiny silver samovar, a Russian tea urn, full of boiling water. (At least it looked like silver.) There were also a coffee pot, hot milk, cream, butter, and all sorts of fancy white bread and biscuits. The only people at the table were the second son of the house, his tutor, who was a student, and the secretary. The host was an active member of the Zemstvo, the local council, and a great farmer. He had already gone out at eight o'clock to see to his work.
+
+While he drank his coffee, Volgin talked to the student and the secretary about the weather and yesterday's card game. They also discussed how strangely Theodorite had behaved the night before, when he had been very rude to his father for no reason at all. Theodorite was the grown-up son of the house, and a good-for-nothing. His name was Theodore, but someone had once called him Theodorite, either as a joke or to tease him. It seemed funny, and the name stayed with him, although the things he did were no longer amusing in the least. He had been to university, but had left in his second year and joined a regiment of horse guards. He had given that up too, and now he lived in the country, doing nothing, finding fault and feeling discontented with everything. Theodorite was still in bed. So were the others in the household: Anna Mikhailovna, the lady of the house; her sister, a general's widow; and a landscape painter who lived with the family.

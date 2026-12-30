@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: After The Dance (4/5)
+
+TEXT:
+“When I came near the field beside their house, I saw something very large and black at one end of it, near the parade ground. The sound of drums and fifes, small high flutes, was coming from it. My heart had been full of song, and in my imagination I had still been hearing the tune of the mazurka, but this was very harsh music. It was not pleasant.
+
+“‘What can that be?’ I thought, and I went towards the sound along a slippery path through the middle of the field. After about a hundred steps, I began to make out many black shapes through the mist. They were clearly soldiers. ‘It is probably a drill,’ I thought.
+
+“So I went on in that direction together with a blacksmith, who wore a dirty coat and an apron and was carrying something. He walked ahead of me as we came near the place. The soldiers, in black uniforms, stood in two rows, facing each other without moving, their guns at rest. Behind them stood the men with the fifes and drums, who repeated the same unpleasant tune without stopping.
+
+“‘What are they doing?’ I asked the blacksmith, who had stopped at my side.
+
+“‘They are beating a Tartar. He has to pass between the two rows because he tried to desert, to run away from the army,’ said the blacksmith in an angry voice, looking hard at the far end of the line.
+
+“I looked in the same direction and saw something horrible coming towards me between the rows. It was a man, naked to the waist and tied with cords to the guns of two soldiers who were leading him. At his side walked an officer in an overcoat and cap, whose figure looked familiar. The victim moved forward under the blows that rained on him from both sides, his whole body jerking and his feet dragging through the snow. Now he threw himself backwards, and the men who led him pushed him forward. Now he fell forward, and they pulled him up. And always at his side marched the tall officer, with a firm and nervous step. It was Varinka's father, with his pink face and white moustache.
+
+“At each blow the man, as if amazed, turned his face, twisted with pain, towards the side the blow had come from. Showing his white teeth, he repeated the same words over and over. I could only hear what they were when he came quite near. He did not speak them, he sobbed them out: ‘Brothers, have mercy on me! Brothers, have mercy on me!’ But the brothers had no mercy. When the procession came close to me, I saw a soldier opposite me take a firm step forward, lift his stick so that it whistled through the air, and bring it down on the man's back. The man fell forward, but the men leading him pulled him back, and another blow came from the other side, then from this side, then from the other. The colonel marched beside him. Looking now at his feet and now at the man, he breathed in, puffed out his cheeks, and let the air out between his lips. When they passed the place where I stood, I caught sight of the man's back between the two rows. It was something so many-coloured, wet, red and unnatural that I could hardly believe it was a human body.
+
+“‘My God!’ muttered the blacksmith.
+
+“The procession moved farther away. The blows continued to rain on the twisting, falling man. The fifes screamed, the drums beat, and the tall, impressive figure of the colonel moved beside the man just as before. Then, suddenly, the colonel stopped and quickly went up to a man in the ranks.
+
+“‘I'll teach you to hit him gently,’ I heard his furious voice say. ‘Will you pat him like that? Will you?’ And I saw his strong hand in its suede glove strike the weak, pale, terrified soldier, because he had not brought his stick down hard enough on the red neck of the Tartar.
+
+“‘Bring new sticks!’ he cried, and, looking round, he saw me. He pretended not to know me, and with a fierce, angry frown he quickly turned away. I felt so completely ashamed that I did not know where to look. It was as if I had been caught doing something disgraceful. I lowered my eyes and hurried home. All the way I had the beating of the drums and the whistling of the fifes in my ears. And I heard the words, ‘Brothers, have mercy on me!’ or ‘Will you pat him? Will you?’ My heart was full of a physical disgust that was almost sickness. I stopped several times on my way, feeling that the horror of that sight was really going to make me sick. I do not remember how I got home and to bed. But the moment I was about to fall asleep, I heard and saw again everything that had happened, and I jumped up.
+
+“‘Clearly he knows something that I do not know,’ I thought about the colonel. ‘If I knew what he knows, I would certainly understand what I have just seen, and it would not make me suffer like this.’
+
+“But however much I thought about it, I could not understand the thing that the colonel knew. It was evening before I could get to sleep, and then only after visiting a friend and getting completely drunk.”

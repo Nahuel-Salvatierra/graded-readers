@@ -1,0 +1,27 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: There Are No Guilty People (6/6)
+
+TEXT:
+These men are crushed, tricked and cheated. Overwork is destroying their character, and lack of food is slowly killing them. Among them live people who consider themselves Christians. Others are so educated that they feel no further need for Christianity or any religion, because they have such a high opinion of themselves. And yet their ugly, lazy lives are supported by the humiliating, excessive labour of these slaves. Millions of other slaves also work in factories to produce samovars (Russian tea urns), silver, carriages, machines and similar things for them. They live among these horrors, seeing them and yet not seeing them, although they are often kind at heart. They are old men and women, young men and girls, mothers and children: poor children who are being spoiled and trained not to see what is wrong.
+
+Here is an old bachelor, the owner of thousands of acres, who has lived a life of idleness, greed and excess. He reads The New Times, and is astonished that the government can be so unwise as to let Jews enter the university. There is his guest, once the governor of a province and now a senator with a big salary. He reads with satisfaction that a meeting of lawyers has voted in favour of the death penalty. Their political enemy, N. P., reads a liberal paper. He cannot understand how the government can be so blind as to allow the Union of Russian Men to exist.
+
+Here is a kind, gentle mother reading a story to her little girl about Fox, a dog that lamed some rabbits. And here is this little girl. On her walks she sees other children, barefoot and hungry, looking for green apples that have fallen from the trees. She is so used to the sight that they do not seem to her to be children like herself, but only part of the usual surroundings, the familiar landscape.
+
+Why is this?

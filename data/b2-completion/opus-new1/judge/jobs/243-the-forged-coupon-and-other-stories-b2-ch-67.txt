@@ -1,0 +1,67 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: There Are No Guilty People (5/6)
+
+TEXT:
+Mitri turned towards the corner where the ikons, the holy pictures, hung, and crossed himself three times. He repeated some completely meaningless words, which he called prayers, to the Trinity and the Virgin, the Creed and Our Father.
+
+"Isn't there any water?"
+
+"The girl's gone for it. I've got some tea. Will you go up to the squire?"
+
+"Yes, I'd better."
+
+The smoke from the stove made him cough. He took a rag off the wooden bench and went into the porch. The girl had just come back with the water. Mitri filled his mouth from the bucket and squirted the water out on his hands, then took some more in his mouth to wash his face. He dried himself with the rag, parted and smoothed his curly hair with his fingers, and went out.
+
+A little girl of about ten, wearing nothing but a dirty shirt, came towards him. "Good morning, Uncle Mitri," she said. "You are to come and thresh."
+
+"All right, I'll come," replied Mitri. He understood that he was expected to return some help. The week before, Kumushkir, a man as poor as himself, had helped him to thresh his own corn, separating the grain from the straw with a horse-driven machine.
+
+"Tell them I'll come at lunch time. I've got to go to Ugrumi."
+
+Mitri went back to the hut, changed his birch-bark shoes and the linen bands on his legs, and set off to see the squire. He got three roubles from Volgin, and the same sum from Nicholas Petrovich. Then he returned home, gave the money to his wife, and went to his neighbour's.
+
+The threshing machine was humming. The thin horses were going slowly round the driver, pulling hard, and he kept calling to them in the same flat voice, "Now, there, my dears." Some women were untying bundles of corn, others were raking up the loose straw and ears, and others were handing great armfuls of corn to the men to feed the machine. The work was at full speed. In the kitchen garden, which Mitri had to pass, a girl dressed only in a long shirt was digging potatoes and putting them into a basket.
+
+"Where's your grandfather?" asked Mitri.
+
+"He's in the barn."
+
+Mitri went to the barn and set to work at once. The old man of eighty knew of Mitri's trouble. After greeting him, he gave him his own place feeding the machine.
+
+Mitri took off his ragged coat, laid it out of the way near the fence, and began to work with energy, raking the corn together and throwing it into the machine. The work went on without a break until the dinner hour. The cocks had crowed two or three times, but no one paid any attention. The workers believed them, but could hardly hear them over the noise of the work and the talk about it.
+
+At last the whistle of the squire's steam threshing machine sounded three miles away, and then the owner came into the barn. He was a straight old man of eighty. "It's time to stop," he said. "It's dinner time." The workers seemed to try twice as hard. In a moment the straw was cleared away, and the threshed grain was separated from its dry outer covering and brought in. Then the workers went into the hut.
+
+The hut was black with smoke, as its stove had no chimney, but it had been tidied up. Benches stood round the table, with room for all nine workers, not counting the owners. Bread, soup, boiled potatoes and kvass were placed on the table.
+
+During the meal an old one-armed beggar came in with a crutch, a bag hanging over his shoulder.
+
+"Peace be to this house. A good appetite to you. For Christ's sake give me something."
+
+"God will give it to you," said the mistress, the master's daughter-in-law, who was already an old woman herself. "Don't be angry with us."
+
+An old man, who was still standing near the door, said, "Give him some bread, Martha. How can you?"
+
+"I am only wondering whether we shall have enough."
+
+"Oh, it is wrong, Martha. God tells us to help the poor. Cut him a slice."
+
+Martha obeyed, and the beggar went away. The man in charge of the threshing machine got up, said a prayer of thanks, thanked his hosts, and went away to rest.
+
+Mitri did not lie down, but ran to the shop to buy some tobacco, as he was longing for a smoke. While he smoked he chatted to a man from Demensk and asked him the price of cattle, because he saw that he would have to sell a cow. When he returned to the others, they were already back at work, and so it went on till the evening.

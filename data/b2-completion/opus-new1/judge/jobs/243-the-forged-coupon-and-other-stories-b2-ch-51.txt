@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: After The Dance (3/5)
+
+TEXT:
+"All the people in the room followed every movement of the couple. As for me, I not only admired them, I watched them with delight and deep feeling. I was particularly struck by the old gentleman's boots. They were not modern pointed ones, but cheap leather boots with square toes, clearly made by the regiment's shoemaker. 'He wears home-made boots, not fashionable ones, so that his daughter can dress well and go out in society,' I thought, and his square toes seemed to me most touching. In his time he had obviously been a good dancer. But now he was too heavy, and his legs had not enough spring for all the beautiful steps he tried to take. Still, he managed to go twice round the room. At the end, standing with his legs apart, he suddenly clicked his feet together and fell on one knee, a bit heavily. She danced gracefully around him, smiling and arranging her skirt, and the whole room applauded.
+
+"He got up with an effort, and tenderly took his daughter's face between his hands. He kissed her on the forehead and brought her to me, thinking that I was her partner for the mazurka. I said I was not. 'Well, never mind, just go around the room once with her,' he said, smiling kindly, as he put his sword back in its case.
+
+"Once the first drop has been poured from a bottle, the rest flows easily. In the same way, my love for Varinka seemed to set free all the power of loving within me. In surrounding her, it embraced the world. I loved the hostess with her diamond crown and her shoulders like Elizabeth, and her husband and her guests and her servants, and even the engineer Anisimov, who was annoyed with me. As for Varinka's father, with his home-made boots and his kind smile, so like her own, I felt a tenderness for him that was almost rapture.
+
+"After supper I danced the promised quadrille with her, and though I had been infinitely happy before, I grew still happier every moment.
+
+"We did not speak of love. I asked neither myself nor her whether she loved me. It was quite enough to know that I loved her. And I had only one fear, that something might come to spoil my great joy.
+
+"When I went home and began to undress for the night, I found that sleep was quite out of the question. I held in my hand the little feather out of her fan, and one of her gloves, which she had given me when I helped her into the carriage after her mother. Looking at these things, without closing my eyes, I could see her before me at the moment when she had to choose between two partners. She tried to guess what quality I stood for, and I could hear her sweet voice as she said, 'Pride, am I right?' and happily gave me her hand. I saw her at supper, taking the first sip from my glass of champagne and looking at me over the edge with loving eyes. But most clearly of all, I could see her gliding along beside her father in the dance, looking at the admiring crowd with pride and happiness.
+
+"He and she were united in my mind in one rush of tender feeling.
+
+"I was living then with my brother, who has since died. He disliked going out, and never went to dances. Besides, he was busy preparing for his last university examinations, and was leading a very regular life. He was asleep. I looked at him, his head buried in the pillow and half covered with the quilt, and I pitied him with affection, because he knew nothing of the happiness I was feeling. Our serf Petrusha had met me with a candle, ready to undress me, but I sent him away. His sleepy face and untidy hair seemed to me so touching. Trying not to make a noise, I went to my room on tiptoe and sat down on my bed. No, I was too happy. I could not sleep. Besides, it was too hot in the rooms. Without taking off my uniform, I went quietly into the hall, put on my overcoat, opened the front door and stepped out into the street.
+
+"It was after four when I had left the ball. Going home and staying there a while had taken two hours, so by the time I went out it was dawn. It was typical carnival weather: foggy, with wet snow melting on the road, and water dripping from the roofs. Varinka's family lived on the edge of town near a large field. At one end of it was a parade ground, and at the other a boarding school for young ladies. I passed through our empty little street and came to the main road, where I met people on foot and sledges loaded with wood scraping along the ground. The horses walked steadily under their shining wooden yokes, with straw mats on their backs and their heads wet with rain. The drivers, in enormous boots, splashed through the mud beside the sledges. All this, even the horses themselves, seemed to me exciting and fascinating, and full of meaning.

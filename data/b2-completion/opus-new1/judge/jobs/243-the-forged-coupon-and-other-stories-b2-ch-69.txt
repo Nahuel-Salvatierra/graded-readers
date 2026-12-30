@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Young Tsar (1/6)
+
+TEXT:
+The young Tsar had just come to the throne. For five weeks he had worked without stopping, in the way that Tsars usually work. He had been listening to reports, signing papers, receiving ambassadors and high officials who came to be presented to him, and inspecting troops. He was tired. As a traveller exhausted by heat and thirst longs for a drink of water and for rest, so he longed for just one day without receptions, speeches and parades. He wanted a few free hours to spend like an ordinary human being with his young, clever and beautiful wife, whom he had married only a month before.
+
+It was Christmas Eve. The young Tsar had arranged to have a complete rest that evening. The night before, he had worked till very late on documents which his ministers had left for him to examine. In the morning he was present at a church service of thanks, and then at a military service. In the afternoon he received official visitors. Later he had to listen to the reports of three ministers, and he gave his agreement to many important matters.
+
+In his meeting with the Minister of Finance he agreed to raise the taxes on imported goods, which should in the future add many millions to the income of the State. Then he approved the sale of brandy by the Crown in various parts of the country, and signed an order permitting the sale of alcohol in villages that had markets. This too was meant to increase the State's main income, which came from the sale of strong drink. He also approved a new gold loan that was needed for a financial negotiation.
+
+The Minister of Justice reported on the complicated case of the Baron Snyders inheritance, and the young Tsar confirmed the decision with his signature. He also approved the new rules for applying Article 1830 of the penal code, on the punishment of tramps. In his meeting with the Minister of the Interior he confirmed the order about collecting unpaid taxes. He signed the order deciding what measures should be taken in the persecution of religious dissenters, people who did not follow the official Church. He signed another to continue martial law, or rule by the army, in those provinces where it already existed. With the Minister of War he arranged the appointment of a new Corps Commander, the calling up of new soldiers, and the punishment of those who broke military discipline.
+
+These things kept him busy till dinner-time, and even then he was not completely free. A number of high officials had been invited to dinner, and he had to talk to them, saying not what he felt like saying but what he was expected to say. At last the tiresome dinner was over, and the guests left.
+
+The young Tsar gave a sigh of relief, stretched himself and went to his rooms. He wanted to take off his uniform with its decorations, and put on the jacket he used to wear before he came to the throne. His young wife had also gone to take off her dinner dress, saying that she would join him soon.
+
+He passed the row of footmen who were standing straight before him, and reached his room. When he had thrown off his heavy uniform and put on his jacket, the young Tsar felt glad to be free from work. His heart was filled with a tender emotion, which came from the knowledge of his freedom, of his joyful, strong young life, and of his love. He threw himself on the sofa, stretched out his legs, leaned his head on his hand, and fixed his eyes on the dull glass shade of the lamp. Then a feeling which he had not known since his childhood suddenly came over him: the pleasure of going to sleep, and a sleepiness that he could not resist.
+
+"My wife will be here soon and will find me asleep. No, I must not go to sleep," he thought. He let his elbow drop, laid his cheek in the palm of his hand and made himself comfortable. He was so completely happy that he only wished not to be woken from this delightful state.
+
+And then what happens to all of us every day happened to him: he fell asleep without knowing when or how. He passed from one state into another without choosing it, without even wanting it, and without regretting the state he had left. He fell into a heavy sleep which was like death. He did not know how long he had slept, but he was suddenly woken by the soft touch of a hand on his shoulder.
+
+"It is my darling, it is she," he thought. "What a shame to have fallen asleep!"

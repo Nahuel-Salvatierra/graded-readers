@@ -1,0 +1,65 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 2 (5/13)
+
+TEXT:
+Stepan smiled sadly. "Now," he said, "I would not do it even if I were to be burned alive."
+
+"But why?"
+
+"Because I have come to know that all men are brothers."
+
+"What about me? Am I your brother too?"
+
+"Of course you are."
+
+"And how is it that I, your brother, am sending you to hard labour?"
+
+"It is because you don't know."
+
+"What do I not know?"
+
+"Since you judge, it obviously means that you don't know."
+
+"Go on... What next?"
+
+Now it was not Chouev but Stepan who read the Gospel in the common cell. Some of the prisoners sang vulgar songs, while others listened to Stepan reading and talking about what he had read. Two of the prisoners listened most attentively: Vassily, and a convict called Mahorkin, a murderer who had become a hangman, the man who carries out death sentences. Twice during his stay in this prison he had been called on to do this duty, both times in faraway places where nobody else could be found to do it.
+
+Two of the peasants who had killed Peter Nikolaevich Sventizky had been sentenced to be hanged, and Mahorkin was ordered to go to Pensa to hang them. Before, he had always written to the governor of the province, for he could read and write well, stating that he had been ordered to do his duty and asking for money for his expenses. But now, to the great astonishment of the prison authorities, he said that he did not intend to go, and added that he would not be a hangman any more.
+
+"And what about being flogged?" cried the governor of the prison.
+
+"I will have to bear it, as the law commands us not to kill."
+
+"Did you get that from Pelageushkine? A nice sort of prison prophet! You just wait and see what this will cost you!"
+
+When Mahin was told of this incident, he was greatly impressed by Stepan's influence on the hangman, who was refusing to do his duty at the risk of being hanged himself for disobedience.
+
+One evening Mahin was at a party at the Eropkins' house. He was paying attention to the two young daughters of the family, who would both bring a rich fortune to a husband. After he had been warmly applauded for his fine singing and piano playing, he began to tell the company about the strange convict who had converted the hangman.
+
+Mahin told his story very accurately, as he had a very good memory. It was all the better because he was completely indifferent to the people he had to deal with. He never paid the slightest attention to their feelings, and so he was better able to remember all they did or said. But he had become interested in Stepan Pelageushkine. Although he did not fully understand him, he could not help asking himself what was the matter with the man. He could not find an answer, but he felt that something remarkable was certainly going on in Stepan's soul. So he told the company all about the hangman, and also about Stepan's strange behaviour in prison, his Gospel reading, and his great influence on the other prisoners.
+
+All this made a special impression on the younger daughter of the family, Lisa, a girl of eighteen. She was just recovering from the artificial life she had lived at boarding school. She felt as if she had come up out of the water and was joyfully breathing the fresh air of true life. She asked Mahin to tell her more about this Pelageushkine, and to explain how such a great change had come over him.
+
+Mahin told her what he knew from the police official about Stepan's last murder, and also what he had heard from Pelageushkine himself. He told her how Stepan had been conquered by the humility, gentleness and fearlessness of a kind woman, his last victim, how his eyes had been opened, and how reading the Gospels had completed the change in him.
+
+Lisa Eropkin could not sleep that night. For a couple of months her heart had been divided between society life, into which her sister was dragging her, and her passion for Mahin, together with a desire to reform him. This second desire now became the stronger.
+
+She had already heard about poor Maria Semenovna. But now that kind woman had been murdered in such a horrible way, and Mahin had told Lisa all the facts of her life, which he had learnt from Stepan. Lisa passionately desired to become like her. She was a rich girl, and was afraid that Mahin had been courting her for her money. So she decided to give everything she owned to the poor, and told Mahin about it.
+
+Mahin was very glad to prove that he was not interested in money, and told Lisa that he loved her and not her fortune. This proof of his own natural nobility made him admire himself greatly. He helped Lisa to carry out her decision. And the more he did so, the more he came to understand the new world of Lisa's spiritual ambitions, which had been quite unknown to him until then.

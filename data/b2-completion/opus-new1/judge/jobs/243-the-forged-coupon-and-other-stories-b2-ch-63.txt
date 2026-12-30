@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: There Are No Guilty People (1/6)
+
+TEXT:
+Mine is a strange and wonderful fate! Many poor beggars suffer under the luxury and oppression of the rich. Yet probably not one of them feels as strongly as I do the injustice, the cruelty and the horror of the way the rich oppress and despise the poor. Nor do they feel as strongly the crushing shame and misery of most of the workers, the real producers of everything that makes life possible. I have felt this for a long time, and the feeling has grown with the years, until recently it reached its highest point.
+
+Although I feel all this so clearly, I still live among the corruption and sins of rich society. I cannot leave it, because I have neither the knowledge nor the strength to do so. I do not know how to change my life so that I can satisfy my physical needs, such as food, sleep, clothing and travel, without feeling that my position is shameful and wrong.
+
+There was a time when I tried to change this position, which did not agree with my conscience. But the conditions created by the past, by my family and its claims on me, were so complicated that they would not let me go. Or rather, I did not know how to free myself. I did not have the strength. Now that I am over eighty and have become weak, I have given up trying. And, strange to say, as my weakness increases, I understand more and more strongly how wrong my position is, and I find it harder and harder to bear.
+
+It has occurred to me that I am not in this position for nothing. Perhaps Providence, the care of God, intended me to tell the truth about my feelings. In this way I might make up for everything that causes my suffering. I might also open the eyes of at least some of those who are still blind to what I see so clearly. And so I might lighten the burden of the great majority, who suffer in body and spirit under present conditions because of people who deceive them and also deceive themselves.
+
+Indeed, my position may make it especially easy for me to show the artificial and criminal relations that exist between people. I can tell the whole truth about it without confusing the matter by trying to defend myself. I can also do so without waking envy in the rich, or a sense of oppression in the hearts of the poor. I have no desire to defend myself. On the contrary, I have to make an effort not to exaggerate the wickedness of the great people among whom I live. I am ashamed of their society, and I hate their attitude towards other human beings with my whole soul, though I find it impossible to separate my fate from theirs.
+
+But I must also avoid the mistake of those democrats and others who defend the oppressed and the enslaved without seeing their faults and errors. Such people also do not consider enough the difficulties and mistakes inherited from the past, which to some degree make the upper classes less responsible.
+
+I have no wish to defend myself and no fear of a people set free. I do not feel the envy and hatred that the oppressed feel for their oppressors. So I am in the best possible position to see the truth and to tell it. Perhaps that is why Providence placed me here. I will do my best to make good use of it.
+
+Alexander Ivanovich Volgin, an unmarried clerk in a Moscow bank with a salary of eight thousand roubles a year, was a man much respected in his own circle. He was staying in a country house. His host, a rich landowner with about twenty-five hundred acres, was married to Volgin's cousin.
+
+Volgin was tired after an evening spent playing vint, a card game similar to bridge, for small amounts of money with members of the family. He went to his room and put his watch, silver cigarette case, pocketbook, big leather purse, and pocket brush and comb on a small table covered with a white cloth. Then he took off his coat, waistcoat, shirt, trousers and underclothes, his silk socks and his English boots, and put on his nightshirt and dressing gown. His watch showed midnight.
+
+Volgin smoked a cigarette and lay on his face for about five minutes, going over the day in his mind. Then he blew out his candle, turned over on his side and, although he was rather restless, fell asleep at about one o'clock. When he woke at eight the next morning, he put on his slippers and dressing gown and rang the bell.

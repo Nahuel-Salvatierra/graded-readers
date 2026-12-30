@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: There Are No Guilty People (4/6)
+
+TEXT:
+"Mitri Sudarikov," answered the peasant, still kneeling.
+
+Volgin took three roubles from his purse and gave them to the peasant, who showed his thanks by touching the ground with his forehead. Then Volgin went into the house. His host was standing in the hall.
+
+"Where is your letter?" he asked, coming up to Volgin. "I am just leaving."
+
+"I'm awfully sorry. I'll write it this minute, if you will let me. I forgot all about it. It's so pleasant here that one can forget anything."
+
+"All right, but do be quick. The horses have already been standing for a quarter of an hour, and the flies are biting badly. Can you wait, Arsenty?" he asked the coachman.
+
+"Why not?" said the coachman, but he thought to himself, "Why do they order the horses when they aren't ready? The grooms and I had to rush so much, just to stand here and feed the flies."
+
+"In a moment, in a moment," said Volgin. He went towards his room, but turned back to ask Nicholas Petrovich about the begging peasant.
+
+"Did you see him? He's a drunkard, but still, one must pity him. Do be quick!"
+
+Volgin got out his writing case, wrote the letter, made out a cheque for a hundred and eighty roubles, sealed the envelope and took it to Nicholas Petrovich.
+
+"Goodbye."
+
+Volgin read the newspapers till lunch. He read only the Liberal papers: The Russian Gazette, Speech and sometimes The Russian Word. He would not touch The New Times, which his host received.
+
+He looked comfortably through the political news: what the Tsar, the President and the ministers were doing, and what had been decided in the Duma, the Russian parliament. He was just about to pass on to the general news, theatres, science, murders and cholera, when he heard the lunch bell ring.
+
+More than ten people had worked to prepare this lunch, counting laundresses, gardeners, cooks, kitchen maids, butlers and footmen. The table was richly laid for eight, with silver water jugs, decanters, kvass (a light drink made from bread), wine, mineral waters, cut glass and fine table linen. Two menservants kept hurrying to and fro, bringing in, serving and clearing away the starters and the various hot and cold dishes.
+
+The hostess talked without stopping about everything she had been doing, thinking and saying. She clearly believed that all of it was perfect, and that it would please everyone except fools. Volgin felt and knew that everything she said was stupid, but he could not let this be seen, and so he kept up the conversation. Theodorite was gloomy and silent, and the student occasionally exchanged a few words with the widow. Now and again there was a pause, and then Theodorite would say something, and everyone became miserably depressed. At such moments the hostess ordered some dish that had not been served, and the footman hurried off to the kitchen or to the housekeeper, and hurried back again. Nobody wanted either to talk or to eat. But they all forced themselves to do both, and so lunch went on.
+
+The peasant who had been begging because his horse had died was named Mitri Sudarikov. He had spent the whole day before he went to the squire, the landowner, busy with his dead horse. First of all he went to Sanin, a man in a nearby village who bought dead animals for their skins. Sanin was out, but Mitri waited for him, and it was dinner time when they finished bargaining over the price of the skin.
+
+Then he wanted to borrow a neighbour's horse to take his own to a field, as it is forbidden to bury dead animals near a village. Adrian would not lend his horse because he was getting in his potatoes, but Stephen took pity on Mitri and let himself be persuaded. He even helped to lift the dead horse into the cart. Mitri tore the shoes off the front legs and gave them to his wife. One was broken, but the other was whole. While he was digging the grave with a very blunt spade, Sanin appeared and took off the skin. Then the body was thrown into the hole and covered up.
+
+Mitri felt tired, and went into Matrena's hut, where he drank half a bottle of vodka with Sanin to comfort himself. Then he went home, quarrelled with his wife and lay down to sleep on the hay. He did not undress, but slept just as he was, with a ragged coat over him. His wife was in the hut with the girls. There were four of them, and the youngest was only five weeks old.
+
+Mitri woke before dawn as usual. He groaned as he remembered the day before, how the horse had struggled and struggled, and then fallen down. Now there was no horse, and all he had was the price of the skin, four roubles and eighty kopeks. He got up, arranged the linen bands on his legs, and went through the yard into the hut. With one hand his wife was putting straw into the stove. With the other she was holding a baby girl to her breast, which hung out of her dirty shirt.

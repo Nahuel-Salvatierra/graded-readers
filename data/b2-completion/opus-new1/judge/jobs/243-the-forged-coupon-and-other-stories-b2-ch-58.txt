@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: My Dream (2/6)
+
+TEXT:
+Alexandra Dmitrievna made a sound that was not quite a word.
+
+“Let us stop there, and good night,” he said in French. But she did not go. She stood silent for a moment. Then she said, “Peter tells me you intend to leave the money with the woman where she lives. Have you the address?”
+
+“I have.”
+
+“Don't leave it with the woman, Michael! Go yourself. Just see how she lives. If you don't want to see her, you need not. HE isn't there; there is no one there.”
+
+Michael Ivanovich shuddered violently.
+
+“Why do you torture me so? It's a sin against hospitality!”
+
+Alexandra Dmitrievna rose. Moved by her own begging, she was almost in tears as she said, “She is so miserable, but she is such a dear.”
+
+He got up and stood waiting for her to finish. She held out her hand.
+
+“Michael, you are doing wrong,” she said, and left him.
+
+For a long while after she had gone, Michael Ivanovich walked to and fro on the square of carpet. He frowned and shivered, and exclaimed, “Oh, oh!” And then the sound of his own voice frightened him, and he was silent.
+
+His wounded pride tortured him. His daughter! His! She had been brought up in the house of her mother, the famous Avdotia Borisovna, whom the Empress honoured with her visits, and whom all the world was honoured to know. His daughter! And he had lived his life like a knight of old, without fear or blame. He had a son, born outside marriage to a Frenchwoman, whom he had settled abroad, but this did not lower his opinion of himself. And now this daughter! He had done everything for her that a father could and should do. He had given her a splendid education and every opportunity to marry into the best Russian society. He had not only given her all that a girl could desire, but had really LOVED her, admired her and been proud of her. And she had repaid him with such disgrace that he was ashamed and could not look people in the eye!
+
+He recalled the time when she was not merely his child and a member of his family, but his darling, his joy and his pride. He saw her again, a little thing of eight or nine, bright, intelligent, lively, impulsive and graceful, with shining black eyes and flowing red-brown hair. He remembered how she used to jump up on his knees and hug him and tickle his neck. She would laugh, although he protested, and go on tickling him, and kiss his lips, his eyes and his cheeks. By nature he disliked any open show of feeling, but this impulsive love moved him, and he often gave in to it. He remembered also how sweet it was to caress her. And now that sweet child had become a creature he could not think of without disgust!
+
+He also recalled the time when she was growing into a woman, and the strange fear and anger he felt when he noticed that men saw her as one. He thought of his jealous love when she came to him, playful and charming, dressed for a ball and knowing that she was pretty. He dreaded the passionate looks which fell on her, and which she not only did not understand but enjoyed. “Yes,” he thought, “that false belief in the purity of women! Quite the contrary, they do not know shame; they lack this sense.” He remembered how, to his complete surprise, she had refused two very good offers of marriage. She had become more and more fascinated by her own success in her endless round of parties.
+
+But this success could not last long. A year passed, then two, then three. Everyone knew her by sight. She was beautiful, but her first youth had passed, and she had somehow become part of the ballroom furniture. Michael Ivanovich remembered how he had realised that she might never marry, and had wanted only one thing for her. He must get her married as quickly as possible, perhaps not quite so well as could have been arranged earlier, but still respectably.
+
+But it seemed to him that she had behaved with a pride that was close to rudeness. As he remembered this, his anger against her rose more and more fiercely. To think that she had refused so many decent men, only to end in this disgrace! “Oh, oh!” he groaned again.
+
+Then he stopped, lit a cigarette, and tried to think of other things. He would send her money without ever letting her see him. But memories came again. This one was not so very old, for she was more than twenty then. She had begun a flirtation with a boy of fourteen, a cadet of the Corps of Pages, a school for noble boys, who was staying with them in the country. She had driven the boy half crazy, and he had wept in despair. To put an end to this stupid affair, her father had sent the boy away, and she had spoken to him severely, coldly and even rudely. She seemed to feel that she herself had been insulted. Since then father and daughter had become openly hostile to each other.
+
+“I was right,” he said to himself. “She is a wicked and shameless woman.”

@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 2 (4/13)
+
+TEXT:
+From that day on he spent all his free time with Chouev, asking him questions and listening to him. He saw only one truth at the bottom of the teaching of Christ as Chouev had shown it to him: that all men are brothers, and that they ought to love and pity one another so that all might be happy. When he listened to Chouev, everything that agreed with this basic truth came to him like something he had known before and only forgotten. Whatever seemed to contradict it he ignored, because he thought that he had simply not understood its real meaning. And from that time Stepan was a different man.
+
+Stepan had been very obedient and gentle ever since he came to the prison, but now the change in him made the prison authorities and all his fellow prisoners wonder. Without being ordered, and when it was not his turn, he did all the hardest work in the prison, and the dirtiest too. But in spite of his humility, the other prisoners respected and feared him, because they knew that he was a determined man of great physical strength.
+
+Their respect grew after the incident of the two tramps who attacked him. He pulled himself free from them, and broke the arm of one of them in the fight. These tramps had gambled with a young prisoner who had some money, and had taken all of it from him. Stepan defended him and took their winnings away from the tramps. They shouted insults at him, but when they attacked him, he beat them. When the governor asked how the fight had started, the tramps declared that Stepan had begun it. Stepan did not try to defend himself, and patiently accepted his sentence: three days in the punishment cell, and after that a cell on his own.
+
+Alone in his cell he suffered because he could no longer listen to Chouev and his Gospel. He was also afraid that the old visions of her and of the black devils would come back to torment him. But the visions were gone for good. His soul was full of new and happy ideas. He would have been glad to be alone, if only he could read and had the Gospel. He knew that he might be able to get the Gospel, but he could not read.
+
+He had started to learn the alphabet as a boy, but he could not understand how to join the letters into syllables, and he had never learnt to read. He now decided to start again, and asked the guard to bring him the Gospels. They were brought to him, and he sat down to work. He managed to remember the letters, but he could not join them into syllables. He tried as hard as he could to understand how the letters should be put together to form words, but with no result at all. He could not sleep, had no desire to eat, and fell into a deep sadness which he was unable to shake off.
+
+"Well, have you not mastered it yet?" asked the guard one day.
+
+"No."
+
+"Do you know 'Our Father'?"
+
+"I do."
+
+"Since you do, read it in the Gospels. Here it is," said the guard, showing him the prayer. Stepan began to read it, comparing the letters he knew with the familiar sounds.
+
+And all of a sudden the mystery of the syllables was revealed to him, and he began to read. This was a great joy. From that moment he could read, and the words meant even more to him because he had to work so hard to spell them out.
+
+Stepan no longer minded being alone. He was so full of his work that he was not glad when he was moved back to the common cell. His private cell was needed for a political prisoner who had just been sent to the prison.
+
+In the meantime Mahin, the schoolboy who had taught his friend Smokovnikov to forge the coupon, had finished school and then university, where he had studied law. He had the advantage of being liked by women. As he had won the favour of a woman who had once been a vice-minister's mistress, he was appointed examining magistrate while he was still young. He was dishonest, had debts, had gambled, and had seduced many women, but he was clever and shrewd, and a good magistrate. He was appointed to the court of the district where Stepan Pelageushkine had been tried.
+
+When Stepan was brought to him for the first time to give evidence, his sincere and quiet answers puzzled the magistrate. This man stood before him in chains, with his head shaved, guarded by two soldiers who were waiting to take him back to prison. Yet Mahin somehow felt, without quite realising it, that the man had a free soul and was far superior to himself. This troubled him, and he had to gather all his courage to go on with the inquiry and not make mistakes in his questions. He was amazed that Stepan told the story of his crimes as if they were things of long ago, done not by him but by some different man.
+
+"Had you no pity for them?" asked Mahin.
+
+"No. I did not know then."
+
+"Well, and now?"

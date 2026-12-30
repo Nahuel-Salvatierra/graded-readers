@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 2 (9/13)
+
+TEXT:
+"What a kind woman she is," thought the constable. "Very kind-hearted, to be sure. If my wife had such a heart, our life would be a paradise, instead of what it is now."
+
+And he wrote the telegram: "To his Imperial Majesty, the Emperor. Your Majesty's loyal subject, the widow of Peter Nikolaevich Sventizky, murdered by the peasants, throws herself at the sacred feet of your Imperial Majesty." This sentence, when he wrote it down, pleased the constable himself most of all. The telegram went on to beg the Emperor to grant an amnesty, that is, an official pardon, to the peasants who had been sentenced to death. It gave their names, and their province, district and village.
+
+The constable sent the telegram himself, and Natalia Ivanovna felt relieved and happy. She, the widow of the murdered man, had forgiven the murderers and was asking for their pardon. She had a feeling that the Czar could not possibly refuse it.
+
+Lisa Eropkin lived in a state of continual excitement. The longer she lived a true Christian life, as it had been revealed to her, the more convinced she became that it was the right way, and her heart was full of joy.
+
+She now had two immediate aims. The first was to convert Mahin or, as she put it to herself, to wake up his true nature, which was good and kind. She loved him, and the light of her love showed her the divine element in his soul, which lies at the bottom of all souls. But she also saw in him an unusually kind and tender heart, as well as a noble mind.
+
+Her other aim was to give up her riches. At first she had thought of giving away what she owned in order to test Mahin, but afterwards she wanted to do so for the sake of her own soul. She began by simply giving money to anyone who wanted it. But her father stopped that. Besides, she felt disgusted by the crowd of people who demanded money from her, in person and by letter. Then she decided to give her money to an old man, known to be a saint by his life, to use as he thought best.
+
+Her father got angry when he heard about it. During a violent argument he called her mad, a raving lunatic, and said he would take steps to prevent her from harming herself.
+
+His anger spread to her. She lost all control and, sobbing with rage, was extremely rude to her father, calling him a tyrant and a miser.
+
+Then she asked him to forgive her. He said he did not mind what she had said, but she saw plainly that he was offended and in his heart did not forgive her. She did not feel like telling Mahin about the quarrel. Her sister was very cold to Lisa, being jealous of Mahin's love for her.
+
+"I ought to confess to God," Lisa said to herself. As it was Lent, the weeks of fasting before Easter, she made up her mind to fast in preparation for communion. She would reveal all her thoughts to the priest who heard her confession, and ask his advice about the future.
+
+In a monastery not far from her town lived an old monk. He was famous for his holy life, his sermons and prophecies, and the wonderful cures that people said he had performed.
+
+The monk had received a letter from Lisa's father, announcing her visit and describing how excited she was. Her father hoped that the monk would influence her in the right way. He wanted her to avoid extremes, and to live like a good Christian without trying to upset the present conditions of her life.
+
+The monk received Lisa after he had seen many other people. As he was very tired, he began by quietly advising her to be modest and to accept her present conditions of life and obey her parents. Lisa listened silently, her face red with excitement. When he had finished, she began to speak with tears in her eyes, timidly at first, saying that Christ told us to leave father and mother to follow Him. Getting more and more excited, she told him how she understood Christ.
+
+The monk smiled slightly, and replied as he generally did to those who came to confess. But after a while he became silent, and only repeated with heavy sighs, "O God!" Then he said, "Well, come to confession tomorrow," and blessed her with his wrinkled hands.
+
+The next day Lisa came to confession. Without returning to their interrupted conversation, he forgave her sins in the name of God. He refused to take charge of her fortune, and gave no reasons for doing so.

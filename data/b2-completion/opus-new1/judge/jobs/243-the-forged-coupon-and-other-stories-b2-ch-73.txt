@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Young Tsar (5/6)
+
+TEXT:
+"Asleep! I tell you to stand up!" The woman rose.
+
+"According to the order of his Imperial Majesty--" the judge began, reading the sentence. The case was about that very woman. She had taken half a bundle of oats as she was passing a landowner's grain yard. The justice of the peace sentenced her to two months in prison. The landowner whose oats had been stolen was in the audience. During a break he came up and shook hands with the judge, who began to talk with him. The next case was about a stolen samovar. Then there was a trial about some trees cut down at the landowner's cost. Some peasants were being tried for attacking the district policeman.
+
+The young Tsar again lost consciousness, and awoke in the middle of a village. There he saw hungry, half-frozen children, and the wife of the man who had attacked the policeman, broken down from overwork.
+
+Then came a new scene. In Siberia, a tramp is being whipped, the direct result of an order from the Minister of Justice. Again darkness, and another scene. The family of a Jewish watchmaker is being thrown out for being too poor. The children are crying, and the Jew, Isaaks, is very upset. At last they come to an agreement, and he is allowed to stay on in his rooms.
+
+The chief of police takes a bribe. The governor of the province also secretly accepts a bribe. Taxes are being collected. In the village, a cow is sold to pay them, while a factory owner bribes the police inspector and so escapes taxes altogether. And again there is a village court, and a sentence is carried out: the whip!
+
+"Ilia Vasilievich, could you not spare me that?"
+
+"No."
+
+The peasant burst into tears. "Well, of course, Christ suffered, and He tells us to suffer too."
+
+Then came other scenes. The Stundists, a religious sect, were being broken up and scattered. The clergy refused first to marry, then to bury a Protestant. Orders were given about the Imperial train. Soldiers were kept sitting in the mud, cold, hungry and cursing. Decrees were issued about the schools of the Empress Mary Department. Corruption was everywhere in the homes for abandoned children. There was an undeserved monument, and stealing among the clergy. The political police were made stronger. A woman was being searched. There was a prison for convicts who were to be sent into exile. A man was being hanged for murdering a shop assistant.
+
+Then he saw the result of military discipline: soldiers wearing the uniform and laughing at it. He saw a gipsy camp. The son of a millionaire was excused from military duty, while the only support of a large family was forced to serve. At the university, a teacher was freed from military service, while the most gifted musicians were made to do it. He saw soldiers and their wild sexual behaviour, and the spreading of disease.
+
+Then a soldier was being tried because he had attempted to run away from the army. Another was on trial for striking an officer who had insulted his mother. He was put to death. Others, again, were tried for refusing to shoot. The runaway soldier was sent to a punishment battalion and whipped to death. Another, who was not guilty, was whipped, and salt was put on his wounds till he died. One of the senior officers was stealing the soldiers' money. There was nothing but drunkenness, loose living, gambling, and pride on the part of the authorities.
+
+What is the general condition of the people? The children are half-starving and unhealthy. The houses are full of insects. There is an endless, dull round of labour, of obedience and of sadness. On the other side are ministers and governors, greedy, ambitious, full of vanity, and eager to make others afraid.
+
+"But where are the people with human feelings?"
+
+"I will show you where they are."
+
+Here is the cell of a woman locked up alone at Schlusselburg. She is going mad. Here is another woman, a girl, unwell, raped by soldiers. A man in exile, alone, bitter, half-dead. A prison for convicts condemned to hard labour, and women being whipped. There are many of them.
+
+There are tens of thousands of the best people. Some are shut up in prisons. Others are ruined by false education, by the vain desire to bring them up as we wish. We fail in this, and we also make impossible what they might have been. It is as if we tried to make buckwheat out of young corn by splitting the ears. One may spoil the corn, but one could never change it into buckwheat. In this way all the youth of the world, the entire younger generation, is being ruined.
+
+But terrible things await those who destroy one of these little ones, and await you if you destroy even one. And on your soul there are crowds of them, ruined in your name: all those over whom your power extends.

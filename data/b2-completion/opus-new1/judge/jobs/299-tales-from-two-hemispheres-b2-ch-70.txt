@@ -1,0 +1,29 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter V (3/3)
+
+TEXT:
+"It is I," said Vigfusson, and the second stroke of the bell followed, stronger and more solemn than the first. The same fierce, angry voices cried out together from every corner of the rock and the woods. Then came the third stroke, and the noise grew. Then came the fourth, and it sounded like a rough, angry hiss. When the twelfth stroke fell, silence ruled again in the forest. Vigfusson dropped the bell-rope, and with a loud voice called Lage Kvaerk and his men. He lit a torch, held it high over his head, and looked out through the dark night.
+
+The men spread through the highlands to search for the lost girl. Lage followed close behind Vigfusson. They had not walked far when they heard the sound of the brook only a few feet away, and they turned their steps towards it. On a large stone in the middle of the stream the young man thought he saw something white, like a large scarf. Quick as thought he was at its side, bent down with his torch, and fell backward. It was Aasa, his beloved, cold and dead. But as the father bent over his dead child, the same mad laugh echoed wildly through the wide woods, madder and louder than ever before. And from the rocky wall came a fierce, broken voice:
+
+"I came at last."
+
+After an hour of useless searching, the men returned to the place where they had started. There they saw a faint light moving between the birches, not fifty feet away. They formed a close group, and with fearful hearts came nearer. There was Lage Kvaerk, their master, still bending down over his child's pale face. He was staring into her sunken eyes as if he could not believe that she was really dead. And at his side stood Vigfusson, pale and full of horror, with the burning torch in his hand.
+
+The men's footsteps woke the father from his thoughts, but when he turned his face to them they shuddered and stepped back. Then Lage rose, lifted the girl from the stone, and silently laid her in Vigfusson's arms. Her rich yellow hair flowed down over his shoulder. The young man let his torch fall into the water, and with a sharp hiss, like a snake's, its flame went out. He crossed the brook. The men followed, and the dark pine trees closed over the last descendant of Lage Ulfson's mighty family.

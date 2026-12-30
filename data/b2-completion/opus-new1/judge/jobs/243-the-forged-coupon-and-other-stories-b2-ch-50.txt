@@ -1,0 +1,61 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: After The Dance (2/5)
+
+TEXT:
+"Although I was not officially her partner for the mazurka, I did in fact dance nearly the whole time with her. She always came boldly across the whole length of the room to pick me out. I flew to meet her without waiting to be chosen, and she thanked me with a smile for guessing her wish. Sometimes I was brought up to her with another man, and she had to guess which of us was which. When she guessed wrongly, she took the other man's hand with a shrug of her slim shoulders, and smiled at me with regret.
+
+"Whenever there was a waltz in the mazurka, I waltzed with her for a long time. Breathing fast and smiling, she would say, 'Again', and I went on waltzing and waltzing, as though I did not know that I had a body at all."
+
+"Come now, how could you not know it, with your arm round her waist? You must have been conscious not only of your own body, but of hers," said one of the party.
+
+Ivan Vasilievich cried out, almost shouting in anger, "There you are, that's modern people all over! Nowadays you think of nothing but the body. It was different in our day. The more I was in love, the less she had a body in my eyes. Nowadays you look at legs, ankles, and I don't know what. You undress the women you are in love with. But for me, as Alphonse Karr said, and he was a good writer, 'the one I loved was always dressed in robes of bronze.' We never thought of undressing her. We tried to cover her nakedness, like Noah's good son in the Bible. Oh, well, you can't understand."
+
+"Don't pay any attention to him. Go on," said one of us.
+
+"Well, I danced mostly with her, and did not notice how time was passing. The musicians, desperately tired, kept playing the same mazurka tunes again and again. You know what the end of a ball is like. Fathers and mothers were already getting up from the card tables, expecting supper, and the menservants were running to and fro with things. It was nearly three o'clock. I had to make the most of the last minutes. I chose her again for the mazurka, and for the hundredth time we danced across the room.
+
+"'The quadrille after supper is mine,' I said, taking her to her place.
+
+"'Of course, if I am not carried off home,' she said with a smile.
+
+"'I won't give you up,' I said.
+
+"'Give me my fan, anyhow,' she answered.
+
+"'I am so sorry to part with it,' I said, handing her a cheap white fan.
+
+"'Well, here's something to comfort you,' she said, and she pulled a feather out of the fan and gave it to me.
+
+"I took the feather, and could only express my joy and gratitude with my eyes. I was not only pleased and cheerful, I was happy, delighted. I was good. I was not myself but some being not of this earth, who knew nothing of evil. I hid the feather in my glove, and stood there, unable to tear myself away from her.
+
+"'Look, they are urging Father to dance,' she said to me. She pointed to her father, a tall, stately colonel with silver decorations on his shoulders, who stood in the doorway with some ladies.
+
+"'Varinka, come here!' called our hostess, the lady with the diamonds and with shoulders like Elizabeth, in a loud voice.
+
+"Varinka went to the door, and I followed her.
+
+"'Persuade your father to dance the mazurka with you, my dear. Do, please, Peter Valdislavovich,' she said, turning to the colonel.
+
+"Varinka's father was a very handsome old man who looked young for his age. He had a healthy colour, a moustache curled in the style of Nicolas I, and white whiskers which met the moustache. His hair was combed onto his forehead, and a bright smile, like his daughter's, was on his lips and in his eyes. He had a splendid figure, with some medals on his broad military chest, powerful shoulders and long, slim legs. He was the very military type produced by Emperor Nicolas I's discipline.
+
+"When we approached the door, the colonel was just refusing to dance, saying that he had quite forgotten how. But at that instant he smiled, swung his arm gracefully around to the left, drew his sword and handed it to a helpful young man who stood near. Then he smoothed the soft leather glove on his right hand.
+
+"'Everything must be done according to the rules,' he said with a smile. He took his daughter's hand and stood turned a little to one side, waiting for the music.
+
+"At the first sound of the mazurka, he stamped one foot smartly and threw the other forward. His tall, impressive figure moved the length of the room, at first slowly and smoothly, then with energy and passion, stamping his feet and clicking his boots. Varinka moved gracefully beside him, easily and in time with the music, making her steps short or long, with her little feet in their white satin slippers.

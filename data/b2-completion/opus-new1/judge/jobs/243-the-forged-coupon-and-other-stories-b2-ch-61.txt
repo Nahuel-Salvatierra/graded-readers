@@ -1,0 +1,73 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: My Dream (5/6)
+
+TEXT:
+Michael Ivanovich woke early the next morning. He went into his brother's study and handed him a cheque, asking him to pay the money to his daughter in monthly parts. He asked when the express train left for St. Petersburg. It left at seven in the evening, so he would have time for an early dinner first. He had breakfast with his sister-in-law, who did not mention the subject that was so painful to him, but only looked at him timidly. After breakfast he went out for his usual morning walk.
+
+Alexandra Dmitrievna followed him into the hall.
+
+"Go into the public gardens, Michael. It is charming there, and quite near to Everything," she said, answering his dark looks with a pitiful glance.
+
+Michael Ivanovich followed her advice and went to the public gardens, which were so near to Everything. He thought with annoyance about how stupid, stubborn and heartless women were.
+
+"She is not in the least sorry for me," he thought of his sister-in-law. "She cannot even understand my sorrow. And what of her?" Now he was thinking of his daughter. "She knows what all this means to me, what torture it is. What a blow in one's old age! It will shorten my life! But I would rather have it over than suffer this agony. And all that for the beautiful eyes of a scoundrel! Oh!" he groaned.
+
+A wave of hatred and fury rose in him as he thought of what people in the town would say when everyone knew. (And no doubt everyone knew already.) He was so full of rage that he would have liked to beat it into her head and make her understand what she had done. These women never understand. "It is quite near Everything," he suddenly remembered, and taking out his notebook, he found her address: Vera Ivanovna Silvestrova, Kukonskaya Street, Abromov's house. She was living under this name. He left the gardens and called a cab.
+
+"Whom do you wish to see, sir?" asked the midwife, Maria Ivanovna, when he reached the narrow landing at the top of the steep, airless staircase.
+
+"Does Madame Silvestrova live here?"
+
+"Vera Ivanovna? Yes, please come in. She has gone to the shop round the corner, but she'll be back in a minute."
+
+Michael Ivanovich followed the stout Maria Ivanovna into a tiny sitting room. From the next room came the screams of a baby. They sounded cross and bad-tempered, and they filled him with disgust. They cut him like a knife.
+
+Maria Ivanovna apologised and went into the room, and he could hear her calming the child. It became quiet, and she returned.
+
+"That is her baby. She'll be back in a minute. You are a friend of hers, I suppose?"
+
+"Yes, a friend, but I think I had better come back later," said Michael Ivanovich, preparing to go. Getting ready to meet her like this was too much to bear, and any explanation seemed impossible.
+
+He had just turned to leave when he heard quick, light steps on the stairs, and he recognised Lisa's voice.
+
+"Maria Ivanovna, has he been crying while I've been gone? I was..."
+
+Then she saw her father. The parcel she was carrying fell from her hands.
+
+"Father!" she cried, and stopped in the doorway, white and trembling.
+
+He stood still, staring at her. She had grown so thin. Her eyes were larger, her nose sharper, her hands worn and bony. He did not know what to do or what to say. He forgot all his grief about his dishonour. He felt only sorrow, endless sorrow for her: for her thinness, for her poor, rough clothes, and most of all for her pitiful face and begging eyes.
+
+"Father, forgive me," she said, moving towards him.
+
+"Forgive... forgive me," he murmured, and he began to sob like a child, kissing her face and hands and wetting them with his tears.
+
+In his pity for her he understood himself. And when he saw himself as he was, he realised how he had wronged her, and how guilty he had been in his pride, in his coldness, and even in his anger towards her. He was glad that he was the guilty one, and that he had nothing to forgive but needed forgiveness himself. She took him to her tiny room and told him how she lived. But she did not show him the child or mention the past, because she knew how painful it would be to him.
+
+He told her that she must live differently.
+
+"Yes, if I could only live in the country," she said.
+
+"We will talk it over," he said.
+
+Suddenly the child began to cry and scream. She opened her eyes very wide and, without taking them from her father's face, stayed where she was, hesitating.
+
+"Well, I suppose you must feed him," said Michael Ivanovich, and he frowned with the obvious effort.
+
+She got up, and suddenly a wild idea seized her. She wanted to show the father she loved so deeply the thing she now loved best of all in the world. But first she looked at his face. Would he be angry or not? His face showed no anger, only suffering.

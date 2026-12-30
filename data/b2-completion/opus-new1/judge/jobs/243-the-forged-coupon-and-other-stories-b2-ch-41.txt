@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 2 (6/13)
+
+TEXT:
+All were silent in the common cell. Stepan was lying in bed, but was not yet asleep. Vassily came up to him, pulled him by the leg, and asked him in a whisper to get up and come with him. Stepan got out of bed and went over to Vassily.
+
+"Do me a kindness, brother," said Vassily. "Help me!"
+
+"With what?"
+
+"I am going to escape from the prison."
+
+Vassily told Stepan that he had everything ready for his escape.
+
+"Tomorrow I shall stir them up," he said, pointing to the prisoners asleep in their beds. "They will give me away, and I shall be moved to the cell on the upper floor. I know my way from there. I want you to unscrew the bar in the door of the mortuary, the room for the dead."
+
+"I can do that. But where will you go?"
+
+"I don't care where. Aren't there plenty of wicked people everywhere?"
+
+"Quite so, brother. But it is not our business to judge them."
+
+"I am not a murderer, to be sure. I have never killed a living soul in my life. As for stealing, I don't see any harm in that. As if they have not robbed us!"
+
+"Let them answer for it themselves, if they do."
+
+"Bother them all! Suppose I rob a church, who will be hurt? This time I won't break into a small shop. I will get hold of a lot of money, and then I will help people with it. I will give it to all good people."
+
+One of the prisoners sat up in bed and listened, so Stepan and Vassily stopped talking.
+
+The next day Vassily carried out his idea. He complained that the prison bread was damp, and persuaded the men to call the governor and tell him so. The governor came and shouted insults at them all. When he heard that Vassily had stirred them up, he ordered him to be moved to a cell on his own on the upper floor. This was all Vassily wanted.
