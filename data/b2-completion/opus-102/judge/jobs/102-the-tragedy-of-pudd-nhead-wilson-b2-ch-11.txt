@@ -1,0 +1,25 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter III (3/3)
+
+TEXT:
+Within a few days the business deal looked so uncertain that Mr. Percy went away with his brother, the Judge, to see what could be done. As usual, it was a deal in land, and now there was a lawsuit too. The men were gone for seven weeks. Before they returned, Roxy had visited Wilson, and was satisfied.
+
+Wilson took the finger marks, wrote the names and the date, October the first, on them, and put them carefully away. Then he went on chatting with Roxy. She seemed very anxious that he should admire how fat and beautiful the babies had grown in the month since he last took their marks. He praised them, and this pleased her. But there was no jam or other dirt to hide their faces, so she trembled all the while, terribly afraid that at any moment he...
+
+But he didn't. He discovered nothing. She went home full of joy, and never worried about the matter again.

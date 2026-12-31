@@ -1,0 +1,57 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XV (1/4)
+
+TEXT:
+The Robber Robbed.
+
+"Nothing needs reforming as much as other people's habits." (From Pudd'nhead Wilson's Calendar.)
+
+"The fool says, 'Do not put all your eggs in one basket,' which only means, 'Spread out your money and your attention.' But the wise man says, 'Put all your eggs in one basket, and watch that basket.'" (From Pudd'nhead Wilson's Calendar.)
+
+What a time Dawson's Landing was having! All its life it had been asleep, but now it hardly had a chance to close its eyes, because great events and surprises followed each other so fast. On Friday morning came the first sight of real nobility, then the grand reception at Aunt Patsy Cooper's, and also the great raid by the thief. On Friday evening the heir of the town's most important citizen was dramatically kicked in front of four hundred people. On Saturday morning Pudd'nhead Wilson, forgotten for so long, appeared as a working lawyer. On Saturday night there was a duel between the most important citizen and a stranger with a title.
+
+The people were perhaps prouder of the duel than of all the other events together. It was a glory to their town to have such a thing happen there. In their eyes the two fighters had reached the highest point of human honour. Everybody respected their names, and everybody praised them. Even the duellists' assistants received a good share of the public's approval, and so Pudd'nhead Wilson had suddenly become an important man. When he was asked to run for mayor on Saturday night, he was risking defeat. But on Sunday morning he was a made man, and his success was certain.
+
+The twins were enormously important now, and the town took them warmly to its heart. Day after day and night after night, they went dining and visiting from house to house. They made friends, became more and more popular, and charmed and surprised everybody with their wonderful music. Now and then they added to the effect by showing some of their other rare and curious skills. They were so pleased that they gave the usual thirty days' notice, which was required before they could become citizens, and decided to spend the rest of their lives in this pleasant place. That was the high point. The delighted community stood up as one man and applauded. When the twins were asked to run for seats on the new town council, and agreed, the public's happiness was complete.
+
+Tom Driscoll was not happy about these things. They hurt him very deeply. He hated one twin for kicking him, and the other one for being the kicker's brother.
+
+Now and then people wondered why nothing was heard of the thief, or of the stolen knife or the other stolen things, but nobody could explain it. Nearly a week had passed, and still the matter was a mystery.
+
+On Saturday Constable Blake and Pudd'nhead Wilson met in the street, and Tom Driscoll joined them in time to start their conversation for them. He said to Blake, "You are not looking well, Blake. You seem to be annoyed about something. Has anything gone wrong in the detective business? I believe you claim, quite fairly, to have a pretty good reputation in that line. Isn't that so?" This made Blake feel good, and look it. But Tom added, "for a country detective." This made Blake feel the opposite, and it showed not only in his face but also in his voice.
+
+"Yes, sir, I have got a reputation. And it's as good as anybody's in the profession, too, country or no country."
+
+"Oh, I beg your pardon, I didn't mean to offend you. I only wanted to ask about the old woman who raided the town, the one with bent shoulders, you know, that you said you were going to catch. And I knew you would, too, because you have the reputation of never boasting, and, well, you-- You've caught the old woman?"
+
+"Damn the old woman!"
+
+"Why, you don't mean to say you haven't caught her?"
+
+"No, I haven't caught her. If anybody could have caught her, I could. But nobody could, I don't care who he is."
+
+"I am sorry, really sorry, for your sake. Because when people hear that a detective has spoken so confidently, and then--"
+
+"Don't you worry, that's all, don't you worry. And the town needn't worry, either. She's mine, you can be sure of that. I'm on her track. I've got clues that--"
+
+"That's good! Now if you could get an experienced old detective down from St. Louis to help you find out what the clues mean, and where they lead, and then--"
+
+"I'm quite experienced enough myself, and I don't need anybody's help. I'll have her within a we-- within a month. That I swear!"
+
+Tom said carelessly, "I suppose that will do. Yes, that will do. But I believe she is pretty old, and old people don't often live long enough for the careful professional detective to put his clues together and finish his quiet hunt."

@@ -1,69 +1,60 @@
 {
   "id": "ch-71",
   "index": 70,
-  "title": "Chapter XXI (7/7)",
+  "title": "Notes on the Text (1/8)",
   "level": "b2",
-  "summary": "The passage is a note about the production of a digital book, explaining formatting and editorial decisions made to adapt the original text.",
-  "text": "I'm afraid I have some bad news. The passage you provided doesn't seem to be from \"The Tragedy of Pudd'nhead Wilson\" by Mark Twain. It appears to be a passage from a digital book's metadata or production notes.\n\nHowever, I can still try to adapt the passage to the style of Mark Twain's writing, as if it were a part of the book itself. Here's my attempt:\n\nThe curious reader may notice that some words in this tale are split into two lines, separated by a hyphen. This is due to the original typesetter's attempt to make the text more readable. However, this can sometimes cause confusion, and we have taken the liberty of deciding which hyphens to keep and which to remove.\n\nThe chapter headings, such as \"Doom\" in Chapter XXI, were not actually written by Mark Twain himself. They were added later, and we have retained them for the sake of consistency. You may find them in the index of our companion volume, \"Mark Twain's Works\".\n\nThe introduction to \"Those Extraordinary Twins\" is actually the author's note, meant to be read before the story begins. We have included it here, as it provides valuable background information on the tale that follows.",
+  "summary": "The editor explains some decisions about hyphens, chapter titles and the Author's Note.",
+  "text": "The Detailed Notes also describe problems that came up while the book was being copied. One common problem is that the original text sometimes splits a word between two lines, to save space. In the printed book such a word has a hyphen, the short line that joins its two parts. Sometimes it is not clear if the hyphen should stay when the text is copied. The notes list the reasons for some of these decisions.\n\nProduction Notes\n\n1. Chapter Titles. The chapter titles, such as \"Doom\" in Chapter XXI, were not part of Twain's book. They come from another version of it. Project Gutenberg uses these titles in its Mark Twain index, so we have kept them.\n\n2. The Author's Note. The Author's Note to Those Extraordinary Twins is really the author's introduction to Those Extraordinary Twins, which is a novella, or short novel. Twain first produced this book in two parts: Pudd'nhead Wilson and Those Extraordinary Twins.\n\nProject Gutenberg offers both stories. For this reason, we present the Author's Note as the Introduction to Those Extraordinary Twins, as Twain intended. If you want to read it, please go to the Introduction in our edition of that novella.\n\nDetailed Notes",
   "originalText": "The Detailed Notes Section also includes issues that have come up during transcription. One common issue is that words are sometimes split into two lines for spacing purposes in the original text. These words are hyphenated in the physical book, but there is a question sometimes as to whether the hyphen should be retained in transcription. The reasons behind some of these decisions are itemized.\n\nProduction Notes Section:\n\n1. Chapter Titles.\n\nThe Chapter Titles, such as Doom in Chapter XXI., were not part of Twain's book. They remain from another version of this book. The chapter titles are used in PG's Mark Twain index, so we have retained them.\n\n2. The Author's Note.\n\nThe Author's Note to Those Extraordinary Twins is actually the author's introduction to the novella, Those Extraordinary Twins. Twain originally produced this book with two parts: Pudd'nhead Wilson and Those Extraordinary Twins.\n\nProject Gutenberg offers both stories, so we present the Author's Note as the Introduction to Those Extraordinary Twins, as Twain intended. If you want to read the Author's Note, please visit the Introduction of our production of the novella, Those Extraordinary Twins.\n\nDetailed Notes Section:",
   "glosses": [
     {
       "word": "chapter",
       "glossEs": "capítulo"
-    },
-    {
-      "word": "afraid",
-      "glossEs": "asustado"
-    },
-    {
-      "word": "curious",
-      "glossEs": "curioso"
     }
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 3,
-    "verdict": "fail",
-    "passesUsed": 1,
+    "approvalPct": 73,
+    "verdict": "pass",
+    "passesUsed": 2,
     "sentenceNotes": [
       {
         "index": 0,
-        "ok": false,
-        "issue": "AI reply to the user, not story text.",
-        "quote": "I'm afraid I have some bad news",
-        "rewriteHint": "Delete."
+        "ok": true
       },
       {
         "index": 1,
-        "ok": false,
-        "issue": "AI explanation about the source passage.",
-        "quote": "The passage you provided doesn't seem to be from",
-        "rewriteHint": "Delete."
+        "ok": true
       },
       {
         "index": 2,
-        "ok": false,
-        "issue": "AI announces an invented adaptation.",
-        "quote": "I can still try to adapt the passage",
-        "rewriteHint": "Delete."
+        "ok": true
       },
       {
         "index": 3,
         "ok": false,
-        "issue": "Invented note about hyphenation, not part of the story.",
-        "quote": "The curious reader may notice",
-        "rewriteHint": "Delete."
+        "issue": "Final heading is left with nothing after it.",
+        "quote": "Detailed Notes",
+        "rewriteHint": "Remove the heading or add a short sentence saying that the notes follow in the next section."
       }
     ],
-    "doNot": [
-      "no assistant replies or comments about the task",
-      "do not invent editorial notes",
-      "only include story text"
+    "mustKeep": [
+      "Words split between two lines and the hyphen problem",
+      "Chapter titles such as 'Doom' were not part of Twain's book",
+      "Project Gutenberg kept the titles from its Mark Twain index",
+      "The Author's Note is the introduction to Those Extraordinary Twins",
+      "Twain produced the book in two parts"
     ],
-    "summary": "This is not a story chapter. It is an AI assistant's reply that refuses the task and then invents notes about hyphens and chapter headings. Nothing can be kept; remove the chapter or generate it again from real story text.",
-    "checkedAt": "2026-12-30T17:04:37.596Z",
+    "doNot": [
+      "do not rewrite sentences that are already clear",
+      "keep the glosses for hyphen and novella",
+      "do not add new facts",
+      "do not add idioms"
+    ],
+    "summary": "This is editorial material and not story, but the language is clear, explained B2 English. 'Hyphen' and 'novella' are glossed. Weak points: the closing heading 'Detailed Notes' has no content in this section, and the cross-references to another edition are of limited use. Leave the clear explanations alone.",
+    "checkedAt": "2026-12-31T18:49:01.010Z",
     "judgeModel": "claude-sonnet-5-6",
     "failCount": 1,
-    "rewriteCount": 1
+    "rewriteCount": 2
   }
 }

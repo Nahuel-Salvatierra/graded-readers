@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter II (2/4)
+
+TEXT:
+But his fatal remark had ruined his chances, at least in the law. No clients came. After a while he took down his sign, removed the part about the law, and put it up on his own house. Now it offered his services in the humbler jobs of land-surveyor and expert accountant. Now and then he got some land to measure, and now and then a merchant asked him to put his account books in order. With Scottish patience and courage, he decided to live until people forgot his reputation, and to work his way into the law after all. Poor fellow, he could not foresee what a long and weary time it was going to take.
+
+He had plenty of free time, but he was never bored. He was interested in every new idea that was born into the world, and he studied it and did experiments with it at his house. One of his favourite hobbies was palmistry, the reading of people's hands. To another hobby he gave no name. He would not explain its purpose to anybody, but only said it was an amusement. In fact, he had found that his hobbies added to his reputation as a pudd'nhead, so he was becoming careful not to say too much about them.
+
+The hobby without a name was about people's finger marks. In his coat pocket he carried a flat box with grooves in it. The grooves held strips of glass, five inches long and three inches wide, and a slip of white paper was stuck along the lower edge of each strip. He asked people to pass their hands through their hair, so that a thin layer of its natural oil stayed on their fingers. Then they pressed a thumb on a glass strip, and after it the tip of each finger in turn. Under this row of faint, oily marks he wrote a record on the white paper, like this:
+
+John Smith, right hand
+
+He added the day, the month and the year. Then he took the marks of Smith's left hand on another glass strip, and added the name, the date and the words "left hand." The strips went back into the box, and took their place among what Wilson called his "records."
+
+He often studied his records with deep interest until far into the night, but he told no one what he found there, if he found anything. Sometimes he copied on paper the complicated, delicate pattern left by the tip of a finger. Then he made it much larger with a pantograph, a tool for copying drawings in a bigger size, so that he could examine its curving lines easily.
+
+One very hot afternoon, on the first day of July, 1830, he was working on some confused account books in his work-room, which looked west over some empty land. A conversation outside disturbed him. The speakers were shouting, which showed that they were not close together.
+
+"Say, Roxy, how is your baby getting on?" This came from the distant voice.
+
+"He's doing fine! How are you getting on, Jasper?" This shout came from close by.
+
+"Oh, I'm not too bad. I've got nothing to complain of. I'm going to come courting you soon, Roxy."
+
+"You are, you black mud-fish! Ha, ha, ha! I've got something better to do than go around with men as black as you are. Has old Miss Cooper's Nancy told you she's finished with you?" Roxy followed this joke with another burst of carefree laughter.
+
+"You're jealous, Roxy, that's what's the matter with you, you cheeky girl! Ha, ha, ha! I got you that time!"
+
+"Oh, yes, you got me, didn't you! I swear, Jasper, if that pride of yours gets inside you, it's going to kill you for sure. If you belonged to me, I'd sell you down the river, to the hard plantations of the South, before you got any worse. The first time I meet your master, I'm going to tell him so."
+
+This lazy, pointless chatter went on and on. They both enjoyed the friendly battle, and each was very satisfied with his or her own share of the wit, for they considered it wit.

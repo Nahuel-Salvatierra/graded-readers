@@ -1,0 +1,61 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IX (2/2)
+
+TEXT:
+"That's all right. Don't you ever forget it again, if you know what's good for you. Now then, you have said that you will never again call my story lies and nonsense. I'll tell you this as a warning: if you ever do say it again, it's the last time you'll ever say it to me. I'll walk as straight to the Judge as I can, and tell him who you are, and prove it. Do you believe me when I say that?"
+
+"Oh," groaned Tom, "I more than believe it; I know it."
+
+Roxy knew that her victory was complete. She could not have proved anything to anybody, and her threat about the written papers was a lie. But she knew the person she was dealing with, and she had never doubted the effect that both statements would have on him.
+
+She sat down on her candle-box, so proud and victorious that it seemed like a throne. She said:
+
+"Now then, Chambers, we're going to talk business, and there isn't going to be any more foolishness. In the first place, you get fifty dollars a month. You're going to hand over half of it to your mother. Put it down here!"
+
+But Tom had only six dollars in the world. He gave her that, and promised to start fairly with next month's allowance.
+
+"Chambers, how much do you owe?"
+
+Tom shuddered, and said:
+
+"Nearly three hundred dollars."
+
+"How are you going to pay it?"
+
+Tom groaned, "Oh, I don't know; don't ask me such awful questions."
+
+But she kept asking until he was too tired to resist, and he confessed. He had been going about secretly in disguise, stealing small valuable things from private houses. In fact, he had robbed a good number of his fellow villagers two weeks before, when he was supposed to be in St. Louis. But he doubted that the goods would bring enough money, and he was afraid to try again while the town was so excited. His mother approved of his conduct and offered to help, but this frightened him. Trembling, he said that if she left the town he would feel safer, and could hold his head higher. He was going to give his reasons, but she surprised him pleasantly by saying she was ready to go. She did not care where she stayed, as long as she got her share regularly. She said she would not go far, and would call at the haunted house once a month for her money. Then she said:
+
+"I don't hate you so much now, but I've hated you for many years, and anybody would. Didn't I exchange you, and give you a good family and a good name, and make you a rich white gentleman, with clothes from a store? And what did I get for it? You despised me all the time, and were always saying cruel, hard things to me in front of people, and would never let me forget that I'm a black slave, and, and..."
+
+She began to sob, and could not go on. Tom said, "But you know I didn't know you were my mother; and besides..."
+
+"Well, never mind about that now; let it go. I'm going to forget it." Then she added fiercely, "And don't ever make me remember it again, or you'll be sorry, I tell you."
+
+When they were parting, Tom said, in the sweetest voice he could manage:
+
+"Ma, would you mind telling me who my father was?"
+
+He had supposed that this was an embarrassing question. He was mistaken. Roxy stood up straight with a proud lift of her head, and said:
+
+"Do I mind telling you? No, I don't! You have no reason to be ashamed of your father, I can tell you. He was of the highest quality in this whole town, from old Virginia stock. His family was just as good as the Driscolls and the Howards on their best day." She looked even prouder, if possible, and added: "Do you remember Colonel Cecil Burleigh Essex, who died the same year that your young Master Tom Driscoll's father died? All the Masons and Odd Fellows and all the churches came out and gave him the biggest funeral this town ever saw. That's the man."
+
+As her pride rose, the grace of her younger days came back. She might have passed for a queen, if the place around her had matched her a little better.
+
+"There isn't another slave in this town who is as high-born as you are. Now then, go along! And just hold your head up as high as you want to. You have the right, and I can swear to that."

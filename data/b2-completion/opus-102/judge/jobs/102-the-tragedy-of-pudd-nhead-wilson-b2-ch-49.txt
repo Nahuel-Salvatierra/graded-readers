@@ -1,0 +1,29 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XV (4/4)
+
+TEXT:
+"You know that wonderful Indian knife that the twins have been making such a fuss about? Well, there's no sign of it yet, so the town is beginning to gossip and laugh. Half the people believe they never had any such knife. The other half believe they had it and have still got it. I've heard twenty people talking like that today."
+
+Yes, Tom's perfect week had won back the favour of his aunt and uncle.
+
+His mother was satisfied with him, too. Privately, she believed she was beginning to love him, but she did not say so. She told him to go to St. Louis now, and she would get ready and follow. Then she smashed her whisky bottle and said:
+
+"There now! I'm going to make you walk as straight as a string, Chambers, so you won't get any bad example from your mammy. I told you that you couldn't go into any bad company. Well, you're going into my company, and I'm going to be good enough for it. Now, then, off you go, off you go!"
+
+That night Tom went aboard one of the big passing boats with his heavy bag of stolen things. He slept the sleep of the wicked, which is calmer and deeper than the other kind, as we know from the last night of a million criminals before they were hanged. But when he got up in the morning, luck was against him again. A brother thief had robbed him while he slept, and had left the boat at some stop along the way.

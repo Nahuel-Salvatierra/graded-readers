@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VIII (4/4)
+
+TEXT:
+She turned away with scorn and started to leave. Tom was in a panic. He seized her skirts and begged her to wait. She turned and said proudly:
+
+"Look here, what was it I told you?"
+
+"You... you... I don't remember anything. What was it you told me?"
+
+"I told you that the next time I gave you a chance, you'd get down on your knees and beg for it."
+
+For a moment Tom was too shocked to speak, and breathed hard. Then he said:
+
+"Oh, Roxy, you wouldn't ask your young master to do such a horrible thing. You can't mean it."
+
+"I'll soon show you whether I mean it or not! I came here poor and miserable and humble, to praise you for growing up so fine and handsome. I told you how I used to nurse you and watch you when you were sick, and had no mother but me in the whole world. I begged you to give your poor old mammy a dollar to get something to eat. And you call me names, damn you, and as good as spit on me! Yes, sir, I give you just one more chance, and that's now, and it lasts only half a second. Hear?"
+
+Tom dropped to his knees and began to beg, saying:
+
+"You see, I'm begging, and it's honest begging, too! Now tell me, Roxy, tell me."
+
+Her people had suffered two centuries of insult and cruelty, and nobody had ever paid for it. She looked down on him with deep satisfaction. Then she said:
+
+"A fine, nice young white gentleman kneeling down to a black slave woman! I've wanted to see that just once before I'm called to heaven. Now, Angel Gabriel, blow your horn, I'm ready... Get up!"
+
+Tom did so. He said humbly:
+
+"Now, Roxy, don't punish me any more. I deserved what I've got, but be good and let me off with that. Don't go to Uncle. Tell me. I'll give you the five dollars."
+
+"Yes, I bet you will, and you won't stop there, either. But I'm not going to tell you here..."
+
+"Good gracious, no!"
+
+"Are you afraid of the haunted house?"
+
+"N-no."
+
+"Well, then, come to the haunted house about ten or eleven tonight, and climb the ladder, because the stairs are broken, and you'll find me. I'm sleeping there because I can't afford to sleep anywhere else." She started toward the door, but stopped and said, "Give me the dollar bill!" He gave it to her. She examined it and said, "Hm, the bank has probably failed." She started off, but stopped again. "Have you got any whisky?"
+
+"Yes, a little."
+
+"Fetch it!"
+
+He ran to his room upstairs and brought down a bottle which was two-thirds full. She lifted it and took a drink. Her eyes shone with satisfaction, and she put the bottle under her shawl, saying, "It's excellent. I'll take it along."
+
+Tom humbly held the door for her, and she marched out as grim and straight as a soldier.

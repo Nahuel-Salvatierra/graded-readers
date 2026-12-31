@@ -1,48 +1,55 @@
 {
   "id": "ch-72",
   "index": 71,
-  "title": "Chapter 1",
+  "title": "Notes on the Text (2/8)",
   "level": "b2",
-  "summary": "The original 1894 version of the book had a hyphenated \"barber-shop\" which was likely a printing error, transcribed as \"barber shop\".",
-  "text": "In the 1899 edition, the publisher Harper & Brothers used the phrase \"barber shop\". However, in the original 1894 version, the word \"barber-shop\" was hyphenated between two lines for spacing. It's likely that the hyphen was a mistake, so we have transcribed the word as \"barber shop\".",
+  "summary": "The editor explains why \"barber shop\" is written without a hyphen on Page 19.",
+  "text": "On Page 19, the word \"barber-shop\" was split between two lines to save space, with a hyphen (a short joining line) in the middle. The 1899 version by Harper & Brothers used \"barber shop\" in this place, without a hyphen. We cannot be certain, but we believe that the 1894 version put in the hyphen by mistake. So we wrote \"barber shop\".",
   "originalText": "On Page 19, barber-shop was hyphenated between two lines for spacing. The 1899 Harper & Brothers version used \"barber shop\" in this spot. Even though barber-shop cannot be transcribed as such, the assumption is that the 1894 version put in the hyphen by mistake. We transcribed the word barber shop.",
-  "glosses": [],
+  "glosses": [
+    {
+      "word": "believe",
+      "glossEs": "creer"
+    }
+  ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 8,
-    "verdict": "fail",
-    "passesUsed": 1,
+    "approvalPct": 80,
+    "verdict": "pass",
+    "passesUsed": 2,
     "sentenceNotes": [
       {
         "index": 0,
-        "ok": false,
-        "issue": "Publishing detail, not story.",
-        "quote": "In the 1899 edition, the publisher",
-        "rewriteHint": "Delete."
+        "ok": true
       },
       {
         "index": 1,
-        "ok": false,
-        "issue": "Typesetting detail that means nothing to a learner.",
-        "quote": "was hyphenated between two lines for spacing",
-        "rewriteHint": "Delete."
+        "ok": true
       },
       {
         "index": 2,
-        "ok": false,
-        "issue": "Transcriber's comment.",
-        "quote": "we have transcribed the word",
-        "rewriteHint": "Delete."
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
       }
     ],
-    "doNot": [
-      "do not include editorial or typesetting notes",
-      "only include story text"
+    "mustKeep": [
+      "Page 19, the word barber-shop split between two lines",
+      "The 1899 Harper & Brothers version used 'barber shop'",
+      "The editors believe the 1894 hyphen was a mistake",
+      "They wrote 'barber shop'"
     ],
-    "summary": "This is a transcriber's note about the hyphen in 'barber shop', not a story chapter. It has no reading value for a graded reader and should be removed.",
-    "checkedAt": "2026-12-30T17:04:37.597Z",
+    "doNot": [
+      "do not rewrite sentences that are already clear",
+      "keep the gloss for hyphen",
+      "do not add new facts"
+    ],
+    "summary": "Short editorial note in clear B2 English. 'Hyphen' is explained and the reasoning is easy to follow. No changes are needed.",
+    "checkedAt": "2026-12-31T18:49:01.011Z",
     "judgeModel": "claude-sonnet-5-6",
     "failCount": 1,
-    "rewriteCount": 1
+    "rewriteCount": 2
   }
 }

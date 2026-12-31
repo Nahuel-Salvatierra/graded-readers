@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter I (1/3)
+
+TEXT:
+Pudd'nhead Wins His Name
+
+"Tell the truth, or play your best card, but win the game." (From Pudd'nhead Wilson's Calendar.)
+
+This story takes place in the town of Dawson's Landing. It stands on the Missouri side of the Mississippi River, half a day's journey by steamboat below St. Louis.
+
+In 1830 it was a pleasant little group of simple wooden houses, one or two floors high. Their white walls were almost hidden by climbing roses and other flowering plants. Each of these pretty homes had a front garden with a white fence, full of marigolds, hollyhocks and other old-fashioned flowers. On the window-sills stood wooden boxes of moss-roses and clay pots of geraniums. The bright red geraniums stood out against the pink roses on the front of the house like an explosion of flame. When there was room for a cat beside the pots and boxes, the cat was there in sunny weather. She lay stretched out at full length, asleep and perfectly happy, with her furry belly to the sun and a paw curved over her nose. Then that house was complete. The cat was a sign to the world that the home was contented and peaceful, and this sign is never wrong. A home without a cat, and a well-fed, well-petted and properly respected cat, may perhaps be a perfect home, but how can it prove it?
+
+Along both sides of the streets, at the outer edge of the brick sidewalks, stood locust trees, with wooden boxes around their trunks to protect them. They gave shade in summer and a sweet smell in spring, when the flowers opened. The main street was one block back from the river and ran parallel with it. It was the only business street. It was six blocks long, and in each block two or three brick stores, three floors high, stood above groups of little wooden shops. Hanging signs creaked in the wind along the whole street. In Venice, a pole with coloured stripes beside the canals is the sign of a proud and ancient noble family. On the main street of Dawson's Landing, it was only the sign of the humble barber shop. On one important corner stood a tall, unpainted pole covered from top to bottom with tin pots, pans and cups. When the wind blew, this was the chief tin-seller's noisy way of telling the world that his shop was open for business.
+
+The clear waters of the great river washed the front of the little town. Behind, the town climbed a gentle slope, until its last houses lay scattered at the foot of the hills. The hills rose high around the town in a half-moon curve, covered with forest from bottom to top.
+
+Steamboats passed up and down about every hour. Those of the little Cairo and Memphis lines always stopped. The big Orleans boats stopped only when someone signalled to them, or to land passengers or goods. The same was true of the many "transients," boats that had no regular route. These came out of a dozen rivers, such as the Illinois, the Missouri, the Ohio, the Tennessee and the Red River, and they went in every direction. They carried every comfort or necessary thing that the people along the Mississippi could want. The river passed through nine climates, from the icy Falls of St. Anthony in the north down to burning hot New Orleans.
+
+Dawson's Landing was a slaveholding town. Behind it lay rich country where slaves did the work of producing grain and pork. The town was sleepy, comfortable and contented. It was fifty years old and was growing slowly. In fact, it was growing very slowly, but still it was growing.
+
+The chief citizen was York Leicester Driscoll, who was about forty years old and was judge of the county court. He was very proud of his old Virginian family, and he kept up its traditions in the way he received guests and in his rather formal, dignified manners. He was fine, just and generous. His only religion was to be a gentleman, a gentleman without any stain on his honour, and he was always faithful to it. The whole community respected, admired and loved him. He was well off, and was slowly becoming richer. He and his wife were very nearly happy, but not quite, because they had no children. As the years passed, their longing for a child had grown stronger and stronger, but this blessing never came, and was never going to come.
+
+The Judge's widowed sister, Mrs. Rachel Pratt, lived with the couple. She had no children either, and for that reason she was sad and nobody could comfort her. The two women were good, ordinary people. They did their duty, and their reward was a clear conscience and the approval of the community. They were Presbyterians, members of a strict Protestant church. The Judge was a free-thinker, a man who made up his own mind about religion.

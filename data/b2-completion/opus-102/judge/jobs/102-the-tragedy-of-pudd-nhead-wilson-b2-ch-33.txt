@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XI (4/6)
+
+TEXT:
+"Yes, that is your way of talking," said Angelo, "but I know you, and I don't believe you thought of yourself at all. I still keep the weapon that Luigi killed the man with, and I'll show it to you some time. That event makes it interesting, and its history before it came into Luigi's hands makes it more so. It was given to Luigi by a great Indian prince, the Gaikowar of Baroda, and it had been in his family for two or three centuries. It killed a good many disagreeable people who troubled that home at one time and another. It isn't much to look at, except that it isn't shaped like other knives. Here, I'll draw it for you." He took a sheet of paper and made a quick sketch. "There it is: a broad and murderous blade, with edges as sharp as a razor. The signs cut into it are the names of its long line of owners. I had Luigi's name added in Roman letters myself, with our family coat of arms, as you see. Notice what a curious handle it has. It is solid ivory, polished like a mirror, and four or five inches long. It is round, as thick as a large man's wrist, and the end is flat, for your thumb to rest on. You hold it with your thumb on the flat end, like this, and lift it high and strike downward. The Gaikowar showed us how it was done when he gave it to Luigi. Before that night was over Luigi had used the knife, and because of it the Gaikowar had one man fewer. The sheath, the cover for the blade, is beautifully decorated with very valuable jewels. You will find it more worth looking at than the knife itself, of course."
+
+Tom said to himself:
+
+"It's lucky I came here. I would have sold that knife for almost nothing; I supposed the jewels were glass."
+
+"But go on; don't stop," said Wilson. "Now we are curious to hear about the killing. Tell us about that."
+
+"Well, in short, the knife was to blame for everything. A native servant slipped into our room in the palace in the night. He meant to kill us and steal the knife, without a doubt because of the fortune in jewels on its sheath. Luigi had it under his pillow; we were in bed together. There was a weak night-light burning. I was asleep, but Luigi was awake, and he thought he saw a dim shape coming near the bed. He slipped the knife out of the sheath and was ready. There were no bedclothes to get in his way, for the weather was hot and we hadn't any. Suddenly the native rose at the bedside, and bent over me with his right hand lifted and a long knife in it, aimed at my throat. But Luigi seized his wrist, pulled him downward, and drove his own knife into the man's neck. That is the whole story."
+
+Wilson and Tom drew deep breaths. After some general talk about the tragedy, Pudd'nhead said, taking Tom's hand:
+
+"Now, Tom, it happens that I've never had a look at your palms. Perhaps you've got some doubtful little secrets that need... hel-lo!"
+
+Tom had pulled his hand away, and was looking very confused.
+
+"Why, he's blushing!" said Luigi.
+
+Tom gave him an ugly look, and said sharply:
+
+"Well, if I am, it isn't because I'm a murderer!" Luigi's dark face turned red, but before he could speak or move, Tom added in anxious haste, "Oh, I beg a thousand pardons. I didn't mean that; it was out before I thought, and I'm very, very sorry. You must forgive me!"
+
+Wilson came to the rescue, and calmed things down as well as he could. With the twins he succeeded completely, for they were less troubled by the insult to Luigi than by the way Wilson's guest had shamed him with such bad manners. But he did not succeed so well with Tom, who had given the offence. Tom tried to seem at ease, and acted the part fairly well, but underneath he felt angry with all three witnesses of his behaviour. In fact, he was so annoyed at them for seeing it and noticing it that he almost forgot to be annoyed at himself for doing it in front of them. However, something soon happened which made him almost comfortable, and nearly friendly again. This was a little quarrel between the twins. It was not much of a quarrel, but still a quarrel, and before they got far with it they were clearly irritated with each other. Tom was delighted. He was so pleased, indeed, that he carefully did what he could to increase the irritation, while pretending to have more respectable reasons. With his help the fire grew very hot, and in another moment he might have had the happiness of seeing the flames. But there was a knock on the door, which annoyed him as much as it pleased Wilson. Wilson opened the door.

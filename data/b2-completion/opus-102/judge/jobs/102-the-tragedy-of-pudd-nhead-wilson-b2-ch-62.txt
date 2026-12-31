@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XX (2/4)
+
+TEXT:
+The public prosecutor stood up. He said that he had spoken with Judge Driscoll on the last day of the Judge's life. The Judge had told him that Wilson, the lawyer for the defense, had brought him a challenge to a duel from the man now accused of murder. The Judge had refused to fight a man who had confessed to being an assassin - "that is, on the field of honor." But he had added, in a meaningful way, that he would be ready for him elsewhere. Probably the accused man had been warned that he must kill or be killed the next time he met Judge Driscoll. If the lawyer for the defense accepted this statement, the prosecutor would not call him as a witness. Mr. Wilson said that he would not deny it. People in the room whispered, "It is getting worse and worse for Wilson's case."
+
+Mrs. Pratt said that she had heard no cry. She did not know what had woken her, unless it was the sound of quick footsteps coming towards the front door. She had jumped up and run out into the hall just as she was. She heard the footsteps rush up the front steps and then follow behind her as she ran to the sitting-room. There she found the accused men standing over her murdered brother. Here she could not go on, and she sobbed. The whole court was moved. Then she continued, and said that the people who came in behind her were Mr. Rogers and Mr. Buckstone.
+
+Wilson then questioned her. She said that the twins had declared that they were innocent. They said that they had been taking a walk, and had hurried to the house because they heard a cry for help. It was so loud and strong that they had heard it from quite far away. They had begged her and the two gentlemen to examine their hands and clothes. This was done, and no blood stains were found.
+
+Rogers and Buckstone then gave evidence that agreed with hers.
+
+Witnesses confirmed that the knife had been found. The court was shown the advertisement that described it in detail and offered a reward for it, and it was proved that the knife matched this description exactly. A few smaller details followed, and the State's case was finished.
+
+Wilson said that he had three witnesses, the Misses Clarkson. They would say that they had met a young woman with a veil over her face. She was leaving Judge Driscoll's property by the back gate, a few minutes after the cries for help were heard. He would also point out certain circumstantial evidence. In his opinion, all this would convince the court that one more person was involved in the crime and had not yet been found. In fairness to the twins, the trial ought to be stopped until that person was discovered. As it was late, he asked to wait until the next morning to question his three witnesses.
+
+The crowd poured out and went away in excited groups and pairs, discussing the day's events with great energy and interest. Everybody seemed to have had a satisfying and enjoyable day except the accused, their lawyer, and their friend, the old lady. These four were not cheerful, and they had no real hope.
+
+When Aunt Patsy left the twins, she tried to say good-night in a cheerful, hopeful voice, but she broke down before she could finish.
+
+Tom believed that he was perfectly safe. Even so, the serious opening of the trial had made him feel uneasy, because even the smallest alarm could trouble him. But once the court had seen how poor and weak Wilson's case was, he was comfortable again, and even delighted. He left the court-room feeling "sorry" for Wilson, in a mocking way.
+
+"The Clarksons met an unknown woman in the back lane," he said to himself. "That is his case! I'll give him a hundred years to find her - two hundred, if he likes. She is a woman who doesn't exist any longer, and the clothes that made her a woman have been burnt and the ashes thrown away. Oh, certainly, he'll find her easily enough!" This thought made him admire, for the hundredth time, the clever tricks that had protected him from being discovered, and even from being suspected.

@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter X (1/2)
+
+TEXT:
+The Nymph Revealed
+
+"Everyone says, 'How hard it is that we have to die.' It is a strange complaint to hear from people who have had to live." (From Pudd'nhead Wilson's Calendar.)
+
+"When you are angry, count to four; when you are very angry, swear." (From Pudd'nhead Wilson's Calendar.)
+
+Every now and then, after Tom went to bed, he woke suddenly, and his first thought was, "Oh, joy, it was all a dream!" Then he lay down heavily again with a groan, and whispered, "I am black! I am a black slave! Oh, I wish I was dead!"
+
+He woke at dawn and went through this horror once more, and then he decided to have nothing more to do with such treacherous sleep. He began to think, and his thoughts were bitter. They went something like this:
+
+"Why were black people and white people made? What crime did the first black man commit, before he was even created, that he should be cursed by his birth? And why is this awful difference made between white and black? How hard the black man's fate seems this morning! Yet until last night such a thought never entered my head."
+
+He sighed and groaned for an hour or more. Then "Chambers" came humbly in to say that breakfast was nearly ready. "Tom" turned deep red to see this aristocratic white youth bow down before him, a black man, and call him "Young Master." He said roughly:
+
+"Get out of my sight!" When the youth was gone, he murmured, "He has done me no harm, poor fellow, but I hate to look at him now, for he is Driscoll, the young gentleman, and I am a... oh, I wish I was dead!"
+
+When a great volcano explodes, as Krakatoa did a few years ago, with earthquakes, giant waves and clouds of dust, nobody can recognize the land around it. High places fall and low ones rise. Lakes appear in deserts, and deserts where there was green grass. The disaster that had come to Tom had changed his moral world in much the same way. Some things that he had looked down on were now ideals to him, and some of his old ideals had fallen low and lay in ruins.
+
+For days he wandered in lonely places, thinking, thinking, thinking, and trying to understand where he stood. It was new work for him. If he met a friend, he found that the habit of a lifetime had mysteriously disappeared: his arm hung loose, instead of reaching out by itself to shake hands. It was the "black slave" in him showing its humility, and he blushed and was ashamed. And the "black slave" in him was surprised when the white friend put out a hand to him. On the sidewalk, he found the "black slave" in him stepping aside, without meaning to, for a rough and lazy white man. Rowena was the dearest thing in the world to him, and he worshipped her in secret. But when she invited him in, the "black slave" in him made an awkward excuse, afraid to enter and sit as an equal with the dreaded white people. The "black slave" in him went hiding here and there, and imagined that it saw suspicion, and perhaps discovery, in every face, voice and movement. Tom's behaviour was so strange and so unlike him that people noticed it, and turned to look after him when he had passed. He could not help looking back, and when he saw that puzzled expression on a person's face, he felt sick and got out of sight as fast as he could. Soon he felt like a hunted man, and looked like one, and he fled to the lonely hilltops. He said to himself that the curse of Ham was upon him, the Bible curse that was said to have made black people slaves.
+
+He dreaded his meals. The "black slave" in him was ashamed to sit at the white people's table, and was afraid all the time of being discovered. Once Judge Driscoll said, "What's the matter with you? You look as humble as a black slave." Then Tom felt as secret murderers are said to feel when someone points and says, "You are the man!" He said that he was not well, and left the table.
+
+The loving care of his supposed "aunt" had become a terror to him, and he avoided it.
+
+And all the time, hatred of his supposed "uncle" was steadily growing in his heart. He said to himself, "He is white, and I am his property, his goods, and he can sell me, just as he could sell his dog."
+
+For as much as a week after this, Tom imagined that his character had changed very deeply. But that was because he did not know himself.

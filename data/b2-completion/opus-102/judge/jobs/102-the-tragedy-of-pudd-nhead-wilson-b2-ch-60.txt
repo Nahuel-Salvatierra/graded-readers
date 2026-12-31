@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIX (4/4)
+
+TEXT:
+The mysterious girl! The girl was a great problem for Wilson. If the motive had been robbery, the girl might be the answer. But there wasn't any girl who would want to take this old man's life for revenge. He had no quarrels with girls; he was a gentleman.
+
+Wilson had perfect copies of the finger marks on the knife handle. Among his glass records he also had a great collection of fingerprints of women and girls, made during the last fifteen or eighteen years. But he searched them without success. However he tested them, none of them matched the prints on the knife.
+
+The presence of the knife at the scene of the murder worried Wilson. A week before, he had almost admitted to himself that he believed Luigi had owned such a knife, and that he still owned it, although he pretended that it had been stolen. And now here was the knife, and with it the twins. Half the town had said the twins were lying when they claimed that they had lost their knife. Now these people were joyful, and said, "I told you so!"
+
+If their fingerprints had been on the handle... But it was useless to think any more about that. The fingerprints on the handle were not theirs; he knew that perfectly well.
+
+Wilson refused to suspect Tom. First, Tom couldn't murder anybody; he did not have enough character. Secondly, if he could murder a person, he wouldn't choose his nearest relative, a man who loved him blindly and gave him everything. Thirdly, it was against his own interest. While the uncle lived, Tom was sure of free support and a chance to have the destroyed will made again, but with the uncle gone, that chance was gone too. It was true that the will really had been made again, as people now discovered. But Tom could not have known this, or he would have spoken of it, in his usual talkative, open way. Finally, Tom was in St. Louis when the murder was done, and got the news from the morning papers, as his telegram to his aunt showed. These ideas were vague feelings rather than clear thoughts, for Wilson would have laughed at the idea of seriously connecting Tom with the murder.
+
+Wilson thought that the twins' case was desperate, in fact almost hopeless. If no partner in the crime was found, he argued, an enlightened Missouri jury would certainly hang them. If a partner was found, that would not improve matters, but would simply give the sheriff one more person to hang. Nothing could save the twins but the discovery of a person who had done the murder alone and for his own reasons, and this looked quite impossible. Still, he must look for the person who made the fingerprints. The twins might have no case with him, but they certainly would have none without him.
+
+So Wilson wandered about, thinking, thinking, guessing, guessing, day and night, and getting nowhere. Whenever he met a girl or a woman he did not know, he found some excuse to get her fingerprints. And they always cost him a sigh when he got home, for they never matched the finger marks on the knife handle.
+
+As for the mysterious girl, Tom swore he knew no such girl, and did not remember ever seeing a girl in a dress like the one Wilson described. He admitted that he did not always lock his room, and that sometimes the servants forgot to lock the house doors. Still, in his opinion the girl must have made only a few visits, or she would have been discovered. Wilson tried to connect her with the series of thefts in the town. He thought she might have been the old woman's partner, or even the thief herself, disguised as an old woman. Tom seemed struck by this, and also much interested. He said he would keep a sharp eye out for this person or persons, although he was afraid that she or they would be too smart to come again into a town where everybody would now be on the watch for a long time.
+
+Everybody pitied Tom, because he looked so quiet and sorrowful, and seemed to feel his great loss so deeply. He was playing a part, but it was not all a part. The picture of his so-called uncle, as he had last seen him, often came before him in the dark when he was awake, and again in his dreams when he was asleep. He wouldn't go into the room where the tragedy had happened. This charmed the loving Mrs. Pratt. She realized now, "as she had never done before", she said, what a sensitive and delicate nature her darling had, and how he adored his poor uncle.

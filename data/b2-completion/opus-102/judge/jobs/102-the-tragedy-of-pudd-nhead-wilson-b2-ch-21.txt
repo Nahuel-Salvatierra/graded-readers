@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VII
+
+TEXT:
+"One of the most striking differences between a cat and a lie is that a cat has only nine lives." (From Pudd'nhead Wilson's Calendar.)
+
+The visitors did not want to leave. They went off slowly toward their homes, chatting in a lively way, and all agreed that Dawson's Landing would not see another day like this for a very long time. During the reception, the twins had accepted several invitations. They had also offered to play some duets at a show given by local amateurs to raise money for charity. Society was eager to welcome them. Judge Driscoll had the good luck to get them for a drive at once, and to be the first to show them in public. They got into his carriage with him and were driven down the main street, while everybody rushed to the windows and sidewalks to see.
+
+The Judge showed the strangers the new graveyard, the jail, and the house of the richest man. He showed them the Freemasons' hall, the Methodist church, the Presbyterian church, and the place where the Baptist church was going to be when they got some money to build it. He showed them the town hall and the slaughterhouse. He called out the volunteer fire company in uniform and had them put out an imaginary fire. Then he let the twins examine the guns of the militia, the town's part-time soldiers. He talked about all these wonders with endless enthusiasm, and seemed very well satisfied with the answers he got. The twins admired his admiration and paid him back as well as they could. They could have done better if they had not already had some fifteen or sixteen hundred thousand experiences of this sort in various countries, which made it a little less new.
+
+The Judge did everything he could to give them a good time, and if anything was missing, it was not his fault. He told them a good many funny stories and always forgot the point. But they were always able to supply it, for these stories were very old, and the twins had heard them many times before. He told them all about his various honors, how he had held this or that important or well-paid position, had once been in the state legislature, and was now president of the Society of Free-thinkers. He said the society had existed for four years, already had two members, and was firmly established. He would call for the brothers in the evening if they would like to attend a meeting.
+
+So he called for them, and on the way he told them all about Pudd'nhead Wilson, so that they would have a good opinion of him in advance and be ready to like him. This plan succeeded. Later, Wilson made their good opinion even stronger. He proposed that, out of politeness to the strangers, they should put aside the usual topics and spend the hour in ordinary conversation and in becoming friends. This proposal was put to a vote and accepted.
+
+The hour passed quickly in lively talk, and when it ended, the lonely and neglected Wilson had two more friends than when it began. The twins had another engagement first, but he invited them to visit him at his home after it, and they accepted with pleasure.
+
+Toward the middle of the evening they were on the road to his house. Pudd'nhead was at home waiting for them, and he was passing the time by puzzling over something he had noticed that morning. He had happened to get up very early, at dawn, in fact. He crossed the hall which divided his cottage through the center, and went into a room to get something. The window of that room had no curtains, for nobody had used that side of the house for a long time. Through this window he saw something which surprised and interested him. It was a young woman, in a place where no young woman belonged. She was in Judge Driscoll's house, in the bedroom over the Judge's private study or sitting room. This was young Tom Driscoll's bedroom. The only people who belonged in the house were Tom, the Judge, the Judge's widowed sister Mrs. Pratt, and three black servants. Who, then, could this young lady be?
+
+The two houses were separated by an ordinary yard, with a low fence running through the middle of it from the street in front to the lane behind. The distance was not great, and Wilson could see the girl very well, for the window and its shades were up. She had on a neat summer dress with broad pink and white stripes, and a bonnet with a pink veil. She seemed to be practicing steps, ways of walking and positions of the body. She was doing it gracefully, and was completely absorbed in her work. Who could she be, and how did she come to be in young Tom Driscoll's room?
+
+Wilson had quickly chosen a place where he could watch the girl without much risk of being seen. He stayed there, hoping she would raise her veil and show her face, but she disappointed him. After about twenty minutes she disappeared, and although he stayed at his post for another half hour, she did not come back.
+
+Toward noon he called at the Judge's house and talked with Mrs. Pratt about the great event of the day, the reception for the famous foreigners at Aunt Patsy Cooper's. He asked after her nephew Tom. She said that he was on his way home, and that she expected him a little before night. She added that she and the Judge were pleased to see from his letters that he was behaving very nicely and respectably. At this, Wilson privately winked to himself. He did not ask if there was somebody new in the house. But he asked questions that would have brought helpful answers if Mrs. Pratt had known anything about it. So he went away sure that he knew of things going on in her house which she herself did not know.
+
+He was now waiting for the twins, and still puzzling over who that girl might be, and how she happened to be in that young fellow's room at dawn.

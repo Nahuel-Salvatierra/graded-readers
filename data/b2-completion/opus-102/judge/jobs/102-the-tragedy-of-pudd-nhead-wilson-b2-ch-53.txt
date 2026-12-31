@@ -1,0 +1,35 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XVIII (2/5)
+
+TEXT:
+This feeling was written fiercely in his face, and Roxana saw it, because at that moment a white flash of lightning turned the dark room into bright day. She was pleased, pleased and grateful. Did not that expression show that her child could grieve for his mother's wrongs and feel anger toward those who had hurt her? She had been doubting this. But her flash of happiness was only a flash. It went out again and left her spirit dark, for she said to herself, "He sold me down the river. He can't feel for a person long. This will pass and go." Then she took up her story again.
+
+"About ten days ago I was saying to myself that I couldn't last many more weeks, I was so worn out with the awful work and the whippings, and so sad and miserable. And I didn't care any more, either. Life wasn't worth anything to me if I had to go on like that. Well, when a person feels like that, what does she care what she does?
+
+"There was a sickly little black girl, about ten years old, who was good to me. She had no mammy, poor thing, and I loved her and she loved me. She came out where I was working with a roasted potato, and tried to pass it to me secretly. She was robbing herself, you see, because she knew the overseer didn't give me enough to eat. He caught her at it, and hit her across the back with his stick, which was as thick as a broom handle. She dropped to the ground screaming, and twisted about in the dust like an injured spider. I couldn't stand it. All the hell-fire that was ever in my heart flamed up, and I pulled the stick out of his hand and knocked him flat. He lay there groaning and cursing, and out of his head, and the slaves were scared to death. They gathered round him to help him, and I jumped on his horse and rode for the river as fast as I could go.
+
+"I knew what they would do to me. As soon as he got well he would start to work me to death, if master let him. And if they didn't do that, they'd sell me further down the river, and that's the same thing. So I meant to drown myself and get out of my troubles. It was getting towards dark. I was at the river in two minutes. Then I saw a canoe, and I thought there was no use drowning myself until I had to. So I tied the horse at the edge of the woods and pushed off down the river. I kept close under the shelter of the high bank and prayed for the dark to come quickly.
+
+"I had a very good start, because the big house was three miles back from the river. There were only the work mules to ride there on, and only slaves to ride them, and they weren't going to hurry. They'd give me all the chance they could. Before anyone could go to the house and back it would be long past dark. They couldn't track the horse and find out which way I went until morning, and the slaves would tell them all the lies they could about it.
+
+"Well, the dark came, and I went on speeding down the river. I paddled more than two hours, and then I wasn't worried any more. So I stopped paddling and floated down with the current, making plans for what to do if I didn't have to drown myself. Then, a little past midnight, as I guessed, when I had come fifteen or twenty miles, I saw the lights of a steamboat lying at the bank, where there was no town and no woodyard. Pretty soon I saw the shape of the chimney tops against the stars, and then, good gracious me, I almost jumped out of my skin for joy! It was the Grand Mogul. I was a chambermaid on her for eight seasons, on the Cincinnati and New Orleans route.
+
+"I slid along past her. I didn't see anybody moving, but I heard hammering in the engine room, and then I knew that some of the machinery was broken. I got ashore below the boat, let the canoe go, and went up along the bank. There was just one plank out, and I stepped on board. It was terribly hot, and the boat's workmen were lying about asleep on the front deck. The second mate, Jim Bangs, was sitting there on a post with his head down, asleep, because that's the way the second mate keeps the captain's watch! And the old watchman, Billy Hatch, was nodding on the stairs. I knew them all, and, Lord, they did look good!
+
+"I said to myself, I wish old master would come along now and try to take me. Bless your heart, I'm among friends, I am. So I walked right along among them, up to the upper deck, and all the way back to the ladies' cabin. I sat down outside it in the same chair that I'd sat in almost a hundred million times. And it was just like being home again, I tell you!"

@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIX (1/4)
+
+TEXT:
+The Prophecy Comes True
+
+"Few things are harder to bear than the annoyance of a good example." (From Pudd'nhead Wilson's Calendar.)
+
+"It would not be best for us all to think alike; it is difference of opinion that makes horse races." (From Pudd'nhead Wilson's Calendar.)
+
+Dawson's Landing was comfortably finishing its time of dull rest and waiting patiently for the duel. Count Luigi was waiting too, but not patiently, people said. Sunday came, and Luigi insisted on sending his challenge. Wilson carried it. Judge Driscoll refused to fight with a murderer. "That is," he added with special meaning, "on the field of honor."
+
+Elsewhere, of course, he would be ready. Wilson tried to change his mind. If the Judge had been present himself when Angelo told how Luigi had killed a man, he said, he would not have thought the act dishonourable to Luigi. But the stubborn old man would not be moved.
+
+Wilson went back to Luigi and reported that he had failed. Luigi was furious. The old gentleman was not at all stupid, he said, so how could he value the evidence and guesses of his worthless nephew more than Wilson's? But Wilson laughed and said:
+
+"That is quite simple; it is easy to explain. I am not his doll, his baby, his blind love. His nephew is. The Judge and his late wife never had any children, and they were past middle age when this treasure fell into their lap. We must make allowances for a parent's instinct that has been starving for twenty-five or thirty years. By that time it is mad with hunger, and will be entirely satisfied with anything that comes along. It has lost its sense of taste, and can't tell a bad fish from a good one.
+
+"When a devil is born to a young couple, they can more or less see before long that he is a devil. But a devil adopted by an old couple is an angel to them, and remains one, whatever happens. Tom is this old man's angel, and the Judge loves him blindly. Tom can persuade him into things which other people can't. I don't mean all things, but a good many, and one kind especially: things that make the old man like or dislike a person. The old man liked both of you. Tom began to hate you. That was enough; it turned the old man around at once. The oldest and strongest friendship must fall when one of these late-adopted darlings throws a brick at it."
+
+"It's a curious philosophy," said Luigi.
+
+"It isn't a philosophy at all, it's a fact. And there is something sad and beautiful about it, too. I think there is nothing sadder than to see one of these poor old childless couples giving their hearts to a collection of worthless, noisy little dogs. Then they add some cursing, screaming parrots, and a macaw with a voice like a donkey. Next come a couple of hundred screeching songbirds, and soon some smelly guinea pigs and rabbits, and a howling crowd of cats. Without understanding it, they are trying to make, out of cheap metal, so to speak, something to take the place of the golden treasure that Nature refused them: a child.
+
+"But I am wandering from the subject. The unwritten law of this region requires you to kill Judge Driscoll as soon as you see him. He and the town will expect that kindness from you, though of course your own death by his bullet will do just as well. Look out for him! Are you ready? I mean, are you armed?"
+
+"Yes, he shall have his chance. If he attacks me I will respond."
+
+As Wilson was leaving, he said:
+
+"The Judge is still a little tired from his campaign work, and will not get out for a day or so. But when he does get out, you must be on your guard."
+
+About eleven at night the twins went out for exercise, and started on a long walk in the weak, clouded moonlight.
+
+Tom Driscoll had landed at Hackett's Store, two miles below Dawson's, just about half an hour earlier. He was the only passenger for that lonely spot. He had walked up the shore road and entered Judge Driscoll's house without meeting anyone, either on the road or under the roof.

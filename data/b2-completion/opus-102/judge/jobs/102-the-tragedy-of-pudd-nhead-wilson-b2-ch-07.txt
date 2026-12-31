@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter II (3/4)
+
+TEXT:
+Wilson stepped to the window to watch the two fighters, for he could not work while they went on talking. Over on the empty land was Jasper, who was young, very black and magnificently built. He was sitting on a wheelbarrow in the burning sun. He was supposed to be at work, but in fact he was only preparing for it by taking an hour's rest before he began.
+
+In front of Wilson's porch stood Roxy with a baby-wagon made by hand in the town. In it sat the two babies in her care, one at each end, facing each other. From Roxy's way of speaking, a stranger would have expected her to be black, but she was not. Only one-sixteenth of her was black, and that sixteenth did not show. She was tall and grand, she stood like a statue, and all her movements had a noble grace. Her skin was very fair, and her cheeks were pink with good health. Her face was full of character, and her eyes were brown and soft. She also had a lot of fine, soft brown hair, but nobody could see it, because she wore a checked handkerchief tied around her head. Her face was well-shaped, intelligent and attractive, even beautiful. Among her own people she had an easy, independent manner, and she was proud and cheeky too. But of course she was meek and humble enough where there were white people.
+
+In every way that could be seen, Roxy was as white as anybody. But the one-sixteenth of her that was black outvoted the other fifteen parts and made her a black woman. She was a slave, and could be sold as one. Her child was thirty-one parts white and one part black, and he, too, was a slave. By a fiction of law and custom, he was black. He had blue eyes and fair curls like his white companion. The white child's father had little to do with the children, but even he could tell them apart by their clothes. The white baby wore soft, fine cotton with frills, and a coral necklace. The other wore only a rough linen shirt that hardly reached his knees, and no jewellery.
+
+The white child's name was Thomas à Becket Driscoll. The other's name was Valet de Chambre. He had no family name, because slaves did not have that privilege. Roxana had heard the phrase "valet de chambre," which is French for a gentleman's servant, somewhere. She liked its fine sound, and as she supposed it was a name, she had given it to her darling. Of course, it was soon shortened to "Chambers."
+
+Wilson knew Roxy by sight. When the battle of wit began to slow down, he stepped outside to collect a record or two. Jasper saw that he was being watched, and at once began to work with great energy. Wilson looked at the children and asked:
+
+"How old are they, Roxy?"
+
+"Both the same age, sir. Five months. They were born on the first of February."
+
+"They're handsome little fellows. One's just as handsome as the other, too."
+
+A delighted smile showed the girl's white teeth, and she said:
+
+"Bless you, Mr. Wilson, it's very nice of you to say that, because one of them is only a slave. He's a very fine little slave, I always say, but that's because he's mine, of course."
+
+"How do you tell them apart, Roxy, when they haven't any clothes on?"
+
+Roxy gave a laugh as big as she was, and said:
+
+"Oh, I can tell them apart, Mr. Wilson, but I bet Master Percy couldn't, not even to save his life."
+
+Wilson chatted for a while. Soon he took Roxy's finger marks for his collection, right hand and left, on two of his glass strips, and wrote her name and the date on them. Then he took the "records" of both children, and named and dated them also.
+
+Two months later, on the 3rd of September, he took the finger marks of all three again. He liked to have a "series" of each child: two or three sets taken during childhood, and then others every few years.
+
+The next day, the 4th of September, something happened that affected Roxana deeply. Mr. Driscoll missed another small sum of money. In other words, this was not new. In fact, it had happened three times before, and his patience was finished. He was a fairly kind man towards slaves and other animals, and an extremely kind man towards people of his own race who did wrong. But he could not bear theft, and clearly there was a thief in his house. The thief had to be one of his slaves, and he had to act firmly. He called his servants before him. There were three of them besides Roxy: a man, a woman, and a boy of twelve. They were not related. Mr. Driscoll said:
+
+"You have all been warned before, and it has done no good. This time I will teach you a lesson. I will sell the thief. Which of you is the guilty one?"

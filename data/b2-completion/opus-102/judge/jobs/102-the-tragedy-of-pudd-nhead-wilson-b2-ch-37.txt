@@ -1,0 +1,75 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XII (2/3)
+
+TEXT:
+"I'm very sorry I did it now, Mr. Howard, and I wouldn't have done it if I had thought. But it isn't a lie; it's perfectly true, just as I told him."
+
+He rowed away. Soon the old Judge came out of his faint and looked up sadly into the kind face that was bent over him.
+
+"Say it isn't true, Pembroke; tell me it isn't true!" he said in a weak voice.
+
+There was nothing weak in the deep, strong voice that answered:
+
+"You know it's a lie as well as I do, old friend. He is of the best blood of Old Virginia."
+
+"God bless you for saying it!" said the old gentleman, with deep feeling. "Ah, Pembroke, it was such a blow!"
+
+Howard stayed with his friend, saw him home, and entered the house with him. It was dark, and past supper time, but the Judge was not thinking of supper. He was eager to hear Tom himself say that it was a lie, and just as eager for Howard to hear it too. Tom was sent for, and he came immediately. He was bruised and walked badly, and did not look happy. His uncle made him sit down, and said:
+
+"We have been hearing about your adventure, Tom, with a fine big lie added to it as decoration. Now crush that lie to dust! What have you done about it? How does the matter stand?"
+
+Tom answered innocently, "It doesn't stand at all; it's all over. I took him to court and beat him. Pudd'nhead Wilson defended him. It was the first case he ever had, and he lost it. The judge fined the miserable dog five dollars for the attack."
+
+Howard and the Judge had jumped to their feet at the first sentence, though neither knew why. Then they stood looking blankly at each other. After a moment Howard sat sadly down without saying anything. The Judge's anger began to burn, and he burst out:
+
+"You dog! You dirt! You rat! Do you mean to tell me that a man of my blood has been struck and has crawled to a court of law about it? Answer me!"
+
+Tom's head dropped, and his silence was answer enough. His uncle stared at him with a mixture of amazement, shame and disbelief that was sad to see. At last he said:
+
+"Which of the twins was it?"
+
+"Count Luigi."
+
+"You have challenged him to a duel?"
+
+"N-no," said Tom unsteadily, turning pale.
+
+"You will challenge him tonight. Howard will carry the message."
+
+Tom began to feel sick, and to show it. He turned his hat round and round in his hand, and his uncle looked at him more and more darkly as the heavy seconds passed. Then at last he began to speak, in a broken and pitiful way:
+
+"Oh, please don't ask me to do it, uncle! He is a murderous devil. I never could... I... I'm afraid of him!"
+
+Old Driscoll's mouth opened and closed three times before he could make it work. Then he shouted:
+
+"A coward in my family! A Driscoll a coward! Oh, what have I done to deserve this shame!" He walked unsteadily to his desk in the corner, repeating those words again and again in a heartbreaking voice. He took a paper out of a drawer and slowly tore it up, dropping the bits without noticing as he walked up and down the room, still full of grief. At last he said:
+
+"There it is, in pieces once more: my will. Once more you have forced me to leave you nothing, you worthless son of a most noble father! Get out of my sight! Go, before I spit on you!"
+
+The young man did not wait. Then the Judge turned to Howard:
+
+"You will be my second, old friend, and stand by me in the duel?"
+
+"Of course."
+
+"There is pen and paper. Write the challenge, and lose no time."
+
+"The Count shall have it in his hands in fifteen minutes," said Howard.
+
+Tom's heart was very heavy. He had lost his appetite, along with his property and his self-respect. He went out the back way and wandered down the dark lane, full of grief. He wondered whether any good behaviour in the future, however careful, could win back his uncle's favour. Could it persuade him to write once more that generous will which had just been destroyed before his eyes? He finally decided that it could. He told himself that he had won this kind of victory once already, and what had been done once could be done again. He would put all his energy into the task and win once more, even if it was uncomfortable, and even if it limited his foolish, freedom-loving life.

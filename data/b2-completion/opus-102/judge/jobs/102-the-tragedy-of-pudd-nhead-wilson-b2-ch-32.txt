@@ -1,0 +1,67 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XI (3/6)
+
+TEXT:
+Wilson began to study Luigi's palm. He followed the life lines, heart lines, head lines and so on, and noted carefully how they joined the finer and more delicate lines that covered the hand like a spider's web. He felt the soft flesh at the base of the thumb, and noted its shape. He felt the side of the hand between the wrist and the base of the little finger, and noted its shape also. He examined the fingers with great care, observing their form, their size, and the way they lay when the hand was at rest. The three others watched all this with deep interest, their heads bent together over Luigi's palm, and nobody disturbed the silence with a word. Wilson now studied the palm closely once more, and began to tell what he saw.
+
+He described Luigi's character, his tastes, his dislikes, his habits, his ambitions and his odd ways. Sometimes what he said made Luigi uncomfortable and the others laugh, but both twins declared that the picture was skilfully drawn and correct.
+
+Next, Wilson began on Luigi's history. Now he went carefully and with some doubt. He moved his finger slowly along the great lines of the palm, and now and then stopped it at a "star" or some mark of that kind, and examined the area around it in detail. He announced one or two past events, Luigi confirmed that he was right, and the search went on. Soon Wilson looked up suddenly with a surprised expression.
+
+"Here is a record of something which you would perhaps not wish me to..."
+
+"Bring it out," said Luigi, good-naturedly. "I promise you it won't embarrass me."
+
+But Wilson still hesitated, and did not seem to know quite what to do. Then he said:
+
+"I think it is too delicate a matter to... to... I believe I would rather write it or whisper it to you, and let you decide for yourself whether you want it spoken aloud or not."
+
+"That will do," said Luigi. "Write it."
+
+Wilson wrote something on a piece of paper and handed it to Luigi, who read it to himself and said to Tom:
+
+"Unfold your paper and read it, Mr. Driscoll."
+
+Tom read:
+
+"It was prophesied that I would kill a man. It came true before the year was out."
+
+Tom added, "Great Scott!"
+
+Luigi handed Wilson's paper to Tom, and said:
+
+"Now read this one."
+
+Tom read:
+
+"You have killed someone, but whether it was a man, woman or child, I cannot see."
+
+"Good heavens!" said Tom, astonished. "I never heard of anything like it! Why, a man's own hand is his deadliest enemy! Just think of that. A man's own hand keeps a record of the deepest and most dangerous secrets of his life, and is ready to betray him to any stranger with black magic who comes along. But why do you let a person look at your hand, with that awful thing printed on it?"
+
+"Oh," said Luigi calmly, "I don't mind it. I killed the man for good reasons, and I don't regret it."
+
+"What were the reasons?"
+
+"Well, he needed killing."
+
+"I'll tell you why he did it, since he won't say it himself," said Angelo, warmly. "He did it to save my life, that's what he did it for. So it was a noble act, and not a thing to be hidden in the dark."
+
+"So it was, so it was," said Wilson. "To do such a thing to save a brother's life is a great and fine action."
+
+"Now come," said Luigi, "it is very pleasant to hear you say these things. But if you look closely at the facts, they don't show unselfishness, or heroism, or a noble heart. You forget one detail. Suppose I hadn't saved Angelo's life, what would have become of mine? If I had let the man kill him, wouldn't he have killed me too? I saved my own life, you see."

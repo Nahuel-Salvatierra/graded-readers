@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XXI (6/6)
+
+TEXT:
+The false heir made a full confession and was sentenced to prison for life. But now a difficulty appeared. When Percy Driscoll died, his property was in such a bad state that it could pay only sixty per cent of his large debts, and the matter was settled at that rate. But now the creditors, the people to whom he had owed the money, came forward and complained. When the list of his property was made, the false heir had been left out by mistake. This mistake was not their fault in any way, and it had done them great wrong and cost them a great deal.
+
+They claimed, rightly, that "Tom" was their property by law, and had been so for eight years. They had already lost enough, because they had not had his services during that long time, and they should not have to lose anything more. If he had been handed over to them in the first place, they would have sold him, and he could not have murdered Judge Driscoll. Therefore he was not the one who had really committed the murder. The guilt lay with the mistaken list. Everybody saw that this was reasonable. Everybody agreed that if "Tom" were white and free, it would without question be right to punish him, for it would be no loss to anybody. But to lock up a valuable slave for life - that was quite another matter.
+
+As soon as the Governor understood the case, he pardoned Tom at once, and the creditors sold him down the river, to the harsh plantations of the South.
+
+Notes on This Edition
+
+1. Background. Welcome to Project Gutenberg's edition of Pudd'nhead Wilson. The Italian twins in this novel, Luigi and Angelo, were inspired by a real pair of Italian twins, Giacomo and Giovanni Battista Tocci. Their bodies were joined together, and they toured America in the 1890s.
+
+On June 7, 1892, Homer Plessy was arrested for sitting in a train car that was only for white people. One month later he defended his case before Judge John Howard Ferguson. Plessy was one-eighth black and could easily be taken for a white man. Four years later, in the famous case of Plessy vs. Ferguson, the Supreme Court accepted "Separate but Equal" laws and agreed with Judge Ferguson's decision in the local court. The events of 1892 happened while Twain was writing this story, and they changed the tale that he finally told.
+
+On October 14, 1892, Arthur Conan Doyle published The Adventures of Sherlock Holmes, a collection of short stories that sold very well. The stories had already appeared in The Strand Magazine, one each month, from July 1891 to June 1892. Holmes inspired Twain to add some scientific detective work to this story.
+
+2. Dialect. The speeches and conversations in the novel follow some general rules. Twain sometimes changed the spelling of a dialect word, and sometimes its sound, but the meaning seems to stay the same. The editor gives a table of these words. For example, "gwine" or "gwyne" means "going", "mo'" means "more", "dat" means "that", "dese" means "these", "wid" means "with", and "agin" means "against".
+
+This table helped the editor to decide on some of the changes below, which Twain did not approve in 1899. One curious point is that "there" is sometimes written "dere", but also "dah". In the same way, "they" is usually "dey", but in one case it is "deh".
+
+3. This version. Our version is based on the book published in Hartford in 1894, the first American edition of the novel in book form. A scanned copy can be found at Hathitrust. That book had spaces inside some short forms, such as "I 'll" and "could n't". We removed these spaces and do not mark the places. We also made a few other changes, and checked them against the 1899 version published by Harper & Brothers.
+
+4. Notes on the changes. The errors on Page 233 and Page 288 were not corrected in the 1899 book, so the reasons for changing them are given in the Detailed Notes. The other errors were corrected in the 1899 edition, probably with Twain's approval, so he himself really gave the reason for those changes. In the HTML version of this e-book, you can place your cursor over the faint silver dotted lines under a changed word to see the original text. The Detailed Notes describe these changes.
+
+5. Other versions. Please note that many printed versions of Pudd'nhead Wilson say that "spelling and usage have been brought into conformity with modern usage", which means that they have been made modern. Editors have felt free to change Twain's story in many ways.
+
+6. Detailed notes.

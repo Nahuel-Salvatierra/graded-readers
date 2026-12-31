@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XXI (6/6)
+
+TEXT:
+The false heir made a full confession and was sentenced to prison for life. But now a difficulty appeared. When Percy Driscoll died, his property was in such a bad state that it could pay only sixty per cent of his large debts, and the matter was settled at that rate. But now the creditors, the people to whom he had owed the money, came forward and complained. When the list of his property was made, the false heir had been left out by mistake. This mistake was not their fault in any way, and it had done them great wrong and cost them a great deal.
+
+They claimed, rightly, that "Tom" was their property by law, and had been so for eight years. They had already lost enough, because they had not had his services during that long time, and they should not have to lose anything more. If he had been handed over to them in the first place, they would have sold him, and he could not have murdered Judge Driscoll. Therefore he was not the one who had really committed the murder. The guilt lay with the mistaken list. Everybody saw that this was reasonable. Everybody agreed that if "Tom" were white and free, it would without question be right to punish him, for it would be no loss to anybody. But to lock up a valuable slave for life - that was quite another matter.
+
+As soon as the Governor understood the case, he pardoned Tom at once, and the creditors sold him down the river, to the harsh plantations of the South.
+
+Notes on This Edition
+
+The story ends here. The notes that follow were written by the modern editors, not by Mark Twain.
+
+Background. The Italian twins in this novel, Luigi and Angelo, were inspired by a real pair of Italian twins, Giacomo and Giovanni Battista Tocci. Their bodies were joined together, and they toured America in the 1890s.
+
+On June 7, 1892, while Twain was writing this story, Homer Plessy was arrested for sitting in a train car that was only for white people. He was one-eighth black, but he looked white. Four years later, in the famous case of Plessy vs. Ferguson, the Supreme Court accepted laws that kept black and white people "separate but equal". The events of 1892 changed the story that Twain finally told.
+
+In October of the same year, Arthur Conan Doyle published The Adventures of Sherlock Holmes, which sold very well. The stories had already appeared in The Strand Magazine, one each month. Holmes inspired Twain to add some scientific detective work to his novel.
+
+The characters' speech. Twain wrote the speech of many characters as it sounded, and he did not always spell a word in the same way. For example, he wrote "gwine" for "going", "dat" for "that" and "wid" for "with".
+
+This version. This edition follows the first American book, published in Hartford in 1894. The editors corrected a few printing mistakes, and they compared their corrections with the edition of 1899. Many other printed versions have changed Twain's spelling and words to make them more modern.

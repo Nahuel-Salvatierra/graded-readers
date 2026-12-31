@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter III (1/3)
+
+TEXT:
+Roxy Plays a Shrewd Trick
+
+"Anyone who has lived long enough to find out what life is knows how much we owe to Adam, the first person to do our race a great kindness. He brought death into the world." (From Pudd'nhead Wilson's Calendar.)
+
+Percy Driscoll slept well on the night he saved his house slaves from going down the river, but Roxy did not sleep at all. A deep terror had taken hold of her. Her child could grow up and be sold down the river! The thought drove her mad with horror. If she fell asleep for a moment, the next moment she was on her feet, running to her child's cradle to see if he was still there. Then she would hold him to her heart and cover him with wild kisses, moaning and crying, "They won't do it, oh, they won't! Your poor mother will kill you first!"
+
+Once, when she was putting him back in his cradle, the other child moved in his sleep and caught her attention. She went and stood over him for a long time, talking to herself:
+
+"What has my poor baby done, that he couldn't have your luck? He hasn't done anything. God was good to you, so why wasn't he good to him? They can't sell you down the river. I hate your father. He has no heart, not for black people, anyway. I hate him, and I could kill him!" She paused for a while, thinking. Then she broke into wild sobs again and turned away, saying, "Oh, I have to kill my child, there's no other way. Killing the master wouldn't save my child from going down the river. Oh, I have to do it. Your poor mother has to kill you to save you, honey." She pulled her baby to her breast and covered him with kisses. "Mother has to kill you. How can I do it! But your mother isn't going to leave you. No, no. There, don't cry. She's going with you. She's going to kill herself too. Come along, honey, come along with mother. We're going to jump in the river, and then the troubles of this world are all over. They don't sell poor slaves down the river in the next world."
+
+She started towards the door, singing softly to quiet the child. Halfway there she suddenly stopped. She had seen her new Sunday dress. It was a cheap cotton thing, a fire of loud colours and wild patterns. She looked at it with longing.
+
+"I've never worn it yet," she said, "and it's just lovely." Then she nodded, for a pleasant idea had come to her, and added, "No, I'm not going to be pulled out of the river, with everybody looking at me, in this miserable old rough dress."
+
+She put down the child and changed her clothes. She looked in the mirror and was astonished at her own beauty. She decided to make herself perfect for her death. She took off her head-handkerchief and arranged her thick, shining hair "like white people." She added some bits of very bright ribbon and a bunch of terrible artificial flowers. Finally she threw over her shoulders a soft, light scarf of blazing red, called a "cloud" in those days. Then she was ready for the grave.
+
+She picked up her baby once more. But then she noticed his miserably short, grey shirt of rough linen. It looked so poor beside her own fiery splendour that her mother's heart was touched, and she was ashamed.
+
+"No, darling, mother isn't going to treat you like that. The angels are going to admire you just as much as they admire your mother. I'm not going to have them putting their hands up in front of their eyes and saying to David and Goliath and those other prophets, 'That child isn't properly dressed for this place.'"
+
+By this time she had taken off the shirt. Now she dressed the naked little creature in one of Thomas à Becket's long, snow-white baby-gowns, with its bright blue bows and pretty frills.
+
+"There, now you're ready." She sat the child up in a chair and stood back to look at him. At once her eyes grew wide with astonishment and admiration. She clapped her hands and cried, "Why, that beats everything! I never knew you were so lovely. Master Tommy isn't a bit prettier, not a single bit."
+
+She stepped over and looked at the other baby. She looked back at her own, and then once more at the heir of the house. Now a strange light came into her eyes, and in a moment she was lost in thought. She seemed to be in a trance. When she came out of it she said quietly, "When I was washing them in the tub yesterday, his own father asked me which of them was his."
+
+She began to move about like someone in a dream. She undressed Thomas à Becket, taking everything off him, and put the rough linen shirt on him. She put his coral necklace on her own child's neck. Then she placed the children side by side, looked at them long and seriously, and said:
+
+"Now who would believe that clothes could do a thing like that? I swear, it's all I can do to tell one from the other, so how could his father?"
+
+She put her own baby in Tommy's elegant cradle and said:

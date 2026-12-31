@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter II (4/4)
+
+TEXT:
+They all trembled at the threat, for they had a good home here, and a new one would probably be worse. They all denied it. None of them had stolen anything, or at least no money. Perhaps they had taken a little sugar, or cake, or honey, or something that "Master Percy wouldn't mind or miss," but never a cent of money. They defended themselves with fine words, but Mr. Driscoll was not moved. He answered each of them with a stern "Name the thief!"
+
+The truth was that all were guilty except Roxana. She suspected the others, but she did not know that they were guilty. She was horrified to think how near she had come to being guilty herself. She had been saved just in time by a revival, a series of exciting religious meetings, at the black Methodist Church two weeks before. There she "got religion." The very next day, while her new way of life was still fresh and she was proud of being pure, her master left a couple of dollars on his desk. She found this temptation while she was dusting the room. She looked at the money for a while with growing anger, and then she burst out:
+
+"Damn that revival! I wish it had been put off till tomorrow!"
+
+Then she covered the money with a book, and another of the kitchen servants got it. She made this sacrifice as a matter of religious good manners. It was necessary just now, but it must certainly not become a habit. No, in a week or two her religion would become less strict, and she would be reasonable again. Then the next two dollars left out in the cold would find someone to comfort them, and she could name that person.
+
+Was she bad? Was she worse than most of her race? No. They did not have a fair chance in the battle of life, and they thought it no sin to take advantage of the enemy, as soldiers do, in a small way. In a small way, but not in a large one. They took food from the kitchen whenever they got a chance. They also took a brass thimble, a packet of needles, a silver spoon, a dollar bill, small pieces of clothing, or anything else of little value. They were so far from thinking this a sin that they would go to church with the stolen things in their pockets, and shout and pray the loudest and most sincerely of all.
+
+A farm's meat-house had to be kept firmly locked. Even the black deacon, a church officer, could not resist a ham when God showed him, in a dream or in some other way, where one was hanging, lonely and longing for someone to love it. But with a hundred hams in front of him, the deacon would not take two, or at least not on the same night. On icy nights, a kind black thief would warm the end of a board and put it under the cold feet of chickens sleeping in a tree. A sleepy hen would step onto the comfortable board, softly clucking her thanks, and the thief would drop her into his bag, and later into his stomach. The man he took this small thing from robbed him every day of a treasure beyond price: his freedom. So he was perfectly sure that God would not remember this as a sin against him on the Last Great Day.
+
+"Name the thief!"
+
+Mr. Driscoll had now said it for the fourth time, and always in the same hard voice. Now he added these terrible words:
+
+"I give you one minute." He took out his watch. "If you have not confessed at the end of that time, I will not only sell all four of you, but I will sell you down the river!"
+
+This was the same as sending them to hell! No black person in Missouri doubted it. Roxy almost fell, and the colour left her face. The others dropped to their knees as if they had been shot. Tears poured from their eyes, they raised their hands to beg, and three answers came at the same moment:
+
+"I did it!"
+
+"I did it!"
+
+"I did it! Have mercy, master! Lord have mercy on us poor slaves!"
+
+"Very good," said the master, putting away his watch. "I will sell you here, though you don't deserve it. You ought to be sold down the river."
+
+Wild with gratitude, the guilty ones threw themselves flat on the ground and kissed his feet. They declared that they would never forget his goodness, and never stop praying for him as long as they lived. They were sincere, for like a god he had stretched out his mighty hand and closed the gates of hell against them. He himself knew that he had done a noble and generous thing, and he was privately very pleased with his own goodness. That night he wrote the event down in his diary, so that his son might read it in later years, and be moved by it to do gentle and humane things himself.

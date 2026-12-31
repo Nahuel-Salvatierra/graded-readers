@@ -1,0 +1,35 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IV (2/4)
+
+TEXT:
+When they were babies, Tom hit and scratched Chambers and nobody stopped him. Chambers learned early that it was much better for him to bear it meekly than to show anger. A few times Tom's cruelty drove him so far that he fought back, and he paid dearly for it. It was not Roxy who made him pay. If she ever did more than scold him sharply for "forgetting who his young master was," she only slapped him on the ear. No, it was Percy Driscoll. He told Chambers that he had no right to lift his hand against his little master, whatever the reason. Chambers broke this rule three times. Three times he was severely beaten with a cane by the man who was his father and didn't know it. After that he took Tom's cruelties humbly, and tried no more experiments.
+
+Outside the house the two boys were together all through their boyhood. Chambers was strong for his age, and a good fighter. He was strong because he ate simple food and worked hard about the house. He was a good fighter because Tom gave him plenty of practice, on white boys whom Tom hated and feared. Chambers was his bodyguard every day on the way to and from school, and he was there at playtime to protect him. In time he became so famous as a fighter that Tom could have changed clothes with him and "ridden in peace," like Sir Kay in the old story, who was safe because he wore Sir Launcelot's armour.
+
+He was good at games of skill, too. Tom gave him marbles to play with, and then took away everything he won. In winter Chambers was there in Tom's old clothes. His red mittens were "holy," his shoes were "holy," and his trousers were "holy" at the knees and seat, for all of them were full of holes. He pulled a sled up the hill so that Tom, warmly dressed, could ride down on it, but he never got a ride himself. He built snowmen and snow forts under Tom's orders. He was Tom's patient target when Tom wanted to throw snowballs, but the target couldn't throw any back. Chambers carried Tom's skates to the river and fastened them on him. Then he ran about after him on the ice, in case he was needed, but nobody ever asked him to try the skates himself.
+
+In summer the favourite sport of the boys of Dawson's Landing was to steal apples, peaches and melons from the farmers' fruit-wagons. They liked it mainly for the risk, because the farmer might break their heads with the handle of his whip. Tom was a famous expert at these thefts, but he used another person's hands. Chambers did the stealing for him, and got the peach stones, the apple cores and the melon skins as his share.
+
+Tom always made Chambers go swimming with him and stay near to protect him. When Tom had had enough, he would slip out of the water and tie knots in Chambers's shirt. He wet the knots to make them hard to undo. Then he dressed and sat laughing, while the other boy, naked and shivering, pulled at the knots with his teeth.
+
+Tom did these nasty things to his humble companion partly because he was cruel by nature. He also hated him because Chambers was stronger, braver and cleverer in many ways. Tom couldn't dive, for it gave him terrible headaches. Chambers could dive without any trouble, and loved it. One day a crowd of white boys greatly admired him as he turned backward somersaults from the end of a canoe. Tom grew tired of this, and at last he pushed the canoe under Chambers while he was in the air. Chambers came down on his head in the bottom of the canoe. While he lay unconscious, several of Tom's old enemies saw the chance they had long wanted. They gave the false heir such a beating that, even with Chambers's best help, he could hardly drag himself home.
+
+One day, when the boys were fifteen or older, Tom was "showing off" in the river when he got a cramp, a sudden pain in the muscles, and shouted for help. The boys often played a trick like this, particularly if a stranger was there. A boy would pretend to have a cramp and howl for help. The stranger would swim to save him as fast as he could, and the boy went on struggling and howling until he was close. Then he gave a mocking smile and swam calmly away, while the town boys jeered and laughed at the stranger. Tom had never tried this joke, but the boys supposed he was trying it now, so they carefully stayed back. Chambers, however, believed that his master was serious. He swam out, and unfortunately arrived in time and saved his life.
+
+This was the last straw. Tom had managed to bear everything else. But now everyone would always know that he owed his life to a black slave, and to this one of all black slaves! This was too much. He covered Chambers with insults for "pretending" to think that he was really calling for help. He said that anybody but a stupid black slave would have known he was joking and left him alone.

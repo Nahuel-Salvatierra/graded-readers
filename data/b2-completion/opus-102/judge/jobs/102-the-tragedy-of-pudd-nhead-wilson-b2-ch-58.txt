@@ -1,0 +1,33 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIX (2/4)
+
+TEXT:
+He pulled down his window blinds and lit his candle. He took off his coat and hat and began his preparations. He unlocked his trunk, got his suit of girl's clothes out from under the men's clothes in it, and laid it ready. Then he blacked his face with burnt cork and put the cork in his pocket. His plan was to slip down to his uncle's private sitting-room below, pass into the bedroom, steal the safe key from the old gentleman's clothes, and then go back and rob the safe.
+
+He took up his candle to start. Up to this point his courage and confidence were high, but now both began to weaken a little. Suppose he made a noise and got caught, perhaps while opening the safe? Perhaps it would be wise to go armed. He took the Indian knife from its hiding place, and was pleased to feel his courage return. He went silently down the narrow stairs, his hair rising and his heart stopping at the smallest creak.
+
+When he was half-way down, he was worried to see a faint light on the landing below. What could that mean? Was his uncle still up? No, that was not likely; he must have left his night candle there when he went to bed. Tom crept on down, stopping at every step to listen. He found the door standing open, and looked in. What he saw pleased him beyond measure. His uncle was asleep on the sofa. On a small table at the head of the sofa a lamp was burning low, and by it stood the old man's small tin cash-box, closed. Near the box was a pile of banknotes and a piece of paper covered with figures in pencil. The safe door was not open. Clearly the sleeper had tired himself with work on his accounts, and was taking a rest.
+
+Tom put his candle on the stairs, and began to move toward the pile of notes, bending low as he went. When he was passing his uncle, the old man moved in his sleep. Tom stopped instantly, and softly drew the knife from its cover, with his heart beating hard and his eyes fixed on the face of the man who had been so good to him. After a moment or two he dared to go forward again, one step. He reached for his prize and seized it, dropping the cover of the knife. Then he felt the old man's strong grip on him, and a wild cry of "Help! Help!" rang in his ear. Without hesitation he drove the knife in, and was free.
+
+Some of the notes escaped from his left hand and fell in the blood on the floor. He dropped the knife, snatched them up and started to run. In his fright and confusion he moved the notes to his left hand and seized the knife again. But then he came to his senses and threw it away, because it was a dangerous witness to carry.
+
+He jumped for the foot of the stairs, and closed the door behind him. As he snatched his candle and ran upstairs, the stillness of the night was broken by the sound of hurried footsteps coming toward the house. In another moment he was in his room, and the twins were standing in horror over the body of the murdered man!
+
+Tom put on his coat, buttoned his hat under it, threw on his suit of girl's clothes, dropped the veil over his face, and blew out his light. He locked the room door by which he had just entered, and took the key. He passed through his other door into the back hall, locked that door and kept the key, and then felt his way along in the dark and went down the back stairs. He did not expect to meet anybody, for everyone was now in the other part of the house, and he was right. By the time he was passing through the back yard, Mrs. Pratt, her servants, and a dozen half-dressed neighbours had joined the twins and the dead man, and more people were still arriving at the front door.

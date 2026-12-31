@@ -1,0 +1,31 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter X (2/2)
+
+TEXT:
+In several ways his opinions were totally changed, and would never go back to what they had been. But the main structure of his character was not changed, and could not be. One or two very important parts of it were different, and in time this would have effects, quite serious ones, if the opportunity came. During this great storm in his mind, his character and habits had seemed to change completely, but when the storm grew calm, both began to settle back into their old places. Little by little he returned to his old foolish, easy-going ways, feelings and manner of speech. None of his friends could have seen any difference between him and the weak and careless Tom of other days.
+
+His robberies in the village turned out better than he had dared to hope. They brought in the money he needed to pay his gambling debts, and so his uncle did not find him out and destroy the will again. He and his mother learned to like each other fairly well. She could not love him yet, because there "wasn't anything to him," as she expressed it. But it was her nature to need something or somebody to rule over, and he was better than nothing. Tom had to admire her strong character and her forceful, commanding ways, although he saw more examples of them than was comfortable for him. However, most of her conversation was lively gossip about the private lives of the chief families of the town, for she collected it in their kitchens every time she came to the village. Tom enjoyed this; it was just what he liked. She always collected her half of his allowance on time, and he was always at the haunted house to have a chat with her on these occasions. Every now and then she paid him a visit there on other days too.
+
+Sometimes he went up to St. Louis for a few weeks, and at last temptation caught him again. He won a lot of money, but lost it, and a great deal more as well, which he promised to find as soon as possible.
+
+For this purpose he planned a new series of robberies in his own town. He never stole in any other town, because he was afraid to enter houses that he did not know, where he had not learned the habits of the family. He arrived at the haunted house in disguise on the Wednesday before the twins came, after writing to his Aunt Pratt that he would not arrive until two days later. He hid there with his mother until just before daylight on Friday morning. Then he went to his uncle's house, entered by the back way with his own key, and slipped up to his room, where he could use the mirror and the washing things. He had a suit of girl's clothes with him in a bundle as a disguise for his robberies, and he was wearing some of his mother's clothes, with black gloves and a veil. By dawn he was dressed up as a girl and ready, but he caught sight of Pudd'nhead Wilson through the window across the way, and knew that Pudd'nhead had caught sight of him. So he entertained Wilson for a while with some graceful, ladylike movements. Then he stepped out of sight and put on the other disguise again. After a time he went down and out the back way, and started for the town centre to look over the scene of his intended work.
+
+But he was uneasy. He had changed back to Roxy's dress, and he walked bent over like an old person. In this way, if Wilson was still watching, he would not trouble himself about a humble old woman leaving a neighbour's house by the back way in the early morning. But what if Wilson had seen him leave, had thought it suspicious, and had also followed him? The thought made Tom cold. He gave up the robberies for the day, and hurried back to the haunted house by the least-known way he could find. His mother was gone, but after a time she came back with the news of the grand reception at Patsy Cooper's. She soon persuaded him that this chance was like a special gift from Heaven, because it was so inviting and perfect. So he went stealing after all, and did very well while everybody was at Patsy Cooper's. Success made him brave, and even truly daring. In fact, after he had handed the stolen goods to his mother in a back alley, he went to the reception himself, and added several valuable things from that house to his collection.
+
+After this long turn away from our story, we have now come back to the point where we left Pudd'nhead Wilson. He was waiting for the twins to arrive on that same Friday evening, and he sat puzzling over the strange sight of that morning: a girl in young Tom Driscoll's bedroom. He worried and guessed and puzzled over it, and wondered who the shameless creature might be.

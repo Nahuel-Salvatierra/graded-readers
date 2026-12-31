@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VI (1/2)
+
+TEXT:
+Swimming in Glory.
+
+"Let us try to live in such a way that when we die, even the man who is paid to bury us will be sorry." (From Pudd'nhead Wilson's Calendar.)
+
+"Habit is habit. No man can throw it out of the window. He must gently persuade it to go downstairs, one step at a time." (From Pudd'nhead Wilson's Calendar.)
+
+At breakfast in the morning, the twins' charming manners and easy, polished behavior quickly won the family's hearts. All stiffness and formality soon disappeared, and the friendliest feeling took its place. Aunt Patsy called them by their first names almost from the beginning. She was extremely curious about them, and showed it. They answered by talking about themselves, which pleased her greatly. It soon appeared that they had known poverty and hardship when they were very young. As the talk went on, the old lady watched for the right moment to ask a question or two about that. The twins were taking turns to tell their life story, and now the blond one was speaking while the dark one rested. When she found her moment, she said to the blond twin:
+
+"I hope I'm not asking something I shouldn't, Mr. Angelo, but how did you come to be so friendless and in such trouble when you were little? Do you mind telling? Don't tell if you do."
+
+"Oh, we don't mind at all, madam. In our case it was only misfortune, and nobody's fault. Our parents were wealthy, there in Italy, and we were their only child. We belonged to the old nobility of Florence."
+
+Rowena's heart gave a great jump, she took a deep breath, and her eyes shone.
+
+"When the war broke out," he went on, "my father was on the losing side and had to run for his life. His lands and all his possessions were taken from him. There we were in Germany, strangers without friends or, in fact, any money. My brother and I were ten years old and well educated for that age. We studied hard, loved our books, and had a good knowledge of German, French, Spanish and English. Also, we were wonderful child musicians, if you will allow me to say it, since it is only the truth.
+
+"Our father lived only a month after his misfortunes, our mother soon followed him, and we were alone in the world. Our parents could have lived comfortably by showing us to the public for money, and they had many large offers. But their pride hated the thought, and they said they would starve and die first. What they would not agree to do, we had to do without anyone asking us to agree. We were seized for the debts caused by their illness and their funerals. We were put on show in a cheap museum in Berlin to earn the money to pay those debts. It took us two years to get out of that slavery. We traveled all over Germany and received no wages, not even our food. We had to be shown for nothing, and beg for our bread.
+
+"Well, madam, the rest is not very important. When we escaped from that slavery at twelve years of age, we were in some ways men. Experience had taught us some valuable things. Among others, we had learned how to take care of ourselves, how to avoid and defeat cheats, and how to run our own business for our own profit without other people's help. We traveled everywhere for years and years. We picked up a little of many strange languages, got used to strange sights and customs, and gained a wide, varied and curious education. It was a pleasant life. We went to Venice, London, Paris, Russia, India, China, Japan..."
+
+At this point Nancy, the slave woman, put her head in at the door and cried:
+
+"Old Missus, the house is completely full of people, and they're just dying to see the gentlemen!" She pointed to the twins with a nod of her head and pulled it back out of sight.
+
+It was a proud occasion for the widow. She looked forward to showing off her fine foreign birds to her neighbors and friends, simple people who had hardly ever seen a foreigner of any kind, and never an important or stylish one. Yet her feeling was mild compared with Rowena's. Rowena was in the clouds; she walked on air. This was to be the greatest day, the most romantic event, in the dull history of that country town. She was to stand close to the source of its glory and feel that glory pour over her and around her. The other girls could only look on and envy her, not share it.
+
+The widow was ready, Rowena was ready, and so were the foreigners.
+
+The party moved along the hall, with the twins in front, and entered the open parlor door, from which came a low sound of conversation. The twins stood near the door, with the widow at Luigi's side and Rowena beside Angelo. Then the visitors began to walk past and be introduced. The widow was all smiles and satisfaction. She received each visitor and passed them on to Rowena.
+
+"Good morning, Sister Cooper," said one, and shook hands.

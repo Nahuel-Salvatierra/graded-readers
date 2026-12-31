@@ -1,0 +1,73 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIII (1/3)
+
+TEXT:
+Tom Stares at Ruin.
+
+"When I think how many disagreeable people I know have gone to a better world, I want to live a different life." (From Pudd'nhead Wilson's Calendar.)
+
+"October. This is one of the especially dangerous months for risking your money on the stock market. The others are July, January, September, April, November, May, March, June, December, August, and February." (From Pudd'nhead Wilson's Calendar.)
+
+Talking sadly to himself in this way, Tom walked slowly along the lane past Pudd'nhead Wilson's house. He went on and on between fences with empty land on each side until he came near the haunted house. Then he came slowly back again, sighing often and full of trouble. He badly wanted cheerful company. Rowena! His heart jumped at the thought, but the next thought quieted it. The hated twins would be there.
+
+He was on the side of Wilson's house where people lived, and as he came near it he noticed a light in the sitting room. This would do. Other people sometimes made him feel unwelcome, but Wilson was always polite to him. Kind politeness at least protects a person's feelings, even if it does not pretend to be a welcome. Wilson heard footsteps at his door, and then someone clearing his throat.
+
+"It's that changeable, wild young fool," Wilson thought. "Poor devil, he probably finds few friends today, after the disgrace of taking a personal assault to a court of law."
+
+There was a sad knock. "Come in!"
+
+Tom entered and sank into a chair without saying anything. Wilson said kindly, "Why, my boy, you look miserable. Don't take it so hard. Try to forget you have been kicked."
+
+"Oh, dear," said Tom unhappily, "it's not that, Pudd'nhead, it's not that. It's a thousand times worse than that. Oh, yes, a million times worse."
+
+"Why, Tom, what do you mean? Has Rowena--"
+
+"Rejected me? No, but the old man has."
+
+Wilson said to himself, "Aha!" and thought of the mysterious girl in the bedroom. "The Driscolls have been discovering things!" Then he said aloud, seriously, "Tom, there are some kinds of wild living which--"
+
+"Oh, nonsense, this has nothing to do with wild living. He wanted me to challenge that damned Italian savage to a duel, and I wouldn't do it."
+
+"Yes, of course he would want that," said Wilson thoughtfully, as if it were quite natural. "But some things puzzled me. Why didn't he see to it last night? And why did he let you take such a matter to a court of law at all, either before the duel or after it? A court is no place for it. It was not like him. I couldn't understand it. How did it happen?"
+
+"It happened because he didn't know anything about it. He was asleep when I got home last night."
+
+"And you didn't wake him? Tom, is that possible?"
+
+Tom was not getting much comfort here. He moved about nervously for a moment, then said, "I chose not to tell him, that's all. He was going fishing before dawn with Pembroke Howard. I thought I could surely get the twins into the common jail. I never dreamed they would escape with a tiny fine for such a terrible offence. Once they were in jail they would be disgraced, and uncle wouldn't want any duels with men of that sort, and wouldn't allow any."
+
+"Tom, I am ashamed of you! I don't see how you could treat your good old uncle like that. I am a better friend to him than you are. If I had known the facts, I would have kept that case out of court until I had sent word to him and given him a gentleman's chance."
+
+"You would?" cried Tom, very surprised. "And it was your first case! You know perfectly well there would never have been a case if he had got that chance, don't you? You would have ended your days as a poor nobody, instead of being a real, recognised lawyer today. And you would really have done that, would you?"
+
+"Certainly."
+
+Tom looked at him for a moment or two, then shook his head sadly and said, "I believe you. I really do. I don't know why, but I do. Pudd'nhead Wilson, I think you're the biggest fool I ever saw."
+
+"Thank you."
+
+"Don't mention it."
+
+"Well, he has ordered you to fight the Italian, and you have refused. You are the poor, worthless end of an honourable family! I'm completely ashamed of you, Tom!"
+
+"Oh, that's nothing! I don't care about anything, now that the will's torn up again."
+
+"Tom, tell me honestly. Didn't he blame you for anything except those two things, taking the case to court and refusing to fight?"
+
+He watched the young man's face closely, but it was perfectly calm, and so was the voice that answered:

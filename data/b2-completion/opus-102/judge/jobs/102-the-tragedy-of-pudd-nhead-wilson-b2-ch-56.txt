@@ -1,0 +1,31 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XVIII (5/5)
+
+TEXT:
+"Because you're going to see me home to the wharf. You see this knife? I've carried it around since the day I saw that man, when I bought these clothes and the knife. If he catches me, I'm going to kill myself with it. Now start along, and go softly, and lead the way. If you give a sign in this house, or if anybody comes up to you in the street, I'm going to push it right into you. Chambers, do you believe me when I say that?"
+
+"It's no use to bother me with that question. I know your word's good."
+
+"Yes, it's different from yours! Put the light out and move along. Here's the key."
+
+They were not followed. Tom trembled every time a late walker passed close to them, and half expected to feel the cold steel in his back. Roxy was right behind him, always within reach. After a mile they came to a wide empty space on the wharves, and there, in the dark and rain, they parted.
+
+As Tom walked home his mind was full of gloomy thoughts and wild plans. At last he said wearily:
+
+"There is only one way out. I must follow her plan, but with one change. I will not ask for the money and ruin myself; I will rob the old miser."

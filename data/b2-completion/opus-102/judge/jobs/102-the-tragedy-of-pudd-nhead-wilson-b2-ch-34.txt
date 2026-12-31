@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XI (5/6)
+
+TEXT:
+The visitor was a good-natured, ignorant, energetic, middle-aged Irishman named John Buckstone. He was a great politician in a small way, and always took a large part in public matters of every sort. One of the chief excitements in the town just now was about rum. There was a strong rum party and a strong anti-rum party. Buckstone belonged to the rum party, and he had been sent to find the twins and invite them to a mass meeting of that group. He gave his message, and said that the crowds were already gathering in the big hall over the market house. Luigi accepted the invitation warmly. Angelo was less warm, since he disliked crowds, and did not drink the powerful spirits of America. In fact, he was even a teetotaler sometimes, a man who drinks no alcohol at all, when it was wise to be one.
+
+The twins left with Buckstone, and Tom Driscoll joined them uninvited.
+
+In the distance they could see a long, unsteady line of torches moving down the main street. They could hear the beating of the bass drum, the crash of cymbals, the high notes of a small flute or two, and the faint roar of distant cheers. The end of this procession was climbing the market house stairs when the twins came near. When they reached the hall, it was full of people, torches, smoke, noise and enthusiasm. Buckstone led them to the platform, with Tom Driscoll still following, and handed them over to the chairman in the middle of a huge explosion of welcome. When the noise had died down a little, the chairman proposed that "our famous guests be at once elected, by our friendly cheers, as members of our ever-glorious organization, the paradise of the free and the ruin of the slave."
+
+These fine words opened the gates of enthusiasm again, and the twins were elected by everyone with a noise like thunder. Then came a storm of cries:
+
+"Wet them down! Wet them down! Give them a drink!"
+
+Glasses of whisky were handed to the twins. Luigi waved his in the air, then brought it to his lips, but Angelo set his down. There was another storm of cries:
+
+"What's the matter with the other one?" "Why is the blond one deserting us?" "Explain! Explain!"
+
+The chairman asked, and then reported:
+
+"We have made an unfortunate mistake, gentlemen. I find that Count Angelo Capello is opposed to our beliefs. He is a teetotaler, in fact, and did not intend to become a member. He wishes us to think again about the vote by which he was elected. What does the meeting want to do?"
+
+There was a general burst of laughter, with plenty of whistles and mocking cries, but the chairman beat hard with his hammer and soon brought back something like order. Then a man spoke from the crowd. He said that he was very sorry about the mistake, but it could not be put right at the present meeting. According to the rules, it must wait until the next regular meeting. He would not make a formal proposal, as none was needed. He wished to apologize to the gentleman in the name of everyone there. He promised him that the Sons of Liberty would do all they could to make his temporary membership pleasant to him.
+
+This speech was received with great applause, mixed with cries of:
+
+"That's the way to talk!" "He's a good fellow anyway, even if he is a teetotaler!" "Drink his health!" "Give him a big cheer, and empty your glasses!"
+
+Glasses were handed around, and everybody on the platform drank Angelo's health, while the whole hall roared out the song "For He's a Jolly Good Fellow."
+
+Tom Driscoll drank. It was his second glass, for he had drunk Angelo's the moment Angelo set it down. The two drinks made him very merry, almost like an idiot, and he began to take a lively and noticeable part in the meeting, especially in the music, the mocking cries and the side remarks.
+
+The chairman was still standing at the front, with the twins at his side. The two brothers looked so extraordinarily alike that this gave Tom Driscoll an idea for a joke. Just as the chairman began a speech, Tom skipped forward and said to the audience, with drunken confidence:
+
+"Boys, I propose that he keeps still and lets this human double nut, two in one shell, give you a speech."
+
+The description fitted so well that it caught the crowd, and a mighty burst of laughter followed.
+
+Luigi's southern blood boiled in a moment. He had been sharply shamed by this insult in front of four hundred strangers. It was not in the young man's nature to let the matter pass, or to wait before he paid it back. He took a couple of long steps and stopped behind the joker, who suspected nothing. Then he drew back his foot and gave a kick of such enormous force that it lifted Tom right over the footlights, the lamps along the edge of the stage. He landed on the heads of the front row of the Sons of Liberty.

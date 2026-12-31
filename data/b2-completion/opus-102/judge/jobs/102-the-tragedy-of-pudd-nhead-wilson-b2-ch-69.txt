@@ -1,0 +1,61 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XXI (5/6)
+
+TEXT:
+"Do you know how to explain those strange differences? I will tell you. For a purpose that we do not know, but probably a selfish one, somebody exchanged those children in the cradle."
+
+Naturally, this caused enormous excitement. Roxana was astonished at this wonderful guess, but it did not worry her. To guess the exchange was one thing; to guess who did it was quite another. Pudd'nhead Wilson could do wonderful things, but not impossible ones. Safe? She was perfectly safe. She smiled to herself.
+
+"Between the ages of seven months and eight months those children were exchanged in the cradle." He made one of his powerful pauses and added, "And the person who did it is in this room!"
+
+Roxy's heart stood still! The people felt as if they had received an electric shock, and they half stood up, trying to see the person who had made that exchange. Tom was growing weak, as if the life were flowing out of him. Wilson went on.
+
+"A was put into B's cradle in the nursery. B was moved to the kitchen and became a black man and a slave." There was excitement and angry cries. "But within a quarter of an hour he will stand before you white and free!" There was a burst of applause, which the officers stopped. "From the age of seven months until now, A has held a place that was not his, and in my finger-records he has B's name. Here is the copy of his marks at the age of twelve. Compare it with the assassin's signature on the knife-handle. Do they match?"
+
+"To the smallest detail!" the foreman answered.
+
+Wilson said solemnly, "The murderer of your friend and mine, York Driscoll, that generous and kind man, is sitting among you. Valet de Chambre, black man and slave, falsely called Thomas à Becket Driscoll, make on the window the finger-prints that will hang you!"
+
+Tom turned his grey face towards the speaker as if to beg for mercy. His white lips moved without a sound. Then he slid to the floor, lifeless.
+
+Wilson broke the shocked silence with the words, "There is no need. He has confessed."
+
+Roxy threw herself on her knees and covered her face with her hands. Through her sobs came the words, "Lord, have mercy on me, poor miserable sinner that I am!"
+
+The clock struck twelve.
+
+The court closed, and the new prisoner was taken away in handcuffs.
+
+Conclusion
+
+"A man who can't tell a lie often thinks that he is the best judge of one." (From Pudd'nhead Wilson's Calendar.)
+
+"October 12, the Discovery. It was wonderful to find America, but it would have been more wonderful to miss it." (From Pudd'nhead Wilson's Calendar.)
+
+The town sat up all night to discuss the amazing events of the day and guess when Tom's trial would begin. One group of citizens after another came to sing and cheer outside Wilson's house. They asked for a speech, and shouted themselves hoarse over every sentence, for all his sentences were wonderful now. His long fight against bad luck and prejudice was over for good.
+
+And as each of these noisy groups marched away, some member of it was sure to feel sorry for the past and say loudly, "And this is the man that people like us have called a pudd'nhead, a fool, for more than twenty years. He has left that job, friends."
+
+"Yes, but it isn't empty. We have been elected to it."
+
+The twins were romantic heroes now, and their good name had been given back to them. But they were tired of adventure in the West, and they went back to Europe at once.
+
+Roxy's heart was broken. She had forced twenty-three years of slavery on the real heir, yet this young man continued to pay her the thirty-five dollars a month that the false heir had given her. But her wounds were too deep for money to heal. The fire in her eyes had gone out, she no longer walked like a proud soldier, and her laughter was never heard again. She found her only comfort in her church and its work.
+
+The real heir suddenly found himself rich and free, but in a very embarrassing situation. He could neither read nor write, and he spoke the roughest dialect of the slave quarter. The way he walked, stood, moved and laughed was rough and awkward, and his manners were the manners of a slave. Money and fine clothes only made these faults easier to see, and sadder. The poor fellow could not bear the terrors of the white man's sitting-room, and he felt at home and at peace nowhere but in the kitchen. Sitting in the family's place in church was a misery to him. Yet he could never again be happy in the gallery where the black people sat, for that was closed to him for ever. But we cannot follow his strange fate any further. That would be a long story.

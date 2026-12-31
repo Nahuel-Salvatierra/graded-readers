@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIV (3/4)
+
+TEXT:
+"And you refused to fight a man who kicked you, instead of jumping at the chance! And you have no more feeling than to come and tell me, the one who brought such a poor, low, worthless rabbit into the world! Pah! It makes me sick! It's the black in you, that's what it is. Thirty-one parts of you are white, and only one part is black, and that poor little part is your soul. It isn't worth saving. It isn't worth carrying out on a shovel and throwing in the gutter. You have disgraced your birth. What would your father think of you? It's enough to make him turn in his grave."
+
+The last three sentences made Tom furious. He said to himself that if only his father were alive and within reach of a murderer, his mother would soon see how well her son understood his debt to that man. He would pay it in full, even at the risk of his life. But he kept this thought to himself. That was safest while his mother was in this state.
+
+"Whatever has happened to your Essex blood? That's what I can't understand. And it isn't only Essex blood that's in you, not at all! My great-great-great-grandfather, your great-great-great-great-grandfather, was old Captain John Smith, the highest blood that old Virginia ever produced. And his great-great-grandmother, or somewhere back there, was Pocahontas the Indian queen, and her husband was a black king from Africa. And yet here you are, sneaking out of a duel and disgracing our whole family like a low, worthless dog! Yes, it's the black in you!"
+
+She sat down on her candle box and sank into her thoughts. Tom did not disturb her. He was sometimes careless, but not in a situation like this. Roxana's storm went down slowly, but it died hard. Even when it seemed to be over, it would break out again now and then like distant thunder, in a few angry words under her breath. One of these was, "There isn't enough black in him to show in his fingernails, and that takes very little. Yet there's enough to paint his soul."
+
+Soon she muttered, "Yes, sir, enough to paint a whole thimbleful of them." At last her muttering stopped, and her face began to clear. Tom was glad to see it, because he had learned her moods and knew that she would soon be cheerful. He noticed that from time to time she put her finger to the end of her nose without thinking. He looked closer and said, "Why, mammy, the skin is off the end of your nose. How did that happen?"
+
+She gave the sort of whole-hearted laugh which God had given in its perfect form only to the happy angels in heaven and to the bruised and broken black slave on earth. She said, "Damn that duel, I've been in it myself."
+
+"Goodness! Did a bullet do that?"
+
+"Yes, sir, you bet it did!"
+
+"Well, I never! How did that happen?"
+
+"It happened like this. I was sitting here half asleep in the dark, and bang! goes a gun, right out there. I hurried to the other end of the house to see what was going on. I stopped by the old window on the side towards Pudd'nhead Wilson's house, the one with no frame or glass in it, but none of them have any. I stood there in the dark and looked out, and there in the moonlight, right below me, was one of the twins, swearing. Not much, just swearing softly. It was the brown one, because he was hit in the shoulder. Doctor Claypool was working on him, and Pudd'nhead Wilson was helping. Old Judge Driscoll and Pem Howard were standing a little way off, waiting for them to get ready again. Soon they took their places and gave the word, and bang, bang went the pistols, and the twin said, 'Ouch!' It hit him on the hand this time, and I heard that same bullet go smack! into the logs under the window. The next time they shot, the twin said, 'Ouch!' again, and so did I. The bullet touched his cheekbone and jumped up here, hit the side of the window, flew right across my face and took the skin off my nose. Why, if I'd been just an inch or an inch and a half further forward, it would have taken the whole nose and ruined my face. Here's the bullet. I searched for it and found it."
+
+"Did you stand there all the time?"
+
+"That's a silly question, isn't it? What else would I do? Do I get a chance to see a duel every day?"
+
+"Why, you were right in the line of fire! Weren't you afraid?"
+
+The woman gave a scornful sniff. "Afraid! The Smith-Pocahontases aren't afraid of anything, least of all bullets."
+
+"They've got enough courage, I suppose. What they lack is good sense. I wouldn't have stood there."
+
+"Nobody's accusing you!"
+
+"Did anybody else get hurt?"
+
+"Yes, we all got hit except the blond twin and the doctor and the seconds. The Judge didn't get hurt, but I heard Pudd'nhead say the bullet cut off some of his hair."

@@ -1,0 +1,69 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VIII (3/4)
+
+TEXT:
+"Do you hear that? Just the same old Master Tom, always so cheerful and joking with his old mammy. I was just as sure..."
+
+"Cut it short, I tell you, and go! What do you want?"
+
+This was a bitter disappointment. For many days Roxy had enjoyed her idea that Tom would be glad to see his old nurse, and would make her deeply proud and happy with a warm word or two. So it took two refusals to convince her that he was not joking, and that her beautiful dream was a foolish, sad and pitiful mistake. She was hurt to the heart, and so ashamed that for a moment she did not know what to do. Then her breast began to rise and fall, and the tears came. In her misery she was moved to try that other dream of hers, an appeal to her boy's charity. So, without stopping to think, she begged him:
+
+"Oh, Master Tom, your poor old mammy is having such hard luck these days. Her arms are rather crippled and she can't work, and if you could give me a dollar, only just one little dol..."
+
+Tom was on his feet so suddenly that Roxy was frightened into a jump herself.
+
+"A dollar! Give you a dollar! I've a good mind to strangle you! Is that why you came here? Get out, and be quick about it!"
+
+Roxy moved slowly backward toward the door. When she was halfway there, she stopped and said sadly:
+
+"Master Tom, I nursed you when you were a little baby, and I raised you all by myself until you were almost a young man. Now you are young and rich, and I am poor and getting old. I came here believing that you would help your old mammy along the little road that's left between her and the grave, and..."
+
+Tom liked this tune less than any that had come before it, for it began to wake a sort of echo in his conscience. So he interrupted her. He said firmly, though not harshly, that he was not in a position to help her and was not going to do it.
+
+"Aren't you ever going to help me, Master Tom?"
+
+"No! Now go away and don't bother me any more."
+
+Roxy's head was bent humbly. But now the memory of her old wrongs flamed up in her breast and began to burn fiercely. She raised her head slowly until it was high. At the same time, without her knowing it, her large figure became straight and commanding, with all the majesty and grace of her lost youth. She raised her finger and marked her words with it:
+
+"You have said the word. You have had your chance, and you have trampled it under your foot. When you get another one, you'll get down on your knees and beg for it!"
+
+A cold chill went to Tom's heart, and he did not know why. He did not reflect that such solemn words, from such an unexpected person, could hardly fail to have that effect. However, he did the natural thing and answered with loud talk and mockery:
+
+"You'll give me a chance! You! Perhaps I'd better get down on my knees now! But suppose I don't, just for the sake of argument. What's going to happen, please?"
+
+"This is what is going to happen. I'm going to your uncle, as straight as I can walk, and I'll tell him every last thing I know about you."
+
+Tom's face turned white, and she saw it. Disturbing thoughts began to chase each other through his head. "How can she know? And yet she must have found out. She looks as if she has. I've had the will back only three months, and I'm already deep in debt again. I'm doing everything I can to save myself from being found out and destroyed, with a fairly good chance of hiding the thing if I'm left alone. And now this devil has found me out somehow or other. I wonder how much she knows? Oh, oh, oh, it's enough to break a man's heart! But I've got to keep her happy. There's no other way."
+
+Then he forced out a rather weak, cheerful laugh, put on a false brightness, and said:
+
+"Well, well, Roxy dear, old friends like you and me mustn't quarrel. Here's your dollar. Now tell me what you know."
+
+He held out the dollar, a note from an unsafe private bank. She stood as she was and did not move. Now it was her turn to scorn foolish persuasion, and she did not waste it. Her voice and manner were grim and hard. They made Tom almost realize that even a former slave can remember, for ten minutes, the insults and injuries she got in return for her compliments, and can also enjoy taking revenge for them when she has the chance. She said:
+
+"What do I know? I'll tell you what I know. I know enough to tear that will to little pieces, and more, mind you, more!"
+
+Tom was horrified.
+
+"More?" he said. "What do you call more? Where's there any room for more?"
+
+Roxy gave a mocking laugh. She threw back her head, put her hands on her hips, and said with scorn:
+
+"Yes! Oh, I'm sure! Of course you'd like to know, with your poor little old rag of a dollar. What do you think I'd tell you for? You haven't got any money. I'm going to tell your uncle, and I'll do it this minute, too. He'll give me five dollars for the news, and be mighty glad to do it."

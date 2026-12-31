@@ -1,0 +1,65 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XVIII (3/5)
+
+TEXT:
+"In about an hour I heard the bell ring to make ready, and then the noise began. Pretty soon I heard the gong strike. 'Back on the outside wheel,' I said to myself. 'I think I know that music!' I heard the gong again. 'Forward on the inside,' I said. The gong again. 'Stop the outside.' The gong again. 'Forward on the outside. Now we're pointed for St. Louis, and I'm out of danger, and I don't have to drown myself at all.' I knew the Mogul was working on the St. Louis route now, you see. It was just full daylight when we passed our plantation. I saw slaves and white folks hunting up and down the shore, troubling themselves a good deal about me. But I wasn't troubling myself about them.
+
+"About that time Sally Jackson came out on the deck. She used to be my second chambermaid, and now she was head chambermaid. She was very glad to see me, and so were all the officers. I told them I'd been kidnapped and sold down the river, and they collected twenty dollars for me, and Sally gave me good clothes. When I got here I went straight to the place where you used to live, and then I came to this house. They said you were away but expected back any day. So I didn't dare go down the river to Dawson's, because I might miss you.
+
+"Well, last Monday I was passing one of those places in Fourth Street where they put up notices about runaway slaves, and help to catch them, and I saw my master! I almost fell down on the ground, I felt so weak. He had his back to me, and was talking to the man and giving him some papers. Notices about a runaway slave, I suppose, and I'm the slave. He's offering a reward, that's it. Am I right, don't you think?"
+
+Tom had been slowly sinking into a state of terrible fear, and now he said to himself: "I'm lost, whatever happens! This man has told me that he thinks there was something suspicious about that sale. He said he had a letter from a passenger on the Grand Mogul, saying that Roxy came here on that boat and that everybody on board knew all about the case. So he says it looks bad for me that she came here instead of escaping to a free State. If I don't find her for him, and pretty soon, he will make trouble for me.
+
+"I never believed that story. I couldn't believe she would be so lacking in all motherly feeling as to come here, knowing the risk of getting me into hopeless trouble. And after all, here she is! And I stupidly swore I would help him find her, thinking it was a safe promise. If I dare to hand her over, she-- she-- but what else can I do? I've got to do that or pay the money, and where's the money to come from? I-- I-- well, I should think that if he would swear to treat her kindly from now on, and she says herself that he is a good man, and if he would swear never to allow her to be overworked, or badly fed, or--"
+
+A flash of lightning showed Tom's pale face, tight and stiff with these worrying thoughts. Roxana now spoke sharply, and there was fear in her voice:
+
+"Turn up that light! I want to see your face better. There now, let me look at you. Chambers, you're as white as your shirt! Have you seen that man? Has he been to see you?"
+
+"Ye-s."
+
+"When?"
+
+"Monday noon."
+
+"Monday noon! Was he on my track?"
+
+"He-- well, he thought he was. That is, he hoped he was. This is the notice you saw." He took it out of his pocket.
+
+"Read it to me!"
+
+She was breathing fast with excitement, and there was a dark light in her eyes. Tom was not sure what it meant, but it seemed threatening. The paper had the usual rough picture of a black woman running, with a cloth round her head and a bundle on a stick over her shoulder, and the heading in thick letters, "$100 Reward." Tom read aloud the part that described Roxana and gave her master's name, his St. Louis address, and the address of the Fourth Street agency. But he left out one detail: people who wanted the reward might also go to Mr. Thomas Driscoll.
+
+"Give me the notice!"
+
+Tom had folded it and was putting it in his pocket. A cold shiver crept down his back, but he said as carelessly as he could:
+
+"The notice? Why, it isn't any use to you, you can't read it. What do you want with it?"
+
+"Give me the notice!" Tom gave it to her, but could not quite hide that he did not want to. "Did you read it all to me?"
+
+"Certainly I did."
+
+"Hold up your hand and swear to it."
+
+Tom did it. Roxana put the paper carefully away in her pocket, with her eyes fixed on Tom's face all the time. Then she said:
+
+"You're lying!"
+
+"What would I want to lie about it for?"

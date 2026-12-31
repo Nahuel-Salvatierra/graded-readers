@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIV (4/4)
+
+TEXT:
+"By George!" said Tom to himself. "To come so near to being out of my trouble, and miss it by an inch! Oh dear, dear, he will live to find out about me and sell me to some slave trader yet. Yes, and he would do it in a minute." Then he said aloud, in a serious voice, "Mother, we are in terrible trouble."
+
+Roxana caught her breath sharply and said, "Child! Why do you shock a person so suddenly like that? What has happened?"
+
+"Well, there's one thing I didn't tell you. When I wouldn't fight, he tore up the will again, and--"
+
+Roxana's face turned deadly white, and she said, "Now you're finished! Finished for ever! That's the end. Both of us are going to starve to--"
+
+"Wait and hear me out, can't you! I suppose that when he decided to fight himself, he thought he might get killed and have no more chance to forgive me in this life. So he made the will again, and I've seen it, and it's all right. But--"
+
+"Oh, thank goodness, then we're safe again! Safe! So why did you want to come here and say such dreadful--"
+
+"Wait, I tell you, and let me finish. The things I stole won't pay half of what I owe, and before we know it, my creditors-- Well, you know what will happen."
+
+Roxana lowered her chin and told her son to leave her alone, because she had to think. Soon she said seriously:
+
+"You have to be very careful now, I tell you! And here's what you have to do. He didn't get killed, and if you give him the least reason, he'll destroy the will again, and that will be the last time, now you hear me! So show him what you can do in the next few days. Be terribly good, and let him see it. Do everything that will make him believe in you. And be sweet to old Aunt Pratt, too. She has great influence with the Judge, and she's the best friend you've got. Next, you'll go away to St. Louis, and that will keep him on your side. Then you go and make a bargain with those people. You tell them he isn't going to live long, and that's a fact, too. And tell them you'll pay them interest, and big interest, too, ten per-- What do you call it?"
+
+"Ten per cent a month?"
+
+"That's it. Then you sell your stolen things here and there, a little at a time, and pay the interest. How long will it last?"
+
+"I think there's enough to pay the interest for five or six months."
+
+"Then you're all right. If he doesn't die in six months, that makes no difference. God will provide. You're going to be safe, if you behave." She gave him a stern look and added, "And you are going to behave. Do you know that?"
+
+He laughed and said he was going to try, anyway. She did not soften. She said gravely:
+
+"Trying isn't the thing. You're going to do it. You're not going to steal a pin, because it isn't safe any more. You're not going into any bad company, not even once, you understand. You're not going to drink a drop, not one single drop. And you're not going to gamble one single time, not once! This isn't what you're going to try to do, it's what you're going to do. And I'll tell you how I know it. I'm going to follow you to St. Louis myself. You're going to come to me every day of your life, and I'll look you over. And if you fail in just one of those things, I swear I'll come straight down to this town and tell the Judge you're black and a slave, and prove it!" She paused to let her words sink in. Then she added, "Chambers, do you believe me when I say that?"
+
+Tom was serious enough now. There was no joking in his voice when he answered, "Yes, mother. I know now that I am reformed, and permanently. Permanently, and beyond the reach of any human temptation."
+
+"Then go home and begin!"

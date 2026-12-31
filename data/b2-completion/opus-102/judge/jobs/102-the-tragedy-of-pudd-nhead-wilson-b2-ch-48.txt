@@ -1,0 +1,67 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XV (3/4)
+
+TEXT:
+"It looks very reasonable, the way Tom puts it. It most certainly does."
+
+Tom answered, turning to leave, "You find the old woman, Blake, and if she can't produce the knife, go and search the twins!"
+
+Tom strolled away. Wilson felt rather depressed. He hardly knew what to think. He did not want to stop trusting the twins, and he was determined not to do it on such uncertain evidence. But, well, he would think, and then decide how to act.
+
+"Blake, what do you think of this matter?"
+
+"Well, Pudd'nhead, I must say I see it the way Tom does. They didn't have the knife, or if they had it, they've still got it."
+
+The men parted. Wilson said to himself, "I believe they had it. If it had been stolen, the plan would have brought it back, that is certain. And so I believe they've still got it."
+
+Tom had had no purpose in mind when he met those two men. When he began to talk, he only hoped to annoy them a little and get some cruel fun out of it. But he left in high spirits, because he saw that by pure luck, and with no hard work, he had done several delightful things. He had touched both men on a sore spot and seen them suffer. He had added one small bitter taste to Wilson's sweet feelings for the twins, and Wilson would not get rid of it quickly. And, best of all, he had made the town respect the hated twins less. Blake would gossip freely, as detectives do, and within a week the town would be secretly laughing at them. They had offered a showy reward for a pretty toy which they had either never owned or had not lost. Tom was very well satisfied with himself.
+
+Tom's behaviour at home had been perfect during the whole week. His uncle and aunt had never seen anything like it before. They could find no fault with him anywhere.
+
+On Saturday evening he said to the Judge, "Something has been troubling me, uncle, and as I am going away and might never see you again, I can't bear it any longer. I made you believe I was afraid to fight that Italian adventurer. I had to find some excuse to get out of it, and maybe I chose badly, because I was taken by surprise. But no honourable person could agree to meet him in a duel, knowing what I knew about him."
+
+"Indeed? What was that?"
+
+"Count Luigi is an assassin. He has confessed it."
+
+"Incredible!"
+
+"It's perfectly true. Wilson discovered it in his hand, by palmistry, the reading of hands. He accused him of it, and pressed him so hard that he had to confess. But both twins begged us on their knees to keep the secret, and swore they would lead honest lives here. It was all so pitiful that we gave our word of honour never to expose them while they kept that promise. You would have done it yourself, uncle."
+
+"You are right, my boy, I would. A man's secret is still his own property, and sacred, when it has been surprised out of him like that. You did well, and I am proud of you." Then he added sadly, "But I wish I could have been saved the shame of meeting an assassin on the field of honour."
+
+"It couldn't be helped, uncle. If I had known you were going to challenge him, I would have felt obliged to break my word in order to stop it. But Wilson couldn't be expected to do anything except keep silent."
+
+"Oh, no, Wilson did right, and is in no way to blame. Tom, Tom, you have lifted a heavy load from my heart. I was hurt to the soul when I seemed to have discovered a coward in my family."
+
+"You can imagine what it cost me to play such a part, uncle."
+
+"Oh, I know it, poor boy, I know it. And I can understand how much it has cost you to live with that unjust shame until now. But it is all right now, and no harm is done. You have given me back my peace of mind, and with it your own, and both of us had suffered enough."
+
+The old man sat for a while, deep in thought. Then he looked up with a satisfied light in his eye and said, "This assassin insulted me by letting me meet him on the field of honour as if he were a gentleman. I will soon settle that matter, but not now. I will not shoot him until after the election. I see a way to ruin them both before that, and I will attend to that first. Neither of them will be elected, that I promise. Are you sure nobody has heard that he is an assassin?"
+
+"Perfectly certain of it, sir."
+
+"It will be a good card to play. I will hint at it in a public speech on election day. It will destroy the support of both of them."
+
+"There's no doubt of it. It will finish them."
+
+"That and some work among the voters certainly will. I want you to come down here later and work privately among the poorest and lowest people. You will spend money among them, and I will supply it."
+
+Another point won against the hated twins! Really, it was a great day for Tom. He now felt encouraged to risk one last shot at the same target, and he did it.

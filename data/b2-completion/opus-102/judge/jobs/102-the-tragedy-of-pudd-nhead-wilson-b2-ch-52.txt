@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XVIII (1/5)
+
+TEXT:
+Roxana Commands
+
+"Gratitude and treachery are simply the two ends of the same procession. When the band and the brightly dressed officials have gone by, you have seen all of it that is worth staying for." (From Pudd'nhead Wilson's Calendar.)
+
+"Thanksgiving Day. Let everyone now give humble, warm and sincere thanks, except the turkeys. In the island of Fiji they do not use turkeys; they use plumbers. It is not right for you and me to look down on Fiji." (From Pudd'nhead Wilson's Calendar.)
+
+The Friday after the election was a rainy one in St. Louis. It rained hard all day, as if trying its best to wash that soot-blackened town white, but of course without success. Toward midnight Tom Driscoll came back from the theatre to his lodgings in the heavy rain, closed his umbrella and let himself in. But before he could shut the door, another person came in, no doubt another lodger. This person closed the door and walked heavily up the stairs behind Tom.
+
+Tom found his door in the dark, went in, and turned up the gas light. When he turned round, whistling softly, he saw the back of a man. The man was closing and locking his door for him. Tom's whistle died away and he felt uneasy. The man turned around. He was a wreck in shabby old clothes, soaked and dripping with rain, and he showed a black face under an old soft hat. Tom was frightened. He tried to order the man out, but the words refused to come, and the other spoke first, in a low voice:
+
+"Keep still. I'm your mother!"
+
+Tom sank in a heap on a chair, and gasped:
+
+"It was mean of me, and low, I know it. But I meant it for the best, I did indeed. I can swear it."
+
+Roxana stood for a while looking silently down at him. He twisted in shame and went on talking in confusion, accusing himself and making pitiful excuses for his crime. Then she sat down and took off her hat, and her untidy masses of long brown hair fell down about her shoulders.
+
+"It's no thanks to you that this isn't gray," she said sadly, noticing the hair.
+
+"I know it, I know it! I'm a scoundrel. But I swear I meant it for the best. It was a mistake, of course, but I thought it was for the best, I truly did."
+
+Roxana began to cry softly, and soon words began to find their way out between her sobs. They sounded sad rather than angry:
+
+"Sell a person down the river, down the river, for the best! I wouldn't treat a dog like that! I'm all broken down and worn out now, so I suppose I haven't the strength to storm about any more, as I used to when people walked on me and abused me. I don't know, but maybe that's it. At least, I've suffered so much that crying seems to come more easily to me now than storming."
+
+These words should have touched Tom Driscoll. But if they did, that effect was wiped out by a stronger one. The heavy weight of fear was lifted from him, his crushed spirit rose again, and all his small soul was filled with a deep sense of relief. But he wisely made no comment. For some time neither of them spoke. There was no sound but the rain beating on the windows, the sighing of the wind, and now and then a low sob from Roxana. The sobs came less and less often, and at last stopped. Then the runaway began to talk again:
+
+"Turn down that light a little. More. More still. A person who is being hunted doesn't like the light. There, that will do. I can see where you are, and that's enough. I'm going to tell you the story, and make it as short as I can, and then I'll tell you what you've got to do.
+
+"That man who bought me isn't a bad man. He's good enough, as planters go. If he could have had his way, I'd have been a house servant in his family and been comfortable. But his wife was a Yankee, from the North, and not really good-looking, and she turned against me straight away. So then they sent me out to the slave cabins, among the common field workers. That woman wasn't satisfied even with that. She was so jealous and hateful that she turned the overseer, the man in charge of the slaves, against me. So he had me out before daylight, and worked me the whole day, as long as there was any light to see by. And many times I was whipped because I couldn't do as much work as the strongest ones.
+
+"That overseer was a Yankee too, from New England, and anybody down South can tell you what that means. They know how to work a slave to death, and they know how to whip them too, until their backs are covered with raised marks like a washboard. At first my master said a good word for me to the overseer, but that was bad for me. The mistress found out, and after that I was punished at every turn. There was no mercy for me any more."
+
+Tom's heart burned with fury against the planter's wife, and he said to himself, "But for that interfering fool, everything would have gone all right." He added a deep and bitter curse against her.
