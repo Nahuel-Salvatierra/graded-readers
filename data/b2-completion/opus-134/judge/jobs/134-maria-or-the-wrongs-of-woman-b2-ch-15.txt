@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 4
+
+TEXT:
+Pity, and the lonely seriousness of misfortune, have both been considered feelings that lead easily to love. Satirical writers, on the other hand, have blamed love on the weakening effect of idleness. What chance, then, did Maria have of escaping? Pity, sorrow and solitude all worked together to soften her mind and feed her romantic wishes, which naturally grew into romantic expectations.
+
+Maria was twenty-six. But her constitution was so sound by nature that time had only given her face the character of her mind. Constant thought and deep affections had driven away some of the playful charm of innocence. Slowly they had produced that irregularity of features which appears when the mind struggles to understand or govern the strong emotions of the heart. Grief and care had softened the bright colours of youth without hiding them, and the thoughtful look on her brow took nothing away from the feminine softness of her features. Indeed, her face often showed such feeling that, like many women, she seemed born only to feel. Yet the energy of her well-shaped, almost voluptuous figure suggested strength of mind rather than of body.
+
+There was sometimes a simplicity in her manner that was close to the innocence of a child. This led people of ordinary judgment to underrate her talents and to smile at the flights of her imagination. But those who could not understand the delicacy of her feelings were attached to her by her unfailing sympathy, so that she was loved by people of very different kinds. Still, she was too much under the influence of a passionate imagination to follow common rules.
+
+There are mistakes of conduct which, at twenty-five, prove the strength of a mind. Ten or fifteen years later, the same mistakes would show its weakness, and its inability to gain a healthy judgment. Young people who are satisfied with the ordinary pleasures of life, and do not sigh for ideal visions of love and friendship, will never reach great maturity of understanding. But some people, too often women, hold on to these dreams when experience ought to have taught them what human happiness is. They then become as useless as they are unhappy. Besides, their pains and pleasures depend so much on outward circumstances, and on the people they love, that they seldom act from the will of a strong mind that can choose its own aims.
+
+Maria had struggled continually against the vices of mankind, so her imagination found rest in picturing the virtues that the world might contain. In the old story, Pygmalion made a woman out of ivory and longed for a soul to give her life. Maria, on the contrary, put together all the qualities of a hero's mind, and fate offered her a statue in which she might place them.
+
+We do not intend to follow the progress of this passion, or to tell how often Darnford and Maria were forced to part in the middle of an interesting conversation. Jemima was always watching in fear, and she frequently separated them because of a false alarm, when they would have given worlds to stay together a little longer.
+
+A magic lamp now seemed to hang in Maria's prison, and fairy landscapes moved around the gloomy walls that had been so blank before. Rising from the depths of despair on the wings of hope, she found herself happy. She was loved, and every emotion was a delight.
+
+She had not shown Darnford a clear affection. She was afraid of loving faster than he did, which is a sure proof of love, and this often made her pretend a coldness and indifference that were foreign to her character. Even when she gave way to the playful emotions of a heart just freed from the frozen chains of grief, she expressed her feelings so delicately that he doubted whether they came from love.
+
+One evening Jemima left them to listen to the sound of a distant footstep, which seemed to be coming cautiously closer. Darnford seized Maria's hand, and she did not take it away. They talked seriously about their situation, and once or twice during the conversation he gently drew her towards him. He felt her sweet breath, and he longed, yet feared, to touch her lips. Spirits of purity seemed to guard them, while all the charms of love played on her cheeks and softened her eyes.
+
+When Jemima came in, he bitterly regretted his shyness. Then she took alarm once more, and as Maria stood near his chair, he dared to move towards her lips with a declaration of love. She drew back solemnly, and he hung his head in shame. But when he timidly raised his eyes, they met hers. In that moment she had made up her mind, and she did not look away. Now more confident, he took with greater passion a kiss that was half willing and half reluctant, and reluctant only from modesty.
+
+There was something sacred in the dignified way she rested her glowing face on his shoulder, and it impressed him powerfully. Desire was lost in deeper emotions that could not be described. To protect her from insult and sorrow, and to make her happy, seemed not only the first wish of his heart but the noblest duty of his life. Such angelic trust demanded that he be faithful and honourable. When he felt her in every beat of his heart, could he ever change? Could he be a villain? For a moment she allowed herself to be pressed to his chest. Her emotion, and her tear of joyful sympathy, mixed with the soft sadness of a remembered disappointment, told him more of truth and faithfulness than the tongue could have expressed in hours.
+
+They were silent, and yet how eloquently they spoke! Then, after a moment's thought, Maria drew her chair to his side. With a calm, sweet voice and a look of heavenly kindness, she said, "I must open my whole heart to you. You must be told who I am, why I am here, and why, when I tell you I am a wife, I do not blush to..." Her blush said the rest.
+
+Jemima was at her elbow again, but her presence did not prevent a lively conversation, in which love, that sly child, was always playing hide-and-seek.
+
+They were so happy that paradise seemed to bloom around them, as if a spell had carried them into the garden of Armida, the enchantress of the old poem. Love, the great magician, wrapped them in perfect happiness, and all their senses were in harmony with joy. They discussed subjects that would have been ordinary in other circumstances, but their voices were so full of tenderness that Jemima was surprised to feel a tear of pleasure running down her rough cheeks. She wiped it away, half ashamed. Maria kindly asked the cause, with the eager concern of a happy person who wishes to share her overflowing joy with all of nature. Jemima admitted that it was the first tear she had ever shed from the pleasure of company. Indeed, she seemed to breathe more freely, and the cloud of suspicion cleared from her brow. For once in her life, she felt that she was being treated as a fellow creature.
+
+Imagination! Who can paint your power, or show the quickly fading colours of the hope that you feed? A hopeless gloom had long darkened Maria's horizon. Now the sun broke through, the rainbow appeared, and every view was fair. Horror still ruled in the dark cells, and suspicion hid in the passages and whispered along the walls. The yells of madmen sometimes made them pause, and wonder how they could feel so happy in a tomb of living death. They even blamed themselves for seeming so unfeeling, and yet the world did not contain three happier beings. Jemima, after checking the passage once again, was so softened by the trust around her that she freely began to tell the story of her life.

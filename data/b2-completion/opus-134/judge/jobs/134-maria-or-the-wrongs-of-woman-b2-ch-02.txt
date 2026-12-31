@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Author’s Preface
+
+TEXT:
+The wrongs of woman, like the wrongs of the oppressed part of mankind, may be considered necessary by their oppressors. But surely there are a few people who will dare to move ahead of their time. They will admit that my sketches are not the product of a sick imagination, or the strong pictures drawn by a wounded heart.
+
+In writing this novel, I have tried to describe passions rather than manners.
+
+I could often have made the events more dramatic, if I had sacrificed my main aim, which is to show the misery and oppression, suffered only by women, that come from the unfair laws and customs of society.
+
+While I was inventing the story, this purpose limited my imagination. The history ought to be seen as the story of woman, rather than of one individual.
+
+I have given my opinions a living form.
+
+In many works of this kind, the hero is allowed to be human. He becomes wise and good, as well as happy, through a series of events and circumstances. The heroines, on the contrary, must be born perfect. They must act like goddesses of wisdom, like Minerva, who came fully formed from the head of the god Jove.
+
+[The following is part of a letter from the author to a friend, to whom she showed her manuscript.]
+
+For my part, I cannot imagine any situation more painful than this: a woman of deep feeling, whose mind is still growing, is tied for life to such a man as I have described. She is forced to give up all the affections that make us human. She must also avoid developing her taste, in case her sense of grace and fine feeling should turn the pain of disappointment into agony. Love, in which the imagination mixes its magical colours, must be fed by delicacy. I would despise, or rather call ordinary, a woman who could bear such a husband as I have sketched.
+
+These things (the tyranny of a husband over heart and conduct) seem to me to be the special Wrongs of Woman, because they lower the mind. What people call great misfortunes may make a stronger impression on ordinary readers, since they have more of what may fairly be called stage effect. But in my opinion, the value of our best novels lies in their picture of finer feelings. This is what I have in view. I also wish to show the wrongs of different classes of women, which are equally cruel, although they must vary because of the difference in education.

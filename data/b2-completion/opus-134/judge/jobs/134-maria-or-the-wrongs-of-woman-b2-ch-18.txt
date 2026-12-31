@@ -1,0 +1,35 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 5 (3/9)
+
+TEXT:
+"I now stole bread, because I truly needed it. Yet whatever else was taken, even things I had no power to take, I was blamed for it. I was the thieving cat, the greedy dog, the silent animal who must bear everything. If I tried to defend myself, nobody asked any questions. I was silenced with the words, 'Hold your tongue, you never tell the truth.' Even the air I breathed was poisoned with scorn, for I was sent to the neighbouring shops with 'Glutton', 'Liar' or 'Thief' written on my forehead. At first this was the most bitter punishment. It had made me shed many lonely tears, in the only moments when I was allowed to rest. But in the end a silent pride, or a kind of dull despair, made me almost indifferent to their contempt.
+
+"So I was the target of cruelty until my sixteenth year, and then I can only describe a change of misery, for I never knew an end to it. Allow me first to make one remark. Looking back, I believe that most of my misery came from being thrown into the world without the great support of life, a mother's affection. I had no one to love me, or to make others respect me, so that I could learn to win respect. I was an egg dropped on the sand. I was a beggar by nature, chased from family to family. I belonged to nobody, and nobody cared for me.
+
+"I was despised from my birth, and I was refused any chance of finding a place in society. Yes, I did not even have the chance of being considered a fellow creature. The people I lived with had been made hard by the low tricks of trade and the mean methods of poverty. Yet they were not without pity, though they never felt it for me. I was, in fact, born a slave, and shame chained me to slavery for my whole life. I had no companions to make it lighter by their sympathy, or to teach me by their example how to rise above it. But let me go on with my story.
+
+"At sixteen I suddenly grew tall, and I looked almost pretty on a Sunday, when I had time to wash my face and put on clean clothes. My master had caught hold of me in the passage once or twice, but by instinct I avoided his disgusting touch. One day, however, when the family were at a Methodist religious meeting, he arranged to be alone in the house with me. By blows, yes, by blows and threats, he forced me to submit to him. After that, to avoid my mistress's fury, I had to obey him and creep to my attic when he ordered it, with growing hatred.
+
+"The pain that was now locked inside me seemed to open a new world to me. I began to think beyond myself and to grieve for human misery, until I discovered with horror (ah, what horror!) that I was going to have a child. I do not know why I felt a mixture of despair and tenderness. Perhaps it was because I had always been called a bastard, and a bastard seemed to me the creature in the world that most deserved pity.
+
+"I told my master this dreadful news, and he was almost as alarmed as I was, for he feared his wife, and public blame at the meeting. Some weeks passed while he considered what to do, and I was in continual fear that people would notice my changed shape. Then he gave me a small bottle of medicine and told me to take it, explaining quite openly what it was for. I burst into tears, for I thought that I would be killing myself. Yet was a self like mine worth saving? He cursed me for being a fool and left me to my own thoughts. I could not make up my mind to take this devilish drink, but I wrapped it in an old gown and hid it in a corner of my box.
+
+"Nobody suspected me yet, because they were used to seeing me as a creature of another species. But at last the storm broke over my unlucky head. I shall never forget it! One Sunday evening, when I had been left to look after the house as usual, my master came home drunk and forced himself on me again. He was so drunk that he forgot his usual caution, and my mistress came in and found us. The sight could not have been more hateful to her than to me.
+
+"Drink had made her husband brave, and he did not fear her then. Nor did he have much reason to, for she instantly turned all her anger on me. She tore off my cap, and scratched, kicked and beat me until she had used up her strength. As she rested her arm, she declared that I had tempted her husband away from her. But could anything better be expected, she asked, from a wretch whom she had taken into her house out of pure charity? What a flood of insults poured out! Finally, almost breathless, she said that I was born a whore, that it was in my blood, and that nothing good could come to those who sheltered me.

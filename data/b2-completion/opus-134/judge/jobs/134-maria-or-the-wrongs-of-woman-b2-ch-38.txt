@@ -1,0 +1,33 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 10 (2/4)
+
+TEXT:
+"Some people support a system of what I call false refinement. They will not allow that a great part of love, in women as well as in men, begins in some ways without our choosing it. They may not admit that charms are as necessary to feed passion as virtues are to turn it, as it softens, into friendship. To such people I have nothing to say, nor to the moralists who insist that women ought to love their husbands, and can do so, because it is their duty.
+
+"But to you, my child, I may add some remarks, for my heart trembles for your future conduct. They come from what I feel now, as I look back calmly on this period of my life. Novelists or moralists sometimes praise it as a virtue when a woman is cold by nature and lacks passion. They make her give in to her eager lover out of mere pity, or to carry out a cold plan for future comfort. This disgusts me. Such women may be good in the ordinary sense of the word, and do no harm, but they do not seem to me to have the fine nerves that make the senses truly alive. They may possess tenderness, but they lack that fire of the imagination which produces active feeling and positive virtue.
+
+"What should we call a woman who marries one man while her heart and imagination belong to another? Is she not an object of pity or contempt, when she breaks the sacred purity of her own feelings in this way? Indeed, it is just as indelicate when she is indifferent to him, unless she is by nature without feeling. In that case it is only a matter of exchange, and I have nothing to do with the secrets of trade. Yes, I eagerly wish you to have true honesty of mind and purity of affection, but I must insist that heartless conduct is the opposite of virtue. Truth is the only basis of virtue. We cannot, without corrupting our minds, try to please a lover or husband except in proportion as he pleases us. Men, in order to make us slaves more effectively, may teach this one-sided morality, and lose sight of virtue by dividing it into the duties of particular positions in life. But let us not blush for nature without a cause!
+
+"After these remarks, I am ashamed to admit that I was expecting a child. The greatest sacrifice of my principles in my whole life was to allow my husband to be intimate with me again. Yet to this cruel act of self-denial, when I wished the earth to open and swallow me, you owe your birth, and I owe the unspeakable pleasure of being a mother. There had been some delicacy in my husband's attentions when we were first married. But now his foul breath, spotted face and bloodshot eyes disgusted my senses, and his coarse manners and loveless closeness disgusted my taste just as much.
+
+"Imagine a wife who had become hateful through constant drunkenness. A man would be expected only to support her, yes, barely to give her enough to live on. But who would expect him to love her, or think it possible? Unless his youth and warm years were gone, people would think it just as unreasonable to insist that he should not love another, or else lose almost everything that is considered valuable in life. Yet woman, who is called weak in reason and powerless in will, is required to preach to herself until she turns to stone, and to waste her life away in trying to reform her brutal mate.
+
+"He may even spend her property on wild living and drink, the very drink that makes him so hateful. By limiting her expenses, he may prevent her from finding relief in society from a tiring, joyless life. For she has no power over their shared fortune, and it must all pass through his hands. And if she is a mother, what must she not endure? In the present state of women, it is a great misfortune to be prevented from carrying out a mother's duties and developing her affections. But I have let a mother's tenderness lead me into thoughts that I did not plan, and that interrupt my story. Yet the full heart will overflow.
+
+"Mr. Venables' money troubles did not make him dear to me now. Still, anxious to help, I tried to persuade him to spend less, but he always had some reasonable-sounding excuse for not following my advice. Humanity, pity, and the interest that comes from the habit of living together made me try to help him and feel for him. But when I remembered that I was bound to live with such a being for ever, my heart died within me. My desire to improve myself grew weak, and a poisonous melancholy took hold of my soul. Marriage had shut me up for life, as if in the Bastille, the famous French prison. I found that I was able to enjoy the various pleasures of existence, yet, chained by society's unfair laws, I saw this fair world as one great emptiness.

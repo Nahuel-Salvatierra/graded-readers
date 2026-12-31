@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 12 (2/4)
+
+TEXT:
+"He had no idea that I was ruled by a decision of my judgment, which was quite different from a sudden burst of resentment. He did not know what it was to feel anger against vice, and he often boasted of his mild temper and his readiness to forgive injuries. This was true, but only because he thought that to be deceived was simply to meet a trick he had not guarded against. Then, with false fairness, he would remark that in the same situation he might have been tempted to do the same. And, as his heart never opened to friendship, it was never wounded by disappointment. It is true that he called every new acquaintance 'the cleverest fellow in the world'. He really thought so, until the newness of the man's talk or manners no longer had any effect on his slow spirits. His respect for rank or fortune lasted longer, even when he had no plan to use them for his own advantage.
+
+"After some introductory talk, he spoke of my situation. I had thought my blood was cooler, but it rushed to my face as he spoke. He asked me to think, and to act like a sensible woman, as the best proof of my superior understanding. He had to admit, he said, that I had sense, if I only knew how to use it. I was not, he said with special weight, without my passions, and a husband was a convenient cover. He was liberal in his way of thinking. Many other married people, who were above common prejudices, silently agreed to let each other follow their own desires. Why should we not do the same? He had meant nothing more than this in the letter that I complained of. The pleasure I seemed to take in Mr. S——'s company had led him to believe that I did not find the man disagreeable.
+
+"A clerk brought in the day's letters. As I often did while he was discussing business, I went to the piano and began to play a favourite tune. I wanted to return to nature, as it were, and to drive out of my soul the false ideas I had just been forced to hear.
+
+"They had given me a feeling I have known before, when I looked at the dirty, wretched people in some of the back streets of London. I was ashamed to have to think of them as my fellow creatures, as if an ape had claimed to be my relation. Or it was like being surrounded by a poisonous fog, when I have wished that cannons could be fired to clear the heavy air, and give me room to breathe and move.
+
+"All my spirits were roused, and I made up a kind of introduction as I played. The music was probably wild and passionate, for I was lost in thought, and I made the sounds a sort of echo of my ideas.
+
+"When I paused for a moment, I met Mr. Venables' eyes. He was watching me with conceited satisfaction, as if to say, 'My last hint has done the job. She begins to know what is good for her.' Then he gathered up his letters. He said he hoped he would hear no more romantic nonsense, which was well enough in a girl just come from boarding school. After that he went, as usual, to the counting-house. I continued to play, and turned to a cheerful piece, which I performed with unusual energy. I heard footsteps come near the door, and was soon sure that Mr. Venables was listening. Knowing this only gave more life to my fingers. He went down to the kitchen, and the cook came to ask me what I would like to order for dinner, probably because he wished it. Mr. Venables came into the room again, pretending not to care. I saw that the cunning man was being too clever for his own good. I gave my orders as usual, and left the room.
+
+"While I was changing something in my dress, Mr. Venables looked in, begged my pardon for interrupting me, and disappeared. I took up some sewing, as I could not read. Two or three messages were sent to me, probably only so that Mr. Venables could find out what I was doing.
+
+"I listened whenever I heard the street door open. At last I thought I could recognise Mr. Venables' step, going out. I put my work aside, and my heart beat fast. Still, I was afraid to ask too quickly, and I waited a long half hour before I dared to ask the boy whether his master was in the counting-house.
+
+"He answered that he was not, so I told him to call me a coach. I hastily gathered a few necessary things, with a little parcel of letters and papers that I had collected the evening before. Then I hurried into the coach, and asked the coachman to drive to a distant part of the town.
+
+"I almost feared that the coach would break down before I got out of the street. When I turned the corner, I seemed to breathe a freer air. I could almost imagine that I was rising above the thick air of the earth. I felt as tired souls might be supposed to feel when they enter another state of existence.

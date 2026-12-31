@@ -1,0 +1,35 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 10 (3/4)
+
+TEXT:
+"When I urged my husband to be careful with money, I meant his own spending. I was forced to practise the strictest economy myself, or else make debts which, I had too much reason to fear, would never be paid. A wife has the poor privilege of making debts in her husband's name. I despised it, since it can only be useful to wicked or thoughtless women, and I decided not to add to the flood that was carrying him down. I did not yet know how far his dishonest business schemes went, though I was bound to honour and obey him.
+
+"A woman who is neglected by her husband, or whose manners are strikingly different from his, will always have men waiting to comfort and flatter her. Besides, the lonely state of a neglected woman, if she is not without charm, is particularly interesting. It wakes a kind of pity that easily slides into love. A man of feeling does not think of seducing her. He is himself seduced by the noblest emotions of his soul. He pictures all the sacrifices that a woman of deep feeling must make, and every situation in which his imagination places her touches his heart and fires his passions. He longs to take the helpless lamb into his arms, and to bring her dying hopes back to life, and so kindness changes into passion.
+
+"If he then discovers that he is loved, honour ties him to her. Yet he can foresee that he may later have to pay heavy damages, a sum of money ordered by a court, to the husband. And this husband never seemed to value his wife's company until he found that there was a chance of being paid for losing it.
+
+"Such are the unfair laws made by men. I will speak only of a woman's dependent state in the great question of property and the comforts that come from it. Even in this matter, she is much more harmed by the loss of her husband's affection than he is by the loss of hers. Yet where can she, condemned to a lonely, deserted home, look for compensation from the woman who draws him away from her? She cannot drive an unfaithful husband from his house, nor separate or tear his children from him, however guilty he may be. He is still the master of his own fate, and he enjoys the smiles of a world that would mark her with shame if she looked for comfort and dared to do the same as he had done.
+
+"These remarks do not come from experience, but only from the pity I feel for many good and pleasant women, the outlaws of the world. As for myself, I never encouraged any of the advances that were made to me, and my admirers fell away like shoots that come too early in spring. I did not even flirt with them. When I examined myself, I found that I could not flirt with a man without loving him a little. I also saw that, if I allowed any of what are called innocent freedoms, I should not be able to stop at that line. My reserve was then the result of delicacy. Free behaviour has freed many women's minds. But my conduct was most strictly ruled by my principles, until my improved understanding let me see how false are the prejudices at war with nature and reason.
+
+"Shortly after the change in my husband's conduct that I have mentioned, my uncle's failing health forced him to look for relief in a milder climate, and to sail for Lisbon. He left his will in the hands of a friend, a respected lawyer. Before this he had questioned me about my situation and state of mind. He declared very openly that he could not trust my husband's promises to last. He had been mistaken in George's character as it developed. Now he thought it fixed in a course that would certainly lead to ruin and disgrace.
+
+"We spent the evening before his departure alone together. He held me to his heart and called me by the loving name of 'child'. He was more than a father to me! Why was I not permitted to do a daughter's last duties, and to make his death-bed easier? His manner seemed to show that he was sure he would never see me again. Yet he asked me, most earnestly, to come to him if I should be forced to leave my husband. He had already expressed his sorrow at hearing that I was expecting a child, for he had meant to persuade me to go with him until I told him of it. He was sincerely sorry that any new tie should bind me to a man whom he thought so unable to judge my value. Such was the kind language of affection.
+
+"I must repeat his own words, for my mind can never lose them:

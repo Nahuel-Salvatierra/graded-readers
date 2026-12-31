@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 9 (1/4)
+
+TEXT:
+"I take up my pen again to escape from thought. I was married, and we hurried to London. I had intended to take one of my sisters with me. A strong reason for marrying had been my wish to have a home where I could receive them, now that their own had become so unhappy that it hardly deserved the name. An objection was made to her coming, which seemed reasonable, and I unwillingly agreed. However, I was readily allowed to take Molly, poor Peggy's daughter. In the country, people often connect London with success in life, and Molly, fresh and blooming as May, said goodbye to Peggy with tears in her eyes.
+
+"I did not even feel hurt by the refusal about my sister until I heard what my uncle had done for me. Then I was simple enough to speak warmly of my sisters' situation, and to ask my husband to give them a thousand pounds each, which seemed to me only just. He gave me a kiss, and asked me if I had lost my senses. I started back, as if I had found a wasp in a rose bush. I protested. He sneered, and the demon of discord entered our paradise, to poison every new joy with his foul breath.
+
+"I had sometimes noticed that my husband's understanding was weak. But I was misled by a common opinion, that a good nature matters more than anything else in our relations with others. So the more I saw how narrow his mind was, the larger I imagined his heart to be. Fatal error! How quickly does this much-praised mildness turn to bitterness through contact with the world, if there is nothing more generous to feed the living source of virtue!
+
+"One feature of my character was that I believed people far too easily. But once my eyes were opened, I saw only too clearly everything that I had overlooked before. My husband had sunk in my opinion. Still, there are youthful emotions which, for a while, fill the space where love and friendship should be. Besides, I needed some time to see his whole character in a true light, or rather to let it become fixed. While events were developing my mind and improving my taste, business and coarse pleasures were closing his against any possibility of improvement. At last, by putting out every spark of virtue in himself, he began to imagine that it existed nowhere.
+
+"Do not let me mislead you, my child. I do not mean that any human being is entirely unable to feel the generous emotions on which every true principle of virtue is built. But I fear that they are often very weak. They are like the power to catch fire, which is hidden, more or less, in all substances. Often they sleep for ever, because the circumstances needed to wake them never occur.
+
+"I discovered by chance, however, that my husband had lost money in trade. This was the natural result of his gambler's desire to become rich suddenly, and the five thousand pounds given me by my uncle had been paid at a very convenient moment for him. You may think it strange, but this discovery gave me pleasure. His money troubles made him dearer to me. I was glad to find an excuse for his conduct towards my sisters, and my mind became calmer.
+
+"My uncle introduced me to some literary people, and the theatres never failed to entertain me. With delight I watched the famous actress Mrs. Siddons when, with dignity and delicacy, she played Califta. Without intending to, I repeated her words after her, in the same tone and with a long sigh, that hearts like ours were joined in a pair, but were not alike.
+
+"At first, these emotions simply came to me. But as I met men of intelligence and polished manners, I could not help sometimes regretting my early marriage. In my haste to escape from being dependent for a time, and to spread my new wings in an unknown sky, I had been caught in a trap and caged for life. Still, London was new to me, and my husband was attentive and fond, for he had some personal affection for me. So several months slipped away. Yet I did not forget the situation of my sisters, who were still very young. I persuaded my uncle to settle a thousand pounds on each of them, and to place them in a school near town, where I could visit them often, as well as have them at home with me.
+
+"I now tried to improve my husband's taste, but we had few subjects in common. Indeed, he soon seemed to take little pleasure in my company, unless he was hinting to me how he could use my uncle's wealth. When we had visitors, I was disgusted by his showy display of riches, and I often left the room to avoid listening to exaggerated tales of money won by lucky chances.

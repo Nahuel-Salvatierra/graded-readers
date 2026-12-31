@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 13 (2/4)
+
+TEXT:
+"She expressed her pity with such honest warmth that I felt comforted. I am not one of those delicate people who are so alarmed by a vulgar accent or gesture that they ignore real kindness. I was always glad to see in others the humane feelings that I loved to practise myself. Sometimes, when I have remembered some ridiculous details that belonged to a moment of emotion, I have shaken with laughter, though at the time I would have thought it wicked even to smile. My dearest girl, your improvement is always in my mind while I write. I mention these feelings because women are more used to observing manners than actions, and so they notice too quickly what is ridiculous. As a result, the sensitivity they boast of is often choked by false delicacy. True sensitivity is the helper of virtue and the soul of genius. In company, it is so busy with the feelings of others that it hardly notices its own. With what respect I have looked up to my uncle, the dear parent of my mind! I have seen him forget his own sufferings, of mind and body, in his desire to comfort people whose misfortunes were small beside his. He would have been ashamed to be as gentle with himself as he was with others. 'True courage,' he would say, 'means governing our own emotions, and forgiving in our friends the weaknesses that we would not accept in ourselves.' But where is my loving regret leading me!
+
+"'Women must be obedient,' said my landlady. 'Indeed, what else could most women do? Who had they to support them, except their husbands? Not every woman, and especially not a lady, could go through good times and bad, as I have done, to earn a little bread.'
+
+"She was in the mood to talk, and went on to tell me how the world had treated her. If anyone knew what it was to have a bad husband, she said, she did. I saw that she would be very hurt if I did not listen to her story. So I did not try to interrupt her, though I wished she would go out as soon as possible to look for a new place where I could hide once more.
+
+"'I had saved a little money while I was a servant,' she began, 'and I was talked into marrying a good-looking man, for we must all be in love once in our lives. He was a footman in the same family, without a penny to his name. My plan was to take a house and rent out rooms. All went well until my husband met a shameless woman who chose to live on other people's money, and then everything was ruined. He got into debt to buy her fine clothes, such clothes as I never thought of wearing myself. And, would you believe it, he signed a legal paper that let his creditors take my own goods, bought with the money I had worked so hard to get! They came and took my bed from under me before I heard a word about it. Yes, madam, these are misfortunes that you gentlefolk know nothing of. But sorrow is sorrow, whichever way it comes.
+
+"'I looked for work as a servant again, which was very hard after having a house of my own! But he used to follow me, and make such trouble when he was drunk that I could not keep a job. He even stole my clothes and pawned them, that is, left them with a lender in return for cash. I went to the pawnbroker's shop and offered to swear that not a farthing of his money had paid for them. They said it made no difference, because my husband had a right to whatever I had.
+
+"'At last he joined the army, and I took a house, agreeing to pay for the furniture little by little. I almost starved myself until I had a little money again.
+
+"'He was away for six years, and, God forgive me, I thought he was dead. Then he came back and found me, with such a sorry face that I forgave him, and bought him new clothes from head to foot. But he had not been a week in the house before some of his creditors had him arrested. He sold my goods, and I found myself a beggar once more. I was no longer as able to work, go to bed late and get up early as when I first left service, and I had thought it hard enough then. He soon grew tired of me, when there was nothing more to take, and he left me again.
+
+"'I will not tell you how I was knocked about by life after that. At last I heard for certain that he had died in a hospital abroad, and I went back to my old business. But I have not yet been able to get out of my difficulties. So, madam, you must not be angry if I am afraid to run any risk. I know too well that women always have the worst of it when the law decides.'
+
+"After she had made a few more complaints, I persuaded my landlady to go out and look for a room for me. To be safer, I lowered myself to the mean trick of changing my name.

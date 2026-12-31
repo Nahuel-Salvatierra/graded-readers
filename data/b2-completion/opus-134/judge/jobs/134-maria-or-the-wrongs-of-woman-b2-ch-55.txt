@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 16 (1/3)
+
+TEXT:
+One morning the house seemed to be in complete confusion, and Jemima came in terror to tell Maria that her master had left it. She was assured that he had decided never to return, and too many facts supported this to leave any doubt. "So I am ready," said Jemima, "to go with you in your flight."
+
+Maria jumped up and looked quickly at the door, as if afraid that someone would lock it on her for ever.
+
+Jemima continued, "Perhaps I have no right now to expect you to keep your promise, but it depends on you to reconcile me with the human race."
+
+"But Darnford!" exclaimed Maria sadly, sitting down again and crossing her arms. "I have no child to go to, and liberty has lost its sweetness."
+
+"I am much mistaken if Darnford is not the cause of my master's flight," said Jemima. "His keepers assure me that they have promised to hold him for two days longer, and then he will be free. You cannot see him, but they will give him a letter the moment he is free. Tell him in it where he can find you in London, and choose some hotel. Give me your clothes. I will send them out of the house with mine, and we will slip out at the garden gate. Write your letter while I make these arrangements, but lose no time!"
+
+In an excitement that nothing could calm, Maria began to write to Darnford. She called him by the sacred name of "husband", and told him to hurry to her and share her fortune, or she would return to him. They were to meet at a hotel in the Adelphi, a district of London.
+
+The letter was sealed and handed over. Maria went down with light footsteps, yet terrified at their sound. She hardly breathed, and vaguely feared she would never get out at the garden gate. Jemima went first.
+
+A figure with a face like that of a man possessed by a devil crossed the path and seized Maria by the arm. Maria's only fear was of being stopped. "Who are you? What are you?" she cried, for the shape was hardly human. "If you are made of flesh and blood, do not stop me!" His ghastly eyes glared at her.
+
+"Woman," interrupted a voice that seemed to come from a grave, "what have I to do with you?" Still he held her hand, whispering a curse.
+
+"No, no, you have nothing to do with me," she exclaimed. "This is a moment of life and death!"
+
+With more than natural strength she broke away from him, threw her arms round Jemima and cried, "Save me!" As they opened the door, the creature from whom she had freed herself picked up a stone and, as if it were some hellish game, threw it after them. They were out of his reach.
+
+When Maria arrived in town, she drove to the hotel they had chosen. But she could not sit still. Her child was always before her eyes, and all that had happened while she was locked up seemed to be a dream. She went to the house on the edge of the city where, as she now discovered, her baby had been sent. The moment she entered, she felt sick at heart, and she was not surprised that the place had been the death of her child. She asked the necessary questions, and was shown the churchyard where the baby rested under the grass. A little dress worn by the nurse's child caught her eye, for Maria had made it herself. The nurse was glad to sell it for half a guinea, about ten shillings. Maria hurried away with it to the hired coach that was waiting, and gazed at it until she reached her hotel.
+
+She then visited the lawyer who had made her uncle's will, and explained her situation to him. He readily gave her some of the money that he still held, and promised to consider the whole case. Maria only wished to be allowed to live quietly. She found that several bills, apparently with her signature, had been presented to her agent for payment, and she knew at once who had forged them. But she disliked threatening as much as begging, so she asked her friend, the lawyer, to call on Mr. Venables. He was never at home. At last his agent, the other lawyer, offered Maria a promise with conditions: she would be left in peace as long as she behaved properly, if she would give up the forged bills. Without thinking enough, Maria agreed. Darnford had arrived, and she wished to live only for love. She wished to forget the pain she felt whenever she thought of her child.
+
+They took furnished rooms together, for she was too proud to hide the truth. Jemima insisted on being considered her housekeeper and on receiving the usual wages. On no other terms would she stay with her friend.

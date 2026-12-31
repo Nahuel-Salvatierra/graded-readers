@@ -1,0 +1,31 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 7 (2/6)
+
+TEXT:
+"My mother was lazy by nature, and this prevented her from paying much attention to our education. But the healthy wind of a nearby heath, where we ran about as we liked, protected us from the illnesses that bad food might have caused. To enjoy the open air and freedom was paradise after the unnatural control at our fireside. There we often had to sit for three or four hours together without daring to say a word, when my father was in a bad mood because he had no work or no noisy amusement. I had one advantage, however: a teacher, my father's brother. He had been intended for the church, and so of course he had received a good education. But he fell in love with a young lady of great beauty and large fortune, and he also formed some opinions that did not suit the profession planned for him. So when a nobleman offered to take him to India as his private secretary, he accepted, with the highest hopes of success.
+
+"He wrote regularly to the woman he loved, and received her letters. Complicated business was especially tiring to a man with a romantic mind, and this, together with the forced absence, increased his love. Every other passion was lost in this great one, and only made it stronger. He dreamed that her relations, who had despised him, would in their turn beg him to join the family, and that all the pleasures of good taste would be added to the triumph of love. While he enjoyed the warm sunshine of love, friendship also promised him its fresh dew. A friend, whom he loved next to the lady herself, knew the secret, and passed the letters from one to the other, so that her curious relations would not notice. A friend who proves false in such a situation is, my dearest girl, an old story. Yet do not let this example, or the cold warnings of unfeeling moralists, make you try to silence your hopes. They are the buds that open naturally in the spring of life! While your own heart is sincere, always expect to meet another that is warm with the same feelings, for to run away from pleasure is not to avoid pain!
+
+"By good luck rather than by skill, my uncle made a large fortune. He returned to England on the wings of love, lost in the sweetest dreams, to share it with the lady and his friend. He found them married to each other.
+
+"There were some circumstances, which I need not describe, that made the friend's guilt far worse. The deception had been carried on to the last moment, and it was so low that it had the most violent effect on my uncle's health and spirits. His native country, and the world itself, had lately seemed a garden full of flowers. Now, ruined by treachery, it seemed to have changed into a dry desert, the home of hissing snakes. Disappointment poisoned his heart. As he thought constantly about his wrongs, he was attacked by a violent fever, and then by a disorder of the mind. When his body grew stronger, this gave way only to a lasting sadness.
+
+"Since he declared that he never intended to marry, his relations were always gathering round him and flattering him in the most shameless way. But he was disgusted with mankind, and received them with scorn or bitter mockery. When I began to talk, something in my face pleased him. Since his return he had seemed dead to affection, but I showed him innocent fondness and soon became his favourite. He tried to widen and strengthen my mind, and the more I absorbed his opinions, the dearer I grew to him. He had a powerful way of speaking, and a certain wildness in his looks and gestures made it more so. It was just what would hold the attention of a young and eager mind. It is not surprising, then, that I quickly preferred his opinions to all others, and respected him as a superior kind of being. With great warmth he taught me self-respect, and a proud awareness of acting rightly, whatever the world might blame or praise. Indeed, he almost taught me to face its blame boldly, and even to despise it, when I was sure that my own intentions were right.
+
+"He tried to prove to me that nothing in the world deserved the name of love or friendship. But he painted such lively pictures of his own feelings, which disappointment had made permanent, that he printed them deeply on my heart and excited my imagination. These remarks are necessary to explain some peculiarities in my character, which the world vaguely calls romantic.

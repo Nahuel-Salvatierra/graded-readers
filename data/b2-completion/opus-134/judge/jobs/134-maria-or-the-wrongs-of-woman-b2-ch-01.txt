@@ -1,0 +1,31 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Preface
+
+TEXT:
+This book offers the public the last literary work of an author whose fame has been unusually wide. Her talents have probably been admired most by the people who judge talent with the greatest accuracy and care. Few of those who could ever have enjoyed her writings would have wished this fragment to be kept from the public simply because it is a fragment. There is a feeling, very dear to people of taste and imagination, that finds a sad pleasure in looking at such unfinished works of genius. They are only sketches. But if they had been completed as fully as the writer imagined them, they might perhaps have given a new direction to the way the whole world behaves.
+
+The author had long loved to think about the purpose and structure of this work, and she believed that they could produce an important effect. She had been writing it for a period of twelve months. She was anxious to do justice to her idea, and she began the manuscript again and revised it several different times. She was far from considering the part given to the public here as finished. In a letter to a friend, written directly on this subject, she says, "I know perfectly well that some of the events ought to be put in a different order, and made stronger by a better balance of light and shade. I also wished to make some use of criticism before I began to arrange my events into a story, the outline of which I had sketched in my mind." A longer part of this letter is added to the author's preface.
+
+The only friends to whom the author showed her manuscript were Mr. Dyson, the translator of a book called The Sorcerer, and the present editor. The part they saw consisted of the first fourteen chapters. Even the most inexperienced author could not have shown a stronger desire to learn from any criticism and opinions that they might offer.
+
+While he was preparing these pages for printing, the editor had to connect the more finished parts, in some places, with pages from an older copy. Sometimes an extra line or two seemed necessary for that purpose. Wherever he has taken this liberty, the added phrases were placed in brackets. It is the editor's most sincere desire to put nothing of himself into the work, but to give the public both the words and the ideas of the real author.
+
+What follows on the next pages is not a preface that the author wrote out in full. It is only a set of notes for a preface. Although she never completed them in the way she intended, they seemed worth keeping.
+
+W. GODWIN.

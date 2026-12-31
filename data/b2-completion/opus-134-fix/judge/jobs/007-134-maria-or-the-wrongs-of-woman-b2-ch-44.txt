@@ -1,0 +1,27 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 11 (4/4)
+
+TEXT:
+"Nothing calms the mind like a firm purpose. I felt as if I had thrown a great weight off my heart, and the air itself seemed lighter. I hated the institutions of society, which allow men to be tyrants over women, but I was hardly thinking of my own case when I hated them. Present difficulties did not matter to me now. My mind had stopped fighting with itself, because my reason and my wishes finally agreed.
+
+"Before this, I had seen a cruel task in front of me for the rest of my long, slow life. I would have to fight my disgust for my husband, and to destroy every hope that my lively imagination gave me. Now that task was gone. I had once welcomed the idea of death, because it seemed my only chance of escape. Death was unknown and frightening, but it still seemed better than living with the man to whom I thought I was tied for ever. Yet life still had many charms, and it promised happiness, so I no longer wanted to die. I was content to live a little longer, although I did not know what I was waiting for. I did not want to leave this warm, bright world before I had enjoyed all the love in me.
+
+"My present situation turned my thoughts in a new direction. Now I seemed to see the truth clearly. How could I have thought, before that final insult, that I was joined for ever to such a wicked and foolish man? I asked myself, 'Did an evil spirit put a spell on me when I was born? Or did a demon confuse my mind, and use false beliefs to take away my freedom to choose?'
+
+"I followed this line of thought. It led me beyond my own troubles, to consider the misery that belongs especially to women. 'There were once cruel tyrants,' I thought, 'who enjoyed their power so much that they ordered criminals to be chained to dead bodies. People will always hate those tyrants for this, even though the criminals had done terrible things. Yet surely the laws that tie two people together for ever are much more inhuman, when their minds can never truly meet! What can equal the misery of a woman in such a marriage? She must either kill her own feelings or face public disgrace.'"

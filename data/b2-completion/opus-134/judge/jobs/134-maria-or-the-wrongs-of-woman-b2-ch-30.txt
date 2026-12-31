@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 7 (5/6)
+
+TEXT:
+"He demanded Peggy's rent and, though she begged him not to, her poor goods had been seized and sold. So she did not have a bed to lie on and, what was worse, neither did her children, 'for she had known sorrow enough'. She knew that I was good-natured and very charitable. But she did not like to ask for more than she needed, and was too proud to beg while people could be made to wait. Now, if she was turned out of her house, she must expect to lose all her customers. Then she must beg or starve, and what would become of her children? 'If Daniel had not been pressed—but God knows best—all this could not have happened.'
+
+"I had two mattresses on my bed. Why did I need two, when such a good woman had to lie on the ground? My mother would be angry, but I could hide it until my uncle came to the country. Then I would tell him the whole truth, and if he forgave me, heaven would.
+
+"I begged the housemaid to come upstairs with me. (Servants always feel for the troubles of the poor, and so would the rich if they knew what poverty was.) She helped me to tie up the mattress. I realized, too, that one blanket would be enough for me until winter, if I could persuade my sister, who slept with me, to keep my secret. She came in while we were packing, and I gave her some new feathers to keep her quiet. We got the mattress down the back stairs without being seen. I helped to carry it, and I took with me all the money I had, and what I could borrow from my sister.
+
+"When I got to the cottage, Peggy declared that she would not take what I had brought secretly. But my firm purpose made me eager and eloquent. With tears in my eyes I held her hand, and assured her that my uncle would protect me from blame when he was in the country again. I also described what she would suffer in parting with her children, after she had kept them for so long from depending on the charity of the parish. Unwillingly, she agreed.
+
+"My plan to be useful did not end here. I decided to speak to the lawyer, who often paid me compliments. His character did not frighten me. I imagined that Peggy must be mistaken, and that no man could refuse to listen to such a tale of trouble upon trouble. So I decided to walk to the town with Mary the next morning, and ask him to wait for the rent and keep my secret until my uncle's return.
+
+"I slept sweetly and, waking with the first light of day, I ran happily to Mary's cottage. What charms a light heart spreads over nature! Every bird that sang in a bush, every flower that brightened the hedge, seemed to be put there to wake me to delight—yes, to delight. The present moment was full of happiness, and I did not give a thought to the future, except to look forward to my success with the lawyer.
+
+"This man of the world, with his pink face and false smile, received me politely, even kindly. He listened pleasantly to my arguments, though he hardly noticed Mary's tears. I did not then suspect that my eloquence was in my face, in the blush of a girl of seventeen. Kindness to women is said to mark an advancing civilization. Yet in such a world the beauty of a young girl was far more interesting than the distress of an old woman. Pressing my hand, he promised to let Peggy stay in the house as long as I wished. I pressed his hand even more warmly in return, I was so grateful and so happy. My innocent warmth made him bold, and he then kissed me. I did not draw back, for I took it for a kiss of charity.
+
+"As happy as a bird, I went to dine at Mr. Venables's house. Before this I had obtained five shillings from my father, to help buy new clothes for the poor children in my care. I had also persuaded my mother to take one of the girls into the house, and I meant to teach her to work and read.
+
+"After dinner, when the younger people went to the music room, I told my tale with energy. That is, I spoke of Peggy's distress, without suggesting what I had done to help her. Miss Venables gave me half a crown, and the eldest son five shillings, but George sat unmoved. I was cruelly hurt by this disappointment, and could hardly stay on my chair. If I could have left the room unnoticed, I would have run home, as if to run away from myself. After several useless attempts to get up, I leaned my head against the marble chimney-piece. I looked at the green branches that filled the fireplace, forgot the company, and thought about how vain human hopes are. I was roused by a gentle touch on my shoulder from behind Charlotte's chair. I turned my head, and George slid a guinea into my hand, putting his finger to his lips to tell me to be silent.

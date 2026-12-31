@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 9 (4/4)
+
+TEXT:
+"Soon after the death of my sister, something happened which proved to me that the heart of an immoral man is dead to natural affection. A man may seem all tenderness to satisfy a selfish passion, but when the fit is over, he cares as little for the innocent child it produces as for the woman herself. I had noticed by chance an old woman of poor appearance, who called on my husband every two or three months to receive some money. One day, as I entered the passage of his little office, she was going out, and I heard her say, 'The child is very weak. She cannot live long. She will soon die out of your way, so you need not refuse her a little medicine.'
+
+"'So much the better,' he replied, 'and please mind your own business, good woman.'
+
+"I was struck by his unfeeling, inhuman voice, and drew back. I decided to try to speak to the woman when she came again, not from curiosity, for I had heard enough, but in the hope of helping a poor, abandoned girl.
+
+"A month or two passed before I saw this woman again. This time she was holding the hand of a child who walked unsteadily, hardly able to support her own weight. My husband was not at home, and they were going away, to return at the hour when he was expected. I asked the woman to walk into the parlour. She hesitated, but obeyed. I assured her that I would not tell my husband (the word seemed to make it hard for me to breathe) that I had seen her, or his child. The woman stared at me in astonishment, and I turned my eyes to the miserable, dirty little creature who was with her. She could hardly stand, her skin was yellowish and her eyes were sore. She had an indescribable look of cunning, and her face was lined by pain and bad temper.
+
+"'Poor child!' I cried.
+
+"'Ah! You may well say poor child,' replied the woman. 'I brought her here to see whether he would have the heart to look at her, and not get some advice for her. I do not know what the people who nursed her deserve. Why, her legs bent under her like a bow when she came to me, and she has never been well since. But if they were no better paid than I am, it is certainly not surprising.'
+
+"I asked more questions, and learned that this miserable child was the daughter of a servant, a country girl who had caught Mr. Venables' eye, and whom he had seduced. When he married he sent her away, because her condition could too easily be seen. After the birth she was left to live on the streets, and she died in a hospital within the year. The baby was sent to a nurse paid by the parish, the local church district that looked after the poor. Later she was sent to this woman, who did not seem much better. But what could be expected from such a mean bargain? She was paid only three shillings a week for the child's food and washing.
+
+"The woman begged me to give her some old clothes for the child. She assured me that she was almost afraid to ask the master for money to buy even a pair of shoes.
+
+"I grew sick at heart. Afraid that Mr. Venables might come in, and force me to express my horror, I quickly asked where she lived. I promised to pay her two shillings a week more, and to call on her in a day or two. I put a little money into her hand as a proof of my good intention.
+
+"If the state of this child affected me, what were my feelings at a discovery I made about Peggy...?"
+
+[Editor's note: The manuscript is not complete here. The author seems to have planned an episode about Peggy, but she never wrote it.]

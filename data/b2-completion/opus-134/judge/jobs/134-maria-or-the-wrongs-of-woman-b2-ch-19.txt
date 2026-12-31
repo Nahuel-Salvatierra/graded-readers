@@ -1,0 +1,35 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 5 (4/9)
+
+TEXT:
+"My condition was, of course, discovered, and she declared that I should not stay another night under the same roof as an honest family. So I was pushed out of doors. My few poor things were thrown after me, after a contemptuous search in case I had stolen anything.
+
+"There I was in the street, with nothing! Where could I creep for shelter? I had had no right to my father's roof even before shame followed me. Now I shrank, as if from death, from my stepmother's cruel words and my father's curses. I could not bear to hear him curse the day I was born, though life had been a curse to me. I thought of death, but with a confused feeling of terror. I leaned my head on a post and jumped at every footstep, afraid it was my mistress coming to tear my heart out.
+
+"One of the shop boys passed by and heard my story. He went immediately to describe my situation to his master, and he used the right argument: the scandal if I were left to repeat my tale to everyone who asked. My master had been made sober by his wife's rage, which fell on him once I was out of her reach, and he saw the sense of this. He sent the boy to me with half a guinea, about ten shillings, and told him to take me to a house where beggars and other outcasts slept.
+
+"I spent that night numb, or in despair. I hated mankind, and I hated myself.
+
+"In the morning I went out to meet my master at the hour when he usually left home. When I came up to him, he swore at me, called me a foul name, and declared that I had disturbed the peace of his family. He had sworn to his wife, he said, never to take any more notice of me. He left me, but he came back at once. He told me that he would ask his friend, a parish officer in charge of the poor, to get a nurse for the brat I said was his. And he advised me not to use his name freely, if I wished to stay out of the house of correction, a prison for minor offenders.
+
+"I hurried back to my hole, and my rage gave way to despair. I looked for the drink that was meant to end my pregnancy, and I swallowed it. I wished that it might destroy me at the same time as it stopped the movements of new life, which I felt with an emotion I cannot describe. My head turned, my heart grew sick, and in the horror of approaching death I forgot the pain of my mind. The effect of the medicine was violent, and I was in bed for several days. But I was young and strong, and I recovered. Once more I crawled out, to ask myself the cruel question, 'Where shall I go?' I had only two shillings left in my pocket. A poor woman who slept in the same room had spent the rest on my bed and on necessary things, which she shared.
+
+"With this wretched woman I went into the nearby streets to beg. My sad appearance drew a few pence from idle people, so that I could still pay for a bed. When I was well again, and had been taught to look my best in my rags, men spoke to me for different reasons. I gave in to the desire of the brutes I met, with the same hatred that I had felt for my even more brutal master. Since then I have read in novels about the sweet words of seduction, but I did not even have the pleasure of being tempted into vice.
+
+"I shall not," Jemima said, interrupting her story, "lead your imagination into all the scenes of misery and vice that I was forced to see, or describe each stage of my shameful life. Fate dragged me through the very gutters of society. I was still a slave, a bastard, and the common property of all. I wish to hide nothing from you: I grew used to vice, and I picked the pockets of the drunkards who abused me. By my conduct I proved that I deserved the names they threw at me, even at moments when distrust ought to stop.

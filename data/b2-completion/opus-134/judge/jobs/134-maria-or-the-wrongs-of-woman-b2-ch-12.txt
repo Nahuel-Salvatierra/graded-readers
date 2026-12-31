@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 3 (2/4)
+
+TEXT:
+Maria was impatient to see her fellow-sufferer, but Darnford was even more eager for a meeting. He was used to giving way to every impulse. Women are taught to hold back their most natural feelings, and to learn artificial manners in place of nature's charming frankness. He had never been taught this, so every desire became a flood that swept away all opposition.
+
+His travelling trunk, which contained the books he had lent to Maria, had been sent to him, and he used part of its contents to bribe his chief keeper. The man first made him promise most solemnly that he would return to his room without trying to explore any part of the house. Then, as evening grew dark, he led him to Maria's room.
+
+Jemima had told Maria about the visit. She waited, trembling with impatience, to see the man who had once before rescued her from oppression, and she was inspired by a vague hope that he might set her free again. He entered with a lively expression, made to charm a romantic mind. He quickly turned his eyes from her to the room, and looked around it with apparent pity and anger. Sympathy lit up his eyes. Taking her hand, he bowed over it respectfully and exclaimed, "This is extraordinary! To meet you again, and in such circumstances!" Still, although the coincidence that had brought them together once more was so striking, their full hearts did not overflow.
+
+After this first visit they were allowed to repeat their meetings often. Yet for some time their conversation was so reserved that all the world might have listened to it. The only exception was when they discussed some literary subject. Then flashes of feeling, made stronger as their faces relaxed, seemed to remind them that their minds already knew each other.
+
+Little by little, Darnford began to tell her his story. He informed her briefly that he had been a thoughtless young man who spent too much. Yet as he described his faults, they seemed to be only the generous excesses of a noble mind. Nothing mean had stained the brightness of his youth, and no selfishness had been hidden in his young heart, even while other people were deceiving him. However, he had been slow to gain the experience he needed to protect himself from being cheated in the future.
+
+"I shall tire you," he continued, "by talking so much about myself. If powerful emotions did not draw me to you" (his eyes shone as he spoke, and a trembling seemed to run through his manly body) "I would not waste these precious moments on such a subject.
+
+"My father and mother were people of fashion, and their marriage was arranged by their parents. He was fond of horse racing, and she was fond of the card table. I and two or three other children, who have since died, were kept at home until we became unbearable. My father and mother openly disliked each other and showed it continually, and the servants were of the corrupt kind usually found in the houses of rich people. My brothers and my parents all died, and I was left to the care of guardians and sent to Eton, a famous boarding school. I never knew the sweetness of family affection, but at school I missed being indulged and being treated with empty respect.
+
+"I will not disgust you with an account of the vices of my youth, which a woman of delicate feelings can hardly understand. I was taught to love by a creature I am ashamed to mention, and the other women with whom I later became intimate were of a class that you can know nothing about. I met them at the theatres, and when their eyes danced with life, I was not easily disgusted by the coarse words that came from their lips.
+
+"A few years after I came of age, I had spent the whole of a considerable inheritance, except for a few hundred pounds. My only choice was to buy a commission, that is, an officer's position, in a newly formed regiment which was being sent to conquer America. I was sorry to give up a life of pleasure, but this was balanced by my curiosity to see America, or rather to travel. Besides, nothing had happened in my youth that might have tied my heart to my own country. I shall not trouble you with the details of military life. It still kept my blood in motion until, towards the end of the war, I was wounded and taken prisoner.

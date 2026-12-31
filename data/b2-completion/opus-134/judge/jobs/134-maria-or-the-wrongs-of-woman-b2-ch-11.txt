@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 3 (1/4)
+
+TEXT:
+While she was reading the first packet of books, Maria had written in one of them, with her pencil, a few exclamations of pity and sympathy. She had almost forgotten them. Then, as she was turning over the pages of one of the books lately brought to her, a slip of paper dropped out, and Jemima quickly snatched it up.
+
+"Let me see it," demanded Maria impatiently. "Surely you are not afraid of trusting me with the outpourings of a madman?"
+
+"I must think about it," replied Jemima, and she left with the paper in her hand.
+
+In such a lonely life, the passions become too strong. Maria therefore felt great resentment and annoyance, and she had not had time to control them before Jemima came back and gave her the paper.
+
+"Whoever you are, who share my fate, accept my sincere sympathy. I would have said protection, but I am denied that privilege of a man.
+
+"My own situation forces a dreadful suspicion on my mind. I may not always long for freedom in vain. Tell me, are you... I cannot ask the question. Yet I will remember you when my memory can be of any use. I will ask why you are held here so mysteriously, and I will have an answer.
+
+"HENRY DARNFORD."
+
+By begging her urgently, Maria persuaded Jemima to let her write a reply to this note. Another followed, and another. They were not allowed to explain their present situation in these letters. But Maria mentioned clearly enough that he had once done her a service. Without noticing it, they began to exchange opinions on the most important subjects. Writing these letters was the business of the day, and receiving them was its moment of sunshine. By some means Darnford discovered which window was Maria's. When she next appeared at it, he made her a deep bow behind his keepers' backs, to show his respect and that he recognized her.
+
+Two or three weeks slipped by in this kind of communication. Maria had given Jemima the necessary information about her family, and during this time Jemima had clearly learned something. It increased her desire to please her prisoner, though she could not yet decide to set her free. Maria took advantage of this good change, without asking too closely about its cause. She was very eager to talk with another human being, and to see the man who had once protected her, though he was still a stranger to her. So she continually asked her guard to satisfy what was more than curiosity.
+
+Writing to Darnford led her thoughts away from the sad objects before her. It often stopped her from hearing the horrible noises around her, which had always filled her feverish imagination before. She thought it selfish to dwell on her own sufferings, among poor creatures who had lost not only everything that makes life dear, but their very selves. With sad seriousness, she imagined the winding paths of misery that had led so many to this gloomy home of broken souls, and tried to trace them back to the great source of human corruption. Often at midnight she was woken by terrible screams of devilish rage or of agonizing despair. The wild tones of pain, which no words can describe, proved that reason was completely absent. They raised images of horror in her mind, far more frightening than any that superstition ever drew in dreams.
+
+Besides, the changing gestures of this uncontrolled passion were often strangely striking to see. Some of their sudden remarks were irresistibly funny, and the little songs they sang, often after an awful silence, were heartbreakingly sad. All this held her attention and amused her imagination, while it tortured her soul. She was forced to watch the storm of the passions, and to notice the clear ray of reason. It was like a lamp trembling before it goes out, or like the lightning that divides the threatening clouds of an angry sky, only to show the horrors that darkness had hidden.
+
+Jemima would try to make the slow evenings pass by describing the character and habits of the unfortunate people whose figures or voices woke sorrow and sympathy in Maria's heart. Her stories were the more interesting because they always left room to guess at something extraordinary. Still, Maria was used to drawing general conclusions from what she observed. From all she heard, she concluded that it was a common mistake to suppose that people of ability were the most likely to lose control of their reason. Most of the cases she could examine seemed to show the contrary. The passions only appeared strong and out of proportion because the judgment was weak and had not been exercised. They gained strength as reason decayed, just as shadows grow longer while the sun goes down.

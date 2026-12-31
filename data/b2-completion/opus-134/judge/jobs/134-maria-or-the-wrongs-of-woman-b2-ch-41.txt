@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 11 (1/4)
+
+TEXT:
+"A gentleman of large fortune and polished manners had lately visited our house very often. He treated me, if possible, with more respect than Mr. Venables showed him. It could not yet be seen that I was expecting a child, and his company was a great relief to me, as for some time I had stayed mostly at home to avoid expense.
+
+"I always despised unnecessary secrets, and perhaps even wise ones, so my husband very easily discovered how much money my uncle had given me when he left. To force it from me, he used the old excuse of a copy of a writ, a court order against him, and I soon had reason to believe that it had been forged for the purpose. I admit that I was foolish to be tricked again and again. I had kept to my decision not to ask my uncle for any more help for my husband. Yet when I had received enough for my own needs, and for my plan of settling my younger brother in a respectable job, I allowed myself to be fooled by Mr. Venables' shallow excuses and hypocritical promises.
+
+"In this way he robbed me and my family, and defeated all my plans to be useful. Yet this was the man I was bound to respect and value, as if respect depended only on our own will! But a wife is as much a man's property as his horse or his ass, and she has nothing that she can call her own. As soon as she possesses something, the law considers it his, and he may use any means to get it. He may even break open a lock, as Mr. Venables did, to search for banknotes in my writing desk. And all this has an appearance of justice, because, if you please, he is responsible for supporting her!
+
+"A tender mother may receive a fortune by chance, or earn money by her own efforts. Yet she cannot lawfully save even this from the hands of a gambler who wastes money, or a beastly drunkard who forgets his children, so shameless is the injustice. No, he can rob her without being punished, even to waste the money publicly on a prostitute. The laws of her country, if women have a country, give her no protection from her oppressor, and no way to right the wrong, unless she can claim to fear for her physical safety. Yet how many ways there are of driving the soul almost to madness, just as unmanly, though not so low!
+
+"A great assembly in France once officially recognised the existence of a Supreme Being, to fix the nation's belief. Before making such marriage laws, should not fair lawmakers have ordered, in the same style, that the husband must always be wiser and more virtuous than his wife? Then he would have some appearance of a right to keep this idiot, or everlasting child, for ever in slavery. But I must stop. On this subject my anger continually carries me away.
+
+"The gentleman I have mentioned knew something of literature and subjects of taste, and his company was pleasant to me. My face brightened when he approached, and I openly showed my pleasure. His conversation entertained me, so it was easy to agree when my husband asked me to try to make our house pleasant to him.
+
+"His attentions became more obvious. But I was not one of those women whose virtue, as it is called, is immediately alarmed. I tried to turn his conversation in a different direction by joking rather than by serious protest. He found a new way of attack, and for a while I was deceived by his pretended friendship.
+
+"Merely as a joke, I had boasted to my husband of my conquest, and repeated his friend's lover-like compliments. But he begged me, for God's sake, not to offend his friend, or I should destroy all his plans and be his ruin. If I had felt more affection for my husband, I should have expressed my contempt for this politeness that served only his interests. As it was, I imagined that I felt only pity. Yet even an expert in moral questions could hardly have said what the exact difference was.
+
+"This friend now began to tell me, in confidence, the real state of my husband's affairs. Why should I reveal more of his name than Mr. S——? He pretended to soften the conduct that he could not excuse. 'Necessity,' he said, 'has led him to borrow on bills with no real trade behind them, to buy goods on credit and sell them for ready money, and to make similar deals. His good name in business is gone. At the Exchange, where merchants meet,' he added, lowering his voice, 'he is considered a swindler.'
+
+"At that moment I felt the first pain of a mother. I knew the evils that my sex have to struggle with, yet I still wished, for my own comfort, to be the mother of a daughter. I could not bear to think that the shame of her father's sins, passed down to her, should be added to the troubles that every woman inherits.

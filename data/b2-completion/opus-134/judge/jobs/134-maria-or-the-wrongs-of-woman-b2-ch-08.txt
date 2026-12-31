@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 2 (3/5)
+
+TEXT:
+The packet contained Dryden's Fables, Milton's Paradise Lost and several modern works. It was a rich treasure. Some notes in the margins of Dryden's Fables, a book of stories in verse, caught her attention, for they were written with force and taste. In one of the modern pamphlets someone had left part of an essay. It contained various remarks on the present state of society and government, and compared the politics of Europe and America. When these remarks mentioned the working majority, who lived like slaves, they were written with a generous warmth that agreed perfectly with Maria's own way of thinking.
+
+She read them over and over again. From these faint outlines her imagination, which so easily deceives us, began to draw a character that suited her own. "Was he mad?" She read the notes again, and they seemed to be the work of a lively mind, but not of a disturbed one. She had nothing else to think about. Every time she read them, she was struck by some new fine feeling or sharp thought, and was astonished that she had not noticed it before.
+
+What creative power a loving heart has! There are people who cannot live without loving, as poets love, and who feel the electric spark of genius wherever it wakes feeling or grace. When she was trying to control her wandering heart, Maria had often thought that "to charm was to be virtuous." "Those who make me wish to seem as kind and good as possible in their eyes," she would exclaim, "must possess, to some degree, the graces and virtues that they call into action."
+
+She took up a book on the powers of the human mind. But her attention wandered from cold arguments about the nature of what she felt, while she was feeling it. She broke the chain of theory to read Dryden's poem of love, Guiscard and Sigismunda.
+
+During the next day, Maria returned some of the books, in the hope of getting others, and more notes in the margins. She was cut off from human company, and forced to look at nothing but a prison of troubled spirits. In a strange land, where human voices tell the eager ear nothing, we imagine that anyone from our own country is a friend. But to meet a sufferer in the same situation as herself was to find a friend even more surely.
+
+"Did you ever see the unfortunate man who owns these books?" asked Maria, when Jemima brought her supper.
+
+"Yes. He sometimes walks out with two keepers between five and six in the morning, before the household is awake. But even then his hands are tied."
+
+"What! Is he so hard to control?" asked Maria, in a disappointed voice.
+
+"No, not that I can see," replied Jemima. "But he has a wild look, and a force in his eyes, that makes people afraid. He looks as if he could soon deal with both his guards, if his hands were free. Yet he seems calm."
+
+"If he is so strong, he must be young," observed Maria.
+
+"Thirty-three or thirty-four, I suppose. But one cannot judge a person in his situation."
+
+"Are you sure that he is mad?" Maria interrupted eagerly. Jemima left the room without replying.
+
+"No, no, he certainly is not!" exclaimed Maria, answering herself. "The man who could write those remarks was not sick in his mind."
+
+She sat thinking and watching the moon as it seemed to slide under the clouds. Then, as she prepared for bed, she thought, "What use could I be to him, or he to me, if it is true that he is unjustly locked up? Could he help me to escape, when he is watched more closely himself? Still, I should like to see him."
+
+She went to bed and dreamed of her child, yet she woke at exactly half past five. She jumped up, wrapped only a gown around herself, and ran to the window. The morning was cold, for it was the end of September. Yet she did not go back to her warm bed to think, until the sound of the servants moving about the house convinced her that the unknown man would not walk in the garden that morning. She was ashamed of feeling disappointed. As an excuse to herself, she began to think how small things attract our attention when nothing occupies the mind, and how difficult it is for women who have no active duties or interests to avoid becoming romantic.

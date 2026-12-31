@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 5 (7/9)
+
+TEXT:
+"I wrote to another of them, explaining my situation and asking for advice. He was a supporter of complete sincerity, and had often spoken, in my presence, about the evils that the tyranny of rank and wealth causes in society.
+
+"In reply, I received a long essay on the energy of the human mind, with constant references to his own strength of character. He added that a woman who could write such a letter could never lack resources, if she would look into herself and use her powers. Misery, he said, was the result of laziness, and as for my being shut out from society, it was the fate of human beings to accept certain losses.
+
+"How often have I heard in conversation, and read in books," said Jemima, interrupting her story, "that every person who is willing to work can find employment? When it is said of men, I believe it is the vague claim of unfeeling, lazy people. But when it is said of women, I am sure that it is false, unless they will accept the lowest physical work. Even hard labour is out of reach for many whose reputation has been damaged by misfortune or foolishness.
+
+"Some writers claim to be friends of freedom and better morals. How they can say that poverty is no evil, I cannot imagine."
+
+"Neither can I," interrupted Maria. "Yet they even praise the special happiness of the poor. I cannot imagine what that can be, except the rest of an animal, when a man can hardly earn enough to live. His mind is necessarily imprisoned in its own little house. It is fully occupied in keeping that house in repair, and has no time to travel outside and improve itself. The book of knowledge is tightly closed to those who must do their daily task of heavy manual labour or die. And curiosity, rarely awakened by thought or information, seldom moves on the still lake of ignorance."
+
+"As far as I have been able to observe," replied Jemima, "the poor pick up prejudices by chance and hold on to them stubbornly, and this prevents improvement. They do not have time to reason or reflect very far. Nor are their minds trained enough to adopt principles of action, which are perhaps the only basis of contentment in any social position."
+
+"And they are necessarily strangers to independence," said Darnford, "even the independence of despising those who persecute them. If the poor are happy, or can be happy, then things are very well as they are. I cannot understand on what principle some writers hold this opinion and still argue for a change of system. The authors on the other side are much more consistent. They admit the misery of the poor, but insist that most people are destined to be oppressed in this life. So they kindly send them on to another life, where the injustices of this one will be put right, as the only way to defend the decisions of God. There is no opinion," continued Darnford, "that observation has fixed more firmly in my mind than this: riches may fail to produce an equal amount of happiness, but poverty usually makes it impossible, by closing every road to improvement."
+
+"And as for the affections," added Maria with a sigh, "how coarse they become, and even how painful, unless they are guided by an improving mind! I believe that the education of the heart always keeps pace with that of the mind. But please go on," she said to Jemima, "though your story gives rise to the most painful thoughts about the present state of society."
+
+"I will not trouble you," Jemima continued, "with a detailed description of all the painful feelings of useless effort. I have only to tell you that at last I was recommended to do the washing for a few families. They did me the favour of letting me into their houses without very strict questions, and I washed from one in the morning till eight at night, for eighteen or twenty pence a day. I need not comment on the happiness to be enjoyed over a washing-tub. Yet let me say that this was a kind of misery that belonged only to my sex. A man with half my industry and, I may say, half my abilities could have earned a decent living, and carried out some of the duties that bind human beings together. But I, who had learned to love the rational and, let me say it with honest pride, the virtuous pleasures of life, was thrown aside as the dirt of society. Condemned to work like a machine only to earn bread, and hardly even that, I became sad and desperate.

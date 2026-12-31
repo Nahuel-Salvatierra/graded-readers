@@ -1,0 +1,35 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 5 (2/9)
+
+TEXT:
+"Soon after her baby was born, my stepmother persuaded my father to take me home. This would save the cost of keeping me, and of hiring a girl to help her with the child. I was young, it was true, but I seemed a clever little thing and might be made useful. So I was brought to her house, but not to a home, for I never knew a home. She was wildly fond of this child, a daughter, and part of my work was to help to spoil her by giving in to all her wishes and bearing all her moods. The child felt her own importance before she could speak, and she had learned the art of tormenting me. If I ever dared to resist, I was beaten without pity, or sent to bed with neither dinner nor supper.
+
+"I said that it was part of my daily work to look after this child like a slave, but it was only a part. I was sent out in all seasons, from place to place, to carry loads far too heavy for me. I was not allowed to go near the fire, and I was never cheered by encouragement or kindness. I was treated like a creature of another species. No wonder, then, that I began to envy, and finally to hate, the darling of the house.
+
+"Yet I remember perfectly that it was my stepmother's loving touches and kind words that first made me jealous and unhappy. Once, and I cannot forget it, she was calling in vain to her disobedient child to kiss her. I ran to her, saying, 'I will kiss you, ma'am!' My heart was in my mouth, and how it sank, and how low I felt, when she pushed me away with the words, 'I do not want you, rude thing!' Another day a new gown had put her in an excellent mood, and she unexpectedly called me 'dear'. I thought I could never do enough to please her. I was full of energy, and I rose just as much in my own opinion.
+
+"As her daughter grew up, she was spoiled with cakes and fruit, while I was fed, quite literally, on what she left on her plate. All children, I believe, love sweet things, and I used to steal any that I could take without being seen. When I was caught, my stepmother was not content to punish me herself at once. When my father, who worked in a shop, came home in the evening, her main subject was the list of my faults. She said they came from the wicked character I was born with and had inherited from my mother. He never failed to leave the marks of his anger on my body, and then he comforted himself by playing with my sister. I could have murdered her at those moments.
+
+"To save myself from these merciless beatings, I began to lie. The lies which I stubbornly repeated were then used against me, to support my tyrant's inhuman claim that I was naturally wicked. My sister saw me treated with contempt, while she was always better fed and dressed. She learned to despise me, and this made any affection impossible. My father, who heard continually of my faults, began to think of me as a curse sent to punish him for his sins. He was therefore easily persuaded to make me an apprentice, bound by contract to work for one of my stepmother's friends, who kept a cheap clothes shop in Wapping. I was described to her, as they said, in my true colours. But she snapped her fingers and promised that she would break my spirit or my heart.
+
+"My stepmother replied in a complaining voice that if anybody could make me better, it was such a clever woman as herself. She had tried in vain, she said, but being too good-natured was her fault.
+
+"I shake with horror when I remember the treatment I now had to bear. I was under the whip of my mistress, and I was also the slave of the maid, the apprentices and the children. I never had a taste of human kindness to soften the endless hard work. I had been introduced to the family as something to be hated. My stepmother, they were told, had been kind enough to let me live with her own child, but could do nothing with me. I was described as a wretch who must be made to work without rest, and I was held to it with an iron hand. It seemed to be the right of these superior beings to kick me about like the dog or cat. If I was helpful, they said I was trying to win favour. If I disobeyed, I was a stubborn mule, and like a mule I took their blows on my loaded back.
+
+"Often, because I had forgotten something, my mistress threw me from one side of the kitchen to the other, knocked my head against the wall, or spat in my face. There were other cruelties too, which I will not list. The servant repeated them all and added more insults, usually the name of bastard, with cruel jokes. But I will not try to give you a full idea of my situation. You have probably never drunk human misery to the bottom, and you might think I was exaggerating.

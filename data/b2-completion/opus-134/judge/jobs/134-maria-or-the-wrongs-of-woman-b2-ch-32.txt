@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 8
+
+TEXT:
+"Perhaps I have said too much of this event. It matters only as it shows the progress of a deception that has destroyed my peace, and because it introduces you to a poor girl whom I meant to help, but led to ruin. Still, it is probable that I was not entirely the victim of a mistake. Perhaps your father was shaped gradually by the world, and did not quickly become what I hesitate to call him, out of respect for my daughter.
+
+"But let me hurry on to the busier scenes of my life. Old Mr. Venables and my mother died in the same summer, and I was so occupied with caring for her that I thought of little else. The neglect of her darling, my brother Robert, had a violent effect on her weakened mind. Boys may be considered the pillars of the family outside the home, but girls are often the only comfort inside it. Too often they waste their health and spirits on a dying parent, who leaves them comparatively poor. After closing a father's eyes with a daughter's devotion, they are driven from his house to make room for the first-born son, who is to carry the empty family name down to later generations. Yet this son, busy with his own pleasures, hardly thought of repaying, in his parent's old age, the debt he had owed since childhood.
+
+"My mother's conduct led me to these reflections. My tiredness was great, and my constant care showed my affection, of which she seemed perfectly aware. My brother, on the other hand, could hardly be persuaded to stay a quarter of an hour in her room. Still, when he was alone with her, a short time before her death, she gave him a little store of money that she had been saving for some years.
+
+"During my mother's illness, I had to manage my father's temper. Because her disease was so slow, he began to imagine that it was only in her mind. At this time a cunning upper servant attracted his attention, and the neighbours made many remarks about the fine clothes, not honestly obtained, that she showed off at evening service in church. But I was too busy with my mother to notice any change in the woman's dress or behaviour, or to listen to whispers of scandal.
+
+"I shall not describe the death-bed scene at length, though I remember it vividly, nor what I felt at the last grasp of my mother's cold hand. As she blessed me, she added, 'A little patience, and all will be over!' Ah, my child, how often have those words sounded sadly in my ears! And I have cried, 'A little more patience, and I too shall be at rest!'
+
+"My father was violently affected by her death. He remembered times when he had been unkind to her, and wept like a child.
+
+"My mother had solemnly placed my sisters in my care, and told me to be a mother to them. They became dearer to me as they became more helpless and alone. For during my mother's illness I had discovered that my father was financially ruined, and that he had only been able to keep up appearances with money borrowed from my uncle.
+
+"My father's grief, and the tenderness towards his children that came from it, soon faded. The house grew even more gloomy, or else more wild and noisy. Once again I escaped from my cares at the Venables' house, where the young squire had taken his father's place as landowner, and for the present allowed his sister to act as hostess at his table. George was dissatisfied with his share of the fortune, which until lately had all been invested in trade, but he visited the family as usual. He was now full of business schemes, and his face was clouded by worry. He seemed to be paying me less attention, when the presence of my uncle gave a new turn to his behaviour. I was too trusting, and thought too little about money, to trace these changes to their cause.
+
+"Every day my home became more disagreeable to me. My freedom was needlessly limited, and my books were taken away because, I was told, they made me idle. My father's mistress was expecting a child, and he adored her so much that he allowed or ignored her vulgar bullying. I was indignant, especially when I saw her trying to attract, or shall I say seduce, my younger brother. Society allows women only one way of rising in the world, which is to encourage the immoral habits of men. In this way it makes monsters of them, and then their low vices are presented as proof that their minds are inferior.
+
+"I can hardly describe how weary I was. Life with my mother had not been perfectly calm, but it was paradise compared with what I endured from my father's mistress, who jealously guarded a power to which she had no right. My father, in spite of his violent temper, had sometimes comforted me with tenderness. Now he met me only with blame or threatening frowns. The housekeeper, as she was now called, was the vulgar tyrant of the family. She now played the fine lady, and never forgave the contempt that sometimes showed in my face when she spoke her bad English grandly, or pretended to be well bred.
+
+"I dared to open my heart to my uncle, and he, with his usual kindness, began to consider how he could free me from this painful situation. He had been disappointed in love himself. Yet he thought that a marriage of mutual affection, if fate would permit it, was the only chance of happiness in this disastrous world. Most probably he was moved by his old feelings, which had never cooled, but had been turned to stone at their hottest, like a boiling river of lava suddenly rushing into the sea. George Venables had the reputation of being attentive to business, and my father's example made this seem very important. My uncle believed that orderly habits in business would extend to the control of the feelings at home. George seldom spoke in my uncle's company, except to ask a short, sensible question or to make a suitable remark, with all proper respect for the older man's better judgment. So my uncle seldom left him without observing that the young man had more in him than people supposed.
+
+"He was not the only one who thought so. Yet believe me, and I am not speaking from resentment, these carefully balanced speeches were not the result of thought. Nor was his respectful silence, while other young people were letting out their high spirits, a sign of humility. They came from pure emptiness of mind and lack of imagination. A spirited young horse will jump about and show what it can do. Yes, my dear girl, these careful young men lack the fire needed to bring their abilities to life, and are called wise only because they are not foolish.
+
+"It is true that I did not like George nearly as much as during the first year of our acquaintance. Still, he often agreed with me and echoed my opinions, and I was not attached to anyone else. I therefore heard my uncle's proposal with pleasure, but I thought more of gaining my freedom than of my lover. But when George, apparently anxious for my happiness, urged me to leave my painful situation, my heart swelled with gratitude. I did not know that my uncle had promised him five thousand pounds.
+
+"If this truly generous man had told me of his intention, I should have insisted that a thousand pounds be legally settled on each of my sisters. George would have argued against it, and I should have seen his selfish soul. Gracious God! I should have been spared the misery of discovering, too late, that I was united to a heartless man without principles. All my plans to be useful would not then have been destroyed. My tender heart would not have heated my imagination with visions of the unspeakable delight of happy love, nor would the sweet duty of a mother have been so cruelly interrupted.
+
+"But I must not let useless regret weaken the courage I have gained with such difficulty. Let me hurry on to describe the muddy stream through which I had to walk. But I declare with joy that it is behind me, and that my soul is no longer joined to his. He cut the knot which my principles, mistaken ones, made me respect. He broke the tie, or rather the chains, that ate into the deepest part of me. I should rejoice in knowing that my mind is free, even if I were shut up in hell itself, the only place that imagination can picture as more dreadful than my present home.
+
+"These changing emotions will not allow me to go on. I sigh again and again, yet my heart is still heavy. What future is being kept for me? Why was I not born a man, or why was I born at all?"

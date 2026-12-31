@@ -1,0 +1,33 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 5 (9/9)
+
+TEXT:
+"After I was sent away, I knew even less than before how I could live. I will not tire you by repeating the same useless attempts. I could not stand at the washing-tub, and I began to consider the rich and the poor as natural enemies. I became a thief from principle. I could not now stop reasoning, but I hated mankind. I despised myself, yet I justified my conduct. I was caught, tried and condemned to six months in a house of correction, a prison for small crimes. My soul is filled with horror when I remember the insults I had to bear there. At last, marked with shame, I was let out into the street without a penny. I wandered from street to street until, exhausted by hunger and tiredness, I fell unconscious at a door where I had begged in vain for a piece of bread. The man who lived there sent me to the workhouse, where the parish kept its poor. He had rudely told me to go there when I begged for his charity with a dry tongue, saying that he 'paid quite enough to the poor'. Some well-meaning people complain loudly about beggars. If they knew how the poor are treated in many of these miserable places, they would not silence their natural pity so easily by saying that beggars all have parishes to go to. Nor would they wonder that the poor fear to enter those dark walls. What are most workhouses but prisons? In them many respectable old people, worn out by too much work, die in sorrow, and are carried to their graves like dogs!"
+
+Alarmed by some unclear noise, Jemima got up quickly to listen. Maria turned to Darnford and said, "I have indeed been shocked beyond words when I have met the funeral of a very poor person. The coffin is carried by three or four evil-looking men. One could easily imagine them to be a band of murderers, hurrying to hide the body and quarrelling on the way about what they had stolen. It matters little how we are buried, I know. But even animals seem to feel death strongly, and this brutal indifference makes me think of the miserable, lonely way in which these people died."
+
+"True," replied Darnford, "and the rich should never boast of charity until they give more than a part of their wealth, until they give time and attention to the needs of people in trouble. If they are really moved by humanity, let them open their hearts and not their purses, and use their minds in this service. Otherwise charitable institutions will always be at the mercy of the lowest kind of dishonest men."
+
+Jemima came back, and seemed in a hurry to finish her tale. "The overseer of the workhouse was paid to keep the poor of different parishes. He squeezed money out of their poverty, and with it he bought this house, as a private place for the mad. He had been a keeper in a similar house, and thought he could make money more easily in his old occupation. He is a clever—shall I say it?—villain. He noticed something determined in my manner, and offered to take me with him and teach me how to treat the disturbed minds that he meant to put in my care. Forty pounds a year, and the chance to leave a workhouse, were not to be despised, though there was a condition: I had to shut my eyes and harden my heart.
+
+"I agreed to go with him. For four years I have attended many unhappy people, and"—she lowered her voice—"I have been the witness of many terrible crimes. In solitude my mind seemed to recover its strength. Many of the feelings that I had learned in the only bearable period of my life came back with their full force. Still, what should make me the defender of suffering humanity? Who ever risked anything for me? Who ever recognized me as a fellow human being?"
+
+Maria took her hand. Jemima, more overcome by kindness than she had ever been by cruelty, hurried out of the room to hide her feelings.
+
+Soon afterwards Darnford was called away. As she said goodbye to him, Maria promised to satisfy his curiosity about her own story at the first opportunity.

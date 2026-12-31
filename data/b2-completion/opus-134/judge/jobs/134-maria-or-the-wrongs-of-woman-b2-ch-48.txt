@@ -1,0 +1,33 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 12 (4/4)
+
+TEXT:
+"I wasted no time in useless anger, but set out once more to look for a place where I could hide for a few weeks.
+
+"I agreed to pay a very high price, and rented an apartment without being asked for any proof of my good character. Indeed, one look at my shape seemed to say that my reason for hiding was clear enough. So I was forced to cover my head in shame.
+
+"I wanted to avoid all danger of detection. I use the proper word, my child, for I was hunted like a criminal. I therefore decided to move into my new rooms that very evening.
+
+"I did not tell my landlady where I was going. I knew that she had a sincere affection for me, and would willingly have run any risk to show her gratitude. Yet I was fully convinced that a few kind words from Johnny would have found the woman in her. She called me her 'dear benefactress', in an agony of tears. But she would have sacrificed me to reward her tyrant for lowering himself to treat her as an equal. He could be kind-hearted, as she put it, when he pleased. Because he was usually so brutal, this softness was all the more welcome, and no price seemed too high for it.
+
+"The sight of the notice made me wish to take shelter with my uncle, whatever the result might be. I went to the rooms of my uncle's friend in a hired coach, for I was afraid that if I walked, I might meet someone who knew me.
+
+"He received me with great politeness, as my uncle had already given him a good opinion of me. He listened with interest while I explained the reasons that had made me run away from home. I told him why I was hiding in dark corners, with all the fear that ought to be the companion only of guilt. He said it was a pity that such a woman should be thrown away on a man who could not feel the charms of beauty or grace. He said this with rather more gallantry than I thought delicate in my situation. He seemed not to know what to advise me to do to escape my husband's search, except to hurry to my uncle. But he added, with hesitation, that I might not find my uncle alive. He gave me this news with visible regret. He asked me at least to wait for the arrival of the next mail ship, offered me what money I wanted, and promised to visit me.
+
+"He kept his word, but still no letter came to put an end to my painful uncertainty. I got some books and music to help me pass the slow, lonely days. I sang an old song that asks ever-smiling Liberty to come, and to bring her merry companions with her. I sang it again and again, until the joyful music made me sad, and I bitterly regretted the fate that took from me all the pleasure of company. I had indeed won liberty of a kind, but the merry companions were still far behind!"

@@ -1,0 +1,35 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 2 (4/5)
+
+TEXT:
+At breakfast, Jemima asked Maria whether she understood French, because if she did not, the stranger's supply of books was finished. Maria said that she did, but she did not ask any more questions about their owner. Then Jemima gave her a new subject for thought, by describing a lovely madwoman who had just been brought into a room next door. She was singing the sad ballad of old Rob, with falls and pauses that would melt the heart. When she recognized the voice, Jemima had half opened the door. Maria stood close to it and hardly dared to breathe, in case she missed a single note, so sweet and so passionately wild was the sound. She was beginning, with sympathy, to picture another victim to herself, when the lovely singer broke off, like a bird leaving its branch. A flood of exclamations and questions without any connection burst from her, interrupted by fits of laughter. They were so horrible that Maria shut the door, raised her eyes to heaven and cried, "Gracious God!"
+
+Several minutes passed before Maria could ask what people in the house said about her, for this poor creature had obviously not been locked up without a cause. Jemima could tell her only what was said: "She was married, against her will, to a rich old man. He was extremely jealous, and no wonder, for she was a charming creature. Because of the way he treated her, or something that weighed on her mind, she lost her senses after the birth of her first child."
+
+What a subject for thought, even to the very borders of madness!
+
+"Woman, delicate flower! Why were you allowed to decorate a world that is open to the attack of such storms?" thought Maria, while the poor madwoman's song was still sounding in her ear and sinking into her very soul.
+
+Towards evening, Jemima brought her Rousseau's Heloise, a novel about a passionate love. Maria sat reading with her eyes and her heart, until her guard returned to put out the light. It was one of Jemima's kindnesses to let her have a light until her own bedtime. Maria had read this work long ago, but now it seemed to open a new world to her, the only one worth living in. Sleep would not come. Yet the restless movement of her thoughts did not tire her. She got up and opened her window, just as the thin, watery clouds of early light made the long silent shadows visible. The air touched her face with a delicious freshness that went to her heart and woke feelings she could not define. Only the sound of a moving branch, or the cry of a startled bird, broke the stillness of sleeping nature.
+
+Maria was filled with that high feeling which makes the mere knowledge of being alive a happiness. Then the morning wind carried a smell of autumn from the fallen leaves of the wood nearby. It reminded her that the season had changed since she was locked up. Yet life offered no change to comfort a suffering heart. She went back to bed in low spirits, and thought of her child until the bright light of day drew her to the window again.
+
+She was not looking for the unknown man. Still, how annoyed she was to see the back of a man, certainly him, with his two attendants, as he turned into a side path that led to the house! She immediately had a confused memory of having seen somebody like him, and it puzzled and tortured her with endless guesses. Five minutes sooner, and she would have seen his face and ended her doubts. Was ever anything so unlucky! His steady, bold step and his whole manner, appearing as if from a cloud, pleased her. They gave her imagination an outline from which to draw the figure she wished to recognize.
+
+She felt the disappointment more severely than she was willing to believe. She ran to Rousseau, as her only escape from the thought of this man, who might prove a friend, if only she could find a way to interest him in her fate. Yet Saint Preux, the lover in the novel, or an even finer lover of her dreams, now took his shape from this imperfect model, of which she had caught only a glimpse, even to the details of the stranger's coat and hat. But if she lent the stranger's form to St. Preux, or to the hero of her imagination, she repaid him richly. She gave him all of St. Preux's thoughts and feelings, chosen to please her own. He seemed to have a clear right to them, when she read a note in the margin of a passionate letter, in the handwriting she knew so well: "Rousseau alone, who brought the true fire of feeling to mankind, had the genius needed to describe this passion, whose truth goes so directly to the heart."

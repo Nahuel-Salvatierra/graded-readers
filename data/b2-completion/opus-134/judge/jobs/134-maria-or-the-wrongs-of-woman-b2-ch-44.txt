@@ -1,0 +1,25 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 11 (4/4)
+
+TEXT:
+"Nothing calms the mind like a firm purpose. I felt as if I had thrown a great weight off my heart, and the air itself seemed lighter. I hated the institutions of society, which allow men to be tyrants over women, but my hatred was hardly selfish at all. Present difficulties did not matter to me, now that my mind had stopped fighting with itself, and reason and desire had shaken hands and were at peace. I no longer had that cruel, endless task before me, through all the slow years of life: to fight my disgust, and to put out the hopes, the 'maybes', of a lively imagination. I had once welcomed death as my only chance of escape. Yet life still had so many charms, and promised happiness. So I drew back from the icy arms of that unknown tyrant, though they were far more inviting than the arms of the man to whom I thought I was tied, with no other choice. I was content to stay a little longer, waiting for I knew not what, rather than leave the warm light of day and all the affection in my nature that I had never enjoyed.
+
+"My present situation turned my thoughts in a new direction. A veil that had hidden the truth from my reason now seemed to be lifted. I wondered how, before that final insult, I could have thought myself joined for ever to vice and foolishness. Had an evil spirit cast a spell on me at my birth? Or had a demon walked out of chaos to confuse my understanding, and to chain my will with false beliefs?
+
+"I followed this line of thought, and it led me beyond myself, to consider the misery that belongs especially to my sex. 'There were tyrants,' I thought, 'who enjoyed their power so cruelly that they ordered criminals to be chained to dead bodies. Are they not condemned for ever, even though those criminals were the very worst? Yet surely some laws are much more inhuman: those that make unbreakable chains to bind together two minds that can never truly share their lives! What can equal the misery of that state, in which a woman must either kill her affections or face public disgrace?'"

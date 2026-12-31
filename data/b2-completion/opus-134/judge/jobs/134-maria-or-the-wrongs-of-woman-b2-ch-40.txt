@@ -1,0 +1,25 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 10 (4/4)
+
+TEXT:
+"'Marriage is certainly the state in which women, generally speaking, can be most useful. But I am far from thinking that a woman, once married, should consider the tie unbreakable if her husband deserves neither her love nor her respect, especially if there are no children to reward her for sacrificing her feelings. Respect will often take the place of love, and prevent a woman from being miserable, though it may not make her happy. The size of a sacrifice should always bear some relation to the good it is meant to do. A woman may live with a man for whom she can feel neither affection nor respect, and to whom she can be of no use, except as a housekeeper. That is a miserable condition, and no set of circumstances can ever make it her duty to endure it, in the sight of God or of just men. If she accepts it merely to be supported in idleness, she has no right to complain bitterly of her fate. Nor can she act, as a person of independent character might, as if she had a right to ignore general rules.
+
+"'But the misfortune is that many women only submit in appearance, and lose their own respect in order to protect their reputation in the world. The situation of a woman separated from her husband is undoubtedly very different from that of a man who has left his wife. He, with the dignity of a lord, has shaken off a burden. If he allows her food and clothing, this is thought enough to keep his reputation clean. And if she has been thoughtless in her behaviour, he will be praised for his generosity and patience. Such is the respect paid to property, the key that opens every door! A woman, on the contrary, gives up what is called her natural protector, though he never was one except in name. She is then despised and avoided, because she claims the independence of mind that marks a reasoning being, and refuses to be a slave.'
+
+"During the rest of the evening, my uncle's tenderness often led him back to the subject, and he expressed the same opinions with growing warmth. At last we had to say 'Farewell!', and we parted, gracious God, never to meet again."

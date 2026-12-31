@@ -1,0 +1,25 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 2 (5/5)
+
+TEXT:
+Maria was again at the window at the same hour. By then she had finished Rousseau and begun to copy out some chosen passages. She could not leave either the author or the window before she had caught a glimpse of the face she longed every day to see. When she did see it, she had no clear idea where she had seen it before. He must have been someone she had known only briefly. But it was lucky to discover an acquaintance, if she could find a way to attract his attention and win his sympathy.
+
+Every glance added colour to the picture she was drawing on her heart. Once, when the window was half open, the sound of his voice reached her. Suddenly she was certain: she had heard the same voice in a moment of distress. It was manly, and showed a noble mind. It was even sweet, or it seemed sweet to her attentive ear.
+
+She stepped back, trembling, alarmed at the emotion that this strange coincidence caused. She wondered why she thought so much about a stranger, although his help had come at the right time and she owed him thanks; for little by little she remembered all the details of their earlier meeting. But she could think of nothing else. Or, if she thought of her daughter, it was to wish that she had a father whom her mother could respect and love.

@@ -1,0 +1,29 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 1 (3/3)
+
+TEXT:
+It is so cheering to see a human face, even one that shows little goodness, that Maria waited anxiously for the attendant's return. It was like a ray of light in her dark and empty day. She saw that when people give way to sorrow, it pushes the mind to one of two extremes. Either they become dull and sad and do nothing, or their troubled imagination never lets them rest. When one of these states made Maria tired, she fell into the other. At last, having nothing to do became even more painful than the sorrow she felt or feared. She was stuck in one small place, with the same view every day, and this seemed the worst thing of all. She felt that she was wasting all her strength in a fight against the darkness of a prison, and that nothing could change that darkness. And why should she gather all her energy? Was not the whole world a huge prison, and were not women born slaves?
+
+Maria did not immediately make her guard feel strongly that an injustice had been done. The guard's mind had been twisted, and she had learned to hate all people. But Maria did touch the guard's feelings. The guard was called Jemima. She had only a Christian name, with no family name, and it had never brought her any Christian kindness. At first Jemima could listen calmly to the story of how Maria had been locked up for false reasons. Jemima herself had suffered under powerful people, and this injustice had made her hard. It no longer surprised her that false reasoning can turn cruelty into a system. But then Maria told her that her child, only four months old, had been torn from her while she was feeding the baby at her breast. At this, Jemima felt a woman's sympathy again, after a long time without such feelings. Maria was a miserable mother, who had apparently been wronged and was certainly unhappy. Jemima decided to do all she could to ease Maria's suffering, without risking the loss of her job.
+
+Our sense of right seems to come from the simplest use of reason. It seems to guide our thinking and correct it, just as touch corrects our other senses. But the two are alike in another way too: how often both are weakened or destroyed by the ordinary work and low pleasures of life!
+
+Keeping her job was indeed important to Jemima. She had been hunted from one hiding place to another, as if she were a wild animal or had a moral disease. She saved most of her wages, as her only chance of independence. They were much higher than she could expect to get anywhere else, even if a respectable family allowed her, an outcast from society, to earn her living in their house. She heard Maria continually complain that she had no energy, and that she could not ease her grief with her usual activities. Jemima felt pity for her. She also felt a natural respect for Maria's abilities, because talented people always inspire such respect. So she was easily persuaded to bring Maria some books and some writing materials. Maria's conversation had amused and interested her. As a natural result, Jemima wanted to win the good opinion of a person she admired, though she hardly noticed this wish herself. Her memory of better days became clearer. The feelings she had learned then seemed less romantic than they had for a long time, and a little hope made her mind active again.
+
+How grateful Maria was for Jemima's attention! Sometimes life felt like a heavy weight on Maria, and sometimes her unhappiness gave her no peace. How eagerly she tried to shorten the long days, which left nothing behind to remember! She was like a sailor on a huge ocean who sees no land, because nothing showed her that time was passing. So finding something to do meant finding change, and change is what gives life to everything in nature.

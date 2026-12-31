@@ -1,0 +1,27 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 13 (4/4)
+
+TEXT:
+"I sincerely loved my uncle, and this news brought on a fever. I fought it with all the energy of my mind because, in my lonely state, I dearly wanted to feed you myself, my poor baby. You seemed my only tie to life, a little angel to whom I wished to be a father as well as a mother, and this double duty seemed to increase my love. But the pleasure of feeding you, saved from the wreck of my hopes, was cruelly weakened by sad thoughts about my widowed state. I was widowed by the death of my uncle. I did not think of Mr. Venables, even when I thought of the happiness of loving your father, and of how a husband's tenderness might raise a mother's pleasure and soften her cares. 'Ought to be!' I exclaimed, and I tried to drive away the tenderness that was choking me; but my spirits were weak, and the tears came against my will.
+
+"'Why was I shut out from the sweetest pleasure of life?' I would ask you, but you took no notice of me. I imagined the joy with which, after the pains of childbirth, I would have presented my little stranger, whom I had so long wished to see, to a father worthy of respect. With what motherly love I would have pressed them both to my heart! Now I kissed her with less delight, though with the most loving pity, poor helpless one, when I noticed a slight resemblance to the man to whom she owed her existence. If any movement reminded me of him, even as he was in his best days, my heart swelled, and I pressed the innocent child to my breast as if to purify it. Yes, I blushed to think that I had stained its purity by allowing such a man to be its father.
+
+"After I recovered, I began to think of taking a house in the country, or of travelling in Europe, to avoid Mr. Venables and to open my heart to new pleasures and affection. Spring was melting into summer, and you, my little companion, began to smile. That smile made hope grow again, and assured me that the world was not a desert. Your movements were always in my mind, and I thought of the joy I would feel when you began to walk and to say your first words. As I watched your mind wake, and protected my tender flower from every rough wind, I recovered my spirits. I did not dream of the frost, 'the killing frost', that you were destined to suffer.
+
+"But I lose all patience, and I curse the injustice of the world. I should rather call it folly and ignorance! Yet I am shut away from any free exchange of ideas, and am always thinking about the same griefs. So I suffer under torturing fears which ought to cause only honest anger or active pity, and which would do so if I could see them as the natural result of things. But I was born a woman, and born to suffer. In trying to control my own emotions, I feel more sharply the various ills that my sex must bear. I feel that these evils lower women so far beneath those who oppress them that they almost justify the oppressors' tyranny. At the same time, they lead shallow thinkers to say that women's weakness is the cause of this tyranny, when it is only the result of a cruel and short-sighted use of power."

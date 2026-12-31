@@ -1,0 +1,35 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 11 (2/4)
+
+TEXT:
+"I was completely deceived by these signs of friendship. Indeed, I believe that Mr. S——, as he understood the word, really was my friend. So I began to ask his advice about how to win back my husband's reputation, for it is only a woman's good name that, once lost, never rises again. I did not know that my husband had been pulled into a whirlpool, and lacked the energy even to try to escape. He seemed unable to use his abilities in any regular work. His principles were so loose, and his mind so uneducated, that anything like order felt to him like a restriction. Like men in the savage state, he needed strong hope or fear to keep his spirits awake. He found them in wild money schemes, in which other people's interests counted for nothing. At one time he claimed to be a patriot, but he did not know what honest anger at injustice was. He pretended to defend liberty, when he cared as little for the human race as for individuals, and thought only of his own pleasure. He was the same kind of citizen as he was a father. He cleverly obtained money by breaking the laws of his country and of humanity, and then let a mistress waste it. When another woman proved more attractive, he coldly left that mistress, like his children, to poverty.
+
+"His friend continued to visit me, with various excuses. Noticing that I was short of money, he offered to help me. I refused absolutely, though he made the offer so delicately that I could not be displeased.
+
+"One day he came to dinner, by accident, as I thought. My husband was very busy with his work, and left the room soon after the meal was cleared away. We talked as usual, until confidential advice led once again to the subject of love. I was extremely upset. I had a sincere regard for him, and hoped that he felt an equal friendship for me. I therefore began to protest gently. He mistook this gentleness for shy encouragement, and he would not leave the subject. Seeing his mistake, I asked him seriously how he could speak to me in this way and still claim to be my husband's friend. He gave a meaningful sneer, which made me curious. Supposing this was my only objection, he slowly took a letter from his pocket. 'Your husband's honour is not so strict,' he said. 'How could you, with your good judgment, think it was? He left the room today on purpose to give me a chance to explain myself. It was he who thought me too timid, too slow.'
+
+"I seized the letter with a feeling I cannot describe. Its purpose was to invite him to dinner, and to laugh at his chivalrous respect for me. My husband assured him that every woman had her price. With gross indecency, he hinted that he would be glad to have the duty of a husband taken off his hands. He called these 'liberal sentiments'. He advised his friend not to shock my romantic ideas, but to work on my trusting generosity and my weak pity. He ended by asking him for a loan of five hundred pounds for a month or six weeks. I read this letter twice, and the firm decision it inspired calmed the storm rising in my soul. I stood up slowly and asked Mr. S—— to wait a moment. Then I went at once to the counting-house, my husband's business office, and asked him to return with me to the dining room.
+
+"He laid down his pen and came in with me, without noticing any change in my face. I shut the door, gave him the letter, and simply asked whether he had written it, or whether it was a forgery.
+
+"Nothing could equal his confusion. His friend's eye met his, and he muttered something about a joke. But I interrupted him. 'That is enough,' I said. 'We part for ever.'
+
+"I continued solemnly, 'I have put up with your tyranny and your unfaithfulness. I will not lower myself to say all that I have endured. I thought you had no principles, but I did not think you so completely wicked. I formed a tie in the sight of heaven, and I have held it sacred. I did so even when men who were more to my taste have made me feel that I was not dead to love, for I despise all pretence! Though you neglected me, I firmly stifled those tempting feelings, and I respected the promise of marriage that you had dishonoured. And now you dare to insult me by selling me into prostitution! Yes, you have lost all delicacy and all principle. You have dared, against everything sacred, to trade away the honour of the mother of your child.'
+
+"Then I turned to Mr. S—— and added, 'I call on you, Sir, to be a witness.' I lifted my hands and eyes to heaven. 'As solemnly as I took his name, I now give it up.' I pulled off my ring and put it on the table. 'I mean to leave his house immediately, and never to enter it again. I will provide for myself and my child. I leave him as free as I am determined to be myself. He shall not be responsible for any debts of mine.'

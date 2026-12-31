@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter 2 (2/5)
+
+TEXT:
+Maria was not allowed to walk in the garden. But sometimes she turned her eyes from the gloomy walls, within which her life was wasting away, and looked from her window at the poor creatures who wandered along the paths. There she considered the most terrible of ruins, that of a human soul. What is the sight of a fallen column or a crumbling arch, however fine the work, compared with this living reminder of how weak and unsteady reason is, and how wildly harmful passions grow? Passionate feeling, when nothing guides it, is like some rich river that floods its banks. It rushes forward with destructive speed, and the sight fills the mind with one great thought.
+
+So Maria reflected. This is the kind of destruction, she thought, over which humanity must always mourn, with a pain that is not caused by broken marble or worn brass, monuments that fail to keep a famous name alive. We do not grieve most bitterly over the decaying works of the mind, even those made with the greatest art. The sight of what man has done gives us a sad feeling, but also a noble sense of what human intelligence can still achieve. A collapse of the mind is different. Like an earthquake, it throws all the elements of thought and imagination into confusion. It makes us dizzy to look at it, and we ask in fear what ground we ourselves are standing on.
+
+Sadness and weakness of mind marked the faces of those who were allowed out in the open air. The violent ones, whose strong imagination had made them lose their sense of sorrow, were closely locked up. Their troubled minds suddenly produced playful tricks and harmful plans, and nobody could guard against these when they were given any freedom. Their imagination was so active that every new object they happened to notice woke their restless passions to madness. Maria learned this from the subject of their endless wild talk.
+
+Sometimes, at the end of the evening, Jemima let Maria walk, leaning on her arm, along the narrow passages between the prison-like rooms. She gave her a strict order to be silent. What a change of scene! Maria longed to cross the doorway of her prison. Yet when by chance she met an eye full of rage, which stared at her but did not truly see, she drew back with more horror than if she had fallen over a torn dead body. Her busy imagination pictured the misery of a loving heart, watching over a friend who had become such a stranger, absent though present. That friend would be a poor creature lost to reason and to the social joys of life, whose misery was so great that it was no longer felt. What a task, to watch the light of reason trembling in the eye, or to wait in agony for a sign of memory! Hope would tease the watcher, only to make despair sharper. A much-loved face or voice might suddenly be remembered, or called for with deep emotion, only to be forgotten at once, or met with indifference or hatred.
+
+The heartbreaking sighs of the sad sank into Maria's soul. When she went to bed, the stone-like figures she had met, the only human forms she was allowed to see, came into her dreams with stories of mysterious wrongs. They made her wish to sleep and never dream again.
+
+Day after day went by. The present moment always seemed slow, but the days were so alike that Maria was surprised to find that she had already been buried alive for six weeks, and still had so little hope of getting free. She had looked eagerly for something to do, but now she was angry with herself for having enjoyed writing her story. It hurt her that she had thought for even a moment of anything except how to escape.
+
+Jemima clearly took pleasure in her company. Still, though she often left Maria with a warm feeling of kindness, she came back with the same cold manner. When her heart seemed to open for a moment, some warning of reason forced it shut, before she could express the trust that Maria's conversation inspired.
+
+These changes discouraged Maria, and she was sinking into despair again, when she was cheered by the eager way in which Jemima brought her a new packet of books. Jemima assured her that she had taken some trouble to get them from one of the keepers, who looked after a gentleman locked up in the opposite corner of the gallery.
+
+Maria took up the books with emotion. "Perhaps they come," she said, "from a poor man who is condemned, like me, to reason about the nature of madness, because he always has ruined minds before his eyes. Perhaps he almost wishes himself mad, as I do, to escape from thinking about it." Her heart beat with sympathy and alarm. She turned over the pages with deep respect, as if they had become holy by passing through the hands of an unfortunate person, crushed by a fate like her own.
