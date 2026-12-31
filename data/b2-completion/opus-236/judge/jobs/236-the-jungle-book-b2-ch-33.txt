@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The White Seal (5/9)
+
+TEXT:
+"I am going to follow," he said, and his eyes nearly jumped out of his head as he moved along behind the herd.
+
+"The white seal is coming after us," cried Patalamon. "That's the first time a seal has ever come to the killing-grounds alone."
+
+"Hush! Don't look behind you," said Kerick. "It is Zaharrof's ghost! I must speak to the priest about this."
+
+The killing-grounds were only half a mile away, but it took an hour to get there. Kerick knew that if the seals went too fast they would get hot, and then their fur would come off in pieces when they were skinned. So they went very slowly, past Sea Lion's Neck and past Webster House, until they came to the Salt House, just out of sight of the seals on the beach. Kotick followed, breathing hard and wondering. He thought that he was at the end of the world, but the roar of the seal nurseries behind him sounded as loud as a train in a tunnel. Then Kerick sat down on the ground, pulled out a heavy metal watch, and let the seals cool down for thirty minutes. Kotick could hear the water from the fog dripping off Kerick's cap. Then ten or twelve men came up, each with a heavy stick covered with iron, three or four feet long. Kerick pointed out one or two seals that had been bitten by the others or were too hot, and the men kicked those aside with their heavy boots of walrus skin. Then Kerick said, "Let go!" and the men hit the seals on the head as fast as they could.
+
+Ten minutes later little Kotick did not recognize his friends any more, for their skins had been pulled off from the nose to the back flippers and thrown on the ground in a pile. That was enough for Kotick. He turned and galloped back to the sea (a seal can gallop very fast for a short time), his little new mustache stiff with horror. At Sea Lion's Neck, where the great sea lions sit at the edge of the waves, he threw himself into the cool water and floated there, gasping miserably. "What's this?" said a sea lion roughly, for sea lions usually do not mix with other animals.
+
+"Scoochnie! Ochen scoochnie!" said Kotick, which means, "I'm lonely, very lonely!" He added, "They're killing all the holluschickie (young unmarried seals) on all the beaches!"
+
+The Sea Lion turned his head toward the shore. "Nonsense!" he said. "Your friends are making as much noise as ever. You must have seen old Kerick finishing off a group. He's done that for thirty years."
+
+"It's horrible," said Kotick. A wave went over him, but he swam backward and steadied himself with a turn of his flippers that stopped him three inches from a sharp rock.
+
+"Well done for a one-year-old!" said the Sea Lion, who knew good swimming when he saw it. "I suppose it is rather awful from your point of view. But if you seals will come here year after year, of course the men get to know of it. Unless you can find an island where no men ever come, you will always be driven."
+
+"Isn't there any such island?" began Kotick.
+
+"I've followed the halibut (a large flat fish) for twenty years, and I can't say I've found it yet. But look here, you seem to enjoy talking to your betters. Suppose you go to Walrus Islet and talk to Sea Vitch. He may know something. Don't rush off like that. It's a six-mile swim, and if I were you I should go on land and sleep a little first, little one."
+
+Kotick thought that this was good advice, so he swam around to his own beach, climbed out, and slept for half an hour, twitching all over, as seals do. Then he headed straight for Walrus Islet, a small, low, rocky island almost directly northeast of Novastoshnah. It was all rocks and gulls' nests, and the walruses lived there by themselves.
+
+He landed close to old Sea Vitch, the big, ugly, fat-necked walrus of the North Pacific, with his swollen body, spotted skin and long tusks. Sea Vitch has no manners except when he is asleep. He was asleep then, with his back flippers half in and half out of the water.
+
+"Wake up!" barked Kotick, for the gulls were making a great noise.
+
+"Hah! Ho! Hmph! What's that?" said Sea Vitch, and he hit the next walrus with his tusks and woke him up. That one hit the next, and so on, until they were all awake and staring in every direction but the right one.
+
+"Hi! It's me," said Kotick, moving up and down in the water and looking like a little white slug.
+
+"Well! May I be skinned!" said Sea Vitch, and they all looked at Kotick as a club full of sleepy old gentlemen would look at a little boy. Kotick had seen enough of skinning and did not want to hear about it just then. So he called out: "Isn't there any place for seals to go where men never come?"
+
+"Go and find out," said Sea Vitch, shutting his eyes. "Run away. We're busy here."

@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Toomai of the Elephants (2/8)
+
+TEXT:
+What Little Toomai liked was climbing narrow paths that only an elephant could take, and going down into the valley below. He liked to see wild elephants feeding miles away, and frightened pigs and peacocks running from under Kala Nag's feet. He liked the warm, blinding rains, when the hills and valleys seemed to smoke, and the misty mornings when nobody knew where they would camp that night. He liked the slow, careful work of driving the wild elephants, and the noise, fire and hurry of the last night. Then the elephants poured into the stockade, the strong wooden yard, like rocks falling down a mountain. Finding no way out, they threw themselves at the heavy posts. The men drove them back with shouts, burning torches and guns fired without bullets.
+
+Even a little boy could be useful there, and Toomai was as useful as three boys. He would wave his torch and shout with the best of them. But the really good time came when the driving out began. Then the Keddah, which is another name for the stockade, looked like a picture of the end of the world. Men had to make signs, because they could not hear themselves speak. Little Toomai would climb to the top of one of the shaking posts, his sun-lightened brown hair flying over his shoulders. In the torchlight he looked like a goblin. Whenever the noise dropped a little, you heard his high voice encouraging Kala Nag, above the screaming, the crashing, the breaking ropes and the groans of the tied elephants.
+
+"Mael, mael, Kala Nag! (Go on, go on, Black Snake!) Dant do! (Give him the tusk!) Somalo! Somalo! (Careful, careful!) Maro! Mar! (Hit him, hit him!) Mind the post! Arre! Arre! Hai! Yai! Kya-a-ah!" he would shout. The big fight between Kala Nag and the wild elephant would move back and forth across the Keddah. The old elephant catchers would wipe the sweat from their eyes and nod to Little Toomai, who was wriggling with joy on top of the posts.
+
+He did more than wriggle. One night he slid down from the post and ran in between the elephants. A driver was trying to get a firm hold on the leg of a kicking young calf, and the loose end of his rope had fallen. (Calves always give more trouble than full-grown animals.) Little Toomai threw the rope up to him. Kala Nag saw the boy, caught him in his trunk, and handed him up to Big Toomai, who slapped him at once and put him back on the post.
+
+The next morning Big Toomai was angry with him. "Good brick stables and a little work carrying tents: is that not enough for you?" he said. "Must you go catching elephants by yourself, you worthless little boy? Now those foolish hunters, who are paid less than I am, have told Petersen Sahib about it." Little Toomai was frightened. He did not know much about white men, but to him Petersen Sahib was the greatest in the world. ("Sahib" was a respectful word for a European man.) He was the head of all the Keddah work. He caught all the elephants for the Government of India, and he knew more about elephants than any living man.
+
+"What... what will happen?" said Little Toomai.
+
+"Happen! The worst that can happen. Petersen Sahib is a madman. Why else would he hunt these wild devils? He may even order you to be an elephant catcher, to sleep anywhere in these jungles full of fever, and at last to be crushed to death in the Keddah. It is good that this nonsense is ending safely. Next week the catching is over, and we men of the plains go back to our stations. Then we will march on smooth roads and forget all this hunting. But, son, I am angry that you got involved in work that belongs to these dirty jungle people of Assam. Kala Nag will obey only me, so I must go with him into the Keddah. But he is only a fighting elephant, and he does not help to rope the others. So I sit in comfort, as a mahout should. I am not a mere hunter, but a mahout, a man who gets a pension at the end of his service. Is the family of Toomai of the Elephants to be crushed in the dirt of a Keddah? Bad boy! Wicked boy! Worthless son! Go and wash Kala Nag, look after his ears, and see that there are no thorns in his feet. If not, Petersen Sahib will surely catch you and make you a wild hunter, a man who follows elephants' footprints, a jungle bear. Bah! Shame! Go!"
+
+Little Toomai went off without a word, but he told Kala Nag all his troubles while he checked his feet. "It doesn't matter," said Little Toomai, turning up the edge of Kala Nag's huge right ear. "They have said my name to Petersen Sahib, and perhaps... and perhaps... and perhaps... who knows? Hai! That is a big thorn that I have pulled out!"
+
+The next few days were spent getting the elephants together. The newly caught ones were walked up and down between two tame ones, so that they would give less trouble on the march down to the plains. The men also counted the blankets and ropes that had been worn out or lost.

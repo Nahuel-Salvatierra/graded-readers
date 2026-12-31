@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Mowgli’s Brothers (9/9)
+
+TEXT:
+"Pah! Burned jungle cat, go now! But remember that when I next come to the Council Rock, as a man should come, it will be with Shere Khan's skin on my head. As for the rest, Akela goes free to live as he pleases. You will not kill him, because I do not wish it. And you will not sit here any longer with your tongues out, as though you were important. You are dogs, and I am driving you out, like this! Go!"
+
+The fire was burning wildly at the end of the branch. Mowgli struck right and left round the circle, and the wolves ran howling, with the sparks burning their fur. At last there were only Akela, Bagheera, and perhaps ten wolves that had taken Mowgli's side. Then something began to hurt Mowgli inside, as nothing had ever hurt him. He caught his breath and sobbed, and the tears ran down his face.
+
+"What is it? What is it?" he said. "I do not wish to leave the jungle, and I do not know what this is. Am I dying, Bagheera?"
+
+"No, Little Brother. Those are only tears, such as men have," said Bagheera. "Now I know that you are a man, and a man's cub no longer. The jungle is indeed closed to you from now on. Let them fall, Mowgli. They are only tears." So Mowgli sat and cried as though his heart would break. He had never cried before.
+
+"Now," he said, "I will go to men. But first I must say goodbye to my mother." And he went to the cave where she lived with Father Wolf, and he cried on her coat, while the four cubs howled sadly.
+
+"You will not forget me?" said Mowgli.
+
+"Never, while we can follow a trail," said the cubs. "Come to the foot of the hill when you are a man, and we will talk to you. And we will come into the farm fields to play with you by night."
+
+"Come soon!" said Father Wolf. "Oh, wise little frog, come again soon, for we are old, your mother and I."
+
+"Come soon," said Mother Wolf, "little naked son of mine. For listen, child of man, I loved you more than I ever loved my cubs."
+
+"I will surely come," said Mowgli. "And when I come, it will be to lay Shere Khan's skin on the Council Rock. Do not forget me! Tell them in the jungle never to forget me!"
+
+The dawn was just beginning when Mowgli went down the hillside alone, to meet those mysterious things that are called men.
+
+Hunting-Song of the Seeonee Pack
+
+A wolf of the Pack sings about a hunt. At dawn a sambhur, a large deer, called out again and again. A female deer jumped up from the pond in the wood where the wild deer drink. The wolf was out alone, watching for prey, and he saw it all.
+
+The sambhur called again, and one wolf went quietly back to bring the news to the waiting Pack. The wolves searched, found the sambhur's trail, and followed it, howling.
+
+Then, as the day began, the whole Pack cried out again and again. Their feet leave no mark in the jungle, and their eyes can see in the dark. The singer tells them to howl, and to listen.
+
+Kaa's Hunting
+
+This story begins with some of the rules that Baloo the bear teaches. The Leopard loves his spots, he says, and the Buffalo is proud of his horns. Be clean, because a shining coat shows that a hunter is strong. If you find out that a bull can throw you in the air, or that a sambhur can wound you with its horns, do not stop work to tell us. We knew it ten years ago.
+
+Do not be cruel to a stranger's cubs, but greet them as Sister and Brother. They may be small and fat, but perhaps the Bear is their mother. "There is nobody like me!" says the Cub, proud of his first kill. But the jungle is large and the Cub is small. Let him think and be quiet.

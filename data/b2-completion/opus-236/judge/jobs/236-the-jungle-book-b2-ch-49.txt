@@ -1,0 +1,33 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Toomai of the Elephants (5/8)
+
+TEXT:
+At the end of each verse, Little Toomai joined in with a happy tunk-a-tunk on his drum. Then he felt sleepy and stretched out on the elephants' food at Kala Nag's side. At last the elephants began to lie down one after another, as they usually do, until only Kala Nag, at the right of the line, was still standing. He rocked slowly from side to side, with his ears forward, listening to the night wind as it blew very slowly across the hills. The air was full of all the small night noises that together make one big silence. One bamboo stem clicked against another. Something alive moved in the bushes. A bird, only half awake, scratched and cried. (Birds are awake in the night much more often than we imagine.) Water was falling very far away.
+
+Little Toomai slept for some time. When he woke, there was bright moonlight, and Kala Nag was still standing with his ears up. Little Toomai turned over in the dry food and watched the curve of the elephant's big back against the stars. While he watched, he heard the "hoot-toot" of a wild elephant. It was so far away that it was only a tiny sound in the silence.
+
+All the elephants in the lines jumped up as if they had been shot. Their grunts finally woke the sleeping mahouts, the elephant drivers. The men came out, hit the posts deeper into the ground with big hammers, and tightened and tied the ropes until all was quiet. One new elephant had almost pulled up his post. Big Toomai took off Kala Nag's leg chain and used it to tie that elephant's front foot to his back foot. Then he put only a loop of grass string around Kala Nag's leg, and told him to remember that he was tied fast. He, his father and his grandfather had done the same thing hundreds of times before. Kala Nag usually answered this order with a low sound in his throat, but this time he did not. He stood still, looking out across the moonlight at the great Garo hills, with his head a little raised and his ears spread like fans.
+
+"Look after him if he gets restless in the night," said Big Toomai to Little Toomai, and he went into the hut and slept. Little Toomai was just going to sleep too, when he heard the string break with a little "tang." Kala Nag moved away from his place as slowly and silently as a cloud moves out of a valley. Little Toomai ran after him with bare feet, down the road in the moonlight, calling very quietly, "Kala Nag! Kala Nag! Take me with you, Kala Nag!" Without a sound, the elephant turned and took three steps back to the boy. He put down his trunk and swung him up to his neck. Almost before Little Toomai had settled his knees, Kala Nag slipped into the forest.
+
+There was one burst of angry trumpeting from the lines. Then everything was silent, and Kala Nag began to move. Sometimes a patch of high grass washed along his sides as a wave washes along the sides of a ship. Sometimes a group of wild pepper plants scraped along his back, or a bamboo creaked where his shoulder touched it. But between those times he made absolutely no sound. He moved through the thick Garo forest as though it were smoke. He was going uphill, but although Little Toomai watched the stars between the trees, he could not tell in what direction.
+
+Then Kala Nag reached the top and stopped for a minute. Little Toomai could see the tops of the trees, spotted with moonlight and soft like fur, for miles and miles, and the blue-white mist over the river below. He leaned forward and looked, and he felt that the forest was awake below him, awake and alive and crowded. A big brown fruit-eating bat flew past, touching his ear. A porcupine's sharp spines rattled in the bushes. In the darkness between the trees, he heard a hog-bear digging hard in the wet, warm earth, and sniffing as it dug.
+
+Then the branches closed over his head again, and Kala Nag began to go down into the valley. This time he did not go quietly, but in one rush, like a heavy gun that has broken loose on a steep hill. His huge legs moved as steadily as the parts of a machine, eight feet with each step, and his wrinkled skin rustled at the joints. The bushes on both sides of him tore with a noise like ripping cloth. He pushed the young trees away right and left with his shoulders, and they sprang back and hit him on the sides. As he threw his head from side to side to clear a path, long climbing plants, all twisted together, hung from his tusks. Little Toomai lay down close to the great neck, in case a swinging branch knocked him to the ground, and he wished that he were back in the lines again.

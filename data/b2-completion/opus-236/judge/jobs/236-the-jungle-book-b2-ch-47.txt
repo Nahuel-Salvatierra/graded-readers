@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Toomai of the Elephants (3/8)
+
+TEXT:
+Petersen Sahib rode in on his clever female elephant, Pudmini. He had been paying the men at other hill camps, because the season was ending. An Indian clerk was sitting at a table under a tree to pay the drivers. Each man, once paid, went back to his elephant and joined the line that was ready to start. The catchers, hunters and beaters were the men of the regular Keddah, the elephant-catching camp, and stayed in the jungle year after year. They sat on the elephants of Petersen Sahib's permanent force, or leaned against the trees with their guns. They made fun of the drivers who were leaving, and laughed when the newly caught elephants broke the line and ran about.
+
+Big Toomai went up to the clerk with Little Toomai behind him. Machua Appa, the head tracker, who followed the elephants' footprints, said quietly to a friend, "There goes at least one good elephant man. It's a pity to send that young jungle bird to lose his feathers in the plains."
+
+Now Petersen Sahib heard everything, as a man must when he listens for the wild elephant, the most silent of living things. He turned on Pudmini's back, where he was lying, and said, "What is that? I did not know of any man among the drivers of the plains who was clever enough to rope even a dead elephant."
+
+"This is not a man, but a boy. He went into the Keddah at the last drive and threw the rope to Barmao there, when we were trying to get that young calf with the mark on his shoulder away from his mother."
+
+Machua Appa pointed at Little Toomai. Petersen Sahib looked, and Little Toomai bowed to the ground.
+
+"He threw a rope? He is smaller than the pin we tie an elephant to. Little one, what is your name?" said Petersen Sahib.
+
+Little Toomai was too frightened to speak, but Kala Nag was behind him. The boy made a sign with his hand, and the elephant caught him up in his trunk and held him level with Pudmini's forehead, in front of the great Petersen Sahib. Then Little Toomai covered his face with his hands. He was only a child, and except with elephants, he was as shy as a child could be.
+
+"Oho!" said Petersen Sahib, smiling under his mustache. "And why did you teach your elephant that trick? Was it to help you steal green corn from the roofs of the houses, when it is put out to dry?"
+
+"Not green corn, Protector of the Poor. Melons," said Little Toomai, and all the men sitting around roared with laughter. Most of them had taught their elephants that trick when they were boys. Little Toomai was hanging eight feet up in the air, and he wished very much that he were eight feet underground.
+
+"He is Toomai, my son, Sahib," said Big Toomai with an angry look. "He is a very bad boy, and he will end in a jail, Sahib."
+
+"I have my doubts about that," said Petersen Sahib. "A boy who can face a full Keddah at his age does not end in jail. See, little one, here are four annas, some small money to spend on sweets, because there is a little head under that hair. In time you may become a hunter too." Big Toomai looked angrier than ever. "But remember that Keddahs are not good places for children to play in," Petersen Sahib went on.
+
+"Must I never go there, Sahib?" asked Little Toomai with a big gasp.
+
+"You may go," said Petersen Sahib, smiling again, "when you have seen the elephants dance. That is the proper time. Come to me when you have seen the elephants dance, and then I will let you go into all the Keddahs."
+
+There was another roar of laughter, because that is an old joke among elephant catchers, and it simply means never. Hidden in the forests there are large, flat, open places called elephants' ballrooms. But even these are only found by accident, and no man has ever seen the elephants dance. When a driver boasts about his skill and courage, the other drivers say, "And when did you see the elephants dance?"
+
+Kala Nag put Little Toomai down. The boy bowed to the ground again and went away with his father. He gave the silver four-anna coin to his mother, who was feeding his baby brother. They were all put up on Kala Nag's back, and the line of grunting, squealing elephants moved down the hill path to the plains. It was a very lively march. The new elephants gave trouble at every river crossing, and often had to be gently persuaded or beaten.
+
+Big Toomai was very angry, and he poked Kala Nag cruelly, but Little Toomai was too happy to speak. Petersen Sahib had noticed him and given him money. He felt like an ordinary soldier who has been called forward and praised by the head of the army.
+
+"What did Petersen Sahib mean by the elephant dance?" he asked his mother softly at last.
+
+Big Toomai heard him and grunted. "He meant that you should never be one of these trackers, these hill buffaloes. That was what he meant. Hey, you in front, what is blocking the way?"

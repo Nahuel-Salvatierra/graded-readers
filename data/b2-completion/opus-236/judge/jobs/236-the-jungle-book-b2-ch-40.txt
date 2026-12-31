@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: “Rikki-Tikki-Tavi” (3/7)
+
+TEXT:
+But just as Teddy was bending down, something moved a little in the dust, and a tiny voice said, "Be careful. I am Death!" It was Karait, the small, dusty brown snake that likes to lie on the dusty earth. His bite is as dangerous as the cobra's, but he is so small that nobody thinks of him, and so he does more harm to people.
+
+Rikki-tikki's eyes grew red again, and he danced up to Karait with the strange rocking movement of his family. It looks very funny, but it is so well balanced that a mongoose can jump away from it in any direction, and this helps him when he fights snakes. Rikki-tikki did not know it, but he was doing a much more dangerous thing than fighting Nag. Karait is so small, and can turn so quickly, that Rikki had to bite him close to the back of the head. If he did not, the snake would turn and bite him in the eye or the lip. But Rikki did not know. His eyes were all red, and he rocked back and forth, looking for a good place to hold. Karait struck. Rikki jumped sideways and tried to run in, but the wicked little dusty grey head only just missed his shoulder. He had to jump over the snake's body, and the head followed close behind his feet.
+
+Teddy shouted to the house, "Oh, look here! Our mongoose is killing a snake." Rikki-tikki heard a scream from Teddy's mother. Teddy's father ran out with a stick, but by the time he arrived, Karait had made one attack too many. Rikki-tikki had jumped on the snake's back, put his head down low between his front legs, bitten as near the head as he could, and rolled away. That bite left Karait unable to move. Rikki-tikki was just going to eat him up from the tail, as his family always did at dinner, when he remembered that a full meal makes a slow mongoose. If he wanted all his strength and speed ready, he must stay thin.
+
+He went away to roll in the dust under some bushes, while Teddy's father beat the dead Karait. "What is the use of that?" thought Rikki-tikki. "I have settled it all." Then Teddy's mother picked him up from the dust and hugged him, crying that he had saved Teddy from death. Teddy's father said that God had sent him, and Teddy looked on with big, frightened eyes. Rikki-tikki was rather amused at all the excitement, which, of course, he did not understand. For him, Teddy's mother might just as well have praised Teddy for playing in the dust. Rikki was enjoying himself very much.
+
+That night at dinner he walked up and down among the wine glasses on the table, and he could have eaten three times too many nice things. But he remembered Nag and Nagaina. It was very pleasant to be stroked by Teddy's mother and to sit on Teddy's shoulder, but from time to time his eyes would get red, and he would give his long war cry of "Rikk-tikk-tikki-tikki-tchk!"
+
+Teddy carried him off to bed and insisted that Rikki-tikki should sleep under his chin. Rikki-tikki was too polite to bite or scratch, but as soon as Teddy was asleep, he went off for his nightly walk round the house. In the dark he ran into Chuchundra, the muskrat, who was creeping round by the wall. Chuchundra is a broken-hearted little animal. He cries softly all night, trying to decide to run into the middle of the room, but he never gets there.
+
+"Don't kill me," said Chuchundra, almost crying. "Rikki-tikki, don't kill me!"
+
+"Do you think a snake-killer kills muskrats?" said Rikki-tikki with contempt.
+
+"Those who kill snakes get killed by snakes," said Chuchundra, more sadly than ever. "And how can I be sure that Nag won't mistake me for you some dark night?"
+
+"There's not the least danger," said Rikki-tikki. "Nag is in the garden, and I know you don't go there."
+
+"My cousin Chua, the rat, told me--" said Chuchundra, and then he stopped.
+
+"Told you what?"
+
+"Hush! Nag is everywhere, Rikki-tikki. You should have talked to Chua in the garden."
+
+"I didn't, so you must tell me. Quick, Chuchundra, or I'll bite you!"
+
+Chuchundra sat down and cried until the tears rolled off his whiskers. "I am a very poor man," he sobbed. "I never had enough courage to run out into the middle of the room. Hush! I mustn't tell you anything. Can't you hear, Rikki-tikki?"
+
+Rikki-tikki listened. The house was completely still, but he thought he could just hear the faintest scratching sound in the world. It was a noise as faint as a wasp walking on a window, the dry scratch of a snake's skin on brick.
+
+"That's Nag or Nagaina," he said to himself, "and he is crawling into the bathroom through the hole where the water runs out. You're right, Chuchundra; I should have talked to Chua."

@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Toomai of the Elephants (6/8)
+
+TEXT:
+The grass began to get soft and wet, and Kala Nag's feet made sucking noises as he put them down. The night mist at the bottom of the valley made Little Toomai cold. There was a splash and the rush of running water, and Kala Nag walked through a river, feeling his way at each step. Above the noise of the water around the elephant's legs, Little Toomai could hear more splashing and some trumpeting, both up and down the river. There were great grunts and angry snorts, and all the mist around him seemed to be full of rolling, waving shadows.
+
+"Ai!" he said, half aloud, with his teeth knocking together. "The elephant people are out tonight. It is the dance, then!"
+
+Kala Nag came out of the water, blew his trunk clear, and began to climb again. But this time he was not alone, and he did not have to make his own path. There was already a path six feet wide in front of him, where the bent jungle grass was trying to stand up again. Many elephants must have gone that way only a few minutes before. Little Toomai looked back. Behind him a great wild male with tusks was just coming up out of the misty river, and his little pig's eyes were shining like hot coals. Then the trees closed around them again, and they went on and up. On every side there was trumpeting and crashing, and the sound of breaking branches.
+
+At last Kala Nag stood still between two trees at the very top of the hill. They were part of a circle of trees around an open space of about three or four acres. In all that space, as Little Toomai could see, the ground had been trampled as hard as a brick floor. Some trees grew in the center, but their bark had been rubbed away, and the white wood beneath looked shiny and polished in the patches of moonlight. Climbing plants hung from the upper branches, and their great white flowers, shaped like bells, hung down fast asleep. But inside the circle there was not one green leaf on the ground, only the hard, trampled earth.
+
+In the moonlight the ground was all iron gray, except where some elephants stood, and their shadows were as black as ink. Little Toomai looked, holding his breath, with his eyes wide open. As he looked, more and more elephants came out into the open from between the trees. Little Toomai could only count up to ten. He counted again and again on his fingers until he forgot how many tens there were, and his head began to spin. Outside the circle he could hear them crashing through the bushes as they came up the hillside. But as soon as they were inside the circle of trees, they moved like ghosts.
+
+There were wild males with white tusks, with fallen leaves, nuts and small sticks lying in the folds of their necks and ears. There were fat, slow female elephants, with restless little pinkish-black calves, only three or four feet high, running under their stomachs. There were young elephants whose tusks were just beginning to show, and who were very proud of them. There were thin old females who had never had calves, with hollow, worried faces and trunks like rough bark. There were fierce old bull elephants, marked from shoulder to side with the scars of past fights, with dried mud from their lonely baths falling from their shoulders. And there was one with a broken tusk, whose side showed the terrible marks of a tiger's claws.
+
+They were standing head to head, or walking up and down in pairs, or rocking from side to side all by themselves. There were scores and scores of elephants.
+
+Toomai knew that nothing would happen to him as long as he lay still on Kala Nag's neck. Even in the rush and confusion of a Keddah drive, when men catch wild elephants, a wild elephant does not reach up with his trunk and pull a man off the neck of a tame one. And these elephants were not thinking of men that night. Once they jumped and put their ears forward, because they heard the sound of a leg chain in the forest. But it was Pudmini, Petersen Sahib's favorite elephant, grunting and sniffing up the hillside with her chain broken off short. She must have broken free and come straight from Petersen Sahib's camp. Little Toomai saw another elephant that he did not know, with deep rope wounds on his back and chest. He, too, must have run away from some camp in the hills around.
+
+At last there was no sound of any more elephants moving in the forest. Kala Nag left his place between the trees and went into the middle of the crowd, making low sounds in his throat. All the elephants began to talk in their own language and to move about.

@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Kaa’s Hunting (9/11)
+
+TEXT:
+Bagheera heard, and the cry that told him Mowgli was safe gave him new courage. Desperately, in silence, he worked his way inch by inch, straight toward the water tanks. Then from the ruined wall nearest the jungle came the deep war-shout of Baloo. The old Bear had done his best, but he could not come sooner.
+
+"Bagheera," he shouted, "I am here! I am climbing! I am hurrying! Ahuwora! The stones slip under my feet! Wait until I come, you wicked Bandar-log!"
+
+He came up the terrace, breathing hard, and at once disappeared up to his head in a wave of monkeys. But he sat down firmly on his back legs, spread out his front paws, and hugged as many as he could hold. Then he began to hit them with a regular bat-bat-bat, like a machine. A crash and a splash told Mowgli that Bagheera had fought his way to the tank, where the monkeys could not follow. The Panther lay there, breathless, with only his head above water. The monkeys stood three deep on the red steps, dancing up and down with rage, ready to jump on him from all sides if he came out to help Baloo. It was then that Bagheera lifted his wet chin and, in despair, gave the Snake's Call for protection: "We are of one blood, you and I." He believed that Kaa had run away at the last minute. Even Baloo, who could hardly breathe under the monkeys on the edge of the terrace, could not help laughing quietly when he heard the Black Panther asking for help.
+
+Kaa had only just got over the west wall, landing so heavily that he knocked a stone from the top into the ditch. He did not intend to lose any advantage of the ground, so he curled and uncurled himself once or twice, to be sure that every foot of his long body was working well. All that time the fight with Baloo went on, and the monkeys yelled round Bagheera at the tank. Mang the Bat, flying here and there, carried the news of the great battle over the jungle, until even Hathi the Wild Elephant trumpeted. Far away, scattered groups of the Monkey-People woke and came jumping along the tree-roads to help their friends in the Cold Lairs, and the noise of the fight woke all the day birds for miles round.
+
+Then Kaa came, straight, fast and eager to kill. A python fights by driving his head forward in one great blow, with all the strength and weight of his body behind it. Imagine a hammer weighing nearly half a ton, with a cool, quiet mind living in its handle, and you will have some idea of what Kaa was like when he fought. A python four or five feet long can knock a man down if he hits him squarely in the chest, and Kaa was thirty feet long, as you know. His first blow went into the middle of the crowd round Baloo. He struck in silence, with his mouth shut, and there was no need of a second blow. The monkeys scattered with cries of "Kaa! It is Kaa! Run! Run!"
+
+For generations, monkeys had been frightened into good behavior by the stories their elders told them of Kaa, the night thief. He could slip along the branches as quietly as moss grows, and steal away the strongest monkey that ever lived. Old Kaa could make himself look so like a dead branch or a rotten tree trunk that even the wisest were deceived, until the branch caught them. Kaa was everything that the monkeys feared in the jungle. None of them knew the limits of his power, none of them could look him in the face, and none had ever come out of his hug alive. And so they ran, shaking with terror, to the walls and the roofs of the houses, and Baloo took a deep breath of relief. His fur was much thicker than Bagheera's, but he had suffered badly in the fight.
+
+Then Kaa opened his mouth for the first time and spoke one long hissing word. The faraway monkeys, who were hurrying to defend the Cold Lairs, stopped where they were, sinking down in fear, until the branches bent and cracked under their weight. The monkeys on the walls and the empty houses stopped their cries. In the silence that fell on the city, Mowgli heard Bagheera shaking his wet sides as he came up from the tank. Then the noise broke out again. The monkeys jumped higher up the walls. They held on to the necks of the big stone gods and screamed as they ran along the tops of the walls. Mowgli, dancing in the summerhouse, put his eye to a hole in the marble and hooted like an owl, to show how much he despised them.
+
+"Get the man-cub out of that trap; I can do no more," Bagheera said, fighting for breath. "Let us take the man-cub and go. They may attack again."
+
+"They will not move until I order them. Stay you sssso!" Kaa hissed, and the city was silent once more. "I could not come before, Brother, but I think I heard you call," he said to Bagheera.
+
+"I - I may have cried out in the battle," Bagheera answered. "Baloo, are you hurt?

@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Toomai of the Elephants (4/8)
+
+TEXT:
+An Assamese driver, two or three elephants ahead, turned round angrily. "Bring up Kala Nag," he shouted, "and knock this young elephant of mine into good behavior. Why did Petersen Sahib choose me to go down with you donkeys of the rice fields? Bring your animal beside mine, Toomai, and let him push with his tusks. By all the Gods of the Hills, there are devils in these new elephants, or else they can smell their friends in the jungle."
+
+Kala Nag hit the new elephant in the ribs and knocked the breath out of him. "We cleared the hills of wild elephants at the last catch," said Big Toomai. "The trouble is only your careless driving. Must I keep order along the whole line?"
+
+"Listen to him!" said the other driver. "They have cleared the hills! Ho! Ho! You are very wise, you plains people. Only a fool who never saw the jungle would not know this: the elephants know that the hunting is over for the season. So tonight all the wild elephants will... but why should I waste wisdom on a river turtle?"
+
+"What will they do?" Little Toomai called out.
+
+"Oh, little one, are you there? Well, I will tell you, because you have a cool head. They will dance. Your father, who has cleared all the hills of all the elephants, should put double chains on his elephants tonight."
+
+"What kind of talk is this?" said Big Toomai. "For forty years, father and son, we have looked after elephants, and we have never heard such nonsense about dances."
+
+"Yes, but a man of the plains who lives in a hut knows only the four walls of his hut. Well, leave your elephants without chains tonight and see what comes. As for their dancing, I have seen the place where... Bapree-bap! How many bends does the Dihang River have? Here is another crossing, and we must make the calves swim. Stop, you behind there."
+
+In this way, talking, arguing and splashing through the rivers, they made their first march, to a camp where new elephants were received. But they lost their tempers long before they got there.
+
+Then the elephants were chained by their back legs to big posts, and the new ones were tied with extra ropes. Food was piled in front of them. The hill drivers went back to Petersen Sahib in the afternoon light. They told the plains drivers to be extra careful that night, and laughed when they were asked why.
+
+Little Toomai gave Kala Nag his supper. As evening fell, he walked through the camp, happier than he could say, looking for a tom-tom, a drum that is beaten with the flat of the hand. When an Indian child's heart is full, he does not run about and make noise without any order. He sits down and celebrates all by himself. And Petersen Sahib had spoken to Little Toomai! If he had not found what he wanted, I believe he would have been ill. But the man who sold sweets in the camp lent him a little tom-tom. As the stars began to come out, he sat down cross-legged in front of Kala Nag with the drum on his knees. He beat it and beat it and beat it, all alone among the elephants' food. The more he thought of the great honor he had been given, the more he beat it. There was no tune and there were no words, but the beating made him happy.
+
+The new elephants pulled at their ropes, and squealed and trumpeted from time to time. In the camp hut, his mother was putting his little brother to sleep. He could hear her singing a very old song about the great God Shiv, who once told all the animals what they should eat. It is a very calming song. The first verse says that long ago Shiv, who gave the harvest and made the winds blow, gave everyone their share of food, work and fate, from the King on his throne to the beggar at the gate. Shiva the Preserver made all things: thorns for the camel, grass for the cattle, and a mother's heart for her sleepy little son.

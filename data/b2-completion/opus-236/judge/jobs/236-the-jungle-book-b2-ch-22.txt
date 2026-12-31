@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: “Tiger! Tiger!” (2/8)
+
+TEXT:
+There was a problem at bedtime, because Mowgli would not sleep under anything that looked so much like a panther trap as that hut. When they shut the door, he went out through the window. "Let him do as he likes," said Messua's husband. "Remember that he can never have slept on a bed until now. If he has really been sent in the place of our son, he will not run away."
+
+So Mowgli stretched himself out in some long, clean grass at the edge of the field. But before he had closed his eyes, a soft gray nose touched him under the chin.
+
+"Phew!" said Gray Brother, who was the eldest of Mother Wolf's cubs. "This is a poor reward for following you twenty miles. You smell of wood smoke and cattle, just like a man already. Wake up, Little Brother; I bring news."
+
+"Are all well in the jungle?" said Mowgli, hugging him.
+
+"All except the wolves that were burned with the Red Flower. Now, listen. Shere Khan has gone away to hunt far off until his coat grows again, for the fire burned it badly. He swears that when he returns, he will lay your bones in the Waingunga River."
+
+"I also have something to say about that. I too have made a little promise. But news is always good. I am tired tonight, very tired with new things, Gray Brother, but always bring me the news."
+
+"You will not forget that you are a wolf? Men will not make you forget?" said Gray Brother anxiously.
+
+"Never. I will always remember that I love you and all in our cave. But I will also always remember that I have been thrown out of the Pack."
+
+"And that you may be thrown out of another pack. Men are only men, Little Brother, and their talk is like the talk of frogs in a pond. When I come down here again, I will wait for you in the bamboos at the edge of the grazing ground."
+
+For three months after that night Mowgli hardly ever left the village gate, because he was so busy learning the customs of men. First he had to wear a cloth, which annoyed him terribly. Then he had to learn about money, which he did not understand, and about plowing, which seemed useless. The little children in the village also made him very angry. They laughed at him because he would not play games or fly kites, or because he said some word wrongly. Luckily, the Law of the Jungle had taught him to control his temper, for in the jungle life and food depend on that. But only the knowledge that it was not fair hunting to kill little naked cubs stopped him from picking them up and breaking them in two.
+
+He did not know his own strength at all. In the jungle he knew he was weak compared with the animals, but in the village people said that he was as strong as a bull.
+
+And Mowgli had no idea of the difference that caste, the system of social classes in India, makes between one man and another. When the potter's donkey slipped into the clay pit, Mowgli pulled it out by the tail, and helped to pile up the pots for their journey to the market at Khanhiwara. That was very shocking, for the potter is a low-caste man, and his donkey is worse. When the priest scolded him, Mowgli threatened to put him on the donkey too. So the priest told Messua's husband that Mowgli should be put to work as soon as possible. The village head-man told Mowgli to go out with the buffaloes the next day and look after them while they ate. No one was more pleased than Mowgli.
+
+That night, because he was now a kind of servant of the village, he went to join a circle that met every evening on a stone platform under a great fig tree. It was the village club. The head-man, the watchman and the barber, who knew all the gossip of the village, met there and smoked with old Buldeo, the village hunter, who had an old army gun called a Tower musket. The monkeys sat and talked in the upper branches. Under the platform was a hole where a cobra lived, and he had his little plate of milk every night because he was sacred. The old men sat round the tree and talked, and smoked their big water pipes until far into the night. They told wonderful tales of gods and men and ghosts. Buldeo told even more wonderful ones about the ways of animals in the jungle, until the children sitting outside the circle stared with huge eyes. Most of the tales were about animals, for the jungle was always at their door. The deer and the wild pig dug up their crops, and now and then the tiger carried off a man in the evening, within sight of the village gates.
+
+Mowgli, of course, knew something about this subject, and he had to cover his face to hide his laughter. Buldeo, with his gun across his knees, went on from one wonderful story to another, and Mowgli's shoulders shook.

@@ -1,0 +1,65 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Kaa’s Hunting (11/11)
+
+TEXT:
+"Whoof!" said Baloo, when he stood under the still trees again. "Never again will I ask Kaa to fight on my side," and he shook himself all over.
+
+"He knows more than we do," said Bagheera, trembling. "If I had stayed a little longer, I would have walked down his throat."
+
+"Many will walk that road before the moon rises again," said Baloo. "He will have good hunting, in his own way."
+
+"But what was the meaning of it all?" said Mowgli, who did not know that a python has the power to hold others with its movements. "I saw only a big snake making foolish circles until the dark came. And his nose was all sore. Ho! Ho!"
+
+"Mowgli," said Bagheera angrily, "his nose was sore because of you. My ears and sides and paws, and Baloo's neck and shoulders, are bitten because of you. Neither Baloo nor Bagheera will be able to hunt with pleasure for many days."
+
+"It is nothing," said Baloo; "we have the man-cub again."
+
+"True, but he has cost us good hunting time, and wounds, and hair, for I have lost half the hair along my back. Last of all, he has cost us honor. Remember, Mowgli, I, the Black Panther, was forced to call on Kaa for protection, and the Hunger Dance made Baloo and me as stupid as little birds. All this, man-cub, came from your playing with the Bandar-log."
+
+"True, it is true," said Mowgli sadly. "I am a bad man-cub, and my stomach is sad in me."
+
+"Mf! What does the Law of the Jungle say, Baloo?"
+
+Baloo did not want to bring Mowgli any more trouble, but he could not change the Law, so he said in a low voice: "Being sorry never stops punishment. But remember, Bagheera, he is very little."
+
+"I will remember. But he has done wrong, and now he must be beaten. Mowgli, have you anything to say?"
+
+"Nothing. I did wrong. You and Baloo are wounded. It is just."
+
+Bagheera gave him half a dozen blows. For a panther they were only love-taps, and would hardly have woken one of his own cubs. But for a seven-year-old boy they were as hard a beating as you could wish to avoid. When it was all over, Mowgli sneezed and picked himself up without a word.
+
+"Now," said Bagheera, "jump on my back, Little Brother, and we will go home."
+
+One of the beauties of Jungle Law is that punishment settles everything. Nobody goes on complaining afterward.
+
+Mowgli laid his head down on Bagheera's back and slept so deeply that he did not wake when he was put down in the home cave.
+
+Road-Song of the Bandar-Log
+
+The monkeys sing this song as they swing through the trees in a long line, halfway up to the jealous moon. They ask their listener if he does not envy them, and wish for extra hands and a beautifully curved tail. "Now you're angry," they sing, "but never mind. Brother, your tail hangs down behind!"
+
+Then they sit in a row on the branches, thinking of the beautiful things they know. They dream of noble, wise deeds that they will finish in a minute or two, just by wishing. But they have already forgotten them. Never mind! "Brother, your tail hangs down behind!"
+
+They take all the talk they have ever heard from any animal, fish or bird, and say it fast and all together. "Excellent! Wonderful! Now we are talking just like men!" They start to pretend something, but never mind! This is the way of the Monkey-People.
+
+At the end they invite everyone to join them as they rush through the pines and past the wild grapes. "By our rubbish and our noble noise," they sing, "be sure, we are going to do some splendid things!"
+
+"Tiger! Tiger!"
+
+In this short song, someone asks a brave hunter how his hunting went. "Brother, the wait was long and cold," the hunter answers. And where is the animal he went to kill? It is still eating grass in the jungle. Where is the power that made him proud? "Brother, it is flowing out of my side." Then why is he hurrying so? "Brother, I am going to my den, to die."

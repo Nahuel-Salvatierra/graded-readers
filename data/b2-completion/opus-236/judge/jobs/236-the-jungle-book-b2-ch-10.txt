@@ -1,0 +1,57 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Kaa’s Hunting (1/11)
+
+TEXT:
+Everything told here happened some time before Mowgli was driven out of the Seeonee Wolf Pack, or took his revenge on Shere Khan the tiger. It was in the days when Baloo was teaching him the Law of the Jungle. The big, serious, old brown bear was delighted to have such a quick pupil. The young wolves will only learn the part of the Law that concerns their own pack and tribe. They run away as soon as they can repeat the Hunting Verse: "Feet that make no noise, eyes that can see in the dark, ears that can hear the winds in their homes, and sharp white teeth: all these are the marks of our brothers, except Tabaqui the Jackal and the Hyaena, whom we hate." But Mowgli, as a man-cub, had to learn a great deal more than this.
+
+Sometimes Bagheera the Black Panther would come to see how his pet was doing. He would purr with his head against a tree while Mowgli repeated the day's lesson to Baloo. The boy could climb almost as well as he could swim, and swim almost as well as he could run. So Baloo, the Teacher of the Law, taught him the Wood and Water Laws. Mowgli learned how to tell a rotten branch from a strong one. He learned how to speak politely to wild bees when he found their nest fifty feet above the ground, what to say to Mang the Bat when he disturbed him at midday, and how to warn the water-snakes in the pools before he jumped in among them.
+
+None of the Jungle People like being disturbed, and all are very ready to attack a stranger. So Mowgli was also taught the Strangers' Hunting Call. When one of the Jungle People hunts outside his own grounds, he must repeat it aloud till it is answered. It means, "Give me permission to hunt here because I am hungry." And the answer is, "Hunt then for food, but not for pleasure."
+
+All this will show you how much Mowgli had to learn by heart, and he grew very tired of saying the same thing over a hundred times. One day Baloo hit him lightly, and Mowgli ran off in a bad temper. "A man's cub is a man's cub," Baloo said to Bagheera, "and he must learn all the Law of the Jungle."
+
+"But think how small he is," said the Black Panther, who would have spoiled Mowgli if he could. "How can his little head carry all your long talk?"
+
+"Is there anything in the jungle too little to be killed? No. That is why I teach him these things, and that is why I hit him, very softly, when he forgets."
+
+"Softly! What do you know about softness, old Iron-feet?" Bagheera grunted. "His face is all bruised today by your softness. Ugh."
+
+"It is better that I, who love him, should bruise him from head to foot than that he should come to harm because he does not know," Baloo answered very seriously. "I am now teaching him the Master Words of the Jungle. They will protect him with the birds and the Snake People, and all that hunt on four feet, except his own pack. If he will only remember the words, he can now ask for protection from all in the jungle. Is that not worth a little beating?"
+
+"Well, be careful that you do not kill the man-cub. He is not a tree for sharpening your old claws. But what are those Master Words? I am more likely to give help than to ask for it, but I should still like to know." Bagheera stretched out one paw and admired the strong, steel-blue claws at the end of it.
+
+"I will call Mowgli and he shall say them, if he wants to. Come, Little Brother!"
+
+"My head is buzzing like a tree full of bees," said an unhappy little voice over their heads. Mowgli slid down a tree trunk, very angry, and added as he reached the ground, "I come for Bagheera and not for you, fat old Baloo!"
+
+"That is all the same to me," said Baloo, though he was hurt and sad. "Tell Bagheera, then, the Master Words of the Jungle that I have taught you today."
+
+"Master Words for which people?" said Mowgli, delighted to show off. "The jungle has many languages. I know them all."
+
+"You know a little, but not much. You see, Bagheera, they never thank their teacher. Not one small wolf has ever come back to thank old Baloo for his lessons. Say the word for the Hunting People, then, great scholar."
+
+"We are of one blood, you and I," said Mowgli, saying the words like a Bear, as all the Hunting People do.
+
+"Good. Now for the birds."
+
+Mowgli repeated the words, with the Kite's whistle at the end of the sentence.
+
+"Now for the Snake People," said Bagheera.
+
+The answer was a hiss that nobody could describe. Then Mowgli kicked up his feet behind him, clapped his hands to praise himself, and jumped on to Bagheera's back. There he sat sideways, beating his heels against the shining skin and making the worst faces he could think of at Baloo.

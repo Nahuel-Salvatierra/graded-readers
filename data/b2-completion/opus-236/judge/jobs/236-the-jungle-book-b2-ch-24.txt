@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: “Tiger! Tiger!” (4/8)
+
+TEXT:
+Then Mowgli chose a shady place, lay down and slept while the buffaloes ate grass around him. Looking after herds in India is one of the laziest jobs in the world. The cattle move and eat, lie down, and move on again, and they only grunt. The buffaloes very seldom make any sound. They push their way into the muddy pools until only their noses and bright blue eyes show, and then lie there like logs. In the heat the rocks seem to dance. The herd children hear one kite (a large hunting bird), never more than one, whistling high overhead. They know that if they died, or a cow died, that kite would fly down. The next kite, miles away, would see him drop and follow, and then the next, and the next. Almost before they were dead, twenty hungry kites would appear from nowhere. The children sleep and wake and sleep again. They make little baskets of dry grass and put grasshoppers in them, or catch two praying mantises (large insects) and make them fight. They make a necklace of red and black jungle nuts, or watch a lizard lying in the sun, or a snake hunting a frog near the pools. Then they sing long, long songs that end on strange, shaking notes, and the day seems longer than most people's whole lives. Perhaps they make a mud castle, with mud figures of men and horses and buffaloes, and put thin sticks into the men's hands. They pretend that they are kings with their armies, or gods to be worshiped. In the evening the children call. The buffaloes climb out of the sticky mud with noises like gunshots, and they all walk in a line across the gray plain, back to the village lights.
+
+Day after day Mowgli led the buffaloes out to their pools. Day after day he saw Gray Brother's back a mile and a half away across the plain, so he knew that Shere Khan had not come back. And day after day he lay on the grass, listening to the noises around him and dreaming of the old days in the jungle. If Shere Khan had made one wrong step with his lame paw up in the jungles by the Waingunga River, Mowgli would have heard him in those long, still mornings.
+
+At last a day came when he did not see Gray Brother at the agreed place. He laughed and led the buffaloes toward the ravine (a narrow, steep valley) by the dhak, a jungle tree covered with golden-red flowers. There sat Gray Brother, with every hair on his back standing up.
+
+"He has hidden for a month to make you careless. Last night he crossed the hills with Tabaqui, following close on your trail," said the wolf, breathing hard.
+
+Mowgli frowned. "I am not afraid of Shere Khan, but Tabaqui is very cunning."
+
+"Have no fear," said Gray Brother, licking his lips a little. "I met Tabaqui at dawn. Now he tells his wisdom to the kites, but he told me everything before I broke his back. Shere Khan's plan is to wait for you at the village gate this evening, for you and for no one else. He is resting now in the big dry ravine of the Waingunga."
+
+"Has he eaten today, or is he hunting with an empty stomach?" said Mowgli, for the answer meant life or death to him.
+
+"He killed a pig at dawn, and he has drunk too. Remember, Shere Khan could never go without food, even for revenge."
+
+"Oh! The fool, the fool! He is like a baby! He has eaten and drunk too, and he thinks that I shall wait until he has slept! Now, where is he resting? If there were only ten of us, we might pull him down as he lies there. These buffaloes will not charge unless they smell him, and I cannot speak their language. Can we get behind him, onto his trail, so that they can smell it?"
+
+"He swam far down the Waingunga so that he would leave no trail," said Gray Brother.
+
+"Tabaqui told him to do that, I know. He would never have thought of it alone." Mowgli stood with his finger in his mouth, thinking. "The big ravine of the Waingunga. It opens onto the plain less than half a mile from here. I can take the herd around through the jungle to the top of the ravine and then rush down. But he would escape quietly at the bottom. We must block that end. Gray Brother, can you cut the herd in two for me?"
+
+"Perhaps I cannot, but I have brought a wise helper." Gray Brother ran off and dropped into a hole. Then up came a huge gray head that Mowgli knew well, and the hot air was filled with the loneliest cry in all the jungle: the hunting howl of a wolf at midday.
+
+"Akela! Akela!" said Mowgli, clapping his hands. "I should have known that you would not forget me. We have important work to do. Cut the herd in two, Akela. Keep the cows and calves together, and the bulls and the plow buffaloes by themselves."

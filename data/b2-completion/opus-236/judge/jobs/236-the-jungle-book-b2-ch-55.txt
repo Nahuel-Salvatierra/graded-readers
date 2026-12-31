@@ -1,0 +1,61 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Her Majesty’s Servants (3/7)
+
+TEXT:
+"Now, don't be angry after you've been afraid. That's the worst kind of cowardice," said the troop-horse. "I think anybody can be forgiven for being scared in the night, if they see things they don't understand. Four hundred and fifty of us have broken loose again and again, just because of a new recruit. He told us stories about whip snakes at home in Australia until we were scared to death of the loose ends of our own head ropes."
+
+"That's all very well in camp," said Billy. "I sometimes run wild myself, just for fun, when I haven't been out for a day or two. But what do you do in a real war?"
+
+"Oh, that's quite a different matter," said the troop-horse. "Then Dick Cunliffe is on my back, pushing his knees into me. All I have to do is watch where I put my feet, keep my back legs well under me, and be bridle-wise."
+
+"What's bridle-wise?" said the young mule.
+
+"By the Blue Gum trees of Australia," snorted the troop-horse, "do you mean you aren't taught to be bridle-wise in your work? How can you do anything, unless you can turn round at once when the rein is pressed on your neck? It means life or death to your man, and of course that's life or death to you. Turn with your back legs under you the moment you feel the rein on your neck. If there isn't room, lift your front legs and come round on your back legs. That's being bridle-wise."
+
+"We aren't taught that way," said Billy the mule coldly. "We're taught to obey the man at our head: to step out when he says so, and to step in when he says so. I suppose it's the same in the end. Now, with all this fancy business and standing on your back legs, which must be bad for your joints, what do you do?"
+
+"That depends," said the troop-horse. "Generally I have to go in among a lot of shouting, hairy men with long shiny knives, worse than the knives of the man who puts on our shoes. I have to make sure that Dick's boot is just touching the next man's boot without crushing it. I can see Dick's lance, his long spear, to the right of my right eye, and I know I'm safe. I wouldn't like to be the man or horse that stood in front of Dick and me when we're in a hurry."
+
+"Don't the knives hurt?" said the young mule.
+
+"Well, I got one cut across the chest once, but that wasn't Dick's fault..."
+
+"I wouldn't have cared whose fault it was, if it hurt!" said the young mule.
+
+"You must care," said the troop-horse. "If you don't trust your man, you may as well run away at once. That's what some of our horses do, and I don't blame them. As I was saying, it wasn't Dick's fault. The man was lying on the ground. I stretched myself so as not to step on him, and he cut up at me. Next time I have to go over a man lying down, I shall step on him, hard."
+
+"H'm!" said Billy. "It sounds very foolish. Knives are dirty things at any time. The proper thing to do is to climb a mountain with a well-balanced saddle. You hold on with all four feet and your ears too, and you creep and crawl along until you are hundreds of feet above anyone else, on a narrow shelf of rock with just enough room for your hoofs. Then you stand still and keep quiet while the guns are being put together. Never ask a man to hold your head, young one. And then you watch the little shells drop and burst like poppies in the treetops, ever so far below."
+
+"Don't you ever trip?" said the troop-horse.
+
+"They say you'll see a hen's ear before you see a mule trip," said Billy. "Now and again, perhaps, a badly packed saddle will make a mule fall, but it's very rare. I wish I could show you our work. It's beautiful. Why, it took me three years to find out what the men wanted! The science of it is never to be seen against the sky, because if you are, you may get shot at. Remember that, young one. Stay hidden as much as possible, even if you must go a mile out of your way. I lead the battery in that sort of climbing."
+
+"Shot at without the chance of running into the people who are shooting!" said the troop-horse, thinking hard. "I couldn't bear that. I should want to charge, with Dick."
+
+"Oh, no, you wouldn't. You know that as soon as the guns are in position, they'll do all the charging. That's scientific and neat. But knives... pah!"
+
+For some time the baggage camel had been moving his head back and forth, anxious to speak. Then I heard him clear his throat and say nervously:
+
+"I... I... I have fought a little, but not in that climbing way or that running way."
+
+"No. Now that you mention it," said Billy, "you don't look as though you were made for climbing or running... much. Well, how was it, old Hay-bales?"
+
+"The proper way," said the camel. "We all sat down..."
+
+"Oh, my straps and breastplate!" said the troop-horse under his breath. "Sat down!"

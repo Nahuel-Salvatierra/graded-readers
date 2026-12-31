@@ -1,0 +1,67 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Her Majesty’s Servants (2/7)
+
+TEXT:
+I heard the harness ring as the mule moved back and gave the camel two kicks in the ribs that sounded like a drum. "Another time," he said, "you'll know better than to run through a mule battery at night, shouting 'Thieves and fire!' Sit down, and keep your silly neck quiet."
+
+The camel folded his legs under him, as camels do, and sat down, crying softly. There was a regular beat of hoofs in the darkness, and a big troop-horse, a soldier's horse, ran up as steadily as if he were on parade. He jumped a gun tail and landed close to the mule.
+
+"It's disgraceful," he said, blowing through his nose. "Those camels have run through our lines again, the third time this week. How can a horse stay fit if he isn't allowed to sleep? Who's here?"
+
+"I carry the breech piece, the back part, of number two gun of the First Screw Battery," said the mule, "and the other is one of your friends. He's woken me up too. Who are you?"
+
+"Number Fifteen, E troop, Ninth Lancers. I'm Dick Cunliffe's horse. Move over a little, there."
+
+"Oh, I beg your pardon," said the mule. "It's too dark to see much. Aren't these camels just too horrible? I left my lines to get a little peace here."
+
+"My lords," said the camel humbly, "we had bad dreams in the night, and we were very much afraid. I am only a baggage camel of the 39th Native Infantry, Indian foot soldiers. I am not as brave as you, my lords."
+
+"Then why didn't you stay and carry their baggage, instead of running all round the camp?" said the mule.
+
+"They were such very bad dreams," said the camel. "I am sorry. Listen! What is that? Shall we run on again?"
+
+"Sit down," said the mule, "or you'll break your long thin legs between the guns." He lifted one ear and listened. "Bullocks!" he said. "Gun-bullocks. My word, you and your friends have really woken the camp. It takes a lot of pushing to get a gun-bullock up."
+
+I heard a chain dragging along the ground. Then two great, bad-tempered white bullocks, joined together, came pushing along. Bullocks like these pull the heavy siege guns when the elephants refuse to go nearer to the firing. Almost stepping on the chain was another battery mule, calling wildly for "Billy."
+
+"That's one of our new recruits," said the old mule to the troop-horse. "He's calling for me. Here, youngster, stop crying. The dark never hurt anybody yet."
+
+The gun-bullocks lay down together and began chewing, but the young mule pressed close to Billy.
+
+"Things!" said the young mule. "Fearful and horrible things, Billy! They came into our lines while we were asleep. Do you think they'll kill us?"
+
+"I should really like to give you a first-class kicking," said Billy. "A big mule with your training, bringing shame on the battery in front of this gentleman!"
+
+"Gently, gently!" said the troop-horse. "Remember, they are always like this at the beginning. The first time I ever saw a man (it was in Australia, when I was three years old) I ran for half a day. If I'd seen a camel, I would still be running."
+
+Nearly all the horses for our English soldiers in India are brought from Australia, and the soldiers train them themselves.
+
+"True enough," said Billy. "Stop shaking, youngster. The first time they put the full harness with all its chains on my back, I stood on my front legs and kicked every bit of it off. I hadn't learned the science of kicking then, but the battery had never seen anything like it, they said."
+
+"But this wasn't harness, or anything that rang," said the young mule. "You know I don't mind that now, Billy. It was Things like trees, and they fell up and down the lines and bubbled. My head rope broke, and I couldn't find my driver, and I couldn't find you, Billy. So I ran off with... with these gentlemen."
+
+"H'm!" said Billy. "As soon as I heard the camels were loose, I came away by myself. When a screw-gun mule calls gun-bullocks gentlemen, he must be very badly shaken. Who are you fellows on the ground?"
+
+The gun-bullocks went on chewing and answered both together, "The seventh pair of the first gun of the Big Gun Battery. We were asleep when the camels came, but when they stepped on us, we got up and walked away. It is better to lie quiet in the mud than to be disturbed on a good bed. We told your friend there was nothing to fear, but he knew so much that he thought differently. Wah!"
+
+They went on chewing.
+
+"That comes from being afraid," said Billy. "Gun-bullocks laugh at you. I hope you like it, young one."
+
+The young mule's teeth snapped, and I heard him say something about not being afraid of any fat old bullock in the world. But the bullocks only knocked their horns together and went on chewing.

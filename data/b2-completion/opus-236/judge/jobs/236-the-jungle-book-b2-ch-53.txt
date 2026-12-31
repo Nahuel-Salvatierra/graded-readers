@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Her Majesty’s Servants (1/7)
+
+TEXT:
+The mother's song about the God Shiv goes on. He gave wheat to rich people and a cheaper grain to the poor. Holy men who beg from door to door received broken pieces of food. The tiger was given battle, the kite, a hunting bird, was given dead animals, and the wicked wolves outside the wall at night were given rags and bones. For Shiv, nobody was too high or too low. His wife Parbati sat beside him and watched them all come and go. To trick her husband as a joke, she stole the little grasshopper and hid it in her clothes, against her breast. Camels are tall and cattle are heavy, the mother tells her little son, but this was the least of all little things.
+
+When all the food had been given out, Parbati laughed and said, "Master, of a million mouths, is there not one that has not been fed?" Shiv laughed too, and answered, "All have had their share, even the little one hidden under your heart." Parbati the thief took out the grasshopper, and saw that this least of little things was eating a fresh new leaf! She was afraid and full of wonder, and she prayed to Shiv, who has surely given food to all that live. Shiva made all things, the song ends: thorns for the camel, grass for the cattle, and a mother's heart for her sleepy little son.
+
+Her Majesty's Servants
+
+A short verse opens this story. You can work it out with fractions or simple arithmetic, it says, but Tweedle-dum's way is not Tweedle-dee's way. You can twist it and turn it until you drop, but Pilly Winky's way is not Winkie Pop's way!
+
+It had been raining heavily for one whole month. The rain fell on a camp of thirty thousand men and thousands of camels, elephants, horses, bullocks (working cattle) and mules. They were at a place called Rawal Pindi, where the Viceroy, the British ruler of India, would inspect them. He was receiving a visit from the Amir of Afghanistan, a wild king of a very wild country. The Amir had brought a bodyguard of eight hundred savage men and horses from somewhere at the back of Central Asia, who had never seen a camp or a railway engine before. Every night a crowd of these horses would break their ropes and run wildly through the camp in the dark. Or the camels would break loose, run about, and fall over the tent ropes. You can imagine how pleasant that was for men trying to sleep! My tent was far away from the camel lines, and I thought it was safe. But one night a man put his head in and shouted, "Get out, quick! They're coming! My tent's gone!"
+
+I knew who "they" were, so I put on my boots and raincoat and hurried out into the mud. Little Vixen, my fox terrier, went out through the other side. Then there was a roaring, a grunting and a bubbling. The pole broke, and I saw the tent fall in and begin to dance about like a mad ghost. A camel had walked into it. Although I was wet and angry, I could not help laughing. Then I ran on, not knowing how many camels might be loose. Soon I was out of sight of the camp, pushing my way through the mud.
+
+At last I fell over the back end of a gun, so I knew I was somewhere near the artillery lines, where the cannon were kept at night. I did not want to walk about any more in the rain and the dark. I put my raincoat over the front end of one gun, and made a sort of tent with two or three rammers, the long poles used for loading guns. Then I lay down along the tail of another gun, wondering where Vixen was, and where I might be.
+
+Just as I was getting ready to sleep, I heard the sound of harness and a grunt, and a mule passed me, shaking his wet ears. I could hear the straps, rings and chains on his saddle, so I knew he belonged to a screw-gun battery, a group of guns. Screw-guns are tiny cannon made in two pieces, which are screwed together before use. They are taken up mountains, anywhere a mule can find a road, and they are very useful in rocky country.
+
+Behind the mule there was a camel. His big soft feet were slipping in the mud, and his neck moved back and forth like a lost hen's. Luckily, I had learned enough animal language from the Indians to understand him: not wild-animal language, of course, but camp-animal language.
+
+He must have been the one that fell into my tent, because he called to the mule, "What shall I do? Where shall I go? I have fought with a white thing that waved, and it took a stick and hit me on the neck." (That was my broken tent pole, and I was very glad to know it.) "Shall we run on?"
+
+"Oh, it was you," said the mule, "you and your friends, who have been disturbing the camp? All right. You'll be beaten for this in the morning. But I may as well give you a little of it now."

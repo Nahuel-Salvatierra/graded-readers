@@ -1,0 +1,85 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Her Majesty’s Servants (6/7)
+
+TEXT:
+"Not alarmed, exactly," said the troop-horse, "but it made me feel as though I had angry wasps where my saddle ought to be. Don't begin again."
+
+"I'm frightened of a little dog," said Two Tails the elephant, "and the camel here is frightened by bad dreams in the night."
+
+"It is very lucky for us that we don't all have to fight in the same way," said the troop-horse.
+
+"What I want to know," said the young mule, who had been quiet for a long time, "is why we have to fight at all."
+
+"Because we're told to," said the troop-horse, with a scornful snort.
+
+"Orders," said Billy the mule, and his teeth snapped.
+
+"Hukm hai!" (It is an order!) said the camel, deep in his throat, and Two Tails and the bullocks repeated, "Hukm hai!"
+
+"Yes, but who gives the orders?" said the young mule.
+
+"The man who walks at your head," said Billy.
+
+"Or sits on your back," said the horse.
+
+"Or holds the nose rope," said the camel.
+
+"Or twists your tail," said the bullocks.
+
+"But who gives them the orders?"
+
+"Now you want to know too much, young one," said Billy, "and that is one way of getting kicked. All you have to do is obey the man at your head and ask no questions."
+
+"He's quite right," said Two Tails. "I can't always obey, because I'm halfway between two things. But Billy's right. Obey the man next to you who gives the order, or you'll stop the battery and get a beating."
+
+The gun bullocks got up to go. "Morning is coming," they said. "We will go back to our lines. True, we only see out of our eyes, and we are not very clever. But only we have not been afraid tonight. Good night, you brave people."
+
+Nobody answered, and the troop-horse said, to change the conversation, "Where's that little dog? A dog means a man is near."
+
+"Here I am," barked Vixen, "under the back of the gun with my man. You big, clumsy beast of a camel, you upset our tent. My man's very angry."
+
+"Phew!" said the bullocks. "He must be white!"
+
+"Of course he is," said Vixen. "Do you suppose I'm looked after by a black bullock-driver?"
+
+"Huah! Ouach! Ugh!" said the bullocks. "Let us get away quickly."
+
+They rushed forward in the mud. Somehow the yoke, the wooden bar across their necks, ran onto the pole of an ammunition wagon and stuck there.
+
+"Now you have done it," said Billy calmly. "Don't struggle. You're stuck until daylight. What on earth's the matter?"
+
+The bullocks gave the long hissing snorts that Indian cattle give. They pushed, turned, stamped, slipped and nearly fell down in the mud, grunting wildly.
+
+"You'll break your necks in a minute," said the troop-horse. "What's the matter with white men? I live with them."
+
+"They eat us! Pull!" said the bullock on the left. The yoke broke with a loud crack, and they hurried heavily off together.
+
+I never knew before what made Indian cattle so scared of Englishmen. We eat beef, a thing that no cattle-driver touches, and of course the cattle do not like it.
+
+"Well, beat me with my own chains! Who'd have thought two big lumps like those would panic?" said Billy.
+
+"Never mind. I'm going to look at this man. Most white men, I know, have things in their pockets," said the troop-horse.
+
+"I'll leave you, then," said Billy. "I can't say I'm too fond of them myself. Besides, white men with no place to sleep are very likely to be thieves, and I've a lot of Government property on my back. Come along, young one, back to our lines. Good night, Australia! See you on parade tomorrow, I suppose. Good night, old Hay-bale! Try to control your feelings, won't you? Good night, Two Tails! If you pass us on the ground tomorrow, don't trumpet. It spoils our lines."
+
+Billy the mule went off with the proud, limping walk of an old soldier. Then the troop-horse's head came pushing into my chest, and I gave him biscuits. Vixen, who is a most conceited little dog, told him lies about the dozens of horses that she and I kept.
+
+"I'm coming to the parade tomorrow in my dog-cart, my little carriage," she said. "Where will you be?"
+
+"On the left of the second squadron. I set the time for all my troop, little lady," he said politely. "Now I must go back to Dick. My tail's all muddy, and he'll have two hours' hard work getting me ready for parade."

@@ -1,0 +1,59 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: “Rikki-Tikki-Tavi” (1/7)
+
+TEXT:
+The song goes on. Red-Eye and Nag fight eye to eye and head to head, and it will end only when one is dead. They turn and twist, and Red-Eye tells Nag to run and hide. Hah! The hooded snake has missed him, and now there will be trouble for Nag!
+
+This is the story of the great war that Rikki-tikki-tavi fought all by himself, through the bathrooms of the big bungalow in Segowlee cantonment, a place in India where soldiers lived. Darzee, the Tailorbird, helped him. Chuchundra, the muskrat, who never comes out into the middle of the floor but always creeps round by the wall, gave him advice. But Rikki-tikki did the real fighting.
+
+He was a mongoose, rather like a little cat in his fur and his tail, but quite like a weasel in his head and his habits. His eyes and the end of his restless nose were pink. He could scratch himself anywhere he pleased with any leg, front or back. He could make the fur of his tail stand out until it looked like a bottle brush. His war cry, as he ran through the long grass, was "Rikk-tikk-tikki-tikki-tchk!"
+
+One day a summer flood washed him out of the hole where he lived with his father and mother. It carried him, kicking and crying out, down a ditch by the road. He found a little bunch of grass floating there and held on to it until he fainted. When he woke up, he was lying in the hot sun in the middle of a garden path, very wet and dirty, and a small boy was saying, "Here's a dead mongoose. Let's have a funeral."
+
+"No," said his mother, "let's take him in and dry him. Perhaps he isn't really dead."
+
+They took him into the house, and a big man picked him up between his finger and thumb. He said he was not dead, but almost drowned. So they wrapped him in soft cotton and warmed him over a little fire, and he opened his eyes and sneezed.
+
+"Now," said the big man (he was an Englishman who had just moved into the bungalow), "don't frighten him, and we'll see what he'll do."
+
+It is the hardest thing in the world to frighten a mongoose, because he is full of curiosity from nose to tail. The motto of all the mongoose family is "Run and find out," and Rikki-tikki was a true mongoose. He looked at the cotton and decided that it was not good to eat. He ran all round the table, sat up and put his fur in order, scratched himself, and jumped on the small boy's shoulder.
+
+"Don't be frightened, Teddy," said his father. "That's his way of making friends."
+
+"Ouch! He's tickling me under my chin," said Teddy.
+
+Rikki-tikki looked down between the boy's collar and neck, smelled his ear, and climbed down to the floor, where he sat rubbing his nose.
+
+"Good gracious," said Teddy's mother, "and that's a wild creature! I suppose he's so tame because we've been kind to him."
+
+"All mongooses are like that," said her husband. "If Teddy doesn't pick him up by the tail, or try to put him in a cage, he'll run in and out of the house all day long. Let's give him something to eat."
+
+They gave him a little piece of raw meat, and Rikki-tikki liked it very much. Then he sat in the sunshine on the veranda and shook out his fur to dry it completely, and he felt better.
+
+"There are more things to find out about in this house," he said to himself, "than all my family could find out in all their lives. I shall certainly stay and find out."
+
+He spent all that day wandering over the house. He nearly drowned himself in the bathtubs and put his nose into the ink on a writing table. He burned it on the big man's cigar when he climbed onto his knees to see how writing was done. In the evening he ran into Teddy's room to watch how the oil lamps were lit, and when Teddy went to bed, Rikki-tikki climbed up too. But he was a restless companion, because he had to get up all through the night and find out what made every noise. Late that night Teddy's parents came in to look at their boy, and Rikki-tikki was awake on the pillow.
+
+"I don't like that," said Teddy's mother. "He may bite the child."
+
+"He'll do no such thing," said the father. "Teddy's safer with that little animal than with a big guard dog to watch him. If a snake came into the room now--"
+
+But Teddy's mother refused to think of anything so awful.
+
+Early in the morning Rikki-tikki came to breakfast on the veranda, riding on Teddy's shoulder, and they gave him banana and some boiled egg. He sat on all their knees one after the other. Every well-brought-up mongoose hopes to be a house mongoose some day and have rooms to run about in. Rikki-tikki's mother used to live in the general's house at Segowlee, and she had carefully told Rikki what to do if he ever met white men.

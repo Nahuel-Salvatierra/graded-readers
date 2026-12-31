@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The White Seal (9/9)
+
+TEXT:
+Limmershin told me that never in his little life did he see anything like Kotick's attack on the family places on the beach, and Limmershin sees ten thousand big seals fighting every year. Kotick threw himself at the biggest male he could find and caught him by the throat. He choked him and banged him about until he begged for mercy, and then he threw him aside and attacked the next. You see, Kotick had never gone without food for four months, as the big seals did every year. His deep-sea swimming trips kept him in perfect condition and, best of all, he had never fought before. His curly white mane stood up with rage, his eyes burned, his big teeth shone, and he was splendid to look at. Old Sea Catch, his father, saw him racing past, pulling the old grey seals about as if they were fish, and knocking over the young unmarried males in all directions. Sea Catch gave a roar and shouted, "He may be a fool, but he is the best fighter on the beaches! Don't attack your father, my son! He's with you!"
+
+Kotick roared in answer, and old Sea Catch joined the fight with his moustache on end, blowing like a steam engine. Meanwhile Matkah and the seal that was going to marry Kotick kept low and admired their males. It was a wonderful fight. The two fought as long as there was a seal that dared to lift up his head. When there were none, they marched grandly up and down the beach side by side, roaring.
+
+At night, just as the Northern Lights were flashing through the fog, Kotick climbed a bare rock and looked down on the ruined family places and the torn and bleeding seals. "Now," he said, "I've taught you your lesson."
+
+"My goodness!" said old Sea Catch, pulling himself up stiffly, for he was terribly wounded. "The Killer Whale himself could not have cut them up worse. Son, I'm proud of you, and what's more, I'll come with you to your island, if there is such a place."
+
+"Listen, you fat pigs of the sea! Who comes with me to the Sea Cow's tunnel? Answer, or I shall teach you again," roared Kotick.
+
+There was a low sound, like the movement of the tide, all up and down the beaches. "We will come," said thousands of tired voices. "We will follow Kotick, the White Seal."
+
+Then Kotick dropped his head between his shoulders and shut his eyes proudly. He was not a white seal any more, but red from head to tail. All the same, he was too proud to look at or touch one of his wounds.
+
+A week later he and his army went away north to the Sea Cow's tunnel, with Kotick leading them. There were nearly ten thousand holluschickie (young unmarried seals) and old seals, and the seals that stayed at Novastoshnah called them idiots. But next spring they all met at the fishing grounds of the Pacific. There Kotick's seals told such stories of the new beaches beyond the tunnel that more and more seals left Novastoshnah. Of course it did not all happen at once, for seals are not very clever, and they need a long time to think things over. But year after year more seals left Novastoshnah, Lukannon and the other beaches. They went to the quiet, sheltered beaches where Kotick sits all through the summer, getting bigger and fatter and stronger each year, while the holluschickie play around him, in that sea where no man comes.
+
+Lukannon
+
+This is the great deep-sea song that all the St. Paul seals sing when they are heading back to their beaches in the summer. It is a sort of very sad National Anthem for seals.
+
+An old seal sings that he met his friends one morning at Lukannon, where the summer waves roared on the rocks. Two million seals were singing together, more loudly than the waves. They sang of pleasant places beside the salt water, of seals moving down the sand hills, and of midnight dances that made the sea shine like fire. That was before the seal hunters came.
+
+He met his friends in the morning, but he will never meet them again. In those days so many seals came and went that the shore was dark with them. They called to each group that arrived from the sea and sang to it as it came up the beach. He remembers the tall winter wheat, the wet plants on the rocks, the sea fog, and the smooth, shining rocks where they played. Lukannon was the home where they were born.
+
+Now, when he meets his friends in the morning, only a few scattered seals are left. Men shoot them in the water and beat them to death on the land. Men drive them to the Salt House like silly, tame sheep. And still the seals sing of Lukannon, before the hunters came.
+
+At the end he tells Gooverooska, the seabird, to fly south and tell the rulers of the deep sea this sad story. Soon the beaches of Lukannon will be empty, and their seals will be gone for ever.
+
+"Rikki-Tikki-Tavi"
+
+A song begins this story. At the hole where he went in, Red-Eye called to Wrinkle-Skin. Hear what little Red-Eye said: "Nag, come up and dance with death!"

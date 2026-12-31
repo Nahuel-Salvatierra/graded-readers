@@ -1,0 +1,31 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Kaa’s Hunting (7/11)
+
+TEXT:
+A great palace without a roof stood on top of the hill. The marble of its courtyards and fountains was broken and stained with red and green. In the courtyard where the king's elephants used to live, grass and young trees had pushed the stones up and apart. From the palace you could see row after row of roofless houses, which made the city look like an empty honeycomb filled with darkness. In the square where four roads met was a shapeless block of stone, once the statue of a god. There were holes at the street corners where the public wells had been, and broken temple domes with wild figs growing on them.
+
+The monkeys called the place their city, and pretended to look down on the Jungle-People because they lived in the forest. And yet they never knew what the buildings were made for, or how to use them. They would sit in circles in the hall where the king used to meet his council, and scratch for fleas, and pretend to be men. Or they would run in and out of the roofless houses, collect pieces of plaster and old bricks in a corner, and forget where they had hidden them. Then they would fight and cry in noisy crowds, and suddenly stop to play up and down the king's garden, where they shook the rose trees and the orange trees for fun, to see the fruit and flowers fall. They explored all the passages and dark tunnels in the palace, and the hundreds of little dark rooms, but they never remembered what they had seen and what they had not. So they wandered about, alone, in pairs or in crowds, telling each other that they were behaving like men. They drank at the water tanks and made the water all muddy, and then they fought over it. Then they would all rush together and shout, "There is no one in the jungle so wise and good and clever and strong and gentle as the Bandar-log." Then it would all begin again, until they grew tired of the city and went back to the treetops, hoping the Jungle-People would notice them.
+
+Mowgli had been trained under the Law of the Jungle, and he did not like or understand this kind of life. The monkeys dragged him into the Cold Lairs late in the afternoon. Mowgli would have gone to sleep after a long journey, but they joined hands and danced about and sang their foolish songs. One monkey made a speech. He said that the capture of Mowgli was something new in the history of the Bandar-log, for Mowgli was going to show them how to weave sticks together as a protection against rain and cold. Mowgli picked up some climbing plants and began to work them in and out, and the monkeys tried to copy him. But in a very few minutes they lost interest, and began to pull their friends' tails or jump up and down on all fours, coughing.
+
+"I want to eat," said Mowgli. "I am a stranger in this part of the jungle. Bring me food, or give me permission to hunt here."
+
+Twenty or thirty monkeys rushed away to bring him nuts and wild pawpaws, a sweet fruit. But they started fighting on the way, and it was too much trouble to go back with what was left of the fruit. Mowgli was sore and angry as well as hungry. He walked through the empty city, giving the Strangers' Hunting Call from time to time, but no one answered him, and he felt that he had come to a very bad place indeed.
+
+"All that Baloo has said about the Bandar-log is true," he thought. "They have no Law, no Hunting Call and no leaders, nothing but foolish words and little thieving hands. So if I starve or am killed here, it will be all my own fault. But I must try to return to my own jungle. Baloo will surely beat me, but that is better than chasing silly rose leaves with the Bandar-log."

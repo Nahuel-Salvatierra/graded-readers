@@ -1,0 +1,29 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Kaa’s Hunting (3/11)
+
+TEXT:
+More nuts and sticks came down on their heads like rain, and Baloo and Bagheera trotted away, taking Mowgli with them. What Baloo had said about the monkeys was perfectly true. They belonged to the treetops, and because animals very seldom look up, the monkeys and the Jungle-People had no reason to meet. But whenever the monkeys found a sick wolf, or a wounded tiger or bear, they tormented him. They also threw sticks and nuts at any animal for fun, and because they hoped to be noticed. Then they howled and screamed songs without meaning, and invited the Jungle-People to climb up their trees and fight them. Or they started furious battles among themselves over nothing, and left the dead monkeys where the Jungle-People could see them. They were always just about to have a leader, and laws and customs of their own. But they never did, because they could not remember anything from one day to the next. So they settled the matter by making up a saying: "What the Bandar-log think now, the jungle will think later." That comforted them a great deal. None of the animals could reach them, but none of the animals would notice them either. So they were very pleased when Mowgli came to play with them, and when they heard how angry Baloo was.
+
+They never meant to do more, for the Bandar-log never really mean anything. But one of them had what seemed to him a brilliant idea. He told the others that Mowgli would be a useful person to keep in the tribe, because he could weave sticks together as a protection from the wind. If they caught him, they could make him teach them. Of course Mowgli, as a woodcutter's child, had been born with all sorts of instincts. He used to make little huts of fallen branches without thinking how he came to do it, and the Monkey-People, watching from the trees, thought his game was wonderful. This time, they said, they were really going to have a leader and become the wisest people in the jungle, so wise that everyone else would notice and envy them. So they followed Baloo, Bagheera and Mowgli through the jungle very quietly until it was time for the midday sleep. Mowgli, who was very much ashamed of himself, slept between the Panther and the Bear. He had decided to have nothing more to do with the Monkey-People.
+
+The next thing he remembered was the feeling of hands on his legs and arms, hard, strong, little hands. Then branches brushed against his face, and he found himself staring down through the moving leaves. Below, Baloo was waking the jungle with his deep cries, and Bagheera was leaping up the trunk with all his teeth showing. The Bandar-log howled in triumph and hurried away to the upper branches, where Bagheera did not dare to follow. "He has noticed us!" they shouted. "Bagheera has noticed us. All the Jungle-People admire us for our skill and our cunning."
+
+Then they began their flight, and nobody can really describe the flight of the Monkey-People through the trees. They have their regular roads and crossroads, uphill and downhill, all between fifty and a hundred feet above the ground, and they can travel along them even at night if necessary. Two of the strongest monkeys held Mowgli under the arms and swung off with him through the treetops, twenty feet at a jump. The boy's weight cut their speed by half.
+
+Mowgli felt sick and dizzy, but he could not help enjoying the wild rush. Still, the sight of the earth far below frightened him, and so did the sudden stop at the end of each swing over empty air. His guards would rush him up a tree until he felt the thinnest branches at the top crack and bend under them. Then, with a cough and a shout, they would throw themselves out and down into the air, and catch the lower branches of the next tree with their hands or their feet. Sometimes he could see for miles and miles across the still, green jungle, as a man at the top of a ship's mast can see for miles across the sea. Then the branches and leaves would whip him across the face, and he and his two guards would be almost down on the ground again. So, jumping and crashing and shouting and yelling, the whole tribe of the Bandar-log rushed along the tree-roads with Mowgli as their prisoner.

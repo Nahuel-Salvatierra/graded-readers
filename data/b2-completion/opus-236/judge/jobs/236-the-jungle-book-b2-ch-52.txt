@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Toomai of the Elephants (8/8)
+
+TEXT:
+Little Toomai lay back and slept all through the long afternoon and into the evening. While he slept, Petersen Sahib and Machua Appa followed the track of the two elephants for fifteen miles across the hills. Petersen Sahib had spent eighteen years catching elephants, and he had only once before found a dance place like this. Machua Appa did not need to look twice at the open space to see what had been done there, or to scratch the hard, trampled earth with his toe.
+
+"The child speaks the truth," he said. "All this was done last night, and I have counted seventy tracks crossing the river. See, Sahib, where Pudmini's leg chain cut the bark of that tree! Yes, she was there too."
+
+They looked at one another, and up and down, and they wondered. No man, black or white, is clever enough to understand the ways of elephants.
+
+"For forty-five years," said Machua Appa, "I have followed my lord, the elephant, but I have never heard that any human child has seen what this child has seen. By all the Gods of the Hills, it is... what can we say?" And he shook his head.
+
+When they got back to camp, it was time for the evening meal. Petersen Sahib ate alone in his tent. But he gave orders that the camp should have two sheep and some chickens, and twice the usual amount of flour, rice and salt, because he knew there would be a feast.
+
+Big Toomai had hurried up from the camp in the plains to look for his son and his elephant. Now that he had found them, he looked at them as though he were afraid of them both. There was a feast by the bright campfires in front of the lines of tied elephants, and Little Toomai was the hero of it all. The big brown elephant catchers, the trackers, the drivers, the men who used the ropes, and the men who knew all the secrets of training the wildest elephants passed him from one to the other. They marked his forehead with blood from the breast of a newly killed jungle bird. This showed that he was now a man of the forest, free to go anywhere in the jungles.
+
+At last the flames died down, and the red light of the logs made the elephants look as though they too had been covered in blood. Then Machua Appa jumped to his feet. He was the head of all the drivers of all the Keddahs, the elephant-catching camps. He was Petersen Sahib's second self, and he had not seen a proper road in forty years. He was so great that he had no other name than Machua Appa. He held Little Toomai high in the air above his head, and shouted:
+
+"Listen, my brothers. Listen too, you my lords in the lines there, for I, Machua Appa, am speaking! This little one shall no longer be called Little Toomai, but Toomai of the Elephants, as his great-grandfather was called before him. Through the long night he has seen what no man has ever seen, and the elephant people and the Gods of the Jungles look kindly on him. He shall become a great tracker. He shall become greater than I, even I, Machua Appa! He shall follow the new trail, the old trail and the mixed trail with a clear eye! He shall come to no harm in the Keddah when he runs under the wild elephants to rope them. And if he slips in front of an attacking bull elephant, that elephant shall know who he is and shall not crush him. Aihai! My lords in the chains!"
+
+He ran up the line of elephants. "Here is the little one who has seen your dances in your hidden places, the sight that no man ever saw! Give him honor, my lords! Salaam karo, my children. Salute Toomai of the Elephants! Gunga Pershad, ahaa! Hira Guj, Birchi Guj, Kuttar Guj, ahaa! Pudmini, you have seen him at the dance, and you too, Kala Nag, my pearl among elephants! Ahaa! Together! To Toomai of the Elephants. Barrao!"
+
+At that last wild shout, the whole line threw up their trunks until the ends touched their foreheads, and gave the full salute. It was the Salaamut of the Keddah, the great trumpeting that only the Viceroy, the British ruler of India, hears.
+
+But this time it was all for Little Toomai, who had seen what no man had ever seen before: the dance of the elephants, at night and alone, in the heart of the Garo hills!
+
+Shiv and the Grasshopper
+
+This is the song that Toomai's mother sang to the baby. Long ago, the God Shiv, who gave the harvest and made the winds blow, gave everyone their share of food, work and fate, from the King on his throne to the beggar at the gate. Shiva the Preserver made all things: thorns for the camel, grass for the cattle, and a mother's heart for her sleepy little son.

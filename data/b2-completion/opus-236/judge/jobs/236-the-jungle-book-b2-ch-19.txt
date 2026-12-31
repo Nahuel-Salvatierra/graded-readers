@@ -1,0 +1,83 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Kaa’s Hunting (10/11)
+
+TEXT:
+"I think they may have pulled me into a hundred little bears," said Baloo, gravely shaking each leg. "Wow! I am sore. Kaa, I think Bagheera and I owe you our lives."
+
+"It does not matter. Where is the little man?"
+
+"Here, in a trap. I cannot climb out," cried Mowgli. The curve of the broken dome was above his head.
+
+"Take him away. He dances like Mao the Peacock. He will crush our young," said the cobras inside.
+
+"Hah!" said Kaa with a quiet laugh. "He has friends everywhere, this little man. Stand back, little man. And hide yourselves, Poison-People. I am going to break down the wall."
+
+Kaa looked carefully until he found a dark crack, a weak place in the marble screen. He touched it lightly two or three times with his head to measure the distance. Then he lifted six feet of his body off the ground and struck half a dozen times with all his strength, nose first. The screen fell in a cloud of dust. Mowgli jumped through the opening and threw himself between Baloo and Bagheera, with an arm round each big neck.
+
+"Are you hurt?" said Baloo, hugging him softly.
+
+"I am sore and hungry, and I have a lot of bruises. But oh, they have treated you terribly, my Brothers! You are bleeding."
+
+"Others are too," said Bagheera, licking his lips and looking at the dead monkeys on the terrace and round the tank.
+
+"It is nothing, it is nothing, if you are safe, my pride of all little frogs!" cried Baloo softly.
+
+"We shall judge that later," said Bagheera, in a dry voice that Mowgli did not like at all. "But here is Kaa. We owe the battle to him, and you owe him your life. Thank him according to our customs, Mowgli."
+
+Mowgli turned and saw the great Python's head moving from side to side a foot above his own.
+
+"So this is the little man," said Kaa. "His skin is very soft, and he is rather like the Bandar-log. Take care, little man, that I do not mistake you for a monkey some evening when I have just changed my coat."
+
+"We are of one blood, you and I," Mowgli answered. "I take my life from you tonight. Whatever I kill shall be yours if ever you are hungry, Kaa."
+
+"Many thanks, Little Brother," said Kaa, though his eyes were laughing. "And what does such a brave hunter kill? I would like to follow him next time."
+
+"I kill nothing, I am too little, but I drive goats toward those who can use them. When you are empty, come to me and see if I speak the truth. I have some skill in these," and he held out his hands. "If ever you are in a trap, I may pay the debt that I owe to you, to Bagheera and to Baloo here. Good hunting to you all, my masters."
+
+"Well said," growled Baloo, for Mowgli had given his thanks very nicely. The Python laid his head lightly on Mowgli's shoulder for a minute.
+
+"A brave heart and a polite tongue," he said. "They will carry you far through the jungle, little man. But now leave quickly with your friends. Go and sleep, for the moon is setting, and it is not good for you to see what follows."
+
+The moon was sinking behind the hills. The lines of monkeys sat trembling, crowded together on the walls. Baloo went down to the tank for a drink, and Bagheera began to put his fur in order. Kaa slid out into the center of the terrace and shut his jaws with a loud snap that made all the monkeys look at him.
+
+"The moon is setting," he said. "Is there still enough light to see?"
+
+From the walls came a moan like the wind in the treetops: "We see, Kaa."
+
+"Good. Now the dance begins, the Dance of the Hunger of Kaa. Sit still and watch."
+
+He turned two or three times in a big circle, moving his head from right to left. Then he began to make loops and figures of eight with his body, and soft triangles that melted into squares, five-sided figures and round heaps. He never rested, never hurried, and never stopped his low, humming song. It grew darker and darker, until at last they could no longer see his moving body, but only hear the soft sound of its scales.
+
+Baloo and Bagheera stood as still as stone, growling in their throats, with the hair on their necks standing up. Mowgli watched and wondered.
+
+"Bandar-log," said the voice of Kaa at last, "can you move foot or hand without my order? Speak!"
+
+"Without your order we cannot move foot or hand, Kaa!"
+
+"Good! Come one step nearer to me, all of you."
+
+The lines of monkeys moved forward helplessly, and Baloo and Bagheera took one stiff step forward with them.
+
+"Nearer!" hissed Kaa, and they all moved again.
+
+Mowgli laid his hands on Baloo and Bagheera to get them away, and they both jumped as though woken from a dream.
+
+"Keep your hand on my shoulder," Bagheera whispered. "Keep it there, or I must go back, must go back to Kaa. Aah!"
+
+"It is only old Kaa making circles in the dust," said Mowgli. "Let us go." And the three slipped away through a hole in the walls to the jungle.
