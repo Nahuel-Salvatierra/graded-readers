@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part III (3/20)
+
+TEXT:
+Then a man with a broad face came up. He wore a great grey coat with a great grey cape and great white buttons, a grey hat, and a blue scarf tied loosely round his neck. His hair was grey too, but he was a cheerful-looking fellow, and the other men made way for him. He looked me all over, as if he were going to buy me. Then he straightened himself up with a grunt and said, "He's the right sort for you, Jerry. I don't care what you gave for him, he'll be worth it." So from then on I had a good name on the cab stand.
+
+This man's name was Grant, but he was called "Grey Grant" or "Governor Grant". He had been on that stand longer than any of the other men, and he made it his job to settle matters and stop arguments. He was generally a good-humoured, sensible man. But sometimes, when he had drunk too much, his temper was a little bad, and then nobody liked to come too near his fist, for he could hit very hard.
+
+The first week of my life as a cab horse was very difficult. I had never been used to London. The noise, the hurry, and the crowds of horses, carts and carriages all around me made me anxious and troubled. But I soon found that I could trust my driver perfectly, and then I got used to it.
+
+Jerry was as good a driver as I had ever known. What was better, he thought about his horses as much as he did about himself. He soon found out that I was willing to work and do my best. He never used the whip on me, except to draw the end of it gently over my back when I was to go on. But generally I knew this quite well by the way he took up the reins, and I believe his whip was more often standing by his side than in his hand.
+
+In a short time my master and I understood each other as well as a horse and a man can. In the stable, too, he did all he could for our comfort. The stalls were the old-fashioned kind, with floors that sloped too much. But he had two movable bars fixed across the back of our stalls. At night, and when we were resting, he just took off our halters, the straps that tied our heads, and put up the bars. So we could turn about and stand whichever way we pleased, which is a great comfort.
+
+Jerry kept us very clean. He gave us as much change of food as he could, and always plenty of it. He also gave us plenty of clean fresh water, and left it beside us both night and day, except of course when we came in warm. Some people say that a horse ought not to drink as much as he likes. But I know that if we are allowed to drink when we want, we drink only a little at a time. That does us a great deal more good than swallowing half a bucketful at once, because we have been left without water until we are thirsty and miserable. Some grooms go home to their beer and leave us for hours with our dry hay and oats and nothing to drink. Then of course we swallow too much at once, which helps to damage our breathing and sometimes chills our stomachs.
+
+But the best thing we had here was our Sundays for rest. We worked so hard in the week that I do not think we could have continued without that day. Besides, we then had time to enjoy each other's company. It was on these days that I learned my companion's history.
+
+An Old War Horse
+
+Captain had been trained from the start as an army horse. His first owner was a cavalry officer who was going out to the Crimean War. Captain said he quite enjoyed the training with all the other horses. They trotted together and turned together, to the right or to the left. They stopped at a word of command, or rushed forward at full speed at the sound of the trumpet or a signal from the officer. When he was young he was a dark iron-grey with lighter spots, and people thought him very handsome. His master, a young, high-spirited gentleman, was very fond of him, and treated him from the first with the greatest care and kindness. Captain told me he thought the life of an army horse was very pleasant. But when he was sent abroad over the sea in a great ship, he almost changed his mind.
+
+"That part of it," he said, "was dreadful! Of course we could not walk off the land into the ship. So they had to put strong straps under our bodies, and then we were lifted off our legs, though we struggled, and were swung through the air over the water to the deck of the great ship. There we were put in small, airless stalls, and for a long time we never saw the sky, or were able to stretch our legs. The ship sometimes rolled about in high winds, and we were knocked about, and felt very bad.
+
+"However, at last it came to an end, and we were pulled up and swung over to the land again. We were very glad, and snorted and neighed for joy, when we once more felt firm ground under our feet.

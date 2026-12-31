@@ -1,0 +1,59 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part IV (5/6)
+
+TEXT:
+"This is the important part, Willie," he would say, "but he is improving so steadily that I think we shall see a change for the better in the spring."
+
+The perfect rest, the good food, the soft grass and gentle exercise soon improved my health and my spirits. I had a strong body from my mother, and I was never worked too hard when young. So I had a better chance than many horses who are worked before they reach their full strength. During the winter my legs improved so much that I began to feel quite young again. Spring came, and one day in March Mr. Thoroughgood decided to try me in the phaeton, a light open carriage. I was very pleased, and he and Willie drove me a few miles. My legs were not stiff now, and I did the work with perfect ease.
+
+"He's growing young, Willie. We must give him a little gentle work now, and by the middle of summer he will be as good as Ladybird. He has a beautiful mouth and moves well. He couldn't be better."
+
+"Oh, grandpapa, how glad I am you bought him!"
+
+"So am I, my boy, but he has to thank you more than me. We must now look for a quiet, respectable place for him, where he will be valued."
+
+My Last Home
+
+One day during this summer the groom cleaned and brushed me with such special care that I thought some new change must be near. He cut the long hair on my legs, brushed tar over my hoofs, and even parted the hair on my forehead. I think the harness had an extra polish. Willie seemed half anxious and half merry as he got into the carriage with his grandfather.
+
+"If the ladies like him," said the old gentleman, "it will be right for them and right for him. We can only try."
+
+A mile or two from the village we came to a pretty, low house, with a lawn and bushes at the front and a drive up to the door. Willie rang the bell and asked if Miss Blomefield or Miss Ellen was at home. Yes, they were. So, while Willie stayed with me, Mr. Thoroughgood went into the house. In about ten minutes he came back, followed by three ladies. One tall, pale lady, wrapped in a white shawl, leaned on a younger lady with dark eyes and a merry face. The other, a very dignified lady, was Miss Blomefield. They all came and looked at me and asked questions. The younger lady, who was Miss Ellen, liked me very much. She said I had such a good face that she was sure she would like me. The tall, pale lady said that she would always be nervous riding behind a horse that had once fallen, as I might fall again, and if I did she would never get over the fright.
+
+"You see, ladies," said Mr. Thoroughgood, "many first-class horses have hurt their knees because of careless drivers, without any fault of their own. I should say that is what happened to this horse. But of course I do not wish to influence you. If you like, you can have him on trial, and then your coachman will see what he thinks of him."
+
+"You have always given us such good advice about our horses," said the dignified lady, "that your word is worth a great deal to me. If my sister Lavinia does not object, we will accept your offer of a trial, with thanks."
+
+It was then arranged that someone would come for me the next day.
+
+In the morning a smart-looking young man came for me. At first he looked pleased, but when he saw my knees he said in a disappointed voice:
+
+"I didn't think, sir, that you would have recommended a horse with marks like that to my ladies."
+
+"It is what he does that matters, not how he looks," said my master. "You are only taking him on trial, and I am sure you will be fair to him, young man. If he is not as safe as any horse you ever drove, send him back."
+
+I was led to my new home, put in a comfortable stable, fed, and left to myself. The next day, when the groom was cleaning my face, he said:
+
+"That is just like the star that 'Black Beauty' had. He is about the same height, too. I wonder where he is now."
+
+A little later he came to the place in my neck where blood had once been taken, leaving a little knot in the skin. He almost jumped, and began to look me over carefully, talking to himself.
+
+"White star on the forehead, one white foot on the right side, this little knot just in that place." Then he looked at the middle of my back. "And, as sure as I am alive, there is that little patch of white hair that John used to call 'Beauty's threepenny bit' (a small coin). It must be 'Black Beauty'! Why, Beauty! Beauty! Do you know me? Little Joe Green, who almost killed you?" And he began patting and patting me as if he was full of joy.
+
+I could not say that I remembered him, for now he was a fine grown young fellow, with black whiskers on his cheeks and a man's voice. But I was sure he knew me, and that he was Joe Green, and I was very glad. I put my nose up to him, and tried to say that we were friends. I never saw a man so pleased.

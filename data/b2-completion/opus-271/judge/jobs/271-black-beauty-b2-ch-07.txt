@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I (4/26)
+
+TEXT:
+I shall never forget the first train that went by. I was feeding quietly near the fence between the field and the railway when I heard a strange sound in the distance. Before I knew where it came from, a long black train of something flew past, with a rush and a clatter and clouds of smoke. It was gone almost before I could breathe. I galloped as fast as I could to the far side of the field, and stood there, blowing hard with astonishment and fear. During the day many other trains went by, some more slowly. These stopped at the station close by, and sometimes made an awful scream and groan before they stopped. I thought it was terrible, but the cows went on eating quietly, and hardly raised their heads as the frightening thing passed.
+
+For the first few days I could not feed in peace. But this terrible creature never came into the field or did me any harm, so I began to take no notice of it. Very soon I cared as little about a passing train as the cows and sheep did.
+
+Since then I have seen many horses very frightened and nervous at the sight or sound of a steam engine. But thanks to my good master's care, I am as fearless at railway stations as in my own stable.
+
+Now, if anyone wants to break in a young horse well, that is the way.
+
+My master often drove me together with my mother, because she was steady and could teach me better than a strange horse. She told me that the better I behaved, the better I would be treated, and that it was wisest always to do my best to please my master. "But," she said, "there are many kinds of men. There are good, thoughtful men like our master, whom any horse may be proud to serve. And there are bad, cruel men, who should never have a horse or dog of their own. Besides these, there are many foolish men, proud, ignorant and careless, who never trouble to think. These men ruin more horses than all the others, just because they have no sense. They don't mean to do it, but they do it all the same. I hope you will fall into good hands. But a horse never knows who may buy him or drive him. For us it is all a matter of luck. Still, I say, do your best wherever you are, and keep your good name."
+
+Birtwick Park
+
+At this time I used to stand in the stable, and my coat was brushed every day until it shone like a black bird's wing. Early in May a man came from Squire Gordon's to take me away to the Hall, the squire's large house. My master said, "Goodbye, Darkie. Be a good horse, and always do your best." I could not say goodbye, so I put my nose into his hand. He patted me kindly, and I left my first home. As I lived for some years with Squire Gordon, I will say something about the place.
+
+Squire Gordon's park lay beside the village of Birtwick. You entered it by a large iron gate with a gatekeeper's house. Then a smooth road between large old trees led to a second gatekeeper's house and gate, and so to the main house and gardens. Beyond this lay a small field for the horses, the old orchard, and the stables. There was room for many horses and carriages, but I need only describe the stable where I was taken. It was very large, with four good stalls, the separate spaces where horses stand. A big window opened into the yard and made the stable pleasant and full of fresh air.
+
+The first stall was a large square one, closed behind with a wooden gate. The others were ordinary stalls, good ones, but not nearly so large. The first had a low rack for hay and a low box for corn. It was called a loose box, because the horse in it was not tied up, but left free to do as he liked. It is a great thing to have a loose box.
+
+The groom, the man who looks after the horses, put me into this fine box. It was clean, sweet and airy. I was never in a better box than that. The sides were low enough for me to see everything that went on through the iron bars at the top.
+
+He gave me some very nice oats, patted me, spoke kindly, and then went away.
+
+When I had eaten my corn, I looked round. In the next stall stood a fat little grey pony, with a thick mane and tail, a very pretty head, and a bold little nose.
+
+I put my head up to the iron bars and said, "How do you do? What is your name?"
+
+He turned round as far as his rope would let him, held up his head, and said, "My name is Merrylegs. I am very handsome. I carry the young ladies on my back, and sometimes I take our mistress out in the low carriage. They think very highly of me, and so does James. Are you going to live next door to me in the box?"
+
+I said, "Yes."
+
+"Well, then," he said, "I hope you are good-tempered. I do not like to have a neighbour who bites."
+
+Just then a horse's head looked over from the stall beyond. The ears were laid back, and the eyes looked rather bad-tempered. This was a tall chestnut mare, a red-brown female horse, with a long, handsome neck. She looked across at me and said:

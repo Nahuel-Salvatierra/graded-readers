@@ -1,0 +1,61 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I (24/26)
+
+TEXT:
+"Only ignorance! Only ignorance! How can you talk about only ignorance? Don't you know that it is the worst thing in the world, next to wickedness? And heaven only knows which of the two does the most harm. If people can say, 'Oh, I did not know, I did not mean any harm,' they think it is all right. I suppose Martha Mulwash did not mean to kill that baby when she gave it Dalby's medicine and syrups to keep it quiet. But she did kill it, and she was tried for manslaughter, a killing that is not planned."
+
+"And she deserved it, too," said Tom. "A woman should not agree to nurse a delicate little child without knowing what is good and what is bad for it."
+
+"Bill Starkey," John went on, "did not mean to frighten his brother into fits when he dressed up like a ghost and ran after him in the moonlight. But he did. That bright, handsome little fellow might have been the pride of any mother's heart. Now his mind is destroyed, and it will never be better, even if he lives to be eighty. You were very upset yourself, Tom, two weeks ago, when those young ladies left the door of your hothouse open, with a freezing east wind blowing right in. You said it killed a good many of your plants."
+
+"A good many!" said Tom. "Every one of the tender young cuttings was killed by the cold. I shall have to start again, and the worst of it is that I don't know where to get fresh ones. I was nearly mad when I came in and saw what was done."
+
+"And yet," said John, "I am sure the young ladies did not mean it. It was only ignorance."
+
+I heard no more of this conversation, for the medicine worked well and sent me to sleep, and in the morning I felt much better. But I often thought of John's words when I came to know more of the world.
+
+Joe Green
+
+Joe Green did very well. He learned quickly, and he was so careful that John began to trust him in many things. But, as I have said, he was small for his age, and he was seldom allowed to exercise either Ginger or me. One morning, however, John was out with the horse Justice in the luggage cart. The master wanted a note taken at once to a gentleman's house about three miles away. He sent orders for Joe to saddle me and take it, and warned him to ride steadily.
+
+The note was delivered, and we were quietly returning when we came to the brick-field, where bricks were made. Here we saw a cart full of bricks, with its wheels stuck fast in thick, deep mud. The driver was shouting and whipping the two horses without mercy. Joe stopped me. It was a sad sight. The two horses were pulling with all their strength, but they could not move the cart. The sweat ran down their legs and sides, they were breathing hard, and every muscle was strained. The man pulled fiercely at the head of the front horse, and swore and whipped most brutally.
+
+"Stop that," said Joe. "Don't go on whipping the horses like that. The wheels are so stuck that they cannot move the cart."
+
+The man took no notice, but went on whipping.
+
+"Stop! Please stop!" said Joe. "I'll help you to make the cart lighter. They can't move it now."
+
+"Mind your own business, you rude young rascal, and I'll mind mine!" The man was in a great rage and had been drinking, and he began to use the whip again. Joe turned my head, and the next moment we were galloping towards the house of the master brick-maker. I cannot say if John would have approved of our speed. But Joe and I felt the same, and we were so angry that we could not have gone slower.
+
+The house stood close to the road. Joe knocked at the door and shouted, "Hello! Is Mr. Clay at home?" The door opened, and Mr. Clay himself came out.
+
+"Hello, young man! You seem in a hurry. Any orders from your master this morning?"
+
+"No, Mr. Clay, but there's a fellow in your brick-yard whipping two horses to death. I told him to stop, and he wouldn't. I said I'd help him to make the cart lighter, and he wouldn't. So I have come to tell you. Please, sir, go." Joe's voice shook with excitement.
+
+"Thank you, my lad," said the man, running in for his hat. Then he paused. "Will you give evidence of what you saw if I bring the fellow before a magistrate, a local judge?"
+
+"Yes, I will," said Joe, "and gladly too." The man was gone, and we were on our way home at a quick trot.
+
+"Why, what's the matter with you, Joe? You look angry all over," said John, as the boy threw himself from the saddle.
+
+"I am angry all over, I can tell you," said the boy, and in quick, excited words he told all that had happened. Joe was usually such a quiet, gentle little fellow that it was surprising to see him so angry.
+
+"Right, Joe! You did right, my boy, whether the fellow is called to court or not. Many people would have ridden by and said it was not their business to interfere. Now I say that when people see cruelty and oppression, it is everybody's business to interfere. You did right, my boy."

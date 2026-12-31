@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I (2/26)
+
+TEXT:
+Soon the dogs were all racing down the field of young wheat next to ours. I never heard such a noise as they made. They did not bark or howl or whine, but kept crying "Yo! Yo, o, o!" as loudly as they could. After them came a number of men on horseback, some of them in green coats, all galloping as fast as possible. The old horse blew hard through his nose and looked eagerly after them, and we young colts wanted to gallop with them. But they were soon in the lower fields, where they seemed to stop. The dogs grew quiet and ran in every direction with their noses to the ground.
+
+"They have lost the smell of the hare," said the old horse. "Perhaps it will escape."
+
+"What hare?" I said.
+
+"Oh, I don't know what hare! It may well be one of our own hares from the woods. Any hare they can find will do for the dogs and men to run after."
+
+Before long the dogs began their "Yo! Yo, o, o!" again. Back they all came at full speed, straight towards our field, at the part where the high bank and hedge hang over the stream.
+
+"Now we shall see the hare," said my mother. Just then a hare, wild with fear, rushed past and ran towards the woods. On came the dogs. They burst over the bank, jumped the stream, and raced across the field, followed by the huntsmen. Six or eight men jumped their horses right over, close behind the dogs. The hare tried to get through the fence, but it was too thick. She turned sharply towards the road, but it was too late. The dogs were on her with their wild cries. We heard one scream, and that was the end of her. One of the huntsmen rode up and drove off the dogs with his whip, or they would soon have torn her to pieces. He held her up by the leg, torn and bleeding, and all the gentlemen seemed very pleased.
+
+I was so astonished that at first I did not see what was happening by the stream. When I did look, there was a sad sight. Two fine horses were down. One was struggling in the water, and the other was groaning on the grass. One of the riders was getting out of the water, covered with mud. The other lay quite still.
+
+"His neck is broken," said my mother.
+
+"And it serves him right, too," said one of the colts.
+
+I thought the same, but my mother did not agree with us.
+
+"Well, no," she said, "you must not say that. But though I am an old horse, and have seen and heard a great deal, I have never understood why men are so fond of this sport. They often hurt themselves, often ruin good horses, and damage the fields, and all for a hare or a fox or a deer that they could get more easily in some other way. But we are only horses, and don't know."
+
+While my mother was saying this, we stood and watched. Many of the riders had gone to the young man, but my master, who had been watching, was the first to lift him up. His head fell back and his arms hung down, and everyone looked very serious. There was no noise now. Even the dogs were quiet, and seemed to know that something was wrong. They carried him to our master's house. I heard afterwards that he was young George Gordon, the only son of the squire, the chief landowner of the area. He was fine and tall, and the pride of his family.
+
+Now men rode off to the doctor's, to the farrier's (the man who shoes and treats horses), and no doubt to Squire Gordon's, to tell him the news. When Mr. Bond, the farrier, came to look at the black horse that lay groaning on the grass, he felt him all over and shook his head. One of the horse's legs was broken. Then someone ran to our master's house and came back with a gun. Soon there was a loud bang and a terrible scream, and then all was still. The black horse moved no more.
+
+My mother seemed very upset. She said she had known that horse for years, and that his name was Rob Roy. He was a good horse, with nothing bad in him. She would never go to that part of the field afterwards.
+
+A few days later we heard the church bell ringing slowly for a long time. Over the gate we saw a long, strange coach, covered with black cloth and pulled by black horses. After it came another, and another, and another, all black, while the bell kept ringing. They were carrying young Gordon to the churchyard to bury him. He would never ride again. I never knew what they did with Rob Roy, but it was all for one little hare.
+
+My Breaking In
+
+I was now beginning to grow handsome. My coat had become fine and soft, and was bright black. I had one white foot and a pretty white star on my forehead. People thought me very handsome. My master would not sell me until I was four years old. He said that boys ought not to work like men, and colts ought not to work like horses until they were quite grown up.

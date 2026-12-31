@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I (12/26)
+
+TEXT:
+"For fashion!" said the old horse, Sir Oliver, with a stamp of his foot. "For fashion, if you know what that means! In my time, every well-bred young horse had his tail docked, or cut short, in that shameful way. It was as if the good God who made us did not know what we needed and what looked best."
+
+"I suppose it is fashion that makes them strap our heads up with those horrible bits in our mouths," said Ginger. "I was tortured with them in London."
+
+"Of course it is," he said. "To my mind, fashion is one of the most wicked things in the world. Look at the way they treat dogs. They cut off their tails to make them look brave, and they cut their pretty little ears to a point to make them look sharp. Sharp, indeed! I once had a dear friend, a brown terrier called Skye. She was so fond of me that she would never sleep outside my stall. She made her bed under the manger, my food box, and there she had five of the prettiest little puppies. None were drowned, because they were a valuable kind, and how pleased she was with them! When their eyes opened and they crawled about, it was a lovely sight. But one day the man came and took them all away. I thought he was afraid that I would step on them. But it was not so. In the evening poor Skye brought them back, one by one, in her mouth. They were no longer happy little things. They were bleeding and crying pitifully. A piece of their tails had been cut off, and the soft flap of their pretty little ears was completely gone. How their mother licked them, and how troubled she was, poor thing! I never forgot it. They healed in time, and they forgot the pain. But that soft flap, which was meant to protect their ears from dust and injury, was gone forever. Why don't people cut their own children's ears into points to make them look sharp? Why don't they cut off the ends of their noses to make them look brave? One would be just as sensible as the other. What right have they to hurt and spoil God's creatures?"
+
+Sir Oliver was gentle, but he was also a fiery old fellow. What he said was so new to me, and so terrible, that I felt a bitterness toward men that I had never felt before. Of course Ginger was very excited. She threw up her head, with flashing eyes and wide nostrils, and declared that men were both cruel brutes and stupid blockheads.
+
+"Who is talking about blockheads?" said Merrylegs. He had just come up from the old apple tree, where he had been rubbing himself against the low branch. "I believe that is a bad word."
+
+"Bad words were made for bad things," said Ginger, and she told him what Sir Oliver had said.
+
+"It is all true," said Merrylegs sadly. "I saw that done to dogs again and again in my first home. But we won't talk about it here. You know that our master, and John and James, are always good to us. Talking against men in a place like this doesn't seem fair or grateful. And there are other good masters and grooms besides ours, though of course ours are the best."
+
+We knew that this wise speech of good little Merrylegs was true, and it calmed us all down. It calmed Sir Oliver especially, because he loved his master dearly. To change the subject I said, "Can anyone tell me the use of blinkers, those leather pieces that stop a horse from seeing to the side?"
+
+"No!" said Sir Oliver shortly. "Because they are no use."
+
+"They are supposed," said Justice, the brown and white horse, in his calm way, "to stop horses from jumping in fear and causing accidents."
+
+"Then why do they not put them on riding horses, especially on ladies' horses?" I said.
+
+"There is no reason at all," he said quietly, "except fashion. They say that a horse would be so frightened to see the wheels of his own cart behind him that he would be sure to run away. But of course, when he is ridden through crowded streets, he sees wheels all around him. I admit that they sometimes come too close to be pleasant, but we don't run away. We are used to it, and we understand it. If we never had blinkers put on, we would never want them. We would see what was there, and we would be much less frightened than when we see only bits of things that we can't understand. Of course, there may be some nervous horses who were hurt or frightened when they were young, and blinkers may be better for them. But I was never nervous, so I can't judge."

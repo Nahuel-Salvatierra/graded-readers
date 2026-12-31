@@ -1,0 +1,59 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part II (10/14)
+
+TEXT:
+Now, if Mr. Gordon or John, or in fact any good driver, had been there, he would have seen that something was wrong before I had gone three steps. Even in the dark, a skilled hand would have felt it through the rein. A good driver would have got down and picked out the stone. But this man went on laughing and talking, while at every step the stone was pushed more tightly between my shoe and the frog, the soft part under my foot. The stone was sharp on the inside and round on the outside. As everyone knows, that is the most dangerous kind that a horse can pick up. It cuts his foot, and at the same time makes him very likely to stumble and fall.
+
+I can't say whether the man was partly blind or only very careless, but he drove me with that stone in my foot for a good half-mile before he saw anything. By then I was limping so badly that at last he noticed it. He called out, "Well, look at this! They have sent us out with a lame horse! What a shame!"
+
+He then shook the reins and waved the whip about, saying, "Now, then, it's no use playing tricks on me. We have a journey to do, and it's no use being lame and lazy."
+
+Just then a farmer came riding up on a brown cob, a strong, short-legged horse. He lifted his hat and stopped.
+
+"I beg your pardon, sir," he said, "but I think there is something the matter with your horse. He moves very much as if he had a stone in his shoe. If you will allow me, I will look at his feet. These loose stones are terribly dangerous things for horses."
+
+"He's a hired horse," said my driver. "I don't know what's the matter with him, but it is a great shame to send out a lame animal like this."
+
+The farmer got down, put his rein over his arm, and at once picked up my near foot, the one on the left.
+
+"Good heavens, there's a stone! Lame! I should think so!"
+
+At first he tried to move it with his hand, but it was now stuck very tightly. So he took a stone-pick out of his pocket, and very carefully, and with some trouble, got it out. Then he held it up and said, "There, that's the stone your horse had picked up. It is a wonder he did not fall down and break his knees as well!"
+
+"Well, really!" said my driver. "That is a strange thing! I never knew that horses picked up stones before."
+
+"Didn't you?" said the farmer, with some contempt. "But they do, and even the best of them can't help it sometimes on roads like these. If you don't want to make your horse lame, you must watch carefully and get the stones out quickly. This foot is very bruised," he said, setting it gently down and patting me. "If I might advise you, sir, you had better drive him gently for a while. The foot is quite badly hurt, and he will not stop limping at once."
+
+Then he got back on his cob, raised his hat to the lady and trotted off.
+
+When he had gone, my driver began to shake the reins about and whip the harness. I understood from this that I was to go on, and of course I did. I was glad that the stone was gone, but I was still in a good deal of pain.
+
+This was the sort of thing that often happened to us job horses, who were hired out to anyone.
+
+Cockneys
+
+Then there is the steam-engine style of driving. These drivers were mostly people from towns, who had never had a horse of their own and generally travelled by rail.
+
+They always seemed to think that a horse was something like a steam engine, only smaller. At any rate, they think that if they pay for a horse, he must go just as far and just as fast as they please, and with just as heavy a load. The roads may be heavy and muddy, or dry and good. They may be stony or smooth, uphill or downhill. It is all the same: on, on, on we must go, at the same speed, with no rest and no consideration.
+
+These people never think of getting out to walk up a steep hill. Oh, no, they have paid to ride, and ride they will! The horse? Oh, he's used to it! What were horses made for, if not to drag people uphill? Walk? What a joke! And so they use the whip and pull at the rein, and often a rough, angry voice cries out, "Go along, you lazy beast!" Then comes another blow of the whip, when all the time we are doing our very best. We obey without complaint, though we are often badly troubled and sad.
+
+This steam-engine style of driving wears us out faster than any other kind. I would much rather go twenty miles with a good, considerate driver than ten with some of these. It would tire me less.
+
+Another thing: they hardly ever put on the brake, however steep the hill down may be, and so bad accidents sometimes happen. Or if they do put it on, they often forget to take it off at the bottom. More than once I have had to pull halfway up the next hill, with one of the wheels held by the brake, before my driver decided to think about it. That is a terrible strain on a horse.

@@ -1,0 +1,59 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part III (15/20)
+
+TEXT:
+On the morning before the election, Jerry was fastening me to the cab, when Dolly came into the yard crying loudly. Her little blue dress and white apron were covered with mud.
+
+"Why, Dolly, what is the matter?"
+
+"Those naughty boys," she sobbed, "have thrown the dirt all over me, and called me a little raga... raga..."
+
+"They called her a little 'blue' ragamuffin, father, a dirty child in rags," said Harry, who ran in looking very angry. "But they won't insult my sister again. I have given them a beating they will remember, the cowardly, nasty 'orange' villains!" (Blue and orange were the colours of political parties.)
+
+Jerry kissed the child and said, "Run in to mother, my dear, and tell her I think you had better stay at home today and help her."
+
+Then he turned seriously to Harry.
+
+"My boy, I hope you will always defend your sister, and give anybody who insults her a good beating. That is as it should be. But remember, I won't have any election insults in my yard. There are as many 'blue' villains as there are 'orange', and as many white as there are purple, or any other colour, and I won't have any of my family mixed up in it. Even women and children are ready to quarrel about a colour, and not one in ten of them knows what it is about."
+
+"Why, father, I thought blue was for Liberty."
+
+"My boy, Liberty does not come from colours. They only show which party you support. And what liberty can you get out of them? Liberty to get drunk with other people's money, liberty to ride to the vote in a dirty old cab, liberty to insult anyone who does not wear your colour, and to shout yourself hoarse about something you only half understand. That's your liberty!"
+
+"Oh, father, you are joking."
+
+"No, Harry, I am serious, and I am ashamed to see how men behave who ought to know better. An election is a very serious thing. At least it ought to be. Every man ought to vote as his conscience tells him, and let his neighbour do the same."
+
+A Friend in Need
+
+The election day came at last, and there was plenty of work for Jerry and me. First came a fat gentleman, short of breath, with a travelling bag, who wanted Bishopsgate station. Then some people wished to be taken to Regent's Park. Next, in a side street, a shy, anxious old lady was waiting to be taken to the bank. We had to wait there and take her back. Just as she had got out, a red-faced gentleman with a handful of papers ran up out of breath. Before Jerry could get down, this man had jumped in and called out, "Bow Street Police Station, quick!" So off we went.
+
+When we came back after another journey or two, there was no other cab on the stand. Jerry put on my nosebag, a bag of food that hangs from a horse's head. "We must eat when we can on days like these," he said, "so eat up, Jack, and make the best of your time, old boy."
+
+I had a good feed of crushed oats, mixed with water and a little bran. This would be a treat any day, but it was very refreshing then. Jerry was so thoughtful and kind. What horse would not do his best for such a master? Then he took out one of Polly's meat pies, and began to eat it, standing near me. The streets were very full, and the cabs, with the candidates' colours on them, were rushing about through the crowd as if people's lives did not matter. We saw two people knocked down that day, and one was a woman. The horses were having a bad time, poor things! But the voters inside did not think about that. Many of them were half drunk, and cheered out of the cab windows if their own party came by. It was the first election I had seen, and I don't want to be in another, though I have heard things are better now.
+
+Jerry and I had not eaten much before a poor young woman, carrying a heavy child, came along the street, looking this way and that. She seemed quite confused. Soon she came up to Jerry and asked if he could tell her the way to St. Thomas' Hospital, and how far it was. She had come from the country that morning, she said, in a market cart. She did not know about the election, and was a complete stranger in London. She had a letter that allowed her little boy to go into the hospital. The child was crying in a weak, unhappy voice.
+
+"Poor little fellow!" she said. "He suffers a lot of pain. He is four years old and can't walk any more than a baby. But the doctor said if I could get him into the hospital, he might get well. Please, sir, how far is it, and which way is it?"
+
+"Why, missis," said Jerry, "you can't get there walking through crowds like this! It is three miles away, and that child is heavy."
+
+"Yes, bless him, he is, but I am strong, thank God, and if I knew the way, I think I could manage somehow. Please tell me the way."
+
+"You can't do it," said Jerry. "You might be knocked down, and the child might be run over. Now look here, just get into this cab, and I'll drive you safely to the hospital. Don't you see it's starting to rain?"

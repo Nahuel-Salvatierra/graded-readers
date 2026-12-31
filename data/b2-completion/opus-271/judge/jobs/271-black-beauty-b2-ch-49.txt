@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part III (6/20)
+
+TEXT:
+Jerry was the first to run and lift him up. The young man seemed confused by the fall, and as they led him into a shop he walked as if he was in great pain. Jerry of course came back to the stand, but in about ten minutes one of the shopmen called him, so we drew up beside the pavement.
+
+"Can you take me to the South-Eastern Railway?" said the young man. "This unlucky fall has made me late, I'm afraid, but it is very important that I do not miss the twelve o'clock train. I should be most thankful if you could get me there in time, and I will gladly pay you extra."
+
+"I'll do my very best," said Jerry warmly, "if you think you are well enough, sir." The young man looked terribly white and ill.
+
+"I must go," he said seriously. "Please open the door, and let us lose no time."
+
+The next minute Jerry was on the driver's seat. He made a cheerful little sound to me, and gave a pull on the rein that I understood well.
+
+"Now then, Jack, my boy," said he, "run along. We'll show them how fast we can go, if we only know why."
+
+It is always difficult to drive fast in the city in the middle of the day, when the streets are full of traffic, but we did what could be done. When a good driver and a good horse understand each other and want the same thing, it is wonderful what they can do. I had a very good mouth. That means I could be guided by the lightest touch of the rein, and that is a great thing in London. There are carriages, buses, carts, vans, cabs and great wagons moving along at walking speed. Some are going one way and some another. Some are going slowly, and others want to pass them. The horse-drawn buses stop suddenly every few minutes to pick up a passenger, and the horse behind must stop too, or pass them.
+
+Perhaps you try to pass, but just then something else comes rushing in through the narrow opening, and you have to stay behind the bus again. Soon you see a chance, and manage to get to the front. You are so near the wheels on each side that half an inch nearer, they would scrape. Well, you get along for a bit, but soon you find yourself in a long line of carts and carriages which all have to walk. Perhaps the street is blocked, and you must stand still for minutes, until something moves out into a side street, or the policeman steps in.
+
+You have to be ready for any chance. You must rush forward if there is an opening, and be as quick as a dog hunting rats to see if there is enough room and enough time. If not, your own wheels may get caught or smashed, or the wooden pole of some other vehicle may run into your chest or shoulder. If you want to get through London fast in the middle of the day, you need a lot of practice.
+
+Jerry and I were used to it, and no one could beat us when we were determined to get through. I was quick and brave and could always trust my driver. Jerry was quick and patient at the same time, and could trust his horse, which was a great thing too. He very seldom used the whip. I knew by his voice, and his "click, click", when he wanted to go fast, and by the rein where I was to go, so whipping was not needed. But I must go back to my story.
+
+The streets were very full that day, but we got on fairly well as far as the bottom of Cheapside, where the traffic was stopped for three or four minutes. The young man put his head out and said anxiously, "I think I had better get out and walk. I shall never get there if this goes on."
+
+"I'll do everything that can be done, sir," said Jerry. "I think we shall be in time. This can't last much longer, and your luggage is very heavy for you to carry, sir."
+
+Just then the cart in front of us began to move on, and then we had some good luck. In and out, in and out we went, as fast as a horse could do it. To our surprise, the way was clear on London Bridge, because a whole line of cabs and carriages was going our way at a quick trot, perhaps to catch that very train. At any rate, we rushed into the station with many others, just as the great clock showed eight minutes to twelve.
+
+"Thank God! We are in time," said the young man. "And thank you, too, my friend, and your good horse. You have saved me more than money can ever pay for. Take this extra half-crown."
+
+"No, sir, no, but thank you all the same. I'm so glad we got here in time, sir. But don't stay now, sir, the bell is ringing. Here, porter! Take this gentleman's luggage. Dover line, twelve o'clock train. That's it." Without waiting for another word, Jerry turned me round to make room for other cabs that were rushing up at the last minute, and stopped at one side until the crowd had passed.
+
+"'So glad!' he said. 'So glad!' Poor young fellow! I wonder what it was that made him so anxious!"
+
+When we were not moving, Jerry often talked to himself loudly enough for me to hear.

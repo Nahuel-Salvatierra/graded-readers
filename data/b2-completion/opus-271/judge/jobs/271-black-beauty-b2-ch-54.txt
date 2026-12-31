@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part III (11/20)
+
+TEXT:
+Jerry finished his soup, took the child across the street, and was then told to drive to Clapham Rise. After that the same gentleman took our cab several times. I think he was very fond of dogs and horses, for whenever we took him to his own door, two or three dogs would come running out to meet him. Sometimes he came round and patted me, saying in his quiet, pleasant way, "This horse has got a good master, and he deserves it." It was very rare for anyone to notice the horse that had been working for him. I have known ladies do it now and then, and this gentleman and one or two others have given me a pat and a kind word. But ninety-nine people out of a hundred would as soon think of patting the steam engine that pulled their train.
+
+The gentleman was not young, and his shoulders were bent forward as if he was always hurrying towards something. His lips were thin and tightly closed, though they had a very pleasant smile. His eyes were sharp, and something in his jaw and the way he moved his head made one think he was very determined in anything he did. His voice was pleasant and kind. Any horse would trust that voice, though it was just as firm as everything else about him.
+
+One day he and another gentleman took our cab. They stopped at a shop in R---- Street, and while his friend went in, he stood at the door. A little ahead of us, on the other side of the street, a cart with two very fine horses was standing in front of a place where wine was sold. The driver was not with them. I cannot tell how long they had been standing, but they seemed to think they had waited long enough, and began to move off. Before they had gone many steps, the driver came running out and caught them. He seemed furious that they had moved, and he punished them brutally with whip and rein, and even beat them about the head. Our gentleman saw it all. He stepped quickly across the street and said in a firm voice:
+
+"If you don't stop that at once, I'll have you arrested for leaving your horses, and for brutal behaviour."
+
+The man, who had clearly been drinking, shouted some insults, but he stopped beating the horses, took the reins and got into his cart. Meanwhile our friend had quietly taken a notebook from his pocket. He looked at the name and address painted on the cart, and wrote something down.
+
+"What do you want with that?" said the driver angrily, as he cracked his whip and began to move on. A nod and a hard smile were the only answer he got.
+
+Back at the cab, our friend's companion joined him and said with a laugh, "I should have thought, Wright, that you had enough business of your own, without troubling yourself about other people's horses and servants."
+
+Our friend stood still for a moment and put his head back a little. "Do you know why this world is as bad as it is?" he said.
+
+"No," said the other.
+
+"Then I'll tell you. It is because people think only about their own business. They won't trouble themselves to defend those who are treated cruelly, or to show the world who is doing wrong. I never see a wicked thing like this without doing what I can, and many masters have thanked me for telling them how their horses have been treated."
+
+"I wish there were more gentlemen like you, sir," said Jerry, "for this city needs them badly."
+
+After this we continued our journey. As they got out of the cab our friend was saying, "This is what I believe: if we see cruelty or wrong that we have the power to stop, and do nothing, we share in the guilt."
+
+Seedy Sam
+
+I should say that for a cab horse I was very well off indeed. My driver was my owner, so it was in his own interest to treat me well and not work me too hard, even if he had not been such a good man. But a great many horses belonged to the big cab owners, who rented them to the drivers for a fixed price a day. As the drivers did not own these horses, they only thought of how to get their money out of them, first to pay the master, and then to earn their own living. Some of these horses had a terrible time. Of course, I understood only a little, but the men often talked about it on the stand. The governor, who was a kind-hearted man and fond of horses, would sometimes speak up if a horse came in very tired or badly treated.
+
+One day a poorly dressed, miserable-looking driver, known as "Seedy Sam" (seedy means poor and untidy), brought in his horse terribly tired. The governor said:
+
+"You and your horse look more fit for the police station than for this cab rank."
+
+The man threw his torn blanket over the horse, turned round to face the governor, and said in a voice that sounded almost desperate:

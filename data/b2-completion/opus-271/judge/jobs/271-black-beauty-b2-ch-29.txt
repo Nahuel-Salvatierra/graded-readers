@@ -1,0 +1,31 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I (26/26)
+
+TEXT:
+The last sad day had come. The footman and the heavy luggage had gone the day before, and only the master, the mistress and her maid were left. Ginger and I brought the carriage up to the hall door for the last time. The servants brought out cushions, rugs and many other things. When everything was ready, the master came down the steps carrying the mistress in his arms. I was on the side next to the house and could see it all. He placed her carefully in the carriage, while the house servants stood round crying.
+
+"Goodbye again," he said. "We shall not forget any of you." Then he got in. "Drive on, John."
+
+Joe jumped up, and we trotted slowly through the park and the village. The people were standing at their doors to have a last look and to say, "God bless them."
+
+When we reached the railway station, I think the mistress walked from the carriage to the waiting-room. I heard her say in her own sweet voice, "Goodbye, John. God bless you." I felt the rein move suddenly, but John did not answer. Perhaps he could not speak. When Joe had taken the things out of the carriage, John told him to stand by the horses while he went on to the platform. Poor Joe! He stood close to our heads to hide his tears. Very soon the train came into the station. Two or three minutes later the doors shut, the guard whistled, and the train left. Behind it were only clouds of white smoke and some very sad hearts.
+
+When it was quite out of sight, John came back.
+
+"We shall never see her again," he said. "Never." He took the reins, climbed to the driver's seat, and with Joe drove slowly home. But it was not our home now.

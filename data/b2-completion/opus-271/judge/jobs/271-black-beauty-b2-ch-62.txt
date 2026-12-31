@@ -1,0 +1,75 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part III (19/20)
+
+TEXT:
+Jerry said this in a rough whisper. He could hardly get his breath, but he rubbed me down as usual, and even went up into the hayloft for more straw for my bed. Polly brought me a warm mash, a soft wet feed that made me comfortable, and then they locked the door.
+
+It was late the next morning before anyone came, and then it was only Harry. He cleaned us and fed us, and swept out the stalls. Then he put the straw back again as if it was Sunday. He was very quiet, and did not whistle or sing. At noon he came again and gave us our food and water. This time Dolly came with him. She was crying, and I understood from what they said that Jerry was dangerously ill, and that the doctor said it was a bad case. So two days passed, and there was great trouble in the house. We only saw Harry, and sometimes Dolly. I think she came for company, for Polly was always with Jerry, and he had to be kept very quiet.
+
+On the third day, while Harry was in the stable, there was a knock at the door, and Governor Grant came in.
+
+"I won't go to the house, my boy," he said, "but I want to know how your father is."
+
+"He is very bad," said Harry. "He can't be much worse. They call it 'bronchitis'. The doctor thinks tonight will decide it, one way or the other."
+
+"That's bad, very bad," said Grant, shaking his head. "I know two men who died of that last week. It kills them in no time. But while there's life there's hope, so you must not lose heart."
+
+"Yes," said Harry quickly, "and the doctor said that father had a better chance than most men, because he didn't drink. He said yesterday the fever was so high that if father had been a drinking man, it would have burned him up like a piece of paper. But I believe he thinks father will get over it. Don't you think he will, Mr. Grant?"
+
+The governor looked unsure what to say.
+
+"If there's any rule that good men should get over these things, I'm sure he will, my boy. He's the best man I know. I'll look in early tomorrow."
+
+Early next morning he was there.
+
+"Well?" he said.
+
+"Father is better," said Harry. "Mother hopes he will get over it."
+
+"Thank God!" said the governor. "Now you must keep him warm, and keep his mind free of worry. That brings me to the horses. You see, a week or two of rest in a warm stable will do Jack good, and you can easily take him up and down the street to stretch his legs. But if this young one does not get work, he will soon be wild, and rather too much for you. Then, when he does go out, there'll be an accident."
+
+"It is like that now," said Harry. "I have given him less corn, but he's so full of spirit that I don't know what to do with him."
+
+"Just so," said Grant. "Now look here, will you give your mother a message? If she agrees, I will come for him every day till something is arranged, and give him a good few hours of work. Whatever he earns, I'll bring your mother half of it, and that will help with the horses' feed. I know your father is in a good club that pays sick members, but that won't feed the horses, and they'll be eating all this time. I'll come at noon and hear what she says." Without waiting for Harry's thanks, he was gone.
+
+I think he went and saw Polly at noon, for he and Harry came to the stable together, harnessed Hotspur, and took him out.
+
+For a week or more he came for Hotspur. When Harry thanked him for his kindness, he laughed, and said it was all good luck for him, because it gave his own horses a little rest that they needed.
+
+Jerry got better steadily, but the doctor said that he must never go back to cab work if he wished to live to be an old man. The children often talked together about what father and mother would do, and how they could help to earn money.
+
+One afternoon Hotspur was brought in very wet and dirty.
+
+"The streets are full of mud and melting snow," said the governor. "It will warm you up well, my boy, to get him clean and dry."
+
+"All right, governor," said Harry. "I shall not leave him till he is. You know I have been trained by my father."
+
+"I wish all the boys had been trained like you," said the governor.
+
+While Harry was washing the mud off Hotspur's body and legs, Dolly came in, looking as if she had big news.
+
+"Who lives at Fairstowe, Harry? Mother has got a letter from Fairstowe. She seemed so glad, and ran upstairs to father with it."
+
+"Don't you know? Why, it is the name of Mrs. Fowler's place. She's mother's old mistress, you know, the lady father met last summer, who sent you and me five shillings each."
+
+"Oh! Mrs. Fowler. Of course, I know all about her. I wonder what she is writing to mother about."
+
+"Mother wrote to her last week," said Harry. "You know she told father that if he ever gave up cab work, she would like to know. I wonder what she says. Run in and see, Dolly."
+
+Harry went on rubbing Hotspur, making a "huish! huish!" noise like any old stableman. In a few minutes Dolly came dancing into the stable.

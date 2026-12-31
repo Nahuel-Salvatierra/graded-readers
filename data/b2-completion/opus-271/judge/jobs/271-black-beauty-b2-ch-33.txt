@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part II (4/14)
+
+TEXT:
+"Please let me advise you not to ride her," he said. "She is a charming creature, but she is too nervous for a lady. I assure you, she is not perfectly safe. Let me beg you to have the saddles changed."
+
+"My dear cousin," said Lady Anne, laughing, "please do not trouble your good, careful head about me. I have been a rider ever since I was a baby, and I have gone hunting with the hounds a great many times. I know you do not approve of ladies hunting, but that is the fact. I intend to try this Lizzie that you gentlemen are all so fond of, so please help me to get on, like the good friend you are."
+
+There was no more to be said. He placed her carefully on the saddle, checked the bit and its chain, and gave the reins gently into her hand. Then he got on my back. Just as we were moving off, a footman came out with a piece of paper and a message from Lady Harriet. Would they ask this question for her at Dr. Ashley's, and bring the answer?
+
+The village was about a mile away, and the doctor's house was the last in it. We went along cheerfully until we came to his gate. A short drive led up to the house between tall evergreen trees. Blantyre got down at the gate and was going to open it for Lady Anne, but she said, "I will wait for you here, and you can hang Auster's rein on the gate."
+
+He looked at her doubtfully. "I will not be five minutes," he said.
+
+"Oh, do not hurry. Lizzie and I shall not run away from you."
+
+He hung my rein on one of the iron spikes and was soon hidden among the trees. Lizzie was standing quietly by the side of the road a few steps away, with her back to me. My young mistress was sitting comfortably with a loose rein, singing softly to herself. I listened to my rider's footsteps until they reached the house, and heard him knock at the door.
+
+On the opposite side of the road there was a field with its gate open. Just then some cart horses and several young colts came trotting out in great disorder, while a boy behind them was cracking a big whip. The colts were wild and playful, and one of them rushed across the road and bumped into Lizzie's back legs. Whether it was the stupid colt, or the loud whip, or both together, I cannot say, but she gave a violent kick and dashed off at a wild gallop. It was so sudden that Lady Anne nearly fell, but she soon got her balance back.
+
+I gave a loud, high neigh for help. Again and again I neighed, striking the ground with my foot and throwing my head about to get the rein loose. Soon Blantyre came running to the gate. He looked anxiously about and just caught sight of the flying figure, now far away on the road. In an instant he jumped into the saddle. I needed no whip and no spur, for I was as eager as my rider. He saw this, gave me a free rein and leaned a little forward, and we raced after them.
+
+For about a mile and a half the road ran straight. Then it turned to the right and divided into two roads. Long before we came to the bend, Lady Anne was out of sight. Which way had she gone? A woman was standing at her garden gate, shading her eyes with her hand and looking eagerly up the road. Blantyre hardly slowed me down. "Which way?" he shouted. "To the right!" cried the woman, pointing, and away we went up the right-hand road. For a moment we saw Lady Anne, but at another bend she was hidden again. Several times we caught sight of them and then lost them. We hardly seemed to get any nearer.
+
+An old man who mended roads was standing near a heap of stones. He had dropped his shovel, and his hands were raised. As we came near, he made a sign that he wanted to speak, and Blantyre slowed me a little. "To the common, to the common, sir! She has turned off there."
+
+I knew this common, a piece of open public land, very well. Most of it was very uneven ground, covered with heather and dark-green thorny bushes, with a rough old thorn-tree here and there. There were also open spaces of fine short grass, with ant-hills and mole-hills everywhere. It was the worst place I ever knew for a wild gallop.
+
+We had hardly turned on to the common when we saw the green riding dress again, flying on in front of us. My lady's hat was gone, and her long brown hair was streaming behind her. Her head and body were thrown back, as if she were pulling with the last of her strength. It was clear that the rough ground had made Lizzie much slower, and there seemed a chance that we might catch them.
+
+While we were on the main road, Blantyre had let me run as I liked. But now, with a light hand and an experienced eye, he guided me over the ground so skilfully that I hardly slowed down, and we were certainly getting closer to them.

@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part III (18/20)
+
+TEXT:
+"There is nothing bad in him," said the man. "His mouth is very tender, and I think myself that was the cause of the accident. You see, his coat had just been cut short, the weather was bad, and he had not had enough exercise. When he did go out, he was full of energy. Our governor (the coachman, I mean) harnessed him as tightly as he could. He used straps to hold the head down and a check-rein, a strap that forces a horse to hold its head high. He used a very sharp bit too, with the reins fixed where they pull hardest. I believe it made the horse mad, with his tender mouth and high spirits."
+
+"Very likely. I'll come and see him," said Jerry.
+
+The next day Hotspur, for that was his name, came home. He was a fine brown horse, without a white hair on him, as tall as Captain, with a very handsome head, and only five years old. I gave him a friendly greeting, but did not ask him any questions. The first night he was very restless. Instead of lying down, he kept pulling his rope up and down through its ring, and knocking the block on it against his feeding box, till I could not sleep. However, the next day, after five or six hours in the cab, he came in quiet and sensible. Jerry patted him and talked to him a good deal, and very soon they understood each other. Jerry said that with an easy bit and plenty of work, he would be as gentle as a lamb. One man's bad luck, he said, was another man's good luck. His lordship had lost a hundred-guinea favourite, but the cabman had gained a good, strong horse.
+
+Hotspur felt that he had come down in the world by being a cab-horse, and he hated standing in the rank. But at the end of the week he admitted to me that an easy mouth and a free head made up for a great deal. After all, he said, the work was not as shameful as having your head and tail both strapped tightly to the saddle. In fact, he settled in well, and Jerry liked him very much.
+
+Jerry's New Year
+
+For some people Christmas and the New Year are very merry times. For cabmen and their horses they are no holiday, though they may bring good money. There are so many parties, dances and places of amusement open that the work is hard and often late. Sometimes driver and horse have to wait for hours in the rain or frost, shaking with cold, while the merry people inside are dancing to the music. I wonder if the beautiful ladies ever think of the tired cabman on his box (his high seat), and of his patient horse standing till its legs get stiff with cold.
+
+I now had most of the evening work, as I was well used to standing, and Jerry was also more afraid of Hotspur catching cold. We had a great deal of late work in Christmas week, and Jerry's cough was bad. But however late we were, Polly sat up for him, and came out with a lantern to meet him, looking anxious and troubled.
+
+On the evening of the New Year we had to take two gentlemen to a house in one of the West End squares. We left them there at nine o'clock and were told to come again at eleven. "But," said one, "as it is a card party, you may have to wait a few minutes. Don't be late, though."
+
+As the clock struck eleven we were at the door, for Jerry was always on time. The clock sounded each quarter of an hour, one, two, three, and then struck twelve, but the door did not open.
+
+The day had been windy, with sudden rain, but now there was sharp sleet, half rain and half snow, which seemed to come from every side. It was very cold, and there was no shelter. Jerry got off his box and pulled one of my cloths a little more over my neck. Then he walked up and down, stamping his feet. Then he began to beat his arms, but that made him cough. So he opened the cab door and sat on the floor with his feet on the pavement, and was a little sheltered. Still the clock sounded the quarters, and no one came. At half-past twelve he rang the bell and asked the servant if he would be wanted that night.
+
+"Oh, yes, you'll be wanted, all right," said the man. "You must not go. It will soon be over." Again Jerry sat down, but his voice was so rough that I could hardly hear him.
+
+At a quarter past one the door opened, and the two gentlemen came out. They got into the cab without a word, and told Jerry where to drive. It was nearly two miles. My legs had no feeling from the cold, and I thought I should fall. When the men got out, they never said they were sorry for the long wait, but were angry at the price. However, Jerry never charged more than he should, and never took less, so they had to pay for the two hours and a quarter. But it was hard-earned money for Jerry.
+
+At last we got home. He could hardly speak, and his cough was dreadful. Polly asked no questions, but opened the door and held the lantern for him.
+
+"Can't I do something?" she said.
+
+"Yes. Get Jack something warm, and then boil me some gruel, some thin porridge."

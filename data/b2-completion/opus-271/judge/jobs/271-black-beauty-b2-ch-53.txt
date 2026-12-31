@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part III (10/20)
+
+TEXT:
+Jerry thanked the young man kindly, but said that he had some dinner with him, and would like best to walk about in the meadow.
+
+When my harness was taken off I did not know what to do first. Should I eat the grass, or roll over on my back, or lie down and rest, or gallop across the meadow, full of joy at being free? I did all of them, one after another. Jerry seemed to be quite as happy as I was. He sat down by a bank under a shady tree and listened to the birds. Then he sang himself, and read from the little brown book he is so fond of. After that he walked round the meadow and down by a little stream, where he picked flowers and hawthorn blossom and tied them up with long pieces of ivy. Then he gave me a good feed of the oats he had brought with him. But the time seemed much too short. I had not been in a field since I left poor Ginger at Earlshall.
+
+We came home gently, and as we came into the yard Jerry's first words were, "Well, Polly, I have not lost my Sunday after all. The birds were singing hymns in every bush, and I joined in the service. And as for Jack, he was like a young colt."
+
+When he handed Dolly the flowers she jumped about for joy.
+
+Dolly and a Real Gentleman
+
+Winter came early, and it was very cold and wet. For weeks there was snow or rain almost every day, or else sharp winds or hard frosts. All the horses felt it very much. When the cold is dry, a couple of good thick blankets will keep us warm, but in heavy rain they soon get wet through and are no use. Some of the drivers had a waterproof cover to throw over us, which was a fine thing. But some of the men were so poor that they could not protect either themselves or their horses, and many of them suffered very much that winter. When we horses had worked half the day, we went to our dry stables and could rest. The men had to sit outside on their cabs, sometimes until one or two o'clock in the morning if they had passengers to wait for.
+
+When the streets were slippery with frost or snow, that was the worst of all for us horses. One mile on such a street, pulling a weight and with nothing firm under our feet, tires us more than four on a good road. Every muscle in our bodies works hard to keep our balance, and the fear of falling is more tiring than anything else. If the roads are very bad indeed, our shoes are made rough so that we do not slip, but that makes us feel nervous at first.
+
+When the weather was very bad, many of the men would sit in the tavern close by, and get someone to watch for passengers. But they often lost a passenger in that way, and, as Jerry said, they could not be there without spending money. He never went to the Rising Sun. There was a coffee shop near, where he went now and then, or he bought something from an old man who came to our cab rank with tins of hot coffee and pies. Jerry believed that strong drink and beer made a man colder afterwards. He thought that dry clothes, good food, cheerfulness, and a kind wife at home were the best things to keep a cabman warm.
+
+Polly always gave him something to eat when he could not get home. Sometimes he would see little Dolly looking round the corner of the street, to make sure that "father" was on the stand. If she saw him, she would run off at full speed and soon come back with something in a tin or basket, some hot soup or pudding that Polly had ready. It was wonderful how such a little thing could get safely across the street, which was often crowded with horses and carriages. But she was a brave little girl, and felt it was quite an honour to bring "father's first course", as he used to call it. Everyone on the stand liked her, and any of the men would have helped her safely across the street if Jerry had not been able to do it.
+
+One cold, windy day Dolly had brought Jerry a bowl of something hot, and was standing by him while he ate it. He had hardly begun when a gentleman, walking towards us very fast, held up his umbrella to call the cab. Jerry touched his hat in answer, gave the bowl to Dolly, and was taking off my cloth, when the gentleman hurried up and cried out, "No, no, finish your soup, my friend. I have not much time, but I can wait until you have finished, and put your little girl safe on the pavement." Then he sat down in the cab. Jerry thanked him kindly, and came back to Dolly.
+
+"There, Dolly, that's a gentleman. That's a real gentleman, Dolly. He has time and thought for the comfort of a poor cabman and a little girl."

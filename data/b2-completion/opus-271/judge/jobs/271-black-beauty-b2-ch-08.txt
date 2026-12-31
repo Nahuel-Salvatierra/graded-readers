@@ -1,0 +1,67 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I (5/26)
+
+TEXT:
+"So it is you who have turned me out of my box," she said. "It is a very strange thing for a colt like you to come and turn a lady out of her own home."
+
+"I beg your pardon," I said. "I have turned no one out. The man who brought me put me here, and I had nothing to do with it. And I am not a colt. I am over four years old and fully grown. I have never yet quarrelled with any horse, and I wish to live in peace."
+
+"Well," she said, "we shall see. Of course, I do not want to quarrel with a young thing like you." I said no more.
+
+In the afternoon, when she went out, Merrylegs told me all about it.
+
+"It is like this," said Merrylegs. "Ginger has a bad habit of biting and snapping. That is why they call her Ginger, and when she was in the loose box she used to snap a great deal. One day she bit James in the arm and made it bleed. Miss Flora and Miss Jessie, who are very fond of me, used to bring me an apple, a carrot or a piece of bread. But after Ginger stood in that box they were afraid to come into the stable, and I missed them very much. I hope they will come again now, if you do not bite or snap."
+
+I told him I never bit anything but grass, hay and corn, and could not imagine what pleasure Ginger found in it.
+
+"Well, I don't think she does find pleasure in it," said Merrylegs. "It is just a bad habit. She says no one was ever kind to her, so why should she not bite? Of course, it is a very bad habit. But if everything she says is true, I am sure she must have been very badly treated before she came here. John does all he can to please her, and James does all he can, and our master never uses a whip if a horse behaves well. So I think she might be good-tempered here. You see," he said, with a wise look, "I am twelve years old. I know a great deal, and I can tell you there is no better place for a horse anywhere near here. John has been here fourteen years and is the best groom there ever was, and you never saw such a kind boy as James. So it is all Ginger's own fault that she did not stay in that box."
+
+A Fair Start
+
+The name of the coachman, the man who drove the carriage, was John Manly. He lived with his wife and one little child in a cottage very near the stables.
+
+The next morning he took me into the yard and brushed me well. Just as I was going back into my box, with my coat soft and bright, the squire came in to look at me, and seemed pleased. "John," he said, "I meant to try the new horse this morning, but I have other business. You may as well take him out after breakfast. Go by the common and the Highwood, and come back by the watermill and the river. That will show how he moves."
+
+"I will, sir," said John. After breakfast he came and fitted me with a bridle. He was very careful to make the straps fit my head comfortably. Then he brought a saddle, but he saw at once that it was too narrow for my back, and went for another, which fitted well. He rode me slowly at first, then at a trot, then a little faster. When we were on the common, the open public land, he touched me lightly with his whip, and we had a splendid gallop.
+
+"Ho, ho, my boy!" he said, as he stopped me. "You would like to go hunting with the hounds, I think."
+
+As we came back through the park, we met the squire and Mrs. Gordon walking. They stopped, and John jumped off.
+
+"Well, John, how does he go?"
+
+"First-rate, sir," answered John. "He is as fast as a deer, and has a fine spirit too, but the lightest touch of the rein will guide him. Down at the end of the common we met one of those travelling carts with baskets, rugs and so on hanging all over it. Many horses, sir, will not pass those carts quietly. He just took a good look, and then went on as quietly as could be. Men were shooting rabbits near the Highwood, and a gun went off close by. He slowed down a little and looked, but did not move a step to right or left. I just held the rein steady and did not hurry him. I think no one frightened or hurt him when he was young."
+
+"That's good," said the squire. "I will try him myself tomorrow."
+
+The next day I was brought out for my master. I remembered the advice of my mother and my good old master, and tried to do exactly what he wanted. I found that he was a very good rider, and thoughtful towards his horse too. When he rode home, the lady was at the door of the Hall.
+
+"Well, my dear," she said, "how do you like him?"
+
+"He is exactly what John said," he replied. "I could not wish to ride a pleasanter creature. What shall we call him?"
+
+"Would you like Ebony?" she said. "He is as black as that dark wood."
+
+"No, not Ebony."
+
+"Will you call him Blackbird, like your uncle's old horse?"
+
+"No, he is far more handsome than old Blackbird ever was."
+
+"Yes," she said, "he is really quite a beauty, and he has such a sweet, good-tempered face, and such fine, intelligent eyes. What do you say to calling him Black Beauty?"

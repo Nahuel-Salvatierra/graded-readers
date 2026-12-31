@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I (23/26)
+
+TEXT:
+I will not tell you about our way back. The doctor was heavier than John and did not ride so well, but I did my very best. The man at the toll-gate, where travellers paid to use the road, already had it open. When we came to the hill, the doctor made me stop. "Now, my good fellow," he said, "get your breath back." I was glad he did, because I had almost no strength left. That rest helped me on, and soon we were in the park. Joe was at the lodge gate, and my master was at the hall door, for he had heard us coming. He did not say a word. The doctor went into the house with him, and Joe led me to the stable.
+
+I was glad to get home. My legs shook under me, and I could only stand and breathe hard. There was not a dry hair on my body. The water ran down my legs, and I steamed all over, as Joe used to say, like a pot on the fire. Poor Joe! He was young and small, and he still knew very little. His father, who would have helped him, was away in the next village. I am sure Joe did his best. He rubbed my legs and my chest, but he did not put my warm cloth on me, because he thought I was too hot to like it. Then he gave me a bucket of water to drink. It was cold and very good, and I drank it all. Then he gave me hay and corn and went away, thinking he had done right.
+
+Soon I began to shake, and I turned terribly cold. My legs, my back and my chest ached, and I felt sore all over. Oh, how I wished for my warm, thick cloth as I stood and trembled! I wished for John, but he had eight miles to walk, so I lay down in my straw and tried to sleep. After a long while I heard John at the door. I gave a low moan, for I was in great pain. In a moment he was at my side, bending down by me. I could not tell him how I felt, but he seemed to know it all. He covered me with two or three warm cloths and ran to the house for hot water. He made me some warm gruel, a thin food of grain and water. I drank it, and then I think I slept.
+
+John seemed to be very annoyed. I heard him say to himself over and over again, "Stupid boy! Stupid boy! No cloth put on, and I suppose the water was cold, too. Boys are no good." But Joe was a good boy, after all.
+
+I was now very ill. My lungs were badly inflamed, and I could not breathe without pain. John nursed me night and day, getting up two or three times in the night. My master, too, often came to see me. "My poor Beauty," he said one day, "my good horse, you saved your mistress's life, Beauty. Yes, you saved her life." I was very glad to hear that. It seems the doctor had said that if we had taken a little longer, it would have been too late. John told my master he had never seen a horse go so fast in his life. He said it seemed as if the horse knew what was the matter. Of course I did, though John thought not. At least I knew that John and I must go at our top speed, and that it was for the sake of the mistress.
+
+Only Ignorance
+
+I do not know how long I was ill. Mr. Bond, the horse-doctor, came every day. One day he bled me, which means he let out some of my blood, and John held a bucket for it. I felt very faint afterwards and thought I would die, and I believe they all thought so too.
+
+Ginger and Merrylegs had been moved into the other stable so that I could have quiet. The fever made my hearing very sharp. Any little noise seemed loud, and I could recognise everyone's footsteps. I knew all that was going on. One night John had to give me some medicine, and Thomas Green came in to help him. John made me as comfortable as he could and said he would stay half an hour to see how the medicine worked. Thomas said he would stay too, so they sat down on a bench that had been brought into Merrylegs' stall. They put the lantern at their feet, so that the light would not disturb me.
+
+For a while both men sat silent, and then Tom Green said in a low voice:
+
+"John, I wish you'd say a kind word to Joe. The boy is quite broken-hearted. He can't eat his meals, and he can't smile. He says he knows it was all his fault, though he is sure he did the best he knew. He says that if Beauty dies, no one will ever speak to him again. It hurts me to hear him. I think you might give him just a word. He is not a bad boy."
+
+After a short pause John said slowly, "You must not be too hard on me, Tom. I know he meant no harm, and I never said he did. I know he is not a bad boy. But you see, I am hurt myself. I am prouder of that horse than of anything, and besides, he is such a favourite with the master and mistress. To think that his life may be thrown away like this is more than I can bear. But if you think I am hard on the boy, I will try to give him a good word tomorrow. That is, I mean, if Beauty is better."
+
+"Well, John, thank you. I knew you did not wish to be too hard, and I am glad you see it was only ignorance."
+
+John's voice almost startled me as he answered:

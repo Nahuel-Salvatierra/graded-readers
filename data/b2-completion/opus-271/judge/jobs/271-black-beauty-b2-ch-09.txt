@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I (6/26)
+
+TEXT:
+"Black Beauty? Why, yes, I think that is a very good name. If you like it, it shall be his name." And so it was.
+
+When John went into the stable, he told James that master and mistress had chosen a good, sensible English name for me that meant something, not one like Marengo, or Pegasus, or Abdallah. They both laughed, and James said, "If it did not bring back the past, I would have named him Rob Roy, for I never saw two horses more alike."
+
+"That's no wonder," said John. "Didn't you know that Farmer Grey's old Duchess was the mother of them both?"
+
+I had never heard that before. So poor Rob Roy, who was killed at that hunt, was my brother! I was not surprised that my mother had been so upset. It seems that horses have no relations. At least, they never know each other after they are sold.
+
+John seemed very proud of me. He used to make my mane and tail almost as smooth as a lady's hair, and he would talk to me a great deal. Of course I did not understand everything he said, but I learned more and more to know what he meant and what he wanted me to do. I grew very fond of him, because he was so gentle and kind. He seemed to know just how a horse feels. When he cleaned me, he knew the places that were sore or easily tickled. When he brushed my head, he went as carefully over my eyes as if they were his own, and he never made me angry.
+
+James Howard, the stable boy, was just as gentle and pleasant in his own way, so I thought myself lucky. There was another man who helped in the yard, but he had very little to do with Ginger and me.
+
+A few days after this I had to go out with Ginger, pulling the carriage. I wondered how we would get on together. She laid her ears back when I was led up to her, but apart from that she behaved very well. She worked honestly and did her full share, and I could never wish for a better partner. When we came to a hill, she did not slow down, but pushed her whole weight into the collar and pulled straight up. We were both equally eager at our work, and John had to hold us back more often than push us on. He never had to use the whip with either of us. Our steps were also much the same, and it was easy and pleasant to keep in time with her when we trotted. Master and John always liked that. After two or three times out together we became quite friendly, and this made me feel very much at home.
+
+As for Merrylegs, he and I soon became great friends. He was such a cheerful, brave, good-tempered little fellow that everyone liked him, especially Miss Jessie and Miss Flora. They used to ride him about in the orchard, and play fine games with him and their little dog Frisky.
+
+Our master had two other horses in another stable. One was Justice, a cob (a strong, short-legged horse) with a coat of mixed colours, used for riding or for the luggage cart. The other was an old brown hunting horse named Sir Oliver. He was too old to work now, but the master was very fond of him and let him run free in the park. He sometimes pulled a light cart on the estate, or carried one of the young ladies when they rode out with their father. He was very gentle, and could be trusted with a child as well as Merrylegs could. Justice was a strong, well-made, good-tempered horse, and we sometimes had a little chat in the field, but of course I was not as close to him as to Ginger, who stood in the same stable as me.
+
+Liberty
+
+I was quite happy in my new place, and though there was one thing that I missed, you must not think I was discontented. Everyone who dealt with me was good, and I had a light, airy stable and the best of food. What more could I want? Why, liberty! For three and a half years of my life I had had all the freedom I could wish for. But now, week after week, month after month, and no doubt year after year, I must stand in a stable night and day except when I am wanted. And then I must be just as steady and quiet as any old horse who has worked for twenty years. There are straps here and straps there, a bit in my mouth, and blinkers at the sides of my eyes to stop me looking round.
+
+Now, I am not complaining, for I know it must be so. I only mean that it is hard for a young horse full of strength and high spirits. He has been used to some large field where he can throw up his head and tail, gallop away at full speed, and then come back to his friends. I say it is hard never to have a little more liberty to do as you like. Sometimes, when I have had less exercise than usual, I have felt so full of life that when John has taken me out I really could not keep quiet. Whatever I did, it seemed as if I must jump or dance about. I know I must have given him many a good shake, especially at first, but he was always good and patient.

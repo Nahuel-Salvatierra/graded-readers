@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I (1/26)
+
+TEXT:
+My Early Home
+
+The first place that I can remember well was a large, pleasant field with a pond of clear water in it. Some trees leaned over the pond and gave shade, and water plants grew at the deep end. Over the hedge on one side we saw a ploughed field. Over a gate on the other side we saw our master's house by the road.At the top of the field was a group of fir trees, and at the bottom a stream ran below a steep bank.
+
+While I was young I lived on my mother's milk, as I could not eat grass. In the daytime I ran by her side, and at night I lay down close to her. When it was hot we used to stand by the pond in the shade, and when it was cold we had a nice warm shed near the fir trees.
+
+As soon as I was old enough to eat grass, my mother used to go out to work in the daytime and come back in the evening.
+
+There were six colts (young male horses) in the field besides me. They were older than I was, and some were nearly as large as adult horses. I had great fun with them, galloping round and round the field as fast as we could go. Sometimes our play was rather rough, because they often bit and kicked too.
+
+One day, when there was a lot of kicking, my mother called me to her with a soft cry. Then she said:
+
+"I want you to pay attention to what I am going to say. The colts who live here are very good colts, but they are cart-horse colts, and of course they have not learned manners. You come from a good family and have been well brought up. Your father is famous in this area, and your grandfather won the cup at the Newmarket races two years running. Your grandmother had the sweetest temper of any horse I ever knew, and I think you have never seen me kick or bite. I hope you will grow up gentle and good, and never learn bad ways. Do your work willingly, lift your feet up well when you trot, and never bite or kick, even in play."
+
+I have never forgotten my mother's advice. I knew she was a wise old horse, and our master had a very high opinion of her. Her name was Duchess, but he often called her Pet.
+
+Our master was a good, kind man. He gave us good food, a good home and kind words, and he spoke to us as kindly as he did to his little children. We were all fond of him, and my mother loved him very much. When she saw him at the gate, she would neigh with joy and trot up to him. He would stroke her and say, "Well, old Pet, and how is your little Darkie?" I was a dull black colour, so he called me Darkie. Then he would give me a piece of bread, which was very good, and sometimes he brought a carrot for my mother. All the horses would come to him, but I think we were his favourites. My mother always took him to town on market day in a gig, a light carriage with two wheels.
+
+There was a farm boy called Dick, who sometimes came into our field to pick blackberries from the hedge. When he had eaten all he wanted, he would have what he called fun with the colts. He threw stones and sticks at them to make them gallop. We did not mind him much, because we could gallop away, but sometimes a stone would hit and hurt us.
+
+One day he was playing this game and did not know that the master was in the next field, watching what was going on. The master jumped over the hedge in a moment, caught Dick by the arm, and hit him so hard on the ear that he roared with pain and surprise. As soon as we saw the master, we trotted nearer to see what was happening.
+
+"Bad boy!" he said. "Bad boy, to chase the colts! This is not the first time, nor the second, but it will be the last. There, take your money and go home. I do not want you on my farm again." We never saw Dick again. Old Daniel, the man who looked after the horses, was just as gentle as our master, so we had a good life.
+
+The Hunt
+
+Before I was two years old, something happened which I have never forgotten. It was early in the spring. There had been a little frost in the night, and a light mist still hung over the woods and fields. The other colts and I were feeding in the lower part of the field when we heard, far away, what sounded like the cry of dogs. The oldest colt raised his head, pointed his ears forward, and said, "There are the hounds!" He meant hunting dogs. He ran off at once, and the rest of us followed him to the upper part of the field, where we could see several fields beyond the hedge. My mother and our master's old riding horse were also standing near, and they seemed to know all about it.
+
+"They have found a hare," said my mother, "and if they come this way we shall see the hunt."

@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part II (12/14)
+
+TEXT:
+"One dark night he was galloping home as usual, when all of a sudden the wheel hit some great heavy thing in the road, and turned the gig over in a moment. He was thrown out and broke his arm, and some of his ribs, I think. At any rate, it was the end of my life with him, and I was not sorry. But you see, it will be the same everywhere for me, if men must go so fast. I wish my legs were longer!"
+
+Poor Peggy! I was very sorry for her, but I could not comfort her. I knew how hard it was for slow horses to be put with fast ones. They get all the whipping, and they can't help being slow.
+
+She often pulled the phaeton, a light open carriage, and some of the ladies liked her very much because she was so gentle. Later she was sold to two ladies who drove themselves, and wanted a safe, good horse.
+
+I met her several times in the country, going at a good steady speed, and looking as happy as a horse could be. I was very glad, for she deserved a good place.
+
+After she left, another horse came. He was young, and had lost a good place because he was known for shying, jumping aside in sudden fear. I asked him why he did it.
+
+"Well, I hardly know," he said. "I was easily frightened when I was young, and I had several bad frights. If I saw anything strange, I used to turn and look at it. You see, with our blinkers, those leather pieces beside our eyes, we can't see or understand what a thing is unless we look round. Then my master always whipped me, which of course made me jump forward, and did not make me less afraid. I think if he had let me just look at things quietly, and see that they could not hurt me, I would have got used to them.
+
+"One day an old gentleman was riding with him, and a large piece of white paper or cloth blew across just on one side of me. I shied and jumped forward. My master whipped me hard as usual, but the old man cried out, 'You're wrong! You're wrong! You should never whip a horse for shying. He shies because he is frightened, and you only frighten him more and make the habit worse.' So I suppose not all men do it. I am sure I don't want to shy just for the sake of it. But how can a horse know what is dangerous and what is not, if he is never allowed to get used to anything? I am never afraid of what I know. Now, I was brought up in a park where there were deer, so of course I knew them as well as I knew a sheep or a cow. But they are not common, and I know many sensible horses who are frightened of them, and who make a great fuss before they will pass a field where there are deer."
+
+I knew that what my companion said was true, and I wished that every young horse had masters as good as Farmer Grey and Squire Gordon.
+
+Of course, we sometimes had good drivers here. I remember one morning I was put into the light gig and taken to a house in Pulteney Street. Two gentlemen came out. The taller one came round to my head, looked at the bridle and the bit in my mouth, and moved the collar with his hand to see if it fitted comfortably.
+
+"Do you think this horse needs a curb?" he asked the hostler, who looked after the horses. A curb is a hard kind of bit.
+
+"Well," said the man, "I should say he would go just as well without it. He has an unusually good mouth, and though he has a fine spirit, he has no bad habits. But we generally find that people like the curb."
+
+"I don't like it," said the gentleman. "Be so good as to take it off, and fix the rein at the cheek. A comfortable mouth is a great thing on a long journey, is it not, old fellow?" he said, patting my neck.
+
+Then he took the reins, and they both got up. I can remember now how quietly he turned me round. Then, with a light touch of the rein and the whip, we were off.
+
+I arched my neck and set off at my best pace. I found that the man behind me knew how a good horse ought to be driven. It seemed like old times again, and made me feel quite happy.
+
+This gentleman liked me very much. After trying me several times with the saddle, he persuaded my master to sell me to a friend of his, who wanted a safe, pleasant horse for riding. And so in the summer I was sold to Mr. Barry.
+
+A Thief
+
+My new master was an unmarried man. He lived at Bath, and was very busy with his work. His doctor advised him to ride for exercise, and so he bought me. He hired a stable a short distance from his rooms, and employed a man named Filcher as groom, to look after me. My master knew very little about horses, but he treated me well, and I would have had a good and easy place if it had not been for something he did not know about. He ordered the best hay, with plenty of oats, crushed beans and bran, and fresh green plants if the man thought I needed them. I heard him give the order, so I knew there was plenty of good food, and I thought I was well off.

@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I (11/26)
+
+TEXT:
+"No doubt you would," said Merrylegs, "but I am not quite such a fool, if you will excuse me, as to anger our master or make James ashamed of me. Besides, those children are in my care when they are riding. I tell you, people trust me with them. Why, only the other day I heard our master say to Mrs. Blomefield, 'My dear madam, you need not be anxious about the children. My old Merrylegs will take as much care of them as you or I could. I assure you I would not sell that pony for any money, he is so perfectly good-tempered and trustworthy.' Do you think I am so ungrateful as to forget all the kind treatment I have had here for five years, and all the trust they place in me? Would I turn bad because a couple of ignorant boys treated me badly? No, no! You never had a good place where they were kind to you, so you don't know, and I'm sorry for you. But I can tell you that good places make good horses. I wouldn't upset our people for anything. I love them, I do," said Merrylegs. He gave a low "ho, ho, ho!" through his nose, as he used to do in the morning when he heard James's footstep at the door.
+
+"Besides," he went on, "if I started kicking, where would I be? Why, I would be sold at once, with no good name. I might find myself worked like a slave by a butcher's boy, or worked to death at some seaside place where no one cared for me, except to find out how fast I could go. Or I might be whipped along in some cart with three or four big men in it, going out for a wild Sunday, as I often saw in the place I lived in before I came here. No," he said, shaking his head, "I hope I shall never come to that."
+
+A Talk in the Orchard
+
+Ginger and I were not the usual tall kind of carriage horse. We had more racing blood in us. We stood about fifteen and a half hands high (a hand is about ten centimetres), so we were just as good for riding as for pulling a carriage. Our master used to say that he disliked any horse or man that could do only one thing. As he did not want to show off in London parks, he preferred a more active and useful kind of horse. As for us, our greatest pleasure was when we were saddled for a riding party, with the master on Ginger, the mistress on me, and the young ladies on Sir Oliver and Merrylegs. It was so cheerful to be trotting and galloping all together that it always put us in high spirits. I had the best of it, for I always carried the mistress. She weighed little, her voice was sweet, and her hand was so light on the rein that I was guided almost without feeling it.
+
+Oh, if people knew what a comfort a light hand is to horses, and how it keeps their mouths and tempers good, they surely would not pull and drag at the rein as they often do! Our mouths are very sensitive. Where bad or ignorant treatment has not damaged or hardened them, they feel the slightest movement of the driver's hand, and we know at once what is wanted of us. My mouth had never been damaged, and I believe that was why the mistress preferred me to Ginger, although Ginger certainly moved just as well. She often used to envy me. She said it was the fault of her breaking in, and of the cruel bit used in London, that her mouth was not as perfect as mine. Then old Sir Oliver would say, "There, there! Don't upset yourself. You have the greatest honour. A mare that can carry a tall man of our master's weight, with all your lively, springing movement, does not need to hang her head because she does not carry the lady. We horses must take things as they come, and always be contented and willing so long as we are kindly treated."
+
+I had often wondered why Sir Oliver had such a very short tail. It was really only six or seven inches long, with a bunch of hair hanging from it. On one of our holidays in the orchard I dared to ask him by what accident he had lost his tail.
+
+"Accident!" he said fiercely. "It was no accident! It was a cruel, shameful, cold-blooded act! When I was young I was taken to a place where these cruel things were done. I was tied up so tightly that I could not move, and then they came and cut off my long and beautiful tail, through the flesh and through the bone, and took it away."
+
+"How terrible!" I cried.
+
+"Terrible! Ah, it was terrible! But it was not only the pain, though that was awful and lasted a long time. It was not only the shame of having my best ornament taken from me, though that was bad. It was this: how could I ever brush the flies off my sides and my back legs any more? You who have tails just brush the flies off without thinking about it. You can't tell what torture it is to have them settle on you and sting and sting, and have nothing in the world to drive them off with. I tell you, it is a wrong and a loss that last a lifetime. But thank heaven, they don't do it now."
+
+"What did they do it for then?" said Ginger.

@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part II (11/14)
+
+TEXT:
+Then these cockneys, drivers from the town, do not start gently, as a gentleman would. They generally leave the stable yard at full speed. When they want to stop, they first whip us and then pull up so suddenly that we are nearly thrown onto our hind legs, and the bit, the metal bar in our mouths, cuts us. They call that stopping in style! And they turn corners as sharply as if the road had no right side or wrong side.
+
+I well remember one spring evening when Rory and I had been out for the day. (Rory was the horse that mostly went with me when a pair was ordered, and a good honest fellow he was.) We had our own driver, and as he was always considerate and gentle with us, we had a very pleasant day. We were coming home at a good speed, just as it was getting dark. Our road turned sharply to the left, but we were close to the hedge on our own side, with plenty of room to pass, so our driver did not slow us down.
+
+Near the corner, I heard a horse and two wheels coming fast down the hill towards us. The hedge was high, and I could see nothing, but the next moment we crashed into each other. Happily for me, I was on the side next to the hedge. Rory was on the left side of the pole that ran between us, and had nothing at all to protect him. The other driver was heading straight for the corner, and when he saw us he had no time to pull over to his own side. Rory took the whole shock. The gig, a light carriage, had long wooden bars called shafts at the front, and one ran right into his chest. He fell back with a cry that I shall never forget. The other horse was thrown onto his hind legs, and one shaft was broken. It turned out that he was from our own stables, with the high-wheeled gig that the young men liked so much.
+
+The driver was one of those careless, ignorant fellows who don't even know their own side of the road, or, if they know, don't care. And there was poor Rory, with his flesh torn open and the blood streaming down. They said that a blow a little more to one side would have killed him. That would have been a good thing for him, poor fellow.
+
+As it was, the wound took a long time to heal, and then he was sold to pull coal carts. Only horses know what that is like on those steep hills. I saw horses coming downhill there with a heavy two-wheeled cart behind them, on which no brake could be placed. Those sights make me sad even now.
+
+After Rory was injured, I often went in the carriage with a mare named Peggy, who stood in the stall next to mine. She was strong and well made, of a bright yellow-brown colour with beautiful spots, and a dark brown mane and tail. She did not come from a fine family of horses, but she was very pretty, sweet-tempered and willing. Still, an anxious look in her eye told me that she had some trouble. The first time we went out together, I thought she moved very oddly. She seemed partly to trot and partly to canter for three or four steps, and then she made a little jump forward.
+
+It was very unpleasant for any horse who pulled with her, and it made me quite restless. When we got home, I asked her why she went in that awkward way.
+
+"Ah," she said in a troubled manner, "I know I move very badly, but what can I do? It really is not my fault. It is just because my legs are so short. I stand nearly as high as you, but your legs are a good three inches longer above the knee than mine. So of course you can take a much longer step and go much faster. You see, I did not make myself. If I had, I would have long legs. All my troubles come from my short legs," said Peggy sadly.
+
+"But how can that be," I said, "when you are so strong and good-tempered and willing?"
+
+"Why, you see," she said, "men want to go so fast, and if a horse can't keep up with the others, it is nothing but whip, whip, whip, all the time. So I have had to keep up as I could, and have got into this ugly, uneven step. It was not always so. When I lived with my first master I always went at a good regular trot, but then he was not in such a hurry. He was a young clergyman in the country, and a good, kind master he was. He had two churches a long way apart, and a great deal of work, but he never scolded or whipped me for not going faster. He was very fond of me. I only wish I was with him now. But he had to leave and go to a large town, and then I was sold to a farmer.
+
+"Some farmers, you know, are excellent masters, but I think this one was a low sort of man. He cared nothing about good horses or good driving. He only cared about going fast. I went as fast as I could, but that was not enough, and he was always whipping me. So I got into this way of jumping forward to keep up. On market nights he used to stay very late at the inn, and then drive home at a gallop.

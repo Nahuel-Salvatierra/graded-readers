@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part II (9/14)
+
+TEXT:
+About a week after this Robert came into the field, slipped a halter over my head, and led me away by its rope. There was no proper goodbye with Ginger. We neighed to each other as I was led off, and she trotted anxiously along by the hedge, calling to me as long as she could hear my feet.
+
+On York's recommendation, I was bought by the master of the livery stables, a place where horses are kept for hire. I had to go by train, which was new to me and needed a good deal of courage the first time. But the puffing, the rushing, the whistling and, most of all, the shaking of the horse-box I stood in did me no real harm. When I found this out, I soon accepted it quietly.
+
+At the end of my journey I found myself in a fairly comfortable stable, where I was well looked after. These stables were not as airy and pleasant as those I had been used to. The floor of the stalls sloped instead of being level. My head was kept tied to the manger, the box that held my food, so I always had to stand on the slope, which was very tiring. Men do not seem to know yet that horses can do more work if they can stand comfortably and turn about. However, I was well fed and well cleaned, and on the whole I think our master took as much care of us as he could. He kept many horses and different kinds of carriages for hire. Sometimes his own men drove them. At other times the horse and carriage were hired by gentlemen or ladies who drove themselves.
+
+A Job Horse and His Drivers
+
+Until now I had always been driven by people who at least knew how to drive. But in this place I was going to experience all the different kinds of bad and ignorant driving that we horses suffer. I was a "job horse", and was hired out to all sorts of people. As I was good-tempered and gentle, I think I was given to the ignorant drivers more often than some of the other horses, because I could be trusted. It would take a long time to describe all the different ways in which I was driven, but I will mention a few of them.
+
+First, there were the tight-rein drivers. These men seemed to think that everything depended on holding the reins as hard as they could. They never stopped pulling on the horse's mouth, or gave him the least freedom of movement. They are always talking about "keeping the horse well in hand" and "holding a horse up", just as if a horse was not made to hold himself up.
+
+Some poor, worn-out horses, whose mouths have lost all feeling because of drivers just like these, may perhaps find some support in it. But a horse who can depend on his own legs, and who has a soft mouth and is easily guided, suffers from it, and it is also stupid.
+
+Then there are the loose-rein drivers, who let the reins lie on our backs while their own hands rest lazily on their knees. Of course, such gentlemen have no control over a horse if anything happens suddenly. If a horse jumps in fear or stumbles, they cannot help him or themselves until the harm is done. I myself had no objection to it, as I did not often jump or stumble, and had only depended on my driver for guidance and encouragement. Still, a horse likes to feel the rein a little when he goes downhill, and likes to know that his driver has not gone to sleep.
+
+Besides, careless driving gives a horse bad and often lazy habits. When he goes to a new owner, these have to be whipped out of him, with more or less pain and trouble. Squire Gordon always made us keep to our best paces and our best manners. He said that spoiling a horse and letting him get into bad habits was just as cruel as spoiling a child, and that both had to suffer for it afterwards.
+
+These drivers are also often careless in everything, and will pay attention to anything except their horses. One day I went out with one of them in a phaeton, a light open carriage. He had a lady and two children behind him. He shook the reins about as we started, and of course he gave me several cuts with the whip for no reason, though I was already well on my way. The road was being mended in many places, and even where the stones were not freshly laid there were a great many loose ones about. My driver was laughing and joking with the lady and the children, and talking about the country to the right and the left. But he never thought it necessary to watch his horse, or to drive on the smoothest parts of the road. So it easily happened that I got a stone in one of my front feet.

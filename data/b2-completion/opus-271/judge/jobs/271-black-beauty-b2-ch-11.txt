@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I (8/26)
+
+TEXT:
+"If I did not do exactly what Samson wanted, he would get annoyed, and make me run round on a long rein in the training field until he had tired me out. I think he drank a good deal, and I am quite sure that the more often he drank, the worse it was for me. One day he had worked me hard in every way he could, and when I lay down I was tired, miserable and angry. It all seemed so hard. The next morning he came for me early, and ran me round again for a long time. I had hardly had an hour's rest when he came again with a saddle and bridle and a new kind of bit.
+
+"I could never quite tell how it happened. He had only just got on my back in the training field when something I did made him angry, and he pulled hard on the rein. The new bit was very painful, and I suddenly stood up on my back legs. This angered him still more, and he began to whip me. I felt my whole spirit turn against him, and I began to kick and jump and rear up as I had never done before. We had a real fight. For a long time he stayed on and punished me cruelly with his whip and spurs, the sharp metal points on his boots. But I was now in a fury, and I did not care what he did, if only I could get him off. At last, after a terrible struggle, I threw him off backwards. I heard him fall heavily on the grass, and without looking behind me I galloped off to the other end of the field. There I turned and saw my enemy slowly get up and go into the stable.
+
+"I stood under an oak tree and watched, but no one came to catch me. Time went on, and the sun was very hot. Flies crowded round me and settled on my bleeding sides, where the spurs had dug in. I had not eaten since the early morning, but there was not enough grass in that field to feed a goose. I wanted to lie down, but the tight saddle was too uncomfortable, and there was not a drop of water to drink. The afternoon passed, and the sun got low. I saw the other colts led in, and I knew they were having a good meal.
+
+"At last, just as the sun went down, I saw the old master come out with a container of oats in his hand. He was a very fine old gentleman with quite white hair, but it was his voice that I would know among a thousand. It was neither high nor low, but full, clear and kind. When he gave orders, it was so steady and firm that everyone, both horses and men, knew that he expected to be obeyed. He came quietly along, now and then shaking the oats, and speaking cheerfully and gently to me: 'Come along, girl, come along, girl. Come along, come along.'
+
+"I stood still and let him come up. He held out the oats to me, and I began to eat without fear, because his voice took all my fear away. He stood by, stroking me while I ate, and when he saw the dried blood on my side he seemed very upset. 'Poor girl! It was a bad business, a bad business.' Then he quietly took the rein and led me to the stable. Just at the door stood Samson. I laid my ears back and snapped at him.
+
+"'Stand back,' said the master, 'and keep out of her way. You've done a bad day's work for this young mare.'
+
+"Samson said something in a low, angry voice about a vicious brute.
+
+"'Listen to me,' said his father. 'A bad-tempered man will never make a good-tempered horse. You've not learned your trade yet, Samson.'
+
+"Then he led me into my box, took off the saddle and bridle with his own hands, and tied me up. He called for a bucket of warm water and a sponge, and took off his coat. While the stableman held the bucket, he washed my sides for a good while, so gently that I was sure he knew how sore they were. 'Steady, my pretty one,' he said. 'Stand still, stand still.' His very voice did me good, and the washing was very comforting.
+
+"The skin was so broken at the corners of my mouth that I could not eat the hay, because the stiff stems hurt me. He looked closely at it, shook his head, and told the man to bring a good mash, a soft, wet food made of grain. How good that mash was, and so soft and healing to my mouth! He stood by all the time I was eating, stroking me and talking to the man. 'If a high-spirited creature like this can't be trained by fair means,' he said, 'she will never be good for anything.'
+
+"After that he often came to see me. When my mouth was healed, the other trainer, a man they called Job, went on training me. He was steady and thoughtful, and I soon learned what he wanted."
+
+Ginger's Story Continued
+
+The next time that Ginger and I were together in the field, she told me about her first place.

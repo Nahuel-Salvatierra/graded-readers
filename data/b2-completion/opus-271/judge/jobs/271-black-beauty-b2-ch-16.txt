@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I (13/26)
+
+TEXT:
+"I think," said Sir Oliver, "that blinkers, which stop us from seeing to the side, are dangerous at night. We horses can see much better in the dark than men can. Many accidents would never have happened if horses had been able to use their eyes fully. One dark night, some years ago, two horses were bringing back a hearse, a carriage for the dead. Near Farmer Sparrow's house, the pond is close to the road. The wheels went too near the edge, and the hearse fell in. Both horses were drowned, and the driver hardly escaped. Of course, after this accident a strong white rail was put up that could be easily seen. But if those horses had not been partly blinded, they would have kept away from the edge by themselves, and there would have been no accident. Before you came here, our master's carriage was overturned. People said that if the left lamp had not gone out, John would have seen the great hole that the road-makers had left. Perhaps he would. But if old Colin had not had blinkers on, he would have seen it, lamp or no lamp, because he was much too wise to run into danger. As it was, he was very badly hurt, the carriage was broken, and nobody knew how John escaped."
+
+"These men are so wise," said Ginger, curling her nostril. "They had better give orders that in future all foals should be born with their eyes in the middle of their foreheads, instead of at the side. They always think they can improve nature and mend what God has made."
+
+We were all becoming rather angry again, when Merrylegs held up his clever little face and said, "I'll tell you a secret. I believe John does not approve of blinkers. I heard him talking with master about it one day. The master said that if horses were used to them, it might be dangerous in some cases to stop using them. John said he thought it would be a good thing if all young horses were trained without blinkers, as they were in some foreign countries. So let us cheer up and run to the other end of the orchard. I believe the wind has blown down some apples, and we might as well eat them as the slugs."
+
+Nobody could resist Merrylegs, so we ended our long conversation. We soon felt happier, eating some very sweet apples which lay on the grass.
+
+Plain Speaking
+
+The longer I lived at Birtwick, the more proud and happy I felt to have such a home. Our master and mistress were respected and loved by all who knew them. They were good and kind to everybody and everything: not only men and women, but horses and donkeys, dogs and cats, cattle and birds. Every badly treated creature had a friend in them, and their servants behaved in the same way. If any of the village children were known to be cruel to an animal, they soon heard about it from the Hall.
+
+The squire, our master, and Farmer Grey had worked together for more than twenty years to stop the use of check-reins on cart-horses. A check-rein is a strap that forces a horse to hold its head high. In our area you seldom saw them. Sometimes our mistress met a horse pulling a heavy load with his head strained up. Then she would get out of the carriage and try to show the driver, in her sweet, serious voice, how foolish and cruel it was.
+
+I don't think any man could resist our mistress. I wish all ladies were like her. Our master, too, could sometimes be very severe. One morning, I remember, he was riding me toward home when we saw a powerful man driving toward us in a light pony carriage. He had a beautiful little brown pony, with slender legs and a fine, sensitive head and face. Just as he came to the park gates, the little thing turned toward them. Without a word of warning, the man pulled the pony's head round so hard and so suddenly that he nearly threw it down on its back legs. It recovered and was going on, when he began to whip it furiously. The pony jumped forward, but the strong, heavy hand held the pretty creature back with almost enough force to break its jaw, while the whip still cut into it. It was terrible to see, because I knew how that delicate little mouth hurt. But master gave me the word, and we were beside him in a second.
+
+"Sawyer," he cried in a stern voice, "is that pony made of flesh and blood?"
+
+"Flesh and blood and temper," said the man. "He's too fond of his own will, and that won't suit me." He spoke as if he was very angry. He was a builder who had often been to the park on business.
+
+"And do you think," said master sternly, "that treatment like this will make him fond of your will?"
+
+"He had no business to make that turn. His road was straight on!" said the man roughly.

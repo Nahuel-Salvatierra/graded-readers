@@ -1,0 +1,31 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part III (20/20)
+
+TEXT:
+"Oh, Harry, there never was anything so beautiful! Mrs. Fowler says we are all to go and live near her. There is an empty cottage that will just suit us, with a garden and a henhouse, and apple trees, and everything! Her coachman is going away in the spring, and then she will want father in his place. There are good families round there, where you can get work in the garden or the stable, or as a page-boy, a boy servant in uniform. And there's a good school for me. Mother keeps laughing and crying, and father does look so happy!"
+
+"That's really wonderful," said Harry, "and just the right thing, I should say. It will suit father and mother both. But I don't mean to be a page-boy with tight clothes and rows of buttons. I'll be a groom or a gardener."
+
+It was quickly decided that they should move to the country as soon as Jerry was well enough, and that the cab and horses should be sold as soon as possible.
+
+This was sad news for me, for I was not young now, and could not hope for a better life. Since I left Birtwick I had never been so happy as with my dear master Jerry. But three years of cab work, even in the best conditions, weaken a horse, and I felt that I was not as strong as I had been.
+
+Grant said at once that he would take Hotspur. There were men at the cab rank who would have bought me, but Jerry said I should not go to cab work again with just anybody. The governor promised to find me a place where I should be comfortable.
+
+The day came for going away. Jerry had not been allowed to go out yet, and I never saw him after that New Year's Eve. Polly and the children came to say goodbye to me. "Poor old Jack! Dear old Jack! I wish we could take you with us," she said. Then she laid her hand on my mane, put her face close to my neck and kissed me. Dolly was crying and kissed me too. Harry stroked me a great deal but said nothing, only he seemed very sad. And so I was led away to my new place.

@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I (20/26)
+
+TEXT:
+We got out as fast as we could into the wide, quiet market-place. The stars were shining, and except for the noise behind us, all was still. Master led the way to a large hotel on the other side. As soon as the hostler, who looked after the horses there, came out, master said, "James, I must now hurry to your mistress. I trust the horses entirely to you. Order whatever you need." Then he was gone. He did not run, but I never saw any man walk so fast.
+
+Before we got into our stalls there was a dreadful sound. It was the screams of those poor horses left burning to death in the stable. It was very terrible, and Ginger and I both felt very bad. We, however, were taken in and well looked after.
+
+The next morning the master came to see how we were and to speak to James. I did not hear much, because the hostler was rubbing me down. But I could see that James looked very happy, and I thought the master was proud of him. Our mistress had been so frightened in the night that the journey was put off till the afternoon, so James had the morning free. He went first to the inn to see about our harness and the carriage, and then to hear more about the fire. When he came back, we heard him tell the hostler about it. At first no one could guess how it had started. At last a man said he had seen Dick Towler go into the stable with a pipe in his mouth. Dick came out without it and went to the bar for another. Then the second hostler said he had asked Dick to go up the ladder for some hay, but to leave his pipe first. Dick said he had not taken the pipe with him, but no one believed him. I remembered our John Manly's rule, never to allow a pipe in the stable, and I thought it ought to be the rule everywhere.
+
+James said the roof and floor had all fallen in, and only the black walls were standing. The two poor horses that could not be got out were buried under the burnt roof beams and tiles.
+
+John Manly's Talk
+
+The rest of our journey was very easy, and a little after sunset we reached the house of my master's friend. We were taken into a clean, warm stable. A kind coachman made us very comfortable, and he seemed to have a high opinion of James when he heard about the fire.
+
+"One thing is quite clear, young man," he said. "Your horses know who they can trust. It is one of the hardest things in the world to get horses out of a stable when there is a fire or a flood. I don't know why they won't come out, but they won't. Not one in twenty."
+
+We stayed two or three days at this place and then returned home. All went well on the journey. We were glad to be in our own stable again, and John was just as glad to see us.
+
+Before he and James left us for the night, James said, "I wonder who is coming in my place."
+
+"Little Joe Green at the gate house," said John.
+
+"Little Joe Green! Why, he's a child!"
+
+"He is fourteen and a half," said John.
+
+"But he is such a little fellow!"
+
+"Yes, he is small, but he is quick and willing, and kind-hearted too. He wishes very much to come, and his father would like it. And I know the master would like to give him the chance. He said he would look for a bigger boy if I thought Joe was not suitable. But I said I was happy to try him for six weeks."
+
+"Six weeks!" said James. "Why, it will be six months before he can be of much use! It will make a lot of work for you, John."
+
+"Well," said John with a laugh, "work and I are very good friends. I have never been afraid of work yet."
+
+"You are a very good man," said James. "I hope I may one day be like you."

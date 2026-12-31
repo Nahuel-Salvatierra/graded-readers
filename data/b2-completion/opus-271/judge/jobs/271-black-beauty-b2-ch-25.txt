@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I (22/26)
+
+TEXT:
+One night, a few days after James had left, I had eaten my hay and was fast asleep in my straw. Suddenly the stable bell woke me, ringing very loudly. I heard the door of John's house open, and his feet running up to the hall. He was back again in no time. He unlocked the stable door and came in, calling out, "Wake up, Beauty! You must go well now, if ever you did." Almost before I could think, he had put the saddle on my back and the bridle on my head. He ran for his coat, and then took me at a quick trot to the hall door. The squire, our master, stood there with a lamp in his hand.
+
+"Now, John," he said, "ride for your life. That is, for your mistress' life. There is not a moment to lose. Give this note to Dr. White. Let your horse rest at the inn, and be back as soon as you can."
+
+John said, "Yes, sir," and was on my back in a minute. The gardener, who lived at the lodge by the gate, had heard the bell and had the gate open. Away we went through the park and the village, and down the hill till we came to the toll-gate, where travelers had to pay. John called very loudly and beat on the door. The man was soon out and threw open the gate.
+
+"Now," said John, "keep the gate open for the doctor. Here's the money." And off he went again.
+
+In front of us was a long piece of flat road by the river. John said to me, "Now, Beauty, do your best," and so I did. I needed no whip or spur, and for two miles I galloped as fast as I could. I don't believe that my old grandfather, who won the race at Newmarket, could have gone faster. When we came to the bridge, John slowed me a little and patted my neck. "Well done, Beauty! Good old fellow," he said. He would have let me go slower, but I was excited, and I was off again as fast as before. The air was frosty and the moon was bright. It was very pleasant. We came through a village, then through a dark wood, then uphill, then downhill. After eight miles we came to the town, and went through the streets into the market-place. Everybody was asleep, and the only noise was my feet on the stones. The church clock struck three as we stopped at Dr. White's door. John rang the bell twice, and then knocked at the door like thunder. A window was thrown open, and Dr. White, in his nightcap, put his head out and said, "What do you want?"
+
+"Mrs. Gordon is very ill, sir. Master wants you to go at once. He thinks she will die if you cannot get there. Here is a note."
+
+"Wait," he said, "I will come."
+
+He shut the window and was soon at the door.
+
+"The worst of it is," he said, "that my horse has been out all day and is quite tired out. My son has just been sent for, and he has taken the other. What can we do? Can I have your horse?"
+
+"He has galloped nearly all the way, sir, and I was to give him a rest here. But I think my master would not be against it, if you think it is right, sir."
+
+"All right," he said. "I will soon be ready."
+
+John stood by me and stroked my neck. I was very hot. The doctor came out with his riding whip.
+
+"You need not take that, sir," said John. "Black Beauty will go till he drops. Take care of him, sir, if you can. I should not like any harm to come to him."
+
+"No, no, John," said the doctor, "I hope not." And in a minute we had left John far behind.

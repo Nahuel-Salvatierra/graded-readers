@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I (14/26)
+
+TEXT:
+"You have often driven that pony up to my place," said master. "It only shows the creature's memory and intelligence. How did he know that you were not going there again? But that has little to do with it. I must say, Mr. Sawyer, that I have never had the pain of seeing a little pony treated in such an unmanly, brutal way. When you give way to such anger, you hurt your own character even more than you hurt your horse. And remember, we shall all be judged by what we do, whether we do it to people or to animals."
+
+Master rode me home slowly, and I could tell by his voice how much the thing had saddened him. He spoke just as freely to gentlemen of his own class as to those below him. Another day, when we were out, we met a Captain Langley, a friend of our master's. He was driving a splendid pair of gray horses in a kind of large open carriage. After a little conversation the captain said:
+
+"What do you think of my new team, Mr. Douglas? You are the judge of horses in this area, and I should like your opinion."
+
+The master moved me back a little, to get a good view of them. "They are an unusually handsome pair," he said, "and if they are as good as they look, you need not wish for anything better. But I see you still have that favorite plan of yours for troubling your horses and making them less powerful."
+
+"What do you mean?" said the other. "The check-reins, the straps that hold their heads high? Oh, yes! I know that's a favorite subject of yours. Well, the fact is, I like to see my horses hold their heads up."
+
+"So do I," said master, "as well as any man, but I don't like to see them held up. That takes away all the beauty of it. Now, you are a military man, Langley, and no doubt you like your regiment to look good on parade, with 'heads up' and all that. But nobody would praise your training much if all your men had their heads tied to a board! On parade it might only trouble and tire them. But what about an attack on the enemy, when they need to use every muscle freely and throw all their strength forward? They would have little chance of victory. It is just the same with horses. You upset their tempers and reduce their power. You will not let them throw their weight into their work, so they have to do too much with their joints and muscles, and of course that wears them out faster. Believe me, horses were meant to have their heads free, as free as men's are. If we followed common sense a little more, and fashion a good deal less, many things would be easier. Besides, you know as well as I do that if a horse makes a false step, he is much less able to recover if his head and neck are tied back. And now," said the master, laughing, "I have talked enough about my favorite subject. Can't you decide to support it too, captain? Your example would have a great effect."
+
+"I believe you are right in theory," said the other, "and what you said about the soldiers hit me rather hard. But, well, I'll think about it." And so they parted.
+
+A Stormy Day
+
+One day late in the autumn my master had to make a long journey on business. I was put into the dog-cart, a light open carriage with two wheels, and John went with his master. I always liked pulling the dog-cart. It was so light, and the high wheels ran along so pleasantly. There had been a great deal of rain, and now the wind was very strong and blew showers of dry leaves across the road. We went along happily till we came to the toll-bar, a gate where travelers paid, and the low wooden bridge. The river banks were rather high, and the bridge went straight across without rising. So when the river was full, the water came nearly up to the boards. But there were strong rails on each side, so people did not mind.
+
+The man at the gate said the river was rising fast, and he feared it would be a bad night. Many of the fields were under water, and in one low part of the road the water was halfway up to my knees. But the ground below was good, and master drove gently, so it did not matter.
+
+When we got to the town I had a good meal, of course. But the master's business took a long time, and we started for home rather late in the afternoon. The wind was much stronger, and the master told John that he had never been out in such a storm. I thought the same as we went along the edge of a wood. The great branches were moving like twigs, and the rushing sound was terrible.
+
+"I wish we were safely out of this wood," said my master.
+
+"Yes, sir," said John. "It would be rather awkward if one of these branches came down on us."

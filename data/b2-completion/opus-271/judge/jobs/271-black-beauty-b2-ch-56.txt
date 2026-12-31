@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part III (13/20)
+
+TEXT:
+One day our cab and many others were waiting outside one of the parks where music was playing, when a dirty old cab drove up beside ours. The horse was a worn-out old chestnut (red-brown) mare. Her coat was badly kept and her bones showed through it. Her knees were bent forward, and her front legs were very unsteady. I had been eating some hay, and the wind blew a little of it that way. The poor creature put out her long thin neck and picked it up, and then turned and looked about for more. I could not help noticing the hopeless look in her dull eyes. I was wondering where I had seen her before, when she looked straight at me and said, "Black Beauty, is that you?"
+
+It was Ginger! But how changed she was! Her beautifully curved and shining neck was now straight and thin, and had lost its shape. Her straight, fine legs were swollen, and hard work had pushed the joints out of shape. Her face, which was once so full of spirit and life, was now full of suffering. I could tell by the way her sides moved, and by her frequent cough, how badly she was breathing.
+
+Our drivers were standing together a little way off, so I moved a step or two closer to her for a little quiet talk. It was a sad story that she had to tell.
+
+After twelve months' rest at Earlshall, she was thought fit for work again, and was sold to a gentleman. For a little while she got on very well, but after a longer gallop than usual the old injury returned. She was rested and treated, and then sold again. In this way she changed owners several times, and each place was worse.
+
+"And so at last," said she, "I was bought by a man who keeps a number of cabs and horses, and rents them out. You look well off, and I am glad of it, but I could not tell you what my life has been. When they found out my weakness, they said I was not worth what they had paid, and that I must go into one of the cheap cabs, and just be used up. That is what they are doing, whipping me and working me without one thought of what I suffer. They paid for me, and must get the money back, they say. The man who rents me now pays the owner a lot every day, and so he has to get it out of me too. And so it goes on, week after week, with never a Sunday rest."
+
+I said, "You used to defend yourself if you were badly treated."
+
+"Ah!" she said. "I did once, but it's no use. Men are strongest, and if they are cruel and have no feeling, there is nothing that we can do but just bear it, bear it on and on to the end. I wish the end had come. I wish I was dead. I have seen dead horses, and I am sure they do not suffer pain. I hope I may drop down dead at my work, and not be sent away to be killed for my meat and skin."
+
+I was very much troubled, and I put my nose up to hers, but I could say nothing to comfort her. I think she was pleased to see me, for she said, "You are the only friend I ever had."
+
+Just then her driver came up. He pulled hard at her mouth, backed her out of the line and drove off, leaving me very sad indeed.
+
+A short time after this, a cart with a dead horse in it passed our cab stand. The head hung out of the back of the cart, and blood was slowly dropping from the lifeless tongue. And the sunken eyes! But I can't speak of them. The sight was too terrible. It was a chestnut horse with a long, thin neck. I saw a white line down the forehead. I believe it was Ginger. I hoped it was, for then her troubles would be over. Oh! If men were kinder, they would shoot us before we came to such misery.
+
+The Butcher
+
+I saw a great deal of trouble among the horses in London, and a little common sense might have prevented much of it. We horses do not mind hard work if we are treated reasonably. I am sure that many horses driven by quite poor men have a happier life than I had when I used to pull the Countess of W----'s carriage, with my silver-decorated harness and rich food.
+
+It often hurt me deeply to see how the little ponies were treated. They struggled with heavy loads, or could hardly stand under some cruel boy's blows. Once I saw a little grey pony with a thick mane and a pretty head. He was so much like Merrylegs that if I had not been in harness, I should have called to him. He was doing his best to pull a heavy cart, while a strong, rough boy was hitting him under the belly with his whip and pulling cruelly at his little mouth. Could it be Merrylegs? It was just like him. But Mr. Blomefield was never to sell him, and I think he would not do it. Still, this pony may have been quite as good a little fellow, with as happy a home when he was young.

@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part II (8/14)
+
+TEXT:
+The next day the farrier, the man who shoes horses and treats their injuries, examined my wounds. He hoped the joint was not injured. In that case I would still be able to work, but I would never lose the marks. I believe they did their best, but it was a long and painful cure. Bad flesh, called proud flesh, grew in my knees and was burned out with a strong chemical. When my knees had healed at last, they put a burning liquid over the front of both to bring all the hair off. They had some reason for this, and I suppose it was all right.
+
+Smith's death had been very sudden, and no one had seen it, so there was an inquest, an official inquiry into the death. The landlord of the White Lion, the hostler, who looked after the horses there, and several other people said that Smith was drunk when he left the inn. The keeper of the toll-gate, where travellers paid to use the road, said that he rode through at a hard gallop. My shoe was picked up among the stones. So the case was quite plain, and I was cleared of all blame.
+
+Everybody pitied Susan. She was nearly out of her mind. She kept saying over and over again, "Oh! He was so good, so good! It was all that cursed drink. Why will they sell that cursed drink? Oh Reuben, Reuben!" She went on like this until after he was buried. Then, as she had no home or relations, she and her six little children had to leave the pleasant home by the oak trees once more, and go into the great gloomy Union House, where the poor were sent.
+
+Ruined and Going Downhill
+
+As soon as my knees had healed enough, I was put alone into a small meadow for a month or two. I enjoyed the freedom and the sweet grass, but I was so used to company that I felt very lonely. Ginger and I had become close friends, and now I missed her very much. I often neighed when I heard horses' feet passing in the road, but I seldom got an answer.
+
+Then one morning the gate was opened, and who should come in but dear old Ginger! The man slipped off the straps that he had led her by, and left her there. With a joyful cry I trotted up to her. We were both glad to meet, but I soon found that she was not there for our pleasure. Her story would be too long to tell, but in the end she had been ruined by hard riding, and was now sent there to see what rest would do.
+
+Lord George was young and would not listen to warnings. He was a hard rider, and went hunting whenever he could, without any care for his horse. Soon after I left there was a steeplechase, a race with jumps, and he was determined to ride in it. The groom told him that Ginger was a little strained and not fit for it. He did not believe it, and on the day he urged her to keep up with the leaders. With her high spirit, she used all her strength and came in with the first three. But her breathing was damaged, and as he was too heavy for her, her back was strained too.
+
+"And so," she said, "here we are, ruined in the best years of our youth and strength, you by a drunkard, and I by a fool. It is very hard."
+
+We both felt that we were not what we had been, but that did not spoil our pleasure in each other's company. We did not gallop about as before, but we fed and lay down together, and stood for hours under a shady lime tree with our heads close together. So we passed our time until the family returned from town.
+
+One day the earl came into the meadow with York. Seeing who it was, we stood still under our tree and let them come up to us. They examined us carefully, and the earl seemed very annoyed.
+
+"There is three hundred pounds thrown away for no use at all," he said. "But I care most that these were my old friend's horses. He thought they would find a good home with me, and they are ruined. The mare shall have twelve months of rest in the field, and we shall see what that does for her. But the black one must be sold. It is a great pity, but I could not have knees like these in my stables."
+
+"No, my lord, of course not," said York, "but he might get a place where appearance does not matter much, and still be well treated. I know a man in Bath, the master of some livery stables, where horses are kept for hire. He often wants a good horse at a low price, and I know he looks after his horses well. The inquest cleared the horse's character, and your lordship's recommendation, or mine, would be enough to support him."
+
+"You had better write to him, York. I care more about the place than about the money he would bring."
+
+After this they left us.
+
+"They'll soon take you away," said Ginger, "and I shall lose the only friend I have. Most likely we shall never see each other again. It's a hard world!"
