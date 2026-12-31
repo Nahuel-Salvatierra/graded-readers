@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XII: TO SAVE DUSAR (4/4)
+
+TEXT:
+"Everything you have threatened would be better than you," she said.
+
+Then she turned her back on him and went to stand once more before the east window, looking with sad eyes toward distant Ptarth.
+
+Astok turned and left the room. He soon came back with food and drink.
+
+"Here," he said, "is enough to keep you alive until I return. The next person to enter this room will be your executioner. Pray to your ancestors, Thuvia of Ptarth, for within a few days you will be with them."
+
+Then he was gone.
+
+Half an hour later he was questioning a high officer in the navy of Dusar.
+
+"Where did Vas Kor go?" he asked. "He is not at his palace."
+
+"South, to the great waterway that runs along the edge of Torquas," replied the other. "His son, Hal Vas, is Dwar of the Road there, and Vas Kor has gone to find new soldiers among the farm workers."
+
+"Good," said Astok, and half an hour later he was rising above Dusar in his fastest ship.

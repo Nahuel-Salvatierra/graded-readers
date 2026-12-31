@@ -1,0 +1,67 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IX: THE BATTLE IN THE PLAIN (3/4)
+
+TEXT:
+They saw Jav's forces grow in the same way, until all around them was a sea of fighting, cursing warriors, and the dead lay in heaps about the field.
+
+Jav and Tario seemed to have forgotten everything except the struggling bowmen, who moved back and forth and filled the broad field between the forest and the city.
+
+The wood was close behind Thuvia and Carthoris. Carthoris looked quickly toward Jav.
+
+"Come!" he whispered to the girl. "Let them fight their empty battle. Clearly, neither has the power to harm the other. They are like two people in an argument, throwing words at each other. While they are busy, we should use our energy to look for the passage through the cliffs to the plain beyond."
+
+As he spoke, Jav turned from the battle for a moment and heard his words. He saw the girl move to go with the man from Helium. A cunning look came into the Lotharian's eyes.
+
+The feeling behind that look had been deep in his heart since he first saw Thuvia of Ptarth. However, he had not recognized it until now, when she seemed about to pass out of his life.
+
+For a moment he fixed his mind on Carthoris and the girl.
+
+Carthoris saw Thuvia of Ptarth step forward and hold out her hand. He was surprised that she was suddenly so gentle with him, and his heart was full as he closed his fingers around hers. Together they turned away from forgotten Lothar, into the woods, and walked toward the distant mountains.
+
+Thuvia, however, had experienced something different. As the Lotharian turned toward them, she was surprised to hear Carthoris suddenly speak of a new plan.
+
+"Stay here with Jav," she heard him say, "while I go to search for the passage through the cliffs."
+
+She stepped back in surprise and disappointment, for she knew of no reason why she should not go with him. Certainly she would have been safer with him than left here alone with the Lotharian.
+
+And Jav watched the two and smiled his cunning smile.
+
+When Carthoris had disappeared into the wood, Thuvia sat down on the scarlet grass. Without much interest, she watched the bowmen's struggle, which seemed to have no end.
+
+The long afternoon passed slowly toward darkness, and still the imaginary armies charged and retreated. The sun was about to set when Tario began to withdraw his troops slowly toward the city.
+
+Jav clearly approved of this plan to stop the fighting for the night. He made his forces form orderly utans, companies of a hundred men, and march just inside the edge of the wood. There they were soon busy preparing their evening meal and spreading out their sleeping silks and furs.
+
+Thuvia could hardly hide a smile as she noticed how carefully Jav's imaginary men attended to every small detail, just as if they had been real flesh and blood.
+
+Guards were placed between the camp and the city. Officers walked here and there with a clank of metal, giving orders and making sure that they were properly carried out.
+
+Thuvia turned toward Jav.
+
+"Why do you control your creatures with such care," she asked, "when Tario knows as well as you do that they exist only in your brain? Why not simply let them disappear into thin air until you need their useless service again?"
+
+"You do not understand them," replied Jav. "While they exist, they are real. I only call them into being and, in a way, direct their general actions. But after that, until I make them disappear, they are as real as you or I. Their officers command them, under my guidance. I am the general, that is all. And the effect on the enemy's mind is far greater than if I treated them as mere empty fancies.
+
+"Besides," continued the Lotharian, "there is always a hope, which for us is almost a belief. We hope that some day these creations will become truly real, and that some of them will remain after we have made the others disappear. In that way we would have discovered how to keep our dying race alive.
+
+"Some people claim that they have already done this. It is generally thought that the etherealists have quite a few permanent creations among them. It is even said that Tario is one, but that cannot be, for he existed before we had discovered everything that suggestion can do.
+
+"Others among us insist that none of us is real. They say that if we had been material, we could not have lived all these ages without material food and water. Although I am a realist, I rather lean toward this belief myself.
+
+"It seems to have a sensible basis. Our ancient ancestors, it is believed, developed wonderful powers of mind before they died out. Some of the stronger minds among them lived on after the death of their bodies. We, then, are only the deathless minds of people who died long ago.

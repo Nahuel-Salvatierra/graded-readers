@@ -1,0 +1,79 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIII: TURJUN, THE PANTHAN (3/5)
+
+TEXT:
+"You do not love her," Vas Kor said.
+
+"But I love my life, though I am only a lesser noble," he finished, in a voice full of meaning.
+
+"You shall be a greater noble, a noble of the first rank!" exclaimed Astok.
+
+"I want to be a jed," said Vas Kor directly. A jed was a king.
+
+Astok hesitated.
+
+"A jed must die before there can be another jed," he pleaded.
+
+"Jeds have died before," snapped Vas Kor. "It would surely not be difficult for you to find a jed you do not love, Astok. There are many who do not love you."
+
+Vas Kor was already beginning to take advantage of his power over the young prince. Astok was quick to notice this small change in his lieutenant. A clever plan entered his weak and wicked brain.
+
+"As you say, Vas Kor!" he exclaimed. "You shall be a jed when the thing is done." And then he thought to himself: "Nor will it then be difficult for me to find a jed I do not love."
+
+"When shall we return to Dusar?" asked the noble.
+
+"At once," replied Astok. "Let us leave now. Is there anything to keep you here?"
+
+"I had intended to sail tomorrow. On the way back to Dusar I was going to pick up any recruits that the various Dwars of the Roads, the captains there, had collected for me."
+
+"Let the recruits wait," said Astok. "Or, better still, come to Dusar on the Thuria, and leave the Kalksus to follow and pick them up."
+
+"Yes," agreed Vas Kor, "that is the better plan. Come, I am ready." And he rose to go with Astok to the prince's flier.
+
+The listener at the air opening got to his feet slowly, like an old man. His face was tight with pain and very white beneath the light copper of his skin. She was to die! And he was helpless to prevent it. He did not even know where she was imprisoned.
+
+The two men were coming up from the cabin to the deck. Turjun, the panthan, crept close to the stairway, and his fingers closed tightly on the handle of his dagger. Could he kill them both before he was overpowered? He smiled. In his present state of mind he could kill a whole utan, a hundred of her enemies.
+
+They were almost beside him now. Astok was speaking.
+
+"Bring a couple of your men along, Vas Kor," he said. "We left so quickly that we do not have enough men on the Thuria."
+
+The panthan's fingers dropped from the dagger. His quick mind had seen a chance to help Thuvia of Ptarth. He might be chosen to go with the assassins. Once he had learned where the captive was, he could kill Astok and Vas Kor as easily as now. If he killed them before he knew where Thuvia was hidden, he would simply leave her to die at the hands of others. Sooner or later Nutus would learn where she was, and Nutus, Jeddak of Dusar, could not afford to let her live.
+
+Turjun stood in Vas Kor's path so that he would not be missed. The noble woke the men sleeping on the deck, but the strange panthan whom he had recruited that same day always found a way to stay in front of him.
+
+Vas Kor turned to his lieutenant and gave him orders to bring the Kalksus to Dusar and to collect the recruits. Then he made a sign to two warriors who stood close behind this officer.
+
+"You two come with us to the Thuria," he said, "and take your orders from her dwar."
+
+It was dark on the deck of the Kalksus, so Vas Kor could not see clearly the faces of the two he chose. But that did not matter, for they were only common warriors who would help with the ordinary duties on a flier, and fight if necessary.
+
+One of the two was Kar Komak, the bowman. The other was not Carthoris.
+
+The Heliumite was mad with disappointment. He pulled out his dagger, but Astok had already left the deck of the Kalksus. If he killed Vas Kor, the Dusarian warriors who now crowded the deck would kill him before he could catch Astok. While either of the two was alive, Thuvia was in as much danger as if both lived. It must be both!
+
+As Vas Kor climbed down to the ground, Carthoris boldly followed him. No one tried to stop him, probably because they thought he was one of the group.
+
+After him came Kar Komak and the Dusarian warrior who had been chosen for duty on the Thuria. Carthoris walked close to the left side of the Dusarian. Now they came to the deep shadow under the side of the Thuria. It was so dark there that they had to feel for the ladder with their hands.
+
+Kar Komak went up before the Dusarian. The latter reached up for the swinging ladder, and as he did so, fingers like steel closed on his throat and a steel blade went through the very centre of his heart.
+
+Turjun, the panthan, was the last to climb over the rail of the Thuria, and he pulled the rope ladder in after him.
+
+A moment later the flier was rising rapidly, heading for the north.

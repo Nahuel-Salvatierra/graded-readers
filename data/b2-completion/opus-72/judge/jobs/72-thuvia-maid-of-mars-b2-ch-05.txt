@@ -1,0 +1,23 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter I: CARTHORIS AND THUVIA (5/5)
+
+TEXT:
+The servant took the key and looked at it with sharp, clever eyes. As he was about to return it to Carthoris, he dropped it on the marble floor. Turning to look for it, he put his sandal right on top of the shining object. For a moment he pressed all his weight on the foot that covered the key. Then he stepped back, cried out as if pleased to have found it, bent down, and returned it to Carthoris. After that he went back to his place behind the nobles and was forgotten.
+
+A moment later Carthoris had said goodbye to Thuvan Dihn and his nobles. With lights twinkling, he rose into the starry emptiness of the Martian night.

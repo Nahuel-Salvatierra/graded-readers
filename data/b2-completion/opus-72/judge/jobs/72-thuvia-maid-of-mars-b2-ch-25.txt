@@ -1,0 +1,87 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VI: THE JEDDAK OF LOTHAR (3/4)
+
+TEXT:
+Carthoris and Thuvia looked where he was pointing. There, marching bravely in the sunlight, a great army of bowmen was coming toward them.
+
+"Ah!" exclaimed Thuvia. "They have returned through another gate. Or perhaps these are the troops who stayed to defend the city?"
+
+Again the man smiled his strange smile.
+
+"There are no soldiers in Lothar," he said. "Look!"
+
+Both Carthoris and Thuvia had turned toward him while he spoke. Now, as they turned back toward the advancing soldiers, their eyes opened wide in astonishment. The broad avenue before them was as empty as a tomb.
+
+"And those who marched out against the hordes today?" whispered Carthoris. "Were they unreal too?"
+
+The man nodded.
+
+"But their arrows killed the green warriors," insisted Thuvia.
+
+"Let us go before Tario," replied the Lotharian. "He will tell you what he thinks it best for you to know. I might tell you too much."
+
+"Who is Tario?" asked Carthoris.
+
+"Jeddak of Lothar," replied the guide, meaning its emperor. He led them up the broad avenue where, only a moment before, they had seen the phantom army marching.
+
+For half an hour they walked along lovely avenues, between the most splendid buildings that the two had ever seen. There were few people about. Carthoris could not help noticing how deserted the great city looked.
+
+At last they came to the royal palace. Carthoris saw it from a distance and guessed what the magnificent building was. He was surprised that even here there was so little sign of activity and life.
+
+Not a single guard could be seen before the great entrance gate. He could see into the gardens beyond, but there was no sign there of the crowds that fill the royal grounds of the red jeddaks.
+
+"Here," said their guide, "is the palace of Tario."
+
+As he spoke, Carthoris looked at the wonderful palace again. With a cry of surprise he rubbed his eyes and looked once more. No! He could not be mistaken. Before the huge gate stood about twenty guards. Inside, rows of bowmen stood on both sides of the avenue leading to the main building. All over the gardens, officers and soldiers were moving quickly here and there, as though busy with their duties.
+
+What kind of people were these, who could create an army out of thin air? He glanced toward Thuvia. She, too, had clearly seen the change.
+
+She trembled a little and pressed closer to him.
+
+"What do you think it means?" she whispered. "It is very strange and frightening."
+
+"I cannot explain it," replied Carthoris, "unless we have gone mad."
+
+Carthoris turned quickly toward the Lotharian, who was smiling broadly.
+
+"I thought you just said that there were no soldiers in Lothar," said the man from Helium, pointing toward the guards. "What are these?"
+
+"Ask Tario," replied the other. "We shall soon be before him."
+
+It was not long before they entered a large room with a high ceiling. At one end of it a man lay back on a rich couch, which stood on a high platform.
+
+As the three came near, the man turned his dreamy eyes sleepily toward them. Twenty feet from the platform their guide stopped. He whispered to Thuvia and Carthoris to do as he did, and threw himself flat on the floor. Then he rose to his hands and knees and began to crawl toward the foot of the throne. He swung his head from side to side and moved his body like a dog coming to its master.
+
+Thuvia glanced quickly toward Carthoris. He was standing straight, with his head held high and his arms folded across his broad chest. There was a proud smile on his lips.
+
+The man on the platform was watching him closely, and Carthoris of Helium was looking straight into the other's face.
+
+"Who are these, Jav?" the man asked the one who was crawling on his belly along the floor.
+
+"O Tario, most glorious Jeddak," replied Jav, "these are strangers who came with the hordes of Torquas to our gates. They say that they were prisoners of the green men. They tell strange stories of cities far beyond Lothar."
+
+"Rise, Jav," commanded Tario, "and ask these two why they do not show Tario the respect that he should receive."
+
+Jav rose and faced the strangers. When he saw that they were still standing, his face changed colour with rage. He jumped toward them.
+
+"Creatures!" he screamed. "Down! Down on your bellies before the last of the jeddaks of Barsoom!"
+
+On Barsoom, or Mars, the ad is the basic unit of length. It is the equivalent of an Earthly foot and measures about 11.694 Earth inches. As in the past, I have usually changed Barsoomian units of time, distance and so on into Earthly ones, because Earth readers understand them more easily. More studious readers may like to know the Martian table of length, so I give it here:
+
+10 sofads = 1 ad. 200 ads = 1 haad. 100 haads = 1 karad. 360 karads = 1 circumference of Mars at the equator, the full distance around the planet.

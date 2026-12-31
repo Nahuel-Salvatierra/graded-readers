@@ -1,0 +1,85 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VIII: THE HALL OF DOOM (3/4)
+
+TEXT:
+The blood of John Carter of Virginia and Dejah Thoris of Helium flowed in Carthoris, and firm authority suited him well. He took Thuvia's hand, turned back across the hall and walked quickly toward the great doorway. Through it, earlier in the day, Jav had brought them before the jeddak, the emperor of the city.
+
+They had almost reached the door when a figure rushed into the room through another entrance. It was Jav. He, too, understood the scene at a glance.
+
+Carthoris turned to face him, his sword ready in his hand and his large body protecting the slender girl.
+
+"Come, Jav of Lothar!" he cried. "Let us settle this at once, for only one of us may leave this room alive with Thuvia of Ptarth." Then he saw that the man wore no sword. "Bring on your bowmen, then," he exclaimed, "or come with us as my prisoner until we have safely passed the outer gates of your ghostly city."
+
+"You have killed Tario!" exclaimed Jav, ignoring the challenge. "You have killed Tario! I see his blood upon the floor. Real blood, real death! So Tario was, after all, as real as I am. Yet he was an etherealist, and he refused to create food with his mind. Can it be that they are right? Well, we are right, too. And for all these ages we have been quarrelling, each side saying that the other was wrong!
+
+"However, he is dead now, and I am glad of that. Now Jav shall have what belongs to him. Now Jav shall be Jeddak of Lothar!"
+
+As he finished, Tario opened his eyes and quickly sat up.
+
+"Traitor! Murderer!" he screamed, and then, "Kadar! Kadar!" which is the Martian word for guard.
+
+Jav turned a sickly white. He fell on his belly and crawled toward Tario.
+
+"Oh, my Jeddak, my Jeddak!" he whimpered. "Jav had no part in this. I, your faithful Jav, entered the room only this moment. I found you lying on the floor and these two strangers about to leave. I do not know how it happened. Believe me, most glorious Jeddak!"
+
+"Stop, you villain!" cried Tario. "I heard your words: 'However, he is dead now, and I am glad of that. Now Jav shall have what belongs to him. Now Jav shall be Jeddak of Lothar.'
+
+"At last, traitor, I have found you out. Your own words have condemned you, just as surely as the acts of these red creatures have decided their fate. Unless..." He paused. "Unless the woman..."
+
+But he got no further. Carthoris guessed what he was going to say. Before Tario could speak the words, Carthoris jumped forward and struck him across the mouth with his open hand.
+
+Tario was wild with rage and shame.
+
+"If you insult the Princess of Ptarth again," warned the man from Helium, "I shall forget that you wear no sword. I cannot control my sword hand for ever."
+
+Tario moved back toward the little doorways behind the throne platform. He tried to speak, but his face was twisting so horribly that for several minutes he could not say a word. At last he managed it.
+
+"Die!" he shrieked. "Die!" Then he turned toward the exit behind him.
+
+Jav leaped forward, screaming in terror.
+
+"Have pity, Tario! Have pity! Remember the long ages that I have served you faithfully. Remember all that I have done for Lothar. Do not condemn me now to that hideous death. Save me! Save me!"
+
+But Tario only gave a cruel laugh and continued to back toward the curtains that hid the little doorway.
+
+Jav turned toward Carthoris.
+
+"Stop him!" he screamed. "Stop him! If you love life, do not let him leave this room!" As he spoke, he leaped after his jeddak.
+
+Carthoris did the same, but the "last of the jeddaks of Mars" was too quick for them. When they reached the curtain behind which he had disappeared, they found a heavy stone door blocking their way.
+
+Jav sank to the floor, shaking with terror.
+
+"Come, man!" cried Carthoris. "We are not dead yet. Let us hurry to the avenues and try to leave the city. While we live, we can still try to control our fate. What use is it to lie there like a coward? Be a man!"
+
+But Jav only shook his head.
+
+"Did you not hear him call the guards?" he moaned. "Ah, if only we could have stopped him! Then there might have been hope, but he was too quick for us."
+
+"Well, well," exclaimed Carthoris impatiently. "What if he did call the guards? There will be time enough to worry about that after they come. At present, I see no sign that they are in any great hurry to obey their jeddak."
+
+Jav shook his head sadly.
+
+"You do not understand," he said. "The guards have already come, and gone. They have done their work and we are lost. Look at the exits."
+
+Carthoris and Thuvia looked at the several doorways in the walls of the great room. Each was tightly closed by a huge stone door.
+
+"Well?" asked Carthoris.
+
+"We are to die the death," whispered Jav faintly.

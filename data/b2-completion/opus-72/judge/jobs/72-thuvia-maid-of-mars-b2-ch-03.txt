@@ -1,0 +1,75 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter I: CARTHORIS AND THUVIA (3/5)
+
+TEXT:
+"Thuvia of Ptarth, I love you!" cried the young warrior. "Tell me that it does not offend you."
+
+She shook her head sadly. "The love of Carthoris of Helium," she said simply, "could only be an honour to any woman. But you must not speak, my friend, of giving me something that I may not return."
+
+The young man got slowly to his feet, his eyes wide with astonishment. It had never occurred to the Prince of Helium that Thuvia of Ptarth might love another man.
+
+"But at Kadabra!" he exclaimed. "And later here at your father's court, what did you do, Thuvia of Ptarth, that might have warned me that you could not return my love?"
+
+"And what did I do, Carthoris of Helium," she answered, "that might lead you to believe that I did return it?"
+
+He paused in thought, and then shook his head. "Nothing, Thuvia, that is true. Yet I could have sworn you loved me. Indeed, you knew well that my love for you has been close to worship."
+
+"And how might I know it, Carthoris?" she asked innocently. "Did you ever tell me so? Have words of love for me ever fallen from your lips before?"
+
+"But you must have known it!" he exclaimed. "I am like my father, foolish in matters of the heart and clumsy with women. Yet the jewels on these royal garden paths, the trees, the flowers, the grass, all must have read my love. It has filled my heart since my eyes first saw your perfect face and form. So how could you alone have been blind to it?"
+
+"Do the girls of Helium court their men?" asked Thuvia.
+
+"You are playing with me!" exclaimed Carthoris. "Say that you are only playing, and that after all you love me, Thuvia!"
+
+"I cannot tell you that, Carthoris, for I am promised to another."
+
+Her tone was level, but was there not a hint of endless sadness within it? Who can say?
+
+"Promised to another?" Carthoris could hardly breathe the words. His face went almost white. Then he raised his head, as was right for a man who carried the blood of the overlord of a world.
+
+"Carthoris of Helium wishes you every happiness with the man of your choice," he said. "With—" and then he hesitated, waiting for her to give the name.
+
+"Kulan Tith, Jeddak of Kaol," she replied. "My father's friend and Ptarth's most powerful ally."
+
+The young man looked at her closely for a moment before he spoke again.
+
+"You love him, Thuvia of Ptarth?" he asked.
+
+"I am promised to him," she replied simply.
+
+He did not press her. "He is of Barsoom's noblest blood and one of its mightiest fighters," Carthoris said thoughtfully. "He is my father's friend and mine. I wish it had been someone else!" he muttered almost savagely. The girl's face was like a mask that hid her thoughts. It showed only a little shadow of sadness, which might have been for Carthoris, for herself, or for them both.
+
+Carthoris of Helium noticed it, but he did not ask. He was loyal to Kulan Tith as John Carter of Virginia, whose blood he shared, was loyal to a friend, and no loyalty could be greater than that.
+
+He raised a jewelled piece of the girl's magnificent clothing to his lips.
+
+"To the honour and happiness of Kulan Tith, and to the priceless jewel that has been given to him," he said. His voice was rough with feeling, but it sounded truly sincere. "I told you that I loved you, Thuvia, before I knew that you were promised to another. I may not tell you again, but I am glad that you know it, for there is no dishonour in it to you, to Kulan Tith or to myself. My love is so great that it can include Kulan Tith as well, if you love him." There was almost a question in the statement.
+
+"I am promised to him," she replied.
+
+Carthoris moved slowly backward. He laid one hand on his heart and the other on the handle of his long-sword.
+
+"These are yours, always," he said. A moment later he had entered the palace and was gone from the girl's sight.
+
+If he had returned at once, he would have found her lying face down on the stone bench, her face buried in her arms. Was she weeping? There was no one to see.
+
+Carthoris of Helium had come to the court of his father's friend that day without any announcement. He had come alone in a small flier, sure of the same welcome that always awaited him at Ptarth. As there had been no formality in his arrival, there was no need of formality in his departure.
+
+To Thuvan Dihn he explained that he had only been testing an invention of his own, which was fitted to his flier. It was a clever improvement of the ordinary Martian air compass. Once set for a destination, it stays fixed on that point. The pilot only has to keep the front of the vessel in the direction of the needle to reach any place on Barsoom by the shortest route.

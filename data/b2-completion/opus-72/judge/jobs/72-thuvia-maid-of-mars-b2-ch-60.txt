@@ -1,0 +1,65 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIV: KULAN TITH’S SACRIFICE (4/5)
+
+TEXT:
+"Prepare to board us."
+
+A shout rose from the deck of the Kaolian warship. Carthoris, who had now returned from the cabin, smiled sadly. He was about to save from death the man who stood between himself and the woman he loved.
+
+"Take the left bow gun, Kar Komak," he called to the bowman, and he himself stepped to the gun on the right.
+
+They could now feel the sharp shock as the green warriors' explosive bullets hit the armoured sides of the strong Thuria.
+
+There was little hope at best. At any moment the tanks of repulsive rays, which kept the ship in the air, might be pierced. The men on the Kaolian ship were fighting with new hope. In the bow stood Kulan Tith, a brave figure beside his brave warriors, beating back the fierce green men.
+
+The Thuria came low above the other craft. The Kaolians were lining up under their officers, ready to board. Then the rifles of the green warriors suddenly poured a storm of death and destruction into the side of the brave flier.
+
+Like a wounded bird she dived toward the ground, swinging wildly from side to side. Thuvia turned the bow upward to try to prevent the disaster, but she only managed to make the shock less violent as the flier struck the ground beside the Kaolian ship.
+
+When the green men saw only two warriors and a woman on the deck of the Thuria, a savage shout of triumph rose from their ranks. The Kaolians answered with a groan.
+
+The green men now turned their attention to the new arrival. They saw that her defenders could soon be defeated, and that from her deck they could control the deck of the other ship, which had more men.
+
+As they charged, Kulan Tith shouted a warning from the bridge of his own ship. He also praised the courage of the act that had put the smaller vessel in such danger.
+
+"Who is it," he cried, "that offers his life in the service of Kulan Tith? Never was a nobler act of self-sacrifice done on Barsoom!"
+
+The green horde was climbing over the Thuria's side when, in reply to the jeddak's question, the flag of Carthoris, Prince of Helium, opened at her bow. No one on the smaller flier had a chance to see what effect this had on the Kaolians. Their attention was now held by what was happening on their own deck.
+
+Kar Komak stood behind the gun he had been using and stared with wide eyes at the hideous green warriors rushing toward him. Carthoris saw him, and felt a sharp regret. He had thought this man so brave. Was he, after all, as weak in the hour of need as Jav or Tario?
+
+"Kar Komak, be a man!" he shouted. "Take control of yourself! Remember the glorious days of the seafarers of Lothar. Fight! Fight, man! Fight as no man ever fought before. All that is left to us is to die fighting."
+
+Kar Komak turned toward the Heliumite with a grim smile on his lips.
+
+"Why should we fight against such terrible odds?" he asked. "There is another way, a better way. Look!" He pointed toward the stairway that led below deck.
+
+A handful of the green men had already reached the Thuria's deck when Carthoris looked where the Lotharian was pointing. What he saw made his heart beat hard with joy and relief. Thuvia of Ptarth might yet be saved! From below came a stream of giant bowmen, grim and terrible. They were not the bowmen of Tario or Jav, but the bowmen of an odwar, a general of bowmen. They were savage fighting men, eager for battle.
+
+The green warriors stopped in surprise and alarm, but only for a moment. Then with horrible war cries they leaped forward to meet these strange new enemies.
+
+A shower of arrows stopped them where they were. In a moment the only green warriors on the deck of the Thuria were dead ones, and Kar Komak's bowmen were leaping over the sides to charge the horde on the ground.
+
+Utan after utan, each a company of a hundred men, poured out from inside the Thuria and threw themselves on the unfortunate green men. Kulan Tith and his Kaolians stood wide-eyed and speechless with amazement. They saw thousands of these strange, fierce warriors come up the stairway of a small craft that could not comfortably have held more than fifty.
+
+At last the green men could no longer resist the attack of such overwhelming numbers. Slowly, at first, they fell back across the yellow-brown plain. The bowmen went after them. Kar Komak, standing on the deck of the Thuria, trembled with excitement.
+
+At the top of his voice he gave the savage war cry of his forgotten time. He roared encouragement and commands at his fighting utans. Then, as they charged further and further from the Thuria, he could no longer resist the call of battle.
+
+He leaped over the ship's side to the ground and joined the last of his bowmen as they raced away over the dead sea-bottom after the fleeing green horde.

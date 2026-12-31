@@ -1,0 +1,61 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IV: A GREEN MAN’S CAPTIVE (2/4)
+
+TEXT:
+His giant thoat, a huge riding animal, was far from tired. Still, Thar Ban thought it would be good to let him eat the yellow-brown moss. It grows higher inside the protected courtyards of deserted cities, where the soil is richer than on the sea-bottoms. There the plants are also partly shaded from the sun during the cloudless Martian day.
+
+The tiny stems of this dry-looking plant hold enough moisture for the huge bodies of the thoats. These animals can live for months without water, and for days without even the little moisture in the moss.
+
+Thar Ban rode without a sound up the broad avenue that leads from the old harbour of Aaanthor to the great central plaza. He and his animal might have been mistaken for ghosts from a world of dreams. Man and beast looked so strange, and the thoat's soft, nailless feet were so silent on the moss-covered stones.
+
+The man was a splendid example of his race. He stood fully fifteen feet tall. The moonlight shone on his smooth green skin, and on the jewels of his heavy harness and the ornaments on his four muscular arms. The tusks that curved up from his lower jaw gleamed white and terrible.
+
+At the side of his thoat hung his long radium rifle and his great forty-foot spear with its metal point. From his own harness hung his long-sword, his short-sword and his smaller weapons.
+
+His bulging eyes and his ears, which were like an insect's feelers, turned constantly this way and that. Thar Ban was still in enemy country, and there was always the threat of the great white apes. John Carter used to say that these apes are the only creatures that can make the fierce green men feel anything even slightly like fear.
+
+As the rider came near the plaza, he suddenly stopped. His thin, tube-like ears pointed stiffly forward. An unusual sound had reached them. Voices! And where there were voices, outside of Torquas, there were enemies too. The whole wide world of Barsoom, or Mars, held nothing but enemies for the fierce Torquasians.
+
+Thar Ban got down. He moved toward the plaza, keeping in the shadows of the great stone columns that line the Avenue of Quays in sleeping Aaanthor. Directly behind him, like a dog at its master's heel, came the slate-grey thoat. Its white belly was in shadow, and its bright yellow feet blended into the yellow of the moss.
+
+In the centre of the plaza Thar Ban saw the figure of a red woman. A red warrior was talking with her. Now the man turned and walked back toward the palace on the opposite side of the plaza.
+
+Thar Ban watched until he had disappeared through the wide, dark entrance. Here was a prisoner worth having! A woman of their ancient enemies seldom fell into the hands of a green man. Thar Ban licked his thin lips.
+
+Thuvia of Ptarth watched the shadow behind the stone column at the opening to the avenue opposite her. She hoped that it was only a product of her overexcited imagination.
+
+But no! Now, clearly and distinctly, she saw it move. It came out from behind the shelter of the stone column.
+
+The sudden light of the rising sun fell on it. The girl trembled. The thing was a huge green warrior!
+
+Swiftly it sprang toward her. She screamed and tried to run, but she had hardly turned toward the palace when a giant hand fell on her arm. She was spun around, and half dragged, half carried toward a huge thoat. It was slowly eating its way out of the mouth of the avenue onto the moss of the plaza.
+
+At the same moment she heard a whirring sound above her and looked up. She saw a swift flier dropping toward her, with the head and shoulders of a man leaning far over the side. But the man's face was in deep shadow, so she did not recognize him.
+
+Now from behind her came the shouts of her red kidnappers. They were racing madly after the one who dared to steal what they had already stolen.
+
+As Thar Ban reached the side of his animal, he pulled his long radium rifle from its holder. He turned and fired three shots at the red men who were running toward him.
+
+These Martian savages shoot with almost unnatural skill. Three red warriors dropped where they stood as the three bullets exploded inside their bodies.
+
+The others stopped. They did not dare to fire back, for fear of wounding the girl.
+
+Then Thar Ban jumped onto the back of his thoat, with Thuvia of Ptarth still in his arms. With a savage cry of victory he disappeared down the Avenue of Quays, which was like a black canyon between the gloomy palaces of forgotten Aaanthor.
+
+Carthoris' flier had not even touched the ground when he jumped from its deck to chase the swift thoat. Its eight long legs were carrying it down the avenue at the speed of an express train. But the men of Dusar who were still alive had no intention of letting so valuable a prisoner escape them.

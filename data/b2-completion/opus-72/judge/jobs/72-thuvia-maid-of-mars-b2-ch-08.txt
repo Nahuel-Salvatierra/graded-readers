@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter II: SLAVERY (3/4)
+
+TEXT:
+"It is done, Vas Kor," he said, and handed a small metal key to the tall noble who had just risen from his sleeping silks and furs.
+
+"Good!" exclaimed Vas Kor. "You must have worked on it all night, Larok."
+
+The warrior nodded.
+
+"Now bring me the metal of Helium that you made some days ago," Vas Kor commanded.
+
+When this was done, the warrior helped his master to change his appearance. They replaced the handsome jewelled metal of his harness with the plainer ornaments of an ordinary fighting man of Helium. They also added the signs of the same house that appeared on the bow of the flier.
+
+Vas Kor had breakfast on board. Then he came out on the high landing dock, entered an elevator, and was carried quickly to the street below. There he was soon lost in the early morning crowd of workers hurrying to their daily duties.
+
+Among them his warrior's equipment was no more unusual than a pair of trousers on Broadway. All Martian men are warriors, except those who are physically unable to carry weapons. The shopkeeper and his clerk go about their work with their weapons and metal ringing. The Martian schoolboy comes into the world almost adult, from the snow-white shell in which he has developed for five long years. He knows so little of life without a sword at his side that he would feel uncomfortable going out unarmed. An Earth boy would feel the same if he walked the streets without his trousers.
+
+Vas Kor's destination was in Greater Helium, which lies some seventy-five miles from Lesser Helium across the level plain. He had landed in Lesser Helium because the air patrol there is less suspicious and watchful than the one above the larger city, where the palace of the jeddak stands.
+
+As he moved with the crowd along the wide street, which was like a park between high walls, he saw the life of a waking Martian city all around him. Houses that had been raised high on their thin metal columns for the night were dropping gently toward the ground. Children were already playing among the flowers on the red lawns around the buildings. Attractive women laughed and chatted with their neighbours as they picked beautiful flowers for the vases indoors.
+
+The stranger continually heard the pleasant Barsoomian greeting, "kaor," as friends and neighbours began the duties of a new day.
+
+He had landed in a residential district, the home of the more successful merchants. Signs of luxury and wealth were everywhere. Slaves appeared on every roof with splendid silks and expensive furs, which they laid in the sun to air. Even at this early hour, women covered in jewels rested on the carved balconies outside their bedrooms. Later in the day they would move to the roofs, when the slaves had arranged couches and put up silk covers to protect them from the sun.
+
+Cheerful music came pleasantly from open windows. The Martians have found a way to prepare the nerves gently for the sudden change from sleep to waking, which is so difficult for most Earth people.
+
+Above him raced the long, light passenger fliers. Each kept to its proper level as it travelled between the many landing stages for traffic inside the country. The landing stages that rise highest into the sky are for the great international passenger ships. Cargo ships have other landing stages at various lower levels, down to a couple of hundred feet from the ground. No flier dares to rise or drop from one level to another except in certain limited districts, where horizontal traffic is forbidden.
+
+Along the short grass that covers the avenue, ground fliers were moving in continuous lines in opposite directions. Mostly they flew just above the surface of the grass. At times they rose gracefully into the air to pass over a slower driver ahead. They also did so at crossings, where north and south traffic goes first and east and west traffic must rise above it.
+
+From private hangars on many roofs, fliers were shooting into the line of traffic. Happy goodbyes and last pieces of advice mixed with the noise of motors and the quiet sounds of the city.
+
+Yet in spite of all the swift movement and the countless thousands rushing here and there, the main impression was one of comfortable luxury and soft quiet.
+
+Martians dislike harsh, unpleasant noise. The only loud noises they can bear are the sounds of war: the clash of weapons, or the crash of two mighty warships in the air. To them there is no sweeter music than this.
+
+Where two broad avenues crossed, Vas Kor went down from the street to one of the city's great pneumatic stations, whose transport works by air pressure. Here, at a little window, he paid the fare to his destination with a couple of the dull, oval coins of Helium.

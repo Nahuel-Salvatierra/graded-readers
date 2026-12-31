@@ -1,0 +1,35 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IX: THE BATTLE IN THE PLAIN (4/4)
+
+TEXT:
+"It seems possible, and yet I have all the qualities of a living body. I eat, I sleep..." He paused and looked at the girl with meaning. "I love!"
+
+Thuvia could not mistake his words and expression. She turned away with a little shrug of disgust, and the Lotharian noticed it.
+
+He came close to her and seized her arm.
+
+"Why not Jav?" he cried. "Who is more honourable than the second man of the world's most ancient race? Your man from Helium? He has left you to your fate to save himself. Come, be Jav's!"
+
+Thuvia of Ptarth stood up very straight. She turned her shoulder toward him, her chin high and her lips twisted with scorn.
+
+"You lie!" she said quietly. "He knows even less of disloyalty than of fear, and he knows as little of fear as a child still in the egg."
+
+"Then where is he?" the Lotharian mocked. "I tell you he has fled the valley and left you to your fate. But Jav will see that it is a pleasant one. Tomorrow we shall return to Lothar at the head of my victorious army. I shall be jeddak and you shall be my wife. Come!" And he tried to crush her to his chest.
+
+The girl struggled to free herself, hitting him with her metal armlets. Still he pulled her toward him, until a hideous growl from the dark wood close behind startled them both.

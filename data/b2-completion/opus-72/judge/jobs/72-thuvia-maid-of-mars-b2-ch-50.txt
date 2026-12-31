@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XII: TO SAVE DUSAR (3/4)
+
+TEXT:
+Astok, Prince of Dusar, knew his royal father's nature well. He knew that there was no love for any creature in the tyrant's heart.
+
+Astok's mother had been a slave woman. Nutus had never loved her, and he had never loved anyone else. In his youth he had tried to find a bride at the courts of several powerful neighbours, but their women would not have him.
+
+After a dozen daughters of his own nobles had tried to kill themselves rather than marry him, he had given up. Then he had legally married one of his slaves. He wanted a son who could stand among the jeds, the kings, when Nutus died and a new jeddak was chosen.
+
+Slowly Astok left his father's presence. With a white face and shaking limbs he made his way to his own palace. As he crossed the courtyard, he happened to look up at the great east tower, standing high against the blue sky.
+
+At the sight of it, drops of sweat broke out on his forehead.
+
+Issus! No hand but his own could be trusted to do this horrible thing. With his own fingers he must crush the life from that perfect throat, or drive the silent blade into her red, red heart.
+
+Her heart! The heart that he had hoped would fill with love for him!
+
+But had it done so? He remembered the proud contempt with which she had received his words of love, and the memory made him go cold and then hot. His guilt faded, and the satisfaction of a revenge so near pushed out the finer feelings that had appeared for a moment. The good that he had inherited from the slave woman sank once again beneath the bad blood of his royal father. In the end, it always did.
+
+A cold smile replaced the terror in his wide eyes, and he turned his steps toward the tower. He was going to make a journey to hide from his father the fact that the girl was already in Dusar. He would see her before he left.
+
+Quietly he went in through the secret way and climbed a spiral slope to the room in which the Princess of Ptarth was locked up.
+
+As he entered he saw the girl leaning at the east window, looking out across the roofs of Dusar toward distant Ptarth. He hated Ptarth, and the thought of it filled him with rage. Why not kill her now and be done with it?
+
+At the sound of his step she turned quickly toward him. Ah, how beautiful she was! His sudden decision melted away before her wonderful beauty. He would wait until he had returned from his little journey of deception. Perhaps there might be some other way then, some other hand to strike the blow. With that face and those eyes before him, he could never do it. He was sure of that. He had always been proud of his cruel nature, but, Issus, he was not that cruel! No, he must find someone else, someone he could trust.
+
+He was still looking at her as she stood there, meeting his eyes steadily and without fear. He felt the hot passion of his love rising higher and higher.
+
+Why not ask her once more? If she changed her mind, all might still be well. Even if his father could not be persuaded, the two of them could fly to Ptarth. There they could put all the blame on Nutus for the lies and secret plots that had thrown four great nations into war. And who would doubt that the charge was just?
+
+"Thuvia," he said, "I come once again, for the last time, to lay my heart at your feet. Ptarth and Kaol and Dusar are fighting Helium because of you. Marry me, Thuvia, and all may still be as it should be."
+
+The girl shook her head.
+
+"Wait!" he commanded, before she could speak. "Know the truth before you say words that may decide not only your own fate, but also that of the thousands of warriors who are fighting because of you.
+
+"If you refuse to marry me willingly, Dusar will be destroyed should Ptarth and Kaol and Helium ever learn the truth. They would tear down our cities and leave not one stone on another. They would scatter our peoples across Barsoom from the frozen north to the frozen south, hunting them down and killing them, until this great nation was only a hated memory in the minds of men.
+
+"But while they are wiping out the Dusarians, countless thousands of their own warriors must die, and all because one stubborn woman would not marry the prince who loves her.
+
+"Refuse, Thuvia of Ptarth, and only one choice remains: no man must ever know your fate. Besides my royal father and myself, only a handful of loyal servants know that Astok, Prince of Dusar, stole you from the gardens of Thuvan Dihn, or that today you are a prisoner in my palace.
+
+"Refuse, Thuvia of Ptarth, and you must die to save Dusar. There is no other way. Nutus, the jeddak, has ordered it. I have spoken."
+
+For a long moment the girl looked calmly and directly into the face of Astok of Dusar. Then she spoke. Her words were few and her voice showed no passion, but it carried a deep, cold contempt.

@@ -1,0 +1,65 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIV: KULAN TITH’S SACRIFICE (2/5)
+
+TEXT:
+As usual, when Astok found that the enemy did not fall at once before their swords, he left most of the fighting to Vas Kor. Now, as he studied the panthan carefully, his eyes grew wider and wider. Slowly he had come to recognize the face of the Prince of Helium.
+
+The Heliumite was pressing hard on Vas Kor. The noble was bleeding from a dozen wounds. Astok saw that he could not stand for long against the skill of that terrible sword hand.
+
+"Courage, Vas Kor!" he whispered in the other's ear. "I have a plan. Hold him only a moment longer and all will be well." But he did not say aloud the rest of the sentence: "with Astok, Prince of Dusar."
+
+Vas Kor, who did not suspect any treachery, nodded his head, and for a moment he managed to hold Carthoris back. Then the Heliumite and the girl saw the Dusarian prince run quickly to the opposite side of the room. He touched something in the wall that made a great panel swing inward, and disappeared into the black space beyond.
+
+It was done so quickly that they could not possibly have stopped him. Carthoris was afraid that Vas Kor might escape in the same way, or that Astok might return immediately with more men. He sprang fiercely at his opponent, and a moment later the headless body of the Dusarian noble rolled on the ersite floor.
+
+"Come!" cried Carthoris. "There is no time to lose. Astok will be back in a moment with enough warriors to overpower me."
+
+But Astok had no such plan in mind. It would have spread the news among the palace gossips that the princess of Ptarth was a prisoner in the east tower. The story would quickly have reached his father, and no lies could have explained away the facts that the jeddak's investigation would have discovered.
+
+Instead Astok was racing madly through a long corridor to reach the door of the tower room before Carthoris and Thuvia left it. He had seen the girl take the key and put it in her pocket. He knew that if he drove the point of a dagger into the keyhole from the other side, they would be imprisoned in the secret room until eight dead worlds circled a cold, dead sun.
+
+As fast as he could run, Astok entered the main corridor that led to the tower room. Would he reach the door in time? What if the Heliumite had already come out, and he ran into him in the passage? Astok felt a cold chill run up his back. He did not have the courage to face that terrible blade.
+
+He was almost at the door. It stood around the next turn of the corridor. No, they had not left the room. Clearly Vas Kor was still holding the Heliumite!
+
+Astok could hardly hide a grin at the clever way in which he had tricked the noble and got rid of him at the same time. And then he came around the turn and stood face to face with a white giant with red-brown hair.
+
+The man did not wait to ask why he had come. Instead he leaped at him with a long sword, and Astok had to block a dozen fierce blows before he could break free and run back down the passage.
+
+A moment later Carthoris and Thuvia entered the corridor from the secret room.
+
+"Well, Kar Komak?" asked the Heliumite.
+
+"It is fortunate that you left me here, red man," said the bowman. "Just now I stopped someone who seemed much too eager to reach this door. It was the man they call Astok, Prince of Dusar."
+
+Carthoris smiled.
+
+"Where is he now?" he asked.
+
+"He escaped my blade and ran down this corridor," replied Kar Komak.
+
+"Then we must lose no time!" exclaimed Carthoris. "He will bring the guard down on us yet!"
+
+Together the three hurried along the winding passages. Carthoris and Kar Komak had followed the Dusarians through them earlier, guided by the marks of their sandals in the thin dust on these floors, which were seldom used.
+
+They had reached the room at the entrances to the lifts before anyone tried to stop them. Here they found a few guardsmen and an officer. Seeing that they were strangers, the officer asked what they were doing in Astok's palace.
+
+Once more Carthoris and Kar Komak had to use their blades. By the time they had fought their way to one of the lifts, the noise must have woken the whole palace. They heard men shouting, and as they rose quickly past the many levels to the landing stage, they saw armed men running here and there to find the cause of the trouble.
+
+Beside the stage lay the Thuria, with three warriors on guard. Again the Heliumite and the Lotharian fought shoulder to shoulder. But the battle was soon over, for the Prince of Helium alone could have beaten any three men that Dusar could produce.

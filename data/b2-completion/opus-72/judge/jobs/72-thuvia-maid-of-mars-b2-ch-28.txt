@@ -1,0 +1,75 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VII: THE PHANTOM BOWMEN (2/4)
+
+TEXT:
+Carthoris shook his head.
+
+"I can almost believe that you have told us the truth," said Jav, "and that you really come from another part of Barsoom, or from another world. But tell me, do you have no bowmen in your own country, to terrify the green hordes as they kill beside the fierce banths, the lions of war?"
+
+"We have soldiers," replied Carthoris. "We of the red race are all soldiers, but we have no bowmen like yours to defend us. We defend ourselves."
+
+"You go out and get killed by your enemies!" cried Jav, who could hardly believe it.
+
+"Certainly," replied Carthoris. "What do the Lotharians do?"
+
+"You have seen it," replied the other. "We send out our deathless archers. They cannot die because they have no life; they exist only in our enemies' imagination. It is really our giant minds that defend us. They send out armies of imaginary warriors, who appear before the mind's eye of the enemy.
+
+"The enemy see them. They see the bows drawn back, and they see the thin arrows fly straight toward their hearts. And they die, killed by the power of suggestion."
+
+"But what about the archers who are killed?" exclaimed Carthoris. "You call them deathless, and yet I saw their dead bodies in high piles on the battlefield. How can that be?"
+
+"That is only to make the scene seem real," replied Jav. "We picture many of our own defenders killed, so that the Torquasians will not guess that no one of flesh and blood is fighting them.
+
+"Many of us believe that if that truth ever entered their minds, they would no longer be killed by the suggestion of the deadly arrows. The suggestion of the truth would be greater, and the more powerful suggestion always wins. It is a law."
+
+"And the banths?" asked Carthoris. "Were they, too, only creatures of suggestion?"
+
+"Some of them were real," replied Jav. "Those that went with the archers to chase the Torquasians were unreal. Like the archers, they never came back. When they had done their work and the enemy was certain to be defeated, they vanished with the bowmen.
+
+"Those that stayed around the field were real. We let them out to clean the field by eating the bodies of the dead of Torquas. The realists among us demand this. I am a realist. Tario is an etherealist.
+
+"The etherealists say that there is no such thing as matter, and that everything is mind. They say that none of us exists except in the imagination of other people. Apart from that, each of us is only a mind that cannot be touched or seen.
+
+"According to Tario, we need only join together in imagining that there are no dead Torquasians below our walls. Then there will be none, and we shall not need banths to clean up."
+
+"So you do not share Tario's beliefs?" asked Carthoris.
+
+"Only in part," replied the Lotharian. "I believe, in fact I know, that there are some truly ethereal creatures, with no real body. Tario is one, I am convinced. He has no existence except in the imagination of his people.
+
+"Of course, all of us realists argue that all etherealists are only products of the imagination. They claim that no food is necessary, and they do not eat. But even a simple mind must realize that creatures who really exist need food."
+
+"Yes," agreed Carthoris. "As I have not eaten today, I can easily agree with you."
+
+"Ah, forgive me," exclaimed Jav. "Please sit down and satisfy your hunger." With a wave of his hand he pointed to a table full of food. It had not been there a moment before he spoke. Carthoris was sure of that, for he had looked around the room carefully several times.
+
+"It is a good thing," continued Jav, "that you did not fall into the hands of an etherealist. Then you would certainly have gone hungry."
+
+"But this is not real food," exclaimed Carthoris. "It was not here a moment ago, and real food does not appear out of thin air."
+
+Jav looked hurt.
+
+"There is no real food or water in Lothar," he said, "and there has been none for countless ages. We have lived on food like this since the beginning of history. So you can live on it too."
+
+"But I thought you were a realist," exclaimed Carthoris.
+
+"Indeed," cried Jav, "what could be more realistic than this generous feast? It is exactly here that we differ most from the etherealists. They say there is no need to imagine food. But we have found that, to stay alive, we must eat large meals three times a day.
+
+"The food that we eat is supposed to go through certain chemical changes as the body digests it and takes it in. The result, of course, is that worn-out tissue is rebuilt.
+
+"Now, we all know that mind is everything, though we may not agree about how to explain the different forms it takes. Tario says that there is no such thing as substance, and that everything is created from the brain, which itself has no substance.

@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIV: KULAN TITH’S SACRIFICE (3/5)
+
+TEXT:
+The Thuria had hardly risen from the landing stage when a hundred or more fighting men ran out onto it. At their head was Astok of Dusar. When he saw the two he had thought so safely in his power escaping from him, he danced with rage and disappointment. He shook his fists and shouted vile insults at them.
+
+With her bow pointed up at a steep angle, the Thuria shot into the sky like a meteor. From a dozen places fast patrol boats raced after her, for people had noticed the scene on the landing stage above the prince's palace.
+
+A dozen times shots scraped the Thuria's side. As Carthoris could not leave the control levers, Thuvia of Ptarth turned the ship's rapid-fire guns on the enemy, while she held on to the steep and slippery deck.
+
+It was a noble race and a noble fight. It was one against twenty now, for other Dusarian craft had joined the chase. But Astok, Prince of Dusar, had built well when he built the Thuria. No one in his father's navy had a faster flier, and no other craft had such strong armour or so many weapons.
+
+One by one the pursuers were left behind. As the last of them fell out of range, Carthoris brought the Thuria's nose down until she was level. With the lever pulled as far as it would go, she tore through the thin air of dying Mars toward the east and Ptarth.
+
+Ptarth lay thirteen and a half thousand haads, or Martian miles, away. It was a hard thirty-hour journey for the fastest fliers. Half the navy of Dusar might lie between Dusar and Ptarth, for the great naval battle was said to be in this direction. It might even now be in progress.
+
+If Carthoris had known exactly where the great fleets of the warring nations were, he would have hurried to them at once, for the greatest hope of peace lay in the return of Thuvia to her father.
+
+They covered half the distance without seeing a single warship. Then Kar Komak pointed out a distant craft to Carthoris. It was resting on the yellow-brown plants of the great dead sea-bottom, over which the Thuria was speeding.
+
+Many figures could be seen crowding around the ship. Through powerful glasses the Heliumite saw that they were green warriors, and that they were charging again and again at the crew of the grounded airship. At so great a distance he could not tell which nation the crew belonged to.
+
+The Thuria's course would take her directly above the battle in any case, but Carthoris brought his craft down a few hundred feet to get a better and closer view.
+
+If the ship belonged to a friendly power, he could do no less than stop and turn his guns on her enemies. But with the precious passenger he carried, he hardly felt that it would be right to land. He could offer only two more swords, which was not enough to justify putting the Princess of Ptarth in danger.
+
+As they came close above the damaged ship, they could see that it was only a question of minutes. Soon the green horde would pour over her armoured sides to satisfy their thirst for the defenders' blood.
+
+"It would be useless to go down," said Carthoris to Thuvia. "The craft may even be from Dusar, for she shows no sign of her nation. All that we can do is fire on the green men." As he spoke, he stepped to one of the guns and pointed it down at the green warriors beside the ship.
+
+At the first shot from the Thuria, those on the ship below seemed to notice her for the first time. Immediately a flag was raised at the bow of the warship on the ground. Thuvia of Ptarth caught her breath and looked quickly at Carthoris.
+
+The sign on it was that of Kulan Tith, Jeddak of Kaol, the man whom the Princess of Ptarth had promised to marry!
+
+How easy it would be for the Heliumite to pass on, and leave his rival to a fate that could not be avoided for long! No man could accuse him of cowardice or treachery. Kulan Tith was at war with Helium. Besides, there were not enough swords on the Thuria to delay, even for a short time, an end that already seemed certain to those who were watching.
+
+What would Carthoris, Prince of Helium, do?
+
+The flag had hardly opened in the light wind when the Thuria's bow dropped sharply toward the ground.
+
+"Can you steer her?" Carthoris asked Thuvia.
+
+The girl nodded.
+
+"I am going to try to take the survivors on board," he continued. "Kar Komak and I will both be needed at the guns while the Kaolians climb the boarding ropes. Keep her bow low against the rifle fire. Her armour is stronger in front, and at the same time the propellers will be protected."
+
+He hurried to the cabin as Thuvia took the controls. A moment later the boarding ropes dropped from the bottom of the Thuria. From a dozen points along each side, strong leather lines with knots in them hung down. At the same time a signal appeared at her bow:

@@ -1,0 +1,67 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XI: GREEN MEN AND WHITE APES (1/5)
+
+TEXT:
+A Torquasian sword struck Carthoris a sliding blow across the forehead. For a brief moment he was aware of soft arms around his neck and warm lips close to his. Then he lost consciousness.
+
+He could not guess how long he lay there. When he opened his eyes again he was alone, except for the bodies of the dead green men and Dusarians, and the body of a great banth, the lion of Mars, which lay half across his own.
+
+Thuvia was gone, and the body of Kar Komak was not among the dead.
+
+Weak from loss of blood, Carthoris made his way slowly toward the dead city of Aaanthor and reached its edge at dark.
+
+He wanted water more than anything else, so he kept on up a broad avenue toward the great central square. He knew that water could be found there in a half-ruined building, opposite the great palace of the ancient jeddak, the emperor who had once ruled this mighty city.
+
+He was discouraged by the strange series of events that seemed designed by fate to defeat his every attempt to serve the Princess of Ptarth. He paid little or no attention to his surroundings. He moved through the deserted city as though no great white apes were hiding in the black shadows of the mysterious buildings along the avenues and the square.
+
+But if Carthoris was careless, other eyes were not. They watched him enter the square, and they followed his slow footsteps toward the marble building that held the tiny, half-blocked spring. Its water could be reached only by scratching a deep hole in the red sand that covered it.
+
+As the man from Helium entered the small building, a dozen huge, strange figures came out of the doorway of the palace and ran silently across the square toward him.
+
+For half an hour Carthoris remained in the building, digging for water and gaining the few much-needed drops that were the reward for his work. Then he rose and slowly left. He had hardly stepped through the doorway when twelve Torquasian warriors leaped upon him.
+
+There was no time to draw his long-sword, but he quickly pulled his long, slim dagger from his harness. As he went down beneath them, more than one green heart stopped beating at the bite of that sharp point.
+
+Then they overpowered him and took his weapons away, but only nine of the twelve warriors who had crossed the square returned with their prize.
+
+They dragged their prisoner roughly to the pits under the palace. There, in complete darkness, they chained him with rusty links to the solid stone wall.
+
+"Tomorrow Thar Ban will speak with you," they said. "Now he sleeps. But he will be greatly pleased when he learns who has wandered among us. And Hortan Gur will be greatly pleased when Thar Ban drags before him the mad fool who dared to wound the great jeddak with his sword."
+
+Then they left him to the silence and the darkness.
+
+For what seemed like hours, Carthoris sat on the stone floor of his prison. His back was against the wall, where a heavy metal ring held the end of his chain.
+
+Then, out of the mysterious blackness in front of him, he heard the sound of naked feet moving secretly over stone. They came nearer and nearer to the place where he lay, unarmed and defenceless.
+
+Minutes passed that seemed like hours. There were periods of deathly silence, and after each one the strange scraping of naked feet came again, creeping carefully toward him.
+
+At last he heard a sudden rush of bare feet across the empty blackness. A little distance away there was the sound of a struggle and of heavy breathing, and once he thought he heard the low curse of a man fighting against great odds. Then a chain rang, and there was a noise like a broken link snapping back against stone.
+
+Silence came again, but only for a moment. Now he heard the soft feet approaching him once more. He thought he could see wicked eyes shining terribly at him through the darkness. He knew he could hear the heavy breathing of powerful lungs.
+
+Then many feet rushed toward him, and the things were upon him.
+
+Hands with fingers like a man's seized his throat, arms and legs. Hairy bodies pushed and struggled against his own smooth skin as he fought in grim silence against these horrible enemies in the darkness of the pits of ancient Aaanthor.
+
+Carthoris of Helium had the muscles of a giant god, yet in the grip of these unseen creatures, in the deep night of the pit, he was completely helpless.
+
+Yet he fought on. He struck useless blows against great, hairy chests he could not see. He felt thick, short throats beneath his fingers, wet saliva on his cheek, and hot, foul breath in his nose.
+
+He knew that teeth, mighty teeth, were close too, and he could not guess why they did not sink into his flesh.

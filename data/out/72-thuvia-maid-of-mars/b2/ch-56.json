@@ -3,20 +3,24 @@
   "index": 55,
   "title": "Chapter XIII: TURJUN, THE PANTHAN (5/5)",
   "level": "b2",
-  "summary": "Carthoris rescues a slave, then spots Astok and Vas Kor emerging from a corridor ahead, having apparently escaped their own cage.",
-  "text": "Carthoris slammed on the brakes at a high level of the palace. He opened the cage door and pulled out the unconscious slave. Then he closed the gate and continued the rapid descent.\n\nHe spotted the cage holding Astok and Vas Kor. The next moment it stopped, and as he brought his vehicle to a halt, he saw the two men walk out of the corridor ahead.",
+  "summary": "Carthoris leaves the slave on a higher level and follows Astok and Vas Kor down through the palace.",
+  "text": "Carthoris brought the cage to a sudden stop at one of the higher levels of the palace. He opened the door, took hold of the slave's still body and pushed it out onto the floor. Then he shut the gate with a bang and continued down.\n\nOnce more he saw the top of the cage that held Astok and Vas Kor. A moment later it stopped. As he brought his own cage to a halt, he saw the two men disappear through one of the exits of the corridor beyond.",
   "originalText": "Carthoris brought the cage to a sudden stop at one of the higher levels of the palace. Opening the door, he grasped the still form of the slave and pushed it out upon the floor. Then he banged the gate and resumed the downward drop.\n\nOnce more he sighted the top of the cage that held Astok and Vas Kor. An instant later it had stopped, and as he brought his car to a halt, he saw the two men disappear through one of the exits of the corridor beyond.",
   "glosses": [
     {
       "word": "palace",
       "glossEs": "palacio"
+    },
+    {
+      "word": "through",
+      "glossEs": "a través de"
     }
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 80,
+    "approvalPct": 93,
     "verdict": "pass",
-    "passesUsed": 1,
+    "passesUsed": 2,
     "sentenceNotes": [
       {
         "index": 0,
@@ -27,26 +31,28 @@
         "ok": true
       },
       {
-        "index": 4,
-        "ok": false,
-        "issue": "'It stopped' is vague and 'walk out of the corridor' is the wrong direction.",
-        "quote": "walk out of the corridor ahead",
-        "rewriteHint": "Then their cage stopped, and as he stopped his own, he saw the two men walk out into the corridor ahead."
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
       }
     ],
     "mustKeep": [
-      "Carthoris stops the lift",
-      "He removes the unconscious slave",
+      "Carthoris stops the cage at a higher level",
+      "He pushes the slave's still body out",
       "He continues down",
-      "He sees Astok and Vas Kor leave their cage into a corridor"
+      "Astok and Vas Kor leave through an exit of the corridor"
     ],
     "doNot": [
-      "do not lengthen OK sentences",
-      "keep names unchanged"
+      "do not rewrite sentences that are already clear",
+      "do not lengthen the text",
+      "do not add new events"
     ],
-    "summary": "Short, clear B2 action passage. Only the final sentence is slightly confusing about where the men walk.",
-    "checkedAt": "2026-12-30T17:04:38.181Z",
+    "summary": "Short, very clear B2 passage with simple sequencing and concrete vocabulary. No changes are needed.",
+    "checkedAt": "2026-12-31T06:56:41.606Z",
     "judgeModel": "claude-sonnet-5-6",
-    "rewriteCount": 1
+    "rewriteCount": 2
   }
 }

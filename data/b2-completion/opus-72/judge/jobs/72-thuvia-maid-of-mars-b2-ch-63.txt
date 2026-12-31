@@ -1,0 +1,141 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: A Glossary Of Names And Terms Used In The Martian Books (2/2)
+
+TEXT:
+Plant men of Barsoom. A race living in the Valley Dor. They are ten or twelve feet tall when they stand up straight. Their arms are very short and bend like an elephant's trunk. The body is hairless and a deathly blue, except for a broad band of white around the single eye, which stands out from the face. The pupil, iris and ball of the eye are dead white. The nose is a rough, red, round hole in the centre of the blank face, like a new bullet wound that has not yet begun to bleed. There is no mouth in the head. Except for the face, the head is covered by a tangled mass of jet-black hair, eight or ten inches long. Each hair is about as thick as a large worm. The body, legs and feet have a human shape but are monstrous in size, the feet being fully three feet long and very flat and broad. To feed, they run their strange hands over the grass and cut off the soft plants with claws as sharp as razors. They suck up this food through two mouths, one in the palm of each hand. They have a massive tail about six feet long. It is quite round where it joins the body, but narrows to a flat, thin blade toward the end, which trails at right angles to the ground. (See THE GODS OF MARS.)
+
+Prince Soran. Overlord of the navy of Ptarth.
+
+Ptarth. A Martian kingdom.
+
+Ptor. Family name of three Zodangan brothers.
+
+Sab Than. Prince of Zodanga. (See A PRINCESS OF MARS.)
+
+Safad. A Martian inch.
+
+Sak. Jump.
+
+Salensus Oll. Jeddak of Okar. (See THE WARLORD OF MARS.)
+
+Saran Tal. Carthoris' chief servant.
+
+Sarkoja. A green Martian woman. (See A PRINCESS OF MARS.)
+
+Sator Throg. A Holy Thern of the Tenth Cycle.
+
+Shador. Island in Omean used as a prison.
+
+Silian. Slimy reptiles living in the Sea of Korus.
+
+Sith. A monster like a hornet, a large stinging insect. It has a bald face and is about the size of a Hereford bull. It has frightful jaws in front and a mighty poisoned sting behind. The eyes, which have a great many small faces, cover three-fourths of the head, so the creature can see in all directions at the same time. (See THE WARLORD OF MARS.)
+
+Skeel. A Martian hardwood.
+
+Sola. A young green Martian woman.
+
+Solan. An official of the palace.
+
+Sompus. A kind of tree.
+
+Sorak. A little pet animal among the red Martian women, about the size of a cat.
+
+Sorapus. A Martian hardwood.
+
+Sorav. An officer of Salensus Oll.
+
+Tal. A Martian second.
+
+Tal Hajus. Jeddak of Thark.
+
+Talu. Rebel Prince of Marentina.
+
+Tan Gama. Warhoon warrior.
+
+Tardos Mors. Grandfather of Dejah Thoris and Jeddak of Helium.
+
+Tario. Jeddak of Lothar.
+
+Tars Tarkas. A green man, chieftain of the Tharks.
+
+Temple of Reward. In Helium.
+
+Tenth Cycle. A level of high rank among the Holy Therns.
+
+Thabis. Issus' chief.
+
+Than Kosis. Jeddak of Zodanga. (See A PRINCESS OF MARS.)
+
+Thark. City and name of a green Martian horde.
+
+Thoat. A green Martian horse. It is ten feet high at the shoulder, with four legs on either side. Its broad, flat tail is larger at the tip than at the root, and it holds the tail straight out behind while running. Its mouth splits its head from the nose to the long, massive neck. It has no hair at all, and its skin is a dark slate-grey, very smooth and shiny. It has a white belly, and the colour of the legs changes from slate at the shoulders and hips to a bright yellow at the feet. The feet have thick pads and no nails. (See A PRINCESS OF MARS.)
+
+Thor Ban. Jed among the green men of Torquas.
+
+Thorian. Chief of the lesser Therns.
+
+Throne of Righteousness. In the court-room of Helium.
+
+Throxus. Mightiest of the five oceans.
+
+Thurds. A green horde, enemies of Torquas.
+
+Thuria. The nearer moon.
+
+Thurid. A black dator.
+
+Thuvan Dihn. Jeddak of Ptarth.
+
+Thuvia. Princess of Ptarth.
+
+Torith. Officer of the guards at the submarine pool.
+
+Torkar Bar. Kaolian noble; dwar of the Kaolian Road.
+
+Torquas. A green horde.
+
+Turjun. The false name used by Carthoris.
+
+Utan. A company of one hundred men (military).
+
+Vas Kor. A Dusarian noble.
+
+Warhoon. A community of green men; enemy of Thark.
+
+Woola. A Barsoomian calot.
+
+Xat. A Martian minute.
+
+Xavarian. A Helium warship.
+
+Xodar. Dator among the First Born.
+
+Yersted. Commander of the submarine.
+
+Zad. Tharkian warrior.
+
+Zat Arras. Jed of Zodanga.
+
+Zithad. Dator of the guards of Issus. (See THE GODS OF MARS.)
+
+Zitidars. Working animals like mastodons, used for pulling loads.
+
+Zodanga. Martian city of red men at war with Helium.
+
+Zode. A Martian hour.

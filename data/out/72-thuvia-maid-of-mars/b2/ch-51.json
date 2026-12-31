@@ -3,10 +3,14 @@
   "index": 50,
   "title": "Chapter XII: TO SAVE DUSAR (4/4)",
   "level": "b2",
-  "summary": "Thuvia refuses to be intimidated by Astok, who leaves her and later plots with a naval officer to capture Vas Kor.",
-  "text": "Thuvia stood tall, her eyes fixed on the east window. \"You'll never carry out your threats,\" she said firmly.\n\nShe turned her back on Astok and walked over to the window, gazing out at the distant city of Ptarth with a sad expression.\n\nAstok left the room, but soon returned with food and drink. \"Here's some food to keep you going until I get back,\" he said. \"When I return, it won't be to bring you more food. It will be to bring you your executioner.\"\n\nHe left again, and Thuvia was alone for a short time. When Astok returned, he was gone again, this time for good.\n\nHalf an hour later, Astok was talking to a high-ranking naval officer from Dusar. \"What's Vas Kor up to?\" he asked. \"I couldn't find him at his palace.\"\n\n\"He's gone south to the waterway that runs along the edge of Torquas,\" the officer replied. \"His son, Hal Vas, is in charge of the road there, and Vas Kor has gone to recruit workers from the farms.\"\n\nAstok nodded, seeming to approve. He then got into his fastest flier and took off, rising above the city of Dusar.",
+  "summary": "Thuvia refuses Astok, and he flies south to find Vas Kor.",
+  "text": "\"Everything you have threatened would be better than you,\" she said.\n\nThen she turned her back on him and went to stand once more before the east window, looking with sad eyes toward distant Ptarth.\n\nAstok turned and left the room. He soon came back with food and drink.\n\n\"Here,\" he said, \"is enough to keep you alive until I return. The next person to enter this room will be your executioner. Pray to your ancestors, Thuvia of Ptarth, for within a few days you will be with them.\"\n\nThen he was gone.\n\nHalf an hour later he was questioning a high officer in the navy of Dusar.\n\n\"Where did Vas Kor go?\" he asked. \"He is not at his palace.\"\n\n\"South, to the great waterway that runs along the edge of Torquas,\" replied the other. \"His son, Hal Vas, is Dwar of the Road there, and Vas Kor has gone to find new soldiers among the farm workers.\"\n\n\"Good,\" said Astok, and half an hour later he was rising above Dusar in his fastest ship.",
   "originalText": "“Better all that you have threatened,” she said, “than you.”\n\nThen she turned her back upon him and went to stand once more before the east window, gazing with sad eyes toward distant Ptarth.\n\nAstok wheeled and left the room, returning after a short interval of time with food and drink.\n\n“Here,” he said, “is sustenance until I return again. The next to enter this apartment will be your executioner. Commend yourself to your ancestors, Thuvia of Ptarth, for within a few days you shall be with them.”\n\nThen he was gone.\n\nHalf an hour later he was interviewing an officer high in the navy of Dusar.\n\n“Whither went Vas Kor?” he asked. “He is not at his palace.”\n\n“South, to the great waterway that skirts Torquas,” replied the other. “His son, Hal Vas, is Dwar of the Road there, and thither has Vas Kor gone to enlist recruits among the workers on the farms.”\n\n“Good,” said Astok, and a half-hour more found him rising above Dusar in his swiftest flier.",
   "glosses": [
+    {
+      "word": "toward",
+      "glossEs": "hacia"
+    },
     {
       "word": "palace",
       "glossEs": "palacio"
@@ -14,50 +18,53 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 60,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
+    "approvalPct": 91,
+    "verdict": "pass",
+    "passesUsed": 2,
     "sentenceNotes": [
       {
-        "index": 10,
+        "index": 11,
         "ok": false,
-        "issue": "Contradicts the previous lines and confuses the reader about where Astok is.",
-        "quote": "When Astok returned, he was gone again",
-        "rewriteHint": "Delete the sentence and write: 'Then Thuvia was alone.'"
+        "issue": "'Dwar of the Road' is an invented title with no explanation here.",
+        "quote": "Hal Vas, is Dwar of the Road there",
+        "rewriteHint": "Add a short gloss: 'Hal Vas, is the Dwar, or captain, of the Road there'."
       },
       {
-        "index": 9,
-        "ok": false,
-        "issue": "'Alone for a short time' sets up a return that makes no sense.",
-        "quote": "Thuvia was alone for a short time",
-        "rewriteHint": "He left again, and this time he did not come back."
+        "index": 0,
+        "ok": true
       },
       {
-        "index": 2,
+        "index": 1,
         "ok": true
       },
       {
         "index": 6,
         "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
       }
     ],
     "mustKeep": [
-      "Thuvia refuses and looks towards Ptarth",
-      "Astok brings food and drink",
-      "Astok warns he will return with her executioner",
-      "Astok speaks to a naval officer half an hour later",
-      "Vas Kor has gone south to the waterway by Torquas",
-      "Hal Vas is Vas Kor's son",
-      "Astok flies off in his fastest flier"
+      "Astok",
+      "Thuvia of Ptarth",
+      "Vas Kor",
+      "Hal Vas",
+      "Thuvia rejects Astok again",
+      "Astok leaves food and drink and says her executioner will come",
+      "Astok asks an officer where Vas Kor is",
+      "Vas Kor is at the waterway near Torquas",
+      "Astok flies from Dusar in his fastest ship"
     ],
     "doNot": [
-      "do not lengthen OK sentences",
-      "keep names unchanged",
-      "do not add new events"
+      "do not rewrite sentences that are already clear",
+      "do not lengthen the text",
+      "do not remove names or titles"
     ],
-    "summary": "Language level is fine for B2, but the sequence of Astok leaving and returning is incoherent: he returns and is 'gone again, this time for good' with nothing happening. Fix that paragraph; leave the rest.",
-    "checkedAt": "2026-12-30T17:04:38.175Z",
+    "summary": "Very clear B2 text with short, well-linked sentences and natural dialogue. The only real difficulty is the unexplained title 'Dwar of the Road'. Leave everything else alone.",
+    "checkedAt": "2026-12-31T06:56:41.601Z",
     "judgeModel": "claude-sonnet-5-6",
-    "rewriteCount": 1
+    "rewriteCount": 2
   }
 }

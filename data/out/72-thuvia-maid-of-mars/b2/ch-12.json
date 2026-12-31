@@ -3,10 +3,14 @@
   "index": 11,
   "title": "Chapter III: TREACHERY (3/3)",
   "level": "b2",
-  "summary": "A group of red warriors chases the green man who is abducting a woman, while Carthoris recognizes the woman as Thuvia of Ptarth.",
-  "text": "The green man was rushing his prisoner towards a massive thoat grazing on the orange-colored plants of the once-vibrant plaza. At the same moment, a group of red warriors burst out of a nearby palace, chasing the abductor with their swords drawn and angry shouts.\n\nAs the woman looked up at the falling plane, Carthoris caught a glimpse of her face and realized it was Thuvia of Ptarth!",
+  "summary": "Carthoris sees that the woman being carried off by the green warrior is Thuvia of Ptarth.",
+  "text": "The green man was hurrying his prisoner toward a huge thoat, a large riding animal, that was eating the yellow-brown plants of the once bright red plaza. At the same moment a dozen red warriors ran out of a nearby stone palace. They chased the kidnapper with drawn swords and angry shouts of warning.\n\nOnce the woman looked up at the falling flier, and in that single quick glance Carthoris saw that it was Thuvia of Ptarth!",
   "originalText": "The green man was hurrying his captive toward a huge thoat that browsed upon the ochre vegetation of the once scarlet-gorgeous plaza. At the same instant a dozen red warriors leaped from the entrance of a nearby ersite palace, pursuing the abductor with naked swords and shouts of rageful warning.\n\nOnce the woman turned her face upward toward the falling flier, and in the single swift glance Carthoris saw that it was Thuvia of Ptarth!",
   "glosses": [
+    {
+      "word": "toward",
+      "glossEs": "hacia"
+    },
     {
       "word": "palace",
       "glossEs": "palacio"
@@ -18,16 +22,13 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 83,
+    "approvalPct": 93,
     "verdict": "pass",
-    "passesUsed": 1,
+    "passesUsed": 2,
     "sentenceNotes": [
       {
         "index": 0,
-        "ok": false,
-        "issue": "'Thoat' is an unexplained invented word.",
-        "quote": "towards a massive thoat",
-        "rewriteHint": "towards a huge thoat, a Martian riding animal"
+        "ok": true
       },
       {
         "index": 1,
@@ -36,19 +37,26 @@
       {
         "index": 2,
         "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
       }
     ],
     "mustKeep": [
-      "The green man takes the prisoner towards a thoat",
-      "Red warriors chase him with swords",
-      "Carthoris sees that the woman is Thuvia of Ptarth"
+      "A green warrior hurries his prisoner toward a thoat",
+      "Red warriors chase him from a nearby palace",
+      "The woman looks up at the flier",
+      "Carthoris recognises Thuvia of Ptarth"
     ],
     "doNot": [
-      "do not lengthen OK sentences"
+      "Do not lengthen sentences that are already fine",
+      "Keep the final reveal at the end",
+      "Do not add idioms or metaphors"
     ],
-    "summary": "Short, clear and exciting B2 passage. Only the unexplained Martian animal 'thoat' and 'once-vibrant' might need a little help. No major changes are needed.",
-    "checkedAt": "2026-12-30T17:04:38.133Z",
+    "summary": "Short, clear and exciting passage at B2; the invented word 'thoat' is explained. No rewriting is needed.",
+    "checkedAt": "2026-12-31T06:56:41.559Z",
     "judgeModel": "claude-sonnet-5-6",
-    "rewriteCount": 1
+    "rewriteCount": 2
   }
 }

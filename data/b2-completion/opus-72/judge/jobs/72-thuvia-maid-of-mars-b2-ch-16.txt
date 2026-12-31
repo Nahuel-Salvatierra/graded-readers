@@ -1,0 +1,57 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IV: A GREEN MAN’S CAPTIVE (4/4)
+
+TEXT:
+Far ahead of him rose the mountains toward which the green man had been riding when Carthoris last saw him. The son of John Carter had the unbreakable will of his mighty father. With firm determination, he continued the chase on foot.
+
+All that night he pushed forward. At dawn he entered the low hills that guard the way to the mountain strongholds of Torquas.
+
+Rough granite walls towered in front of him. Nowhere could he see an opening through this great barrier. Yet somewhere into this unfriendly world of stone the green warrior had carried the woman whom the red man loved.
+
+On the soft moss of the sea-bottom there had been no tracks to follow. The thoat's soft feet only pressed the plants down as it ran swiftly by. They sprang up again behind it and left no sign.
+
+But here in the hills there were loose rocks along the way in places. Black soil and wild flowers partly replaced the dull sameness of the empty lowlands. Here Carthoris hoped to find some sign that would lead him in the right direction.
+
+Yet, however hard he searched, it seemed that the puzzling mystery of the trail would never be solved.
+
+The day was coming to an end once more when the sharp eyes of the Heliumite noticed something. A smooth, brownish-yellow animal was moving among the rocks several hundred yards to his left.
+
+Carthoris quickly bent down behind a large rock and watched the thing in front of him. It was a huge banth, one of the savage Martian lions that wander the lonely hills of the dying planet.
+
+The creature's nose was close to the ground. It was clear that he was following the smell of meat.
+
+As Carthoris watched him, a great hope leaped into the man's heart. Here, perhaps, was the answer to the mystery he had been trying to solve. This hungry meat-eater, always eager for human flesh, might even now be on the trail of the two people Carthoris was looking for.
+
+Carefully the young man crept out to follow the man-eater. The creature moved along the foot of the straight, high cliff, smelling the invisible trail. Now and then it gave the low moan of a hunting banth.
+
+Carthoris had followed it for only a few minutes when it disappeared. It was as sudden and mysterious as if the animal had melted into the air.
+
+The man leaped to his feet. He was not going to be cheated again, as the green man had cheated him. He ran forward at a reckless speed to the spot where he had last seen the great creeping beast.
+
+In front of him rose the steep cliff. There was no opening in it through which the huge banth could have pushed its great body. Beside him was a small, flat rock, no larger than the deck of a ten-man flier and no higher than twice his own height.
+
+Perhaps the banth was hiding behind this? The beast might have discovered that the man was following him, and might now be lying in wait for an easy victim.
+
+Carefully, with his long-sword drawn, Carthoris crept around the corner of the rock. There was no banth there, but he found something that surprised him far more than twenty banths would have done.
+
+In front of him was the wide mouth of a dark cave that led down into the ground. The banth must have disappeared through this. Was it his den? Might there be not one but many of the terrible creatures waiting in its dark and threatening interior?
+
+Carthoris did not know, and he did not much care. One thought had been driving him forward on the creature's trail, and it was still the strongest in his mind. He was sure that the banth had followed the green man and his prisoner into this gloomy cave. He, too, would follow, content to give his life in the service of the woman he loved.
+
+He did not hesitate for an instant, but he did not rush in foolishly either. With his sword ready and with careful steps, for the way was dark, he moved on quietly. As he advanced, the darkness became complete.

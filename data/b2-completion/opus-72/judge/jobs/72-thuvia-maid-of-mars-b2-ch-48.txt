@@ -1,0 +1,61 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XII: TO SAVE DUSAR (1/4)
+
+TEXT:
+Thuvia of Ptarth was fighting for more than her life against the lust of Jav. A fierce growl had come from the forest, and she looked quickly over her shoulder toward it. Jav looked too.
+
+What they saw filled both of them with fear. It was Komal, the great banth whom the Lotharians called a god, rushing at them with wide-open jaws!
+
+Which of them had he chosen for his prey? Or was it to be both?
+
+They did not have long to wait. Though the Lotharian tried to hold the girl between himself and the terrible teeth, the great beast found him at last.
+
+Jav pushed Thuvia right into the face of the man-eater and, screaming, tried to run toward Lothar. But he did not get far. In a moment Komal was upon him, tearing his throat and chest with demonic fury.
+
+The girl reached them a moment later, but she had difficulty in pulling the mad beast from its prey. Still growling and looking back hungrily at Jav, the banth at last allowed her to lead it away into the wood.
+
+With her giant protector by her side, Thuvia set out to find the passage through the cliffs. She meant to try what seemed impossible: to reach distant Ptarth across more than seventeen thousand haads, or Martian miles, of savage Barsoom.
+
+She could not believe that Carthoris had left her on purpose, and so she watched for him constantly. But in her search for the tunnel she went too far to the north. So she passed the Heliumite as he was returning to Lothar to find her.
+
+Thuvia of Ptarth found it difficult to decide exactly what place the Prince of Helium held in her heart. She could not admit even to herself that she loved him. Yet she had allowed him to call her "my princess." Those are words of love and possession, and a Barsoomian girl should refuse to hear them from anyone except her husband or the man she has promised to marry.
+
+She was promised to Kulan Tith, Jeddak of Kaol, whom she respected and admired. Had she given in to her father's wishes only because her pride was hurt? The handsome Heliumite had visited her father's court, but he had not used those visits to ask for her hand. She had been quite sure that he meant to do so, ever since a distant day at Kadabra. That day the two had sat together on the carved seat in the beautiful Garden of the Jeddaks, in the inner courtyard of the palace of Salensus Oll.
+
+Did she love Kulan Tith? Bravely she tried to believe that she did. But all the time her eyes searched the coming darkness for the figure of a well-built fighting man with black hair and grey eyes. Kulan Tith's hair was black too, but his eyes were brown.
+
+It was almost dark when she found the entrance to the tunnel. She passed safely through to the hills beyond, and here, under the bright light of Mars' two moons, she stopped to plan what to do next.
+
+Should she wait here in the hope that Carthoris would come back to look for her? Or should she continue north-east toward Ptarth? Where would Carthoris have gone first after leaving the valley of Lothar?
+
+Her dry throat and tongue gave her the answer: toward Aaanthor and water. Well, she too would go first to Aaanthor, where she might find more than the water she needed.
+
+With Komal by her side she felt little fear, for he would protect her from all other savage beasts. Even the great white apes would run from the mighty banth in terror. She needed to fear only men, but she had to take this and many other risks before she could hope to reach her father's court again.
+
+When at last Carthoris found her, only to be struck down by the long-sword of a green man, Thuvia prayed that the same fate might come to her.
+
+For a moment the sight of the red warriors leaping from their ships had filled her with new hope. Perhaps Carthoris of Helium was only unconscious, and they would rescue him. But then she saw the metal of Dusar on their harness, and saw that they wanted only to escape with her alone from the charging Torquasians. She gave up.
+
+Komal, too, was dead, lying across the body of the Heliumite. Now she was truly alone. There was no one to protect her.
+
+The Dusarian warriors dragged her to the deck of the nearest ship. All around them the green warriors pushed forward, trying to pull her away from the red men.
+
+At last those who had not died in the fight reached the decks of the two ships. The engines came to life, the propellers turned, and the swift craft shot quickly toward the sky.
+
+Thuvia of Ptarth looked around her. A man stood near, smiling down into her face. She looked straight into his eyes and gasped, for she knew him. Then, with a little moan of terror and understanding, she hid her face in her hands and sank to the polished deck. It was Astok, Prince of Dusar, who bent above her.

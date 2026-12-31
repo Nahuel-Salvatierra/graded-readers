@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XII: TO SAVE DUSAR (2/4)
+
+TEXT:
+The ships of Astok of Dusar were swift, and there was great need to reach his father's court as quickly as possible. The war fleets of Helium, Ptarth and Kaol were scattered far and wide above Barsoom. It would go badly for Astok if any of them discovered Thuvia of Ptarth as a prisoner on his own ship.
+
+Aaanthor lies at fifty degrees south latitude and forty degrees east of Horz, the deserted centre of ancient Barsoomian culture and learning. Dusar lies fifteen degrees north of the equator and twenty degrees east of Horz.
+
+Though the distance is great, the ships covered it without a stop. Long before they arrived, Thuvia of Ptarth had learned several things that ended the doubts of many days. They had hardly risen above Aaanthor when she recognized one of the crew. He had also been in the crew of that other ship that had carried her from her father's gardens to Aaanthor. The presence of Astok on board settled the whole question. She had been stolen by agents of the Dusarian prince, and Carthoris of Helium had had nothing to do with it.
+
+Astok did not deny it when she accused him. He only smiled and spoke of his love for her.
+
+"I would sooner take a white ape as my mate!" she cried, when he tried to persuade her to accept him.
+
+Astok looked at her with dark anger.
+
+"You shall be my mate, Thuvia of Ptarth," he growled, "or, by your first ancestor, you shall have what you prefer, and be given to a white ape."
+
+The girl did not reply, and he could not draw her into conversation for the rest of the journey.
+
+In fact, Astok was a little frightened by the size of the war that his kidnapping of the Ptarthian princess had caused. Nor was he comfortable with the heavy responsibility of holding such a prisoner.
+
+His one thought was to get her to Dusar and let his father take the responsibility there. Until then he would be as careful as possible to do nothing to offend her. They might all be captured, and then he would have to answer for his treatment of the girl to one of the great jeddaks who cared about her.
+
+And so at last they came to Dusar, where Astok hid his prisoner in a secret room high in the east tower of his own palace. He had made his men swear to say nothing about who the girl was. Until he had seen his father, Nutus, Jeddak of Dusar, he did not dare let anyone know whom he had brought with him from the south.
+
+But when he stood in the great audience chamber before his cruel-lipped father, he felt his courage slipping away, and he did not dare speak of the princess hidden in his palace. He decided instead to test his father's feelings on the subject. So he told a false story: he had captured a man who claimed to know where Thuvia of Ptarth was.
+
+"And if you command it, Sire," he said, "I will go and capture her, and bring her here to Dusar."
+
+Nutus frowned and shook his head.
+
+"You have already done enough to bring Ptarth and Kaol and Helium down on us all at once, if they learn your part in stealing the Ptarth princess. It was fortunate that you managed to put the blame on the Prince of Helium, and it was a very clever move. But if the girl learned the truth and ever returned to her father's court, all Dusar would have to pay for it. And to have her here as our prisoner would be to admit our guilt, and nothing could save us from the consequences. It would cost me my throne, Astok, and I have no wish to lose that.
+
+"If we had her here..." The older man suddenly became thoughtful and repeated the words again and again. "If we had her here, Astok," he cried fiercely. "Ah, if only we had her here and no one knew that she was here! Can you not guess, man? The guilt of Dusar might be buried for ever with her bones," he ended in a low, savage whisper.
+
+Astok, Prince of Dusar, shook with horror.
+
+He was weak, yes, and wicked too, but the meaning behind his father's words turned him cold.
+
+The men of Mars are cruel to their enemies, but the word "enemies" is usually understood to mean only men. Murder for pay or politics is very common in the great Barsoomian cities. Yet to murder a woman is an unthinkable crime. Even the hardest paid killer would draw back from you in horror if you suggested it to him.
+
+Nutus did not seem to notice his son's terror, though it was very plain. Presently he continued:
+
+"You say that you know where the girl has been hidden since she was stolen from your people at Aaanthor. If any one of the three powers found her, her story alone would be enough to turn them all against us.
+
+"There is only one way, Astok," cried the older man. "You must return at once to her hiding-place and bring her here in complete secrecy. And listen to me! Do not return to Dusar without her, or you will die!"

@@ -1,0 +1,69 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIII: TURJUN, THE PANTHAN (4/5)
+
+TEXT:
+At the rail Kar Komak turned to speak to the warrior who had been chosen to go with him. His eyes opened wide when he saw the face of the young man whom he had met beside the granite cliffs that guard mysterious Lothar. How had he come here in place of the Dusarian?
+
+Carthoris made a quick sign, and Kar Komak turned once more to find the Thuria's dwar, her captain, and report for duty. Behind him followed the panthan.
+
+Carthoris was thankful for the chance that had made Vas Kor choose the bowman of all others. Another Dusarian would have asked where the missing warrior was. That man now lay very quietly in the field beyond the house of Hal Vas, Dwar of the Southern Road. Carthoris had no answer to that question except the point of his sword, and that alone was hardly enough to convince the whole crew of the Thuria.
+
+The journey to Dusar seemed endless to the impatient Carthoris, though in fact it was quick. Some time before they arrived, they met and spoke with another Dusarian war flier. From it they learned that a great battle was soon to be fought south-east of Dusar.
+
+The combined navies of Dusar, Ptarth and Kaol had been stopped on their way to Helium by the mighty Heliumitic navy. This was the most powerful on Barsoom, not only in numbers and weapons, but in the training and courage of its officers and warriors, and in the enormous size of many of its battleships.
+
+For a very long time there had been no promise of such a battle. Four jeddaks, or emperors, were in direct command of their own fleets. Kulan Tith of Kaol, Thuvan Dihn of Ptarth and Nutus of Dusar were on one side. On the other was Tardos Mors, Jeddak of Helium, and with him was John Carter, Warlord of Mars.
+
+From the far north another force was moving south across the great wall of cliffs. It was the new navy of Talu, Jeddak of Okar, coming in answer to the warlord's call. On the decks of the grim warships, black-bearded yellow men looked eagerly toward the south. They were magnificent in their splendid cloaks of orluk and apt, the furs of Arctic beasts. They were fierce, dangerous fighters from the hothouse cities of the frozen north.
+
+And from the distant south, thousands more were sailing north. They came from the sea of Omean and the cliffs of gold, from the temples of the therns and the garden of Issus, at the call of the great man they had all learned to respect and then to love. Their mighty fleet was second only to the navy of Helium. On its leading ship walked the black Xodar, Jeddak of the First Born. His heart beat strongly as he waited for the moment when he would throw his savage crews and mighty ships against the warlord's enemies.
+
+But would these allies reach the battle in time to help Helium? Or would Helium need them?
+
+Carthoris and the other members of the Thuria's crew heard the talk and the rumours. No one knew of the two fleets, one from the south and one from the north, that were coming to support the ships of Helium. Everyone from Dusar was sure that nothing could now save the ancient power of Helium from being swept forever from the upper air of Barsoom.
+
+Even Carthoris, loyal son of Helium that he was, felt that his beloved navy might not be able to defeat the combined forces of three great powers.
+
+Now the Thuria touched the landing stage above Astok's palace. The prince and Vas Kor hurried off the ship and entered the drop, a kind of lift, that would carry them to the lower levels of the palace.
+
+Close beside it was another drop, used by common warriors. Carthoris touched Kar Komak on the arm.
+
+"Come!" he whispered. "You are my only friend in a nation of enemies. Will you stand by me?"
+
+"To the death," replied Kar Komak.
+
+The two approached the drop. A slave operated it.
+
+"Where are your passes?" he asked.
+
+Carthoris felt in his pocket as though he were looking for them, and at the same time he entered the cage. Kar Komak followed him and closed the door. The slave did not start the cage downward. Every second was important. They had to reach the lower level as soon as possible after Astok and Vas Kor if they wanted to know where the two were going.
+
+Carthoris turned suddenly on the slave and threw him to the opposite side of the cage.
+
+"Tie him up and cover his mouth, Kar Komak!" he cried.
+
+Then he took hold of the control lever. As the cage shot down at a sickening speed, the bowman fought with the slave. Carthoris could not leave the control to help his companion. If they hit the lowest level at this speed, they would all be killed instantly.
+
+Below him he could now see the top of Astok's cage in the shaft beside theirs, and he slowed his own to the same speed. The slave began to scream.
+
+"Silence him!" cried Carthoris.
+
+A moment later a limp body fell to the floor of the cage.
+
+"He is silenced," said Kar Komak.

@@ -1,0 +1,65 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter X: KAR KOMAK, THE BOWMAN (2/4)
+
+TEXT:
+He did not know how far the people of Dusar had gone to destroy the friendship and alliance between the three great powers of the eastern hemisphere, Helium, Ptarth and Kaol.
+
+Agents of Dusar had found important posts in the foreign offices of the three great nations. Through these men, messages from one jeddak, or emperor, to another were changed and confused. At last the patience and pride of the three rulers, who had been friends, could no longer bear the insults in these false papers. Carthoris knew nothing of this.
+
+Nor did he know what John Carter, Warlord of Mars, had done. Even to the last, he had refused to let the jeddak of Helium declare war against either Ptarth or Kaol. He believed completely in his son, and he was sure that everything would finally be explained.
+
+And now two great fleets were moving toward Helium, while the Dusarian spies at the court of Tardos Mors, its jeddak, made sure that the twin cities knew nothing of their danger.
+
+Thuvan Dihn had declared war. But the messenger sent with the declaration was a Dusarian, who had made sure that no warning of the approach of an enemy fleet reached the twin cities.
+
+For several days Helium had had no diplomatic relations with her two most powerful neighbours. When the ministers left, all wireless communication between the two sides had stopped, as is usual on Mars.
+
+But Carthoris was ignorant of all this. All that interested him now was finding Thuvia of Ptarth. Her tracks beside those of the huge banth had been clear as far as the tunnel, and he could now see them again, leading south into the low hills.
+
+He followed them quickly down toward the dead sea-bottom. There he knew he would lose the trail, because the yellow-brown plants sprang back after every step. Suddenly he was surprised to see a naked man approaching him from the north-east.
+
+As the man came closer, Carthoris stopped to wait for him. He knew that the man was unarmed, and that he was apparently a Lotharian, for his skin was white and his hair was reddish-brown.
+
+He approached Carthoris without any sign of fear, and when he was quite close he cheerfully called out "kaor," the Martian greeting.
+
+"Who are you?" asked Carthoris.
+
+"I am Kar Komak, odwar, or general, of the bowmen," replied the other. "A strange thing has happened to me. For ages Tario has been bringing me into existence when he needed the army of his mind. Of all the bowmen, it is Kar Komak who has most often been given solid form.
+
+"For a long time Tario has been fixing his mind on making me permanent. He could not stop thinking that some day this could be done, and that the future of Lothar would then be safe. He claimed that matter did not exist except in the imagination of man, and that everything was mental. So he believed that if he kept making his suggestion, I would in the end become a permanent suggestion in the minds of all creatures.
+
+"Yesterday he succeeded, but at such a time! He cannot have known it, just as I did not know it myself. I was with my horde of yelling bowmen, chasing the fleeing men of Torquas back to their yellow-brown plains.
+
+"As darkness fell, the time came for us to fade once more into thin air. Suddenly I found myself alone on the edge of the great plain over there, at the foot of the low hills.
+
+"My men had gone back to the nothingness from which they had come, but I remained, naked and unarmed.
+
+"At first I could not understand, but at last I realized what had happened. Tario's long suggestions had finally worked, and Kar Komak had become a reality in the world of men. But my belts and my weapons had faded away with my companions, leaving me naked and unarmed in an enemy country far from Lothar."
+
+"Do you wish to return to Lothar?" asked Carthoris.
+
+"No!" replied Kar Komak quickly. "I have no love for Tario. I am a creature of his mind, so I know him too well. He is a cruel tyrant, a master I have no desire to serve. Now that he has succeeded in making me permanent, he will be unbearable. He will go on until he has filled Lothar with his creatures. I wonder if he has succeeded as well with the maid of Lothar."
+
+"I thought there were no women there," said Carthoris.
+
+"In a hidden room in Tario's palace," replied Kar Komak, "the jeddak has kept up the suggestion of a beautiful girl, hoping that some day she would become permanent. I have seen her there. She is wonderful! But for her sake, I hope that Tario does not succeed as well with her as he has with me.
+
+"Now, red man, I have told you about myself. What about you?"
+
+Carthoris liked the bowman's face and manner. The man had shown no doubt or fear as he approached the heavily armed prince, and he had spoken directly and clearly.

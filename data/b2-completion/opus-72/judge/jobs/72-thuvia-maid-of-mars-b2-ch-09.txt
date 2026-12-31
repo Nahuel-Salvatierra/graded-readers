@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter II: SLAVERY (4/4)
+
+TEXT:
+Beyond the gatekeeper he came to a line of strange carriers. To Earthly eyes they would have looked like eight-foot shells with pointed noses, for some giant gun. They moved slowly, one behind another, along a track cut into the floor. Half a dozen attendants helped passengers to enter, or directed the carriers to their proper destination.
+
+Vas Kor approached an empty one. On its nose was a dial with a pointer. He set the pointer for a certain station in Greater Helium, raised the curved lid, stepped in and lay down on the soft, padded bottom. An attendant closed the lid, which locked with a little click, and the carrier continued slowly on its way.
+
+Soon it switched itself automatically to another track. A moment later it entered one of a series of tubes with dark mouths.
+
+The instant its whole length was inside the black opening, it shot forward with the speed of a rifle bullet. There was a moment of rushing sound, then a soft but sudden stop. Slowly the carrier came out at another platform, and another attendant raised the lid. Vas Kor stepped out at the station beneath the centre of Greater Helium, seventy-five miles from the point where he had started.
+
+Here he went up to the street and stepped immediately into a waiting ground flier. He said no word to the slave sitting in the driver's seat. Clearly he had been expected, and the fellow had received his instructions before he came.
+
+Vas Kor had hardly taken his seat when the flier went quickly into the fast-moving line of traffic. Soon it turned from the broad, crowded avenue into a quieter street, then left the busy district for an area of small shops. It stopped at one with the sign of a dealer in foreign silks.
+
+Vas Kor entered the low-ceilinged room. A man at the far end waved him toward an inner room, but gave no other sign that he knew him until he had followed his visitor in and closed the door.
+
+Then he faced him and saluted respectfully.
+
+"Most noble—" he began, but Vas Kor silenced him with a gesture.
+
+"No formalities," he said. "We must forget that I am anything other than your slave. If everything has been carried out as carefully as it was planned, we have no time to waste. We should be on our way to the slave market. Are you ready?"
+
+The merchant nodded. From a great chest he took the plain harness of a slave, which had no signs on it, and Vas Kor put it on at once. Then the two left the shop by a rear door and followed a winding alley to an avenue beyond, where they entered a waiting flier.
+
+Five minutes later the merchant was leading his slave to the public market. A great crowd filled the open space, and in its centre stood the slave block, the platform where slaves were shown for sale.
+
+The crowds were enormous that day, for Carthoris, Prince of Helium, was to be the main buyer.
+
+One by one the masters climbed the speaker's platform beside the slave block on which their slaves stood. Briefly and clearly, each described the good qualities of what he was offering.
+
+When all had finished, the major-domo, the chief servant of the Prince of Helium's house, called back to the block those slaves who had made a good impression on him. For these he had made a fair offer.
+
+There was little argument about price, and none at all when Vas Kor was placed on the block. His merchant-master accepted the first offer that was made for him, and in this way a Dusarian noble entered the household of Carthoris.

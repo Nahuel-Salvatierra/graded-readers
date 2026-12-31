@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter V: THE FAIR RACE (2/6)
+
+TEXT:
+The harness was still on the body of the huge Martian animal. Carthoris could not doubt that this was the very thoat on which the green warrior had carried away Thuvia of Ptarth.
+
+But where were the rider and his prisoner? The Prince of Helium shook with horror as he thought about what had probably happened to them.
+
+Human flesh is the food that the fierce Martian lion, the banth, wants most. Its great body and giant muscles need enormous quantities of meat to keep them strong.
+
+Two human bodies would only have made the creature hungrier. To Carthoris it seemed only too likely that it had killed and eaten the green man and the red girl. It must have finished the tastier part of its meal first and left the body of the mighty thoat for later.
+
+The blind banth was still charging savagely and aimlessly to and fro. Now it had passed beyond the animal that the other banth had killed. There the light wind carried the smell of fresh blood to its nose.
+
+Its movements were no longer wild. With its tail stretched out and foam on its jaws, it charged as straight as an arrow for the body of the thoat. There the other mighty killer stood with its front feet on the slate-grey side, waiting to defend its meat.
+
+When the charging banth was twenty steps from the dead thoat, the killer gave its terrible challenge and sprang forward with a mighty leap to meet it.
+
+The battle that followed filled even the warlike Carthoris with awe. The mad tearing, the horrible, deafening roars and the merciless savagery of the blood-stained beasts held him so that he could not move. When it was over, the two creatures lay with their heads and shoulders torn to pieces, and their dead jaws were still buried in each other's bodies. Only by an effort of will did Carthoris break free from the spell.
+
+He hurried to the side of the dead thoat and searched for signs of the girl. He feared that she had shared the animal's fate, but nowhere could he find anything to prove it.
+
+With a slightly lighter heart he started out to explore the valley. But he had taken hardly a dozen steps when he noticed a jewelled object shining on the grass.
+
+He picked it up and saw at once that it was a woman's hair ornament. On it was the sign of the royal house of Ptarth.
+
+But there was something darker in this discovery. Blood, still wet, stained the magnificent jewels.
+
+Carthoris could hardly breathe as he imagined the terrible things that this might mean. Yet he could not and would not believe it.
+
+It was impossible that such a radiant creature could have met so horrible an end. It was unbelievable that the glorious Thuvia should ever stop living.
+
+Carthoris, Prince of Helium, wore a harness that was already covered with jewels. A strap crossed his great chest, above his loyal heart, and to this he fastened the shining thing. Thuvia of Ptarth had worn it, and by wearing it she had made it holy to him.
+
+Then he went on his way into the heart of the unknown valley.
+
+For the most part, the giant trees stopped him from seeing more than a very short distance. Now and then he caught sight of the high hills that surrounded the valley on every side. They stood out clearly under the light of the two moons, but he knew that they were far away and that the valley was immense.
+
+He continued his search for half the night. Then the distant sound of screaming thoats brought him to a sudden stop.
+
+These animals are nearly always angry, and he let their noise guide him. He moved forward quietly through the trees until at last he came to a flat plain without trees. In its centre a mighty city raised its shining domes and brightly coloured towers.
+
+Around the walled city the red man saw a huge camp of the green warriors of the dead sea-bottoms. As he looked carefully over the city, he realized that this was no deserted city from a dead past.
+
+But what city could it be? His studies had taught him that the fierce green men of the Torquasian tribe were the only rulers of this little-explored part of Barsoom, as Martians call Mars. No red man had yet succeeded in reaching the heart of their land and returning to the civilized world.
+
+The men of Torquas had perfected huge guns, and they shot with unnatural skill. Nearby red nations had made a few determined efforts to explore their country with battle fleets of airships. Each time, the Torquasians had driven them back.

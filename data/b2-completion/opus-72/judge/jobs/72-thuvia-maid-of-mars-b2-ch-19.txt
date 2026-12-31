@@ -1,0 +1,59 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter V: THE FAIR RACE (3/6)
+
+TEXT:
+Carthoris was sure that he was inside the borders of Torquas, but he had never dreamed that such a wonderful city existed there. The records of the past had not even hinted at it. The Torquasians were known to live in the deserted cities of the dying planet, as the other green men of Mars did. No green horde had ever built a single building, except the low-walled incubators where the sun's heat hatches their young.
+
+The camp of green warriors surrounded the city, about five hundred yards from its walls. Between the camp and the city there was no kind of wall or other protection against rifle or cannon fire. Yet now, in the light of the rising sun, Carthoris could clearly see many figures moving along the top of the high wall and on the roofs beyond.
+
+He was sure that they were beings like himself, though they were too far away for him to be certain that they were red men.
+
+Almost immediately after sunrise the green warriors began firing at the little figures on the wall. To Carthoris' surprise, nobody fired back. Soon the last of the city's people had taken shelter from the green men's unnatural skill with the rifle, and no further sign of life could be seen beyond the wall.
+
+Then Carthoris began to circle behind the attackers' line, staying in the shelter of the trees at the edge of the plain. He hoped, against all probability, that somewhere he would see Thuvia of Ptarth. Even now he could not believe that she was dead.
+
+It was a miracle that he was not discovered, for mounted warriors were constantly riding back and forth between the camp and the forest. The long day passed, and still he continued his seemingly hopeless search. Then, near sunset, he came opposite a mighty gate in the city's western wall.
+
+The main force of the attacking horde seemed to be here. A great platform had been built, and on it Carthoris could see a huge green warrior sitting low, surrounded by others of his kind.
+
+This, then, must be the notorious Hortan Gur, Jeddak of Torquas, the fierce old monster of the south-western hemisphere. The green hordes of Mars build platforms in temporary camps, or on the march, only for a jeddak, or emperor.
+
+As the Heliumite watched, he saw another green warrior push his way toward the platform, dragging a captive beside him. When the warriors around them moved apart to let the two pass, Carthoris caught a quick sight of the prisoner.
+
+His heart leaped with joy. Thuvia of Ptarth was still alive!
+
+It was difficult for Carthoris not to rush forward at once to the side of the princess. But in the end his better judgment won. He knew that against so many enemies he would only be throwing away any future chance to help her.
+
+He saw her dragged to the foot of the platform. He saw Hortan Gur speak to her. He could not hear the creature's words, nor Thuvia's reply, but it must have angered the green monster. Carthoris saw him leap toward the prisoner and strike her a cruel blow across the face with his arm, which wore bands of metal.
+
+Then the son of John Carter, Jeddak of Jeddaks, Warlord of Mars, went mad. A blood-red mist floated before his eyes, the same mist through which his father had looked at countless enemies.
+
+His half-Earthly muscles quickly obeyed his will. They sent him in enormous leaps toward the green monster that had struck the woman he loved.
+
+The Torquasians were not looking toward the forest. All eyes had been on the girl and their jeddak. They laughed loudly and horribly at the clever answer that the green emperor had given to his prisoner's request for freedom.
+
+Carthoris had covered about half the distance between the forest and the green warriors when something new happened. It drew their attention even further away from him.
+
+A man appeared on a high tower inside the surrounded city. He turned up his face, and from his mouth came a series of frightful cries. High, strange and terrifying, they swept across the city's walls, over the heads of the attackers, and out across the forest to the furthest edges of the valley.
+
+Once, twice, three times the terrible sound struck the ears of the listening green men. Then, from far, far away across the broad woods, a cry came back in answer, sharp and clear.
+
+It was only the first. Similar savage cries rose from every side, until the world seemed to shake with their echoes.
+
+The green warriors looked nervously this way and that. They did not know fear as Earth men may know it, but when they met something unusual, their normal confidence left them.

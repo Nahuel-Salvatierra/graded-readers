@@ -1,0 +1,61 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter V: THE FAIR RACE (4/6)
+
+TEXT:
+And then the great gate in the city wall opposite Hortan Gur's platform suddenly opened wide. Out of it came one of the strangest sights Carthoris had ever seen, though he had time for only a single quick look. He saw tall bowmen coming through the gate behind long, oval shields. He noticed their flowing red-brown hair, and realized that the growling things at their side were banths, the fierce lions of Mars.
+
+Then he was in the middle of the astonished Torquasians with his long-sword drawn. Thuvia of Ptarth was the first to notice him. To her startled eyes it seemed that she was looking at John Carter himself, so strangely similar was the way the father and the son fought.
+
+Carthoris even had the famous fighting smile of his father, the man from Virginia. And the sword arm! Ah, how clever it was, and how fast!
+
+All around was noise and confusion. Green warriors were leaping onto the backs of their restless, screaming thoats. Calots, the huge dogs of Mars, were growling savagely, eager to be at the throats of the approaching enemy.
+
+Thar Ban and another warrior, beside the platform, had been the first to notice Carthoris coming. It was with them that he fought for possession of the red girl, while the others hurried to meet the army advancing from the city.
+
+Carthoris was trying both to defend Thuvia of Ptarth and to reach the horrible Hortan Gur, so that he could take revenge for the blow the creature had struck the girl.
+
+Two warriors had turned to help Thar Ban and his companion drive back this daring red man. Carthoris reached the platform over their dead bodies, just as Hortan Gur was about to leap from it onto the back of his thoat.
+
+The green warriors were mainly paying attention to the bowmen who were advancing on them from the city, and to the savage banths walking beside them. These cruel beasts of war were infinitely more terrible than the green men's own savage calots.
+
+As Carthoris leaped onto the platform, he pulled Thuvia up beside him. Then he turned on the departing jeddak, the green emperor, with an angry challenge and a thrust of his sword.
+
+When the point pricked his green skin, Hortan Gur turned on his enemy with a snarl. But at the same instant two of his chiefs called to him to hurry. The charge of the fair-skinned people of the city was becoming more serious than the Torquasians had expected.
+
+Hortan Gur did not stay to fight the red man. He promised to deal with him after he had finished with the citizens of the walled city, who had dared to attack. Then he leaped onto his thoat and galloped off to meet the bowmen, who were advancing rapidly.
+
+The other warriors quickly followed their jeddak, leaving Thuvia and Carthoris alone on the platform.
+
+Between them and the city a terrific battle was raging. The fair-skinned warriors had only their long bows and a kind of short-handled war-axe. At close range they were almost helpless against the savage green men on their thoats. But at a distance their sharp arrows killed just as many as the green men's radium bullets did.
+
+But if the warriors themselves were weaker, their savage companions, the fierce banths, were not. The two lines had hardly met when hundreds of these terrible creatures leaped among the Torquasians. They dragged warriors from their thoats, they dragged down the huge thoats themselves, and they spread terror among all before them.
+
+The number of the citizens was also to their advantage. Whenever a warrior fell, it seemed that twenty more took his place, so constant was the stream of men pouring from the city's great gate.
+
+And so, because of the fierceness of the banths and the number of the bowmen, the Torquasians at last fell back. Soon the platform on which Carthoris and Thuvia stood was in the very centre of the fight.
+
+It seemed a miracle to both of them that neither was hit by a bullet or an arrow. But at last the battle had moved completely past them, and they were alone between the fighters and the city. Around them were only the dying and the dead, and about twenty growling banths. These were less well trained than the others, and they were moving among the bodies in search of meat.
+
+To Carthoris the strangest part of the battle had been the terrible number of men killed by the bowmen with their rather weak weapons. Nowhere could he see a single wounded green man, but their dead lay thick on the battlefield.
+
+Death seemed to follow at once from the slightest prick of a bowman's arrow, and it seemed that no arrow ever missed. There could be only one explanation: the points were poisoned.
+
+Soon the sounds of fighting died away in the distant forest. It was quiet, except for the growling of the banths as they ate. Carthoris turned toward Thuvia of Ptarth. Neither of them had spoken yet.
+
+"Where are we, Thuvia?" he asked.

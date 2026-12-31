@@ -1,0 +1,57 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VIII: THE HALL OF DOOM (4/4)
+
+TEXT:
+He would say no more than that. He just sat on the edge of the jeddak's couch and waited.
+
+Carthoris moved to Thuvia's side. He stood there with his sword drawn, and his brave eyes searched the great room without rest, so that no enemy could surprise them.
+
+For what seemed like hours, no sound broke the silence of this tomb for the living. Nothing told them when or how they would die. The waiting was terrible, and even Carthoris of Helium began to feel the strain on his nerves. If he had known how and from where death would strike, he could have met it without fear. But he knew nothing of their killers' plans, and the hideous tension was hurting him badly.
+
+Thuvia of Ptarth moved quite close to him. She felt safer with his arm against hers, and her touch helped him to control himself again. He turned toward her with his old smile.
+
+"It seems that they are trying to frighten us to death," he said, laughing. "I am ashamed to confess it, but I think they had almost succeeded with me."
+
+She was about to reply when a fearful shriek came from the lips of the Lotharian.
+
+"The end is coming!" he cried. "The end is coming! The floor! The floor! Oh, Komal, be merciful!" Komal was the god of Lothar.
+
+Thuvia and Carthoris did not need to look at the floor to notice the strange movement that was taking place.
+
+Slowly, from all sides, the marble floor was sinking toward the centre. At first the movement was so gradual that they hardly noticed it. But soon the slope became so steep that they could stand easily only by bending one knee a good deal.
+
+Jav was still shrieking and holding on desperately to the royal couch, which had already begun to slide toward the centre of the room. There, Thuvia and Carthoris suddenly noticed a small hole. It grew wider as the floor took on the shape of a funnel.
+
+Now it became more and more difficult to hold on to the steep slope of smooth, polished marble.
+
+Carthoris tried to support Thuvia, but he himself began to slip toward the growing hole.
+
+To hold the smooth stone better, he kicked off his leather sandals and pressed his bare feet against the sickening slope. At the same time, he threw his arms around the girl to support her.
+
+In her terror, she put her own hands around his neck. Her cheek was close to his. Death seemed very near, and it was far more terrifying because they could not see it or know what form it would take.
+
+"Courage, my princess," he whispered.
+
+She looked up into his face. She saw smiling lips above hers, and brave eyes, without any fear, looking deeply into her own.
+
+Then the floor sank and tilted more quickly. Suddenly they slipped and were thrown down toward the hole.
+
+Jav's screams sounded strange and horrible in their ears. Then the three found themselves piled on top of Tario's royal couch, which had stuck in the hole at the bottom of the marble funnel.
+
+For a moment they breathed more freely, but soon they discovered that the hole was still growing. The couch slipped downward. Jav shrieked again. They had a sickening feeling as everything gave way beneath them, and they fell through darkness to an unknown death.

@@ -1,0 +1,59 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter II: SLAVERY (1/4)
+
+TEXT:
+The ruler of Ptarth, followed by his courtiers, came down from the landing stage above the palace. The servants took their places behind their royal or noble masters, and one of them stayed until everyone else had passed. Then he bent down quickly, pulled the sandal from his right foot and slipped it into his pocket-pouch.
+
+When the group reached the lower levels, the jeddak sent them away with a sign. Nobody noticed that the bold fellow who had drawn so much attention to himself before the Prince of Helium left was no longer among the other servants.
+
+Nobody had thought to ask which noble he served. A Martian noble has many followers, who come and go as their master wishes, so a new face is hardly ever questioned. Everyone who wants to serve the nobles of the court is examined very strictly. For this reason, the fact that a man has passed inside the palace walls is considered certain proof of his loyalty to the jeddak.
+
+It was a good rule, and it was relaxed only out of politeness, for the attendants of visiting royalty from a friendly foreign power.
+
+Late in the morning of the next day, a giant servant wearing the harness of a great Ptarth noble's house passed out through the palace gates into the city. He walked quickly along one broad avenue and then another until he had left the district of the nobles and reached the shops. Here he looked for an impressive building that rose like a spire toward the sky. Its outer walls were richly decorated with delicate carvings and detailed mosaics.
+
+It was the Palace of Peace, which housed the representatives of the foreign powers, or rather their embassies. The ministers themselves lived in splendid palaces in the district of the nobles.
+
+Here the man found the embassy of Dusar. A clerk stood up with a questioning look as he entered. When the man asked to speak to the minister, the clerk asked for proof of who he was. The visitor slipped a plain metal band from above his elbow, pointed to some words on its inner surface, and whispered a word or two to the clerk.
+
+The clerk's eyes went wide, and at once he became very respectful. He bowed the stranger to a seat and hurried to an inner room with the armband in his hand. A moment later he reappeared and led the caller to the minister.
+
+The two were alone together behind closed doors for a long time. When at last the giant servant came out of the inner office, he was smiling with dark satisfaction. From the Palace of Peace he hurried directly to the palace of the Dusarian minister.
+
+That night two swift fliers left the same palace roof. One raced toward Helium; the other—
+
+Thuvia of Ptarth was walking in the gardens of her father's palace, as she did every night before going to bed. Her silks and furs were pulled around her, for the air of Mars is cold after the sun has dropped quickly below the planet's western edge.
+
+The girl's thoughts moved from her coming marriage, which would make her empress of Kaol, to the handsome young man from Helium who had laid his heart at her feet the day before.
+
+It would be difficult to say whether pity or regret made her face sad. She was looking toward the southern sky, where she had watched the lights of his flier disappear the previous night.
+
+It is also impossible to guess exactly what she felt when she saw the lights of a flier coming fast out of the distance from that very direction. It was as though the strength of the princess's thoughts were pulling it toward her garden.
+
+She saw it circle lower above the palace until she was sure that it was preparing to land.
+
+Soon the powerful beam of its searchlight shot down from the bow. For a brief moment it fell on the landing stage. It showed the figures of the Ptarthian guard and turned the jewels on their splendid harnesses into bright points of fire.
+
+Then the blazing light swept on across the polished domes and graceful towers, and down into court, park and garden. At last it stopped on the stone bench and on the girl standing beside it, her face turned up toward the flier.
+
+The searchlight rested on Thuvia of Ptarth for only a moment, and then it went out as suddenly as it had come on. The flier passed on above her and disappeared beyond a group of tall skeel trees that grew within the palace grounds.
+
+The girl stood for some time as it had left her, except that her head was bent and her eyes were lowered in thought.
+
+Who could it have been but Carthoris? She tried to feel angry that he had returned in this way to spy on her, but she found it difficult to be angry with the young prince of Helium.

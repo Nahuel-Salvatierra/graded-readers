@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIV: KULAN TITH’S SACRIFICE (5/5)
+
+TEXT:
+The green men were disappearing toward the west, behind a low point of land on what had once been an island. Close behind them raced the swift bowmen of a time long past. Among them, moving steadily to the front, Carthoris and Thuvia could see the mighty figure of Kar Komak. He waved his Torquasian short sword above his head as he urged his creatures after the retreating enemy.
+
+As the last of them disappeared behind it, Carthoris turned toward Thuvia of Ptarth.
+
+"They have taught me a lesson, these vanishing bowmen of Lothar," he said. "When they have done their work, they do not stay to embarrass their masters by their presence. Kulan Tith and his warriors are here to protect you. My acts have proved that my intentions were honest. Good-bye." He knelt at her feet and raised a piece of her harness to his lips.
+
+The girl reached out a hand and laid it on the thick black hair of the head bent before her. Softly she asked:
+
+"Where are you going, Carthoris?"
+
+"With Kar Komak, the bowman," he replied. "There I shall find fighting, and I shall forget."
+
+The girl put her hands before her eyes, as though to shut out the sight of some great temptation.
+
+"May my ancestors have mercy on me," she cried, "if I say the thing I have no right to say. But I cannot see you throw your life away, Carthoris, Prince of Helium! Stay, my chieftain. Stay, for I love you!"
+
+A cough behind them made them both turn. There, not two steps away, stood Kulan Tith, Jeddak of Kaol.
+
+For a long moment no one spoke. Then Kulan Tith cleared his throat.
+
+"I could not help hearing all that passed between you," he said. "I am not such a fool that I cannot see your love for each other. Nor am I blind to your high honour, Carthoris. It made you risk your life and hers to save mine, though you thought that this very act would take away your chance to keep her for your own.
+
+"I must also respect the virtue that has kept you, Thuvia, from speaking words of love to this Heliumite, for I know that I have just heard you declare your passion for him for the first time. I do not blame you. I would rather have blamed you if you had entered a marriage with me without love.
+
+"Take back your freedom, Thuvia of Ptarth," he cried, "and give it to the one who already holds your heart! And when the golden collars are fastened around your necks, you will see that Kulan Tith's sword is the first to be raised, to declare eternal friendship for the new Princess of Helium and her royal husband!"

@@ -1,0 +1,91 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IX: THE BATTLE IN THE PLAIN (1/4)
+
+TEXT:
+The bottom of the funnel could not have been far above the floor of the room below, for all three victims of Tario's anger landed unhurt.
+
+Carthoris, still holding Thuvia tightly against his chest, landed on his feet like a cat and softened the shock for the girl. His feet had hardly touched the rough stone floor of this new room when his sword was out and ready for use. But though the room was lit, there was no sign of an enemy.
+
+Carthoris looked toward Jav. The man was white with fear.
+
+"What is going to happen to us?" asked the man from Helium. "Forget your terror long enough to tell me, man! Then I can be ready to make them pay as much as possible for my life and that of the Princess of Ptarth."
+
+"Komal!" whispered Jav. "We are to be eaten by Komal!"
+
+"Your god?" asked Carthoris.
+
+The Lotharian nodded. Then he pointed toward a low doorway at one end of the room.
+
+"He will come at us from there. Put down your little sword, fool. It will only make him angrier and our sufferings worse."
+
+Carthoris smiled and held his long-sword more firmly.
+
+Soon Jav gave a horrified moan and pointed toward the door.
+
+"He has come," he whimpered.
+
+Carthoris and Thuvia looked that way, expecting to see some strange and fearful creature in human form. To their astonishment, they saw the broad head and shoulders, with a great mane, of a huge banth, the fierce Martian lion. It was the largest that either had ever seen.
+
+Slowly and with dignity, the mighty beast came into the room. Jav had fallen to the floor and was crawling in the same slavish way that he had used with Tario. He spoke to the fierce beast as if it were a human being, begging it for mercy.
+
+Carthoris stepped between Thuvia and the banth, his sword ready to fight the beast for their lives. Thuvia turned toward Jav.
+
+"Is this Komal, your god?" she asked.
+
+Jav nodded. The girl smiled. Then she went past Carthoris and walked quickly toward the growling beast.
+
+In low, firm tones she spoke to it, as she had spoken to the banths of the Golden Cliffs and to those that ate the dead before the walls of Lothar.
+
+The beast stopped growling. With its head down, purring like a cat, it came humbly to the girl's feet. Thuvia turned toward Carthoris.
+
+"It is only a banth," she said. "We have nothing to fear from it."
+
+Carthoris smiled.
+
+"I did not fear it," he replied, "for I, too, believed it to be only a banth, and I have my long-sword."
+
+Jav sat up and stared at the sight before him. The slender girl was running her fingers through the yellow-brown mane of the huge creature that he had thought was a god, while Komal rubbed his hideous nose against her side.
+
+"So this is your god!" laughed Thuvia.
+
+Jav looked confused. He hardly knew whether he dared to risk offending Komal. Superstition is very strong. Even when we know that we have worshipped something false, we hesitate to admit it.
+
+"Yes," he said, "this is Komal. For ages the enemies of Tario have been thrown into this pit to fill his stomach, for Komal must be fed."
+
+"Is there any way out of this room to the avenues of the city?" asked Carthoris.
+
+Jav shrugged.
+
+"I do not know," he replied. "I have never been here before, and I have never wanted to be."
+
+"Come," suggested Thuvia, "let us explore. There must be a way out."
+
+Together the three approached the doorway through which Komal had entered the room where they were supposed to die. Beyond it was the beast's den, a place with a low roof and a small door at the far end.
+
+To their delight, this opened with an ordinary latch, and they entered a circular arena with rows of seats around it.
+
+"Here is where Komal is fed in public," explained Jav. "If Tario had dared, we would have met our fate here. But he was too afraid of your sharp sword, red man, and so he threw us all down into the pit. I did not know how closely the two rooms were connected. Now we can easily reach the avenues and the city gates. Only the bowmen may try to stop us. But we know their secret, so I doubt that they have the power to harm us."
+
+Another door led to some steps that rose from the arena, up through the seats, to an exit at the back of the hall. Beyond this, a straight, broad corridor ran directly through the palace to the gardens at the side.
+
+No one appeared to question them as they went on, with mighty Komal walking by the girl's side.
+
+"Where are the people of the palace, the jeddak's servants and followers?" asked Carthoris. "Even in the city streets, as we came through, I hardly saw a sign of a human being. Yet everything around us shows that a great many people lived here."
+
+Jav sighed.
