@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part II: OTHER WORLDS (12/21)
+
+TEXT:
+I looked below, and saw with my physical eye all the separate members and details of my home, which until then I had only worked out with my mind. And how poor and shadowy were my guesses in comparison with the reality which I now saw! My four Sons were calmly asleep in the North-Western rooms, and my two orphan Grandsons to the South. The Servants, the Butler and my Daughter were all in their separate rooms. Only my loving Wife, alarmed by my continued absence, had left her room and was walking up and down in the Hall, anxiously waiting for my return. The Page, too, had been woken by my cries and had left his room. He pretended that he was finding out whether I had fallen somewhere in a faint, but he was secretly looking into the cabinet in my study. All this I could now SEE, and not merely work out. As we came nearer and nearer, I could make out even the contents of my cabinet, and the two chests of gold, and the tablets which the Sphere had mentioned.
+
+The whole house lay open below me like a plan drawn on paper. The Hall was in the middle and the rooms were arranged round it. There was one door for men and another for women, and two Policemen were outside.
+
+I was touched by my Wife's distress, and I wanted to jump downward to comfort her, but I found that I could not move. "Do not trouble yourself about your Wife," said my Guide. "She will not be left in anxiety for long. Meanwhile, let us take a general view of Flatland."
+
+Once more I felt myself rising through space. It was just as the Sphere had said. The further we moved away from the object we were looking at, the larger the field of vision became. My native city, with the inside of every house and every creature in it, lay open to my view in miniature, like a tiny model. We rose higher, and the secrets of the earth, the depths of mines and the deepest caves of the hills, were laid bare before me.
+
+I was filled with awe at the sight of the mysteries of the earth, uncovered in this way before my unworthy eye. I said to my Companion, "See, I have become like a God. For the wise men in our country say that to see all things, or, as they express it, OMNIVIDENCE, is a quality that belongs to God alone."
+
+There was some scorn in the voice of my Teacher as he answered, "Is it so indeed? Then your wise men should worship the very pickpockets and murderers of my country as Gods, for there is not one of them who does not see as much as you see now. But trust me, your wise men are wrong."
+
+"Then does omnividence belong to others besides Gods?" I asked.
+
+"I do not know," said the Sphere. "But suppose that a pickpocket or a murderer of our country can see everything that is in your country. Surely that is no reason why you should accept the pickpocket or murderer as a God. This omnividence, as you call it (it is not a common word in Spaceland), does it make you more just, more merciful, less selfish, more loving? Not in the least. Then how does it make you more divine?"
+
+"'More merciful, more loving!'" I repeated. "But these are the qualities of women! And we know that a Circle is a higher Being than a Straight Line, since knowledge and wisdom are to be valued more than mere affection."
+
+"It is not for me to put human qualities in order of merit," said the Sphere. "Yet many of the best and wisest people in Spaceland think more of the affections than of the understanding. They think more of your despised Straight Lines than of the Circles whom you praise so highly. But enough of this. Look over there. Do you know that building?"
+
+I looked, and far away I saw an immense Polygonal structure, that is, a building with many sides. I recognized it as the General Assembly Hall of the States of Flatland. It was surrounded by dense lines of Pentagonal buildings at right angles to each other, which I knew to be streets. I understood that I was approaching the great Metropolis, the chief city of the land.

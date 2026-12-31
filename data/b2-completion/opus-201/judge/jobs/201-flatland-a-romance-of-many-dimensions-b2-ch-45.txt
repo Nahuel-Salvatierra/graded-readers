@@ -1,0 +1,27 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part II: OTHER WORLDS (21/21)
+
+TEXT:
+So I have not made a single convert, and, as far as I can see, the Revelation that comes once in a thousand years has been made to me for nothing. Up in Spaceland, Prometheus was tied up for bringing down fire for human beings. But I, poor Flatland Prometheus, lie here in prison for bringing down nothing to my countrymen. Yet I live in the hope that these memoirs, in some way, I do not know how, may reach the minds of humanity in Some Dimension. There they may stir up a race of rebels who will refuse to be shut up in a limited number of Dimensions.
+
+That is the hope of my brighter moments. Alas, it is not always so. At times one heavy thought weighs on me: I cannot honestly say that I am sure of the exact shape of the Cube, which I saw once and have often longed for since. In my visions at night the mysterious rule, "Upward, not Northward", follows me like a Sphinx, the monster with a riddle, eating up my soul.
+
+It is part of the suffering which I bear for the cause of the Truth that there are times when my mind is weak. Then Cubes and Spheres slip away into the background, among things that can hardly exist. Then the Land of Three Dimensions seems almost as unreal as the Land of One or None. Even this hard wall that keeps me from my freedom, these very tablets on which I am writing, and all the solid realities of Flatland itself, appear no better than the product of a sick imagination, or a dream with nothing real beneath it.
+
+The end of Flatland. My vision, which had nothing solid to rest on, melted into thin air. It was such stuff as dreams are made of.

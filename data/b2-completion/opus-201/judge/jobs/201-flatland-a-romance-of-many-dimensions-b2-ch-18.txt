@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I: THIS WORLD (15/21)
+
+TEXT:
+It is easy to imagine how attractive this prospect must have been to the Weaker Sex. They looked forward with delight to the confusion that would follow. At home they might hear political and church secrets which were intended not for them but for their husbands and brothers. They might even give orders in the name of a priestly Circle. Out of doors, the striking combination of red and green alone would surely lead the common people into endless mistakes. Whatever respect the Circles lost from the passers-by, the Women would gain.
+
+If the Women's silly and improper behaviour were blamed on the Circular Class, there would be a scandal, and as a result the Constitution itself would be overturned. But the Female Sex could not be expected to give a thought to these things. Even in the households of the Circles, the Women were all in favour of the Universal Colour Bill.
+
+The second aim of the Bill was to corrupt and weaken the Circles themselves little by little. While minds in general were decaying, they still kept their original clearness and strength of understanding. From their earliest childhood, the Nobles were used to the total absence of Colour in their Circular households. They alone preserved the Sacred Art of Sight Recognition, with all the advantages that come from that admirable training of the mind. And so, until the Bill was introduced, the Circles had not only held their position but, by avoiding the popular fashion, had even increased their lead over the other classes.
+
+The clever Irregular described above, the real author of this devilish Bill, now decided to do two things at a single blow. He would lower the position of the ruling Priests by forcing them to accept the pollution of Colour. At the same time he would destroy their opportunities of training at home in the Art of Sight Recognition. Without their pure and colourless homes, their minds would grow weak.
+
+Once they were touched by the stain of colour, every Circle, parent or child, would corrupt the other. The Circular infant would find no problems to exercise his understanding, except in distinguishing between his Father and his Mother. Too often the Mother's tricks would be likely to spoil even these problems, and shake the child's faith in all logical conclusions. Thus, by degrees, the intellectual brightness of the Priestly Order would fade. The road would then lie open to the total destruction of all government by the Aristocracy, and to the fall of our Privileged Classes.
+
+Section 10. Of the Suppression of the Chromatic Sedition
+
+The campaign for the Universal Colour Bill continued for three years, and up to the last moment it seemed that this Chromatic Sedition, or Colour rebellion, would end in the victory of Anarchy.
+
+A whole army of Polygons, who came out to fight as private soldiers, was completely destroyed by a stronger force of Isosceles Triangles. The Squares and Pentagons, meanwhile, remained neutral.
+
+Worst of all, some of the ablest Circles were killed by furious wives. In many noble households the wives, made angry by political hatred, wearied their lords with prayers to give up their opposition to the Colour Bill. Some of them, finding that their prayers were useless, attacked and slaughtered their innocent children and husbands, and died themselves in the act of killing. It is recorded that during those three years no fewer than twenty-three Circles died in quarrels at home.
+
+The danger was great indeed. It seemed as though the Priests had no choice except to give in or to be wiped out. Then suddenly the course of events was completely changed by one of those colourful incidents which have an absurdly large power over the sympathies of the common people. For that reason Statesmen ought never to neglect such incidents. They ought often to expect them, and sometimes, perhaps, to create them.
+
+It happened that there was an Isosceles of a low type, with a brain of little more than four degrees, if that. He had robbed a Tradesman's shop, and was playing by chance with the colours he found there. He painted himself, or had himself painted (for the story varies), with the twelve colours of a Dodecagon. Then he went into the Market Place and, in a false voice, spoke to a young girl, the orphan daughter of a noble Polygon. In former days he had tried in vain to win her love.
+
+He now deceived her again and again. He was helped by a series of lucky accidents, too long to relate, and by the bride's relations, who were almost unbelievably foolish and neglected ordinary precautions. In the end he married her and made her fully his wife. When the unhappy girl discovered the fraud, she killed herself.

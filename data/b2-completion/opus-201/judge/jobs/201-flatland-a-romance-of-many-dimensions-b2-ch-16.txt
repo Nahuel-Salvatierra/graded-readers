@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I: THIS WORLD (13/21)
+
+TEXT:
+The fashion spread like wildfire. Before a week was over, every Square and Triangle in the district had copied the example of Chromatistes, and only a few of the more conservative Pentagons still refused. After a month or two, even the Dodecagons, who have twelve sides, had caught the new habit. Before a year had passed, it had spread to all but the very highest of the Nobility. Needless to say, the custom soon made its way from the district of Chromatistes to the surrounding regions. Within two generations no one in all Flatland was colourless except the Women and the Priests.
+
+Here Nature herself appeared to put up a barrier, and to argue against extending the new fashion to these two classes. The supporters of the change almost always needed many sides as their excuse. "Nature intends distinction of sides to imply distinction of colours." This was the false argument which in those days flew from mouth to mouth, and won over whole towns at a time to the new culture.
+
+But this saying clearly did not apply to our Priests and Women. The Women had only one side, and therefore, if we speak in the plural and very exactly, NO SIDES. The Priests claimed to be really and truly Circles, and not simply high-class Polygons with an infinitely large number of infinitely small sides. If this was so, they too had no sides. The Women confessed this fact with regret, but the Priests used to boast of it, for they were blessed with an outline of one single line, or, in other words, a Circumference.
+
+So these two Classes saw no force in the so-called rule about "Distinction of Sides". When everyone else had yielded to the charms of decorating the body, only the Priests and the Women still remained pure from the pollution of paint.
+
+Call those ancient days of the Colour Revolt immoral, wild, lawless, unscientific, or what you like. Yet, from the point of view of beauty, they were the glorious childhood of Art in Flatland. Sadly, it was a childhood that never grew into manhood, nor even reached the flower of youth. To live was then in itself a delight, because living meant seeing. Even at a small party, the company was a pleasure to look at. In a church or theatre, the rich and varied colours of the audience are said to have proved, more than once, too distracting for our greatest teachers and actors. But the most delightful thing of all, it is said, was the indescribable magnificence of a military review.
+
+Imagine a line of battle of twenty thousand Isosceles suddenly turning about. They exchanged the gloomy black of their bases for the orange and purple of the two sides that form their acute angle. The militia of the Equilateral Triangles wore three colours, red, white and blue. The Square artillerymen, in pale purple, deep blue, strong yellow and dark brown, rotated rapidly near their bright red guns. The five-coloured Pentagons and six-coloured Hexagons rushed and flashed across the field in their duties as surgeons, geometricians and officers' assistants.
+
+All this may well make us believe a famous story about an illustrious Circle. The artistic beauty of the forces under his command overcame him. He threw aside his commander's baton and his royal crown, exclaiming that he now exchanged them for the artist's pencil.
+
+The very language and vocabulary of the period show in part how great and glorious the development of the senses must have been in those days. In the time of the Colour Revolt, even the most ordinary remarks of the most ordinary citizens seem to have been filled with a richer colour of word or thought. To that era we still owe our finest poetry, and whatever rhythm still remains in the more scientific speech of these modern days.
+
+Section 9. Of the Universal Colour Bill
+
+But meanwhile the intellectual Arts were fast decaying.
+
+The Art of Sight Recognition was no longer needed, and so it was no longer practised. Geometry, Statics, Kinetics and other related studies soon came to be considered unnecessary, and were disrespected and neglected even at our University. The lower Art of Feeling quickly met the same fate at our Elementary Schools.
+
+Then the Isosceles classes declared that the Specimens were no longer used or needed. They refused to give the usual tribute, or forced payment, of members of the Criminal classes to the service of Education. This old burden had formerly had two healthy effects at once: it tamed their brutal nature and reduced their excessive numbers. Now that they were free of it, they became more numerous and more insolent every day.

@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I: THIS WORLD (8/21)
+
+TEXT:
+So Nature herself gives us a rising scale, or Alphabet, of angles, from half a degree up to 60 degrees. Specimens of these, that is, living examples, are placed in every Elementary School in the land. Families sometimes slip back, and even more often they make no moral or intellectual progress. The Criminal and Vagabond (homeless) Classes also have an extraordinary number of children. For these reasons there are always far too many individuals of the half degree and single degree class, and plenty of Specimens up to 10 degrees.
+
+These have no civic rights at all. A great number of them do not have enough intelligence even for war, and the States use them for education. They are chained so that they cannot move, which removes all possibility of danger, and are placed in the classrooms of our Infant Schools. There the Board of Education uses them to give the children of the Middle Classes that tact and intelligence which these miserable creatures completely lack themselves.
+
+In some States the Specimens are occasionally fed and allowed to live for several years. But the milder and better governed regions have found another way better, in the long run, for the education of the young. They give no food at all, and replace the Specimens every month, which is about the average time that the Criminal class can live without eating.
+
+In the cheaper schools, the Specimen lives longer, but this gain is lost in two ways. Part of it is lost in the cost of food, and part in the accuracy of the angles, which are damaged after a few weeks of constant "feeling". The more expensive system has another advantage that we must not forget. It helps, slightly but noticeably, to reduce the excessive Isosceles population, an aim which every statesman in Flatland always keeps in view. I know that many popularly elected School Boards now favour "the cheap system", as it is called. On the whole, however, I myself am inclined to think that this is one of the many cases in which spending more is the truest economy.
+
+But I must not let questions of School Board politics lead me away from my subject. I hope I have said enough to show that Recognition by Feeling is not as slow or uncertain as might have been supposed. It is also clearly more trustworthy than Recognition by hearing. Still, as I pointed out above, there remains the objection that this method is not without danger. For this reason many in the Middle and Lower classes, and everyone without exception in the Polygonal and Circular orders, prefer a third method. I shall describe it in the next section.
+
+Section 6. Of Recognition by Sight
+
+I am about to appear very inconsistent. In previous sections I have said that all figures in Flatland look like a straight line. I also said or implied that it is therefore impossible for the eye to distinguish between individuals of different classes. Yet now I am about to explain to my critics in Spaceland how we are able to recognise one another by the sense of sight.
+
+If, however, the Reader will take the trouble to look back at the passage which says that Recognition by Feeling is universal, he will find that I added the words "among the lower classes". Sight Recognition is practised only among the higher classes and in our mild climates.
+
+This power exists, in any region and for any class, because of Fog. Fog is present during the greater part of the year everywhere except in the very hot zones. With you in Spaceland it is simply an evil, which hides the landscape, lowers the spirits and weakens the health. We regard it as a blessing hardly less valuable than air itself, and as the Nurse of arts and Parent of sciences. But let me explain my meaning, without further praise of this kindly Element.
+
+If there were no Fog, all lines would appear equally clear, and nobody could tell them apart. This is actually the case in those unhappy countries where the air is perfectly dry and transparent. But wherever there is a rich supply of Fog, objects at a distance of, say, three feet are noticeably dimmer than those at a distance of two feet eleven inches. We therefore carefully and constantly observe and compare what is dim and what is clear. In this way we can work out, with great exactness, the shape of the object we are looking at.
+
+One example will make my meaning clearer than a whole volume of general statements.
+
+Suppose I see two individuals approaching, and I wish to discover their rank. Let us suppose that they are a Merchant and a Physician (a doctor), or in other words, an Equilateral Triangle, whose three sides are equal, and a Pentagon, which has five sides. How am I to distinguish them?

@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I: THIS WORLD (9/21)
+
+TEXT:
+Imagine that each of these two men comes towards me with one angle pointing straight at my eye. The Merchant is a Triangle, and I call his nearest angle A and the two sides that meet there AC and AB. For the Physician, the Pentagon, I use the same letters with a small mark: A', C' and B'.
+
+Every child in Spaceland who has just begun to study Geometry will see one thing clearly. I can place my eye so that its glance divides the angle (A) of the approaching stranger into two equal parts. My view will then lie evenly between the two sides that are next to me (CA and AB). I shall look at both of them equally, and both will appear to be the same size.
+
+Now in the first case, that of the Merchant, what shall I see? I shall see a straight line, which I call DAE. Its middle point (A) will be very bright, because it is nearest to me. But on either side the line will fade RAPIDLY INTO DIMNESS, because the sides AC and AB GO BACK RAPIDLY INTO THE FOG. What appear to me as the two ends of the Merchant, D and E, will be VERY DIM INDEED.
+
+In the second case, that of the Physician, I shall also see a line (D'A'E') with a bright centre (A'). Yet it will fade LESS RAPIDLY into dimness, because the sides (A'C' and A'B') GO BACK LESS RAPIDLY INTO THE FOG. What appear to me as the Physician's two ends, D' and E', will be NOT SO DIM as the ends of the Merchant.
+
+From these two examples the Reader will probably understand how our well-educated classes can use the sense of sight. After a very long training, together with constant experience, they can distinguish fairly accurately between the middle and the lowest orders. I hope that my Spaceland Patrons have grasped this general idea. If they can imagine that it is possible, and do not reject my account as completely incredible, I shall have achieved all that I can reasonably expect. If I tried to give further details, I should only confuse them.
+
+Yet I must think of the young and inexperienced. I have given two simple examples of how I should recognise my Father and my Sons, and from these they may conclude that Recognition by Sight is easy. So it may be necessary to point out that in actual life most problems of Sight Recognition are far more subtle and complex.
+
+For example, when my Father, the Triangle, approaches me, he may happen to present his side to me instead of his angle. Then, until I have asked him to rotate, or until I have moved my eye carefully round him, I cannot be sure for the moment whether he is not a Straight Line, or, in other words, a Woman.
+
+Again, suppose I am in the company of one of my two hexagonal (six-sided) Grandsons, and I am looking straight at the front of one of his sides (AB). His two neighbouring sides, CA and BD, slope away from me into the Fog. I shall then see one whole line (AB) which is fairly bright, and which hardly fades at all at its ends. I shall also see two smaller lines (CA and BD), which are dim along their whole length and become even dimmer towards their far ends, C and D.
+
+But I must not give way to the temptation to say more on these topics. The poorest mathematician in Spaceland will readily believe me when I say that life presents hard problems to the well-educated. They themselves are in motion, rotating, advancing or moving back. At the same time they are trying to distinguish by sight between a number of Polygons of high rank who are moving in different directions, as for example in a ballroom or at a conversazione, an evening party for educated talk.
+
+Such problems must test the angularity of the most intellectual. They fully justify the rich payments made to the Learned Professors of Geometry, both Static and Kinetic (the study of figures at rest and in motion), in the famous University of Wentbridge. There the Science and Art of Sight Recognition are regularly taught to large classes of the ELITE of the States.

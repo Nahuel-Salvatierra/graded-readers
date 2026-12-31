@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I: THIS WORLD (2/21)
+
+TEXT:
+At this period, square houses were still allowed everywhere, though a special tax discouraged people from building them. But about three centuries afterwards, the Law made a new decision for all towns with a population above ten thousand. In these towns, the angle of a Pentagon was the smallest house-angle that could be allowed if the public was to be safe. The good sense of the community has supported the efforts of the Legislature, and now, even in the country, the pentagonal house has replaced every other kind. Only now and then, in some very remote and backward farming district, may a student of old things still discover a square house.
+
+Section 3. Concerning the Inhabitants of Flatland.
+
+The greatest length or breadth of a fully grown inhabitant of Flatland may be estimated at about eleven of your inches. Twelve inches may be regarded as a maximum.
+
+Our Women are Straight Lines.
+
+Our Soldiers and Lowest Classes of Workmen are Triangles with two equal sides, each about eleven inches long. Their base, or third side, is very short, often no more than half an inch, so the two long sides meet in a very sharp and dangerous angle. Indeed, when their bases are of the lowest type (not more than an eighth of an inch in size), their points are so extremely sharp that they can hardly be distinguished from Straight Lines, or Women. With us, as with you, these Triangles are called Isosceles, to distinguish them from others, and I shall use this name for them in the following pages.
+
+Our Middle Class consists of Equilateral, or Equal-Sided, Triangles.
+
+Our Professional Men and Gentlemen are Squares (the class to which I myself belong) and Five-Sided Figures, or Pentagons.
+
+Next above these come the Nobility, of whom there are several ranks. They begin with Six-Sided Figures, or Hexagons, and from there the number of their sides rises until they receive the honourable title of Polygonal, or many-sided. Finally, the sides may become so numerous, and so small, that the figure cannot be distinguished from a circle. He is then included in the Circular or Priestly order, and this is the highest class of all.
+
+It is a Law of Nature with us that a male child shall have one more side than his father, so that each generation shall rise, as a rule, one step in development and nobility. Thus the son of a Square is a Pentagon, the son of a Pentagon is a Hexagon, and so on.
+
+But this rule does not always apply to the Tradesmen, and it applies still less often to the Soldiers and the Workmen. Indeed, these last can hardly be said to deserve the name of human Figures, since their sides are not all equal. With them, therefore, the Law of Nature does not hold, and the son of an Isosceles (that is, a Triangle with two equal sides) still remains an Isosceles.
+
+Nevertheless, even the Isosceles need not give up all hope that his descendants may in the end rise above his low condition. For, after a long series of military successes, or of careful and skilful work, a change is generally found among the more intelligent members of the Workman and Soldier classes. Their third side, or base, grows slightly longer, and the two other sides become shorter. The Priests arrange marriages between the sons and daughters of these more intellectual members of the lower classes. The children of such marriages are generally still closer to the type of the Equal-Sided Triangle.
+
+Compared with the huge number of Isosceles births, it is rare for Isosceles parents to produce a genuine Equal-Sided Triangle who can receive a certificate. Such a birth first requires a series of carefully arranged marriages. It also requires those who hope to be the ancestors of the coming Equilateral to live simply and control themselves over a long period. Finally, the Isosceles mind must be developed patiently, systematically and without a break through many generations.

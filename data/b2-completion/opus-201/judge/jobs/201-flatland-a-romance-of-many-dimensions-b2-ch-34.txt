@@ -1,0 +1,57 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part II: OTHER WORLDS (10/21)
+
+TEXT:
+"Now you can answer your own question," the Sphere went on. "The numbers 1, 2, 4 are clearly in Geometrical Progression: each is multiplied by the same amount to give the next. What is the next number?"
+
+"Eight," I said.
+
+"Exactly. The one Square produces a SOMETHING-WHICH-YOU-DO-NOT-YET-KNOW-A-NAME-FOR-BUT-WHICH-WE-CALL-A-CUBE, with EIGHT end Points. Now are you convinced?"
+
+"And has this Creature sides, as well as angles, or what you call 'end Points'?" I asked.
+
+"Of course; and all according to Analogy. But, by the way, not what YOU call sides, but what WE call sides. You would call them SOLIDS."
+
+"And how many solids or sides will belong to this Being whom I am to produce by moving my inside in an 'upward' direction, and whom you call a Cube?"
+
+"How can you ask? And you a mathematician!" said the Sphere. "The side of anything is always, if I may say so, one Dimension behind the thing. There is no Dimension behind a Point, and so a Point has 0 sides. A Line, if I may say so, has 2 sides, for we may politely call the Points of a Line its sides. A Square has 4 sides. 0, 2, 4: what Progression do you call that?"
+
+"Arithmetical," I said, for the same amount is added each time.
+
+"And what is the next number?"
+
+"Six."
+
+"Exactly. Then you see you have answered your own question. Your Cube will be bounded by six sides, that is, six of your insides. You see it all now, eh?"
+
+"Monster," I screamed, "whether you are a trickster, an enchanter, a dream or a devil, I will bear your mockery no more. Either you or I must die." And with these words I threw myself upon him.
+
+Section 17. How the Sphere, having tried words without success, turned to actions.
+
+It was useless. I drove my hardest right angle into the Stranger with enough force to destroy any ordinary Circle. But I could feel him slipping slowly away, and I could not stop him. He did not edge to the right or left, but moved somehow out of the world, and vanished. Soon there was only empty space. But still I heard the Intruder's voice.
+
+"Why do you refuse to listen to reason?" said the Sphere. "You are a man of sense and a skilled mathematician, and I had hoped you would be a fit messenger for the Gospel of the Three Dimensions, which I am allowed to preach only once in a thousand years. But now I do not know how to convince you. Wait, I have it. Actions, and not words, shall announce the truth. Listen, my friend.
+
+"I have told you that from my position in Space I can see the inside of all things that you consider closed. For example, in that cupboard near which you are standing, I see several of what you call boxes, full of money. Like everything else in Flatland, they have no tops or bottoms. I also see two tablets of accounts. I am about to go down into that cupboard and bring you one of them. I saw you lock the cupboard half an hour ago, and I know you have the key. But I come down from Space; the doors, you see, remain unmoved. Now I am in the cupboard and am taking the tablet. Now I have it. Now I go up with it."
+
+I rushed to the cupboard and threw the door open. One of the tablets was gone. With a mocking laugh, the Stranger appeared in the other corner of the room, and at the same time the tablet appeared upon the floor. I picked it up. Without doubt it was the missing tablet.
+
+I groaned with horror, and wondered whether I was mad. But the Stranger continued: "Surely you must now see that my explanation, and no other, fits the facts. What you call Solid things are really only surfaces; what you call Space is really nothing but a great Plane. I am in Space, and I look down upon the insides of the things of which you only see the outsides. You could leave this Plane yourself, if you only had the necessary will. A slight upward or downward motion would let you see all that I see.
+
+"The higher I rise, and the further I go from your Plane, the more I can see, though of course I see it on a smaller scale. For example, I am rising. Now I can see your neighbour the Hexagon and his family in their separate rooms. Now I see the inside of the Theatre, ten doors away, which the audience is only just leaving. On the other side I see a Circle in his study, at his books. Now I shall come back to you. And, as a final proof, what do you say to my giving you a touch, just the slightest touch, in your stomach? It will not seriously injure you, and the slight pain is nothing compared with the mental benefit you will receive."

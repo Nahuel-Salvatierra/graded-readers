@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I: THIS WORLD (3/21)
+
+TEXT:
+When a True Equilateral Triangle is born to Isosceles parents, people rejoice for a long distance around. The Sanitary and Social Board examines the child strictly. If it certifies him as Regular, that is, with all his sides and angles equal, he is admitted into the class of Equilaterals with a solemn ceremony. He is then immediately taken from his proud but sorrowful parents and adopted by some childless Equilateral. This man must swear that he will never again let the child enter his former home, or even look at his relations. It is feared that the newly developed creature might copy them without knowing it, and so fall back to the level of his family.
+
+From time to time, then, an Equilateral rises from a line of ancestors who were born as serfs, workers without freedom. The poor serfs themselves welcome this as a ray of light and hope in the dull misery of their lives. But the Aristocracy in general welcomes it too. All the higher classes know well that these rare events do little or nothing to make their own privileges common, and that they are a most useful barrier against revolution from below.
+
+Suppose that the whole sharp-angled mob, without exception, had had no hope or ambition. In some of their many rebellions they might then have found leaders so able that their greater numbers and strength might have been too much even for the wisdom of the Circles. But Nature has wisely ordered things differently. As the working classes increase in intelligence, knowledge and every virtue, their acute angle, the sharp point which makes them physically terrible, increases in the same proportion. It comes closer to the fairly harmless angle of the Equilateral Triangle. The most brutal and dangerous of the soldier class are creatures almost as lacking in intelligence as women. Yet even with them, as they gain the mental ability they need to use their tremendous power of piercing others, they lose that same power.
+
+How admirable is this Law of Balance! And how perfectly it proves that the aristocratic system of the States in Flatland is naturally right and, I may almost say, comes from God! By using this Law of Nature wisely, the Polygons and Circles can almost always stop a rebellion at its very beginning, because they take advantage of the endless hopefulness of the human mind, which nothing can hold down.
+
+Science also comes to the aid of Law and Order. The State doctors can generally press or stretch some of the more intelligent leaders of a rebellion a little, and so make them perfectly Regular. These are admitted at once into the privileged classes. A much larger number are still below the standard, but they are attracted by the hope of being made noble in the end. They are persuaded to enter the State Hospitals, where they are kept in honourable confinement for life. Only one or two of the more obstinate, foolish and hopelessly irregular are led to execution.
+
+Then the miserable mob of the Isosceles is left without plan or leaders. Sometimes they are pierced, without resisting, by a small body of their own brothers, whom the Chief Circle pays for such emergencies. More often, the Circular party skilfully encourages jealousy and suspicion among them, until they are driven to fight one another and die by one another's angles. No fewer than one hundred and twenty rebellions are recorded in our history, besides two hundred and thirty-five smaller ones, and they have all ended in this way.
+
+Section 4. Concerning the Women.
+
+If our sharply pointed Triangles of the Soldier class are dangerous, you may easily conclude that our Women are far more so. For if a Soldier is a wedge, a Woman is a needle. She is, so to speak, all point, at least at her two ends. Add to this her power of making herself practically invisible whenever she likes, and you will see that a Female, in Flatland, is by no means a creature to be treated lightly.
+
+But here, perhaps, some of my younger Readers may ask how a woman in Flatland can make herself invisible. This ought, I think, to be clear without any explanation. However, a few words will make it plain even to those who think least.
+
+Place a needle on a table. Then, with your eye on the level of the table, look at it from the side, and you see its whole length. But look at it from the end, and you see nothing but a point: it has become practically invisible. It is just the same with one of our Women. When her side is turned towards us, we see her as a straight line. One of her ends contains her eye or mouth, for with us these two organs are the same thing. When this end faces us, we see nothing but a very bright point. But when her back is turned to us, it shines only weakly and is, indeed, almost as dim as a lifeless object. Her back end therefore serves her as a kind of magic cap that makes her invisible.

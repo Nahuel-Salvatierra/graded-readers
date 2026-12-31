@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part II: OTHER WORLDS (4/21)
+
+TEXT:
+"And what possible purpose would be served by this illegal and unnatural closeness which you call TOUCHING?" the King went on. "It is a brutal and coarse process, and the sense of hearing achieves all its aims more easily and more exactly. You suggest that there is a danger of deception, but there is none. The Voice is the essence of one's Being, and it cannot be changed at will. But come, suppose that I had the power of passing through solid things. Suppose that I could go through my subjects, one after another, even as many as a billion of them, and check the size and distance of each by the sense of FEELING. How much time and energy would be wasted in this clumsy and inaccurate method! But now, in one moment of listening, I take a full count of every living being in Lineland: their places, bodies, minds and spirits. Listen, only listen!"
+
+With these words he paused and listened, as if in great joy, to a sound which seemed to me no better than the thin chirping of a countless crowd of tiny grasshoppers.
+
+"Truly," I replied, "your sense of hearing serves you well, and makes up for many of the things you lack. But allow me to point out that your life in Lineland must be terribly dull. To see nothing but a Point! Not even to be able to look at a Straight Line! Not even to know what a Straight Line is! To see, and yet to be cut off from those views of Lines which are granted to us in Flatland! Surely it would be better to have no sense of sight at all than to see so little! I admit that I do not have your fine power of hearing. The concert of all Lineland, which gives you such intense pleasure, is to me only a mass of twittering or chirping. But at least I can tell a Line from a Point by sight. And let me prove it. Just before I came into your kingdom, I saw you dancing from left to right, and then from right to left. There were seven Men and a Woman close to you on the left, and eight Men and two Women on your right. Is this not correct?"
+
+"It is correct," said the King, "as far as the numbers and sexes are concerned, though I do not know what you mean by 'right' and 'left'. But I deny that you saw these things. How could you see the Line, that is to say the inside, of any Man? You must have heard these things, and then dreamed that you saw them. And let me ask what you mean by those words 'left' and 'right'. I suppose it is your way of saying Northward and Southward."
+
+"Not so," I replied. "Besides your motion Northward and Southward, there is another motion, which I call from right to left."
+
+"Show me, if you please, this motion from left to right," said the King.
+
+"No, I cannot do that," I said, "unless you could step out of your Line altogether."
+
+"Out of my Line? Do you mean out of the world? Out of Space?"
+
+"Well, yes. Out of YOUR World. Out of YOUR Space. For your Space is not the true Space. True Space is a Plane, a flat surface with length and width, but your Space is only a Line."
+
+"If you cannot show this motion from left to right by moving in it yourself," said the King, "then I beg you to describe it to me in words."
+
+"If you cannot tell your right side from your left," I answered, "I fear that no words of mine can make my meaning clear to you. But surely you must know such a simple distinction."
+
+"I do not understand you in the least."
+
+"Alas! How shall I make it clear?" I said. "When you move straight on, does it not sometimes occur to you that you COULD move in some other way? You could turn your eye round and look in the direction which your side is now facing. In other words, you always move in the direction of one of your ends. Do you never feel a desire to move in the direction, so to speak, of your side?"
+
+"Never," said the King. "And what do you mean? How can a man's inside 'face' in any direction? Or how can a man move in the direction of his inside?"
+
+"Well then," I said, "since words cannot explain the matter, I will try actions. I will move gradually out of Lineland in the direction which I wish to show you."
+
+With that, I began to move my body out of Lineland. As long as any part of me remained in his kingdom and in his view, the King kept crying, "I see you, I see you still; you are not moving." But when I had at last moved myself out of his Line, he cried in his highest voice, "She has vanished; she is dead."
+
+"I am not dead," I replied. "I am simply out of Lineland. That is to say, I am out of the Straight Line which you call Space, and in the true Space, where I can see things as they are. And at this moment I can see your Line, or side, or inside, as you like to call it. I can also see the Men and Women to the North and South of you. I will now list them, with their order, their size, and the distance between them."

@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part I: THIS WORLD (6/21)
+
+TEXT:
+To my readers in Spaceland the condition of our Women may seem truly miserable, and so indeed it is. A Male of the lowest type of the Isosceles may look forward to some improvement of his angle, and to a time when the whole of his low class will finally rise. But no Woman can have such hopes for her sex. "Once a Woman, always a Woman" is a Law of Nature, and the very Laws of Evolution seem to stop working when it comes to her. Yet at least we can admire the wise plan which has arranged that, as they have no hopes, they shall also have no memory and no power to look ahead. So they can neither remember nor expect the miseries and humiliations which are a necessary part of their lives, and also the basis of the whole system of Flatland.
+
+Section 5. Of our Methods of Recognizing one another.
+
+You are blessed with shade as well as light. You have two eyes, a knowledge of perspective, and the pleasure of various colours. In the happy region of the Three Dimensions, you can actually see an angle, and look at the complete outline of a circle. How shall I make clear to you how extremely difficult it is for us in Flatland to recognize one another's shape?
+
+Remember what I told you above. All beings in Flatland, living or lifeless, whatever their form, present to our view the same, or nearly the same, appearance: that of a straight Line. How then can one be distinguished from another, when all appear the same?
+
+The answer has three parts. The first means of recognition is the sense of hearing, which is far more highly developed with us than with you. It allows us not only to know our personal friends by their voices, but even to tell different classes apart. This is true at least of the three lowest orders, the Equilateral, the Square and the Pentagon, for I do not count the Isosceles.
+
+But as we go up the social scale, it becomes more difficult to distinguish others by hearing, and to be distinguished. This is partly because voices become more alike, and partly because the ability to tell voices apart is a virtue of the common people, not much developed among the Aristocracy. And wherever there is any danger of deception, we cannot trust this method. Among our lowest orders, the voice is even more highly developed than the hearing. An Isosceles can therefore easily imitate the voice of a Polygon and, with some training, that of a Circle himself. So a second method is more commonly used.
+
+Among our Women and lower classes, feeling, or touching, is the main test of recognition. (I shall speak about our upper classes soon.) At any rate, it is the main test between strangers, and when the question is not who the individual is, but what class he belongs to. What "introduction" is among the higher classes in Spaceland, "feeling" is with us.
+
+"Permit me to ask you to feel and be felt by my friend Mr. So-and-so" is still the usual form of a Flatland introduction among the more old-fashioned country gentlemen, in districts far from towns. But in the towns, and among men of business, the words "be felt by" are left out. The sentence is shortened to, "Let me ask you to feel Mr. So-and-so," although it is understood, of course, that each will "feel" the other.
+
+Our still more modern and stylish young gentlemen greatly dislike unnecessary effort, and do not care at all whether their native language is pure. They shorten the form even further by using "to feel" in a special sense, meaning "to recommend someone for the purposes of feeling and being felt". At this moment, the "slang" of polite or fast society in the upper classes accepts such ugly language as "Mr. Smith, permit me to feel Mr. Jones."

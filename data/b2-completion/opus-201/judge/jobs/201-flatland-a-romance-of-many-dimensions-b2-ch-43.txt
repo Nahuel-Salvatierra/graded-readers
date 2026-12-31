@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part II: OTHER WORLDS (19/21)
+
+TEXT:
+When my Grandson entered the room I carefully locked the door. Then I sat down by his side and took our mathematical tablets, or, as you would call them, Lines. I told him we would continue the lesson of yesterday. I taught him once more how a Point, by motion in One Dimension, produces a Line, and how a straight Line in Two Dimensions produces a Square. After this, forcing a laugh, I said, "And now, you naughty boy, you wanted to make me believe that a Square may in the same way, by motion 'Upward, not Northward', produce another figure, a sort of extra Square in Three Dimensions. Say that again, you young rascal."
+
+At this moment we heard once more the herald's call for attention, "O yes! O yes!", outside in the street, proclaiming the Resolution of the Council. My Grandson was young, but unusually intelligent for his age, and brought up in perfect respect for the Circles. He understood the situation with a quickness for which I was quite unprepared. He remained silent till the last words of the Proclamation had died away, and then burst into tears.
+
+"Dear Grandpapa," he said, "that was only my fun, and of course I meant nothing at all by it; and we did not know anything then about the new Law. And I don't think I said anything about the Third Dimension; and I am sure I did not say one word about 'Upward, not Northward', for that would be such nonsense, you know. How could a thing move Upward, and not Northward? Upward and not Northward! Even if I were a baby, I could not be so absurd as that. How silly it is! Ha! ha! ha!"
+
+"Not at all silly," I said, losing my temper. "Here, for example, I take this Square," and, as I spoke, I took hold of a moveable Square which was lying near me, "and I move it, you see, not Northward but... yes, I move it Upward... that is to say, not Northward, but I move it somewhere... not exactly like this, but somehow..." Here I brought my sentence to a foolish end, shaking the Square about without any purpose. This greatly amused my Grandson, who burst out laughing louder than ever, and declared that I was not teaching him, but joking with him. Saying this, he unlocked the door and ran out of the room. So ended my first attempt to convert a pupil to the Gospel of Three Dimensions.
+
+Section 22. How I then tried to spread the Theory of Three Dimensions by other means, and the result.
+
+My failure with my Grandson did not encourage me to tell my secret to others in my household; yet it did not make me lose all hope of success. I only saw that I must not depend completely on the phrase "Upward, not Northward". I must rather look for a proof, by setting before the public a clear view of the whole subject; and for this purpose it seemed necessary to turn to writing.
+
+So I spent several months in private, writing a treatise, a long and serious study, on the mysteries of Three Dimensions. But to get round the Law, if possible, I did not speak of a physical Dimension, but of a Thoughtland. From there, in theory, a Figure could look down upon Flatland and see the insides of all things at the same time. There, too, one might suppose the existence of a Figure surrounded, as it were, by six Squares, and containing eight end Points.
+
+But in writing this book I was sadly held back, because it was impossible to draw the diagrams I needed. For of course, in our country of Flatland, there are no tablets but Lines, and no diagrams but Lines. They are all in one straight Line, and can only be told apart by difference of size and brightness. So, when I had finished my treatise (which I called "Through Flatland to Thoughtland"), I could not feel certain that many people would understand my meaning.
+
+Meanwhile a cloud hung over my life. I grew tired of all pleasures. Everything I saw tormented me and tempted me to speak open treason against the State. I could not help comparing what I saw in Two Dimensions with what it really was if seen in Three, and I could hardly stop myself from doing so aloud. I neglected my clients and my own business to think about the mysteries which I had once seen. Yet I could share them with no one, and every day I found them more difficult to picture even in my own mind.
+
+One day, about eleven months after my return from Spaceland, I tried to see a Cube with my eye closed, but failed. Though I succeeded afterwards, I was not then quite certain (nor have I ever been since) that I had pictured the original exactly. This made me sadder than before, and I decided to take some step, yet did not know what. I felt that I would have been willing to sacrifice my life for the Cause, if in that way I could have made people believe. But if I could not convince my Grandson, how could I convince the highest and most developed Circles in the land?

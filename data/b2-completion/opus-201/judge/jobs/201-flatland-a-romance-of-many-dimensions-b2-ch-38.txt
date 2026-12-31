@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part II: OTHER WORLDS (14/21)
+
+TEXT:
+Once more we went up into space. "Until now," said the Sphere, "I have shown you nothing except Plane Figures, which are flat, and their interiors. Now I must introduce you to Solids, and reveal to you the plan on which they are built. Look at this multitude of moveable square cards. See, I put one on another; not, as you supposed, Northward of the other, but ON the other. Now a second, now a third. See, I am building up a Solid from a multitude of Squares parallel to one another. Now the Solid is complete, being as high as it is long and broad, and we call it a Cube."
+
+"Pardon me, my Lord," I replied, "but to my eye it looks like an Irregular Figure whose inside is laid open to view. In other words, I think I see no Solid, but a Plane such as we infer in Flatland. Only its Irregularity suggests some monstrous criminal, so that the very sight of it is painful to my eyes."
+
+"True," said the Sphere. "It appears to you to be a Plane, because you are not used to light and shade and perspective, the way solid things look to the eye. Just so, in Flatland, a Hexagon would appear to be a Straight Line to someone who does not have the Art of Sight Recognition. But in reality it is a Solid, as you will learn by the sense of Feeling."
+
+He then introduced me to the Cube, and I found that this marvellous Being was indeed no Plane, but a Solid. He had six plane sides and eight end points, called solid angles. I remembered what the Sphere had said: that just such a Creature as this would be formed by a Square moving, in Space, parallel to himself. And I was delighted to think that so small a Creature as I could in some sense be called the ancestor of such a splendid child.
+
+But I still could not fully understand what my Teacher had told me about "light" and "shade" and "perspective", and I did not hesitate to put my difficulties before him.
+
+The Sphere's explanation was short and clear, but it would bore an inhabitant of Space, who knows these things already. By his clear statements, by moving objects and lights, and by letting me feel the various objects and even his own sacred Person, he at last made everything clear to me. Now I could easily tell a Circle from a Sphere, and a Plane Figure from a Solid.
+
+This was the highest point, the Paradise, of my strange and eventful History. From here on I have to tell the story of my miserable Fall: most miserable, yet surely most undeserved! For why should the thirst for knowledge be awakened, only to be disappointed and punished? My will draws back from the painful task of remembering my humiliation. Yet, like a second Prometheus, who suffered for bringing fire to human beings, I will bear this and worse, if I can awaken inside Plane and Solid Humanity a spirit of rebellion against the pride which would limit our Dimensions to Two or Three, or any number short of Infinity.
+
+Away, then, with all personal considerations! Let me continue to the end as I began, without wandering or running ahead, on the plain path of calm History. The exact facts and words are burnt into my brain. I shall set them down without the smallest change, and let my Readers judge between me and Destiny.
+
+The Sphere would gladly have gone on to teach me the shapes of all regular Solids: Cylinders, Cones, Pyramids, Pentahedrons, Hexahedrons, Dodecahedrons (Solids with five, six and twelve sides), and Spheres. But I dared to interrupt him. It was not that I was tired of knowledge. On the contrary, I was thirsty for deeper and fuller drinks of it than he was offering me.
+
+"Pardon me," I said, "O You Whom I must no longer address as the Perfection of all Beauty; but let me beg you to allow your servant a sight of your interior."
+
+"My what?" said the Sphere.
+
+"Your interior: your stomach, your intestines," I said.
+
+"Why this rude request, at such a bad moment?" asked the Sphere. "And what do you mean by saying that I am no longer the Perfection of all Beauty?"

@@ -1,0 +1,31 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Introduction (1/3)
+
+TEXT:
+This work is dedicated to the inhabitants of Space in general, and to H. C. in particular, by a humble native of Flatland. He himself was introduced to the mysteries of three dimensions, although he had previously known only two. In the same way, he hopes that the citizens of that heavenly region, Space, may aim higher and higher, to the secrets of four, five or even six dimensions. In this way they may help the imagination to grow. They may also help to develop that very rare and excellent gift, modesty, among the superior races of solid humanity.
+
+Preface to the Second and Revised Edition, 1884. By the Editor.
+
+If my poor Flatland friend still had the strength of mind which he enjoyed when he began to write these Memoirs, I should not now need to speak for him in this preface. He has three wishes. Firstly, he wants to thank his readers and critics in Spaceland, whose appreciation of his work has made a second edition necessary with a speed that nobody expected. Secondly, he wants to apologize for certain mistakes and printing errors, although he is not entirely responsible for them. Thirdly, he wants to explain one or two misunderstandings.
+
+But he is not the Square he once was. He has suffered years of imprisonment, and the still heavier burden of being mocked and disbelieved by almost everyone. Together with the natural weakness of old age, these things have wiped from his mind many of the ideas, and many of the special terms, which he learned during his short stay in Spaceland. He has therefore asked me to reply for him to two particular objections. One of them is of an intellectual kind, and the other is of a moral kind.
+
+The first objection is this. When a Flatlander sees a Line, he sees something that must look thick to the eye as well as long. If it had no thickness at all, it would not be visible. Therefore, the critics argue, he ought to admit that his countrymen are not only long and broad, but also thick or high, though no doubt only very slightly. This objection sounds reasonable and, to Spacelanders, almost impossible to resist. I confess that when I first heard it, I did not know what to reply. But my poor old friend's answer seems to me to meet it completely.
+
+"I admit that your critic's facts are true," he said, when I mentioned this objection to him, "but I deny his conclusions. It is true that we really have in Flatland a Third Dimension, called 'height', which we do not recognize. It is just as true that you really have in Spaceland a Fourth Dimension which you do not recognize. It has no name at present, but I will call it 'extra-height'. But we can no more notice our 'height' than you can notice your 'extra-height'. I have been in Spaceland, and for twenty-four hours I had the privilege of understanding what 'height' means. Yet even I cannot now understand it, or picture it by the sense of sight or by any process of reason. I can only accept it by faith.

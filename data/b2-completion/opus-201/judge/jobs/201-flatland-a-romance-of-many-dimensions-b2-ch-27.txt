@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part II: OTHER WORLDS (3/21)
+
+TEXT:
+"You will not, of course, suppose that every bachelor among us finds his partners the first time he sings in this universal Marriage Chorus. On the contrary, most of us repeat the process many times. Few are so happy that they recognise at once, in each other's voices, the partner whom Providence intended for them, and fly into a perfectly harmonious embrace. For most of us the courtship is long. The Lover's voices may perhaps agree with one of the future wives, but not with both; or, at first, with neither; or the Soprano and Contralto may not quite harmonise. In such cases Nature has arranged that every weekly Chorus shall bring the three Lovers into closer harmony. Each trial of the voice, each new discovery that the notes do not agree, gently leads the less perfect singer to change his or her voice and come closer to the more perfect. After many trials and many small steps, the result is at last achieved. There comes a day when, while the usual Marriage Chorus rises from all Lineland, the three far-off Lovers suddenly find themselves in exact harmony. Before they know it, the married three are carried away, through their voices, into a double embrace, and Nature rejoices over one more marriage and three more births."
+
+Section 14. How I vainly tried to explain the nature of Flatland
+
+I thought it was time to bring the Monarch down from his delight to the level of common sense. I decided to try to give him some glimpses of the truth, that is to say, of the nature of things in Flatland. So I began: "How does your Royal Highness distinguish the shapes and positions of his subjects? For my part, before I entered your Kingdom, I noticed by the sense of sight that some of your people are Lines and others Points, and that some of the Lines are larger..."
+
+"You speak of an impossibility," interrupted the King. "You must have seen a vision. As everyone knows, it is naturally impossible to tell a Line from a Point by the sense of sight. But it can be done by the sense of hearing, and by the same means my shape can be exactly discovered. Look at me: I am a Line, the longest in Lineland, over six inches of Space..."
+
+"Of Length," I dared to suggest.
+
+"Fool," he said, "Space is Length. Interrupt me again, and I have finished."
+
+I apologised, but he continued with scorn, "Since argument has no effect on you, you shall hear with your own ears how I use my two voices to reveal my shape to my Wives. At this moment they are six thousand miles, seventy yards, two feet and eight inches away, one to the North, the other to the South. Listen, I call to them."
+
+He made a chirping sound, and then calmly continued, very pleased with himself: "At this moment my wives are receiving the sound of one of my voices, closely followed by the other. They notice that the second reaches them after an interval in which sound can travel 6.457 inches. They conclude that one of my mouths is 6.457 inches further from them than the other, and so they know my shape to be 6.457 inches. But you will of course understand that my wives do not make this calculation every time they hear my two voices. They made it once and for all, before we were married. But they could make it at any time. And in the same way I can judge the shape of any of my Male subjects by the sense of sound."
+
+"But what happens," I said, "if a Man imitates a Woman's voice with one of his two voices, or disguises his Southern voice so well that nobody can recognise it as the echo of the Northern one? May not such deceptions cause great trouble? And have you no means of preventing frauds of this kind, by commanding your neighbouring subjects to feel one another?" This, of course, was a very stupid question, for feeling could not have solved the problem. But I asked it in order to annoy the Monarch, and I succeeded perfectly.
+
+"What!" he cried in horror. "Explain your meaning."
+
+"Feel, touch, come into contact," I replied.
+
+"If by feeling you mean coming so close as to leave no space between two people," said the King, "know, Stranger, that this offence is punished in my kingdom by death. And the reason is obvious. The delicate form of a Woman could be broken to pieces by such closeness, and must be protected by the State. But since Women cannot be told apart from Men by the sense of sight, the Law orders everyone never to approach either a Man or a Woman so closely that no space is left between the two.

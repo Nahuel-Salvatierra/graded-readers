@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part II: OTHER WORLDS (15/21)
+
+TEXT:
+"My Lord," I said, "your own wisdom has taught me to look towards One even greater, more beautiful, and closer to Perfection than yourself. You yourself, superior to all Flatland forms, combine many Circles in One. So there is doubtless One above you who combines many Spheres in One Supreme Existence, surpassing even the Solids of Spaceland. We, who are now in Space, look down on Flatland and see the insides of all things. So there is certainly some higher, purer region above us, and you surely intend to lead me there, O You Whom I shall always call, everywhere and in all Dimensions, my Priest, Philosopher, and Friend! From that more spacious Space, with even more Dimensions, we shall look down together on the open insides of Solid things. There this poor wandering exile from Flatland, already shown so much, will see your own intestines and those of your fellow Spheres."
+
+"Pooh! Nonsense!" said the Sphere. "Enough of this foolish talk! The time is short, and much remains to be done before you are fit to proclaim the Gospel of Three Dimensions to your blind, ignorant countrymen in Flatland."
+
+"No, gracious Teacher," I said, "do not refuse me what I know you can do. Grant me only one glimpse of your interior, and I shall be satisfied for ever and remain your obedient pupil, your slave who can never be freed, ready to receive all your teachings and to feed upon the words that fall from your lips."
+
+"Well, then," said the Sphere, "to content and silence you, I would show you what you wish if I could; but I cannot. Would you have me turn my stomach inside out to please you?"
+
+"But my Lord has shown me the intestines of all my countrymen in the Land of Two Dimensions," I said, "by taking me with him into the Land of Three. What could be easier, then, than to take his servant on a second journey, into the blessed region of the Fourth Dimension? There I shall look down with him upon this land of Three Dimensions, and see the inside of every three-dimensional house, the secrets of the solid earth, the treasures of the mines in Spaceland, and the intestines of every solid living creature, even of the noble and adorable Spheres."
+
+"But where is this land of Four Dimensions?" asked the Sphere.
+
+"I do not know," I said, "but doubtless my Teacher knows."
+
+"Not I," said the Sphere. "There is no such land. The very idea is inconceivable: nobody could even imagine it."
+
+"I can imagine it, my Lord," I said, "so my Master surely can. I still hope that, even here, in this region of Three Dimensions, your Lordship's art may make the Fourth Dimension visible to me. In the same way, in the Land of Two Dimensions, my Teacher's skill tried to open the eyes of his blind servant to the invisible presence of a Third, though I did not see it.
+
+"Let me recall the past. Down there, I saw a Line and inferred a Plane. Was I not taught that in reality I also saw a Third unrecognized Dimension, not the same as brightness, called 'height'? And does it not now follow that, in this region, when I see a Plane and infer a Solid, I really see a Fourth unrecognized Dimension? It is not the same as colour, but it exists, though infinitely small and impossible to measure.
+
+"And besides this, there is the Argument from Analogy, the way one Figure follows the pattern of another."
+
+"Analogy! Nonsense," said the Sphere. "What analogy?"
+
+"Your Lordship is testing his servant," I said, "to see whether he remembers the truths revealed to him. Do not play with me, my Lord; I long, I thirst, for more knowledge. Doubtless we cannot SEE that other higher Spaceland now, because we have no eye in our stomachs. But there WAS the realm of Flatland, though that poor, weak Lineland Monarch could turn neither to left nor right to see it. And there WAS, close at hand and touching my body, the land of Three Dimensions, though I, blind senseless wretch, had no power to touch it and no eye in my interior to see it. So surely there is a Fourth Dimension, which my Lord sees with the inner eye of thought. He himself has taught me that it must exist. Or can he have forgotten what he taught his servant?
+
+"In One Dimension, did not a moving Point produce a Line with TWO end points?
+
+"In Two Dimensions, did not a moving Line produce a Square with FOUR end points?
+
+"In Three Dimensions, did not a moving Square produce that blessed Being, a Cube, with EIGHT end points? Did not this eye of mine see it?
+
+"And in Four Dimensions, shall not the motion of a divine Cube result in a still more divine Being with SIXTEEN end points? Alas for Analogy, and alas for the Progress of Truth, if it is not so!
+
+"See how the Series 2, 4, 8, 16 confirms this without error. Is not this a Geometrical Progression, where each number is multiplied by the same amount? Is not this, to quote my Lord's own words, 'strictly according to Analogy'?"
