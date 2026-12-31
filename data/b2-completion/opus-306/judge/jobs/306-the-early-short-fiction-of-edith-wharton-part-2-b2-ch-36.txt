@@ -1,0 +1,95 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Xingu (9/11)
+
+TEXT:
+"A--a copy?" stammered Mrs. Ballinger. She was aware that the other members were looking at her expectantly, and that this answer was not good enough, so she supported it by asking another question. "A copy of what?"
+
+Her companions turned their expectant gaze on Mrs. Plinth, who, in turn, appeared less sure of herself than usual. "Why, of--of--the book," she explained.
+
+"What book?" snapped Miss Van Vluyck, almost as sharply as Osric Dane.
+
+Mrs. Ballinger looked at Laura Glyde, whose questioning eyes were fixed on Mrs. Leveret. Being asked for her opinion was so new to Mrs. Leveret that it filled her with a mad boldness. "Why, Xingu, of course!" she exclaimed.
+
+A deep silence followed this direct challenge to Mrs. Ballinger's library. Mrs. Ballinger glanced nervously toward the Books of the Day, and answered in an apologetic voice: "It's not a thing one cares to leave lying around."
+
+"I should think not!" exclaimed Mrs. Plinth.
+
+"It is a book, then?" said Miss Van Vluyck.
+
+This again threw the company into confusion, and Mrs. Ballinger, with an impatient sigh, replied: "Why--there is a book--naturally..."
+
+"Then why did Miss Glyde call it a religion?"
+
+Laura Glyde jumped up. "A religion? I never--"
+
+"Yes, you did," Miss Van Vluyck insisted; "you spoke of rites; and Mrs. Plinth said it was a custom."
+
+Miss Glyde was evidently making a desperate effort to support her statement; but accuracy of detail was not her strongest point. At last she began in a deep murmur: "Surely they used to do something of the kind at the Eleusinian mysteries, those secret Greek ceremonies--"
+
+"Oh--" said Miss Van Vluyck, close to disapproval; and Mrs. Plinth protested: "I understood that nothing improper was to be said!"
+
+Mrs. Ballinger could not control her irritation. "Really, it is too bad that we should not be able to talk the matter over quietly among ourselves. Personally, I think that if one goes into Xingu at all--"
+
+"Oh, so do I!" cried Miss Glyde.
+
+"And I don't see how one can avoid doing so, if one wishes to keep up with the Thought of the Day--"
+
+Mrs. Leveret gave a cry of relief. "There--that's it!" she put in.
+
+"What's it?" the President asked her sharply.
+
+"Why--it's a--a Thought: I mean a philosophy."
+
+This seemed to bring a certain relief to Mrs. Ballinger and Laura Glyde, but Miss Van Vluyck said in a voice of authority: "Excuse me if I tell you that you're all mistaken. Xingu happens to be a language."
+
+"A language!" the Lunch Club cried.
+
+"Certainly. Don't you remember Fanny Roby's saying that there were several branches, and that some were hard to trace? What could that apply to but dialects?"
+
+Mrs. Ballinger could no longer hold back a scornful laugh. "Really, if the Lunch Club has reached the point where it has to go to Fanny Roby for instruction on a subject like Xingu, it had almost better stop existing!"
+
+"It's really her fault for not being clearer," Laura Glyde put in.
+
+"Oh, clearness and Fanny Roby!" Mrs. Ballinger shrugged. "I expect we shall find she was mistaken on almost every point."
+
+"Why not look it up?" said Mrs. Plinth.
+
+As a rule this frequent suggestion of Mrs. Plinth's was ignored in the heat of discussion, and followed only afterward in the privacy of each member's home. But on this occasion the ladies wished to blame their own confusion on the vague and contradictory nature of Mrs. Roby's statements, so they all demanded a book of reference.
+
+At this point Mrs. Leveret brought out her treasured volume, which gave her, for a moment, the unusual experience of being the center of attention. But she was not able to hold this position long, for Appropriate Allusions contained no mention of Xingu.
+
+"Oh, that's not the kind of thing we want!" exclaimed Miss Van Vluyck. She threw a critical glance over Mrs. Ballinger's collection of books, and added impatiently: "Haven't you any useful books?"
+
+"Of course I have," replied Mrs. Ballinger indignantly; "but I keep them in my husband's dressing-room."
+
+From this region, after some difficulty and delay, the housemaid brought the W-Z volume of an Encyclopedia, and laid the heavy book before Miss Van Vluyck, who had asked for it.
+
+There was a moment of painful suspense while Miss Van Vluyck rubbed her spectacles, adjusted them, and turned to Z; and there was a murmur of surprise when she said: "It isn't here."
+
+"I suppose," said Mrs. Plinth, "it's not fit to be put in a book of reference."
+
+"Oh, nonsense!" exclaimed Mrs. Ballinger. "Try X."
+
+Miss Van Vluyck turned back through the volume, looking short-sightedly up and down the pages. Then she came to a stop and remained motionless, like a hunting dog that has found a bird.
+
+"Well, have you found it?" Mrs. Ballinger inquired, after a long delay.
+
+"Yes. I've found it," said Miss Van Vluyck in a strange voice.
+
+Mrs. Plinth hastily broke in: "I beg you won't read it aloud if there's anything offensive."

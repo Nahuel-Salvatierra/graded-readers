@@ -1,0 +1,71 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Reckoning (9/10)
+
+TEXT:
+Julia had not seen him for a long time, and she was startled at the change in him. He had grown thicker and coarser, and had settled down into the flesh around him. But she hardly knew that she noticed this. Her one conscious thought was that, now she was facing him, she must not let him escape till he had heard her. Every pulse in her body beat with the urgency of her message.
+
+She went up to him as he drew back. "I must speak to you," she said.
+
+Arment hesitated, red and stammering. Julia glanced at the servant, and her look acted as a warning. The instinctive fear of a "scene" was his strongest impulse, and Arment said slowly: "Will you come this way?"
+
+He followed her into the drawing-room and closed the door. Julia, as she went forward, was vaguely aware that the room at least was unchanged: time had not softened its horrors. The Roman peasant in the picture still leaned out awkwardly above the fireplace, and the marble Greek slave still blocked the entrance to the inner room. The place was alive with memories: they started from every fold of the yellow satin curtains and slid among the rosewood furniture. But while some lesser part of her mind received these impressions, her whole conscious effort was fixed on mastering Arment's will. The fear that he would refuse to hear her rose like a fever to her brain. Her purpose seemed to melt before it, words and arguments running together in the heat of her longing. For a moment her voice failed her, and she imagined herself pushed out before she could speak. But as she struggled for a word, Arment pushed a chair forward, and said quietly: "You are not well."
+
+The sound of his voice steadied her. It was neither kind nor unkind; it held back its judgment and waited to see what would happen. She supported herself against the back of the chair and took a deep breath. "Shall I send for something?" he continued, with a cold, embarrassed politeness.
+
+Julia raised a pleading hand. "No--no--thank you. I am quite well."
+
+He paused halfway toward the bell and turned to her. "Then may I ask--?"
+
+"Yes," she interrupted him. "I came here because I wanted to see you. There is something I must tell you."
+
+Arment continued to study her. "I am surprised at that," he said. "I should have thought that anything you wish to say could have been said through our lawyers."
+
+"Our lawyers!" She burst into a little laugh. "I don't think they could help me--this time."
+
+Arment's face closed like a barred door. "If there is any question of help--of course--"
+
+It struck her, as an odd joke, that she had seen that look when some poor shabby fellow called to collect money for a cause. Perhaps he thought she wanted him to put his name down for so much sympathy--or even money... The thought made her laugh again. She saw his look change slowly to puzzlement. All the changes in his face were slow, and she suddenly remembered how it had once amused her to move that heavy scenery with a word. For the first time it struck her that she had been cruel. "There is a question of help," she said in a softer tone. "You can help me; but only by listening... I want to tell you something..."
+
+Arment's resistance was not giving way. "Would it not be easier to--write?" he suggested.
+
+She shook her head. "There is no time to write... and it won't take long." She raised her head and their eyes met. "My husband has left me," she said.
+
+"Westall--?" he stammered, turning red again.
+
+"Yes. This morning. Just as I left you. Because he was tired of me."
+
+The words, hardly more than a whisper, seemed to grow until they filled the room. Arment looked toward the door; then his embarrassed glance returned to Julia.
+
+"I am very sorry," he said awkwardly.
+
+"Thank you," she murmured.
+
+"But I don't see--"
+
+"No--but you will--in a moment. Won't you listen to me? Please!" Instinctively she had moved between him and the door. "It happened this morning," she went on in short, breathless phrases. "I never suspected anything--I thought we were--perfectly happy... Suddenly he told me he was tired of me... there is a girl he likes better... He has gone to her..." As she spoke, the hidden pain rose and took hold of her once more, driving out every other emotion. Her eyes ached, her throat swelled, and two painful tears burned down her face.
+
+Arment was becoming visibly more uncomfortable. "This--this is very unfortunate," he began. "But I should say the law--"
+
+"The law?" she repeated with irony. "When he asks for his freedom?"
+
+"You are not obliged to give it."
+
+"You were not obliged to give me mine--but you did."
+
+He made a gesture of protest.

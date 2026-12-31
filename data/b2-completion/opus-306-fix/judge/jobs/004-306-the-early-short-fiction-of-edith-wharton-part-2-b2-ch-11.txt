@@ -1,0 +1,31 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Afterward (11/14)
+
+TEXT:
+"Such a terribly hard place to get lost in!" That was how her husband had once described England. And now the police were looking for him all over the country, and across the sea in other countries too. Boyne's name stood in huge letters on the walls of every town and village. His portrait was shown everywhere, like the picture of a hunted criminal, and how that hurt her! England was a small, crowded island, well measured, well governed and full of police. Yet it could still hide a very great mystery. In her despair, Mary almost felt that the country knew the answer, and was cruelly enjoying a secret which they would never learn!
+
+In the two weeks since Boyne's disappearance there had been no word of him, and no trace of his movements. Even false reports, which give people hope for a short time, had been few. No one but the confused kitchen-maid had seen him leave the house, and no one else had seen "the gentleman" who went with him. Nobody who was questioned in the area could remember a stranger near Lyng that day. And no one had met Edward Boyne, either alone or with someone else, in any of the nearby villages, or on the road across the downs, or at either of the local railway stations. He had disappeared in the middle of a sunny English day, as completely as if he had walked out into the darkest night.
+
+While the police were working as hard as possible, Mary had searched through her husband's papers. She looked for any earlier problems or duties, unknown to her, that might help to explain what had happened. But if there had ever been such things in Boyne's past, they had disappeared as completely as the slip of paper on which the visitor had written his name. The only possible clue was a letter. Boyne had apparently been writing it when the mysterious visitor called him away. Mary read that letter again and again, and gave it to the police, but it told them very little.
+
+"I have just heard of Elwell's death, and while I suppose there is now no further risk of trouble, it might be safer..." That was all. The "risk of trouble" was easily explained by the newspaper cutting. From it Mary had learned that one of her husband's partners in the Blue Star business had brought a lawsuit against him, that is, had taken him to court. The letter gave only one new piece of information. It showed that Boyne was still afraid of the results of the lawsuit when he wrote it. But he had told his wife that the lawsuit had been withdrawn, and the letter itself said that the man who had started it was dead. The letter was addressed to someone called "Parvis". It took several weeks of constant telegrams to discover that he was a lawyer in Waukesha. But even then no new facts about the Elwell lawsuit were found. Parvis seemed to have had no direct part in it. He only knew about it as a friend, and perhaps as someone who could take messages. He said that he could not guess why Boyne had wanted to ask for his help.
+
+So the first two weeks of desperate searching gave them almost nothing, and nor did the slow weeks that followed. Mary knew that the investigations were still going on, but she had a vague feeling that they were gradually slowing down. Time itself seemed to be slowing down too. At first the days had seemed to rush past, as if they were running in fear from that one mysterious day. Then, as that day became more distant, time slowly began to pass normally again. The people who were trying to understand the mystery changed too. No doubt they still thought about it, but week by week and hour by hour it interested them less. New problems are always appearing, and slowly but surely people thought more about those and less about Boyne.
+
+Even Mary Boyne's own mind gradually became slower in the same way. She still kept guessing what had happened, but the guesses now came more slowly and more regularly. There were moments when she was so terribly tired that she could think clearly but could not move her body, as if she had been poisoned. At those moments she saw that she was learning to live with this horror. It was always with her, and she was accepting it as a normal part of her life that would not change.

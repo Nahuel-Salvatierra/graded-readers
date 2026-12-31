@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Xingu (3/11)
+
+TEXT:
+"I'm told that Osric Dane spent ten years in preparatory studies before beginning to write it," said Mrs. Plinth. "She looks up everything--checks everything. It has always been my principle, as you know. Nothing would persuade me, now, to put aside a book before I'd finished it, just because I can buy as many more as I want."
+
+"And what do you think of 'The Wings of Death'?" Mrs. Roby suddenly asked her.
+
+It was the kind of question that might be called out of order, and the ladies glanced at each other as if to deny any share in such bad discipline. They all knew that there was nothing Mrs. Plinth disliked so much as being asked her opinion of a book. Books were written to be read; if one read them, what more could be expected? To be questioned in detail about the contents of a volume seemed to her as great an insult as being searched for smuggled lace at the Custom House.
+
+The club had always respected this peculiarity of Mrs. Plinth's. Such opinions as she had were grand and solid. Her mind, like her house, was furnished with monumental "pieces" that were not meant to be suddenly moved out of place. It was one of the unwritten rules of the Lunch Club that, within her own area, each member's habits of thought should be respected. The meeting therefore closed with the other ladies feeling even more strongly that Mrs. Roby was hopelessly unfit to be one of them.
+
+On the great day, Mrs. Leveret arrived early at Mrs. Ballinger's, with her volume of Appropriate Allusions in her pocket.
+
+It always upset Mrs. Leveret to be late at the Lunch Club. She liked to collect her thoughts and, as the others gathered, to pick up a hint of the direction the conversation was likely to take. Today, however, she felt completely at a loss. Even the familiar touch of Appropriate Allusions, which stuck into her as she sat down, failed to comfort her. It was an admirable little book of quotations, put together to meet every social emergency. There were Anniversaries, joyful or sad (as the headings said), Banquets, social or public, and Baptisms, in the Church of England or in other churches. Whatever the occasion, its student need never lack a suitable reference.
+
+Mrs. Leveret had studied its pages faithfully for years, but she valued it more for its moral support than for its practical help. In the privacy of her own room she commanded an army of quotations, but these always deserted her at the critical moment. The only line she remembered was one from the Bible, "Can you pull out Leviathan, the great sea monster, with a hook?" and she had never yet found an occasion to use it.
+
+Today she felt that even complete mastery of the book would hardly have kept her calm. Even if she did, in some miraculous way, remember an Allusion, she thought she would probably find that Osric Dane used a different volume and would therefore not recognize her quotations. Mrs. Leveret was convinced that literary people always carried such books.
+
+Her sense of being lost was made stronger by the appearance of Mrs. Ballinger's drawing-room. To a careless eye it looked the same as ever; but anyone who knew Mrs. Ballinger's way of arranging her books would instantly have noticed the signs of recent alarm. Mrs. Ballinger's area, as a member of the Lunch Club, was the Book of the Day. On that, whatever it was, from a novel to a study of experimental psychology, she was confidently and completely informed. What became of last year's books, or even last week's, and what she did with the "subjects" she had earlier taught with equal authority, no one had ever yet discovered. Her mind was a hotel where facts came and went like short-term guests, without leaving an address behind, and often without paying for their meals.
+
+It was Mrs. Ballinger's boast that she "kept up with the Thought of the Day," and she was proud that the books on her drawing-room table should show this advanced position. These volumes were often replaced and were almost always fresh from the printer. Their names were generally unfamiliar to Mrs. Leveret. As she secretly looked them over, they gave her a discouraging glimpse of new fields of knowledge which she would have to cross breathlessly behind Mrs. Ballinger. But today a number of older-looking volumes were cleverly mixed with the newest ones. Karl Marx was pushed up against Professor Bergson, and the "Confessions of St. Augustine" lay beside the latest work on "Mendelism," the science of heredity. So it was clear, even to the nervous Mrs. Leveret, that Mrs. Ballinger did not have the least idea what Osric Dane was likely to talk about, and had taken steps to be prepared for anything. Mrs. Leveret felt like a passenger on an ocean liner who is told that there is no immediate danger, but that she had better put on her life-belt.
+
+It was a relief to be woken from these dark thoughts by Miss Van Vluyck's arrival.

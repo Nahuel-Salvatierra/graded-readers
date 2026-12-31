@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Xingu (1/11)
+
+TEXT:
+Mrs. Ballinger is one of those ladies who look for Culture only in groups, as though it were dangerous to meet it alone. For this reason she had started the Lunch Club. Its members were Mrs. Ballinger herself and several other women who never got tired of looking for knowledge. After three or four winters of lunches and debates, the Lunch Club was well known in the town. Now, when famous people visited, the club was expected to entertain them. It therefore invited the famous writer "Osric Dane" to its next meeting, on the day of her arrival in Hillbridge.
+
+The club was going to meet at Mrs. Ballinger's house. Behind her back, all the other members said that this was a pity. Mrs. Plinth's house was grander, and they wanted her to receive the guest there. Besides, as Mrs. Leveret said, Mrs. Plinth had a picture-gallery. If the conversation failed, they could always show the guest the pictures.
+
+Mrs. Plinth openly agreed with them. She had always thought that it was her duty to entertain the club's important guests. She was almost as proud of her duties as she was of her picture-gallery. In fact, she liked to suggest that the two things went together, and that only a woman as rich as she was could afford such high standards. In her opinion, God asked very little of poorer people. A simple, general sense of duty was enough for them. But God had given Mrs. Plinth footmen, male servants in uniform who each had special work to do. So, she thought, God clearly wanted her to have special duties too. Mrs. Ballinger had only two maids, and therefore, in Mrs. Plinth's view, fewer social duties. It was a great pity that such a woman refused to give up the right to entertain Osric Dane.
+
+For the past month, the members of the Lunch Club had thought about almost nothing except this visit. They were sure that they could do it well. But they were excited and could not decide what to do, like a woman choosing from a wardrobe full of dresses. Less important members, such as Mrs. Leveret, were nervous about exchanging ideas with the author of "The Wings of Death." But Mrs. Plinth, Mrs. Ballinger and Miss Van Vluyck were sure of themselves and had no such fears.
+
+In fact, Miss Van Vluyck had suggested "The Wings of Death" as the subject of the last club meeting. In this way, each member had been able to give her own opinion of the book, or to borrow any useful ideas from the others.
+
+Only Mrs. Roby had not used this opportunity. But by now everyone openly agreed that, as a member of the Lunch Club, Mrs. Roby was a failure.
+
+"It all comes," as Miss Van Vluyck said, "of accepting a woman because a man recommended her."
+
+Mrs. Roby had come back to Hillbridge after a long stay in some distant foreign place. The other ladies no longer tried to remember where it was. Professor Foreland, the famous biologist, had said that she was the most pleasant woman he had ever met. To the members of the Lunch Club, this praise was as good as a university degree. Without thinking carefully, they supposed that the Professor would only like people who shared his interest in science. So they quickly invited Mrs. Roby to join as their expert on biology.
+
+They were completely disappointed. One day Miss Van Vluyck casually mentioned the pterodactyl, a flying reptile that lived in ancient times. Mrs. Roby became confused and said quietly: "I know so little about the metres of poetry--" After she had shown her ignorance in this painful way, she wisely took no more part in the club's clever discussions.
+
+"I suppose she flattered him," Miss Van Vluyck decided, "or else it's the way she does her hair."
+
+The club could have only six members, because Miss Van Vluyck's dining-room was small. In such a small group, it was a serious problem if one member had no ideas to exchange. Some of the ladies were already surprised that Mrs. Roby was happy to take ideas from the others and give nothing back. They were even more surprised when they discovered that she had not yet read "The Wings of Death." She admitted that she had heard the name of Osric Dane. But, though it seemed unbelievable, that was all she knew about the famous novelist.
+
+The ladies could not hide their surprise. Mrs. Ballinger, however, was proud of the club, and she wanted to make even Mrs. Roby look as good as possible. Perhaps, she gently suggested, Mrs. Roby had not had time to read "The Wings of Death." But she must at least know the author's earlier book, "The Supreme Instant," which was just as remarkable.

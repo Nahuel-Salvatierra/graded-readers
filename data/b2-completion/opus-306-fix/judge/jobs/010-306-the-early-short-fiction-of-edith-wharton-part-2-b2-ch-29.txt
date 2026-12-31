@@ -1,0 +1,73 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Xingu (2/11)
+
+TEXT:
+Mrs. Roby's cheerful face became serious as she honestly tried to remember. Oh, yes, she said, she had seen the book at her brother's house, when she was staying with him in Brazil. She had even taken it with her one day to read on a boat trip. But they had all started throwing things at each other, and the book had fallen into the water, so she had never had the chance--
+
+This story did not improve the club's opinion of Mrs. Roby. After a painful silence, Mrs. Plinth said: "I can understand that, with all your other activities, you should not find much time for reading. But I should have thought you might at least have studied 'The Wings of Death' quickly before Osric Dane's arrival."
+
+Mrs. Roby was not offended by this criticism. She had meant to look through the book, she admitted, but she had been so interested in a novel by Trollope that--
+
+"No one reads Trollope now," Mrs. Ballinger interrupted impatiently.
+
+Mrs. Roby looked hurt. "I'm only just beginning," she confessed.
+
+"And does he interest you?" Mrs. Plinth asked.
+
+"He amuses me."
+
+"Amusement," said Mrs. Plinth solemnly, "is hardly what I look for in my choice of books."
+
+"Oh, certainly, 'The Wings of Death' is not amusing," said Mrs. Leveret carefully. If people did not like her first opinion, she always had another one ready.
+
+"Was it meant to be?" asked Mrs. Plinth, who liked asking questions that only she was allowed to answer. "Certainly not."
+
+"Certainly not--that is what I was going to say," agreed Mrs. Leveret. She quickly dropped her first opinion and looked for another. "It was meant to--to elevate, to make us better people."
+
+Miss Van Vluyck adjusted her glasses very seriously, like a judge who is going to send someone to his death. "The book is full of the bitterest pessimism," she said. "It may instruct us, but I hardly see how it can elevate us."
+
+"I meant, of course, to instruct," said Mrs. Leveret. She was confused, because she had thought that both words meant the same.
+
+Surprises like this often spoiled the Lunch Club for Mrs. Leveret. She did not know that the others valued her because she made them feel clever. So she sometimes doubted that she was good enough for their debates. Only one thing saved her from feeling completely inferior: she had a dull sister who thought that she was clever.
+
+"Do they get married in the end?" Mrs. Roby asked.
+
+"They--who?" the whole Lunch Club exclaimed together.
+
+"Why, the girl and the man. It's a novel, isn't it? I always think that's the one thing that matters. If they're parted, it spoils my dinner."
+
+Mrs. Plinth and Mrs. Ballinger looked at each other in shock. Then Mrs. Ballinger said: "I should hardly advise you to read 'The Wings of Death' for that reason. There are so many books that one has to read. I wonder how anyone can find time for those that are merely amusing."
+
+"But surely this is the beautiful part of it," Laura Glyde said softly. "No one can tell how 'The Wings of Death' ends. Osric Dane's own meaning was so terrible that she kindly hid it, perhaps even from herself. In the same way, the Greek painter Apelles covered the face of a father whose daughter was going to be killed."
+
+"What's that? Is it poetry?" Mrs. Leveret whispered nervously to Mrs. Plinth.
+
+Mrs. Plinth was too proud to give a clear answer. "You should look it up," she said coldly. "I always make a point of looking things up." Her voice seemed to add: "though I could easily tell my footman to do it for me."
+
+"I was about to say," Miss Van Vluyck continued, "that perhaps a book cannot instruct us if it does not elevate us."
+
+"Oh--" said Mrs. Leveret quietly. Now she was completely lost.
+
+Mrs. Ballinger did not like this. Miss Van Vluyck seemed to be saying that it was not such a great honor to receive Osric Dane. "I don't know," said Mrs. Ballinger, "that anyone can seriously ask such a question about this book. Thoughtful people have given it more attention than any novel since 'Robert Elsmere.'"
+
+"Oh, but don't you see," exclaimed Laura Glyde, "that its dark hopelessness is what makes it such a great work of art? It is all black on black! It reminded me so much of the very dark pictures that Prince Rupert printed. The book has no paint, and yet one feels the colors so strongly..."
+
+"Who is he?" Mrs. Leveret whispered to the lady beside her. "Someone she's met abroad?"
+
+"The wonderful part of the book," Mrs. Ballinger admitted, "is that one can look at it in so many different ways. For example, it asks whether people are really free to choose what they do. I hear that Professor Lupton thinks it is as important on this subject as 'The Data of Ethics.'"

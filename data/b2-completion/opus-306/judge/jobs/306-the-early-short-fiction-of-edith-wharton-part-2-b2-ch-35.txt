@@ -1,0 +1,71 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Xingu (8/11)
+
+TEXT:
+Mrs. Plinth privately believed that Osric Dane's attitude toward the Lunch Club might have been very different if it had welcomed her in the grand drawing-rooms of the Plinth house. She did not like to comment on the smallness of Mrs. Ballinger's home, however, so she found an indirect satisfaction in criticizing her skill as a hostess.
+
+"I said from the first that we ought to have had a subject ready. It's what always happens when you're unprepared. Now if we'd only studied Xingu--"
+
+The Club always made allowances for the slowness of Mrs. Plinth's mind; but this example of it was too much for Mrs. Ballinger's calm.
+
+"Xingu!" she said scornfully. "Why, it was the fact that we knew so much more about it than she did, unprepared though we were, that made Osric Dane so furious. I should have thought that was plain enough to everybody!"
+
+This answer impressed even Mrs. Plinth, and Laura Glyde, moved by a generous impulse, said: "Yes, we really ought to be grateful to Mrs. Roby for introducing the topic. It may have made Osric Dane furious, but at least it made her polite."
+
+"I am glad we were able to show her," added Miss Van Vluyck, "that a broad and up-to-date culture is not limited to the great intellectual centers."
+
+This increased the satisfaction of the other members, and they began to forget their anger against Osric Dane in the pleasure of having helped to defeat her.
+
+Miss Van Vluyck thoughtfully rubbed her spectacles. "What surprised me most," she continued, "was that Fanny Roby should know so much about Xingu."
+
+This honest remark made the company feel slightly uncomfortable, but Mrs. Ballinger said with kindly irony: "Mrs. Roby always has the gift of making a little go a long way. Still, we certainly owe her a debt for happening to remember that she'd heard of Xingu." The other members felt this to be a graceful way of ending, once and for all, the Club's debt to Mrs. Roby.
+
+Even Mrs. Leveret found the courage for a timid touch of irony: "I imagine Osric Dane hardly expected to take a lesson in Xingu at Hillbridge!"
+
+Mrs. Ballinger smiled. "When she asked me what we represented--do you remember?--I wish I'd simply said we represented Xingu!"
+
+All the ladies laughed with pleasure at this joke, except Mrs. Plinth, who said, after a moment's thought: "I'm not sure it would have been wise to do so."
+
+Mrs. Ballinger was already beginning to feel as if she had really given Osric Dane the clever answer which had only just occurred to her. She looked ironically at Mrs. Plinth. "May I ask why?" she inquired.
+
+Mrs. Plinth looked serious. "Surely," she said, "I understood from Mrs. Roby herself that it was better not to go into the subject too deeply?"
+
+Miss Van Vluyck replied with precision: "I think that applied only to an investigation of the origin of the--of the--" Suddenly she found that her usually accurate memory had failed her. "It's a part of the subject I never studied myself," she ended weakly.
+
+"Nor I," said Mrs. Ballinger.
+
+Laura Glyde bent toward them with wide eyes. "And yet it seems, doesn't it, the part that is fullest of a secret, mysterious fascination?"
+
+"I don't know what you base that on," said Miss Van Vluyck, ready to argue.
+
+"Well, didn't you notice how intensely interested Osric Dane became as soon as she heard what the brilliant foreigner--he was a foreigner, wasn't he?--had told Mrs. Roby about the origin--the origin of the rite--or whatever you call it?"
+
+Mrs. Plinth looked disapproving, and Mrs. Ballinger visibly hesitated. Then she said in a decided tone: "It may not be desirable to touch on the--on that part of the subject in general conversation. But, since it is evidently so important to a woman as distinguished as Osric Dane, I feel as if we ought not to be afraid to discuss it among ourselves, quite openly--though with closed doors, if necessary."
+
+"I quite agree with you," said Miss Van Vluyck, coming briskly to her support; "on condition, that is, that all coarse language is avoided."
+
+"Oh, I'm sure we shall understand without that," giggled Mrs. Leveret.
+
+Laura Glyde added meaningfully: "I imagine we can read between the lines," while Mrs. Ballinger rose to make sure that the doors were really closed.
+
+Mrs. Plinth had not yet given her agreement. "I hardly see," she began, "what benefit is to be gained from investigating such peculiar customs--"
+
+But Mrs. Ballinger's patience had been stretched to its limit. "This at least," she replied: "that we shall not be placed again in the humiliating position of finding that we know less about our own subjects than Fanny Roby!"
+
+Even Mrs. Plinth was convinced by this argument. She looked secretly around the room and lowered her commanding voice to ask: "Have you got a copy?"

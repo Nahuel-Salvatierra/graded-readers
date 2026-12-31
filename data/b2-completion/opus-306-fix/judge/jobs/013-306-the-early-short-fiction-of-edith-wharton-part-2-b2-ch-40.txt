@@ -1,0 +1,61 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Verdict (2/5)
+
+TEXT:
+Poor Jack! Women had always said such things about him, and in fairness, that was not his fault. But now, for the first time, he did not like it, although I had often seen him enjoy such praise. Was it because the praise came from his wife? No. Strangely, he was clearly fond of Mrs. Gisburn, so fond that he did not see how silly she was. It was his own silliness that seemed to hurt him. He did not like being admired as if he were a god.
+
+"My dear, since I stopped painting, people don't say that stuff about me. They say it about Victor Grindle," was his only protest. Then he got up and walked slowly out onto the sunny terrace.
+
+I looked after him, surprised by this last name. Victor Grindle was, in fact, becoming the fashionable painter of the moment, just as Jack had been before him. People said that this younger artist had learned to paint from my friend. I wondered if Jack had stopped so mysteriously because he was a little jealous. But no: Grindle's pictures had begun to appear in fashionable pink drawing-rooms only after Jack had stopped.
+
+I turned to Mrs. Gisburn, who had stayed behind in the dining-room to give a lump of sugar to her dog.
+
+"Why has he stopped painting?" I asked directly.
+
+She raised her eyebrows in friendly surprise.
+
+"Oh, he doesn't have to now, you know, and I want him to enjoy himself," she said quite simply.
+
+I looked around the large white room, with its green Chinese vases, pale silk curtains, and eighteenth-century pictures in delicate old frames.
+
+"Has he given up his pictures too? I haven't seen a single one in the house."
+
+Mrs. Gisburn's honest face looked slightly embarrassed. "It's his ridiculous modesty, you know. He says they're not good enough to have in the house. He's sent them all away except one, my portrait, and that I have to keep upstairs."
+
+His ridiculous modesty? Was Jack modest about his pictures? I was growing more and more curious. I said to Mrs. Gisburn, as persuasively as I could: "I must really see your portrait, you know."
+
+She looked out almost fearfully at the terrace, where her husband was relaxing in a big covered chair. He had lit a cigar, and his large Russian hunting dog was resting its head between his knees.
+
+"Well, come while he's not looking," she said, with a laugh that tried to hide her nervousness. I followed her through the hall, between marble statues of Roman emperors, and up the wide stairs, which were decorated with flowers and statues of young goddesses.
+
+In the darkest corner of her private sitting-room, among many beautiful things, there was one of Jack's usual oval paintings, in the same kind of decorated frame as always. Just the shape of that frame made me remember Gisburn's whole past!
+
+Mrs. Gisburn opened the window curtains, moved a stand of pink flowers, pushed an armchair away, and said: "If you stand here you can just manage to see it. I had it over the fireplace, but he wouldn't let it stay."
+
+Yes, I could just manage to see it. It was the first of Jack's portraits that I had ever found difficult to see! Usually they had the best place in the room. They hung in the middle of a pale yellow or pink wall, or stood on a huge stand in the soft light from old lace curtains.
+
+This less important place was better for the picture. But as my eyes got used to the poor light, I saw everything that was typical of Jack's work. He was not sure of himself, but he hid this with strong brush strokes. He also used clever tricks, and he used them perfectly. He made people look at pretty details that did not matter, not at the most important part of the picture.
+
+Even in her own portrait, Mrs. Gisburn seemed to be only the background. This made her a perfect subject for Jack's false cleverness.
+
+His admirers would have called it one of his "strongest" pictures. It showed Jack making a great effort, like a circus clown who pretends that a feather is too heavy to lift. In short, it was exactly what beautiful women wanted. They were tired of "sweet" portraits, so they asked for "strong" ones, but they still wanted to look just as sweet as before.
+
+"It's the last he painted, you know," Mrs. Gisburn said, with a pride that I could forgive. "The last but one," she corrected herself, "but the other doesn't count, because he destroyed it."
+
+"Destroyed it?" I wanted to ask more about this, but then I heard a footstep and saw Jack himself in the doorway.

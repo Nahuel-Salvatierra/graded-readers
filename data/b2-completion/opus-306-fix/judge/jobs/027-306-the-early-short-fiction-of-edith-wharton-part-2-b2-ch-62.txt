@@ -1,0 +1,31 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Poems: Chartres II and Life
+
+TEXT:
+The light from the deep red windows falls on the western floor and looks like drops of blood. The church is silent and cold inside. The Virgin of the Pillar, a stiff statue in a golden dress, sits high under the decorations that believers gave her. Her eyes are empty, and only a few people still come to her.
+
+The rest of the church is empty. It is old now, and it stands bare and grey under the burning sky. Its huge structure seems almost part of nature again, far away from people and their restless troubles. The floor is uneven, like a rough mountain field. In the east, one giant window shines with a cold pink light, like a mountain in the Alps at dawn.
+
+Life
+
+Life is like a block of marble that is given to everyone. At first it has no shape. It is only a mass of years and days.
+
+One person takes a sharp tool and quickly, eagerly tries to carve something strong or beautiful. Another breaks the block into pieces to repair a wall. Another gives the tool to someone with more skill. And another quickly carves strange little toys, to make the woman he loves laugh.
+
+But one person achieves the least of all. He is the dreamer, whose mind is full of the beautiful figures that he will make one day. He keeps wondering which god to carve in fine white marble, so that it will last for ever. Then evening comes, always on time. It warns him that the night is near, the night of death, when nobody can see.

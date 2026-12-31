@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: A Venetian Night’s Entertainment (4/8)
+
+TEXT:
+"Impossible, sir," said the Count. "I beg you not to insist. Any resistance will count against you in the end."
+
+Tony fell silent. With a quick eye he was measuring his chances of escape. He was stronger and faster than his captors, and his boyhood tricks were not so far behind him. He could have outwitted a dozen grown men, but he saw that at one cry the crowd would close in on him. Space was what he wanted. With a clear ten yards he would have laughed at the Doge, the ruler of Venice, and his Council. But the crowd was as thick as glue, and he walked on obediently, watching for an opening.
+
+Suddenly the crowd turned aside after some new show. Tony's fist shot out at the black-dressed fellow's chest, and before the man could recover his balance, the young New Englander was running away at full speed. On he went, cutting through the crowd like a flood tide in Gloucester bay. He dived under the first arch he saw, rushed down a lane to an unlit canal, and crossed a narrow, curved bridge that led him into a black corner between walls. But now his pursuers were at his back, joined by the yelling crowd. The walls were too high to climb, and for all his courage Tony's breath came short as he paced the stone cage in which bad luck had landed him.
+
+Suddenly a gate opened in one of the walls, and a slim young servant girl looked out and signalled to him. There was no time to think. Tony rushed through the gate, his rescuer slammed and bolted it, and the two stood in a narrow paved yard, like a well between high houses.
+
+The servant picked up a lantern and made a sign to Tony to follow her. They climbed a dirty stone stairway, felt their way along a corridor, and entered a tall room with an arched ceiling, weakly lit by a hanging oil-lamp. Tony noticed traces of past splendour around him, but he had no time to examine them. A figure jumped up as he approached, and in the dim light he recognised the girl who was the cause of all his troubles.
+
+She ran towards him with outstretched hands, but as he came forward her face changed and she drew back in embarrassment.
+
+"This is a misunderstanding, a dreadful misunderstanding," she cried out in her pretty broken English. "Oh, how does it happen that you are here?"
+
+"Through no choice of my own, madam, I assure you!" answered Tony, not very pleased by his welcome.
+
+"But why, how, how did you make this unfortunate mistake?"
+
+"Why, madam, if you'll excuse my honesty, I think the mistake was yours."
+
+"Mine?"
+
+"In sending me a letter."
+
+"You? A letter?"
+
+"By a fool of a boy, who had to hand it to me under your father's very nose."
+
+The girl interrupted him with a cry. "What! It was you who received my letter?" She turned quickly on the little maid and drowned her in a flood of Venetian. The maid fired back in the same language. As she did so, Tony saw to his astonishment that she was the page who had handed him the letter in St. Mark's.
+
+"What!" he cried. "The boy was this girl in disguise?"
+
+Polixena broke off with a smile that she could not hold back. But her face clouded at once and she returned to her complaint.
+
+"This wicked, careless girl! She has ruined me, she will be the end of me! Oh, sir, how can I make you understand? The letter was not intended for you. It was meant for the English Ambassador, an old friend of my mother's, who I hoped would help me. Oh, how can I ever excuse myself to you?"
+
+"No excuses are needed, madam," said Tony, bowing, "though I am surprised, I admit, that anyone should mistake me for an ambassador."
+
+Here a wave of laughter again passed over Polixena's face. "Oh, sir, you must pardon my poor girl's mistake. She heard you speaking English, and, and I had told her to hand the letter to the handsomest foreigner in the church." Tony bowed again, more deeply. "The English Ambassador," Polixena added simply, "is a very handsome man."
+
+"I wish, madam, that I were a better substitute!"
+
+She laughed with him, and then clapped her hands together with a look of pain. "What a fool I am! How can I joke at such a moment? I am in dreadful trouble, and now perhaps I have brought trouble on you also. Oh, my father! I hear my father coming!" She turned pale and leaned, trembling, on the little servant.

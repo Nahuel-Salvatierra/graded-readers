@@ -1,0 +1,71 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Afterward (6/14)
+
+TEXT:
+She stood before him, and his calm manner slowly quieted the terror that she could not define.
+
+"You knew about this, then? It's all right?"
+
+"Certainly I knew about it; and it's all right."
+
+"But what is it? I don't understand. What does this man accuse you of?"
+
+"Oh, pretty nearly every crime there is." Boyne had thrown the clipping down, and dropped comfortably into an armchair near the fire. "Do you want to hear the story? It's not particularly interesting, just a quarrel over shares in the Blue Star."
+
+"But who is this Elwell? I don't know the name."
+
+"Oh, he's a fellow I brought into it. I gave him a helping hand. I told you all about him at the time."
+
+"I suppose so. I must have forgotten." She searched her memory without success. "But if you helped him, why does he pay you back like this?"
+
+"Oh, probably some dishonest lawyer got hold of him and persuaded him. It's all rather technical and complicated. I thought that kind of thing bored you."
+
+His wife felt a sting of guilt. In theory, she disapproved of American wives who took no interest in their husbands' work. But in practice she had always found it difficult to pay attention when Boyne reported on his various business dealings. Besides, in the place where they had lived, the pleasures of life could be obtained only by efforts as hard as her husband's professional work. So she had felt from the first that their few free hours should be used as an escape from daily worries, a flight to the life they always dreamed of living. Now this new life had actually drawn its magic circle around them, and once or twice she had asked herself if she had done right. But until now such questions had been no more than the wanderings of an active imagination looking back. Now, for the first time, it startled her a little to find how little she knew about the material base on which her happiness was built.
+
+She looked again at her husband, and the calm of his face reassured her. Yet she felt the need of more definite reasons to feel safe.
+
+"But doesn't this case worry you? Why have you never spoken to me about it?"
+
+He answered both questions at once: "I didn't speak of it at first because it did worry me, or rather, it annoyed me. But it's all ancient history now. The person who wrote to you must have got hold of an old number of the 'Sentinel'."
+
+She felt a quick rush of relief. "You mean it's over? He's lost his case?"
+
+There was a very slight delay before Boyne replied. "The case has been withdrawn, that's all."
+
+But she went on, as if to defend herself from her own inner charge of being too easily satisfied. "Withdrawn because he saw he had no chance?"
+
+"Oh, he had no chance," Boyne answered.
+
+She was still struggling with a vague puzzle at the back of her thoughts.
+
+"How long ago was it withdrawn?"
+
+He paused, as if a little of his former uncertainty had come back. "I've just had the news now; but I've been expecting it."
+
+"Just now, in one of your letters?"
+
+"Yes; in one of my letters."
+
+She did not answer. After a short wait, she was aware only that he had risen, walked across the room, and sat down on the sofa at her side. She felt him put an arm around her, and she felt his hand look for hers and hold it. Turning slowly, drawn by the warmth of his cheek, she met his clear, smiling eyes.
+
+"It's all right? It's all right?" she questioned, as her doubts melted away in a flood. "I give you my word it was never more right!" he laughed back at her, holding her close.
+
+Out of all the unbelievable strangeness of the next day, there was one thing that she would later remember as among the strangest. It was how suddenly and completely her sense of security came back.
+
+It was in the air when she woke in her dim room with its low ceiling. It went with her downstairs to the breakfast table. It flashed out at her from the fire, and shone again from the sides of the hot-water urn and the solid old Georgian teapot. All the vague fears of the previous day had come to one sharp point around the newspaper article. She had questioned the future dimly, and had turned back, startled, to the past. Now it was as if all this together had, in some indirect way, paid off an old moral debt that had been troubling her. If she had really been careless about her husband's affairs, her new state seemed to prove that her instinctive faith in him justified it. And his right to her faith had been fully confirmed in the very face of threat and suspicion. She had never seen him more untroubled, more naturally and unconsciously sure of himself, than after all her questions. It was almost as if he had known of her hidden doubts, and had wanted the air cleared as much as she did.

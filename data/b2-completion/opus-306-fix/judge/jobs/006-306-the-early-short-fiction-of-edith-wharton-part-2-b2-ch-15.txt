@@ -1,0 +1,29 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Fulness of Life (1/5)
+
+TEXT:
+For hours she had lain in a kind of gentle half-sleep. It was like the pleasant, lazy feeling of a very hot summer day, when even the birds and insects are quiet. On such a day we lie in the long grass and look up through the leaves at the empty blue sky. Now and then she felt a sudden, short pain, but each time she had to wait longer for the next one. The pain passed too quickly to wake her from this calm, delicious sleepiness. She felt herself sinking into it more and more deeply. She had no wish to fight against it, and she did not try to stay awake.
+
+Before, she had fought hard, but now the fight was over. For a long time strange pictures had troubled her mind. There were broken memories of the life that she was leaving, and lines of poetry that gave her no peace. There were paintings she had once seen and could not forget. There were unclear memories of rivers, towers and domes from half-forgotten journeys. Now all this had stopped, and she had only a few simple, comfortable feelings. She was quietly glad to think that she had swallowed her last nasty dose of medicine... and that she would never again hear the creaking of her husband's boots, those horrible boots... and that no one would come to bother her about the next day's dinner... or the butcher's bill....
+
+At last even these weak feelings disappeared, and the darkness around her grew deeper. Sometimes she saw pale shapes like roses in it, moving slowly in circles without end. Sometimes she saw only an even blue-black, the color of a summer night without stars. She felt herself sinking, sinking into this darkness, but she felt safe, as if someone were holding her up from below. The darkness rose around her like warm water. It came higher and higher, and softly covered her relaxed and tired body. Now it covered her breast and shoulders. Now it moved gently, without stopping, over her throat to her chin, to her ears, to her mouth.... Ah, now it was rising too high; she wanted to fight again... her mouth was full... she was choking.... Help!
+
+"It is all over," said the nurse, closing the eyelids with professional calm.
+
+The clock struck three. They remembered it afterward. Someone opened the window and let in the strange, cool air that comes between the dark night and the first light of morning. Someone else led the husband into another room. He walked uncertainly, like a blind man, on his creaking boots.

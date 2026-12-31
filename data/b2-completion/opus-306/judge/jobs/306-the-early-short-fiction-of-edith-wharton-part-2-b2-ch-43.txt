@@ -1,0 +1,29 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Verdict (5/5)
+
+TEXT:
+"It was too late. It would have been, even if he'd been alive. I packed up my things, and went down and told Mrs. Stroud. Of course I didn't tell her that; she wouldn't have understood a word. I simply said I couldn't paint him, that I was too moved. She rather liked the idea; she's so romantic! It was that that made her give me the donkey. But she was terribly upset at not getting the portrait. She did so want him 'done' by someone showy! At first I was afraid she wouldn't let me off, and in despair I suggested Grindle. Yes, it was I who started Grindle. I told Mrs. Stroud he was the 'coming' man, and she told somebody else, and so it got to be true... And he painted Stroud without a moment's discomfort, and she hung the picture among her husband's things..."
+
+He threw himself down in the armchair near mine, laid back his head on his folded arms, and looked up at the picture above the fireplace.
+
+"I like to imagine that Stroud himself would have given it to me, if he'd been able to say what he thought that day."
+
+And then, in answer to a question I put half mechanically, he burst out: "Begin again? When the one thing that brings me anywhere near him is that I knew enough to stop?"
+
+He stood up and laid his hand on my shoulder with a laugh. "Only the irony of it is that I am still painting, since Grindle's doing it for me! The Strouds stand alone, and happen once, but there's no getting rid of our kind of art."

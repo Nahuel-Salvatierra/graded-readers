@@ -1,0 +1,29 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Fulness of Life (1/5)
+
+TEXT:
+For hours she had lain in a kind of gentle half-sleep. It was not unlike the sweet laziness that comes over us in the silence of a midsummer noon, when the heat seems to have quieted even the birds and insects. Then, lying deep in the tall meadow grass, we look up through a flat roof of maple leaves at the huge blue sky, which has no shadow and suggests nothing. Now and then, after longer and longer pauses, a flash of pain shot through her, like silent lightning across such a midsummer sky. But it passed too quickly to break her calm, delicious, bottomless sleepiness. She felt herself sinking into it more and more deeply, without any troubling wish to resist, or any effort to hold on to the disappearing edges of consciousness.
+
+The resistance and the effort had had their hour of violence, but now they were at an end. Her mind had long been troubled by strange visions: broken images of the life that she was leaving, lines of poetry that tortured her, pictures she had once seen that refused to go away, and unclear memories of rivers, towers and domes, gathered on half-forgotten journeys. Now only a few simple feelings of colorless comfort moved through it. She felt a vague satisfaction in the thought that she had swallowed her last nasty dose of medicine... and that she would never again hear the creaking of her husband's boots, those horrible boots... and that no one would come to bother her about the next day's dinner... or the butcher's bill....
+
+At last even these faint feelings died away in the thickening darkness around her. At times this dusk was filled with pale geometric roses, circling softly and endlessly before her. At times it darkened to an even blue-black, the color of a summer night without stars. And into this darkness she felt herself sinking, sinking, with the gentle sense of safety of someone held up from below. It rose around her like a warm tide, sliding higher and higher, and folding her relaxed and tired body in its soft, velvety arms. Now it covered her breast and shoulders. Now it crept gently, without stopping, over her throat to her chin, to her ears, to her mouth.... Ah, now it was rising too high; the wish to struggle came back... her mouth was full... she was choking.... Help!
+
+"It is all over," said the nurse, closing the eyelids with professional calm.
+
+The clock struck three. They remembered it afterward. Someone opened the window and let in a rush of that strange, neutral air which moves over the earth between darkness and dawn. Someone else led the husband into another room. He walked uncertainly, like a blind man, on his creaking boots.

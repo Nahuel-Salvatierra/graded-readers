@@ -1,0 +1,67 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Afterward (13/14)
+
+TEXT:
+Mr. Parvis considered the question without emotion. "Oh, no, I don't. I don't even say it wasn't honest." He looked up and down the long lines of books, as if one of them might have given him the definition he wanted. "I don't say it wasn't honest, and yet I don't say it was honest. It was business." After all, no definition of his could cover more than that.
+
+Mary sat staring at him with a look of terror. He seemed to her like the cold, pitiless messenger of some dark, shapeless power.
+
+"But Mr. Elwell's lawyers apparently did not share your view, since I suppose the lawsuit was withdrawn on their advice."
+
+"Oh, yes, they knew he had no real case, technically. It was when they advised him to withdraw the lawsuit that he got desperate. You see, he'd borrowed most of the money he lost in the Blue Star, and he had no way out. That's why he shot himself when they told him he had no chance."
+
+The horror was sweeping over Mary in great, deafening waves.
+
+"He shot himself? He killed himself because of that?"
+
+"Well, he didn't kill himself, exactly. He dragged on for two months before he died." Parvis said this with as little emotion as a machine playing a record.
+
+"You mean that he tried to kill himself, and failed? And tried again?"
+
+"Oh, he didn't have to try again," said Parvis grimly.
+
+They sat opposite each other in silence. He swung his eyeglasses thoughtfully around his finger, while she sat motionless and tense, her arms stretched stiffly along her knees.
+
+"But if you knew all this," she began at last, hardly able to raise her voice above a whisper, "why did you say you didn't understand my husband's letter, when I wrote to you at the time of his disappearance?"
+
+Parvis received this without any sign of embarrassment. "Why, I didn't understand it, strictly speaking. And it wasn't the time to talk about it, if I had. The Elwell business was settled when the lawsuit was withdrawn. Nothing I could have told you would have helped you to find your husband."
+
+Mary continued to study his face. "Then why are you telling me now?"
+
+Still Parvis did not hesitate. "Well, to begin with, I supposed you knew more than you appear to. I mean about the circumstances of Elwell's death. And then people are talking of it now; the whole matter's been brought up again. And I thought, if you didn't know, you ought to."
+
+She remained silent, and he continued: "You see, it's only come out lately what a bad state Elwell's affairs were in. His wife's a proud woman, and she fought on as long as she could. She went out to work, and took in sewing at home when she got too sick. It was something with the heart, I believe. But she had his mother to look after, who couldn't leave her bed, and the children, and she broke down under it, and finally had to ask for help. That drew attention to the case, and the papers wrote about it, and a collection was started for her. Everybody out there liked Bob Elwell, and most of the important names in the place are down on the list, and people began to wonder why..."
+
+Parvis broke off to feel in an inner pocket. "Here," he continued, "here's an account of the whole thing from the 'Sentinel'. It's a little sensational, of course. But I guess you'd better look it over."
+
+He held out a newspaper to Mary, who unfolded it slowly. As she did so, she remembered the evening when, in that same room, reading a cutting from the "Sentinel" had first shaken the depths of her security.
+
+As she opened the paper, her eyes drew back from the glaring headlines, "Widow of Boyne's Victim Forced to Ask for Help." They ran down the column of text to two portraits printed in it. The first was her husband's, taken from a photograph made the year they had come to England. It was the picture of him that she liked best, the one that stood on the writing table upstairs in her bedroom. As its eyes met hers, she felt it would be impossible to read what was said of him, and the pain was so sharp that she closed her own.
+
+"I thought if you felt willing to put your name down..." she heard Parvis continue.
+
+She opened her eyes with an effort, and they fell on the other portrait. It was that of a youngish man, slightly built, in rough clothes, his features a little blurred by the shadow of a wide hat brim. Where had she seen that outline before? She stared at it in confusion, her heart hammering in her throat and ears. Then she gave a cry.
+
+"This is the man, the man who came for my husband!"
+
+She heard Parvis jump up. She was dimly aware that she had slipped back into the sofa corner, and that he was bending over her in alarm. With an intense effort she sat up straight, and reached for the paper, which she had dropped.
+
+"It's the man! I would know him anywhere!" she cried in a voice that sounded in her own ears like a scream.
+
+Parvis's voice seemed to come to her from far off, down endless winding ways full of fog.

@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Xingu (3/11)
+
+TEXT:
+"I'm told that Osric Dane studied for ten years before she began to write it," said Mrs. Plinth. "She looks up everything--checks everything. That has always been my principle, as you know. I can buy as many books as I want, but nothing would persuade me now to put one aside before I'd finished it."
+
+"And what do you think of 'The Wings of Death'?" Mrs. Roby suddenly asked her.
+
+This was a question that members were not supposed to ask. The ladies looked at each other, as if to say that they had nothing to do with such bad behavior. They all knew that Mrs. Plinth hated being asked for her opinion of a book. Books were written to be read, she thought. If she read them, what more could people expect? To her, detailed questions about a book were as rude as having her bags searched at the border.
+
+The club had always respected this strange habit of Mrs. Plinth's. She had only a few opinions, but they were big and solid, like the heavy furniture in her house. Nobody was supposed to move them suddenly. The Lunch Club had an unwritten rule: each member had her own special area, and there the others had to respect her way of thinking. So when the meeting ended, the other ladies were even more certain that Mrs. Roby would never be a suitable member.
+
+On the day of the great visit, Mrs. Leveret arrived early at Mrs. Ballinger's house. In her pocket she had her book of quotations, which was called Appropriate Allusions.
+
+Mrs. Leveret was always upset if she was late for the Lunch Club. She liked to have time to think. As the others arrived, she also liked to guess what they were going to talk about. Today, however, she had no idea at all. When she sat down, she could feel Appropriate Allusions pressing into her, but even this did not make her calmer, as it usually did.
+
+It was an excellent little book, with quotations for every social situation. There were quotations for happy and sad anniversaries, for private and public dinners, and for baptisms in the Church of England or in any other church. Whatever the event was, a person who studied the book would always have something suitable to say.
+
+Mrs. Leveret had studied it faithfully for years. However, it gave her confidence more than practical help. Alone in her room she could remember a great many quotations, but she always forgot them at the moment when she needed them. She remembered only one line, which came from the Bible: "Can you pull out Leviathan, the great sea monster, with a hook?" She had never yet found a chance to use it.
+
+Today she felt that she would still be nervous even if she knew the whole book perfectly. Perhaps, by some miracle, she would remember a quotation. But then Osric Dane would probably not recognize it, because she would use a different book of quotations. Mrs. Leveret was sure that all writers carried one.
+
+Mrs. Ballinger's drawing-room made her feel even more lost. A careless visitor would have seen nothing different there. But anyone who knew how Mrs. Ballinger arranged her books would have noticed at once that she had recently been worried.
+
+Mrs. Ballinger's special area in the Lunch Club was the Book of the Day. It could be a novel, or it could be a study of experimental psychology. Whatever it was, she knew all about it and spoke about it with complete confidence. But nobody had ever found out what happened to last year's books, or even last week's. Nobody knew what she did with her earlier subjects, although she had once seemed just as sure about them. She learned facts quickly and forgot them just as quickly, and often they had taught her nothing.
+
+Mrs. Ballinger liked to say that she "kept up with the Thought of the Day," and she was proud that the books on her drawing-room table proved it. She changed these books often, and they were almost always completely new. Mrs. Leveret usually did not know their titles. She looked at them secretly and felt discouraged. They showed her many new subjects that she would have to learn in a hurry, always behind Mrs. Ballinger.
+
+But today some older books had been cleverly mixed with the newest ones. Karl Marx was next to Professor Bergson, a modern thinker. The "Confessions of St. Augustine," a very old religious book, lay beside the latest work on "Mendelism," the science of what children inherit from their parents. Even the nervous Mrs. Leveret understood what this meant. Mrs. Ballinger did not have the least idea what Osric Dane would talk about, and she had tried to prepare for everything. Mrs. Leveret felt like a passenger on a ship who is told that there is no immediate danger, but that she had better put on her life-belt.
+
+She was glad when Miss Van Vluyck arrived and interrupted these worrying thoughts.

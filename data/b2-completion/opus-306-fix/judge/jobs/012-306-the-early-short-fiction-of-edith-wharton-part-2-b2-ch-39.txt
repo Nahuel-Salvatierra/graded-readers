@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Verdict (1/5)
+
+TEXT:
+I had always thought that Jack Gisburn's talent was rather cheap, although he was a nice enough man. So I was not very surprised by the news about him. At the height of his glory, he had given up painting, married a rich widow, and gone to live in a villa on the Riviera, the south coast of France. (Though I would have expected him to choose Rome or Florence.)
+
+"The height of his glory" was what the women called it. I can still hear Mrs. Gideon Thwing, the last woman he painted in Chicago, talking sadly about his mysterious decision.
+
+"Of course it's going to send the value of my picture way up, but I don't think of that, Mr. Rickham. The loss to Arrt is all I think of." She said the word "Art" with a very long "r".
+
+And it was not only women like Mrs. Thwing who were sad. At the last Grafton Gallery show, the beautiful Hermia Croft had stopped me in front of Gisburn's picture "Moon-dancers". "We shall never see anything like it again," she had said, with tears in her eyes.
+
+Well! Hermia was crying, but I felt quite calm about it. Poor Jack Gisburn! Women had made him famous, so it was right that they should be sad. Fewer men were sorry, and other painters said almost nothing. Were they jealous? Perhaps. If so, little Claude Nutley saved the honour of the profession. In the Burlington, an art magazine, he sincerely praised Jack in an article that sounded as if Jack had died. It was showy and full of technical words chosen without care. Someone, I will not say who, told me that it was just like Gisburn's painting.
+
+Jack did not seem likely to change his mind, so people slowly stopped talking about it. And, as Mrs. Thwing had said, the price of his pictures went up.
+
+Three years later, during a few lazy weeks on the Riviera, I suddenly began to wonder why Gisburn had given up painting. It really was an interesting problem. It would have been too easy to blame his wife. The lovely ladies whom he had painted could not even say that Mrs. Gisburn had "dragged him down", because he had married her almost a year after he decided to stop. Jack liked an easy life, so perhaps he had married her because he did not want to go on painting. But it would have been hard to prove that he had stopped painting because he had married her.
+
+Of course, she had not dragged him down. But, as Miss Croft insisted, she had not "lifted him up" either: she had not made him paint again. What a wonderful task that would have been for a wife! But Mrs. Gisburn did not seem to want it, and I felt it might be interesting to find out why.
+
+Life on the Riviera is slow, and it gives people time for questions like this. On my way to Monte Carlo I had seen the terraces of Jack's house between the pine trees, and the next day I went there.
+
+I found the couple having tea under their palm trees. Mrs. Gisburn welcomed me so warmly that I often went back in the weeks that followed. It was not because she was "interesting", as Miss Croft would be glad to hear. Mrs. Gisburn was not interesting, and, strangely, that was exactly why she interested me. All his life, interesting women had surrounded Jack, and their admiration had helped his art to grow. Now I wanted to see the effect of a wife who, according to Miss Croft, was ordinary enough to kill any talent.
+
+I have said that Mrs. Gisburn was rich. I saw immediately that her husband quietly enjoyed this very much. Usually, the people who despise money are the ones who enjoy it most. Jack acted as if his wife's big bank account meant nothing to him. In this way he could spend her money on art and luxury and still look like a perfect gentleman. I must add that he did not care much about the luxury. But he was buying old Italian bronze statues and eighteenth-century pictures, and he chose them so well that there was clearly plenty of money to spend.
+
+"The only excuse for money is that it brings beauty into the world," he said one day, as if this were a rule. I had come over from Monte Carlo again, and we were sitting at a beautiful lunch table covered with silver and fine china.
+
+Mrs. Gisburn smiled at him proudly and explained to me: "Jack is so terribly sensitive to every kind of beauty."

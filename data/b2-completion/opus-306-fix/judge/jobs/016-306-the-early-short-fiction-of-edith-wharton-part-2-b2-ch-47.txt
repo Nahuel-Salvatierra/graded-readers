@@ -1,0 +1,29 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Reckoning (4/10)
+
+TEXT:
+There had been no scandal connected with the divorce. Neither of them had said that the other had been unfaithful. The Arments had, however, been obliged to move their legal home to another State, where a person could get a divorce if the husband or wife had left the home. The law there was so wide that almost any husband or wife could be said to have left the other. Even Mrs. Arment's second marriage did not shock traditional people. It was known that she had not met her second husband till after she had parted from the first. Besides, she had left a rich man and married a poorer one. Clement Westall was recognised as a rising lawyer, but people generally felt that he would become well known faster than he would become rich. The Westalls would probably always have to live quietly and go out to dinner in cabs. Could there be better proof that Mrs. Arment had not acted for her own advantage?
+
+Her friends' reasons for defending her were perhaps simpler than her own, but they all agreed on one thing: John Arment was impossible. Her friends only meant that he was difficult in society. For his wife, the problem was deeper. She had once joked, in defence of her marriage, that at least a wife did not have to sit next to her husband at dinner. But she had not then realised how much this would cost her. John Arment was impossible, but the painful part was that the people around him could not be themselves. They had to be like him. Without knowing it, he took no notice of anything in the world that he did not personally need. Around him, only the things that he needed could exist. This might make him seem selfish on purpose, but Arment did nothing on purpose. He was as instinctive as an animal or a child.
+
+Because he was so childlike, his wife sometimes doubted her opinion of him. Was it possible that he had just not grown up yet, and was only taking longer than most people? Now and then he was clever enough to make people say that this dull man was "no fool", and his wife found this the hardest thing to bear. Even a scientist is annoyed when something strange in nature shows that he was wrong. It is much more annoying for a wife to be wrong about her husband, because her opinion of herself depends on her opinion of him!
+
+These clever moments did not mean that Arment had a fine mind. They only showed that he could perhaps feel, and even suffer, in a simple way. Julia naturally did not want to think about this for long. She understood her own reasons for leaving him very well, so she did not like to think that they were not clear to her husband. When she thought carefully about the past, she kept seeing his confused face. He had accepted her explanations, but he had been too puzzled to speak.
+
+She did not often have these moments, however. Her marriage had made her so unhappy that she could not think about it calmly. The reasons for her unhappiness were complex, but the unhappiness was as real as if they had been simple. Feelings are hurt more easily than the body, and all of Julia's were hurt. Her husband's personality seemed to be closing in on her little by little, until she felt that she could not see the sky or breathe. She felt trapped, and all her hopes were dying. She felt that she had been tricked into giving up her body and soul, as people had been tricked since the world began, and this filled her with despair. When people marry, they do not know what they are promising. If they must then pay for that promise slowly, all their lives, marriage was a crime against human nature. She, for one, would not help to keep up the false idea that had made her suffer. People pretend that a man and a woman, once they are forced into this very close relationship, must stay together until the end. But sometimes both of them grow and change too much for each other, as a young tree grows too big for the iron support around it.

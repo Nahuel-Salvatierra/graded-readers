@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Afterward (12/14)
+
+TEXT:
+These moments grew into hours and days, until Mary accepted everything without feeling much at all. She watched daily life without interest, like a stranger who does not understand it. She felt that she was only one small part of the daily routine, and that she moved because everything around her moved. She felt almost like the furniture of the room in which she sat, a thing without feeling, to be dusted and pushed about with the chairs and tables. She cared about less and less, and this kept her at Lyng. Her friends begged her to leave, and the doctors gave their usual advice that she needed "a change," but she stayed. Her friends supposed that she believed her husband would one day return to the place from which he had vanished. People began to tell a beautiful story about how she was waiting for him. But this was not true. She did not believe that he would return, and in her deep suffering she no longer had any moments of hope. She was sure that Boyne would never come back. He was gone as completely as if he had died that day. The newspapers and the police had suggested various theories about his disappearance, and her own tortured imagination had suggested others. One by one, she had given them all up. She was too tired to think about these terrible possibilities any more. Her mind always came back to one plain fact: he was gone.
+
+No, she would never know what had become of him. No one would ever know. But the house knew; the library in which she spent her long, lonely evenings knew. For it was here that the last thing had happened. It was here that the stranger had come, and spoken the word which had made Boyne get up and follow him. The floor she walked on had felt his step, and the books on the shelves had seen his face. Sometimes the old, dark walls seemed to know so much that they might tell the secret aloud. But they never spoke, and she knew they never would. Some old houses seem to tell their secrets to everyone, but Lyng was not one of them. The old story about its ghost proved this. The house had always seen mysterious things, and had always helped to hide them. As Mary Boyne sat in that threatening silence, she felt that no human being could ever make the house speak.
+
+"I don't say it wasn't honest, and yet I don't say it was honest. It was business."
+
+At these words Mary raised her head in surprise, and looked hard at the speaker.
+
+Half an hour before, a card with "Mr. Parvis" on it had been brought up to her. She had realized at once that the name had been in her mind ever since she had read it at the top of Boyne's unfinished letter. In the library she had found a small, colorless man waiting for her, with a bald head and gold eyeglasses. The last thing she knew of her husband's thoughts was that he had been writing to this man. This gave her a strange shiver.
+
+Parvis was polite, but he began to speak of business at once, like a man in a hurry. He explained why he had come. He had "run over" to England on business, and finding himself near Dorchester, he had not wished to leave without calling on Mrs. Boyne. And, if there was a chance, he also wished to ask her what she meant to do about Bob Elwell's family.
+
+The words woke some hidden fear in Mary's heart. Did her visitor, after all, know what Boyne had meant by his unfinished sentence? She asked him to explain his question, and noticed at once that he seemed surprised that she still knew nothing of the subject. Was it possible that she really knew as little as she said?
+
+"I know nothing. You must tell me," she said, her voice failing, and her visitor then began to tell his story. Mary was confused, and she did not understand business well. But even she could see that his story showed something very ugly about the Blue Star Mine. Her husband had made his money in that brilliant piece of business by "getting ahead" of another man, who was slower to take the chance. The man who lost because of Boyne's cleverness was young Robert Elwell. And it was Elwell who had first told Boyne about the Blue Star plan.
+
+At Mary's first cry of shock, Parvis had given her a calming look through his glasses. He did not seem to be on anybody's side.
+
+"Bob Elwell wasn't smart enough, that's all. If he had been, he might have turned round and done the same thing to Boyne. It's the kind of thing that happens every day in business. I guess it's what the scientists call the survival of the fittest," said Mr. Parvis, clearly pleased with how well his comparison fitted.
+
+Mary was afraid to ask the next question. The words were so unpleasant that they made her feel sick.
+
+"But then, you accuse my husband of doing something dishonorable?"

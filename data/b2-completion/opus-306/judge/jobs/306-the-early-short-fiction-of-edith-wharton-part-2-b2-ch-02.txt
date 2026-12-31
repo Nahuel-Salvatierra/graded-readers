@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Afterward (2/14)
+
+TEXT:
+But, as things turned out, they were not going to do better than that. Within three months of their conversation with Mrs. Stair they were settled at Lyng. The life they had longed for, and had planned in all its daily details, had actually begun for them.
+
+They had wanted to sit, in the thick December dusk, by just such a wide fireplace, under just such black oak beams. They had wanted to feel that beyond the old stone-framed windows the downs, those bare green hills, were growing darker and lonelier. It was to enjoy such feelings at last that Mary Boyne had put up with the ugliness of the Middle West, which deadened her soul, for nearly fourteen years. For this, too, Boyne had worked on stubbornly as an engineer. Then, so suddenly that it still made her blink, the enormous good fortune of the Blue Star Mine had given them, all at once, life and the free time to taste it. They had never for a moment meant to be idle, but they meant to give themselves only to harmonious activities. She had her vision of painting and gardening against a background of gray walls. He dreamed of writing his long-planned book on the "Economic Basis of Culture". With such absorbing work ahead, no life could be too quiet. They could not get far enough from the world, or go deep enough into the past.
+
+Dorsetshire had attracted them from the first because it seemed so remote, far more than its position on the map could explain. To the Boynes this was one of the constant wonders of the whole incredibly small island, which they called a nest of counties. So little was needed there to produce so great an effect. A few miles made a distance, and a short distance made a difference.
+
+"It's that," Ned had once explained with enthusiasm, "that gives such depth to their effects, and makes even their smallest contrasts stand out. They've been able to lay the butter so thick on every delicious mouthful."
+
+The butter had certainly been laid on thick at Lyng. The old gray house, hidden under a shoulder of the downs, had almost all the finer signs of a long connection with the past. It was neither large nor exceptional, but for the Boynes this only made its special quality richer: the sense that for centuries it had been a deep, dim store of life. That life had probably not been very lively. For long periods, no doubt, it had fallen into the past as silently as the quiet autumn rain fell, hour after hour, into the green fish-pond between the dark yew trees. But such still and forgotten places sometimes produce, in their slow depths, strangely sharp emotions. From the first, Mary Boyne had now and then felt the light touch of a more intense memory.
+
+The feeling had never been stronger than on this December afternoon when, waiting in the library for the late lamps, she rose from her seat and stood among the shadows of the hearth. Her husband had gone off, after lunch, for one of his long walks on the downs. She had noticed lately that he preferred to go alone. Since she was so sure of their love for each other, she had been forced to conclude that his book was troubling him. Perhaps he needed the afternoons to think over in solitude the problems left from the morning's work. Certainly the book was not going as smoothly as she had imagined it would, and the worried lines between his eyes had never been there in his engineering days. Then he had often looked tired almost to the point of illness, but "worry" had never left its mark on his forehead. Yet the few pages he had so far read to her, the introduction and an outline of the first chapter, showed that he knew his subject well and was growing more confident in his powers.
+
+This fact puzzled her even more. Now that he had finished with "business" and its disturbing risks, the one other possible cause of anxiety was gone. Unless it was his health, then? But physically he had improved since they had come to Dorsetshire. He was stronger, his face had more color and his eyes were fresher. It was only within the last week that she had felt in him a change she could not define. It made her restless when he was away, and as unable to speak in his presence as though it were she who had a secret to keep from him!
+
+The thought that there was a secret somewhere between them struck her with sudden wonder, and she looked around her down the long, dim room.
+
+"Can it be the house?" she thought.
+
+The room itself might have been full of secrets. They seemed to be piling up, as evening fell, like the layers and layers of soft shadow dropping from the low ceiling, the dark walls of books and the smoke-stained carving of the fireplace.
+
+"Why, of course, the house is haunted!" she reflected.

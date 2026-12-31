@@ -1,0 +1,61 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Fulness of Life (2/5)
+
+TEXT:
+She seemed to be standing at an entrance, but she could see no real gate in front of her. There was only a wide, soft light, as bright as thousands of stars. It slowly opened out before her eyes, and it made her happy after the deep darkness from which she had just come.
+
+She stepped forward, not frightened, but hesitating. As her eyes got used to the light, she began to see the outlines of a landscape. At first everything looked pale and unclear, like a misty scene from a poem. Then it slowly became clearer. She saw a huge sunlit plain, mountains as light as air, and soon a silver river curving through the valley, with a line of blue trees along it. Its wonderful blue color was like the background of a painting by Leonardo da Vinci. It was strange, charming and mysterious, and it made her imagine magical places farther away. As she looked, her heart beat with soft and joyful surprise, because the clear distance seemed to promise something beautiful.
+
+"And so death is not the end after all," she heard herself saying aloud in pure gladness. "I always knew that it couldn't be. I believed in Darwin, of course. I do still; but then Darwin himself said that he wasn't sure about the soul, at least, I think he did. And Wallace, the other scientist, believed in spirits; and then there was St. George Mivart..."
+
+She looked far away at the beautiful mountains, which hardly seemed real.
+
+"How beautiful! How satisfying!" she said softly. "Perhaps now I shall really know what it is to live."
+
+As she spoke she felt her heart suddenly beat more heavily, and looking up she saw that the Spirit of Life stood before her.
+
+"Have you never really known what it is to live?" the Spirit of Life asked her.
+
+"I have never known the fulness of life," she replied, "the full life that we all feel we could have. But sometimes I have had small signs of it, like the smell of earth that sometimes reaches one far out at sea."
+
+"And what do you call the fulness of life?" the Spirit asked again.
+
+"Oh, I can't tell you, if you don't know," she said, almost as if she blamed the Spirit. "Many words are supposed to define it. Love and sympathy are the ones most often used, but I am not even sure that they are the right ones, and so few people really know what they mean."
+
+"You were married," said the Spirit, "yet you did not find the fulness of life in your marriage?"
+
+"Oh, dear, no," she replied, smiling a little at such an idea. "My marriage was not complete at all."
+
+"And yet you were fond of your husband?"
+
+"You have found the exact word. I was fond of him, yes, just as I was fond of my grandmother, and the house that I was born in, and my old nurse. Oh, I was fond of him, and people thought us a very happy couple. But I have sometimes thought that a woman's nature is like a great house full of rooms. There is the hall, through which everyone passes in going in and out. There is the drawing-room, where one receives formal visits. There is the sitting-room, where the members of the family come and go as they please. But far beyond those are other rooms, and perhaps nobody ever opens their doors. No one knows the way to them, and no one knows where they lead. And in the innermost room, the most sacred of all, the soul sits alone and waits for a footstep that never comes."
+
+"And your husband," asked the Spirit, after a pause, "never got beyond the family sitting-room?"
+
+"Never," she answered impatiently. "And the worst of it was that he was quite content to stay there. He thought it perfectly beautiful. Sometimes he admired the ordinary furniture there, which was no more special than the chairs and tables of a hotel. Then I wanted to shout at him: 'Fool, will you never guess that very near you are rooms full of treasures and wonders? Nobody has ever seen them or walked in them, but you could live there, if you could only find the handle of the door!'"
+
+"Then," the Spirit continued, "you did not share with your husband those moments you just spoke of, which seemed to be small signs of the fulness of life?"
+
+"Oh, no, never. He was different. His boots creaked, and he always slammed the door when he went out, and he never read anything but cheap novels for train journeys and the sports advertisements in the papers. And... and, in short, we never understood each other in the least."
+
+"What, then, gave you those delightful feelings?"
+
+"I can hardly tell. Sometimes the perfume of a flower; sometimes a line of Dante or of Shakespeare; sometimes a picture or a sunset, or one of those calm days at sea when the water and the sky all around seem blue and perfect. Sometimes, but rarely, it was a word from someone who happened to say, at the right moment, what I felt but could not express."
+
+"Someone whom you loved?" asked the Spirit.

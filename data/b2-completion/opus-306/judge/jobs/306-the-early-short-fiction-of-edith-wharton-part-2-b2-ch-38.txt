@@ -1,0 +1,57 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Xingu (11/11)
+
+TEXT:
+This possibility seemed too absurd to be accepted. "She would hardly dare," said Miss Van Vluyck, "to confess the trick to Osric Dane."
+
+"I'm not so sure: I thought I saw her make a sign as she left. If she hadn't made a sign, why should Osric Dane have rushed out after her?"
+
+"Well, you know, we'd all been telling her how wonderful Xingu was, and she said she wanted to find out more about it," Mrs. Leveret said, with a late impulse to be fair to the absent.
+
+This reminder did not calm the anger of the other members, but made it stronger.
+
+"Yes--and that's exactly what they're both laughing over now," said Laura Glyde ironically.
+
+Mrs. Plinth stood up and gathered her expensive furs around her monumental figure. "I have no wish to criticize," she said; "but unless the Lunch Club can protect its members against any repetition of such--such undignified scenes, I for one--"
+
+"Oh, so do I!" agreed Miss Glyde, rising also.
+
+Miss Van Vluyck closed the Encyclopedia and began to button herself into her jacket. "My time is really too valuable--" she began.
+
+"I imagine we all think the same," said Mrs. Ballinger, looking searchingly at Mrs. Leveret, who looked at the others.
+
+"I always dislike anything like a scandal--" Mrs. Plinth continued.
+
+"She has been the cause of one today!" exclaimed Miss Glyde.
+
+Mrs. Leveret moaned: "I don't see how she could!" and Miss Van Vluyck said, picking up her notebook: "Some women stop at nothing."
+
+"--but if," Mrs. Plinth continued impressively, "anything of the kind had happened in my house" (it never would have, her tone implied), "I should have felt that I owed it to myself either to ask for Mrs. Roby's resignation--or to offer mine."
+
+"Oh, Mrs. Plinth--" gasped the Lunch Club.
+
+"Fortunately for me," Mrs. Plinth went on with terrible generosity, "the matter was taken out of my hands by our President. She decided that the right to entertain distinguished guests was a privilege of her position. I think the other members will agree that, as she was alone in this opinion, she ought to be alone in deciding on the best way of wiping out its--its really regrettable consequences."
+
+A deep silence followed this unexpected outburst of the resentment which Mrs. Plinth had stored up for so long.
+
+"I don't see why I should be expected to ask her to resign--" Mrs. Ballinger at last began; but Laura Glyde turned back to remind her: "You know she made you say that you'd found it easy swimming in Xingu."
+
+A badly timed giggle escaped from Mrs. Leveret, and Mrs. Ballinger energetically continued: "--but you needn't think for a moment that I'm afraid to!"
+
+The door of the drawing-room closed behind the departing members of the Lunch Club. The President of that distinguished society sat down at her writing-table, and pushed away a copy of "The Wings of Death" to make room for her elbow. Then she took out a sheet of the club's notepaper, on which she began to write: "My dear Mrs. Roby--"

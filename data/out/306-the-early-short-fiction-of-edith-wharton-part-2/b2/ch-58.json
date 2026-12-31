@@ -1,10 +1,10 @@
 {
   "id": "ch-58",
   "index": 57,
-  "title": "Ii. Mona Lisa.",
+  "title": "Poem: Two Backgrounds II. Mona Lisa",
   "level": "b2",
-  "summary": "The blue city, a place of dreams and danger, sits atop a cliff, guarded by an angel with a sword.",
-  "text": "The strange blue city sits atop a steep cliff, inaccessible to mortals. It's a place of dreams and illusions, but also of danger. An angel stands guard at the entrance, sword in hand. Many have attempted to reach the city's walls, but none have succeeded. Those who try are often forced to turn back, watching as the city's towers disappear into the distance, illuminated by flashes of lightning.\n\nEXPERIENCE.",
+  "summary": "The speaker describes a strange, dangerous city of dreams, where two unhappy people might meet.",
+  "text": "A strange blue city stands on a high, steep rock. Everyone who has tried to climb it has been hurt. Dreams and illusions shine from its castle, but an angel with a sword guards the gate.\n\nPeople tell stories about travellers who hoped to reach the city walls at dawn. In the evening they were still far away. They saw the towers disappear, lit by wild lightning from a sky full of pain.\n\nBut two people might still meet there in dreams. Life had been cruel to them. They had plenty but felt poor, and they were sad even when they laughed. In that city, free of their earthly bodies, they could enjoy a great and terrible joy to the very end.",
   "originalText": "Yon strange blue city crowns a scarped steep No mortal foot hath bloodlessly essayed; Dreams and illusions beacon from its keep, But at the gate an Angel bares his blade; And tales are told of those who thought to gain At dawn its ramparts; but when evening fell Far off they saw each fading pinnacle Lit with wild lightnings from the heaven of pain; Yet there two souls, whom life’s perversities Had mocked with want in plenty, tears in mirth, Might meet in dreams, ungarmented of earth, And drain Joy’s awful chalice to the lees.\n\nEXPERIENCE.",
   "glosses": [
     {
@@ -12,53 +12,65 @@
       "glossEs": "extraño"
     },
     {
-      "word": "danger",
-      "glossEs": "peligro"
+      "word": "castle",
+      "glossEs": "castillo"
     }
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 80,
+    "approvalPct": 89,
     "verdict": "pass",
-    "passesUsed": 1,
+    "passesUsed": 2,
     "sentenceNotes": [
       {
         "index": 0,
-        "ok": false,
-        "issue": "'Inaccessible to mortals' is a literary phrase.",
-        "quote": "inaccessible to mortals",
-        "rewriteHint": "which no human can reach"
-      },
-      {
-        "index": 1,
         "ok": true
       },
       {
         "index": 2,
-        "ok": true
+        "ok": false,
+        "issue": "Abstract image: 'illusions shine' is hard to picture.",
+        "quote": "Dreams and illusions shine from its castle",
+        "rewriteHint": "Its castle shines like a dream that is not real"
       },
       {
-        "index": 3,
+        "index": 5,
         "ok": false,
-        "issue": "Heading of another section left at the end.",
-        "quote": "EXPERIENCE.",
-        "rewriteHint": "Delete it."
+        "issue": "'from a sky full of pain' is a poetic image that may confuse.",
+        "quote": "from a sky full of pain",
+        "rewriteHint": "in a dark and angry sky"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'They had plenty but felt poor' is slightly unclear about what they had plenty of.",
+        "quote": "They had plenty but felt poor",
+        "rewriteHint": "They had many things, but they felt poor"
+      },
+      {
+        "index": 9,
+        "ok": true
       }
     ],
     "mustKeep": [
-      "A strange blue city on a steep cliff",
-      "A place of dreams, illusions and danger",
-      "An angel with a sword guards the entrance",
-      "Nobody has reached the walls",
-      "The towers disappear in flashes of lightning"
+      "A strange blue city on a high, steep rock",
+      "Those who try to climb it are hurt",
+      "An angel with a sword guards the gate",
+      "Travellers hoping to arrive at dawn are still far away in the evening",
+      "The towers disappear in lightning",
+      "Two people might meet there in dreams",
+      "Life had been cruel to them",
+      "Free of their earthly bodies they enjoy a great and terrible joy"
     ],
     "doNot": [
-      "do not add new metaphors",
-      "do not lengthen OK sentences"
+      "do not lengthen sentences",
+      "do not add new metaphors or idioms",
+      "do not remove the dreamlike mood"
     ],
-    "summary": "Clear and accessible B2 description. Remove the stray heading 'EXPERIENCE.' at the end and, if wanted, simplify 'inaccessible to mortals'. Leave the rest.",
-    "checkedAt": "2026-12-30T17:04:38.113Z",
+    "summary": "Good B2 version of the poem: simple sentences carry the dreamlike images. A few phrases are abstract or poetic; make them plainer only if needed and leave the rest.",
+    "checkedAt": "2026-12-31T10:17:55.329Z",
     "judgeModel": "claude-sonnet-5-6",
-    "rewriteCount": 1
+    "rewriteCount": 3,
+    "critical": true
   }
 }

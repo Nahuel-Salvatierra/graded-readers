@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Fulness of Life (3/5)
+
+TEXT:
+"I never loved anyone in that way," she said, rather sadly, "nor was I thinking of any one person when I spoke. I was thinking of two or three who touched a certain string inside me for an instant, and called out a single note of the strange melody that seemed to sleep in my soul. But I have seldom owed such feelings to people, and no one ever gave me a moment of such happiness as I felt one evening in the Church of Or San Michele, in Florence."
+
+"Tell me about it," said the Spirit.
+
+"It was near sunset on a rainy spring afternoon in Easter week. A sudden wind had blown the clouds away, and as we entered the church the fiery glass of the high windows shone out like lamps through the dusk. A priest was at the high altar, his white robe a pale spot in the darkness, which was heavy with incense. The candlelight moved up and down around his head like fireflies, and a few people knelt near by. We went quietly behind them and sat on a bench close to Orcagna's great marble shrine.
+
+"Strange to say, though Florence was not new to me, I had never been in the church before. In that magical light I saw for the first time the decorated steps, the columns, the carved figures and the roof of the marvellous shrine. The marble, worn and softened by the gentle hand of time, took on a rosy color that no words can describe. It reminded me a little of the honey-colored columns of the Parthenon in Athens, but it was more mystical and more complex. It was not born of the sun's constant kiss, but made of the twilight of underground tombs, and the flame of candles on the graves of martyrs, and gleams of sunset through church windows as green and red as jewels. Such a light shines in the old prayer books at Siena, or burns like a hidden fire through Gian Bellini's Madonna in the Church of the Redeemer, at Venice. It was the light of the Middle Ages, richer, more solemn and more full of meaning than the clear sunshine of Greece.
+
+"The church was silent, except for the sad chant of the priest and the occasional scraping of a chair on the floor. I sat there, bathed in that light, lost in the sight of the marble miracle before me. It was as finely made as an ivory box, and rich with jewel-like decoration and dull gleams of gold. And I felt myself carried forward on a mighty river, which seemed to rise at the very beginning of things, and which gathered all the mixed streams of human passion and effort. Life, in all its forms of beauty and strangeness, seemed to dance in rhythm around me as I moved, and wherever the spirit of man had passed, I knew that my own foot had once been at home.
+
+"As I looked, the medieval ornaments of Orcagna's shrine seemed to melt and flow back into their first forms. The lotus flower of the Nile and the leaves of Greek columns were woven together with the knots and fish-tailed monsters of the North. All the terror and beauty that man's hand has ever shaped, from the Ganges to the Baltic, trembled and mixed in Orcagna's glorious image of Mary. And so the river carried me on, past the foreign face of ancient civilizations and the familiar wonders of Greece, until I swam on the wild, rushing tide of the Middle Ages, with its whirlpools of passion, and its pools of poetry and art that reflected heaven. I heard the steady blow of the craftsmen's hammers in the goldsmiths' workshops and on the walls of churches. I heard the war cries of armed groups in the narrow streets, the deep organ music of Dante's poetry, and the crackle of the fire around Arnold of Brescia, who was burned for his beliefs. I heard the swallows to which St. Francis preached, and the laughter of the ladies on the hillside, listening to the jokes of the Decameron, while Florence, struck by plague, howled below them.
+
+"All this and much more I heard, strangely joined with earlier and more distant voices, fierce, passionate or tender. Yet they were in such solemn harmony that I thought of the song that the morning stars sang together, and felt as though it were sounding in my ears. My heart beat until I could hardly breathe, tears burned my eyes, and the joy and the mystery of it seemed too great to bear. Even then I could not understand the words of the song. But I knew that if there had been someone at my side who could have heard it with me, we might have found the key to it together.
+
+"I turned to my husband, who was sitting beside me, patient and miserable, looking into the bottom of his hat. But at that moment he got up, stretched his stiff legs, and said mildly: 'Hadn't we better be going? There doesn't seem to be much to see here, and you know the hotel dinner is at half-past six.'"
+
+When her story ended, there was a silence. Then the Spirit of Life said, "There is a reward waiting, to make up for such needs as you have expressed."
+
+"Oh, then you do understand?" she exclaimed. "Tell me what reward, I beg you!"

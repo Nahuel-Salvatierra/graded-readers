@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Afterward (7/14)
+
+TEXT:
+Thank Heaven, everything now seemed as clear as the bright day outside. It almost felt like summer when Mary left the house for her daily walk around the gardens. She had left Boyne at his desk. As she passed the library door, she had allowed herself a last look at his quiet face, bent over his papers, with his pipe in his mouth. Now she had her own morning's work to do. On these lovely winter days, she enjoyed walking slowly around the different parts of the garden almost as much as in spring. There were still many ways to make the old garden more beautiful without changing its character. The winter months were much too short to plan all the work of spring and autumn.
+
+This morning she felt safe again, and this made her walk through the sweet, quiet garden even more pleasant. She went first to the kitchen garden, where the branches of the pear trees made patterns on the walls. Pigeons were flying about and cleaning their feathers around the silvery roof of their little house. There was something wrong with the pipes of the hothouse, the heated glass building for plants. Mary was expecting an expert from Dorchester, who was going to come between two trains and examine the boiler. She went into the warm, wet greenhouses, full of strong smells and old-fashioned pink and red flowers from foreign countries. Even the plants suited the old style of Lyng! But there she learned that the great man had not arrived. The day was too beautiful to spend in the heated air inside, so she came out again. She walked slowly across the soft, flat lawn to the gardens behind the house. At the far end there was a grass terrace, higher than the rest. From there she could look over the fish-pond and the yew hedges to the long front of the house. The twisted chimneys and the blue shadows on the roof looked beautiful in the soft gold light.
+
+From this place, the house looked warm and friendly, with its open windows and its smoking chimneys. It seemed to her almost like a kind, wise person who had learned slowly from a long and happy life. She had never before felt so close to the house. She had never been so sure that all its secrets were kind ones, kept, as people said to children, "for one's own good". The house had a long, long story, and she trusted completely that it would make her life and Ned's a happy part of that story.
+
+She heard steps behind her, and turned, expecting to see the gardener with the engineer from Dorchester. But she saw only one person, a fairly young, slightly built man. He was not at all like her idea of an expert on hothouse boilers, though she could not have said why at that moment. When the man saw her, he lifted his hat and stopped. He looked like a gentleman, perhaps a traveler, who wanted to show at once that he had not meant to disturb anyone. Lyng was well known in the area, and it sometimes attracted the more intelligent kind of tourist. Mary half expected the stranger to hide a camera, or to show it to explain why he was there. But he did not move at all. After a moment she asked, as politely as he had greeted her: "Is there anyone you wish to see?"
+
+"I came to see Mr. Boyne," he replied. His accent was not strong, but the way his voice rose and fell sounded a little American. Mary knew that sound well, and she looked at him more closely. The brim of his soft felt hat threw a shadow on his face. Mary could not see well at a distance, but his face seemed serious to her. He looked like a person who has come "on business", and who is polite but knows his rights.
+
+Mary knew from past experience that such visits could be important. But she guarded her husband's morning hours carefully, and she doubted that he had given anyone permission to interrupt them.
+
+"Have you an appointment with Mr. Boyne?" she asked.
+
+He hesitated, as if he had not expected the question.
+
+"Not exactly an appointment," he replied.
+
+"Then I'm afraid he can't receive you now, since this is his working time. Will you give me a message, or come back later?"

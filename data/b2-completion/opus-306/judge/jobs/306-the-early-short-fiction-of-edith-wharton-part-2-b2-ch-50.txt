@@ -1,0 +1,31 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Reckoning (7/10)
+
+TEXT:
+Now that it was over, she felt sick to find herself alive. She looked about her, trying to recover her hold on reality. Her identity seemed to be slipping away from her, as it does when a person faints. "This is my room--this is my house," she heard herself saying. Her room? Her house? She could almost hear the walls laugh back at her.
+
+She stood up, with a dull ache in every bone. The silence of the room frightened her. She remembered, now, hearing the front door close long ago: the sound suddenly echoed again in her brain. Her husband must have left the house, then--her husband? She no longer knew in what terms to think: the simplest phrases had a poisoned edge. She sank back into her chair, overcome by a strange weakness. The clock struck ten--it was only ten o'clock! Suddenly she remembered that she had not ordered dinner... or were they dining out that evening? Dinner--dining out--the old meaningless words pursued her! She must try to think of herself as someone else, a person separated from all the familiar routine of the past. This person's wants and habits must gradually be learned, as one might secretly study a strange animal...
+
+The clock struck another hour--eleven. She stood up again and walked to the door: she thought she would go upstairs to her room. Her room? Again the word laughed at her. She opened the door, crossed the narrow hall, and walked up the stairs. As she passed, she noticed Westall's sticks and umbrellas; a pair of his gloves lay on the hall table. The same stair-carpet climbed between the same walls; the same old French print, in its narrow black frame, faced her at the top. It was unbearable that everything should look the same. Inside her there was a great dark hole; outside, the same calm and familiar surface. She must get away from it before she could attempt to think. But, once in her room, she sat down on the sofa, and numbness crept over her...
+
+Gradually her vision cleared. A great deal had happened in the meantime. Emotions, arguments and ideas had marched wildly back and forth, and rebellious impulses had risen and fallen back, exhausted. She had tried, at first, to organise these confused forces. There must be help somewhere, if only she could master the storm inside her. Life could not be broken off short like this, for a whim, a fancy; the law itself would be on her side, would defend her. The law? What claim had she upon it? She was the prisoner of her own choice. She had made her own laws, and was bound to be their victim. But this was absurd, unbearable--a mad mistake, for which she could not be held responsible! The law she had despised was still there; she might still appeal to it... but for what purpose? Could she ask it to chain Westall to her side? She had been allowed to go free when she claimed her freedom--should she show less generosity than she had demanded? Generosity? The irony of the word struck her like a whip--one does not make noble gestures when one is fighting for life! She would threaten, beg on her knees, flatter... she would give up anything to keep her hold on happiness. Ah, but the difficulty lay deeper! The law could not help her, and it could not help her that she had lost her own faith. She was the victim of the theories she now rejected. It was as though some giant machine of her own making had caught her in its wheels and was grinding her to dust...
+
+It was afternoon when she found herself out of doors. She walked fast, without a goal, fearing familiar faces. The day was bright and hard as metal, one of those American days that seem designed to reveal how badly our streets are cleaned and how excessive our architecture is. The streets looked bare and ugly; everything stared and shone. She called a passing horse-drawn cab, and gave Mrs. Van Sideren's address. She did not know what had led her to do it, but she was suddenly determined to speak, to cry out a warning. It was too late to save herself--but the girl might still be told. The cab rattled up Fifth Avenue; she sat with her eyes fixed, trying not to be recognised. At the Van Siderens' door she jumped out and rang the bell. Action had cleared her brain, and she felt calm and controlled. She knew exactly what she meant to say.
+
+The ladies were both out... the maid stood waiting for a visiting card. Julia, with a vague murmur, turned away and stood a moment on the sidewalk. Then she remembered that she had not paid the cab-driver, and handed him a dollar from her purse. He touched his hat and drove off, leaving her alone in the long empty street. She wandered westward, toward unfamiliar streets, where she was not likely to meet people she knew. The feeling of having no aim had returned. Once she was in the afternoon crowds of Broadway, swept past cheap, showy shops and bright theatre posters, while meaningless faces slid by in the opposite direction...

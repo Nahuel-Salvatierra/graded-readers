@@ -1,0 +1,113 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Reckoning (6/10)
+
+TEXT:
+"You said you had started them with the idea of pleasing me--"
+
+"Well?"
+
+"I told you last week that they didn't please me."
+
+"Last week? Oh--" He seemed to be making an effort to remember. "I thought you were nervous then; you sent for the doctor the next day."
+
+"It was not the doctor I needed; it was your assurance--"
+
+"My assurance?"
+
+Suddenly she felt the floor give way under her. She sank into the chair, her throat tight, her words and reasons slipping away like straws in a flood.
+
+"Clement," she cried, "isn't it enough for you to know that I hate it?"
+
+He turned to close the door behind them; then he walked toward her and sat down. "What is it that you hate?" he asked gently.
+
+She had made a desperate effort to gather her defeated arguments together again.
+
+"I can't bear to have you speak as if--as if--our marriage--were like the other kind--the wrong kind. When I heard you there, the other afternoon, in front of all those curious, gossiping people, announcing that husbands and wives had a right to leave each other whenever they were tired--or had seen someone else--"
+
+Westall sat without moving, his eyes fixed on a pattern in the carpet.
+
+"You have stopped taking this view, then?" he said as she broke off. "You no longer believe that husbands and wives are justified in separating--under such conditions?"
+
+"Under such conditions?" she stammered. "Yes--I still believe that--but how can we judge for others? What can we know of the circumstances--?"
+
+He interrupted her. "I thought it was a basic part of our beliefs that the special circumstances produced by marriage were not to interfere with the full claims of individual liberty." He paused a moment. "I thought that was your reason for leaving Arment."
+
+She blushed to the forehead. It was not like him to make the argument personal.
+
+"It was my reason," she said simply.
+
+"Well, then--why do you refuse to recognise that it is valid now?"
+
+"I don't--I don't--I only say that one can't judge for others."
+
+He made an impatient movement. "You are just playing with words. You mean that the principle served you when you needed it, and now you reject it."
+
+"Well," she exclaimed, blushing again, "what if I do? What does it matter to us?"
+
+Westall rose from his chair. He was extremely pale, and stood before his wife almost as formally as a stranger.
+
+"It matters to me," he said in a low voice, "because I do not reject it."
+
+"Well--?"
+
+"And because I had intended to appeal to it as"--
+
+He paused and took a deep breath. She sat silent, almost deafened by the beating of her heart.
+
+--"as a complete justification of the course I am about to take."
+
+Julia remained motionless. "What course is that?" she asked.
+
+He cleared his throat. "I mean to ask you to keep your promise."
+
+For an instant the room shook and grew dark; then she saw again, with a painful clearness. Every detail around her pressed upon her. The ticking clock, the slanting sunlight on the wall and the hard chair-arms in her hands were each a separate wound.
+
+"My promise--" she said weakly.
+
+"Your part of our mutual agreement to set each other free if one or the other should wish to be released."
+
+She was silent again. He waited a moment, changing his position nervously; then he said, with a touch of irritation: "You acknowledge the agreement?"
+
+The question went through her like a shock. She lifted her head to it proudly. "I acknowledge the agreement," she said.
+
+"And--you don't mean to go back on it?"
+
+A log in the fireplace fell forward, and he mechanically pushed it back.
+
+"No," she answered slowly, "I don't mean to go back on it."
+
+There was a pause. He remained near the fire, his elbow resting on the shelf above it. Close to his hand stood a little cup of green jade that he had given her on a wedding anniversary. She wondered vaguely if he noticed it.
+
+"You intend to leave me, then?" she said at last.
+
+His gesture seemed to protest at such crude words.
+
+"To marry someone else?"
+
+Again his eyes and his hand protested. She rose and stood before him.
+
+"Why should you be afraid to tell me? Is it Una Van Sideren?"
+
+He was silent.
+
+"I wish you good luck," she said.
+
+She looked up and found herself alone. She did not remember when or how he had left the room, or how long she had sat there afterward. The fire was still burning low, but the slanting sunlight had left the wall.
+
+Her first conscious thought was that she had not broken her word, that she had kept their bargain to the very letter. There had been no crying out, no useless appeal to the past, no attempt to gain time or to avoid the question. She had marched straight up to the guns.

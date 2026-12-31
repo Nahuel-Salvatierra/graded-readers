@@ -1,0 +1,29 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Poems: Chartres II and Life
+
+TEXT:
+The deep red windows mark the western floor as if with blood. The aisles are silent and cold. The Virgin of the Pillar, a stiff idol in a robe of gold, sits with empty eyes beneath the canopies that believers gave her, and gathers a few last followers to her fold.
+
+The rest is loneliness. The church, grown old, stands bare and grey beneath the burning skies. Its mighty frame is almost part of nature again, far from hot humanity's impatient sorrows. The floor is uneven, like a rough mountain meadow, and in the east one giant window shows the cold pink of an Alpine peak at dawn.
+
+Life
+
+Life, like a block of marble, is given to all: an empty, unformed mass of years and days. One person, with a quick, eager chisel, tries to call from it some shape of strength or beauty. One breaks it in bits to mend a wall. One puts the chisel in a more skilful hand. And one, to wake the laughter in his Lesbia's eyes, quickly carves it into strange toys.
+
+But the least is he whose enchanted eyes are full of beautiful shapes to come. He wonders which god to make immortal in proud white marble, till evening, always on time, warns him that the night is coming in which no one shall see.

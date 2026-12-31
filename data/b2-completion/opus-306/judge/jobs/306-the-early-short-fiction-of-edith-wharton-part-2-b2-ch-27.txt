@@ -1,0 +1,73 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: A Venetian Night’s Entertainment (8/8)
+
+TEXT:
+She was silent.
+
+"If you hate me, why do you sacrifice yourself for me?" he insisted.
+
+"You torture me! And I tell you the hour is past."
+
+"Let it pass. I'll not accept your sacrifice. I will not lift a finger to help another man to marry you."
+
+"Oh, madman, madman!" she murmured.
+
+Tony, with crossed arms, stood facing her, and she leaned against the wall a few feet away. Her breast rose and fell under its lace, and her eyes were full of terror and pleading.
+
+"Polixena, I love you!" he cried.
+
+A blush swept over her throat and breast, bathing her in light up to her troubled forehead.
+
+"I love you! I love you!" he repeated.
+
+And now she was in his arms again, and all their youth was in their lips. But she stayed no longer than a bird on a branch, and suddenly he was holding empty air and half the room was between them.
+
+She was holding up a little coral charm and laughing. "I took it from your watch-chain," she said. "It has no value, has it? And I shall not get any of the money, you know."
+
+She went on laughing strangely, and the red make-up burned like fire in her grey face.
+
+"What are you talking about?" he said.
+
+"They never give me anything but the clothes I wear. And I shall never see you again, Anthony!" She gave him a dreadful look. "Oh, my poor boy, my poor love. 'I love you, I love you, Polixena!'"
+
+He thought she had lost her senses, and moved towards her with calming words. But she held him quietly at arm's length, and as he gazed he read the truth in her face.
+
+He fell back from her, and a sob broke from him as he bowed his head on his hands.
+
+"Only, for God's sake, have the money ready, or something terrible may happen here," she said.
+
+As she spoke, heavy steps sounded outside and voices burst out at the door.
+
+"It is all a lie," she gasped, "about my marriage, and the Marquess, and the Ambassador, and the Senator, but not, oh, not about your danger in this place, or about my love," she whispered to him. And as the key rattled in the door she laid her lips on his forehead.
+
+The key rattled and the door swung open. But the gentleman in the long black gown who stepped in, though certainly a priest, was no servant of idol-worship. He was that good Protestant minister, the Reverend Ozias Mounce. He looked very worried, and very much on the watch for the Scarlet Woman, a sinful figure from the Bible. To his evident relief, the captain of the Hepzibah B. was there to support him. Last came some stern-looking guards in three-cornered hats with small swords. Between them they led Tony's late friends the great nobles, now as sorry-looking a group as the law ever caught in its net.
+
+The captain walked briskly into the room and gave a grunt of satisfaction when he saw Tony.
+
+"So, Mr. Bracknell," he said, "you have been seeing the Carnival with this gang of actors, have you? And this is where your pleasure has landed you? Hm, a pretty establishment, and a pretty lady at the head of it." He glanced round the room and took off his hat with mock ceremony to Polixena, who faced him like a princess.
+
+"Why, my girl," he said in a friendly way, "I think I saw you this morning in the square, on the arm of that old Pantaloon there. And as for that Captain Spavent," and he pointed a mocking finger at the Marquess, "I've watched him at his bully's trade under the arcade ever since I first dropped anchor in these waters." Both were comic characters of the Italian stage, a foolish old man and a boasting soldier. "Well, well," he continued, as his anger cooled, "all's fair in Carnival, I suppose. But this gentleman here has orders to sail, and I fear we must break up your little party."
+
+At this Tony saw Count Rialto step forward, looking very small and ready to explain, and humbly take off his hat to the captain.
+
+"I can assure you, sir," said the Count in his best English, "that this is all an unfortunate misunderstanding. If you will kindly send these officers away, any of my friends here will be happy to give Mr. Bracknell and his companions satisfaction in a duel."
+
+Mr. Mounce visibly shrank at this, and the captain burst into a loud laugh.
+
+"Satisfaction?" he said. "Why, my fine fellow, that's very handsome of you, considering that the rope is at your throats. But we'll not take advantage of your generosity, for I fear Mr. Bracknell has already enjoyed it too long. You pack of criminals, you!" he burst out suddenly. "Trapping young innocents with that devil's bait of yours!" His eye fell on Polixena, and his voice strangely softened. "Ah, well, we must all see the Carnival once, I suppose," he said. "All's well that ends well, as the fellow says in the play. And now, Mr. Bracknell, please take the reverend gentleman's arm, and we'll say goodbye to our kind hosts and go straight back to the Hepzibah."

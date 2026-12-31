@@ -1,0 +1,35 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: A Venetian Night’s Entertainment (1/8)
+
+TEXT:
+This is a story that Judge Anthony Bracknell, of the famous East India trading firm of Bracknell & Saulsbee, used to tell his grandsons, about the year that Napoleon marched on Moscow. He told it in the dining-room of the old Beacon Street house (now the Aldebaran Club), when the ladies had gone to the oval parlour and the delicate sound of Maria's harp was floating across the Common.
+
+"Him Venice!" said the Lascar, an Indian sailor with big earrings. Tony Bracknell was leaning on the high side of his father's trading ship, the Hepzibah B. Far off, across the morning sea, he saw a faint vision of towers and domes melting into golden air.
+
+It was a rare February day in 1760. Young Tony had just come of age, and he was making the grand tour, a rich young man's journey through Europe. He was on the finest merchant ship of old Bracknell's fleet, and he felt his heart leap as the distant city trembled into shape. Venice! Since childhood the name had been like a magician's wand to him. In the hall of the old Bracknell house at Salem hung a series of yellowing prints which Uncle Richard Saulsbee had brought home from one of his long voyages. They showed heathen mosques and palaces, the Turkish Sultan's Seraglio, where his wives lived, and St. Peter's Church in Rome. In the corner nearest the rack of old guns hung a busy, merry, crowded scene with the title "St. Mark's Square in Venice".
+
+From the first, this picture had strongly attracted little Tony. His complaint about the others, though he never put it into words, was that they lacked action. True, in the view of St. Peter's, an experienced-looking gentleman in a large wig was pointing out the rather obvious building to a shy companion, who had presumably not dared to raise his eyes to it. At the doors of the Seraglio, a group of unbelievers in turbans watched, with less hesitation, as a veiled lady approached on a camel. But in Venice so many things were happening at once: more, Tony was sure, than happened in Boston in a year or in Salem in a long lifetime.
+
+Here, to judge by their clothes, were people of every nation, Chinese, Turks, Spaniards and many more, mixed with a colourful crowd of gentlemen, servants, merchants and street sellers. Tall figures in gowns like those of clergymen walked through the crowd as if they were its masters, with a line of hangers-on behind them. All these people seemed to be enjoying themselves hugely. They bargained with the street sellers, watched the tricks of trained dogs and monkeys, gave coins to crippled beggars, or had their pockets picked by sly-looking fellows in black. It was all done with such ease and good humour that the thieves seemed as much a part of the show as the acrobats and the animals.
+
+As Tony grew older and more experienced, this childish show lost its magic, but the early dreams it had excited did not. The old picture had only been the first step of a ladder of clouds leading to a land of dreams. The name of Venice remained linked with these dreams, and all the facts he later learned about the place seemed to confirm that it stood halfway between reality and illusion.
+
+There was, for instance, a slender Venetian glass, powdered with gold as if with the pollen of lilies or the dust of sunbeams. It stood in the corner cabinet between two English china tea boxes, and among its lifeless neighbours it seemed to tremble like a butterfly fixed on a pin. There was also his mother's gold chain, made of that same sun-pollen, so fine that it slipped through the fingers like light, yet so strong that it carried a heavy pendant, which seemed to hang in the air as if by magic.
+
+Magic! That was the word which the thought of Venice called up. Tony felt it was a place where things impossible elsewhere might happen. There two and two might make five, a contradiction might run away with a logical argument, and a conclusion might prove its own starting point false. Was there ever a young heart that did not, now and again, long to escape into such a world? Tony, at least, had felt this longing since the hour when the lessons in his first schoolbook had taught him his heavy responsibilities as a Christian and a sinner. And now here was his wish taking shape before him, as the distant golden haze formed itself into towers and domes across the morning sea!
