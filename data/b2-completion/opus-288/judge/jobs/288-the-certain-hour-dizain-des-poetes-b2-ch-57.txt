@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Pro Honoria (1/6)
+
+TEXT:
+In the early winter of 1761 the Earl of Bute, who was then Secretary of State, lost his temper and swore, which was unusual for him. Mr. Robert Calverley represented England at the Court of St. Petersburg, and he had suddenly left his post without a word of explanation. This made Bute furious, since his favourite plan was to make peace with Russia and so end the war in Europe. Now all the work had to be done again. The minister raged, shrugged his shoulders and sent out a new man. He also made a note that Calverley must be punished.
+
+Lord Ufford, who was a poet, diarist, musician and art lover, wrote to Calverley about it:
+
+"It seems that our powerful Scottish minister does not want the map of Europe to be changed because Mr. Robert Calverley has suddenly decided to go to Italy. I have never known him so angry. He swears that with one stroke of the pen you have put England in danger, and at the same time he shouts about the high position he had planned for you. Beware of him. For my own part, I shrug and accept it, because I know your tricks. Our statesmen are already attacking you from all sides, and your political life is finished. I only advise you not to throw away your real life as well. Go quickly on your Italian trip. Umfraville is now staying with me at Carberry Hill, and he has said in public that if you dare to appear in England again, he will order his servants to whip you. For this reason, I would most seriously advise..."
+
+Mr. Calverley read no further, but came straight to England. He had not been there since he ran away with Lord Radnor's daughter, three years before that spring. She had been engaged to the Marquis of Umfraville, and Calverley had married her at Calais. Soon Mr. Calverley and his wife were at Carberry Hill, Lord Ufford's home. They arrived at about the time when the moon rose, and found that a ball was taking place.
+
+Their arrival stopped the fun for a moment. The musicians stopped playing, because Lord Ufford had given them a sign, and the fine guests paused in their dignified dance. Lord Ufford, in a richly decorated suit, hurried to Lady Honoria Calverley, his high heels tapping loudly on the floor, and politely raised her hand towards his lips. He embraced her husband, and the two men kissed each other, as was the custom of the time. Talk and laughter rose on every side, as merry as the sound of a stream in spring.
+
+"Lord Umfraville is your guest," young Calverley began at once. "So I fear you cannot politely tell that ignorant man what I think of his idea of what I 'dare' to do."
+
+"Why, no! Naturally, you demand a duel," replied the noble poet. "It is very like you. I am sorry about your decision, but I will try to arrange the meeting for tomorrow morning."
+
+Lord Ufford smiled and nodded to the musicians. He finished the dance perfectly, as this thin, elegant young man did everything. He was always "working hard to win each fool's applause", as his own verses say with contempt. Then Ufford went to carry his deadly message, and talked for a long time with Umfraville.
+
+Afterwards Lord Ufford made a sign to Calverley, who had been admiring Mr. Erwyn's snuff-box. Calverley shrugged, gave the box back, and followed the earl into a side room next to the Venetian Chamber, where the party was. Ufford closed the door. It was clear that he had stopped pretending to be merry, as a host must. His thin face, which was usually so proud and so pleasantly bad-tempered, now looked worried.
+
+"Robin, you have done many mad things in your life!" he said. "But this return to England is the worst of all! Did I not warn you against Umfraville?"
+
+"Why, certainly you did," replied Mr. Calverley. "You told me, as a friend should, that this bad-tempered old man had boasted he would have me whipped if I dared to come to England. You will easily understand that no gentleman who respects himself can let such ridiculous words pass without a fight. Well! What are the conditions of this duel?"
+
+"Oh, what a fool I have been!" cried Ufford, who could show his feelings now that they were alone. "I, who have known you all your life!"
+
+He walked up and down the room. Soft, sad music could just be heard in the silence.
+
+"Ah, Fate has a grand sense of humour!" the poet said. "Robin, we have been more than brothers. And it is I, I of all living people, who have brought you into this trouble!"
+
+"I don't see much danger yet," said Calverley, "if Umfraville controls his sword no better than his tongue."
+
+"There will be no duel," Lord Ufford went on. "I had better not repeat what Lord Umfraville answered to my challenge. It is enough to say that we cannot expect sweet words from a snake. Besides, the man has a reason to be angry. Robin, have you forgotten that necklace which you and Pevensey took from Umfraville about three years ago, before you went to Russia?"

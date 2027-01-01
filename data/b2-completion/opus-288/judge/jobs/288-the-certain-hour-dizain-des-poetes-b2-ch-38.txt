@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Concerning Corinna (3/6)
+
+TEXT:
+Then Sir Thomas said, "Like any other reasonable man, I have sometimes thought about the kind of attempt you are hinting at. You and I and all the others exist in what we so easily call the universe. All that we know of it comes through what we call our five senses. When something acts on them, they cause a chemical change in a small amount of soft matter inside our heads. We have no reason to believe that this way of receiving information is good enough, or even that our senses tell the truth. Yet they are our only contact with what exists. They may be lying to us. At least, there is no reason to suppose that they are never wrong."
+
+"But we can take that thought further, Sir Thomas," said Borsdale. "We proudly speak of the lower forms of life, but it is certain that they are better than us even in the use of these five senses. A dog can smell things that we cannot. Birds hear a worm moving. Insects can see the rays of light beyond violet and red, which are invisible to us. And snails, fish and ants, and perhaps all other living creatures, have senses that man does not share at all and has no name for. Let us agree that only human beings have the power to reason. Even so, we always start from false ideas. At best, our judgements are based on incomplete reports of everything in the universe, and very possibly those reports are simply lies."
+
+It was clear that Browne was troubled. Now he stood up. "Nothing will come of this," he said. "I say nothing about whether it would be good to conquer those regions that we only dare to hint at. No, I am not afraid. I dare to help you in anything Dr. Herrick asks, because I know that such attempts will come to nothing. We are allowed many things. But remember the tree in the middle of the garden, in the Bible. God has told us, who are no more than human, that we shall not eat its fruit."
+
+"Yet Dr. Herrick thought differently, as many other men have done. I will offer a quotation too. It asks if you have ever seen a lark in a cage, and it says that the soul in the body is like that bird. This world is like the little piece of grass in the cage. The sky above our heads is like the bird's mirror, and it only shows us, to our sorrow, how small our prison is. Many years ago, people knew that sad complaint well. Is it any wonder, then, that Dr. Herrick dared to repeat it yesterday? And is it any wonder if he tried to free the prisoner?"
+
+"Such freedom is forbidden," Sir Thomas answered stubbornly. "I have long known that Herrick used to exchange letters with John Heydon, Robert Flood and others of the Illuminated, as they call themselves. There are many of this group in England, as we all know. We hear a lot of silly talk about them, about magic drinks and stones that turn metal into gold. But I happen to know something of their real aims and beliefs, and I do not care to know any more.
+
+"Perhaps it is true that everything we are aware of is only part of a curtain, and that the real universe is nothing like our idea of it. If so, I am willing to believe that the curtain was put there for some good and wise reason. They tell me that the curtain may be lifted. Whether this is true or not, I must insist, in order to stay sane, that it can never be lifted."
+
+"But what if it were not forbidden? Dr. Herrick declares that he has already proved that."
+
+Sir Thomas interrupted him with strange speed. "True, we must remember that the man never married. Did he, by any chance, own a piece of Venetian crystal glass, three inches square?"
+
+Borsdale stared at him with his mouth open. "I found it with his manuscript, but he said nothing about it. . . . How could you guess?"
+
+Sir Thomas thoughtfully scraped the edge of the glass with his fingernail. "You would be no happier if you knew, Philip. Yes, this is a bloodstain here. I see. And as far as we know, Herrick had never in his life loved any woman. He is the only poet in history who never clearly loved one. I think you had better read me his manuscript, Philip."
+
+Philip Borsdale did so.

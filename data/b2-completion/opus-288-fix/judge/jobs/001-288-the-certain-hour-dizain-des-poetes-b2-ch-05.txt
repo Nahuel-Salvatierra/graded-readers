@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Auctorial Induction (1/7)
+
+TEXT:
+This introduction first discusses writing the book. Then it gives a modest defence of writing about more lively subjects.
+
+The wish to write perfectly about beautiful events is very old, and it will never die. In ancient Nineveh, people wrote on clay bricks. Some writers were surely never satisfied. They kept changing one phrase for another with the same meaning, and wasted many good bricks. And when the sun finally burns out, its last light will probably fall on people like them, still making small changes to their "style". In every age and every country there must be a few people like this. Life asks nothing of them very strongly, except that they write perfectly about beautiful events.
+
+Yet a writer's work is almost always a natural product of his time and his surroundings. This idea is not new, and I do not need to defend it here. The reason for it is easy to find. A man of real literary genius is sensitive to more things than anyone else, so his surroundings affect him in more ways than they affect other people. As a result, he shows the mark of his age more clearly than anyone. He shows it not only in his writing, where he may only be pretending, but also in his own character.
+
+This book is built on that idea, so it seems fair to say so openly. In the pages that follow, I try to describe one special kind of character, which is basically "literary". Very different ages shape it in very different ways. Each time, it answers the demands of a certain hour as well as it is able.
+
+I repeat, "as well as it is able", because something unusual limits its ability. The age it lives in causes difficulties enough. But apart from those, life is always asking a person with this character to write perfectly about beautiful events.
+
+He may simply crush this natural wish to create art, as Wycherley and Sheridan, two writers of plays, did. Then he gives up the only excuse he has for existing, even if he laughs while he does it. That is certainly a poor thing to do. And yet there is real danger on the other side, if he lets his wish to create control him completely. Then the familiar facts of a calm and healthy life seem to lose their interest and charm, like paintings seen from too close. He begins to want the impossible, perhaps very strongly. Even when his feelings are sincere, he immediately asks himself whether he could write about them.
+
+In short, the world becomes for him like a dark mine, a place where he must search for things to write about. He searches carefully and is always lonely, as the writers Pope, Ufford and Sire Raimbaut were. Very often he is tempted to behave badly during this search, as the poet Herrick and the ruler Alessandro de Medici were. He is looking for experiences which he can turn, with loving work, into something beautiful.
+
+Let me change the comparison. These ways of living are like dangerous side paths. There is also a safe, well-guarded main road. Writers like Vanderhoffen, and Charteris in his later style, follow it and write neat, controlled poetry. They go on, steady and dull, until they are completely forgotten. But to leave the safe road must end in tragedy. The life of the man who leaves it must be judged a failure in the end. Perhaps he does not fail as an artist, but he quite certainly fails as a human being.
+
+So in the pages that follow, I try to describe one special kind of character, which is basically "literary". Very different ages shape it in very different ways, and it answers the demands of a certain hour as well as it is able.
+
+Now that I have said this, I may at least hope that a few readers here and there will see what this book is trying to do, whether or not they think it succeeds. Yet among us average readers of novels there are many honest people who will see it differently. For them, this book can only be a collection of short stories with nothing in common, except that each one deals with the love affairs of a poet.
+
+Lazy minds will always understand the book in that way. Nobody can deny it, and this fact alone may be enough to prove that it is unwise to publish The Certain Hour. All publishers know very well that "people will not buy a volume of short stories". No doubt some facts seem to prove them wrong. The Bible is still popular, Mr. Kipling is generally admired at present, and "O. Henry", a writer of short stories, is in fashion, which is rather hard to explain. But even so, this belief of the publishers is still strong.

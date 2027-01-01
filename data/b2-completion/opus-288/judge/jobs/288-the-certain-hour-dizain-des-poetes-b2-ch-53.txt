@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: A Brown Woman (4/6)
+
+TEXT:
+For a storm was coming, and its first big drops were hitting the terrace when Mr. Pope entered Lord Harcourt's great house.
+
+Pope went straight to his own rooms. As he came in, there was a bright flash of lightning, and at once a terrible crash, as if whole worlds were being torn apart. He paid no attention to it. This tiny man was afraid of nothing except showing bad taste.
+
+Then, too, there were letters waiting for him on the writing table. Most of them were not important. But here was a rather amusing one from Eustace Budgell, that poor fool. The Grub-Street Journal was printing terrible lies about Budgell, and he humbly thanked Mr. Pope for his advice on how to answer them. Funnily enough, this letter lay next to the printed proofs of another letter, without a signature, which Pope himself had prepared for the next number of that same paper. In it he told in a lively way how Budgell had forged Dr. Tindal's will and then poisoned him. Perhaps Budgell had not really done these particular things. But he had certainly committed another crime. About seven years ago he had spoken without respect of Mr. Pope, as "a little envious animal". For this serious mistake Pope was skilfully driving the man mad, and in the end he drove him to suicide. . . .
+
+The storm made the room dark, and it was hard to read. Still, here was an even more amusing letter, from the all-powerful Duchess of Marlborough. Pope had described her in verse, under the name of Atossa, in his Moral Essays. The frightened woman was sick with anger, but she wrote as politely as she could. She offered Mr. Pope 1,000 pounds to leave these verses out. Pope decided at once to take the bribe, and afterwards to print the verses unchanged. For the old witch, he thought, badly needed to learn that at least one person in this world was not afraid of her fits of temper. Besides, she had robbed all England, so it would be simple justice to rob her. And, besides, her name was Sarah. . . .
+
+Pope lit four candles and put them in front of the long French mirror. While the storm raged, he stood and studied all the strange faults of his body. He stood sideways and looked over his left shoulder, in order to see the shape of his crooked back. Nowhere in England, he thought, was there a person who looked more pitiful or more unpleasant.
+
+"And, oh, it would be funny," Pope said aloud, "if our outsides were ever completely false pictures of us. But time keeps a diary in our faces, and its writing is horribly clear. Now, take the first letter of Mr. Alexander Pope's first name, and the first and last letters of his surname, and you have A. P. E." Pope was quoting an old insult, quite cheerfully. "I begin to think that Dennis was right when he said it. What woman would not prefer a well-built man of twenty-five to such a dried-up, badly made creature? And what does it matter, after all, that a hunchback has dared to want a lovely brown-haired woman?"
+
+Pope came closer to the mirror. "Answer me, you who dared to imagine such a thing! Only kisses, strong muscles and a clean heart ever made a goddess come down and become a woman."
+
+The thunder roared again. The storm was growing wild. "Yet I have had a wonderful dream. Now I am waking up, and I must go on with my old life. As long as my mind stays quick, I must amuse and flatter the people who support that ape in the mirror. When necessary, I must frighten them, so that they will not dare to refuse me a fair price for my tricks. And Sarah Drew has refused a marriage such as this, and has chosen a fresh, healthy face and a pair of straight shoulders!"
+
+Pope thought for a while. "And a clean heart! She made her bargain like a queen, and gave love only in return for love. The man is a country fellow who cannot read. He has never heard of Aristotle. He could not tell a measure of verse from a painting by Titian. If you mentioned the French poet Boileau, he would probably think you were talking about cooking. But he loves her. He would give up heaven to save her from a toothache. And, most important of all, she can make this big, healthy baby happy, and only she can do it. And so she gives, and gives like a queen. She gives, God bless her!"
+
+Heavy rain was beating on the window. "And you, you hunchback in the mirror, you maker of neat rhymes, what could you offer her, please? A coach with six horses, of course, and spending money and pretty clothes, and in the end a grand tomb with perfect Latin on it! And, on top of all that, a faithful love, which she would share almost equally with the Collected Works of Alexander Pope. And so she chose. She chose strong muscles and a clean heart."

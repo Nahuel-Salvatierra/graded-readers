@@ -1,0 +1,29 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Balthazar's Daughter
+
+TEXT:
+A critic writes here about the poetry of Alessandro de Medici. He says that Alessandro had a strange preference for artificial things. There was a reason for this. Alessandro did not live in a simple age. The great common ideas of mankind were no longer new, and his readers were no longer like children.
+
+The critic admits that Alessandro's ideas were fantastic and unnatural, almost like the visions of a sick mind. They show that he wanted something impossibly new. But the critic says that we may still prefer them to another kind of poem. Those so-called poems are weak and simple. They only repeat old, worn-out truths in a silly and sentimental way, like someone sewing a dull pattern with old, faded wool.
+
+After this comes a short love-song style of poem, a madrigal, by Alessandro de Medici. It is given in the English version of D. G. Rossetti. In it the speaker lists his wishes.
+
+He wants ladies and girls in rich clothes, who will keep him happy by singing day and night. He wants large, fruitful gardens, full of noisy birds, with springs of water and animals that live in the earth.
+
+He wants to seem as wise with words as Solomon, as strong as Samson and as beautiful as Absalom, three famous men of the Bible. He wants knights to be his servants, and music to start and stop when he chooses. He wants all this until the day when he decides to enter Heaven. Even that must happen only when he wishes it.

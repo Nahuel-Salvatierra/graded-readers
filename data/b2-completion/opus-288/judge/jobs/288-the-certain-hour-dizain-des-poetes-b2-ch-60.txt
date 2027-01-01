@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Pro Honoria (4/6)
+
+TEXT:
+"Oh, as for that, I am not much afraid of Lord Bute, because I bring him the best news he has had for a long time. I may tell you, since everyone will know it tomorrow. The Empress Elizabeth of Russia, our bitter enemy, died very suddenly three weeks ago. Peter of Holstein-Gottrop rules Russia today, and I have made an agreement with him. I came to tell Lord Bute that the Cossack troops have been called back from Prussia. The war is over." Young Calverley thought for a moment and gave his usual boyish smile. "Yes, I completed my Russian mission after all, even after I had officially given it up, because the Empress happened to die at just the right time. And Bute cares only about results. So I would explain to him that I resigned for one simple reason. In Russia my wife could not have lived another year--"
+
+"Then Honoria is ill!" the earl cried. Mr. Calverley did not listen. He stood looking out into the Venetian Chamber.
+
+"See, Horace, she is dancing with Anchester while I wait here so near to death. She dances well. But Honoria does everything delightfully. I cannot tell you, not even you, how happy these three years with her have been. Ah, well! The gods are jealous of such happiness. Do you remember how her mother died? It seems that Honoria is in danger of the same slow disease of the lungs, and of the same death. She does not know. There was no need to frighten her. All the doctors tell me that another hard Russian winter would certainly kill her. But in a warm country such as Italy, there is no reason why my dearest dear should not go on laughing just as she always does, for a long, bright and happy time. Naturally, I resigned my post. I did not think of England, or of my own unimportant future. I thought only of Honoria."
+
+For a long time he watched the woman he loved. Then he began to speak in a strangely simple way.
+
+"Oh, yes, I think that in the end Bute would get a pardon for me. But not even Bute can set aside the laws of England. First I would have to be tried, and have songs made about me, and be found guilty, and so on. That would keep Honoria in England, because she is foolish enough to love me. I could never persuade her to leave me while my life was in danger. And she could not possibly live through an English winter." Here Calverley laughed wildly. "What a splendid joke life has played on me! I shall probably not be hanged, or even sent abroad as a prisoner. But one thing is certain. If I walk out of this room, I cause Honoria's death, as surely as if I strangled her with these two hands. So I choose my own death instead. It will make Honoria sad--" His voice was not quite steady. "But she is young. She will forget me, for she forgets easily, and she will be happy. I depend on you to see that Honoria goes to Italy, even before you have killed Pevensey. For she admires you and loves you almost as much as I do, Horace, and she will gladly follow your advice--"
+
+Then young Calverley turned and saw Ufford's face. He cried out his friend's first name two or three times.
+
+The earl wet his lips. "You are a fool," he said in a thin voice. "Why do you trouble me by being better than I am? Or are you only acting a part for me to admire? Are you being honest with me, Robert Calverley? Then swear it--" Here he gave a horrible laugh. "Ah, no, when did you ever lie? You do not lie, not you!"
+
+He waited for a while. "But I am different. I dare to lie when I can gain something by it. I have wanted Honoria since the first moment I saw her. I may tell you now. I think that you do not remember. We were picking cherries. I ate two of them which had just lain on her knee--"
+
+His hands were pressed tightly together, and his lips were pulled back to show his perfect teeth, grinding against each other. He stood silent for a little while.
+
+Then Ufford began again. "I planned all this. I arranged it in secret with Umfraville. I wrote you a letter that was certain to bring you here to your death. I wanted you to die, for then Honoria would be free of you. I would comfort her. She is easily comforted. She has no patience with sorrow, and perhaps she cannot even feel it. She would have married me. Why must I tell you this? Oh, Fate has made a clown of me! For I have won, I have won! And yet something in me will not accept the prize that I cheated to get."
+
+"And you," said Calverley, "this creature is you!"

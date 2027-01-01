@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: A Brown Woman (1/6)
+
+TEXT:
+"But I must hurry home now," the girl said, "for I should already be back in the hayfields."
+
+"Fair shepherdess," he begged, "for heaven's sake, let us not end our pastorelle so suddenly."
+
+"And what kind of animal is that, please?"
+
+"It is a traditional kind of poem, my dear, and you and I are a perfect example of it now. The plan of a pastorelle is very simple. A gentleman, which I may fairly claim to be, is in some lovely country place, such as this. Suddenly he meets a country girl of extraordinary beauty. He naturally falls in love with her, and they say all kinds of fine things to each other."
+
+She looked at him for a while before she spoke. He was thrilled to see the strange tenderness in her face. "You always think of saying and writing fine things, do you not, sir?"
+
+"My dear," he answered seriously, "I believe that I was certainly guilty of such foolishness until you came. I wish I could make you understand how your coming has changed everything."
+
+"You can tell me some other time," the girl said cheerfully, and she was about to leave him.
+
+His hand held her back very gently. "Really, I fear not, for I can already hardly believe my old, mistaken ideas. Why, yesterday I thought that nothing in life could be better than to be a great poet." The gentleman laughed at himself. "I really did. I worked every day to become one. I lived among books. I played seriously with sounds, comparisons and contrasts, and I rewrote the ancient poets in my own words, and I thought that I was doing something truly important. I put up with life only because it gave me material for verses. I actually believed that Heaven had planned the destruction of Troy so that Homer would have a subject for a great poem. And as for love, I thought people fell in love in order to exchange clever rhymes."
+
+His hand still held her, very gently. . . . Indeed, he felt that he could never grow tired of noticing her good qualities. Perhaps what he loved most was the proud, light way she held her head. At least, he thought so just now. Or was it her wonderful walk? It made all the other women he had ever known seem to move stiffly and awkwardly, like rusty toys. There was certainly something about this slim brown girl that reminded him of a wild and harmless creature of the woods. He knew that this was what touched him most deeply, even though he could not give it a name. Perhaps it was her bright, kind eyes, which seemed to hold the peace of the forest. . . .
+
+"You gentlemen are always talking of love," she said in wonder.
+
+"Oh," he said bitterly, "oh, I don't doubt that any number of greedy country landowners, and long-legged young dandies from Oxford with their dirty smiles..." He stopped here and laughed with contempt. "Well, you are beautiful, and their eyes are as sharp as mine. And I do not blame you, my dear, for believing that my intentions are no better than theirs. No, not at all."
+
+But his good mood was spoiled. It hurt his sensitive pride to think that strong, well-built men had tried to win this girl, and he let her go without protest.
+
+Yet he sat alone for a while on the fallen tree trunk and hummed a contented little tune. He had never been happier in his life. He did not dare to suppose that such a lovely creature could be in love with a man like him, a sickly hunchback, as ugly as a stone monster on a church. But he knew that Sarah was fond of him. It would certainly be easy to arrange their marriage with her father. He meant to do it this very morning, within ten minutes. So Mr. Alexander Pope was now choosing in his mind the right words for telling her father that he wished to marry her.
+
+John Gay soon found him there and woke him from this search for fine phrases. "And what shall we do this morning, Alexander?" Like a spoiled child, Gay was always asking to be amused.
+
+Pope told him his own plans. He spoke quite simply, but his face was shining. Gay took off his hat and wiped his forehead, for the day was warm. He did not say anything at all.
+
+"Well?" Mr. Pope asked after a pause.
+
+Mr. Gay was doubtful. "I had never thought that you would marry," he said. "And, why, hang it, Alexander! It is all very well for the hero of a poem to fall in love with a milkmaid. But when a poet does it, it suggests that he has planned his work badly."
+
+Mr. Pope waved his thin hands and seemed about to make a fine speech. Then he gave an answer that nobody could argue with. "But I love her," he said.

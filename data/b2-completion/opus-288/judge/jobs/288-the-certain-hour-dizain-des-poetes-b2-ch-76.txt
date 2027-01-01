@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: A Princess Of Grub Street (6/7)
+
+TEXT:
+"Because in Saxe-Kesselberg, as in all the other German states, a prince of the ruling family must marry a woman from the highest noble families," she said. "If he marries anybody else, he loses his right to the throne. It has happened many times. Why, don't you see, Mr. Vanderhoffen? If you ever did such a thing, your cousin Augustus would at once become the legal heir. So you must marry. I think it is the only way to save you from being shut up as a king. It would also assure the Prince of Lueminster, that creature's father, that you have no legal claim and never can have one. Then Duke Augustus could marry his Sophia in peace and go on ruling... And, by the way, I have often seen her picture, and if that is what you call beauty..." Miss Claridge did not sound, at least, as if this last point were clear to everybody.
+
+"I believe," he replied, "that all this is really happening. I might have known that fate would enjoy such a perfect piece of irony."
+
+"But don't you see? You only have to marry anybody outside the higher nobility, and just as a temporary solution..." She had come closer, because she wanted so much to help him. Her nearness filled him with endless despair, and with laughter as well. The man was out of his mind, and he half knew it.
+
+And so he answered, "I see. But I cannot marry just any woman, because I love one particular woman. At least, I suppose that she is only a woman. In saying that," he announced, "what I call my intellect is politely accepting what ordinary people call the probable facts. The rest of me has no patience at all with such an idiotic insult to her."
+
+She said, "I think I understand." This surprised him, because he had always supposed that she was promised to Lord Brudenel's title and bank account.
+
+"And, well!" He waved his hands. "Whether I am a tutor or a grand-duke, I can never have this woman. She has been brought up far too carefully." Here he thought wildly of that terrible mother whom, as you know, he had rudely compared to a crocodile. "She cannot marry a man with no money, or be satisfied with the kind of marriage in which a duke's wife does not share his rank. And I love her. And so," he shrugged, "there is absolutely nothing left to do except to sit on the ground and tell sad stories about the deaths of kings, as Shakespeare says."
+
+She said, "Oh, and you mean it! You are speaking the plain truth!" Her lovely face had changed. He would have thought it even lovelier now, if he could have imagined such a thing.
+
+And Mildred Claridge said, "It is not fair for dreamers like you to let a woman know just how much you love her. That is not courting her. It is bullying her."
+
+His lips were making all kinds of meaningless noises. And he was near to her. He also realized that he had never known how close fear and joy were. They could mix like this, until nobody could tell one from the other. And then he was suddenly filled with regret.
+
+"I am contemptible!" he groaned. "I had no right to trouble you with my mad ideas. Indeed, I never meant to let you guess how mad I was. But I have always run away from my responsibilities. So I remain Prince Fribble to the last."
+
+"Oh, but I knew. I have always known." She kept her eyes turned away from him. "And only yesterday I wrote to Lord Brudenel and released him from his engagement to me."
+
+And now, without doubt and without hurry, Paul Vanderhoffen touched her cheek and lifted her face. He saw it clearly in the growing twilight, full of a tenderness that had only just been born. And what he saw there frightened him.
+
+For the girl loved him! When he understood this unbelievable fact, he felt like a cheat, as most men do. He thought, too, of things that might have terrified him, such as shipwrecks, great fires and earthquakes. And he understood that no terror in his life would ever be as great as the sweet and endless wonder that he felt now.

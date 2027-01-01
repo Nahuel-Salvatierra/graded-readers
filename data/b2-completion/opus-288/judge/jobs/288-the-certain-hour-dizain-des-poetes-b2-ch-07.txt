@@ -1,0 +1,31 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Auctorial Induction (3/7)
+
+TEXT:
+People who truly care for fine literature still have some reasons to hope, but they will not find them in the crowded market of fiction. There, on every side, really intelligent people serve ignorance and laziness for money. This may not sound very polite. But fair-minded people will see, if they think about it, that a novel needs two things today if it is to make money. It must ask nothing of the reader's imagination. And it must be very careful never to suppose that the reader knows anything in particular about any subject at all. An author whose books are too difficult for the public is his publisher's most dangerous enemy. He is also the hardest enemy to notice, because many publishers are interested in literature in their private lives. They would gladly let this little weakness influence their work, if they could do so without losing all their money.
+
+But publishers must think about countless other things. One is that no novel is ever really popular with serious-minded people unless it deals with modern times. Imagine a story set in the time of the Caesars of Rome, or of the Merovingians, the early kings of France. It would hardly be treated as more than a small literary snack before the real meal. We buyers of "vital" novels know nothing about such a period, except that we connect it vaguely with the strict rules of school. Our slow imaginations refuse to make the effort of picturing it. And even serious-minded people are human, so they feel angry with the author, who dares to know more than a possible customer.
+
+In short, the book simply annoys the serious-minded person. I should say "her", because most of our new books are now bought in department stores, and only women willingly face the terrors of those places. Quite naturally, she puts the book down. She chooses instead some sharp and daring study of American life that is guaranteed to hold the reader's attention. So a book must have a modern setting everywhere if it is to be discussed at the literary evenings of the local women's club. And of course, a modern setting almost always destroys any lasting value that a story might have.
+
+It may seem dull to repeat here the well-known truth that first-class art never copies its surroundings. But it is often right to be dull in this way, because we humans like to avoid the fact that many well-known truths are true. And this one cannot be denied at all. Think of the stories of every kind that people have generally agreed to call first-class art. None of them has ever been a truthful copy of the artist's own age. Indeed, in the best fiction, art has never copied anything. It has always treated the facts and laws of life as raw material that must be changed into something beautiful. Shakespeare famously said that art holds a mirror up to nature. No doubt he was thinking of the fact that a mirror turns round everything it reflects.
+
+We could have some wild ideas about this question. What would the world's literature be like if its authors had written only about the events of their own time, as we Americans do so carefully, and because we must? Since Homer was a baby, no first-class author, in his better works, has ever troubled himself at all with the great "problems" of his own day. Geniuses of the second rank do sometimes make clever use of such short-lived subjects. But they do so only when the subjects are twisted into lasting comic copies of themselves, by the broad humour of a Dickens or the enormous imagination of a Balzac.
+
+In the case of those two writers, however, we have a good artist who is held back by his own very strong personality. Whatever he says he is writing about, the result shows us, above all, his own strange habits of mind. Besides, Mr. Pickwick becomes comfortably rich in business, and Vautrin, Balzac's great criminal, becomes chief of police. Clearly, places and societies where such things happen do not follow the laws of this world. It is enough to say that, as a general rule, the true artist finds plenty to do in fiction, though his field has its limits. Inside that field, the work of a preacher, a ventriloquist, a photographer or a public prosecutor looks equally out of place.

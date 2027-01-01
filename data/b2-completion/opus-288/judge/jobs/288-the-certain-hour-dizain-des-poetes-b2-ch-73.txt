@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: A Princess Of Grub Street (3/7)
+
+TEXT:
+"But we were speaking... well, of foreign countries," the tutor went on. "Now, Paul Vanderhoffen has read that in one of these countries there was once a prince. He very nearly had to spend his whole life as a man from a past age, a prisoner of court manners, who knew that he was ridiculous. However, with the help of his cousin, who was also, by the way, his heir, the prince died at a very convenient moment. Oh, how exact you are! In any case, he was buried. And so the prince joined his ancestors, and his cousin Augustus ruled in his place. That lasted until a certain politician, who knew the secret of this well-meant trick..." The tutor shrugged. "How can I say it without seeming too critical?"
+
+Georges Desmarets stretched out his hands in appeal. "But I protest! The cause was the narrow mind of that harmful, self-righteous man, your cousin. He firmly believes himself to be a new, improved and longer edition of the Four Gospels..."
+
+"Well, in any case, it proved that similar people do not always live happily together. There was an argument about some small theft. We will imagine some slight mistake, since all this is pure fiction, in the politician's accounts..."
+
+"Now you are telling lies about me," said the black-haired man, with some heat.
+
+"Oh, Desmarets, you are as vain as ever! Let us say a large theft, then. In any case, the politician was dismissed. And what, my dears, do you suppose this bold, bad and dishonest schemer did? The false duke was going to marry a princess. The politician went straight to her father and surprised everybody. He was as full of wicked tricks as a Guy Fawkes figure is full of straw, and yet he showed that, when necessary, even he could tell the truth. And so the father stopped the marriage. The loving duke wept bitterly, and tore his hair so violently that he completely destroyed his best wig. Then the politician secretly visited the exiled duke and talked of giving him back his ancestors' position. And he was sent away with contempt by a certain highly intelligent person, who thought it both boring and ridiculous to play at being emperor of a backyard. And then... I really don't remember what happened. But there was terrible trouble for everybody, and no good way out of it."
+
+The fatter man said quietly: "That is an exciting tale. Only, I do remember what happened then. The false duke was very serious. He wanted to keep his little kingdom, and he especially wanted the woman he loved. And so he had our runaway gentleman destroyed while that gentleman was talking nonsense..."
+
+The tutor raised his eyebrows.
+
+"Of course, I would be ashamed to think such a thing of anybody who is guided in every action by a sense of duty," Georges Desmarets explained. "I would never think that Duke Augustus would have you murdered in your sleep."
+
+"A hit!" Without smiling, the younger man made a gesture like someone who has been touched in a sword fight. "Well, as ordinary people would say, you have shut me up."
+
+"And so the false duke was married, and lived happily ever after," Georges Desmarets continued. "Again, you have only two choices: to announce who you are, or to be... we will say, removed. Your cousin is deeply in love with the Princess Sophia. Thanks to me, he now has no chance of marrying her until his title has been made safe by your... removal. Do not deceive yourself. Powerful interests are involved, and you are a grain of sand between big wheels. I repeat that the robber who attacked you last night was only the beginning. I happen to know that your cousin has given the job to Heinrich Obendorf, his foster-brother, who grew up with him. As you will remember, Heinrich does not worry much about right and wrong."
+
+Paul Vanderhoffen thought for a while. "Desmarets," he said at last, "it is no use. I don't care about your silly talk. I made a bargain with Augustus. I exchanged a duchy for my personal freedom. Frankly, I would be sorry to connect a man of my own blood with yesterday's attack. And, if I may be unforgivably honest, when you say that a thing has happened, I have not always found that it really did happen. And so I shall keep my bargain."
+
+"The night brings good advice," Desmarets replied. "Though I think it hardly needs a night to prove that all I say is true."
+
+And so they parted.
+
+Having finished with such small matters as politics and empires, Paul Vanderhoffen turned to the one really serious subject in the universe. This was, of course, the bright, miraculous and unbelievable perfection of Mildred Claridge.
+
+"I wonder what you think of me? I wonder if you ever think of me?" The thought ran round and round in his head, like a squirrel in a cage, as he walked through the autumn woods toward her home.

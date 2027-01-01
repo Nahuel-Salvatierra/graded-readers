@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Auctorial Induction (6/7)
+
+TEXT:
+In fact, when a book seems to threaten one of our prejudices, we want to protect it, and this can push us through a surprising number of pages. Some people have complained lately, with some reason, that they began certain "vital" novels in order to kill a little time, not to kill eternity. All the same, we average readers go on jealously to the end, whoever our guide is. I will give some examples that already belong a little to yesterday. Mr. Upton Sinclair attacks the honesty of modern sausages and millionaires. Mr. Hall Caine says things about Roman Catholics that ordinary people would hardly dare to say about their relatives by marriage. Mrs. Florence Barclay and Mr. Sydnor Harrison lead us on more gently. In all innocence, they speak in favour of the New Testament and of the natural womanliness of women.
+
+So let me say it again: the "vital" subject has two great advantages, and all novelists should value them. First, we average readers do not have to learn anything before we begin, so reading takes less mental effort. Second, it appeals to our prejudices. We naturally prefer to use these, and we are more used to using them than our minds or our ideals. The novelist who carefully remembers these two facts can be fairly sure of his reward. He will receive money, but he will also receive something higher, the honest thanks and love of the public he has chosen.
+
+For quite often circumstances force us average readers to put ourselves in the hands of the novelist, just as we do with the dentist. We have to admit that modern life makes both of these artists necessary from time to time. And we average readers, we average people, are most grateful to both when they make the experience as easy and painless as possible.
+
+That is the case for us average readers, and we think it is a reasonable one. We want to buy a certain product. Human cleverness and human nature, working together, will always make sure that this product is made, as long as people in general want it.
+
+Meanwhile, there is little reason to be sad if the buyer of American novels prefers Central Park in New York to any magic "wood near Athens", as in Shakespeare. Nor does it matter if he feels more at home in the Tenderloin, a New York district of night life, than in King Arthur's Camelot. People with literary tastes talk about literature far too much, and with faces that are far too sad. When all is said, literature never controls anybody's life. The car and the telephone, and the work of Mr. Edison, Mr. Burbank and, we might add, Mr. Rockefeller, influence every moment of every living American's life in one way or another. Suppose America had produced a second Milton or a Dante instead. At most, a few of us would have spent a few free evenings rather differently.
+
+Besides, even we average readers know that America is in fact producing her lasting literature day by day. But, as nearly always happens, the people who live at the same time as its makers cannot say with any certainty who they are. It is a very old truth that only time can test "vitality". There is a flood of books at present, and in this flood, as in any other, we notice most easily the dirty foam on the top. And "vitality" means life. Here, as elsewhere, whatever has life must die in the end.
+
+Indeed, these pages mention modern authors who were the most important literary figures at the hour when I wrote them. By the time anyone first reads these pages in print, those names will already seem a little ancient. I have mentioned the "vital" books that are most in fashion now. They will bring back only a vague memory and a movement of the shoulders, as happens today when someone mentions Dorothy Vernon, or Three Weeks, or Beverly of Graustark.
+
+I was correcting the last printed sheets of these pages before publication, and at first it might have seemed wise to "freshen them up" a little. I could have taken out these books and put in the "vital" novels that people are talking about more in the summer of 1916. But the work would have been wasted. I sadly understand that even those fascinating stories will be just as out of date by the time these sheets have become a book.
+
+So I have kept the same books and authors, and I have done it on purpose, with a little malice. Only three years ago, our reviewers and advertisements quite seriously announced that they were of lasting importance. Today that opinion seems strange and funny, and so it helps to prove my point. Nothing in the world disappears as quickly as a successful piece of "vital" reading matter.

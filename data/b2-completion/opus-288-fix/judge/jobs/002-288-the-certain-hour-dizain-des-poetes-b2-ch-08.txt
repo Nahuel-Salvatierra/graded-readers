@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Auctorial Induction (4/7)
+
+TEXT:
+Besides, a novelist who writes about modern life is forced to make too many cowardly changes so that his story will seem probable. He is no longer completely free to invent whatever he likes. Things were very different in the great old days. Dumas was free to change history as he pleased. Victor Hugo could rebuild the whole system of English government, and Scott could make the sun set in the east. These great novelists did so whenever such "little" changes helped the story to run more smoothly. American novels do not allow these freedoms. Only a few useless "high-brows", people with serious literary tastes, still wish in vain for what the novelist Thackeray called the "happy harmless Fableland", a land of imagination. Most of us are reading "vital" novels, and the reason is easy to find.
+
+We hear a lot these days about "vital" books, which are books about the important questions of the day. Their authors have been widely praised for many different reasons. Strangely enough, however, hardly anyone has praised them for their kindness towards average readers of novels, that large class which has suffered so patiently.
+
+One fact is worth noticing here. Not long ago, the New York Times carefully chose a committee to pick the hundred best books of a particular year. This committee said that a "best" novel is one that asks an important question, or returns to a "vital" subject and says something like "a last word" about it.
+
+It is, of course, quite impossible to praise this wonderful definition too much! Some people who like to find fault may complain. They may say that only God's angel can really say the last word on any subject, and only once, on Judgment Day. But even so, no recent American novel gives a "last word" as completely as the multiplication tables do. Nobody can argue with them.
+
+And the multiplication tables also deserve some applause as examples of a story told simply. Think of the five times table as a story in which the number five is the hero. Five has many adventures, good and bad. We may at least say that it shows as much real human nature as the Reverend John Hodder, the hero of the novel The Inside of the Cup. The number seven develops in a less simple way. We may also find it more likeable, on the whole, than Undine Spragg in the novel The Custom of the Country.
+
+Even so, this official definition of a "best novel" is honest and important. It frees novels from false ideas about literature, which have confused us for too long. And it strongly reminds storytellers of their unselfish duty to be "vital".
+
+For we average readers of novels, or simply we average people, are hungry for "vital" subjects, as we have always been, and this is rather sad. We want subjects that appeal directly to what we see every day and to our prejudices. If we could decide, all novelists would have to give a legal promise to write about nothing else for ever.
+
+Let us take first what we see every day. In art we never fail to enjoy recognising familiar things. This is an old story. It is at least as old as Mr. Crummles, the theatre manager in Dickens, who was proud to put a real pump and real tubs on his stage. It may even be as old as the grapes that the Greek painter Zeuxis painted. If a novel clearly names the place where it happens, it will always interest the people who live there, whatever its other qualities. Suppose someone gives us two photographs at the same time. One shows Murillo's painting The Virgin Crowned Queen of Heaven. The other shows a new governor taking office in our State capital. Every one of us will quite naturally look at the second one first, to see if there is a face we know. In the same way, but on a larger scale, the twentieth century is interested above all in the twentieth century.
+
+Average readers dislike Romanticism, because it does not show their own lives. It is easy to say that we are like Caliban, the monster in Shakespeare, who is angry because he does not see his own face in a mirror. A person may even be stupid enough to point out once more what the greatest artists in literature have in common. It is only this: in their best works they avoided the "vital" subjects of their day as carefully as ordinary people avoid a terrible disease. But both remarks have the same answer. The "vital" novel, the kind that we average readers especially like, has nothing to do with literature. Mr. Sargent, the artist, puts paint on canvas. Mr. Dockstader, the comic performer, puts paint on his face. The "vital" novel and literature have no more in common than that.

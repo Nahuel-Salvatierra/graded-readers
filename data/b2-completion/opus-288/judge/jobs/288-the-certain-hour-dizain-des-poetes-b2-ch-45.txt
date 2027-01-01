@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Olivia's Pottage (3/6)
+
+TEXT:
+She looked up into Remon's face and laughed. No other woman, thought Wycherley, ever laughed with such bright, magical joy. Then she began another song. If she had known that Mr. Wycherley could hear her, she would have spared him that one. . . .
+
+Oh, he knew that it was only Lady Drogheda who sang, an experienced gambler and flirt who had spent years in London and Cheltenham. But she had no right to charm this mean, bargaining man with a voice that was not hers. For it was the voice of another Olivia, who was not a fine city lady, and who no longer lived anywhere. It was the voice of a tender, teasing girl with soft hands, whom he alone remembered. She was singing for Remon the foolish old song which Wycherley had written in her praise very long ago. He could never forget even its least important word. As she sang it, a sick and endless rage burned in his veins.
+
+Men are strange creatures, even fashionable men. Nothing more was needed than this sudden, simple jealousy of one male animal for another. It set his memories free, and they came over him like a great flood. He remembered their distant past and its smallest details, and all the hopes, the silliness and the glory of their youth together. And what was he now? He was a man with a painted face, a leader of fashion who wasted his money. He was an expert on the correct way to wear a wig. He was penniless and worn out, and he knew all about stockings, perfumes and face creams.
+
+He got very little rest that night.
+
+Each time he was about to fall asleep, sad memories pulled him back again. Then, too, there were many dreams, while he was only half awake. Some were of Olivia Chichele, the simple and honest girl he had known in the country. But more were of Olivia, Lady Drogheda, who was so perfectly artificial. How exquisite she was! How quick and changeable in every movement! How lightly she refused to be beaten, and how false she was, down to the tips of her polished fingernails! She always seemed to fly about this world as happily and colourfully as some tiny tropical bird.
+
+But soon the local birds were quarrelling under the dramatist's window. He turned from side to side and told himself that he was sleepier than any saint in the old legends. And soon his servant Moncrieff was opening the bed curtains with one hand, while he carefully balanced a mug of shaving water in the other.
+
+Wycherley did not see Lady Drogheda all that morning. A servant told him that she was tired and was still in her room. He found his Araminta in a terribly bad mood. So the dramatist spent most of the day having his wedding suit altered. It had just come from London, and Moncrieff, a most valuable man, had decided that the pockets were too high. Mr. Wycherley compared himself to a man about to be executed. Whether such a man deserved his punishment or not, nobody ever admired him more for being badly dressed.
+
+So it was already five in the afternoon when this elegant man found Lady Drogheda. He was wearing his peach-coloured suit with scarlet ribbons, and a new French hat. She was walking in the gardens with only a peacock for company, and the proud bird suited her well. She was so beautiful, so brilliant and so little that she was like a famous jewel shown too suddenly. A man's polite, pleasant voice might well shake a little at such a sight, and his did. He begged Lady Drogheda to walk with him to Teviot Bay, because there was a small chance of finding his lost sleeve-links.
+
+And they did find one of them there, but the tide had carried away the other, or else the sand had buried it. After this useless search they rested on the rocks and talked of many unimportant things, in a place that did not suit such fashionable people at all.
+
+For Teviot Bay is a wild, ancient place. It is a deep, narrow cut in the end of Carnrick, and its cliffs are so high and steep that nothing can be seen except the ocean. The bay faces west. Its white cliffs were now turning violet, for it was a gloomy afternoon, and sharp, angry winds were troubling the sea. Wycherley could find no colour anywhere except in this tiny, glowing, exquisite woman. Everywhere there was a great peace. It was broken only when a sea bird, flying high above to a nest that nobody could reach, seemed to laugh at these two fashionable people.
+
+"And by this hour tomorrow," thought Mr. Wycherley, "I shall be chained to that good, big, healthy goddess of a girl!"
+
+So after a time he fell silent and stared at the empty west, which was like a huge, sickly pearl. He was not thinking of anything at all. But he felt a painful longing for something very beautiful and strange, which he could never have. He had sometimes felt exactly the same pain when he woke from a dream and could remember nothing of it except how lovely it had been.

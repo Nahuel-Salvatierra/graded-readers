@@ -1,0 +1,27 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Irresistible Ogle
+
+TEXT:
+A critic writes here about Richard Brinsley Sheridan. He says that Sheridan rose to an important place in the cheerful social life of London. After that, Sheridan did not much like to be known as a writer of plays or poems. He preferred to be seen as a statesman and as a man of fashion, who led the rich and idle in all their amusements. We do not know what he really thought of his own writings, or whether he wrote them, as Stevenson used to say, "just for fun." Even so, says the critic, he was easily the most famous and brilliant playwright of his age. And Sheridan himself, with his strange ideas and his serious manner, was one of the most typical products of that age.
+
+The lines that follow are from Sheridan's Second Prologue to The Rivals. The speaker asks the audience to look at a female figure. Her humor is unusual and a little sly. It shows in her cheeks when she smiles, and in her bright eyes. She seems proud of her clever, playful tricks, as she gives hints of love and smiles as if she has almost won.
+
+Look at her well, says the speaker. Does she seem made to teach? Would you expect to hear this lady preach? Does the wisdom of old age suit someone so young? Do serious moral speeches suit that mouth?
+
+If you tell her to be serious, he ends, her lips will refuse. They will not speak on any subject that insults laughter or love.

@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Balthazar's Daughter (5/8)
+
+TEXT:
+"I think that I shall take you with me, Graciosa, for you are very beautiful," said the Duke. "You are as slim as a lily and whiter. Your eyes are two purple mirrors, and in each of them I see a tiny picture of Duke Alessandro. The woman I loved yesterday was big and splendid, with cheeks like apples. Women should not be so large. All women should be little creatures that fear you. They should have thin, sad voices, and when they draw away from you, they should feel as light as a cobweb. A man cannot love a woman with passion unless he understands how easy it would be to murder her."
+
+"God, God!" said Count Eglamore very softly, for he knew the look that had now come into Duke Alessandro's face. Everyone at court was quick to notice this strange, tight look, like that of a traveler hurt by the frost. Count Eglamore remembered how people at court at once became humble and eager to please the lucky woman who had caused it.
+
+The girl did not speak at all. She stood still and stared like a confused child, so that one had to pity her, and the color had gone from her face.
+
+Alessandro was openly pleased. "You fear me, do you not, Graciosa? See, when I touch your hand, it is as soft and cold as a snake's skin, and you shudder. I am very tired of women who love me, of all women with bold, hungry eyes. My touch will always be torture to you, and you will always hate me. So I shall not grow tired of you for a long time. Come, Graciosa. Your father shall have all the wealth and rank that even his greedy mind can imagine, as long as you can manage to hate me. We will find you a suitable husband. You shall have praise and titles, gold and fine glass, soft cloth and splendid palaces. From now on, your beauty deserves all that."
+
+He looked at the merchant's pack and shrugged. "So Eglamore has been trying to win you with jewels! You must see mine, dear Graciosa. Some emperors own all the four kinds of sapphires, the twelve kinds of emeralds, the three kinds of rubies, and many wonderful pearls, diamonds and other precious stones." He named a long list of them in the tender voice of a man who loved them. "But one can at least guess the value of those. Oh no, I have jewels that no other collection has. They do not even have a name, and nobody could ever say what they are worth. I have strange jewels that were shot down with slings from mountain peaks that no one can climb. I have jewels made by thunder, jewels taken from the heart of the Arabian deer, and jewels cut from the brain of a toad and the eyes of snakes. I even have jewels that are truly known to have fallen from the moon. We will choose the rarest and cover a pair of slippers with them, and you shall dance for me in those slippers."
+
+"Highness," cried Eglamore, with anger and terror fighting in his heart, "Highness, I love this girl!"
+
+"Ah, then you can never be her husband," Duke Alessandro replied. "Otherwise you would have been suitable. No, no, we must look for some other person who knows how to keep quiet. It will all be very amusing, for I think that she is quite innocent now, as pure as the high angels. See, Eglamore, she cannot speak. She stays as still as a small bird caught in a trap. It will be quite wonderful to make her like me..." He thought for a moment. He seemed to sense, without quite understanding it, that somebody was against him. His shoulders moved with annoyance, and for a moment his eyes flashed like a cannon through its smoke. "Some serious people say that you made a beast of me. Take care that the beast does not turn and tear you to pieces."
+
+Count Eglamore pulled at his chin without knowing what he did. Then he gave a laugh like the cry of a dog. Until now he had held the gloves. He dropped them slowly and on purpose, as if this were part of a ceremony. His shoulders straightened, and he seemed to fill with determination.
+
+"No," he said quietly, "I will not have it. I was not the only one who made a mad beast of you, my prince. But even so, I have never been too proud to profit from your vices. I have taken my share of the gain from all this evil. I have stood by contentedly while you went deeper and deeper into filth. I did not push you, yet I never tried to stop you, because meanwhile you left me so much power. Yes, in part I have caused my own ruin. I accept it. Even so, you shall not harm this child."
+
+"May I remind you, Eglamore, that I am still the master of this duchy?" said Alessandro. He was lazily amused, and had begun to look at his opponent with real curiosity.

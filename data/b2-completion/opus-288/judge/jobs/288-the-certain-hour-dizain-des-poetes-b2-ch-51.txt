@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: A Brown Woman (2/6)
+
+TEXT:
+John Gay's only answer was a low whistle. Like the other guests of Lord Harcourt at Nuneham Courtney, he had wondered how Mr. Alexander Pope's friendship with Sarah Drew would end. A month earlier the poet had hurt his ankle on Amshot Heath. This young woman had found him lying there, quite helpless, as she came back from the evening milking. She was strong, and she had managed to get the little hunchback to her home without any help. Since then Pope had often been seen with her.
+
+Everybody knew this much. No doubt it was easy to make jokes about Mr. Pope's plan to marry the girl who had rescued him. But Gay, like most of educated England in 1718, did not wish to be funny about Pope. It cost too much. If you offended this tiny man in any way, it made no difference whether you were the proudest duke at Court or the least important poet in a poor London street. In his next verses, "the great Mr. Pope" might accuse you of any crime, however terrible. And, worst of all, he was so clever in his cruelty that people would believe it, even if you were the last person to do such a thing.
+
+Now, after another pause, Pope said, "I must be going now. Will you not wish me luck?"
+
+"Why, Alexander, why, hang it!" said Mr. Gay. "I believe that you are human after all, and not just a book in trousers."
+
+Nobody had asked for such a remark, as Mr. Pope thought afterwards, while he walked towards the home of old Frederick Drew. It was a grey morning in late July.
+
+"I love her," Pope had said. It was certainly true, but words could not fully express it. Some men dare to save their energy for writing about life, instead of taking part in it. Pope, like all of them, knew how lonely this makes a man. Such men may hope to be admired in libraries after they are dead. But the price is high, for they live sadly among other people, like strangers in a foreign country. Sarah Drew had come to him in this loneliness. She was strong, beautiful, young, good and full of life, and he was none of these things. She had calmly made friends with "the great Mr. Pope". To her he was a strange, weak little gentleman, and within a week she was truly fond of him.
+
+"I love her," Pope had said. Yes, no doubt. And what was he, he asked himself angrily, that he should dare to love this splendid goddess? He was a disabled scribbler, a clumsy maker of phrases. But some of the feeling of youth woke in him and took hold of him. He half remembered a boy who had once dreamed in Windsor Forest, and who had planned, with a light heart, to do the impossible. For what is harder than to write the perfect phrase, in which it would be almost a sin to change one syllable?
+
+"What nonsense!" the great Mr. Pope declared aloud. "Writing verses is at best only a business for idle men who write in their private rooms and idle men who read there. And as for the man who polishes phrases, he may succeed in poetry or not. But it is ten to one that he must give up all the reasonable aims of life for it."
+
+No, he would have no more loneliness. From now on Alexander Pope would be human, like the others. To write perfectly was much, but it was not everything. Life could give a man even more than material for two lines of verse. It might, for example, make him content.
+
+For example, you could love, marry, have children and die, as seriously as if all this really mattered. You could admit that perfection in any art, whether writing verses or dancing on a rope, is at best only a small extra product of living. Then, at worst, you would probably not be lonely. No, you would be like all the other stupid people, and no greater blessing could be imagined.
+
+Pope talked quietly to himself, took out his notebook, and tried a few lines. In them he wrote that man could find happiness, if his pride would let him. Happiness means not trying to act or think beyond what is human. It means having only those powers of body and soul which "his nature and his state can bear".
+
+"His state!" Yes, there was no denying it, two "s" sounds came together here. "His wit?" No, that would be a clumsy way to handle the vowels, for the long "a" was almost necessary. . . . Pope was worrying over this problem when he looked up without thinking. Then he saw his Sarah, and a certain John Hughes had his arms around her. She did not seem to be offended beyond forgiveness. This Hughes was no doubt a strong, red-faced, good-looking fellow, but, after all, he was only an uneducated farmer.

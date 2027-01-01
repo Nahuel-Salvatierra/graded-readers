@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Belhs Cavaliers (7/7)
+
+TEXT:
+"Come out, Guillaume!" people were shouting. "Come out of your hole, dog! Out, out, and die!" With these cries behind him, Mahi de Vernoil came into the room. He walked with small, delicate steps, as he always did in an hour of danger. First he saw the horrible body lying on the chest. "Now, by the Holy Face!" he cried. "Somebody has cheated me of the pleasure of killing this filth. If he proves to be of noble birth, I will demand that he fight me to the death!" As he spoke, his men tore down the curtains, and behind him the candlelight shone on the armor of many followers.
+
+Then de Vernoil saw Raimbaut de Vaquieras, and the neat little man bowed politely. Everyone was still. Calmly, like an officer before his captain, Mahi told his story. His men were the hunted remains of Lovain's army. As their last chance, they had attacked the castle that night. Thanks to the festival, they had found all its soldiers drunk and useless. "My good lord," Messire de Vernoil ended, "whether you like it or not, Venaissin is yours this morning. My men have killed Philibert and his confused drinking companions more easily than one drowns the same number of kittens."
+
+And his followers cried out, as if at a signal: "Hail, Prince of Orange!"
+
+This sudden, heroic noise was like the magic of a dream. Old Raimbaut de Vaquieras could hardly stand, and for the first time in his life he was close to fear. He stood for a long while with both hands over his eyes, because he was not used to good luck. Later he saw that Makrisi had disappeared in the confusion, and that many people were waiting for him to speak.
+
+The new lord of Venaissin began: "You have done me a great service, Messire de Vernoil. As a reward, I give you what I can. I freely give you all my right in Venaissin. Oh no, ruling is not for me. Every day I see and hear of battles won, cities surrounded, high towers pulled down, and old castles and new walls destroyed. I have talked with many kings, the men who direct these events, and they were not happy people. Yes, yes, I have seen many things, for I am old... I have found nothing that can take the place of honor for me."
+
+He turned to Dona Biatritz. It was as if they were alone. "Belhs Cavaliers," he said, "I had sworn to be loyal to this Guillaume. He broke his duties to me, but that did not free me from mine. An oath is an oath. I swore to support his cause, and I am still bound by that today. It would be a hateful act to profit in any way from its defeat. If any of his supporters were alive, it would even be my clear duty to join them against Messire de Vernoil, who has just saved us. Happily, I am spared that.
+
+"But I cannot in honor hold any land under the man who takes my lord's place. So I must give up Vaquieras and leave Venaissin forever. I will not lose the right to call myself your servant!" he cried out. "What is noblest in the world must be served in the right way. And so, Belhs Cavaliers, let us touch hands and say farewell. Never again in this life will we speak face to face of the small things that only we two remember. Very long ago I came to you, a prince's daughter, with no land and no possessions. I leave now just as poor, so that I may keep the right to say: 'All my life I served my love for her as well as I could, with my whole heart and with clean hands.'"
+
+"Yes, yes! You must leave Venaissin," said Dona Biatritz. She was a practical woman. She did not share his delicate ideas about honor, and yet she loved him all the more for what seemed to her his enormous foolishness. She smiled, rather as mothers smile when they give way to an unreasonable boy. "We will go to my nephew's court at Montferrat," she said. "He will gladly take care of his old aunt and her husband. And you may still make poems there, at Montferrat, where once we lived poems, Raimbaut."
+
+Now they looked straight at each other. They stood like that, completely changed, and neither seemed old. Each had forgotten that there was any unhappiness in the whole world. The men around them, in armor stained with blood, mattered no more than the shameless women in the tapestry. Outside, dawn was growing in the sky, and countless birds were singing that glad, hurried morning song which, long ago, first woke Adam to see his mate.

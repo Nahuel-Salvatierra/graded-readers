@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Concerning Corinna (2/6)
+
+TEXT:
+"But such hobbies, Philip, are not always a sign of a healthy mind," said Sir Thomas. "No, on the whole, this is not how an elderly priest usually spends an evening."
+
+"Oh, but that was only part of it, sir. He also left the clothes he was wearing. They are in a rather strangely arranged pile, as you can see. Among them, by the way, I found this bullet, which is flattened and eaten away by rust. That puzzled me, but I think I understand it now." Borsdale spoke calmly, smoking his long clay pipe. "In short, the whole affair is as mysterious as . . ."
+
+Here Sir Thomas raised his hand. "Do not trouble to find a comparison. I can see a line of strange dangers ahead, and that is far more exciting than clever words. You need my help in some insane attempt." He thought for a moment. "So! Has he employed you for this?"
+
+"I have been asked to help him. Of course, I did not know what he meant to try. In short, Dr. Herrick left this manuscript, and also certain instructions for me. The instructions are, well, unusual."
+
+"Ah, yes! You encourage me. But I have been suspicious of this Herrick for a long time. . . . And what are we to do?"
+
+"I really cannot tell you, sir. I doubt if I could explain in ordinary English even what we will try to do," said Philip Borsdale. "But I do say this. The business that we have just settled concerns the lives of thousands of men and women, and you believe that it is important. I swear to you that it is nothing beside what we will attempt tonight. If tonight's business is the ocean, then all we have done before is like the jumping of two tiny insects on the beach. The prize is so enormous that I cannot name it."
+
+"Oh, but you must, Philip. I am not afraid of the local police, and I am not afraid of local ideas about respectable behaviour. But I admit that I am afraid to bet when I do not know the odds."
+
+Borsdale thought about this. Then he said slowly, "When you think about it, Dr. Herrick's life was an unusual one. He is over eighty-three, or perhaps I ought to say he was. He has lived here for more than half a century, and in all that time he has never tried to make a friend or an enemy. He was indifferent, let us say. Somehow, talking to Dr. Herrick was like talking to a man in a fog. . . . Meanwhile, he wrote his poems to imaginary women: to Corinna and Julia, to Myrha, Electra and Perilla. They were lovely shadow women who never really existed, as far as we know."
+
+Sir Thomas smiled. "Of course. The poet simply invented them, because he needed someone to write his verses about. And yet . . . but let us go on. I know that Herrick never willingly even spoke to a woman."
+
+"As far as we know, I said." Borsdale paused. "Then, too, he wrote such delicate, merry poems about the fairies. Yes, it was fully fifty years ago that Dr. Herrick's work first appeared in print, with his 'Description of the King and Queen of the Fairies'. The thought of them seems always to have stayed in his mind."
+
+Little by little, Sir Thomas's face changed. "I have long been a lover of curious things," he said in a strangely quiet voice. "I do not think that anything you may say will surprise me very much."
+
+"In every country in the world he had found old stories of a race who were human, and yet more than human. That is the most exact way I can describe how he began. Everywhere he found the idea of a race who can enter human life and share in it, but who never use the whole of their powers here. Oh, the tradition exists everywhere, whether you call these occasional visitors fauns, fairies, gnomes, water spirits or demons. According to these stories, they could limit themselves for a time and fit into our life, just as a swimmer may choose to use only one arm.
+
+"Or here is a better comparison. Think of a cube that touches a flat surface. Only one of its six sides can appear there. You follow me, of course, sir? To the triangles, circles and hexagons that live on that flat surface, the cube would seem to be an ordinary square. Imagine that such a race exists. We might talk with them, push past them in the streets and even marry them, sir. And we would always see them as only human beings, simply because our senses are limited."
+
+"I understand. These are exactly the ideas that would attract an unbalanced mind. Is that not what you think, Philip?"
+
+"Why, Sir Thomas, our senses show us only some parts of the world. There is nothing especially insane in wishing to explore the parts beyond them. It is quite certain that they exist, and I think it is both interesting and important to ask how far they reach."

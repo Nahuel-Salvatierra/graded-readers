@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: A Princess Of Grub Street (1/7)
+
+TEXT:
+Crown Prince Hilary of Saxe-Kesselberg was reported dead just before he was to become ruler. Perhaps his people felt nothing more than polite regret. But one thing is certain. In 1803, diplomats admitted to each other, in careful words, that this terrible event looked like the direct work of God. People had called him Prince Fribble, because he was not a serious man. He would have ruled an important state of no less than eighty-nine square miles, and it was easier to imagine the damage he would have done there, now that it could never happen.
+
+And so the editors of various newspapers showed a proper amount of grief, and the court was ordered to wear black. A badly damaged body was accepted as Prince Hilary's and buried with every suitable honor. Within a week most people had forgotten him, because everybody was discussing the execution of the Duc d'Enghien. The old Grand Duke of Saxe-Kesselberg, whom nobody respected, died too in that same March. Then his other grandson, Prince Augustus, ruled in place of that merry old man, who had lived only for pleasure.
+
+Prince Hilary was extremely pleased. He had wanted to escape the boring duties of a ruler, and his plan had worked perfectly. Officially, he was dead. He had even watched his own funeral, standing with his hat off between a miller and a washerwoman, and on the whole he had found nothing wrong with it. He took the name of Paul Vanderhoffen, which he picked by chance from the novel he was reading as his carriage took him across the border of Saxe-Kesselberg. He was free, penniless and completely happy. He had a whole world to play in, and he began to amuse himself. He also had to provide his new friend Paul Vanderhoffen with the things he needed to live.
+
+A little more than two years later, the good-natured Earl of Brudenel was talking to Lady John Claridge. He suggested that she could not find a better tutor for her son than young Vanderhoffen.
+
+"He hasn't a shilling, ma'am, but he is one of the most popular men in London. The Prince Regent and half the famous people in the kingdom paid in advance for his book of poems. He is excellent company at dinner. He stutters, you know, like a what-do-you-call-it, and keeps everybody laughing. And when he has had his share of wine, he sings his own songs at the piano, and all that sort of thing. He has made Tommy Moore, the other poet, quite jealous. Nobody knows much about him, but that doesn't matter with these writers, does it? He goes everywhere, ma'am, and they are very fond of him at Carlton House, the Prince Regent's home. He is a very pleasant, well-informed man, I promise you, and he probably hasn't a shilling to pay the cab driver. Very odd, isn't it? But Lord Lansdowne is trying to find him a post. In fact, he spoke to me about a job as a tutor, ma'am, just to keep Vanderhoffen going until some official position is free. Now, I am not clever, and that sort of thing, but I quite agree with Lansdowne. We practical men ought to look after these clever fellows, and see that they don't starve in an attic, like poor what's-his-name, don't you know?"
+
+Lady Claridge sweetly agreed with her future son-in-law. So, soon after this conversation, Paul Vanderhoffen came to Leamington Manor. Young Percival Claridge was about to enter Cambridge, but his teachers had said that he was "weak in mathematics." Through a whole summer, Vanderhoffen pushed him through many difficult problems in algebra and geometry.
+
+Lady John Claridge, his pupil's mother, approved of the new tutor. It was true that he talked a lot, and rather wildly. But writers were known to be strange, and besides, Lady Claridge always treated other people's opinions as things of no importance at all. In short, she was now being kind to the whole world, which was new for her, because her daughter was safely engaged to Lord Brudenel. Whatever his other good qualities were, he was certainly an English lord and very rich. One more fact may not seem to matter, but it is important for this story. In any room where Lady John Claridge was present, she ruled like a queen.
+
+And so, because Lady Claridge and fate both allowed it, the tutor stayed at Leamington Manor all summer.
+
+As for the daughter, she was engaged to Lord Brudenel's title and his enormous wealth. And no honest gentleman, with his hand on his heart, could have said that there was anything openly unpleasant in the way she looked or behaved.

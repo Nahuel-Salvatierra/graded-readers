@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Ballad of the Double-Soul
+
+TEXT:
+This poem is called "Ballad of the Double-Soul". It begins with a line in French by Paul Verville about the gods, who are too fond of their cruel jokes.
+
+In the beginning, the poem says, the gods made man, the sky and the sea, and the beautiful earth for man to live on. Then they announced their decision.
+
+"We have given man five senses," they said. "He can recognise foolishness and sin. He is quick to laugh at the whole world outside him, but he is blind to the world inside him. In this way man will entertain us while he fights over words or money. Each man can see what will bring trouble to his neighbour, but he cannot see what will bring trouble to himself."
+
+Yet the gods seem to have forgotten some people. Or perhaps they get a cleverer kind of joke from a certain sort of person, who is of little use to the earth.
+
+This is the song of the double soul: two people badly joined together in one. Its tired eyes see the fruit before the seed is even planted. In other words, it always sees how things will end. Even in the bright light of midday, it is afraid because night is coming.
+
+One of the two set out in the morning full of hope, and he never knew fear. But the gods have tied him to another, who worries about every sign of bad luck and whispers in his ear.
+
+One of them longs to climb to places where only angels have walked. But he is tied to the side of the other, who is afraid that it might look strange.
+
+One of them would like to worship a woman who seems to him perfect in every way. But the other smiles, because he sees through her little tricks, and he quotes Schopenhauer, the gloomy German philosopher.
+
+So, two by two, we quarrel and make our clumsy way around the earth. We share one body, and neither of us can do without it. But the gods need something to laugh at.
+
+So this is the song of the double soul, two people badly joined together in one. Its tired eyes still see the fruit before the seed is planted, and in the light of midday it is still afraid of the coming night.

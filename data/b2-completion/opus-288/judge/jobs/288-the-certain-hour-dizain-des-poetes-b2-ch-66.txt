@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Irresistible Ogle (3/6)
+
+TEXT:
+"To repeat an author's own words to his face," complained Mr. Sheridan, "is a shameless bribe, but it works. I do not like it, but I must agree to your unreasonable demands. You are, as always, the irresistible Ogle."
+
+Miss Ogle bowed to thank him. She would not let Mr. Sheridan walk home with her, because people might gossip if they were seen together in the street so late. To avoid any improper behavior, she preferred to climb down over the kitchen roof.
+
+When she had gone, Mr. Sheridan tried, like a true lover, to write some verses for her. But no ideas would come to him that night.
+
+He thought, rather sadly, that he wrote nothing these days. There was, of course, his great comedy, Affectation, the masterpiece which he meant to finish at some time. Yet deep in his heart he knew that he would never finish it. But why should he care about the readers of the future? He had written the best comedy, the best farce and the best burlesque, or comic imitation, that England had ever known. Surely he owed those readers nothing more. Boys thought a lot about future fame, as he remembered. But a sensible man knew that all the good things of this world had to come from the people of his own time. He meant its amusements, its fine meat and old wines, its beautiful books, bright jewels and rich clothes, everything lovely that can be touched, and especially its pleasant applause. And people were more generous to a charming man than to a good writer. This was sensible, for a pleasant companion at dinner gave them more enjoyment than some book that helped them through a rainy afternoon. So the member of Parliament sensibly went to bed.
+
+Miss Ogle was making this Scottish trip with her father, the old and respected Dean of Winchester. The Dean could be trusted completely in all things, but the next day he was not told about their plan. This was out of respect for public opinion. As Miss Ogle pointed out, people do not approve when a churchman takes part in what is, by law, a serious crime.
+
+So the following morning Miss Ogle made a false excuse and left Edinburgh, looking radiant in a pretty gown of pink silk. Mr. Sheridan was her only companion. He took care to be so polite and pleasant that their journey in the closed carriage seemed unbelievably short to them both.
+
+At Melrose they ordered another carriage to take them to Bemerside. While they waited for it, they walked among the famous ruins of Melrose Abbey. Mr. Sheridan had had his hair curled very richly that morning, and he looked well in a dark purple coat and a yellow waistcoat decorated with small blue flowers. He talked amusingly about the style of the old building and translated many of the words on the graves. He also had plenty of interesting information about Robert Bruce, Michael Scott and the battle of Chevy Chase.
+
+"Oh, but look," said Mr. Sheridan a little later, "the sky is our only roof. Yet once these aisles were full of people. For hundreds of years they came here to pray for what the earth cannot give. Ivy now moves in the wind where the flags of crusaders used to hang. And the only sweet smell in this holy house is the scent of the wild rose."
+
+"That lesson is an old one," she replied. "The kings of Egypt were once great, and now their mummies are sold as medicine."
+
+"Do you read books, madam?" he remarked, rather surprised. Then he continued, "In fact, I was thinking of something else. I was considering the people who destroyed this place, those English armies and those followers of the preacher John Knox. They acted for the highest and most admirable reasons. And as a result, the house of God has become a heap of dust."
+
+"I believe you are trying to teach me a lesson with a story," she said angrily. "Really, I think you mean to suggest something about charity that has to work by stealing. You think it is a less womanly occupation than mending stockings!"
+
+"If you think that the description fits you--" he answered with a bow. "Indeed, Esther Jane, I had said nothing at all about stockings, and I did not intend to give advice on what ladies should wear."
+
+They had lunch at Bemerside, where the steward, who managed the house, welcomed Mr. Sheridan warmly and gave them an excellent meal.
+
+Over dessert they talked about famous jewels, a subject to which the conversation had been cleverly led. "Fergus," Mr. Sheridan remarked to the steward, "since we are speaking of this, I would like to show Miss Ogle the Honor of Eiran."

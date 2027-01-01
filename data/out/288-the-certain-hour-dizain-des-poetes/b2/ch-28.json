@@ -3,17 +3,13 @@
   "index": 27,
   "title": "Balthazar's Daughter (8/8)",
   "level": "b2",
-  "summary": "Eglamore and Graciosa gaze out at a beautiful and wealthy kingdom, its landscape and cities unfolding before them.",
-  "text": "The river stretched out before them, its surface glinting like a strip of silver in the sunlight. On the opposite bank, the roofs of a large fortress shone brightly, like a new toy. The surrounding countryside was dotted with small fields, looking like unfolded handkerchiefs. In the distance, a small dark smudge on the horizon marked the location of a city, its walls hiding factories that produced hemp, furs, alum, silk, and bitumen.\n\n\"It's a very wealthy and beautiful country,\" said Eglamore, \"this kingdom that was barely visible in my hand just half an hour ago.\" He gazed at it thoughtfully for a moment, then turned to Graciosa and took her hand, smiling happily.",
+  "summary": "Eglamore looks at the rich land he has lost, and then he turns happily to Graciosa.",
+  "text": "Beyond the road was the wide river, which now looked like a silver ribbon. On its far bank the metal roofs of a strong fortress shone like a child's new toy. Here and there they saw farmed fields, which seemed no larger than open handkerchiefs. Far away in the east there was a small black mark on the pale, misty horizon. It was all they could see of a walled city full of workshops for hemp, furs, silk and other goods.\n\n\"It is a very rich and lovely land,\" said Eglamore. \"Half an hour ago, this kingdom lay in the palm of my hand.\" He looked at it for a while, a little sadly. Then he took Graciosa's hand, looked into her face, and laughed with joy.",
   "originalText": "Beyond was the broad river, seen as a ribbon of silver now, and on its remoter bank the leaded roofs of a strong fortress glistened like a child's new toy. Tilled fields showed here and there, no larger in appearance than so many outspread handkerchiefs. Far down in the east a small black smudge upon the pearl-colored and vaporous horizon was all they could discern of a walled city filled with factories for the working of hemp and furs and alum and silk and bitumen.\n\n\"It is a very rich and lovely land,\" said Eglamore--\"this kingdom which a half-hour since lay in the hollow of my hand.\" He viewed it for a while, and not without pensiveness. Then he took Graciosa's hand and looked into her face, and he laughed joyously.",
   "glosses": [
     {
       "word": "river",
       "glossEs": "río"
-    },
-    {
-      "word": "beautiful",
-      "glossEs": "hermoso"
     },
     {
       "word": "kingdom",
@@ -22,24 +18,10 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 79,
+    "approvalPct": 92,
     "verdict": "pass",
-    "passesUsed": 1,
+    "passesUsed": 2,
     "sentenceNotes": [
-      {
-        "index": 3,
-        "ok": false,
-        "issue": "'alum' and 'bitumen' are very rare words.",
-        "quote": "hemp, furs, alum, silk, and bitumen",
-        "rewriteHint": "'factories that made rope, furs, silk and other goods'"
-      },
-      {
-        "index": 4,
-        "ok": false,
-        "issue": "'barely visible in my hand' is hard to understand.",
-        "quote": "barely visible in my hand just half an hour ago",
-        "rewriteHint": "'this kingdom that I almost held in my hand half an hour ago'"
-      },
       {
         "index": 0,
         "ok": true
@@ -47,24 +29,36 @@
       {
         "index": 1,
         "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'Hemp' is a low-frequency word.",
+        "quote": "workshops for hemp, furs, silk and other goods",
+        "rewriteHint": "workshops for rope, furs, silk and other goods"
       }
     ],
     "mustKeep": [
-      "view of the river and fortress",
-      "fields like handkerchiefs",
-      "distant city with factories",
-      "Eglamore",
-      "Graciosa",
-      "happy ending holding hands"
+      "The couple look down at the river, fortress, fields and distant walled city",
+      "Eglamore says the kingdom was in his hand half an hour ago",
+      "He takes Graciosa's hand and laughs with joy"
     ],
     "doNot": [
-      "do not lengthen OK sentences",
-      "no new similes",
-      "do not add new plot events"
+      "do not lengthen the sentences",
+      "do not add new events",
+      "keep the hopeful ending"
     ],
-    "summary": "Short, clear B2 description and dialogue. Only the list of rare products and the image of the kingdom in his hand may confuse learners. Keep the rest.",
-    "checkedAt": "2026-12-30T17:04:37.924Z",
+    "summary": "Short, clear and descriptive closing passage at B2. The similes are concrete and easy to picture. Only 'hemp' is a low-frequency word; no rewrite is needed.",
+    "checkedAt": "2027-01-01T19:24:20.601Z",
     "judgeModel": "claude-sonnet-5-6",
-    "rewriteCount": 1
+    "rewriteCount": 2
   }
 }

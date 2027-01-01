@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Judith's Creed (4/6)
+
+TEXT:
+"I should have been the man," the woman cried. "In those days immortal phrases poured out of you as easily as sounds from a small child. If I had been sure of fame, and if I had known that kind of joy, I would have paid the price without all this complaining."
+
+"Yes, I think you would have," he agreed. "That is the difference between us. At heart I am a man of very modest wishes, as you always complained. Fate should ask for applause from the people of the future, not from me, because I am sorry to have lost the life that I was meant for. It was a comfortable, steady life of small events, and all my schoolfellows have gone through it together like a quiet herd. I was made to enjoy that life, and only that life, and it was refused to me. It was destroyed so that a book or two could be made out of the ruins."
+
+She said, with half-closed eyes, "There is a woman behind all this." And how he laughed!
+
+"Did I not say you were a witch? Why, most certainly there is."
+
+He pointed with his left hand. About a hundred yards away, a young man who was carrying two logs toward New Place, the poet's house, had stopped to rest. A girl was with him. She was laughing and pretending to help him lift his load. Seen between the peach leaves, they made a charming little picture, because the two young people were so merry and so openly in love. The girl wanted to help and was lovingly unable to do so. A writer who looks for symbols might have found that sad, and the playwright made a mental note of it.
+
+"Well, well!" he said. "Young Quiney is only a fair choice, but women have to lower themselves and marry men. Still, he is far from worthy of her. Tell me now, was there ever a rarer beauty?"
+
+"The girl is not bad-looking," the dark lady answered without enthusiasm. "So! But who is she?"
+
+"She is my daughter," he replied. "There you see my latest muse, the woman who inspires me. I invent my romances for her dear sake. I do not mean that she takes any lively interest in them. One cannot expect that, since she cannot read or write. If you ask Judith about the poet we were discussing, I am afraid she will tell you plainly that she does not know one letter from another. But a writer must have a muse of some kind, and so I now write about the world as Judith sees it.
+
+"My Judith finds this world a very pleasant place. It is full of laughter and kindness, for could even cruel King Herod be unkind to her? Many of the people in it are eager young men, who exist mainly so that a girl can make them do whatever she likes. The real purpose of sunlight is to show how pretty her hair is. Things may go badly for a while, but if you have done nothing very wrong, of course Heaven will soon put them right. Whatever happens to us must be for our good, because God orders everything that happens, and God loves us. That is Judith's creed, her belief, and I think there is a great deal to be said for it."
+
+"And this is you," she cried, "you, who wrote of Troilus and Timon!" She meant his bitter plays about betrayed men.
+
+"I lived all that," he replied. "I lived it, and so for a long while I believed that wickedness existed. I have lost many illusions, madam, and that is one of them. I never knew a wicked person, and I doubt if anybody ever did. Certainly there are short-sighted people who have stumbled into doing wrong. But the cause always proves to be cowardice or foolishness, and never a real wish to do evil. So we should pity them much more than blame them.
+
+"In short, I find that human beings are weaker than I had thought, but that they also mean better. And so I make what you call 'sugar-candy dolls', because I believe very strongly that all of us are sweet at heart. Oh no, men have no natural talent for sin! At worst, we do wrong in a panic, just as a sheep may turn on those who are chasing it. Judith has taught me this much, at least."
+
+"Ah, you are luckier than I am," the woman said softly. "I had a son. I gave birth to him in pain, I fed him and cared for him, and he depended on me for everything." She was almost crying. "My poet, he was so little and so helpless! Now he is dead."
+
+"My dear, my dear!" he cried, and he took both her hands. "I also had a son. He would have been a man by now."
+
+They stood like this for a while. And then he smiled.

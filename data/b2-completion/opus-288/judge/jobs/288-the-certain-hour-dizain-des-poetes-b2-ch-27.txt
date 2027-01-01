@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Balthazar's Daughter (7/8)
+
+TEXT:
+"How does that matter?" she replied. "You know very well that my father intends to sell me in the way that suits him best. Here I am only a piece of goods. The Duke is as free as any other man to make an offer." He wanted to protest, but Graciosa went on wearily: "Oh yes, we daughters of Duke Alessandro's nobles are raised only for this. You told me so yourself. How long ago that seems! We are raised so that the beauty Heaven gives us can be sold. And I do not see how a wedding can make the sale any nobler. It only brings a holy ceremony into something dirty.
+
+"Ah no, Balthazar's daughter almost had everything that she was taught to want, for a buyer came and offered a great deal. You know very well that my father would have been delighted. But you had to spoil the bargain. 'No, I will not have it!' Count Eglamore had to cry. Those words cost you very much. I think my father would have been puzzled to hear them. At those words all your rich lands, strong castles and forests disappeared like a puff of smoke. So did your cattle, your golden coaches and servants' uniforms, your tapestries, fine clothes and spiced foods. Ah yes, my father would have thought you mad."
+
+"I had no choice," he said, with a small, helpless movement of his hand. He spoke almost wearily, as if it were difficult. "I love you. I cannot decorate that with fine words. While I meant to use you as a tool, I could speak of love easily enough. Today I saw that you were frightened and helpless. Oh, quite helpless! And something changed in me. I knew for the first time that I loved you, and that I was not clean as you are clean. Passion and horror, despair, worship and longing were all fighting inside me then, and I cannot describe it to you. It drove me to do what I did. But it has taken away my sweet speeches, and now I am careful with words. Because I love you, I must climb very high, and in high places there is silence."
+
+Graciosa thought about this. "Here I am only a piece of goods," she said. "Ah well, I cannot help it. I must be bought and sold one day or another, so at least I will go at a noble price. Yet I do not think that I am quite worth all the castles and lands and other things that you gave up because of me. So I must pay you the difference, dear, by loving you very much."
+
+At that he touched her chin, gently but firmly, for Graciosa wanted to turn her face away. It was shining with shy tenderness, and it seemed to Eglamore that he could never look at it long enough. "Oh, my girl!" he whispered. "Oh, my wonderful, beloved, merry girl, whom God has made with such loving care! You had only scorn for me when I was master of a kingdom. And would you go with me now, when I have no friends and no home?"
+
+"But I shall always have a friend," she answered, "a friend who showed me what Balthazar's daughter was, and what love is. And I am vain enough to believe that I shall never be very far from home, as long as I am near my friend's heart."
+
+No living man could have failed to take her in his arms.
+
+"Farewell, Duke Alessandro!" Eglamore said then. "Farewell, poor piece of clay, so soft that the lightest touch gives you a new shape! I helped to make you such a beast. So did our age, our bright and cruel time, which placed you too high. Yet perhaps I could just as easily have made you a scholar living alone, Alessandro, or a cold saint, if I had seen the same profit in it. For you and all men like you are soft clay in the hands of careful men like me. But I stood by and let our poisoned age shape that clay into a mad beast. It took that shape as easily as any other, and that shape was the most useful to my own selfish plans. Now I must pay for that wretched work, just as I think that you too must pay some day. And so I say farewell with disgust, but with pity also!"
+
+Then these two turned toward the hills. They left Duke Alessandro lying in the road, a very sad figure in his fine, bloodstained clothes. They entered a forest that was as old as time, where nothing was grand except the trees.
+
+But at the top of the nearest hill they stopped. They looked down over a restless sea of leaves, shining in the sun, to the road far below. It was as busy as an open ants' nest, for it was full of men, who seemed very small from this distance. Duke Alessandro's men had found him. They were crowding noisily around their master, who was coming back to life. The one who showed the greatest concern was the tiny Lorenzino de Medici.

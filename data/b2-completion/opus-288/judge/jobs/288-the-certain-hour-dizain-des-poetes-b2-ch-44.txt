@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Olivia's Pottage (2/6)
+
+TEXT:
+In the Bible, Esau gave up his rights as eldest son for a bowl of pottage, a thick soup. "I imagine he was fond of pottage, madam," said Wycherley, "and he got it. Come now, in this dangerous world a real bowl of hot pottage is not to be despised."
+
+She was silent for a long time. "Lord, Lord, how stale all that brave, sweet nonsense seems!" she said, and she almost sighed. "Ah, well! As the French say, the wine is poured, and we must drink it."
+
+"My charming aunt! Let us be less sad, and give thanks that our pottage is hot on the table, and that we have excellent appetites."
+
+"So in a month we will be back again in the theatres, in Hyde Park and Mulberry Garden, or nodding to each other in the shops of the New Exchange? You with your debts paid, and I with my 500 pounds . . . ?" She stopped to stroke the dog's head. "Lord Remon came this afternoon," said Lady Drogheda, and she did not look at him.
+
+"I do not approve of Remon," he declared. "No, madam. The Sirens drew sailors to their deaths, but even a Siren ought to spare her own relations, and show some mercy to the more cold-blooded fish."
+
+Lady Drogheda shrugged. "He is very rich, and I am sadly poor. One must not ask for the impossible, or demand better bread than can be made from wheat."
+
+There was a silence full of meaning, and then Mr. Wycherley laughed.
+
+"By heaven, madam, you are right! So I shall not walk in Figgis Wood any more, because its old magic produces too many daydreams. Besides, we have been serious for half an hour. Now, dear aunt, let us discuss religion, or hats, or philosophy, or the King's new statue at Windsor, or the latest Spring Garden scandal. Or let us count the leaves on this tree. Afterward I will list my reasons for believing that the crescent moon over there was cut from the Angel Gabriel's left thumbnail."
+
+Lady Drogheda's silences could say a great deal. So the man of fashion and the flirt walked through the rest of that solemn wood without another word. Fashionable people would have thought them unusually gloomy.
+
+Later, while he was dressing, Wycherley discovered that his sleeve links were missing, and he was naturally annoyed. They were rather handsome, and Lady Castlemaine had given them to him in the old days, when he and the King were rivals for her love and Wycherley won. But by now the tide had filled Teviot Bay, and puzzled fishes could play with the links. He simply shrugged at his bad luck.
+
+After careful thought, he wore the green suit with yellow ribbons. There was a ball that night in honour of his coming marriage, with many people of good family. He and Miss Vining danced a minuet, a slow, formal dance, to some applause. Everyone agreed that they made a striking couple, and congratulations came from all sides. At nine o'clock the handsome playwright was alone on the East Terrace of Ouseley, walking up and down in the moonlight. He was thinking with satisfaction of his good fortune, which was certain and, without doubt, undeserved.
+
+Nature never planned any June night more skilfully. It was soft, warm and windless, lit by a proud moon and all the stars. The beauty of the world encouraged him like brave music. Mr. Wycherley willingly admitted that the universe was excellent and kind, and that its Ruler was too generous. He had wasted his life, and yet here he was, like the third prince at the end of a fairy tale, the master of a handsome wife, a fine house and a fortune. He knew that somewhere young Minifie, with his arm in a sling, was pleading with Mistress Araminta for the last time. This did not trouble Mr. Wycherley much, because it secretly pleased his vanity. He was laughing quietly when he came to the open window.
+
+Inside, a woman was singing for the pleasure of Lord Remon, to the music of a spinet, a small early piano. She was not bad-looking, and the hard, thin, mean face of the nobleman beside her was almost friendly. Then, with a great, painful shock, as though the idea were new, Wycherley understood. Olivia, Lady Drogheda, planned to marry this man, who was grinning close enough for her to touch. Or rather, she planned to marry Remon's enormous wealth. Wycherley had not meant to listen at the window. But suddenly a violent anger took hold of him, and a hatred of everything in creation.

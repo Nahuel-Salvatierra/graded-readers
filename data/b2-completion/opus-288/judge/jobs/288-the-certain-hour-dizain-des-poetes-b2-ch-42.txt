@@ -1,0 +1,29 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Olivia's Pottage
+
+TEXT:
+This passage is about the writer William Wycherley. A critic says this of him:
+
+Mr. Wycherley was modest by nature until he was spoiled by the court of King Charles, which was a recent disgrace to our times. Then he gave himself up to every kind of excess, and to the wildest games that a shameless, clever mind could invent. No pen was ever as cruel as his, and yet the man himself was good-natured, even too much so. He was so generous that he got into money troubles, and he gave too freely to people in need. He had human weaknesses, but he had human tenderness too. Everybody loved him, and so everybody excused him. Even the harshness of his verses seems to have been forgiven.
+
+The lines that follow are by William Wycherley. They come from the prologue, or opening speech, of his play "The Plain Dealer".
+
+The speaker is an actor. He says that today he will play the Plain Dealer, a man who says exactly what he thinks. He mocks the fashionable gentlemen in the best seats, and calls them clever judges. They lead the ladies' hearts and minds the wrong way, and because of the ladies they look at everything and hear nothing of the play. He tells them to straighten their neckties and their hair, and not to worry about how the play is dressed or how polite it is.
+
+The writer of the play, he says, is like a rough painter who only wants to copy real life. So he shows these gentlemen as they are. His fine lady cares only for money, deceives her lovers and is true to no man. And his clever, pleasure-loving men of the day are as dull a group of rogues as ever took up space on a stage.

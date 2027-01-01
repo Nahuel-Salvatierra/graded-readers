@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Concerning Corinna (4/6)
+
+TEXT:
+When the reading was over, Sir Thomas said quietly, "If this is true, it would explain a great deal. It would explain that lovely land of endless spring, daffodils and friendly girls that we enter in his poems. It would even explain Corinna, and why Herrick lived so happily in his dreams without any human ties. Aeschylus, the old Greek poet, could not write until he was too drunk to walk. Since his time, all poets have been easily tempted by anything that made their imagination stronger. To make a song perfect, they have freely used artificial kinds of inspiration, often without being too particular. . . .
+
+"I spoke of Aeschylus. I am sorry, Philip, that you do not know much about life in ancient Greece. If you did, there is so much I could tell you. I could speak of the strange worship of the goddess Kore, or Pherephatta, and of the pigs of Eubouleus. I could speak of certain mysterious maidens. The old Greeks said that they ruled a quieter, more softly lit world than the one we stumble about in. An ignorant story, my boy, of course. I think I could explain much that now seems mysterious, and also the daffodils that Herrick wrote about so often. But it is better not to talk of these evil pagan errors."
+
+Sir Thomas shrugged. "My only reward would be that you would think me mad. I prefer to agree with all logical people, and to state formally that Robert Herrick was without doubt a madman."
+
+Borsdale did not seem worried. "In any case, I think the record of his experiments is true," he said. "You will admit that the results were surprising? And what if his conclusions are right? What if our limited senses have told us very little about the universe, and even that little is false?" He laughed and tapped his fingers impatiently on the table. "At least, he tells us that the boy returned. I firmly believe that in this matter Dr. Herrick was capable of any crime except lying. Oh no, I am counting on it. He will return too."
+
+"You imagine that Herrick will break down the door between this world and that other world, which we cannot picture but have all dreamed of! To me, my boy, it seems that this Herrick came dangerously close to repeating the first sin of Adam and Eve. Yet he treats it like a problem in mechanics. The poet writes as if he were advising a class of small children that it would be a good idea to become all-powerful."
+
+"Well, well! I am not defending Dr. Herrick in anything except his wish to know the truth," said Philip Borsdale lightly. "In this, at least, he has shown himself to be both admirable and fearless. And at worst, he is only trying to do what Jacob did in the Bible, when he wrestled with a being from Heaven at Peniel. As I remember, Jacob was blessed for what he did. I think the story has something to do with our business."
+
+They went into the next room. It was round, with a high ceiling, and its plaster walls were painted green. The only decoration was a strange picture in a large oval. It showed a woman with an eagle's beak, who held a snake in one hand and a knife in the other. Sir Thomas Browne seemed to recognize this curious design, and he nodded darkly.
+
+"You see, Dr. Herrick had prepared everything," said Borsdale. "And of course, much of what we are about to do is only symbolic. Most people do not value symbols enough. They do not seem to understand that nobody would ever have needed to invent an indirect name for something that did not exist."
+
+Sir Thomas Browne looked hard at Borsdale for a while. Then he shrugged, as he often did. "You are braver than I am, Philip, because you know less than I do. I have been a lover of curious things for too long. Sometimes, when I was too ready to believe, I have almost thought that there really are reasoning beings who are not human, and who seek union with us for their own dark purposes. Indeed, I once went to Pomerania to talk with John Dietrick of Ramdin. He told me one of those stories that we fear may be true. Honestly, I did not dare even to discuss it in my book, 'Vulgar Errors'. Then there is the story of Helgi Thorison, and that of Leonard of Basle too.
+
+"Oh, there are more such stories on record than you dream of, Philip. We have only two choices. Either all these men were mad, or a human being is like a drugged animal, half asleep and half blind, living behind curtains that mercifully hide the truth. And these female creatures, these Corinnas, Perillas, Myrhas and Electras? Can it be possible that they are always trying, for their own strange ends, to wake the sleeping animal and break the kindly curtains? And are they allowed to use such pleasant temptations as Herrick describes? Oh no, all this is just a madman's dream, dear boy. We must not dare to think of it seriously, or we shall be no saner than he is."
+
+"But you will help me?" Borsdale said.

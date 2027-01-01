@@ -1,0 +1,27 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Auctorial Induction (7/7)
+
+TEXT:
+And this is as it should be. The French poet Gautier says, with healthy common sense, that everything passes and only strong art lasts for ever. It is good to understand this. Today, as always, a writer has only one reasonable way to try to save his books from being forgotten. His work must be distinguished and clear, beautiful and well balanced, tender, true and polite.
+
+Yet the wish to write perfectly about beautiful events is very old, and it will never die. In ancient Nineveh, many good clay bricks were surely wasted because fussy writers kept changing one phrase for another with the same meaning. And when the sun finally burns out, its last light will probably fall on people like them, still making small changes to their "style".
+
+So this is my conclusion. In every age and country there must be a few people of whom life asks nothing very strongly, except that they write perfectly about beautiful events. Even we average readers know that these are the people who are now making the part of American literature that may hope to last.
+
+Dumbarton Grange, 1914-1916

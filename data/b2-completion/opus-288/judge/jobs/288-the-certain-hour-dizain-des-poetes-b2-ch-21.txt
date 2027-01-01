@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Balthazar's Daughter (1/8)
+
+TEXT:
+Graciosa was Balthazar's youngest child. She was a pale, slim girl with violet eyes and strange, light hair that shone like stardust. "Some day at court," her father often thought with satisfaction, "she, too, will make a good marriage." He was a lord in need of money, a smiling, clever man who had already sold two daughters into marriages that were useful to him. But in the year 1533 Graciosa's time had not yet come, for the girl was not quite sixteen. So she stayed in Balthazar's big, cheerless house and was taught all the skills that a lady needed. She was good at making jams and skin creams. She could play the harpsichord and other keyboard instruments fairly well, and she could embroider a beautiful altar cloth. She was slightly lame, but even so she could dance as well as any woman in Italy.
+
+To the north of Balthazar's home stood a tall forest, above both the road and the winding river beside it. Graciosa could often be found at the edge of these woods. She loved the forest, because its peace made her dream. But she was already enough of a woman to find the road more interesting. Sometimes it was empty except for small purple butterflies, which flew about as if they could never decide where to go, and rarely rose more than a foot above the ground.
+
+But from time to time people passed. Now it was a page, a young servant of some noble house, a fine fellow in gray, with wide, decorated sleeves and a heron's feather in his cap. Or it was a Franciscan monk with his robe tucked up, so that you saw the veins standing out on his bare feet like the carving on a vase. Or it was a farmer leading a calf, or a gentleman in a squirrel-fur cloak, riding beside a wonderful proud lady whose tiny hat was covered with pearls. It was all very interesting to watch. It was like turning the pages of a book in an unknown language and guessing what the pictures meant. These people were busy with their own affairs, in which you had no part, and you would never see them again.
+
+Then fate stepped in, and Guido came. He stopped his gray horse when he saw her sitting by the road, and asked her respectfully how far it was to the nearest inn. Graciosa told him. He thanked her and rode on. That was all. But this calm and handsome townsman had looked at her as if he were judging her value, and afterward the girl felt troubled without quite knowing why.
+
+The next day he came again. He was a jewel merchant, he told her, and he thought it just possible that my lord Balthazar's daughter might wish to buy something from him. She looked at his jewels with admiration, argued carefully about the price, and finally bought a topaz, a yellow stone. It came from Mount Zabarca, Guido assured her, and it protected the person who wore it from every kind of fear.
+
+After that the two met very often at the edge of the forest, as Guido rode on business between the coast and the hills. Sometimes he laughed and offered her a bargain. On other days he stopped to show her a fine jewel that he had found for some wealthy collector. It seemed that Count Eglamore, the young Duke's favorite at court, bought most of them. "The nobles complain very bitterly about this Eglamore, who has risen from nothing," said Guido, "but we merchants have no quarrel with him. He buys too much for that."
+
+"I hope I shall not see Count Eglamore when I go to court," said Graciosa thoughtfully. "And indeed, my father assures me that by that time some honest gentleman will have managed to cut this hateful Eglamore's throat." Her father's family had been bitter enemies of the favorite ever since he discovered and punished the plot of their relative, the Marquis of Cibo. Then Graciosa continued: "Still, I shall see many beautiful sights when I am taken to court... And you tell me that the Duke, too, is a lover of jewels."
+
+"Ah, madonna, I wish that you could see his jewels!" cried Guido with growing excitement, and he lovingly described a great number of marvelous stones.
+
+"I hope that I shall see these wonderful jewels when I go to court," said Graciosa longingly.
+
+"Duke Alessandro," he replied, with a strange laughter in his dark eyes, "loves beauty in all its forms, I believe. So he will certainly show you his jewels. Worse still, he will write verses in your honor. For Duke Alessandro has one ridiculous habit: he is always making songs."
+
+"Oh, and such strange songs they are, too, Guido! Who does not know them?"
+
+"I am not the best possible judge of how good his verses are," said Guido drily. "But I shall never understand how any poet came to be locked in such a prison. I think that at times this puzzles even Duke Alessandro himself."
+
+"And is he as handsome as people say?"

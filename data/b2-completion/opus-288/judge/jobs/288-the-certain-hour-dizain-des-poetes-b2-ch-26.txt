@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Balthazar's Daughter (6/8)
+
+TEXT:
+"Oh yes, but that means nothing to me," said Eglamore. "At court you are the master. At court I have seen mothers lift the veil from their daughters' faces because you happened to be passing, and their smiles were more horrible than the face of a devil. But here in these woods, Your Highness, I see only the woman I love and the man who has insulted her."
+
+"This is very fine comedy," said the Duke. "So the whole world has changed, and the man who used to find women for me has turned into a great hero? These are grand words, Eglamore, but what will you do to support them?"
+
+"I will kill you, Your Highness."
+
+"So!" said the Duke. "The comedy gets more interesting." He drew his sword with a wide, showy movement and with real energy. He was a drunkard, ruined by pleasure and mad with power, but his family had always enjoyed danger. "Luckily a sword is part of your disguise, so let us amuse ourselves. Killing is always fun. And if by any chance you kill me, I shall at least be free of one unbearable thing: knowing that tomorrow will be just like today." The Duke stepped down cheerfully onto the level road and raised his sword, ready to fight.
+
+Then both men silently went to work. Both were strangely calm, as if they had some more important matter to settle later. The two swords clashed and were still for a moment. Then they moved so quickly that the eye saw only a confused flash of silver, for the sun was high and the men's shadows were short beneath them. Then Eglamore struck out fiercely. As he did so, he stepped on the edge of a puddle and fell shamefully on his face. The Duke had blocked the blow skillfully, and Eglamore's sword flew ten feet away. Eglamore lay there, and Alessandro could have killed him.
+
+"Well, well!" the Duke cried impatiently. "Must I wait forever? You were a little quicker to obey my wishes yesterday. Get up, you muddy fool, and let us at least pretend to have some skill in killing each other."
+
+Eglamore rose. Sobbing, he seized his sword and rushed at the Duke, in an agony of shame and anger. Now he attacked like a mad animal. He did not try to defend himself at all, and wanted only to kill. Twice the Duke wounded him, but it was Alessandro who moved backward. He calmly slowed this savage attack, but he had no power to stop it. Then Eglamore drove his sword through the Duke's chest, and gave a choked, growling cry as Alessandro fell. He pulled his sword free and held it by the blade, so that he could stab the Duke again and again. He meant to cut that hateful body to pieces and destroy that proud, evil face, but Graciosa caught the handle of his weapon.
+
+The girl was breathing hard. "He gave you your life," she said.
+
+Eglamore looked up. She was leaning on his shoulder now, and her face brushed against his as he knelt over the unconscious Duke. At her dear touch, Eglamore found that all his rage had left him.
+
+"Madonna," he said calmly, "the Duke is not dead yet. It is impossible to let him live. You may think that he spoke only of a passing wish just now. I think so too, but I know the man. I know that all this madman's wishes are cruel and that nothing can stop them. If Duke Alessandro lives, opposition will only make him hungrier. In fact, he finds no pleasure exciting enough unless God has forbidden it. If he lives, he will make you his toy, and a little later his broken, dirty toy, which he has thrown away. So I must kill Duke Alessandro."
+
+She moved away from him, and he too got to his feet.
+
+"And afterward," she said quietly, "afterward you must die just as Tebaldeo died."
+
+"That is the law, madonna. But whether Alessandro goes to hell today or later, I am a lost man."
+
+"Oh, that is very true," she said. "A moment ago you were Count Eglamore, and everyone feared you. Now no beggar in the kingdom would change places with you, for you have no friends, you are a hunted man, and a terrible death is waiting for you. But even so, you are not without money, Count Eglamore. These jewels here, which were part of your disguise, are very valuable, and there is a world outside. The border is less than two miles away. You only have to escape into the hills beyond the forest, and you need not kill Duke Alessandro. I want you to leave with hands as clean as possible."
+
+"Perhaps I might escape," he said. It seemed strange to him that she was so calm, and that his own thoughts were so peaceful. "But first the Duke must die, because I dare not leave you in his power."

@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: The Irresistible Ogle (2/6)
+
+TEXT:
+The lady in trousers walked up and down for a while, as impatient as a lion in a cage. "I see that I must explain things more fully," Miss Ogle remarked. She brushed back a loose lock of hair, a habit of hers that he knew and loved. "In any case," she continued, "you cannot reasonably deny that the world's wealth is unfairly divided?"
+
+"Madam," Mr. Sheridan replied, "as a member of Parliament, I have had to make it a rule never to understand economics. It may easily prove that you are selling your vote to the wrong side of the House, and that hurts one's conscience."
+
+"Ah, that is because you are a man. Men are not practical. None of you has ever dared to hold firmly to an opinion until he had found a fact or two to support it, like a coward. It is a pity. But it is not your fault that men are always misled by the strange idea that it is important to be reasonable. So I will not use logic and numbers. I simply inform you that I am a member of the League of Charitable Thieves."
+
+"I had not heard of this organization before," said Mr. Sheridan. He suspected that this was a very weak answer to such news.
+
+"Our aim is to help society as a whole," Miss Ogle explained. "So far, our main problems have been that people worship the right to own property, and that the police are everywhere."
+
+Then she sat down and told him how the league began. It was started by a few thoughtful people who admired the philosopher Rousseau and believed his ideas. They had decided to improve the lives of the poor. At first, Miss Ogle explained with friendly enthusiasm, they had done only small acts of theft, such as holding charity balls and asking people in person for money. Then the league had moved on to robbery on a larger scale, and she told him how it now took a share of every kind of wealth that had been gained unfairly. She amused him with her own adventures. She had separated moneylenders, thieves, bankers, lords who had inherited their titles, popular authors and other useless members of society from the money they had made in their shameful professions. She also described how, on the Tuesday before, she had robbed Sir Alexander McRae without any help. Sir Alexander had a fortune and was admired for his charity. He owed all this to a mixture of sugar, acid and other chemicals, which he had the humor to call beer. Mr. Sheridan praised this story highly.
+
+"The money we get from this work," Miss Ogle added, "is carefully used to improve the lives of poor people who deserve it. I would be happy to show you our annual report. Then you may judge for yourself how many families we have saved from deep poverty and constant drinking. Now they live in reasonable comfort, in cottages with climbing plants around the door."
+
+Mr. Sheridan replied, "I have never heard of a man in love who needed written proof before he could believe his lady. Oh, no, Esther Jane, there is no one like you! A secretary's reports are no comfort to a man like me. I gave you my heart long ago. Tonight I give you my trust as well, and I am determined to serve your cause with all my heart. So I dare to ask if I may become a member of this league, which you support and make more beautiful than words can say."
+
+Miss Ogle turned completely red, because he spoke with such passion. "But first you must prove yourself, Mr. Sheridan. I confess that I do not find you unpleasant," she hurried on, "for you are the most fascinatingly ugly man I have ever seen. I have had to discourage you only because I was always afraid of one thing. I thought that you might not consider burglary a suitable occupation for a young lady. Now everything is clear. If you happen to do something remarkable in robbing those who are criminally rich, I believe you will not have to complain of a twelfth refusal. I cannot modestly say more."
+
+He laughed. "It is a bargain. Let us agree that I take from some person property that was either stolen or not earned, worth, let us say, ten thousand pounds--" And Mr. Sheridan wrote the bet in his notebook, as carefully as he always did in such matters.
+
+She gave him her hand to show that she agreed. And he, of course, kissed it lovingly.
+
+"And now," said Mr. Sheridan, "tomorrow we will visit Bemerside and get the jewel that is going to make me the happiest of men. It will be an easy task, as Eiran is now in England, and I know most of his servants well."
+
+"I agree to your plan," she answered. "But this diamond is the prize that was given to me to win. If you help me to get it, that will not, of course, change our bargain in any way. On this point," she said, and her voice broke into laughter, "I am as headstrong as an allegory on the banks of the Nile." This was a joke from his own play, in which a lady says "allegory" when she means "alligator."

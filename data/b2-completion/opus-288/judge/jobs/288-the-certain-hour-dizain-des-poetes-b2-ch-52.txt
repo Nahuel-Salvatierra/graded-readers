@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: A Brown Woman (3/6)
+
+TEXT:
+The tiny man twisted his hands together hard. On his left hand he wore a diamond which Lord Bolingbroke had given him. The movement was so violent that the stone cut into his little finger. The finger was bleeding as Pope stepped lightly forward with a smile. A gentleman does not trouble other people by showing them his ugly wounds.
+
+"Am I disturbing you?" he asked. "Ah, well! I too have lived in Arcadia, the happy land of lovers." It was bitter to understand that he had never done so.
+
+The lovers were clearly annoyed. Yet, if somebody had to interrupt their pleasant meeting, nobody could have been more sympathetic, as they soon found.
+
+These were not complicated people, and Pope had the truth from them within ten minutes. They loved each other, but John Hughes had no money, and for this reason old Frederick Drew refused to let them marry.
+
+"And, besides, he thinks you mean to marry her!" said John Hughes.
+
+"My dear man, he forgets something, though I can forgive him," said Mr. Pope lazily. "In common sense, the most I could possibly plan would be to keep her as my mistress for a month or two. Your own case, my good fellow, is rather different. Why, it is a true romance, like the old tales of shepherds in love! Although, to be unpardonably honest, my young friends, the plot of your romance is not the most original. I think we can all guess how it will end."
+
+He went towards Sarah Drew. The weak sunlight had found the gold in her hair, and he could see it shining. "My dear," he said. His long, thin fingers touched her strong, useful hand, in a shy kind of caress. "My dear, I owe my life to you. My body is a weak, badly made thing, and one night in the open air would have brought it more peace than it has just now. Yes, you found me disabled and helpless, an ugly joke of a man beside one like Mr. Hughes here. And, for reasons which no doubt seemed good to you, you made sure that this ugly joke went on living. I am not lovable, my dear. I am only a hunchback, as you can see. An honest, pure person like you should only laugh at my hopes and my sickly dreams."
+
+The tips of his fingers touched the back of her hand again. "I think that every poet whose verses have lasted has wished, at one time or another, to exchange his certain fame for a stronger pair of shoulders. I think... I think that I often talk without much purpose," Pope said, with his sleepy half-smile. "But all the same, an honest man, as people go, must pay his fair debts."
+
+She said, "I do not understand."
+
+"I have been guilty of writing certain rhymes," Pope replied. "I had not understood until today that they are the only children I shall leave behind me. And what would you think of them, my dear, if anyone could invent a torture terrible enough to make you read them! . . . Foolish people have paid me for these rhymes. So I have enough money to buy you from your father, just as I would buy one of his young cows. Yes, at the very least I have money, and I have earned it. This afternoon I will send 500 pounds of it to your big, strong admirer. I believe his name is Hughes? That sum, I understand, will be enough to end your father's objection to your marriage with Mr. Hughes."
+
+Pope could not help admiring himself enormously. Besides, no woman is blind in such matters. Tears came into Sarah's huge brown eyes. This soft-hearted girl was not thinking of John Hughes now. Pope noticed this, and felt a very small-minded joy. "Oh, you... you are good," Sarah Drew said with difficulty.
+
+"Nobody, my dear, has ever used a word with less judgment. It is only that you have done a rather great service to the people of the future, and you deserve a reward."
+
+"Oh, and truly, truly, I was always fond of you..." The girl sobbed as she said this.
+
+No doubt she would have said more, since pity loves to talk. But Pope stopped her with a wave of his scratched hand, as if such a show of feeling were against the rules of the game.
+
+"My dear, in that you have greatly honoured me. I have only two things left to do. I must thank you for your kindness to a sickly monster. And I must ask you to forgive me for interrupting you just now, though I did not intend it. I think you would forgive any other rude insect."
+
+"Oh, but we have no words to thank you, sir!" Hughes began.
+
+"Then don't try, my good fellow. For I can promise you that making phrases is the most useless of all occupations." Then Pope bowed low, turned and walked away. Yes, he was hurt more than he could bear, and it seemed to him that he must die of it. Life was a bad joke, and Fate gave its orders like a drunken master. Well, he thought, even Fate could find little here to enjoy. It would see only the calm figure of a rather small gentleman, who hit at the grass with his stick as he walked slowly along under the darkening sky.

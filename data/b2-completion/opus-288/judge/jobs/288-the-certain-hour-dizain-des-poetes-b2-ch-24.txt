@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Balthazar's Daughter (4/8)
+
+TEXT:
+"And it was you who discovered the Marquis of Cibo's plot," she went on. "Tebaldeo was my cousin, Count Eglamore, and I loved him. We grew up together. We used to play here in these woods, and I remember how Tebaldeo once brought me down a small bird's nest from that maple tree over there. I stood just here. I was crying because I was afraid that he would fall. If he had fallen and been killed, he would have been luckier," Graciosa sighed.
+
+"They say that he plotted. I do not know. I only know what was done by your orders, Count Eglamore. My playmate Tebaldeo was tied to a cross shaped like an X, and his arms and legs were each broken in two places with an iron bar. Then your servants took Tebaldeo, still alive, and laid him on a carriage wheel that could turn. The upper edge of this wheel was cut into very fine teeth, like those of a saw, so that his pain might be complete. They tell me that Tebaldeo's poor broken legs were folded under his body, so that his heels touched the back of his head. He died very slowly like that, while the wheel turned very slowly there in the sunny marketplace. Hungry flies buzzed around him, and the shopkeepers took a holiday in order to watch Tebaldeo die. He was the same Tebaldeo who once brought me a bird's nest from that maple tree."
+
+Now Eglamore spoke. "I gave orders for the Marquis of Cibo to be executed. I did not choose the way he died. Our laws decided long ago how such a crime must be punished. Cibo plotted to kill the Duke. He confessed it."
+
+But the girl waved this aside. "And then you planned this false play. You planned to make me love you so much that I must still love you even when I knew that you were Count Eglamore. You planned to marry me in order to calm Tebaldeo's relatives and win them to your side. It was a fine, bold piece of politics, I know, to use me as a step toward your own safety. But was it fair to me?" Her voice rose a little now. She seemed to beg him to understand.
+
+"Look, Count Eglamore, I was a child only yesterday. I have never loved any man. But you have loved many women, I know, and long experience has taught you many ways to touch a woman's heart. Oh, was it fair, was it worth the trouble, to use your skill against my ignorance? Think how unhappy I would be if I loved you even now, and how I would hate myself... But I am getting angry over nothing. Nothing has happened. In idle moments I have only dreamed of a brave, handsome lover, who held his head so high that all other women envied me. And now I have woken up."
+
+Meanwhile the young man in white had listened to her quiet words with tears in his eyes. Nobody felt more quickly than he did the beauty and wonder that life produces every day, as if by accident. He pitied this betrayed child more than words can say, because she was so pretty in her sorrow.
+
+So he spoke to comfort her. "Come, Donna Graciosa, you must not be too hard on Eglamore. It is his nature to make plots, just as a spider must make her web. Believe me, it is wiser to forget the rascal until one needs him, as I do. And I think that you will have no more need to worry about Eglamore's tricks, for you are very beautiful, Graciosa."
+
+He had moved closer to the girl, and with him came a heavy, sweet smell of perfumes. His nostrils trembled, and his face had a strange, tight look, although he was smiling as if at some secret joke. Graciosa was a little frightened by his manner. It was like that of an animal secretly hunting.
+
+"Oh, do not be offended," he said, "for I have some right to say what I want in this region. By the grace of God, I am the ruler here, Graciosa. I am a neglected prince, who wondered why his chief adviser was so often away, and secretly sent spies after him. Eglamore here will tell you that this is true. Or, if you cannot believe poor Eglamore any longer, I shall have other witnesses within half an hour. Oh yes, they are to meet me here at noon, some twenty strong, short-haired killers. They will come riding on beautiful, broad horses, covered in red velvet and hung with little silver bells that ring delightfully. They will come very soon, and then we will ride back to court."
+
+Duke Alessandro touched his big painted mouth with one finger, like a strange actor playing a man who shares a secret.

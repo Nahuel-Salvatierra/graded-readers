@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: A Princess Of Grub Street (4/7)
+
+TEXT:
+"I wish that you were not so sensible," he went on, thinking of Mildred. "I wish your mother were not even more sensible. The woman is full of common sense, and she knows that nobody can argue against common ideas. I wish that quarrelling with her were not as useless as complaining to an earthquake."
+
+He lit a fresh cigar. "And so you are going to marry the Brudenel title and bank account, with Lord Brudenel himself thrown in as a little extra. And why not? The property is large. The man who comes with it truly adores you. And, most important of all, Lady John Claridge has ordered it. Every decision of yours has always been in the claws of that steel-covered crocodile who, by some miracle, is your mother. Oh, what a universe! If I had a quick temper, I would shout at it, 'Nonsense! Behave yourself!'"
+
+A man hidden in the bushes chose this moment to interrupt, with the help of a dueling pistol. Paul Vanderhoffen staggered, with a confused look on his face. His hands reached toward the sky, as if he were in pain and looking for support, and he coughed once or twice. It was rather horrible. Then he shivered as though he were very cold, and fell down in the dry road.
+
+A man came quietly toward the motionless body. His lips were gray, and he could not stop them from shaking. "So...!" said the man. He put one hand on the tutor's chest. In his left hand hung a second pistol. He had thrown away the first after firing it.
+
+"And so...!" said Paul Vanderhoffen. A short struggle followed. Then Paul Vanderhoffen was standing upright and waving the loaded pistol. "If you go on this way," he said, rather severely, "soon nobody will love you or respect you. But there was a time when you were an excellent shot, Herr Heinrich Obendorf."
+
+"I had my orders, highness," said the other, without any sign of feeling.
+
+"Oh yes, of course," Paul Vanderhoffen answered. "You had your orders... from Augustus!" He seemed to be thinking of something very far away. He smiled, with half-closed, amused eyes, just as you can still see him in Raeburn's portrait. "Strangely enough, I was remembering that elm tree just behind the Canova Pavilion, as it was twenty years ago. I managed to climb it, but Augustus could not follow me because he had such short fat little legs. He was so proud of what I had done that he insisted on telling everybody. And afterward we had oranges for lunch, I remember, and sucked the juice through bits of sugar. It is not fair. You must always remember and love the boy who played with you when you were little, even after he has become another person. Youth passes, but all its memories of unimportant things stay with you, and they are more cruel than any snake with self-respect would be. It is certainly not fair, and some serious person ought to write to his morning paper about it... I think that is why I am being a sentimental fool," Paul Vanderhoffen explained.
+
+Then he closed his teeth hard. "Go away, my man," he said. "Do not stay too near me, because there was a time when I loved your master quite as much as you do. That fact is pushing me toward something dangerous. Yes, even while I talk with you, it is tempting me to give you a lesson in shooting, my inconveniently faithful Heinrich."
+
+He shrugged. He lit a cigar, and hoped very much that nobody could see his hands shaking. Prince Fribble had been ashamed to show any sincere emotion, and Paul Vanderhoffen still had this weakness.
+
+"Oh, you Brutus! You Ravaillac! You Damiens!" he said lazily, naming three men famous for attacking their rulers. "You are a collection of every mistaken ambition! Do be a dear and go away. And if I were you, I would run as hard as I could, for it is war now, and you and I are not on the same side."
+
+About a hundred yards farther on, Paul Vanderhoffen stopped and shook his head. "Come, come! I have lost so much that I cannot afford to lose my good temper too. Fate has locked me inside this perfectly unreasonable universe. To bear that with a serious face is certainly a good thing. But to hop about in it like a canary in a cage, and never to stop being cheerful, is heroic. So let us not think about the bars, even if they are golden, but about the good things in the cage. I have a choice between becoming a dead body and becoming a prisoner. A prisoner? Ah, yes, a prisoner for life, among the dirty old superstitions that the world has thrown away."

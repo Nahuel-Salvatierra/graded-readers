@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Olivia's Pottage (1/6)
+
+TEXT:
+In May 1680, Mr. William Wycherley went into the country to marry Mistress Araminta Vining, who was famous for her fortune. He had already arranged this with her father, and he was very relieved to find that she was a good-looking girl. Because of this, she had a great many admirers, and the chief of them was young Robert Minifie of Milanor. Mr. Wycherley was known to be strict about good manners. So he politely started a quarrel with Mr. Minifie about his taste in waistcoats. A duel was politely arranged, and the two men met on the narrow beach of Teviot Bay.
+
+It was a lively fight, and it lasted for ten energetic minutes. Then Wycherley wounded Mr. Minifie lightly in the shoulder. This was just what the playwright had planned, for he had been a favourite pupil of Gerard, the fencing master. The four gentlemen parted with the greatest possible politeness, since the wounded man and the two seconds, the friends who had helped at the duel, were to go back by boat to Mr. Minifie's house at Milanor.
+
+A little later, Wycherley was walking toward Ouseley Manor and whistling a tune called "Love's a Toy". Honour was satisfied, and he was happy to think that nobody had died for it. He cared a great deal about fashion, but he had a kind heart. More than once he had killed his man in a duel and been perfectly sincere in his regret. But when he put on his coat, the black one with silver buttons, he had forgotten his sleeve links. It was twenty-four eventful hours before he understood how important this carelessness was.
+
+In the middle of Figgis Wood he met the Countess of Drogheda. She was the aunt of his future wife, a famous leader of fashion, and a woman like no other. She stopped when she saw him, laughing a little, and with one tiny hand she pretended to push back the big hunting dog that was with her.
+
+"Your humble servant, Mr. Swordsman," she said. Then she asked, with a touch of worry, "But oh! You have not hurt the boy?"
+
+"No," Wycherley answered. "After a short but brilliant fight, I made a very harmless hole in Mr. Minifie. And so I expect to be married on Thursday after all."
+
+"I declare, Cupid never gets a welcome in this coarse world!" cried Lady Drogheda. "The boy is head over heels in love with Araminta. Oh, he is like the hero of a play! And let me tell you, William, my niece does not exactly hate him either. Yet you have attacked her for a month with perfumes, scented gloves, apricot paste and all the other small weapons of courtship. My dear, was it only a month ago that we settled your future over a couple of biscuits and a bottle of Rhine wine?"
+
+She was walking beside him now, and these two elegant people moved slowly. Many trees were so huge that it took time to go around them.
+
+"It is a month and three days," Wycherley replied, "since you told me that your respected brother-in-law was ready to pay all my debts. In return, I only had to make your charming niece Mistress Wycherley. Well, he has already advanced me 1,500 pounds, and I am no longer afraid of the men who collect debts. We have done a very good piece of business. The day after tomorrow you will have fairly earned your 500 pounds for arranging the marriage. Indeed, I already begin to see you as the most desirable aunt in the universe."
+
+This was not much of an exaggeration. The forest was quiet, and no farming had touched it yet. Its great oaks were already old when King John courted Hawisa there. Through it the little widow moved like a light flame. She was dressed all in scarlet, in her usual bold style, and she carried a tall black walking stick with a gold top. The stick was taller than she was. The big dog walked lazily beside her. This Olivia was heartless, merry and selfish, and Wycherley had described her without mercy in his "Plain Dealer", but at least she was a pleasure to look at. He found her "mignonne et piquante", or small, pretty and exciting, in every detail, and he told her so.
+
+"Nonsense!" said Lady Drogheda. Then she went on, "Yes, I am a fool, of course, but I still remember Bessington, and the boy who went mad there . . ."
+
+"He had too many of those dreams 'such as the poets know when they are young'," Mr. Wycherley said, very seriously. "My dear, leave the dead in peace. When he was alive, he was a promising boy."
+
+"Oh, la, la!" she mocked him. "Well, in any case, you were the first gentleman in England to wear a neckcloth of Flanders lace."
+
+"And you were the first lady of high rank to eat cheesecakes in Spring Garden," he answered, not half so merrily. "So perhaps we have not entirely failed in life after all."
+
+Then she asked him a question that had nothing to do with this. "Do you think Esau was contented, William?"
