@@ -36,12 +36,19 @@ function longestMissingPassage(source: string, originals: string[]): number {
   let current = 0;
   let longest = 0;
   const phrases = toPhrases(source);
-  const firstCovered = phrases.findIndex((phrase) => known.has(phrase));
+  // Contents entries come back later as chapter headings; lost prose does not.
+  const lastPosition = new Map(phrases.map((phrase, i) => [phrase, i]));
+  const isRepeatedLater = (phrase: string, i: number) =>
+    lastPosition.get(phrase) !== i;
+  const firstCovered = phrases.findIndex(
+    (phrase, i) => known.has(phrase) && !isRepeatedLater(phrase, i),
+  );
   const head = phrases.slice(0, Math.max(firstCovered, 0));
   const isFrontMatter =
     /^\s*(table of )?contents[:.]?\s*$/im.test(source.slice(0, 2000)) &&
     head.some((phrase) => phrase.split(" ").includes("contents")) &&
-    head.length <= MAX_FRONT_MATTER_WORDS;
+    head.filter((phrase, i) => !isRepeatedLater(phrase, i)).length <=
+      MAX_FRONT_MATTER_WORDS;
   for (const phrase of isFrontMatter ? phrases.slice(firstCovered) : phrases) {
     current = known.has(phrase) ? 0 : current + 1;
     longest = Math.max(longest, current);
