@@ -1,0 +1,95 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VI: In Which Fix, the Detective, Betrays a Very Natural Impatience
+
+TEXT:
+This telegram about Phileas Fogg was sent in the following circumstances.
+
+The steamer Mongolia was due at Suez at eleven o'clock in the morning on Wednesday, the 9th of October. She belonged to the Peninsular and Oriental Company and was built of iron, of two thousand eight hundred tons and five hundred horsepower. The Mongolia travelled regularly between Brindisi and Bombay by the Suez Canal, and was one of the company's fastest steamers. She always made more than ten knots, or sea miles, an hour between Brindisi and Suez, and nine and a half between Suez and Bombay.
+
+Two men were walking up and down the quays, among the crowd of local people and strangers who were staying in the place. Suez had once been a scattered village, but now, thanks to the work of M. Lesseps, it was a fast-growing town. One of the men was the British consul at Suez, the official who looked after British people and business there. The English Government and the engineer Stephenson had predicted that the canal would fail. But every day, from his office window, the consul saw English ships passing on the great canal, which had made the old route from England to India, round the Cape of Good Hope, shorter by at least a half.
+
+The other man was small and thin, with a nervous, intelligent face and bright eyes under eyebrows that never stopped moving. Just now he was showing clear signs of impatience, walking nervously up and down, unable to stand still for a moment. This was Fix, one of the detectives who had been sent from England to look for the bank robber. His task was to watch closely every passenger who arrived at Suez. He had to follow anyone who seemed suspicious or who looked like the description of the criminal, which he had received two days before from police headquarters in London. The detective clearly hoped to win the splendid reward, and it was easy to understand why he waited so feverishly for the steamer Mongolia.
+
+"So you say, consul," he asked for the twentieth time, "that this steamer is never late?"
+
+"No, Mr. Fix," replied the consul. "She was reported yesterday at Port Said, and the rest of the way is nothing for such a ship. I repeat that the Mongolia has arrived earlier than the company's rules require, and has won the prize that is given for extra speed."
+
+"Does she come directly from Brindisi?"
+
+"Directly from Brindisi. She takes on the mail for India there, and she left on Saturday at five in the afternoon. Have patience, Mr. Fix; she will not be late. But really, I don't see how the description you have will help you to recognise your man, even if he is on board the Mongolia."
+
+"One feels the presence of these fellows, consul, rather than recognises them. You must have a nose for them, and that is like a sixth sense which combines hearing, seeing and smelling. I've arrested more than one of these gentlemen in my time. If my thief is on board, I promise you he'll not slip through my fingers."
+
+"I hope so, Mr. Fix, for it was a big robbery."
+
+"A magnificent robbery, consul; fifty-five thousand pounds! We don't often have such luck. Burglars are becoming so poor and small nowadays! A fellow gets hanged for a handful of shillings!"
+
+"Mr. Fix," said the consul, "I like your way of talking, and I hope you'll succeed, but I fear you will find it far from easy. Don't you see that the description you have there is remarkably like an honest man?"
+
+"Consul," said the detective, as if there could be no doubt, "great robbers always look like honest people. Fellows with the faces of criminals have only one course to take, and that is to remain honest; otherwise they would be arrested at once. The clever thing is to discover what is behind an honest face. It's no light task, I admit, but a real art."
+
+Clearly Mr. Fix had a rather high opinion of himself.
+
+Little by little the quay became livelier. Sailors of various nations, merchants, porters and fellahs, as Egyptian country workers are called, hurried here and there as if the steamer were expected at any moment. The weather was clear and slightly cold. The tall towers of the mosques rose above the houses in the pale sunlight. A long pier, some two thousand yards in length, reached out into the sea. On the Red Sea a number of fishing and coastal boats could be seen, and some of them still had the strange shape of ancient ships.
+
+As he walked through the busy crowd, Fix looked at each person with a quick, sharp glance, as was his habit.
+
+It was now half-past ten.
+
+"The steamer isn't coming!" he exclaimed, as the port clock struck.
+
+"She can't be far off now," replied his companion.
+
+"How long will she stop at Suez?"
+
+"Four hours; long enough to take in her coal. It is thirteen hundred and ten miles from Suez to Aden, at the other end of the Red Sea, and she has to take in a fresh supply."
+
+"And does she go from Suez directly to Bombay?"
+
+"Without stopping anywhere."
+
+"Good!" said Fix. "If the robber is on board, he will no doubt get off at Suez, to reach the Dutch or French colonies in Asia by some other route. He must know that he would not be safe for an hour in India, which is English soil."
+
+"Unless he is exceptionally clever," the consul objected. "An English criminal, you know, is always better hidden in London than anywhere else."
+
+This remark gave the detective something to think about, and meanwhile the consul went away to his office. Left alone, Fix was more impatient than ever, for he had a feeling that the robber was on board the Mongolia. If the man had indeed left London to reach the New World, he would naturally travel through India, as that route was less watched, and more difficult to watch, than the Atlantic. But Fix's thoughts were soon interrupted by a series of sharp whistles, which announced the arrival of the Mongolia. The porters and fellahs rushed down the quay, and a dozen boats left the shore to meet the steamer. Soon her huge body appeared, passing between the banks, and eleven o'clock struck as she dropped anchor. She brought an unusual number of passengers. Some remained on deck to look at the fine view of the town, but most of them came in the boats and landed on the quay.
+
+Fix found a good place and carefully examined each face and figure that appeared. Soon one of the passengers pushed his way energetically through the crowd of porters, who would not leave him alone. He came up to Fix and politely asked if he could point out the English consulate. At the same time he showed a passport for which he wanted a visa, the official stamp of the consul. Fix took the passport without thinking, and with a quick glance he read the description in it. He almost gave a start of surprise, for it was identical to the description of the bank robber which he had received from Scotland Yard.
+
+"Is this your passport?" he asked.
+
+"No, it's my master's."
+
+"And your master is -"
+
+"He stayed on board."
+
+"But he must go to the consul's in person, to prove who he is."
+
+"Oh, is that necessary?"
+
+"Absolutely necessary."
+
+"And where is the consulate?"
+
+"There, on the corner of the square," said Fix, pointing to a house two hundred steps away.
+
+"I'll go and fetch my master. But he won't be very pleased to be disturbed."
+
+The passenger bowed to Fix and returned to the steamer.

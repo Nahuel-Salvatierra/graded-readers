@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIX: In Which Passepartout Takes a Too Great Interest in His Master, and What Comes of It (3/3)
+
+TEXT:
+Passepartout could not speak for astonishment when Fix showed him this document, which was clearly real.
+
+"Mr. Fogg's bet," Fix went on, "is only an excuse. He has tricked you and the gentlemen of the Reform Club with it. He had a reason for wanting your innocent help."
+
+"But why?"
+
+"Listen. On the 28th of last September fifty-five thousand pounds was stolen from the Bank of England. Fortunately, we have a description of the person who did it. Here is his description. It is exactly like Mr. Phileas Fogg."
+
+"What nonsense!" cried Passepartout, striking the table with his fist. "My master is the most honourable of men!"
+
+"How can you tell? You know hardly anything about him. You became his servant on the day he left. He left with a foolish excuse, without trunks, and carrying a large sum in banknotes. And yet you dare to say that he is an honest man!"
+
+"Yes, yes," repeated the poor fellow, without thinking.
+
+"Would you like to be arrested as his partner in the crime?"
+
+This was too much for Passepartout. He held his head between his hands and did not dare to look at the detective. Phileas Fogg, who had saved Aouda, that brave and generous man, a robber! And yet how many things seemed to point to his guilt! Passepartout tried to push away the suspicions that forced themselves into his mind. He did not want to believe that his master was guilty.
+
+"Well, what do you want from me?" he said at last, with an effort.
+
+"See here," replied Fix. "I have followed Mr. Fogg to this place, but I have not yet received the warrant, the order to arrest him, which I asked London to send. You must help me to keep him here in Hong Kong-"
+
+"I! But I-"
+
+"I will share with you the two thousand pounds' reward offered by the Bank of England."
+
+"Never!" replied Passepartout. He tried to get up, but fell back, exhausted in mind and body.
+
+"Mr. Fix," he said with difficulty, "even if what you say is true, even if my master is really the robber you are looking for, which I deny, I have been, and I am, in his service. I have seen how generous and good he is, and I will never betray him, not for all the gold in the world. I come from a village where they don't eat that kind of bread!"
+
+"You refuse?"
+
+"I refuse."
+
+"Then forget that I said anything," said Fix, "and let us drink."
+
+"Yes, let us drink!"
+
+Passepartout felt the effects of the wine growing stronger and stronger. Fix had to separate him from his master at any cost, so he wanted to make him helpless. Some pipes full of opium lay on the table. Fix slipped one into Passepartout's hand. Passepartout took it, put it between his lips, lit it and smoked a little. His head, heavy from the drug, fell on the table.
+
+"At last!" said Fix, seeing that Passepartout was unconscious. "Mr. Fogg will not be told that the 'Carnatic' is leaving. And if he is, he will have to go without this cursed Frenchman!"
+
+And, after paying his bill, Fix left the tavern.

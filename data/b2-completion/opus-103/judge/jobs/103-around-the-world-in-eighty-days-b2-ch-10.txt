@@ -1,0 +1,137 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VIII: In Which Passepartout Talks Rather More, Perhaps, Than is Prudent
+
+TEXT:
+Fix soon found Passepartout again. He was walking slowly about the quay and looking around, as if he, at least, did not feel obliged to see nothing.
+
+"Well, my friend," said the detective, coming up to him, "has your passport been stamped?"
+
+"Ah, it's you, is it, monsieur?" answered Passepartout. "Thanks, yes, the passport is all right."
+
+"And you are looking about you?"
+
+"Yes, but we travel so fast that I seem to be journeying in a dream. So this is Suez?"
+
+"Yes."
+
+"In Egypt?"
+
+"Certainly, in Egypt."
+
+"And in Africa?"
+
+"In Africa."
+
+"In Africa!" repeated Passepartout. "Just think, monsieur, I had no idea that we should go farther than Paris! And all that I saw of Paris was between twenty minutes past seven and twenty minutes to nine in the morning, between the Northern and the Lyons stations, through the windows of a carriage, and in heavy rain! How I regret not seeing once more the cemetery of Père la Chaise and the circus in the Champs Elysées!"
+
+"You are in a great hurry, then?"
+
+"I am not, but my master is. By the way, I must buy some shoes and shirts. We came away without trunks, with only a travelling bag."
+
+"I will show you an excellent shop where you can get what you want."
+
+"Really, monsieur, you are very kind."
+
+And they walked off together, with Passepartout chatting all the way.
+
+"Above all," he said, "don't let me miss the steamer."
+
+"You have plenty of time; it's only twelve o'clock."
+
+Passepartout pulled out his big watch. "Twelve!" he exclaimed. "Why, it's only eight minutes to ten."
+
+"Your watch is slow."
+
+"My watch? A family watch, monsieur, which has come down from my great-grandfather! It doesn't vary five minutes in the year. It's a perfect timekeeper, you see."
+
+"I see how it is," said Fix. "You have kept London time, which is two hours behind that of Suez. You ought to set your watch at noon in each country."
+
+"I set my watch? Never!"
+
+"Well, then, it will not agree with the sun."
+
+"So much the worse for the sun, monsieur. The sun will be wrong, then!"
+
+And with a proud gesture the good fellow put the watch back in his pocket. After a few minutes' silence, Fix went on, "You left London in a hurry, then?"
+
+"I rather think so! Last Friday at eight o'clock in the evening, Monsieur Fogg came home from his club, and three-quarters of an hour afterwards we were off."
+
+"But where is your master going?"
+
+"Always straight ahead. He is going round the world."
+
+"Round the world?" cried Fix.
+
+"Yes, and in eighty days! He says it is for a bet; but, between us, I don't believe a word of it. That wouldn't be common sense. There's something else behind it."
+
+"Ah! Mr. Fogg is an unusual man, is he?"
+
+"I should say he is."
+
+"Is he rich?"
+
+"No doubt, for he is carrying an enormous sum in brand new banknotes with him. And he doesn't save his money on the way, either. He has offered a large reward to the engineer of the Mongolia if he gets us to Bombay well ahead of time."
+
+"And you have known your master a long time?"
+
+"Why, no. I entered his service the very day we left London."
+
+One can imagine the effect of these replies on the detective, who was already suspicious and excited. The hurried departure from London soon after the robbery, the large sum of money, the desire to reach distant countries, the excuse of a strange and foolish bet: all this confirmed Fix in his theory. He continued to question poor Passepartout, and learned that he really knew little or nothing of his master. Mr. Fogg lived alone in London. He was said to be rich, though no one knew where his riches came from, and his affairs and habits were a complete mystery. Fix felt sure that Phileas Fogg would not leave the ship at Suez, but was really going on to Bombay.
+
+"Is Bombay far from here?" asked Passepartout.
+
+"Pretty far. It is a ten days' voyage by sea."
+
+"And in what country is Bombay?"
+
+"India."
+
+"In Asia?"
+
+"Certainly."
+
+"Good heavens! I was going to tell you there's one thing that worries me - my burner!"
+
+"What burner?"
+
+"My gas burner, which I forgot to turn off, and which is at this moment burning at my expense. I have calculated, monsieur, that I lose two shillings every twenty-four hours, exactly sixpence more than I earn; and you will understand that the longer our journey -"
+
+Did Fix pay any attention to Passepartout's trouble about the gas? Probably not. He was not listening, but was thinking out a plan. The two men had now reached the shop. Fix advised his companion not to miss the steamer, left him to do his shopping and hurried back to the consulate. Now that he was completely convinced, Fix was quite calm again.
+
+"Consul," he said, "I no longer have any doubt. I have found my man. He pretends to be an odd fellow who is going round the world in eighty days."
+
+"Then he's a clever fellow," replied the consul, "and he plans to return to London after putting the police of the two countries off his track."
+
+"We'll see about that," said Fix.
+
+"But are you not mistaken?"
+
+"I am not mistaken."
+
+"Why was this robber so anxious to prove, by the visa, that he had passed through Suez?"
+
+"Why? I have no idea; but listen to me."
+
+In a few words he reported the most important parts of his conversation with Passepartout.
+
+"In short," said the consul, "everything seems to be against this man. And what are you going to do?"
+
+"I shall telegraph to London for a warrant, an order for his arrest, to be sent at once to Bombay. I shall follow my criminal to India on the Mongolia. And there, on English ground, I shall arrest him politely, with my warrant in my hand, and my hand on his shoulder."
+
+The detective said this in a cool, careless way. Then he left the consul and went to the telegraph office, where he sent the London police the message which we have already seen. A quarter of an hour later, Fix went on board the Mongolia with a small bag in his hand. Soon afterwards, the noble steamer was moving at full steam over the waters of the Red Sea.

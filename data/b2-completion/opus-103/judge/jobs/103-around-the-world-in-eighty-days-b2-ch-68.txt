@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XXIX: In Which Certain Incidents Are Narrated Which Are Only to Be Met with on American Railroads (3/3)
+
+TEXT:
+Aouda was brave from the first. She defended herself like a true heroine with a revolver, firing through the broken windows whenever an attacker appeared. Twenty Sioux had fallen to the ground, fatally wounded, and the wheels crushed those who fell on the rails. Several passengers, shot or stunned, lay on the seats.
+
+The struggle had lasted for ten minutes, and it had to be ended. If the train was not stopped, the Sioux would win. Fort Kearney station, where there were soldiers, was only two miles away. But once the train had passed it, the Sioux would be masters of the train as far as the next station.
+
+The conductor was fighting beside Mr. Fogg when he was shot and fell. At the same moment he cried, "Unless the train is stopped in five minutes, we are lost!"
+
+"It shall be stopped," said Phileas Fogg, preparing to rush out of the car.
+
+"Stay here, monsieur!" cried Passepartout. "I will go."
+
+Mr. Fogg had no time to stop the brave man. Passepartout opened a door without being seen by the Indians, and managed to slip under the car. The struggle continued, and the bullets flew over his head. Using his old experience as an acrobat, he made his way under the cars with amazing skill. He held on to the chains, used the brakes and the edges of the window frames to help him, and crept from one car to the next, until he reached the front of the train.
+
+There he hung by one hand between the baggage car and the tender, the wagon that carries the engine's fuel. With the other hand he undid the safety chains. But the engine was pulling so hard that he could never have unscrewed the connecting bar if a violent shock had not thrown it out. The train, now separated from the engine, was left a little behind, while the locomotive rushed forward even faster.
+
+The train kept rolling for several minutes, but the passengers worked the brakes, and at last it stopped, less than a hundred feet from Kearney station.
+
+The soldiers of the fort heard the shots and hurried up. The Sioux had not expected them, and they all ran away before the train had completely stopped.
+
+But when the passengers counted each other on the station platform, they found that several were missing. Among them was the brave Frenchman whose devotion had just saved them.

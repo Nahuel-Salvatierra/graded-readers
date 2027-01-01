@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XVI: In Which Fix Does Not Seem to Understand in the Least What is Said to Him (2/2)
+
+TEXT:
+Fix thought over these possibilities during the long hours that he spent in his cabin. He kept repeating to himself, "Now, either the warrant will be at Hong Kong, and then I shall arrest my man, or it will not be there. In that case, it is absolutely necessary this time to delay his departure. I have failed at Bombay, and I have failed at Calcutta. If I fail at Hong Kong, my good name is lost. Whatever it costs, I must succeed! But how shall I stop him from leaving, if that is the only thing left to do?"
+
+Fix decided that, if the worst happened, he would trust Passepartout with his secret and tell him what kind of man his master really was. He was very sure that Passepartout was not Fogg's partner in the crime. Once the servant knew the truth, he would be afraid of being blamed too, and would no doubt help the detective. But this method was dangerous, and it could be used only when everything else had failed. One word from Passepartout to his master would ruin everything. The detective was therefore in great difficulty. But suddenly a new idea struck him. The presence of Aouda on the "Rangoon" with Phileas Fogg gave him something new to think about.
+
+Who was this woman? What events had made her Fogg's travelling companion? They had clearly met somewhere between Bombay and Calcutta, but where? Had they met by accident, or had Fogg gone into the middle of the country on purpose to find this charming young lady? Fix was quite puzzled. He asked himself whether Fogg had secretly and wickedly run away with her. This idea took such a strong hold on his mind that he decided to make use of the supposed love affair. Whether the young woman was married or not, he could make such trouble for Mr. Fogg at Hong Kong that no amount of money would help him to escape.
+
+But could he even wait until they reached Hong Kong? Fogg had a terrible habit of jumping from one boat to another. Before anything could be done, he might already be on his way to Yokohama.
+
+Fix decided that he must warn the English authorities and send news of the "Rangoon" before she arrived. This was easy to do, since the steamer stopped at Singapore, which had a telegraph line to Hong Kong. He also decided to question Passepartout before he did anything more definite. It would not be difficult to make him talk. As there was no time to lose, Fix prepared to show himself.
+
+It was now the 30th of October, and the "Rangoon" was due at Singapore on the following day.
+
+Fix left his cabin and went on deck. Passepartout was walking up and down in the front part of the steamer. The detective hurried towards him, looking extremely surprised, and exclaimed, "You here, on the 'Rangoon'?"
+
+"What, Monsieur Fix, are you on board?" replied Passepartout, who was really astonished to recognise his friend from the "Mongolia". "Why, I left you at Bombay, and here you are, on the way to Hong Kong! Are you going round the world too?"
+
+"No, no," replied Fix. "I shall stop at Hong Kong, at least for some days."
+
+"Hum!" said Passepartout, who seemed puzzled for a moment. "But why haven't I seen you on board since we left Calcutta?"
+
+"Oh, I was a little seasick, and I've been staying in bed. The Gulf of Bengal does not suit me as well as the Indian Ocean. And how is Mr. Fogg?"
+
+"As well and as punctual as ever, not a day late! But, Monsieur Fix, you don't know that we have a young lady with us."
+
+"A young lady?" replied the detective, who did not seem to understand what was said.
+
+Passepartout then told him Aouda's story. He described the affair at the Bombay temple, the purchase of the elephant for two thousand pounds, and the rescue. He also told him about the arrest, the sentence of the Calcutta court, and how he and Mr. Fogg had been set free on bail, that is, after leaving money with the court. Fix knew all about these last events, but he seemed to know nothing of anything that Passepartout told him. Passepartout was delighted to find such an interested listener.
+
+"But does your master intend to take this young woman to Europe?"
+
+"Not at all. We are simply going to put her under the protection of one of her relatives, a rich merchant at Hong Kong."
+
+"Nothing to be done there," said Fix to himself, hiding his disappointment. "A glass of gin, Mr. Passepartout?"
+
+"Gladly, Monsieur Fix. We must at least have a friendly glass on board the 'Rangoon'."

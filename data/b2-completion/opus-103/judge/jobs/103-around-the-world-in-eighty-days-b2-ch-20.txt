@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XII: In Which Phileas Fogg and His Companions Venture Across the Indian Forests, and What Ensued (2/3)
+
+TEXT:
+They continued the journey at six in the morning; the guide hoped to reach Allahabad by evening. In that case, Mr. Fogg would lose only a part of the forty-eight hours saved since the beginning of the tour. Kiouni set off again at his fast pace and soon came down the lower slopes of the Vindhias. Towards noon they passed by the village of Kallenger, on the Cani, one of the branches of the Ganges. The guide avoided places where people lived, for he thought it safer to keep to the open country at the edge of the great river's basin. Allahabad was now only twelve miles to the north-east. They stopped under a group of banana trees and ate plenty of the fruit, which is as healthy as bread and as rich as cream.
+
+At two o'clock the guide entered a thick forest which stretched for several miles, as he preferred to travel under the cover of the trees. They had not yet had any unpleasant meetings, and the journey seemed about to end successfully, when the elephant became restless and suddenly stopped.
+
+It was then four o'clock.
+
+"What's the matter?" asked Sir Francis, putting out his head.
+
+"I don't know, officer," replied the Parsee, listening carefully to a confused murmur which came through the thick branches.
+
+The murmur soon became clearer. Now it seemed like a distant concert of human voices accompanied by brass instruments. Passepartout was all eyes and ears. Mr. Fogg waited patiently without a word. The Parsee jumped to the ground, tied the elephant to a tree, and disappeared into the bushes. He soon returned, saying:
+
+"A procession of Brahmins, Hindu priests, is coming this way. We must prevent them from seeing us, if possible."
+
+The guide untied the elephant and led him into the thick bushes, asking the travellers not to move. He was ready to climb onto the animal at once if they had to escape. But he clearly thought that the procession would pass without noticing them among the thick leaves, which hid them completely.
+
+The harsh sound of the voices and instruments came nearer, and now slow, low songs mixed with the noise of the tambourines and cymbals. The head of the procession soon appeared beneath the trees, a hundred paces away. Through the branches the travellers could easily see its strange figures. First came the priests, with tall hats on their heads and long lace robes. Around them were men, women and children, who sang a kind of sad psalm, interrupted at regular intervals by the tambourines and cymbals. Behind them came a car with large wheels, whose spokes were shaped like snakes twisted together. It was pulled by four richly decorated oxen. On the car stood a hideous statue with four arms. Its body was coloured a dull red, and it had wild eyes, untidy hair, a tongue hanging out, and lips coloured with betel juice. It stood on the figure of a giant who was lying down and had no head.
+
+Sir Francis recognised the statue and whispered, "The goddess Kali, the goddess of love and death."
+
+"Of death, perhaps," Passepartout murmured back, "but of love? That ugly old hag? Never!"
+
+The Parsee made a sign to keep silent.
+
+A group of old fakirs, or holy men, were jumping about wildly and noisily around the statue. They were painted with yellow-brown stripes and covered with cuts from which their blood fell drop by drop. They were the kind of stupid fanatics who, in the great Indian ceremonies, still throw themselves under the wheels of the holy car of Juggernaut. Some Brahmins followed, dressed in rich Oriental clothes and leading a woman who almost fell at every step. This woman was young, and as fair as a European. Her head and neck, shoulders, ears, arms, hands and toes were loaded with jewels, bracelets, earrings and rings. A tunic with a gold edge, covered with a light muslin robe, showed the shape of her body.
+
+The guards who followed the young woman were in violent contrast to her. They had bare swords at their waists and long decorated pistols, and they carried a dead body on a palanquin, a kind of covered bed. It was the body of an old man, dressed in the splendid clothes of a rajah, an Indian prince. As in life, he wore a turban covered with pearls, a robe of silk and gold, a cashmere scarf with diamonds sewn on it, and the magnificent weapons of a Hindu prince. Next came the musicians and a last group of dancing fakirs, whose cries were sometimes louder than the instruments. These closed the procession.
+
+Sir Francis watched the procession with a sad face. Then he turned to the guide and gave the Indian name of the ceremony: "A suttee."
+
+The Parsee nodded, and put his finger to his lips. The procession slowly moved along under the trees, and soon the last people disappeared into the depths of the wood. Little by little the songs died away. From time to time cries were heard in the distance, until at last all was silent again.

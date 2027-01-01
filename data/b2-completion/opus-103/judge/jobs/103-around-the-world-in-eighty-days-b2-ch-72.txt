@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XXXI: In Which Fix, the Detective, Considerably Furthers the Interests of Phileas Fogg (1/3)
+
+TEXT:
+Phileas Fogg was now twenty hours behind time. Passepartout, who had caused this delay without wishing to, was in despair. He had ruined his master!
+
+At this moment the detective came up to Mr. Fogg, looked him straight in the face and said:
+
+"Seriously, sir, are you in a great hurry?"
+
+"Quite seriously."
+
+"I have a reason for asking," Fix went on. "Is it absolutely necessary for you to be in New York on the 11th, before nine o'clock in the evening, when the steamer leaves for Liverpool?"
+
+"It is absolutely necessary."
+
+"And if these Indians had not interrupted your journey, you would have reached New York on the morning of the 11th?"
+
+"Yes, with eleven hours to spare before the steamer left."
+
+"Good! So you are twenty hours behind. Twelve from twenty leaves eight. You must win back eight hours. Do you wish to try?"
+
+"On foot?" asked Mr. Fogg.
+
+"No, on a sledge," replied Fix. "On a sledge with sails. A man has suggested this to me."
+
+A sledge is a vehicle that slides over snow. The man was the one who had spoken to Fix during the night, and whose offer Fix had refused.
+
+Phileas Fogg did not reply at once. But Fix pointed out the man, who was walking up and down in front of the station, and Mr. Fogg went up to him. A moment later, Mr. Fogg and the American, whose name was Mudge, entered a hut built just below the fort.
+
+There Mr. Fogg examined a curious vehicle. It was a kind of frame on two long beams, which were raised a little in front like the runners of a sledge. It had room for five or six people. A high mast, fixed firmly with metal ropes, carried a large main sail. An iron cable from the mast held a second, smaller sail in front, called a jib. At the back, a sort of rudder was used to steer. It was, in short, a sledge with the sails of a small ship. In winter, when snow blocks the trains, these sledges travel extremely fast across the frozen plains from one station to another. They carry more sails than a fast sailing boat. With the wind behind them, they slide over the prairies as fast as the express trains, if not faster.
+
+Mr. Fogg quickly made an agreement with the owner of this land ship. The wind was good: it was strong and blew from the west. The snow had become hard, and Mudge was very confident that he could take Mr. Fogg to Omaha in a few hours. From there, trains often ran east to Chicago and New York. It was not impossible to make up the lost time, and such a chance could not be refused.
+
+Mr. Fogg did not want Aouda to suffer the discomfort of travelling in the open air. He suggested leaving her with Passepartout at Fort Kearney. The servant would then bring her to Europe by a better route and in better conditions. But Aouda refused to be separated from Mr. Fogg. Passepartout was delighted with her decision, for nothing could persuade him to leave his master while Fix was with him.
+
+It would be difficult to guess the detective's thoughts. Had Phileas Fogg's return made him less certain? Or did he still think that Fogg was a very clever criminal, who would believe himself completely safe in England once his journey round the world was over? Perhaps Fix's opinion of Phileas Fogg had changed a little. But he was still determined to do his duty, and to bring the whole party back to England as quickly as possible.
+
+At eight o'clock the sledge was ready to start. The passengers took their places on it and wrapped themselves tightly in their travelling cloaks. The two great sails were raised, and the wind pushed the sledge over the hard snow at forty miles an hour.
+
+In a straight line, the distance between Fort Kearney and Omaha is at most two hundred miles. If the wind stayed the same, they could cover it in five hours. If there was no accident, the sledge might reach Omaha by one o'clock.
+
+What a journey! The travellers sat pressed close together. They could not speak because of the cold, which their great speed made even worse. The sledge moved as lightly as a boat over the waves. When the wind blew low over the ground, the sails seemed to lift the sledge into the air. Mudge, at the rudder, kept a straight line, and with a turn of his hand he corrected the vehicle whenever it began to swing to one side. All the sails were up, and the jib was placed so that it did not keep the wind from the main sail. Another mast was raised, and a second jib added its force to the other sails. The speed could not be measured exactly, but the sledge was certainly going at no less than forty miles an hour.
+
+"If nothing breaks," said Mudge, "we shall get there!"
+
+Mudge had a good reason to reach Omaha within the agreed time, because Mr. Fogg had offered him a generous reward.

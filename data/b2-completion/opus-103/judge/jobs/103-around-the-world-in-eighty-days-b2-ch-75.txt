@@ -1,0 +1,119 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XXXII: In Which Phileas Fogg Engages in a Direct Struggle with Bad Fortune
+
+TEXT:
+When the "China" left, she seemed to have carried away Phileas Fogg's last hope. None of the other steamers could help his plans. The "Pereire", of the French Transatlantic Company, whose excellent ships are as fast and comfortable as any, did not leave until the 14th. The Hamburg boats did not go directly to Liverpool or London, but to Havre, in France. The extra trip from Havre to Southampton would make Phileas Fogg's last efforts useless. The Inman steamer did not leave until the next day, and could not cross the Atlantic in time to save the bet.
+
+Mr. Fogg learned all this from his "Bradshaw", a travel guide which gave him the daily movements of the Atlantic steamers.
+
+Passepartout was crushed. To lose the boat by three-quarters of an hour was more than he could bear. It was his fault, for instead of helping his master, he had never stopped putting difficulties in his way! He remembered all the events of the journey, and he counted the money wasted because of him alone. He thought that the huge bet, added to the heavy costs of this useless journey, would completely ruin Mr. Fogg, and he blamed himself bitterly. Mr. Fogg, however, did not blame him. As they left the Cunard pier, he only said, "We will decide tomorrow what is best. Come."
+
+The party crossed the Hudson in the Jersey City ferry, and drove in a carriage to the St. Nicholas Hotel, on Broadway. They took rooms, and the night passed. It was short for Phileas Fogg, who slept deeply, but very long for Aouda and the others, who were too worried to rest.
+
+The next day was the 12th of December. From seven in the morning of the 12th to a quarter to nine in the evening of the 21st there were nine days, thirteen hours and forty-five minutes. If Phileas Fogg had left in the "China", one of the fastest steamers on the Atlantic, he would have reached Liverpool, and then London, within the agreed time.
+
+Mr. Fogg left the hotel alone. He told Passepartout to wait for his return, and to tell Aouda to be ready to leave at any moment. He went to the banks of the Hudson and looked among the ships in the river for any that were about to leave. Several had raised their departure signals and were preparing to go to sea on the morning tide. In this huge and excellent port, there is not one day in a hundred when ships do not set out for every part of the world. But most of them were sailing ships, which, of course, were of no use to Phileas Fogg.
+
+He seemed about to give up all hope when he noticed a trading ship at the Battery, two hundred metres away at most. She was well shaped and was driven by a propeller, and the smoke from her funnel showed that she was getting ready to leave.
+
+Phileas Fogg called a boat, got into it, and soon found himself on board the "Henrietta", which had an iron body and wooden upper parts. He went up on deck and asked for the captain, who came at once. He was a man of fifty, a kind of old sea-wolf, with big eyes, skin the colour of old copper, red hair, a thick neck and a voice like a growl.
+
+"The captain?" asked Mr. Fogg.
+
+"I am the captain."
+
+"I am Phileas Fogg, of London."
+
+"And I am Andrew Speedy, of Cardiff."
+
+"You are going to put to sea?"
+
+"In an hour."
+
+"You are going to ..."
+
+"Bordeaux."
+
+"And your cargo?"
+
+"No cargo. Only weight to keep the ship steady."
+
+"Have you any passengers?"
+
+"No passengers. I never have passengers. They get in the way too much."
+
+"Is your ship a fast one?"
+
+"Between eleven and twelve knots. The 'Henrietta' is well known."
+
+"Will you carry me and three other persons to Liverpool?"
+
+"To Liverpool? Why not to China?"
+
+"I said Liverpool."
+
+"No!"
+
+"No?"
+
+"No. I am leaving for Bordeaux, and I shall go to Bordeaux."
+
+"Does money make no difference?"
+
+"None."
+
+The captain spoke in a tone that allowed no argument.
+
+"But the owners of the 'Henrietta' ..." Phileas Fogg went on.
+
+"I am the owner," replied the captain. "The ship belongs to me."
+
+"I will hire it from you."
+
+"No."
+
+"I will buy it from you."
+
+"No."
+
+Phileas Fogg did not show the least disappointment, but the situation was serious. New York was not like Hong Kong, and the captain of the "Henrietta" was not like the captain of the "Tankadere". Until now money had removed every difficulty. This time money failed.
+
+Still, they had to find some way to cross the Atlantic by boat, unless they went by balloon, which would have been risky, and was not possible anyway. It seemed that Phileas Fogg had an idea, for he said to the captain, "Well, will you carry me to Bordeaux?"
+
+"No, not even if you paid me two hundred dollars."
+
+"I offer you two thousand."
+
+"Each?"
+
+"Each."
+
+"And there are four of you?"
+
+"Four."
+
+Captain Speedy began to scratch his head. He could earn eight thousand dollars without changing his route. For that, it was well worth forgetting his dislike of all passengers. Besides, passengers at two thousand dollars are no longer passengers, but valuable goods. "I start at nine o'clock," said Captain Speedy simply. "Are you and your party ready?"
+
+"We will be on board at nine o'clock," replied Mr. Fogg, just as simply.
+
+It was half past eight. Mr. Fogg left the "Henrietta", jumped into a cab, hurried to the St. Nicholas, and came back with Aouda, Passepartout and even Fix, who never left them. He did all this quickly, with the calm that never failed him. They were on board when the "Henrietta" got ready to leave.
+
+When Passepartout heard what this last voyage was going to cost, he let out a long "Oh!" that ran through every note of his voice.
+
+As for Fix, he said to himself that the Bank of England would certainly not get much of its money back from this affair. Even if Mr. Fogg did not throw some handfuls of banknotes into the sea, more than seven thousand pounds would have been spent by the time they reached England!

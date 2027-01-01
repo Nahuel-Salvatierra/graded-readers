@@ -1,0 +1,97 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter III: In Which a Conversation Takes Place Which Seems Likely to Cost Phileas Fogg Dear (2/3)
+
+TEXT:
+There were real reasons for supposing, as the Daily Telegraph said, that the thief did not belong to a professional gang. On the day of the robbery a well-dressed gentleman, with polite manners and the look of a rich man, had been seen walking up and down in the paying room where the crime took place. A description of him was easily obtained and sent to the detectives. Some hopeful people, and Ralph was one of them, believed that he might still be caught. The newspapers and clubs were full of the affair, and everywhere people were discussing the chances of success. The Reform Club was especially excited, because several of its members were Bank officials.
+
+Ralph would not admit that the work of the detectives was likely to be useless, for he thought that the reward would make them much keener and more active. But Stuart was far from sharing this confidence. They continued to argue about the matter as they sat down at the whist table. Stuart and Flanagan played together, while Phileas Fogg had Fallentin for his partner. While they played, the conversation stopped, but between the rubbers, as sets of games are called in whist, it began again.
+
+"I still say," said Stuart, "that the chances are in favour of the thief, who must be a clever fellow."
+
+"Well, but where can he run to?" asked Ralph. "No country is safe for him."
+
+"Nonsense!"
+
+"Where could he go, then?"
+
+"Oh, I don't know that. The world is big enough."
+
+"It was once," said Phileas Fogg in a low voice. "Cut the cards, sir," he added, handing them to Thomas Flanagan.
+
+The discussion stopped during the rubber, and afterwards Stuart took it up again.
+
+"What do you mean by 'once'? Has the world grown smaller?"
+
+"Certainly," replied Ralph. "I agree with Mr. Fogg. The world has grown smaller, since a man can now go round it ten times more quickly than a hundred years ago. And that is why the search for this thief will be more likely to succeed."
+
+"And also why the thief can get away more easily."
+
+"Be so good as to play, Mr. Stuart," said Phileas Fogg.
+
+But Stuart was not convinced, and when the hand was finished, he said eagerly, "You have a strange way, Ralph, of proving that the world has grown smaller. So, because you can go round it in three months -"
+
+"In eighty days," interrupted Phileas Fogg.
+
+"That is true, gentlemen," added John Sullivan. "Only eighty days, now that the section between Rothal and Allahabad, on the Great Indian Peninsula Railway, has been opened. Here is the calculation made by the Daily Telegraph. From London to Suez, by Mont Cenis and Brindisi, by rail and steamboat, 7 days. From Suez to Bombay, by steamer, 13 days. From Bombay to Calcutta, by rail, 3 days. From Calcutta to Hong Kong, by steamer, 13 days. From Hong Kong to Yokohama, in Japan, by steamer, 6 days. From Yokohama to San Francisco, by steamer, 22 days. From San Francisco to New York, by rail, 7 days. From New York to London, by steamer and rail, 9 days. Total, 80 days."
+
+"Yes, in eighty days!" exclaimed Stuart, who was so excited that he dealt the cards wrongly. "But that doesn't take into account bad weather, winds against you, shipwrecks, railway accidents, and so on."
+
+"All included," answered Phileas Fogg, who continued to play in spite of the discussion.
+
+"But suppose the Hindus or the Indians pull up the rails," replied Stuart. "Suppose they stop the trains, rob the luggage vans and scalp the passengers!"
+
+"All included," Fogg repeated calmly. Then he threw down his cards and added, "Two trumps."
+
+It was Stuart's turn to deal. He gathered up the cards and went on, "You are right in theory, Mr. Fogg, but in practice -"
+
+"In practice also, Mr. Stuart."
+
+"I'd like to see you do it in eighty days."
+
+"It depends on you. Shall we go?"
+
+"Heaven save me from that! But I would bet four thousand pounds that such a journey, made under these conditions, is impossible."
+
+"On the contrary, it is quite possible," replied Mr. Fogg.
+
+"Well, make it, then!"
+
+"The journey round the world in eighty days?"
+
+"Yes."
+
+"I should like nothing better."
+
+"When?"
+
+"At once. Only I warn you that I shall do it at your expense."
+
+"It's absurd!" cried Stuart, who was beginning to be annoyed because his friend would not give way. "Come, let's go on with the game."
+
+"Deal again, then," said Phileas Fogg. "The cards were dealt wrongly."
+
+Stuart picked up the cards with a nervous hand, then suddenly put them down again.
+
+"Well, Mr. Fogg," he said, "it shall be so. I will bet the four thousand on it."
+
+"Calm yourself, my dear Stuart," said Fallentin. "It's only a joke."
+
+"When I say I'll bet," replied Stuart, "I mean it."
+
+"All right," said Mr. Fogg. Then he turned to the others and continued, "I have twenty thousand pounds at Baring's bank, which I will willingly risk on it."

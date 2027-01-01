@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XXII: In Which Passepartout Finds Out That, Even at the Antipodes, It is Convenient to Have Some Money in One’s Pocket (1/3)
+
+TEXT:
+The "Carnatic" left Hong Kong at half-past six on the 7th of November and sailed at full steam towards Japan. She carried a large cargo and many passengers. However, two cabins at the back were empty. They were the ones that Phileas Fogg had reserved.
+
+The next day a passenger came out of the second-class cabin and made his way to a seat on deck. His eyes were dull, his hair was untidy, and he could hardly walk straight.
+
+It was Passepartout, and this is what had happened to him. Shortly after Fix left the opium house, two waiters had lifted the unconscious Passepartout and carried him to the bed kept for the smokers. Three hours later the poor man woke up, for one fixed idea had followed him even in his dreams. He fought against the effects of the drug. The thought of a duty he had not done shook him out of his heavy sleep, and he hurried from that house of drunkenness. He held himself up against the walls, fell down and got up again, and a kind of instinct kept pushing him forward. All the time he cried, "The 'Carnatic'! The 'Carnatic'!"
+
+The steamer lay beside the quay, blowing out steam and ready to start. Passepartout had only a few steps to go. He rushed across the narrow bridge to the ship and fell unconscious on the deck, just as the "Carnatic" was moving off. Several sailors, who were clearly used to this sort of scene, carried the poor Frenchman down into the second-class cabin. Passepartout did not wake until they were one hundred and fifty miles away from China. So the next morning he found himself on the deck of the "Carnatic," eagerly breathing in the fresh sea breeze. The pure air cleared his head. It was difficult to collect his thoughts, but at last he remembered the events of the evening before, the secret that Fix had told him, and the opium house.
+
+"It is clear," he said to himself, "that I have been terribly drunk! What will Mr. Fogg say? At least I have not missed the steamer, which is the most important thing."
+
+Then he thought of Fix. "As for that rascal, I hope we are well rid of him, and that he has not dared to follow us on board the 'Carnatic,' as he suggested. A detective following Mr. Fogg, who is accused of robbing the Bank of England! Nonsense! Mr. Fogg is no more a robber than I am a murderer."
+
+Should he tell his master what part the detective was really playing? Would it not be better to wait until Mr. Fogg was back in London? Then he could tell him that a London police agent had followed him round the world, and they could have a good laugh about it. No doubt; at least, it was worth considering. First he must find Mr. Fogg and apologise for his strange behaviour.
+
+Passepartout got up and walked to the back of the deck, as well as he could on the rolling ship. He saw neither his master nor Aouda. "Good!" he said quietly. "Aouda has not got up yet, and Mr. Fogg has probably found some partners for whist," which was his master's favourite card game.
+
+He went down to the saloon, the large room for passengers. Mr. Fogg was not there. However, Passepartout only had to ask the purser, the officer in charge of passengers, for the number of his master's cabin. The purser replied that he did not know any passenger by the name of Fogg.
+
+"I beg your pardon," Passepartout insisted. "He is a tall gentleman, quiet and not very talkative, and he has with him a young lady—"
+
+"There is no young lady on board," interrupted the purser. "Here is a list of the passengers. You may see for yourself."
+
+Passepartout looked through the list, but his master's name was not on it. Suddenly an idea struck him.
+
+"Ah! Am I on the 'Carnatic'?"
+
+"Yes."
+
+"On the way to Yokohama?"
+
+"Certainly."
+
+For a moment Passepartout had feared that he was on the wrong boat. But though he really was on the "Carnatic," his master was not there.
+
+He fell onto a seat in complete shock. Now he understood everything. He remembered that the sailing time had been changed. He should have told his master, and he had not done so. It was his fault, then, that Mr. Fogg and Aouda had missed the steamer. Yes, but it was even more the fault of the traitor who had tricked him into getting drunk! Fix had wanted to separate him from his master and keep Mr. Fogg at Hong Kong. Now Passepartout saw the detective's trick. At this moment Mr. Fogg was certainly ruined, his bet was lost, and he himself was perhaps arrested and in prison! At this thought Passepartout tore his hair. Ah, if he ever got his hands on Fix, he would make him pay for it!

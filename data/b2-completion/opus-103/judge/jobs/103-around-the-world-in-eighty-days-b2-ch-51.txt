@@ -1,0 +1,33 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XXIII: In Which Passepartout’s Nose Becomes Outrageously Long (3/3)
+
+TEXT:
+He went onto the stage and took his place beside the others who were to form the base of the Car of Juggernaut. They all lay down on the floor, with their noses pointing to the ceiling. A second group of artists placed themselves on these long noses, then a third group above them, and then a fourth. Soon a human monument stood on top of the noses and reached the very roof of the theatre. The audience clapped loudly, and the orchestra was just beginning a deafening tune, when the pyramid shook and lost its balance. One of the lower noses disappeared from it, and the human monument fell to pieces like a house of cards!
+
+It was Passepartout's fault. He had left his place, jumped over the lights at the front of the stage without the help of his wings, and climbed up to the right-hand gallery. He fell at the feet of one of the spectators, crying, "Ah, my master! My master!"
+
+"You here?"
+
+"Myself."
+
+"Very well. Then let us go to the steamer, young man!"
+
+Mr. Fogg, Aouda and Passepartout went out through the entrance hall of the theatre. Outside they met the Honourable Mr. Batulcar, who was wild with anger. He demanded money for the "breaking" of the pyramid, and Phileas Fogg calmed him by giving him a handful of banknotes.
+
+At half-past six, the very hour of departure, Mr. Fogg and Aouda stepped onto the American steamer. Passepartout followed them. In his hurry, he was still wearing his wings and his nose six feet long.

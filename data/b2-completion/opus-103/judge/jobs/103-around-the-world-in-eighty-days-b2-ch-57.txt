@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XXV: In Which a Slight Glimpse is Had of San Francisco (3/3)
+
+TEXT:
+The great crowd now rushed past, after knocking Fix to the ground. He quickly got to his feet again, though his clothes were torn. Happily, he was not seriously hurt. His travelling coat was split into two unequal parts, and his trousers looked like those of certain Indians, which are easy to put on but do not fit very closely. Aouda had escaped unharmed, and only Fix carried a mark of the fight: a dark bruise.
+
+"Thanks," said Mr. Fogg to the detective, as soon as they were out of the crowd.
+
+"No thanks are necessary," replied Fix, "but let us go."
+
+"Where?"
+
+"To a tailor's shop."
+
+Such a visit was certainly needed. The clothes of both Mr. Fogg and Fix were in rags, as if they themselves had fought in the contest between Camerfield and Mandiboy. An hour later they were properly dressed again, and returned with Aouda to the International Hotel.
+
+Passepartout was waiting for his master, armed with half a dozen revolvers that could each fire six shots. When he saw Fix, he frowned. But Aouda quickly told him about their adventure, and his face became calm again. Fix was clearly no longer an enemy but an ally, and he was faithfully keeping his word.
+
+When dinner was over, the coach for the station stopped at the door to take the passengers and their luggage. As he was getting in, Mr. Fogg said to Fix, "You have not seen this Colonel Proctor again?"
+
+"No."
+
+"I will come back to America to find him," said Phileas Fogg calmly. "It would not be right for an Englishman to let himself be treated in that way without answering it."
+
+The detective smiled but did not reply. It was clear that Mr. Fogg was one of those Englishmen who do not accept duels at home, but who fight abroad when their honour is attacked.
+
+At a quarter to six the travellers reached the station and found the train ready to leave. As he was about to get on, Mr. Fogg called a porter and said to him, "My friend, was there not some trouble today in San Francisco?"
+
+"It was a political meeting, sir," replied the porter.
+
+"But I thought there was a great deal of disorder in the streets."
+
+"It was only a meeting held for an election."
+
+"The election of a commander-in-chief, no doubt?" asked Mr. Fogg.
+
+"No, sir. Of a justice of the peace, a minor local judge."
+
+Phileas Fogg got into the train, which started off at full speed.

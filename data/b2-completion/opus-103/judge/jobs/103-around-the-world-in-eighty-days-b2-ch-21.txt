@@ -1,0 +1,65 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XII: In Which Phileas Fogg and His Companions Venture Across the Indian Forests, and What Ensued (3/3)
+
+TEXT:
+Phileas Fogg had heard what Sir Francis said and, as soon as the procession had disappeared, he asked, "What is a suttee?"
+
+"A suttee," answered the general, "is a human sacrifice, but a voluntary one. The woman you have just seen will be burned tomorrow at dawn."
+
+"Oh, the villains!" cried Passepartout, who could not hide his anger.
+
+"And the dead body?" asked Mr. Fogg.
+
+"It is the body of the prince, her husband," said the guide, "an independent rajah of Bundelcund."
+
+"Is it possible," Phileas Fogg went on, without the least emotion in his voice, "that these cruel customs still exist in India, and that the English have been unable to stop them?"
+
+"These sacrifices do not happen in the larger part of India," replied Sir Francis, "but we have no power over these wild territories, and especially here in Bundelcund. In the whole district north of the Vindhias, murder and robbery never stop."
+
+"The poor woman!" exclaimed Passepartout. "To be burned alive!"
+
+"Yes," answered Sir Francis, "burned alive. And if she were not, you cannot imagine how her relatives would treat her. They would shave off her hair, give her very little rice to eat, and treat her with contempt. They would think of her as an unclean creature, and she would die in some corner like a sick dog. The thought of such a terrible life drives these poor women to the sacrifice much more than love or religious fanaticism. Sometimes, however, the sacrifice is really voluntary, and the Government has to act firmly to prevent it. Several years ago, when I was living in Bombay, a young widow asked the governor for permission to be burned with her husband's body. As you may imagine, he refused. The woman left the town, found shelter with an independent rajah, and there she carried out her plan to sacrifice herself."
+
+While Sir Francis was speaking, the guide shook his head several times. Now he said, "The sacrifice which will take place tomorrow at dawn is not a voluntary one."
+
+"How do you know?"
+
+"Everybody in Bundelcund knows about this affair."
+
+"But the unhappy woman did not seem to be resisting at all," remarked Sir Francis.
+
+"That was because they had drugged her with the smoke of hemp and opium."
+
+"But where are they taking her?"
+
+"To the temple of Pillaji, two miles from here. She will spend the night there."
+
+"And the sacrifice will take place—"
+
+"Tomorrow, at the first light of dawn."
+
+The guide now led the elephant out of the bushes and jumped onto his neck. He was just about to send Kiouni forward with a special whistle when Mr. Fogg stopped him. Turning to Sir Francis Cromarty, Mr. Fogg said, "Suppose we save this woman."
+
+"Save the woman, Mr. Fogg!"
+
+"I still have twelve hours to spare. I can use them for that."
+
+"Why, you are a man with a heart!"
+
+"Sometimes," replied Phileas Fogg quietly, "when I have the time."

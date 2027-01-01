@@ -1,0 +1,75 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XXXIII: In Which Phileas Fogg Shows Himself Equal to the Occasion (2/3)
+
+TEXT:
+Passepartout's face grew dark with the sky, and for two days the poor fellow was constantly afraid. But Phileas Fogg was a bold sailor who knew how to keep a ship moving against the sea. He stayed on his course without even reducing the steam. When the "Henrietta" could not rise over the waves, she went through them. The water covered her deck, but she passed safely. Sometimes a mountain of water lifted her stern so high that the propeller came out of the sea and turned in the air. But the ship always kept straight ahead.
+
+The wind, however, did not become as violent as they had feared. It was not one of those storms that rush on at ninety miles an hour. It stayed strong but, unhappily, it also stayed in the south-east, which made the sails useless.
+
+The 16th of December was the seventy-fifth day since Phileas Fogg had left London, and the "Henrietta" had not yet been seriously delayed. Almost half of the voyage was done, and the worst areas were behind them. In summer, success would have been nearly certain. In winter, they depended on the bad weather. Passepartout said nothing, but secretly he had hope. He comforted himself with the thought that, if the wind failed them, they could still count on the steam.
+
+On this day the engineer came on deck, went up to Mr. Fogg, and began to speak seriously with him. Without knowing why, Passepartout felt a little uneasy. Perhaps he sensed that something bad was coming. He would have given one of his ears to hear with the other what the engineer was saying. At last he managed to catch a few words, and he was sure he heard his master say, "Are you certain of what you tell me?"
+
+"Certain, sir," replied the engineer. "You must remember that, since we started, we have kept all our fires burning hot. We had enough coal to go at low steam from New York to Bordeaux, but we haven't enough to go at full steam from New York to Liverpool."
+
+"I will think about it," replied Mr. Fogg.
+
+Passepartout understood everything, and he was filled with terrible anxiety. The coal was running out! "Ah, if my master can get over that," he said to himself, "he'll be a famous man!" He could not help telling Fix what he had heard.
+
+"Then you believe that we really are going to Liverpool?"
+
+"Of course."
+
+"Ass!" replied the detective, and he shrugged his shoulders and walked away.
+
+Passepartout was about to answer this insult angrily, though he could not understand at all the reason for it. But he thought that the unlucky Fix was probably very disappointed, and that his pride was hurt, after he had so clumsily followed a false trail around the world. So he held himself back.
+
+And now what would Phileas Fogg do? It was difficult to imagine. Nevertheless, he seemed to have made a decision, for that evening he sent for the engineer and said to him, "Feed all the fires until the coal is finished."
+
+A few moments later, thick clouds of smoke poured from the funnel of the "Henrietta". The ship continued at full steam. But on the 18th, as he had predicted, the engineer announced that the coal would run out during the day.
+
+"Do not let the fires go down," replied Mr. Fogg. "Keep them burning to the last. Keep the steam at full pressure."
+
+Towards noon, when he had worked out their position, Phileas Fogg called Passepartout and ordered him to fetch Captain Speedy. It was as if the honest fellow had been told to let a tiger off its chain. He went to the raised deck at the back of the ship, saying to himself, "He will be like a madman!"
+
+A few moments later, with shouts and curses, a bomb appeared on this deck. The bomb was Captain Speedy, and it was clear that he was about to explode. "Where are we?" were the first words that his anger allowed him to say. If the poor man had had weak health, such a violent rage would have killed him.
+
+"Where are we?" he repeated, his face purple.
+
+"Seven hundred and seven miles from Liverpool," replied Mr. Fogg, perfectly calm.
+
+"Pirate!" cried Captain Speedy.
+
+"I have sent for you, sir ..."
+
+"Sea robber!"
+
+"... sir," continued Mr. Fogg, "to ask you to sell me your ship."
+
+"No! By all the devils, no!"
+
+"But I shall be obliged to burn her."
+
+"Burn the 'Henrietta'!"
+
+"Yes, at least the upper part of her. The coal has run out."
+
+"Burn my ship!" cried Captain Speedy, who could hardly say the words. "A ship worth fifty thousand dollars!"
+
+"Here are sixty thousand," replied Phileas Fogg, and he handed the captain a roll of banknotes. This had an enormous effect on Andrew Speedy. An American can hardly stay calm at the sight of sixty thousand dollars. In a moment the captain forgot his anger, his time as a prisoner, and all his complaints against his passenger. The "Henrietta" was twenty years old, so this was an excellent bargain. The bomb would not go off after all. Mr. Fogg had taken away the match.

@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIV: In Which Phileas Fogg Descends the Whole Length of the Beautiful Valley of the Ganges Without Ever Thinking of Seeing It (2/3)
+
+TEXT:
+The train was about to leave Allahabad, and Mr. Fogg paid the guide the price agreed for his service, and not a farthing, the smallest coin, more. This astonished Passepartout, who remembered all that his master owed to the guide's devotion. The guide had, indeed, risked his life in the adventure at Pillaji, and if the Indians caught him later, he would find it difficult to escape their revenge. There was also the question of Kiouni. What should be done with the elephant, which had cost so much? Phileas Fogg had already decided this.
+
+"Parsee," he said to the guide, "you have been useful and devoted. I have paid for your service, but not for your devotion. Would you like to have this elephant? He is yours."
+
+The guide's eyes shone.
+
+"Your honour is giving me a fortune!" he cried.
+
+"Take him, guide," answered Mr. Fogg, "and I shall still be in your debt."
+
+"Good!" exclaimed Passepartout. "Take him, friend. Kiouni is a brave and faithful animal." And, going up to the elephant, he gave him several pieces of sugar, saying, "Here, Kiouni, here, here."
+
+The elephant made a low sound of satisfaction, put his trunk around Passepartout's waist, and lifted him as high as his head. Passepartout was not at all afraid. He stroked the animal, which put him gently back on the ground.
+
+Soon after, Phileas Fogg, Sir Francis Cromarty and Passepartout were sitting in a carriage with Aouda, who had the best seat, and were rushing at full speed towards Benares. It was a journey of eighty miles, and it took two hours. On the way, the young woman became fully conscious again. How astonished she was to find herself in this railway carriage, dressed in European clothes, and with travellers who were complete strangers to her! Her companions first gave her a little alcohol to help her recover. Then Sir Francis told her what had happened. He spoke much of the courage of Phileas Fogg, who had not hesitated to risk his life to save her, and described the happy end of the adventure, the result of Passepartout's bold idea. Mr. Fogg said nothing, while Passepartout, embarrassed, kept repeating that "it wasn't worth telling."
+
+Aouda thanked the men who had saved her with deep feeling, more with tears than with words. Her fine eyes expressed her gratitude better than her lips. Then her thoughts went back to the scene of the sacrifice. She remembered the dangers which still threatened her, and trembled with terror.
+
+Phileas Fogg understood what was passing in Aouda's mind. To calm her fears, he offered to take her to Hong Kong, where she could stay safely until the affair was forgotten. She accepted this offer eagerly and gratefully. She had, it seems, a Parsee relation who was one of the principal merchants of Hong Kong, which is a completely English city, though it is on an island on the Chinese coast.
+
+At half-past twelve the train stopped at Benares. According to the Brahmin legends, this city is built on the site of the ancient Casi, which, like Mahomet's tomb, once hung between heaven and earth. But the Benares of today, which experts on the East call the Athens of India, stands quite unpoetically on the solid ground. As the train entered it, Passepartout caught sight of its brick houses and clay huts, which gave the place a sad and empty look.
+
+Benares was the end of Sir Francis Cromarty's journey, as the troops he was joining were camped some miles north of the city. He said goodbye to Phileas Fogg and wished him every success. He also hoped that Mr. Fogg would come that way again in a less original but more profitable manner. Mr. Fogg shook his hand lightly. Aouda, who did not forget what she owed to Sir Francis, showed more warmth when she said goodbye. As for Passepartout, he received a hearty handshake from the brave general.
+
+After Benares, the railway followed the valley of the Ganges for a while. Through the windows of their carriage the travellers caught sight of the varied landscape of Behar: its green mountains, its fields of barley, wheat and corn, its jungles full of green alligators, its neat villages, and its forests, which were still thick with leaves. Elephants were bathing in the waters of the sacred river. Although it was late in the year and the air was cold, groups of Indians were also solemnly washing themselves there, as their religion required. These were passionate Brahmins, the bitterest enemies of Buddhism. Their gods are Vishnu, the god of the sun; Shiva, who represents the forces of nature; and Brahma, the supreme ruler of priests and lawmakers. What would these gods think of India today, when it has become so English? Steamers whistle and rush along the Ganges, frightening the gulls on its surface, the turtles on its banks, and the believers who live beside it.

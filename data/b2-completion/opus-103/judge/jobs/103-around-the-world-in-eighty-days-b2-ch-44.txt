@@ -1,0 +1,65 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XXI: In Which the Master of the “Tankadere” Runs Great Risk of Losing a Reward of Two Hundred Pounds (2/3)
+
+TEXT:
+Towards noon the breeze became a little weaker and began to blow from the south-west. The pilot put up his poles, but he took them down again within two hours, as the wind grew stronger once more.
+
+Happily, the rough sea did not make Mr. Fogg and Aouda ill, and they ate with a good appetite. They invited Fix to share their meal, and he accepted, though he was secretly annoyed. He did not like travelling at this man's expense and eating his food. Still, he had to eat, and so he ate.
+
+When the meal was over, he took Mr. Fogg to one side and said, "Sir." This "sir" burned his lips, and he had to control himself so as not to seize this "gentleman" by the collar. "Sir, you have been very kind to give me a place on this boat. I cannot spend money as freely as you do, but I must ask to pay my share—"
+
+"Let us not speak of that, sir," replied Mr. Fogg.
+
+"But if I insist—"
+
+"No, sir," repeated Mr. Fogg, in a tone that allowed no answer. "This is part of my general expenses."
+
+Fix bowed, but he felt as if he could not breathe. He went to the front of the boat, settled himself there and did not open his mouth for the rest of the day.
+
+Meanwhile they were making excellent progress, and John Bunsby was very hopeful. Several times he assured Mr. Fogg that they would reach Shanghai in time, and that gentleman answered that he was counting on it. The thought of the reward made the crew work hard. Every rope was pulled tight, every sail was raised with energy, and the man who steered never let the boat swing off its course. They worked as hard as if they were taking part in a Royal yacht race.
+
+By evening, the log showed that they had travelled two hundred and twenty miles from Hong Kong. Mr. Fogg could hope to reach Yokohama without writing down any delay in his journal. In that case, the many misfortunes he had met since he left London would not seriously affect his journey.
+
+In the first hours after midnight, the "Tankadere" entered the Straits of Fo-Kien, which separate the island of Formosa from the Chinese coast, and crossed the Tropic of Cancer. The sea was very rough in the straits, where currents met and turned the water in circles. The short, broken waves slowed the boat, and it became very difficult to stand on deck.
+
+At dawn the wind began to blow hard again, and the sky seemed to promise a storm. The barometer, which measures the pressure of the air, showed that the weather would soon change, for its mercury was rising and falling in an irregular way. In the south-east, too, the sea was rising in long waves, which were the sign of a great storm. The evening before, the sun had set in a red mist, while the ocean shone with a strange light.
+
+John Bunsby studied the threatening sky for a long time, speaking unclearly between his teeth. At last he said quietly to Mr. Fogg, "Shall I speak openly to your honour?"
+
+"Of course."
+
+"Well, we are going to have a storm."
+
+"Is the wind north or south?" asked Mr. Fogg calmly.
+
+"South. Look! A typhoon is coming up."
+
+"I am glad it's a typhoon from the south, for it will carry us forward."
+
+"Oh, if you take it that way," said John Bunsby, "I have nothing more to say."
+
+John Bunsby was right. According to a famous weather scientist, earlier in the year the typhoon would have passed away like a shining waterfall of electric flame. But in the winter equinox, there was reason to fear that it would strike them with great violence.
+
+The pilot prepared in advance. He had all the sails tied up and the poles removed, and the whole crew went to the front of the boat. Only one sail was raised, a small triangle of strong cloth, to catch the wind from behind. Then they waited.
+
+John Bunsby had asked his passengers to go below. But it was far from pleasant to be shut up in such a narrow space, with little air, while the boat jumped about in the storm. Neither Mr. Fogg, nor Fix, nor Aouda agreed to leave the deck.
+
+Towards eight o'clock the storm of rain and wind came down on them. Although she carried only her one small sail, the "Tankadere" was lifted like a feather by a wind so violent that it is hard to describe. To say that she went four times as fast as a railway engine at full steam would be less than the truth.
+
+All day the boat raced north like this, carried by huge waves. Fortunately, she always kept the same speed as they did. Twenty times these mountains of water rose behind her and almost covered her, but the skill of the pilot saved her. The passengers were often soaked by the flying water, but they accepted it calmly. Fix no doubt cursed it. But Aouda kept her eyes on her protector, whose calm amazed her. She showed that she was worthy of him, and faced the storm bravely. As for Phileas Fogg, it seemed as if the typhoon were simply part of his programme.

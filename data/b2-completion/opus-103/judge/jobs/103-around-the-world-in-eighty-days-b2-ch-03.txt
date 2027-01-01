@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter III: In Which a Conversation Takes Place Which Seems Likely to Cost Phileas Fogg Dear (1/3)
+
+TEXT:
+Phileas Fogg shut the door of his house at half-past eleven. He put his right foot before his left five hundred and seventy-five times, and his left foot before his right five hundred and seventy-six times. In this way he reached the Reform Club, a grand building in Pall Mall, which could not have cost less than three millions. He went at once to the dining room, whose nine windows open onto a pretty garden, where the trees were already golden with autumn colours. He took his place at his usual table, which had already been laid for him. His breakfast consisted of a side dish, a grilled fish with Reading sauce, a red slice of roast beef with mushrooms, a fruit tart and a small piece of Cheshire cheese. With it he drank several cups of the tea for which the Reform Club is famous.
+
+He got up at thirteen minutes to one and walked to the large hall, a rich room decorated with paintings in splendid frames. A servant handed him a copy of The Times whose pages had not yet been cut apart. He cut them with a skill which showed that he knew this delicate operation well. Phileas Fogg was deep in this newspaper until a quarter to four, and the Standard, his next task, kept him busy until dinner time. Dinner passed just as breakfast had done. At twenty minutes to six Mr. Fogg appeared again in the reading room and sat down to read the Pall Mall.
+
+Half an hour later several members of the club came in and moved close to the fireplace, where a coal fire was burning steadily. They were Mr. Fogg's usual partners at whist, his favourite card game. There was Andrew Stuart, an engineer; John Sullivan and Samuel Fallentin, bankers; Thomas Flanagan, a beer maker; and Gauthier Ralph, one of the Directors of the Bank of England. All were rich and highly respected, even in a club which includes the princes of English trade and finance.
+
+"Well, Ralph," said Thomas Flanagan, "what about that robbery?"
+
+"Oh," replied Stuart, "the Bank will lose the money."
+
+"On the contrary," Ralph interrupted, "I hope we may catch the robber. Skilful detectives have been sent to all the main ports of America and the Continent, and he'll be a clever fellow if he slips through their fingers."
+
+"But have you got the robber's description?" asked Stuart.
+
+"In the first place, he is no robber at all," answered Ralph firmly.
+
+"What! A fellow who runs off with fifty-five thousand pounds is no robber?"
+
+"No."
+
+"Perhaps he's a manufacturer, then."
+
+"The Daily Telegraph says that he is a gentleman."
+
+It was Phileas Fogg who made this remark, as his head appeared from behind his newspapers. He bowed to his friends and joined the conversation.
+
+The whole town was talking about this affair, which had happened three days before at the Bank of England. A package of banknotes, worth fifty-five thousand pounds, had been taken from the chief cashier's table. At that moment the cashier was busy writing down that he had received three shillings and sixpence. Of course, he could not have his eyes everywhere.
+
+It should be noted that the Bank of England has a touching trust in the honesty of the public. There are neither guards nor metal bars to protect its treasures. Gold, silver and banknotes lie in the open, where anyone could take them. A careful observer of English customs tells this story. One day, in a room of the Bank, he was curious to examine a gold bar weighing some seven or eight pounds. He picked it up, looked at it closely and passed it to his neighbour, who passed it to the next man. So the gold bar went from hand to hand until it reached the end of a dark passage, and it did not come back to its place for half an hour. All that time, the cashier had not even raised his head.
+
+But on this occasion things had not gone so smoothly. When the heavy clock in the "drawing office" struck five, the package of notes had not been found, and the amount was written down as a loss. As soon as the robbery was discovered, specially chosen detectives hurried off to Liverpool, Glasgow, Havre, Suez, Brindisi, New York and other ports. They were encouraged by the reward that was offered: two thousand pounds, and five per cent of any money that might be recovered. Other detectives were ordered to watch closely everyone who arrived in London or left it by rail, and an official investigation was begun at once.

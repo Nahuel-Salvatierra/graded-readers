@@ -1,0 +1,25 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XI: In Which Phileas Fogg Secures a Curious Means of Conveyance at a Fabulous Price (4/4)
+
+TEXT:
+Now they only had to find a guide, which was easier. A young Parsee with an intelligent face offered his services. Mr. Fogg accepted, and promised him such a generous reward that he became even more eager to help. The elephant was led out and prepared. The Parsee, who was an expert elephant driver, covered its back with a kind of saddle-cloth. On each side he fixed a howdah, a seat for riding an elephant, and these looked strangely uncomfortable.
+
+Phileas Fogg paid the Indian with banknotes which he took from the famous travelling bag. Poor Passepartout suffered as if they were being pulled out of his own body. Then Mr. Fogg offered to carry Sir Francis to Allahabad. The general accepted gratefully, as one more traveller was not likely to tire the gigantic animal.
+
+They bought food at Kholby. Sir Francis and Mr. Fogg took the howdahs on either side, and Passepartout sat on the saddle-cloth between them. The Parsee climbed onto the elephant's neck. At nine o'clock they left the village, and the animal marched off through the thick palm forest by the shortest way.

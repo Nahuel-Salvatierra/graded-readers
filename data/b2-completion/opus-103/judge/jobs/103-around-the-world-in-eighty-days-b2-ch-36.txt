@@ -1,0 +1,81 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XVIII: In Which Phileas Fogg, Passepartout, and Fix Go Each About His Business
+
+TEXT:
+The weather was bad during the last days of the voyage. The wind stayed in the north-west, blew very hard and slowed the steamer down. The "Rangoon" rolled heavily, and the passengers grew tired of the long, huge waves that the wind raised in front of them. On the 3rd of November there was a kind of storm. The wind beat the ship about with fury, and the waves ran high. The "Rangoon" took in all her sails, and even the ropes whistled and shook in the wind. The steamer had to go slowly, and the captain thought that she would reach Hong Kong twenty hours late, or even more if the storm lasted.
+
+Phileas Fogg looked with his usual calm at the stormy sea, which seemed to be fighting especially to delay him. His face never changed for a moment. Yet a delay of twenty hours would make him too late for the Yokohama boat, and he would then almost certainly lose the bet. But this man of strong nerves showed neither impatience nor annoyance. It seemed as if the storm were a part of his programme and had been expected. Aouda was amazed to find him as calm as he had been since the first time she saw him.
+
+Fix did not see things in the same way. The storm pleased him greatly. He would have been completely happy if the violence of the wind and waves had forced the "Rangoon" to turn back. Each delay filled him with hope, for it became more and more likely that Fogg would have to stay some days at Hong Kong. Now the sky itself, with its storms and winds, was on his side. It is true that they made him seasick, but he did not care about that. While his body suffered, his spirit jumped with hope and joy.
+
+Passepartout was angry beyond words at the bad weather. Everything had gone so well until now! Earth and sea had seemed to be at his master's service. Steamers and railways had obeyed him, and wind and steam had joined together to speed his journey. Had the hour of bad luck come? Passepartout was as excited as if the twenty thousand pounds were to come from his own pocket. The storm made him furious, and he longed to whip the disobedient sea until it obeyed. Poor fellow! Fix carefully hid his own satisfaction from him. If he had shown it, Passepartout could hardly have stopped himself from attacking him.
+
+Passepartout stayed on deck as long as the storm lasted. He could not keep quiet below, and he had the idea of helping the ship forward by working with the crew. He asked the captain, the officers and the sailors endless questions, and they could not help laughing at his impatience. He wanted to know exactly how long the storm was going to last. They told him to look at the barometer, the instrument that shows changes in the weather, but it seemed to have no intention of rising. Passepartout shook it, but without any result. Neither shaking nor curses could make it change its mind.
+
+On the 4th, however, the sea became calmer and the storm grew weaker. The wind turned to the south and was helpful once more. Passepartout's mood improved with the weather. Some of the sails were opened, and the "Rangoon" went on at her fastest speed. But the lost time could not be won back. Land was not seen until five o'clock on the morning of the 6th, and the steamer had been due on the 5th. Phileas Fogg was twenty-four hours late, and the Yokohama steamer would, of course, be missed.
+
+At six the pilot, the local sailor who guides ships into port, came on board and took his place on the bridge. He was to lead the "Rangoon" through the channels to the port of Hong Kong. Passepartout longed to ask him if the steamer had left for Yokohama. But he did not dare, for he wanted to keep his last bit of hope until the final moment. He had told Fix about his worry. Fix, the sly villain, tried to comfort him by saying that Mr. Fogg would be in time if he took the next boat, but this only made Passepartout very angry.
+
+Mr. Fogg, bolder than his servant, did not hesitate to go up to the pilot. He calmly asked him if he knew when a steamer would leave Hong Kong for Yokohama.
+
+"At high tide tomorrow morning," answered the pilot.
+
+"Ah!" said Mr. Fogg, without showing any surprise.
+
+Passepartout, who heard this, would gladly have put his arms round the pilot, while Fix would have been glad to break his neck.
+
+"What is the steamer's name?" asked Mr. Fogg.
+
+"The 'Carnatic'."
+
+"Should she not have gone yesterday?"
+
+"Yes, sir, but they had to repair one of her boilers, and so her departure was put off until tomorrow."
+
+"Thank you," replied Mr. Fogg, and he went down to the saloon with his usual exact steps.
+
+Passepartout took the pilot's hand and shook it warmly in his delight, exclaiming, "Pilot, you are the best of good fellows!"
+
+The pilot probably does not know to this day why his answers won him such enthusiastic thanks. He went back to the bridge and guided the steamer through the crowd of Chinese sailing boats, smaller boats and fishing boats that fills the harbour of Hong Kong.
+
+At one o'clock the "Rangoon" was at the quay, and the passengers were going ashore.
+
+Chance had been strangely kind to Phileas Fogg. If the "Carnatic" had not been forced to wait for the repair of her boilers, she would have left on the 6th of November. The passengers for Japan would then have had to wait a week for the next steamer. Mr. Fogg was, it is true, twenty-four hours late, but this could not seriously endanger the rest of his journey.
+
+The steamer that crossed the Pacific from Yokohama to San Francisco made a direct connection with the one from Hong Kong, and it could not sail until the Hong Kong boat reached Yokohama. Mr. Fogg might be twenty-four hours late at Yokohama, but he would no doubt easily win this time back during the voyage of twenty-two days across the Pacific. So, thirty-five days after leaving London, he found himself about twenty-four hours late.
+
+The "Carnatic" was to leave Hong Kong at five the next morning. Mr. Fogg had sixteen hours to do his business there, which was to leave Aouda safely with her rich relative.
+
+After landing, he led her to a palanquin, a covered chair carried by men, and they went to the Club Hotel. A room was taken for the young woman. Mr. Fogg made sure that she had everything she needed and then set out to look for her cousin Jeejeeh. He told Passepartout to stay at the hotel until he came back, so that Aouda would not be left entirely alone.
+
+Mr. Fogg went to the Exchange, the building where merchants met to do business. He had no doubt that everyone there would know such a rich and important person as the Parsee merchant. He met a broker, a man who buys and sells for others, and asked him. He learned that Jeejeeh had left China two years before. He had retired from business with a huge fortune and had gone to live in Europe. The broker thought that it was in Holland, since he had traded mainly with the merchants of that country. Phileas Fogg returned to the hotel and asked to speak to Aouda for a moment. He told her directly that Jeejeeh was no longer at Hong Kong, but probably in Holland.
+
+At first Aouda said nothing. She passed her hand across her forehead and thought for a few moments. Then, in her sweet, soft voice, she said, "What ought I to do, Mr. Fogg?"
+
+"It is very simple," replied the gentleman. "Go on to Europe."
+
+"But I cannot be a trouble to-"
+
+"You are no trouble, and you do not disturb my plans in the least. Passepartout!"
+
+"Monsieur."
+
+"Go to the 'Carnatic' and take three cabins."
+
+Passepartout was delighted that the young woman, who was very kind to him, was going to continue the journey with them. He went off quickly to obey his master's order.

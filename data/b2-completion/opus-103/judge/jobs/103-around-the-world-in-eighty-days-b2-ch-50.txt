@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XXIII: In Which Passepartout’s Nose Becomes Outrageously Long (2/3)
+
+TEXT:
+Passepartout was a little annoyed that his nationality should lead to this question. "Well," he replied, "it is true that we Frenchmen know how to make funny faces, but no better than the Americans do."
+
+"True. Well, if I can't take you as a servant, I can take you as a clown. You see, my friend, in France they show foreign clowns, and in foreign countries they show French clowns."
+
+"Ah!"
+
+"You are quite strong, eh?"
+
+"Especially after a good meal."
+
+"And you can sing?"
+
+"Yes," answered Passepartout, who in the past had often sung in the streets.
+
+"But can you sing standing on your head, with a top spinning on your left foot and a sword balanced on your right?"
+
+"Hm! I think so," replied Passepartout, remembering the exercises of his younger days.
+
+"Well, that's enough," said the Honourable William Batulcar.
+
+The agreement was made there and then.
+
+Passepartout had at last found something to do. He was going to perform with the famous Japanese company. It was not a very dignified position, but within a week he would be on his way to San Francisco.
+
+The performance, which the Honourable Mr. Batulcar had announced so noisily, was to begin at three o'clock. Soon the deafening instruments of a Japanese orchestra were heard at the door. Passepartout had not been able to study or practise a part. But he was chosen to lend his strong shoulders to the great "human pyramid," performed by the Long Noses of the god Tingou. This "great attraction" was to end the show.
+
+Before three o'clock the large building was full of spectators. Europeans, Chinese and Japanese, men, women and children, rushed to the narrow benches and into the boxes opposite the stage. The musicians had come inside, and were playing with great energy on their gongs, flutes, bones, tambourines and enormous drums.
+
+The performance was much like all shows of this kind, but it must be admitted that the Japanese are the best in the world at tricks of balance.
+
+One man, with a fan and some bits of paper, performed the graceful trick of the butterflies and the flowers. Another used the sweet-smelling smoke of his pipe to write blue words in the air, which formed a compliment to the audience. A third juggled with some lighted candles. He put them out one after another as they passed his lips, and lit them again without stopping his juggling for a moment.
+
+Another did the strangest things with spinning tops. In his hands they seemed to have a life of their own as they turned without end. They ran along the stems of pipes, the edges of swords, wires, and even hairs stretched across the stage. They turned around on the edges of large glasses, crossed bamboo ladders and ran off into all the corners. Each had its own musical note, and together they produced strange effects. The jugglers threw them in the air and hit them to each other with wooden bats, and still they kept on spinning. They put them into their pockets, and when they took them out the tops were still turning as before.
+
+There is no need to describe the astonishing performances of the acrobats and gymnasts. They did their turns on ladders, poles, balls and barrels with wonderful exactness.
+
+But the main attraction was the show of the Long Noses, which Europe has not yet seen.
+
+The Long Noses are a special company, under the direct protection of the god Tingou. They were dressed in the style of the Middle Ages, and wore a splendid pair of wings on their shoulders. But what made them really different was the long noses that were fastened to their faces, and the way they used them. These noses were made of bamboo, and were five, six and even ten feet long. Some were straight and others curved. Some had ribbons, and some had false warts, or lumps, on them. They were fixed tightly to the performers' real noses, and it was on these that they did their gymnastic exercises. A dozen of these followers of Tingou lay flat on their backs. Others, dressed as lightning-rods, came and played on their noses, jumping from one to another with the most skilful leaps and somersaults.
+
+For the last scene, a "human pyramid" had been announced, in which fifty Long Noses were to represent the Car of Juggernaut, the huge holy wagon of an Indian god. But the artists were not going to climb on each other's shoulders. They were to form the pyramid on top of the noses. It happened that the performer who until then had formed the base of the Car had left the company. To take this part, a man only needed to be strong and skilful, and so Passepartout had been chosen to replace him.
+
+The poor man felt really sad when he put on his costume, with its wings of many colours, and fastened a false nose six feet long to his real one. It brought back sad memories of his youth! But he cheered up when he thought that this nose was winning him something to eat.

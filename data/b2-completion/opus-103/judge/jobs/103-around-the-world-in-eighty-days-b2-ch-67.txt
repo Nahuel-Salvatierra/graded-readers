@@ -1,0 +1,85 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XXIX: In Which Certain Incidents Are Narrated Which Are Only to Be Met with on American Railroads (2/3)
+
+TEXT:
+"I say six months," answered Phileas Fogg, "and I shall be at the meeting place on time."
+
+"All this is an excuse to escape," cried Stamp Proctor. "Now or never!"
+
+"Very good. Are you going to New York?"
+
+"No."
+
+"To Chicago?"
+
+"No."
+
+"To Omaha?"
+
+"What difference does it make to you? Do you know Plum Creek?"
+
+"No," replied Mr. Fogg.
+
+"It's the next station. The train will be there in an hour, and will stop for ten minutes. In ten minutes we could exchange several revolver shots."
+
+"Very well," said Mr. Fogg. "I will stop at Plum Creek."
+
+"And I guess you'll stay there too, for ever," added the American rudely.
+
+"Who knows?" replied Mr. Fogg, and he went back to the car as coolly as usual. He began to comfort Aouda, telling her that men who shout and threaten are never to be feared. Then he asked Fix to be his second, the friend who helps a man in a duel, and the detective could not refuse. Mr. Fogg took up his game again with perfect calm.
+
+At eleven o'clock the locomotive's whistle announced that they were coming to Plum Creek station. Mr. Fogg got up and went out onto the platform, followed by Fix. Passepartout went with him, carrying a pair of revolvers. Aouda stayed in the car, as pale as death.
+
+The door of the next car opened, and Colonel Proctor appeared on the platform. His second was a Yankee like himself. But just as the two opponents were about to step off the train, the conductor hurried up and shouted, "You can't get off, gentlemen!"
+
+"Why not?" asked the colonel.
+
+"We are twenty minutes late, and we shall not stop."
+
+"But I am going to fight a duel with this gentleman."
+
+"I am sorry," said the conductor, "but we shall be off at once. There's the bell ringing now."
+
+The train started.
+
+"I'm really very sorry, gentlemen," said the conductor. "At any other time I should have been happy to help you. But, after all, since you have not had time to fight here, why not fight as we go along?"
+
+"Perhaps that wouldn't be convenient for this gentleman," said the colonel in a mocking voice.
+
+"It would be perfectly convenient," replied Phileas Fogg.
+
+"Well, we are really in America," thought Passepartout, "and the conductor is a gentleman of the very best kind!"
+
+Murmuring this to himself, he followed his master.
+
+The two opponents, their seconds and the conductor walked through the cars to the back of the train. There were only about a dozen passengers in the last car. The conductor politely asked them if they would be so kind as to leave it empty for a few moments, as two gentlemen had a matter of honour to settle. They agreed eagerly and at once went out onto the platform.
+
+The car, which was about fifty feet long, was very convenient for their purpose. The opponents could walk towards each other in the aisle and fire as they liked. Never was a duel more easily arranged. Mr. Fogg and Colonel Proctor, each with two six-shot revolvers, entered the car. The seconds stayed outside and shut them in. They were to begin firing at the first whistle of the locomotive. After two minutes, whatever was left of the two gentlemen would be taken out of the car.
+
+Nothing could be simpler. In fact, it was all so simple that Fix and Passepartout felt their hearts beating as if they would break. They were listening for the whistle when suddenly wild cries filled the air. With them came the sound of shots, which certainly did not come from the duellists' car. The shots continued at the front and along the whole length of the train. Cries of terror came from inside the cars.
+
+Colonel Proctor and Mr. Fogg, revolvers in hand, quickly left their prison and rushed forward to where the noise was loudest. They then saw that the train was being attacked by a band of Sioux.
+
+It was not the first time that these daring Indians had attacked a train on the line. As usual, a hundred of them had jumped onto the steps without stopping the train, as easily as a clown jumps onto a galloping horse.
+
+The Sioux were armed with guns, and these were the shots that had been heard. The passengers, who were almost all armed, answered with their revolvers.
+
+The Indians had first climbed onto the engine, and had half stunned the driver and his fireman with blows from their guns. A Sioux chief wanted to stop the train, but he did not know how to work the controls. Instead of closing the steam valve, he had opened it wide, and the locomotive was rushing forward at terrible speed.
+
+At the same time the Sioux had entered the cars. They ran over the roofs like angry monkeys, pushed open the doors, and fought hand to hand with the passengers. They broke into the baggage car and robbed it, throwing the trunks off the train. The cries and shots never stopped. The travellers defended themselves bravely. Some of the cars were blocked from inside and held out against the attackers, like moving forts carried along at a hundred miles an hour.

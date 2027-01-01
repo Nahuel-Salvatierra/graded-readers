@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XI: In Which Phileas Fogg Secures a Curious Means of Conveyance at a Fabulous Price (1/4)
+
+TEXT:
+The train had started on time. Among the passengers were a number of officers, Government officials, and opium and indigo merchants, whose business called them to the eastern coast. Passepartout travelled in the same carriage as his master, and a third passenger sat opposite them. This was Sir Francis Cromarty, one of the men who had played whist, a card game, with Mr. Fogg on the "Mongolia". He was now on his way to join his soldiers at Benares.
+
+Sir Francis was a tall, fair man of fifty, who had greatly distinguished himself in the last revolt of the Sepoys, the Indian soldiers. He had made India his home and only rarely paid short visits to England. He knew the customs, history and character of India and its people almost as well as a native. But Phileas Fogg made no effort to ask about these subjects. He was not travelling; he was only drawing a circle. He was like a solid body moving around the globe according to the laws of mechanics. At this moment he was calculating in his mind the number of hours spent since his departure from London. If it had been in his nature to make a useless movement, he would have rubbed his hands with satisfaction.
+
+Sir Francis Cromarty had noticed how odd his travelling companion was, although he had only been able to study him while the cards were being dealt and between two games. He asked himself whether a human heart really beat under this cold exterior, and whether Phileas Fogg had any feeling for the beauties of nature. The general had to admit to himself that, of all the eccentric people he had ever met, none could be compared to this product of the exact sciences.
+
+Phileas Fogg had not hidden from Sir Francis his plan of going round the world, nor the circumstances in which he had set out. The general saw in the bet only a useless eccentricity and a lack of common sense. If this strange gentleman went on in this way, he would leave the world without having done any good to himself or to anybody else.
+
+An hour after leaving Bombay, the train had passed the bridges and the Island of Salcette, and had reached the open country. At Callyan they came to the point where another line goes down towards south-eastern India by Kandallah and Pounah. After Pauwell, they entered the narrow passes of the mountains, with their bases of dark rock and their tops covered with thick green forests. Phileas Fogg and Sir Francis Cromarty exchanged a few words from time to time. Now Sir Francis started the conversation again.
+
+"Some years ago, Mr. Fogg," he said, "you would have met with a delay at this point which would probably have lost you your bet."
+
+"How so, Sir Francis?"
+
+"Because the railway stopped at the foot of these mountains. The passengers had to cross them on ponies, or in palanquins, covered seats carried by men, to Kandallah on the other side."
+
+"Such a delay would not have upset my plans in the least," said Mr. Fogg. "I have always foreseen that certain obstacles were likely."
+
+"But, Mr. Fogg," Sir Francis continued, "you risk having some difficulty about this good fellow's adventure at the temple." Passepartout, his feet comfortably wrapped in his travelling blanket, was sound asleep and did not dream that anybody was talking about him. "The Government is very severe about that kind of offence. It takes particular care that the religious customs of the Indians should be respected, and if your servant were caught—"
+
+"Very well, Sir Francis," replied Mr. Fogg. "If he had been caught, he would have been condemned and punished, and then he would have quietly returned to Europe. I don't see how this affair could have delayed his master."
+
+The conversation stopped again. During the night the train left the mountains behind and passed Nassik. The next day it crossed the flat, well-farmed country of the Khandeish, with its scattered villages, above which rose the towers of the temples. This rich land is watered by many small rivers and clear streams, most of which flow into the Godavery.

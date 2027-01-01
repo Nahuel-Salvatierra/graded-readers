@@ -1,0 +1,35 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIII: In Which Passepartout Receives a New Proof That Fortune Favors the Brave (3/3)
+
+TEXT:
+At this moment Phileas Fogg, in a sudden rush of mad generosity, was about to throw himself towards the fire, and Sir Francis and the guide seized him. But he had quickly pushed them aside, when the whole scene suddenly changed. A cry of terror arose. The whole crowd threw themselves on the ground in fear.
+
+The old rajah was not dead, then! He suddenly rose like a ghost, took his wife in his arms, and came down from the burning wood through clouds of smoke, which made him look even stranger.
+
+Fakirs, soldiers and priests, seized with sudden terror, lay there with their faces on the ground. They did not dare to lift their eyes and look at such a wonder.
+
+The unconscious victim was carried along by the strong arms which held her, and she did not seem to weigh on them at all. Mr. Fogg and Sir Francis stood upright, the Parsee bowed his head, and Passepartout was, no doubt, hardly less amazed.
+
+The rajah who had come back to life approached Sir Francis and Mr. Fogg and said sharply, "Let us be off!"
+
+It was Passepartout himself! He had slipped onto the pile of wood in the middle of the smoke and, helped by the darkness which still hung over everything, had saved the young woman from death! It was Passepartout who had played his part so boldly, and had passed through the terrified crowd.
+
+A moment later all four of the party had disappeared into the woods, and the elephant was carrying them away at a fast pace. But cries and noise, and a bullet which flew through Phileas Fogg's hat, told them that the trick had been discovered.
+
+Indeed, the old rajah's body could now be seen on the burning wood. The priests had recovered from their terror, and understood that the young woman had been carried off. They hurried into the forest, followed by the soldiers, who fired their guns at the escaping party. But the travellers quickly increased the distance between them, and were soon out of reach of the bullets and arrows.

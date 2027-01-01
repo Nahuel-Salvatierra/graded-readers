@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIX: In Which Passepartout Takes a Too Great Interest in His Master, and What Comes of It (1/3)
+
+TEXT:
+Hong Kong is an island that came into English hands by the Treaty of Nankin, after the war of 1842. The English, with their talent for building colonies, have created an important city and an excellent port there. The island lies at the mouth of the Canton River, about sixty miles from the Portuguese town of Macao on the opposite coast. Hong Kong has beaten Macao in the fight for the Chinese trade, and now most Chinese goods pass through it. With its docks, hospitals, Gothic cathedral, government house and well-made roads, Hong Kong looks like a town in an English county such as Kent or Surrey, moved by some strange magic to the other side of the world.
+
+Passepartout walked with his hands in his pockets towards the Victoria port. On the way he looked at the curious palanquins, which are covered chairs carried by men, and at the other kinds of transport. Groups of Chinese, Japanese and Europeans passed up and down the streets. Hong Kong seemed to him rather like Bombay, Calcutta and Singapore, since, like them, it showed signs of English power everywhere. At the Victoria port he found a confused crowd of ships of all nations. There were English, French, American and Dutch warships and trading ships, Japanese and Chinese sailing boats called junks, and flower-boats that looked like floating gardens. In the crowd Passepartout noticed some local men who seemed very old and were dressed in yellow. He went into a barber's shop for a shave, and there he learned that these old men were all at least eighty years old. At that age they are allowed to wear yellow, which is the colour of the Emperor. Without exactly knowing why, Passepartout thought this very funny.
+
+When he reached the quay where they were to go on board the "Carnatic", he was not astonished to find Fix walking up and down. The detective seemed very troubled and disappointed.
+
+"This is bad for the gentlemen of the Reform Club!" Passepartout said quietly to himself. He greeted Fix with a merry smile, as if he had not noticed how upset he was. The detective had, indeed, good reasons to complain of the bad luck that followed him. The warrant, the order to arrest Fogg, had not come! It was certainly on the way, but it was just as certain that it could not reach Hong Kong for several days. This was the last English territory on Mr. Fogg's route, so the robber would escape unless Fix could manage to keep him there.
+
+"Well, Monsieur Fix," said Passepartout, "have you decided to go with us as far as America?"
+
+"Yes," replied Fix through his closed teeth.
+
+"Good!" exclaimed Passepartout, laughing loudly. "I knew you could not make yourself leave us. Come and book your cabin."
+
+They went into the steamer office and took cabins for four persons. As the clerk gave them the tickets, he told them that the repairs on the "Carnatic" were finished. The steamer would therefore leave that very evening, and not the next morning, as had been announced.
+
+"That will suit my master even better," said Passepartout. "I will go and let him know."
+
+Fix now decided to take a bold step: he would tell Passepartout everything. It seemed to be the only possible way of keeping Phileas Fogg at Hong Kong for several more days. So he invited his companion into a tavern that he had noticed on the quay. They entered a large, handsomely decorated room. At the far end was a large, simple bed covered with cushions, on which several persons lay in a deep sleep. At the small tables around the room some thirty customers were drinking English beer, gin and brandy. At the same time they were smoking long red clay pipes filled with little balls of opium, a strong drug, mixed with oil of roses. From time to time one of the smokers was overcome by the drug and slid under the table. Then the waiters took him by the head and feet, carried him to the bed and laid him on it. Twenty of these unconscious smokers were already lying there.

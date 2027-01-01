@@ -1,0 +1,59 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XXX: In Which Phileas Fogg Simply Does His Duty (2/3)
+
+TEXT:
+These were the detective's thoughts, while the hours passed far too slowly. He did not know what to do. Sometimes he was tempted to tell Aouda everything, but he had no doubt how the young woman would receive his secret. What should he do? He thought of going after Fogg across the vast white plains, and it did not seem impossible to catch up with him. Footsteps were easily printed in the snow! But soon, under a new layer, every mark would disappear.
+
+Fix lost heart. He felt a longing, almost too strong to resist, to give up the game altogether. He could now leave Fort Kearney station and travel home in peace.
+
+Towards two o'clock in the afternoon, while it was snowing hard, long whistles were heard coming from the east. A great shadow, with a wild light in front of it, moved slowly forward. The mist made it look even larger, and gave it a strange, unreal appearance. No train was expected from the east. The help requested by telegraph had not had time to arrive, and the train from Omaha to San Francisco was not due until the next day. The mystery was soon explained.
+
+It was the locomotive which had been separated from the train. It was now slowly coming nearer with deafening whistles. After the separation, it had rushed on at terrible speed, carrying away the unconscious driver and his fireman. It had run for several miles. Then the fire had burned low for lack of fuel, and the steam had grown weaker. An hour later it had finally stopped, some twenty miles beyond Fort Kearney. Neither the driver nor the fireman was dead, and after some time they had woken up. By then the engine had stopped. When the driver found himself in the desert, with a locomotive and no cars, he understood what had happened. He could not imagine how the locomotive had become separated from the train, but he did not doubt that the train left behind was in trouble.
+
+He did not hesitate about what to do. It would have been wiser to continue to Omaha. It was dangerous to return to the train, which the Indians might still be robbing. Nevertheless, he began to build up the fire again. The pressure rose once more, and the locomotive returned, running backwards to Fort Kearney. This was what was whistling in the mist.
+
+The travellers were glad to see the locomotive take its place again at the head of the train. They could now continue the journey that had been so terribly interrupted.
+
+When Aouda saw the locomotive arrive, she hurried out of the station and asked the conductor, "Are you going to start?"
+
+"At once, madam."
+
+"But the prisoners, our unfortunate fellow travellers..."
+
+"I cannot interrupt the trip," replied the conductor. "We are already three hours behind time."
+
+"And when will another train pass here from San Francisco?"
+
+"Tomorrow evening, madam."
+
+"Tomorrow evening! But then it will be too late! We must wait..."
+
+"It is impossible," answered the conductor. "If you wish to go, please get in."
+
+"I will not go," said Aouda.
+
+Fix had heard this conversation. A little while before, when there was no hope of continuing the journey, he had made up his mind to leave Fort Kearney. But now the train was there, ready to start, and he only had to take his seat in the car. Yet a force that he could not resist held him back. He longed to leave the station platform, but he could not move. The struggle in his mind began again, and he was choked by anger at his failure. He wished to fight on to the end.
+
+Meanwhile the passengers had taken their places in the train, with some of the wounded, among them Colonel Proctor, whose injuries were serious. The overheated boiler could be heard humming, and steam was escaping from the valves. The driver blew the whistle, and the train started. It soon disappeared, its white smoke mixing with the thick, whirling snow.
+
+The detective had stayed behind.
+
+Several hours passed. The weather was miserable, and it was very cold. Fix sat without moving on a bench in the station, and he seemed to be asleep. In spite of the storm, Aouda kept coming out of the waiting-room. She went to the end of the platform and looked through the falling snow, as if to see beyond the mist that closed in around her, and to hear, if possible, some welcome sound. She heard and saw nothing. Then she went back, frozen, only to come out again a few moments later, but always in vain.
+
+Evening came, and the little group had not returned. Where could they be? Had they found the Indians, and were they fighting them, or were they still wandering in the mist? The commander of the fort was anxious, though he tried to hide his fears. As night came closer, the snow fell less heavily, but it became bitterly cold. There was complete silence on the plains. No bird flew and no animal passed to break the perfect calm.

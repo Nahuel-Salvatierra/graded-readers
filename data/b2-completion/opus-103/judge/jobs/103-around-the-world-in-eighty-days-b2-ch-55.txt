@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XXV: In Which a Slight Glimpse is Had of San Francisco (1/3)
+
+TEXT:
+It was seven in the morning when Mr. Fogg, Aouda and Passepartout set foot on the American continent, if this name can be given to the floating quay where they left the ship. These quays rise and fall with the tide, and so make it easier to load and unload ships. Beside them lay fast sailing ships of all sizes and steamers of all nationalities. There were also the steamboats, with several decks one above the other, which travel on the Sacramento and the rivers that join it. On the quays were piles of goods from a trade that reaches Mexico, Chili, Peru, Brazil, Europe, Asia and all the Pacific islands.
+
+Passepartout was so happy to reach the American continent at last that he decided to show it with a dangerous and stylish jump. But he landed on some rotten boards and fell through them. Embarrassed by the way in which he had "set foot" on the New World, he gave a loud cry. This frightened the countless cormorants and pelicans, the sea birds that always sit on these moving quays, and they flew noisily away.
+
+When he reached the shore, Mr. Fogg asked at what hour the first train left for New York, and learned that it was at six o'clock p.m. He therefore had a whole day to spend in the Californian capital. He took a carriage for three dollars and got into it with Aouda, while Passepartout climbed up beside the driver, and they set out for the International Hotel.
+
+From his high seat Passepartout looked with great curiosity at the wide streets, the low houses in even rows, the churches in the English Gothic style, the great docks, and the warehouses of wood and brick, as large as palaces. He saw many carriages, buses and horse-cars, and on the pavements not only Americans and Europeans, but Chinese and Indians. He was surprised at all he saw. San Francisco was no longer the legendary city of 1849. Then it had been a city of bandits, murderers and men who set fire to buildings, who had come in crowds to steal. It had been a paradise for outlaws, where they gambled with gold-dust, a revolver in one hand and a long knife in the other. Now it was a great centre of trade.
+
+The high tower of its City Hall looked down over all the streets and avenues, which crossed each other at right angles. Among them were pleasant green squares, and beyond them was the Chinese quarter, which looked as if it had been brought from China in a toy-box. Wide Mexican hats, red shirts and Indians wearing feathers were now rarely seen. Instead, there were silk hats and black coats everywhere, worn by a great number of gentlemanly men who were always busy. Some of the streets were lined with splendid, large shops, whose windows showed the products of the whole world. The finest was Montgomery Street, which is to San Francisco what Regent Street is to London, the Boulevard des Italiens to Paris, and Broadway to New York.
+
+When Passepartout reached the International Hotel, he did not feel as if he had left England at all.
+
+The ground floor of the hotel was filled by a large bar, a sort of restaurant that was open to everyone who passed. People could eat dried beef, oyster soup, biscuits and cheese without taking out their purses. They paid only for the beer or sherry that they drank. This seemed "very American" to Passepartout. The hotel dining-rooms were comfortable. Mr. Fogg and Aouda sat down at a table, and black waiters served them plenty of food on very small plates.
+
+After breakfast, Mr. Fogg started with Aouda for the English consulate, the office of his country's official in the city, to have his passport stamped. As he was going out, he met Passepartout, who asked him if it would not be wise to buy some dozens of Enfield rifles and Colt's revolvers before taking the train. He had been listening to stories of attacks on the trains by two Indian peoples, the Sioux and the Pawnees. Mr. Fogg thought that there was no need for this, but he told him to do as he thought best, and went on to the consulate.
+
+He had not gone two hundred steps, however, when, "by the greatest chance in the world," he met Fix. The detective seemed completely surprised. What! Had Mr. Fogg and he crossed the Pacific together, and not met on the steamer? At least Fix felt honoured to see once more the gentleman to whom he owed so much. His business was calling him back to Europe, and he would be delighted to continue the journey in such pleasant company.
+
+Mr. Fogg replied that the honour would be his. The detective, who was determined not to lose sight of him, asked if he could join them in their walk about San Francisco, and Mr. Fogg readily agreed.

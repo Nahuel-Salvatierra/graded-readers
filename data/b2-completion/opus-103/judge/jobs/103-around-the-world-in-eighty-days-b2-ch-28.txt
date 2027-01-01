@@ -1,0 +1,107 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XV: In Which the Bag of Banknotes Disgorges Some Thousands of Pounds More (1/3)
+
+TEXT:
+The train entered the station. Passepartout jumped out first, and Mr. Fogg followed him and helped Aouda to get down. Phileas Fogg intended to go at once to the Hong Kong steamer, so that Aouda could settle in comfortably. He did not want to leave her while they were still in a dangerous place.
+
+Just as he was leaving the station, a policeman came up to him and said, "Mr. Phileas Fogg?"
+
+"I am he."
+
+"Is this man your servant?" added the policeman, pointing to Passepartout.
+
+"Yes."
+
+"Please be so good as to follow me, both of you."
+
+Mr. Fogg showed no surprise at all. The policeman represented the law, and the law is sacred to an Englishman. Passepartout tried to argue, but the policeman tapped him with his stick, and Mr. Fogg made him a sign to obey.
+
+"May this young lady go with us?" asked Mr. Fogg.
+
+"She may," replied the policeman.
+
+Mr. Fogg, Aouda and Passepartout were led to a palkigahri, a sort of four-wheeled carriage pulled by two horses. They took their seats and were driven away. No one spoke during the twenty minutes of the journey. They first passed through the "black town", with its narrow streets, its miserable, dirty huts and its poor people. Then they passed through the "European town", which was a pleasant change, with its bright brick houses, its coconut trees and its many ships' masts. Although it was early morning, well-dressed riders and handsome carriages were already going up and down there.
+
+The carriage stopped before a simple house, which did not, however, look like a private home. The policeman asked his prisoners to get down, for they could truly be called prisoners. He led them into a room with bars on the windows and said, "You will appear before Judge Obadiah at half-past eight."
+
+He then went out and closed the door.
+
+"Why, we are prisoners!" exclaimed Passepartout, falling into a chair.
+
+Aouda tried to hide her feelings as she said to Mr. Fogg, "Sir, you must leave me to my fate! It is because of me that you are treated like this. It is because you saved me!"
+
+Phileas Fogg simply said that this was impossible. It was very unlikely that he would be arrested for preventing a suttee, the burning of a widow with her dead husband. The people who had planned it would not dare to come to court with such a charge. There was some mistake. In any case, he would not abandon Aouda, but would take her to Hong Kong.
+
+"But the steamer leaves at noon!" said Passepartout nervously.
+
+"We shall be on board by noon," replied his master calmly.
+
+He said it so firmly that Passepartout could not help saying quietly to himself, "Of course, that's certain! Before noon we shall be on board." But he did not feel safe at all.
+
+At half-past eight the door opened. The policeman appeared, asked them to follow him, and led the way to a hall next door. It was clearly a court-room, and a crowd of Europeans and Indians already filled the back of the room.
+
+Mr. Fogg and his two companions sat down on a bench opposite the desks of the judge and his clerk, the official who assisted him. Immediately afterwards Judge Obadiah, a fat, round man, came in, followed by the clerk. The judge took down a wig that was hanging on a nail and quickly put it on his head.
+
+"The first case," he said. Then he put his hand to his head and exclaimed, "Heh! This is not my wig!"
+
+"No, your worship," replied the clerk, "it is mine."
+
+"My dear Mr. Oysterpuff, how can a judge give a wise sentence in a clerk's wig?"
+
+They exchanged wigs.
+
+Passepartout was getting nervous, for the hands of the big clock above the judge seemed to go round terribly fast.
+
+"The first case," repeated Judge Obadiah.
+
+"Phileas Fogg?" called Oysterpuff.
+
+"I am here," replied Mr. Fogg.
+
+"Passepartout?"
+
+"Present," answered Passepartout.
+
+"Good," said the judge. "Prisoners, for two days we have been looking for you on the trains from Bombay."
+
+"But what are we accused of?" asked Passepartout impatiently.
+
+"You will soon be told."
+
+"I am an English subject, sir," said Mr. Fogg, "and I have the right-"
+
+"Have you been badly treated?"
+
+"Not at all."
+
+"Very well. Let the people who have made the complaint come in."
+
+The judge gave an order, a door opened, and three Indian priests entered.
+
+"That's it," Passepartout said under his breath. "These are the villains who were going to burn our young lady."
+
+The priests took their places in front of the judge. The clerk then read out in a loud voice a complaint of sacrilege, a crime against holy things. Phileas Fogg and his servant were accused of entering and dishonouring a place that was holy in the Brahmin religion.
+
+"You hear the charge?" asked the judge.
+
+"Yes, sir," replied Mr. Fogg, looking at his watch, "and I admit it."
+
+"You admit it?"
+
+"I admit it, and I wish to hear these priests admit, in their turn, what they were going to do at the temple of Pillaji."

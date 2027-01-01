@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XXXI: In Which Fix, the Detective, Considerably Furthers the Interests of Phileas Fogg (2/3)
+
+TEXT:
+The prairie, which the sledge was crossing in a straight line, was as flat as the sea. It looked like a huge frozen lake. In this region the railway climbed from the south-west to the north-west. It passed Great Island, Columbus, an important Nebraska town, Schuyler and Fremont before it reached Omaha, and it followed the right bank of the Platte River all the way. The railway made a curve, but the sledge took a shorter, straight line. The Platte River would not stop Mudge, because it was frozen. The way was therefore clear, and Phileas Fogg had only two things to fear: an accident to the sledge, and a change or a fall in the wind.
+
+But the wind did not grow weaker. It blew as if it wanted to bend the mast, although the metal ropes held it firmly. These ropes sounded like the strings of a violin when a bow moves across them. The sledge slid along in the middle of this sad, powerful music.
+
+"Those strings give the fifth and the octave," said Mr. Fogg, naming the musical notes.
+
+These were the only words he spoke during the journey. Aouda, wrapped warmly in furs and cloaks, was protected as much as possible from the freezing wind. As for Passepartout, his face was as red as the sun when it sets in the mist, and it was hard work to breathe the icy air. But he was cheerful by nature, and he began to hope again. They would reach New York on the evening of the 11th, if not in the morning, and there was still some chance of arriving before the steamer sailed for Liverpool.
+
+Passepartout even felt a strong wish to shake the hand of his ally, Fix. He remembered that the detective had found the sledge, the only means of reaching Omaha in time. But some feeling warned him against it, and he stayed as distant as usual. There was one thing, however, that Passepartout would never forget: the sacrifice that Mr. Fogg had made, without hesitation, to rescue him from the Sioux. Mr. Fogg had risked his fortune and his life. No! His servant would never forget that!
+
+While each of them was lost in such different thoughts, the sledge flew over the great carpet of snow. The travellers did not notice the small rivers they crossed, for fields and streams had disappeared under the same whiteness. The plain was completely deserted. Between the Union Pacific railway and the line that joins Kearney with Saint Joseph, it was like a great empty island, with no village, station or fort. From time to time they rushed past a tree like a ghost, whose white branches twisted and shook in the wind. Sometimes flocks of wild birds rose into the air, or groups of thin, hungry, fierce prairie wolves ran howling after the sledge. Passepartout, with his revolver in his hand, was ready to fire at those that came too near. If the sledge had had an accident then, these animals would have put the travellers in terrible danger. But it kept steadily on its way, and soon left the wolves at a safe distance behind.
+
+At about noon Mudge saw from certain signs in the landscape that he was crossing the Platte River. He said nothing, but he felt sure that he was now within twenty miles of Omaha. In less than an hour he left the rudder and took down his sails. The wind had given the sledge so much speed that it went on for another half a mile without them.
+
+At last it stopped. Mudge pointed to a group of roofs, white with snow, and said, "We have got there!"
+
+They had arrived! They had arrived at the station from which many trains left every day for the Atlantic coast!
+
+Passepartout and Fix jumped off, stretched their stiff arms and legs, and helped Mr. Fogg and the young woman to get down from the sledge. Phileas Fogg rewarded Mudge generously, and Passepartout shook the man's hand warmly. Then they all went towards the Omaha railway station.
+
+The Pacific Railroad itself ends at this important Nebraska town. Omaha is connected with Chicago by the Chicago and Rock Island Railroad, which runs directly east and passes fifty stations.
+
+A train was ready to start when Mr. Fogg and his party reached the station, and they only just had time to get into the carriages. They had seen nothing of Omaha, but Passepartout admitted to himself that this was no cause for regret, as they were not travelling to see the sights.
+
+The train passed quickly across the State of Iowa, by Council Bluffs, Des Moines and Iowa City. During the night it crossed the Mississippi at Davenport, and by Rock Island it entered Illinois. The next day, which was the 10th, at four o'clock in the evening, it reached Chicago. The city had already risen from its ruins, and stood more proudly than ever beside its beautiful Lake Michigan.

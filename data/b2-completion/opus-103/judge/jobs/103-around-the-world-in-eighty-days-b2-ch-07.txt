@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter V: In Which a New Species of Funds, Unknown to the Moneyed Men, Appears on ’Change
+
+TEXT:
+Phileas Fogg had rightly guessed that his departure from London would cause great excitement in the West End. The news of the bet spread through the Reform Club and gave its members an exciting subject of conversation. From the club it soon got into newspapers all over England. People talked and argued about the "tour of the world" as warmly as if it were an important political quarrel. Some took the side of Phileas Fogg, but the large majority shook their heads and declared against him. It was absurd and impossible, they said, to go round the world in this minimum of time with the existing means of travel, except in theory and on paper. The Times, the Standard, the Morning Post, the Daily News and twenty other highly respectable newspapers rejected Mr. Fogg's plan as madness. Only the Daily Telegraph supported him, and not very firmly. People in general thought that he was mad. They blamed his Reform Club friends for accepting a bet which showed that the man who offered it was not in his right mind.
+
+Articles full of both passion and logic appeared on the question, for geography is one of the favourite subjects of the English. Readers of all classes eagerly read every word about Phileas Fogg's adventure. At first some daring people, mainly women, supported him. He became still more popular when the Illustrated London News printed his portrait, copied from a photograph in the Reform Club. A few readers of the Daily Telegraph even dared to say, "Why not, after all? Stranger things have happened."
+
+At last, on the 7th of October, a long article appeared in the bulletin of the Royal Geographical Society. It examined the question from every point of view, and showed that the plan was complete foolishness.
+
+Everything, it said, was against the travellers, every obstacle made by man and by nature. To succeed, Mr. Fogg needed the times of departure and arrival to agree by a miracle, which was impossible. In Europe, where the distances were not very great, he might perhaps count on trains arriving at the fixed hours. But he planned to cross India in three days and the United States in seven. Could he be sure of doing this? Machines could break down, trains could run off the line or crash into each other, the weather could be bad, and snow could block the way. Were not all these things against Phileas Fogg? When he travelled by steamer in winter, would he not be at the mercy of the winds and fogs? Was it unusual for the best ocean steamers to be two or three days late? But a single delay would be enough to break the chain of connections. If Phileas Fogg once missed a steamer, even by an hour, he would have to wait for the next one, and his attempt would then have failed for good.
+
+This article caused a great deal of talk. All the newspapers copied it, and it seriously discouraged the traveller's supporters.
+
+Everybody knows that England is a world of betting men, who are of a higher class than mere gamblers. Betting is in the English character. Not only the members of the Reform Club but also the general public made heavy bets for or against Phileas Fogg, who was written down in the betting books as if he were a racehorse. Bonds, papers that could be bought and sold, were printed and appeared on the Stock Exchange. "Phileas Fogg bonds" were offered at their full price or even above it, and a great deal of business was done in them. But five days after the article in the bulletin of the Geographical Society, people began to lose interest, and "Phileas Fogg" went down. The bonds were offered in packages, at first of five, then of ten, until at last nobody would take fewer than twenty, fifty or a hundred!
+
+Lord Albemarle, an elderly gentleman who was paralysed, was now the only supporter Phileas Fogg had left. This noble lord could not leave his chair. He would have given his fortune to be able to go round the world, even if it took ten years, and he bet five thousand pounds on Phileas Fogg. When people pointed out to him that the adventure was both foolish and useless, he simply replied, "If the thing can be done, the first to do it ought to be an Englishman."
+
+The group that supported Fogg became smaller and smaller. Everybody was turning against him, and the bets stood at a hundred and fifty and two hundred to one. Then, a week after his departure, something happened after which nobody would bet on him at any price.
+
+At nine o'clock one evening, the commissioner of police was sitting in his office when the following telegram was put into his hands:
+
+"Suez to London. To Rowan, Commissioner of Police, Scotland Yard: I've found the bank robber, Phileas Fogg. Send without delay warrant of arrest to Bombay. Fix, Detective."
+
+A warrant is an official paper that allows the police to arrest someone. The effect of this message was immediate. The polite gentleman disappeared, and the bank robber took his place. His photograph, which hung with those of the other members at the Reform Club, was examined closely. Feature by feature, it matched the description of the robber which had been given to the police. People remembered the mysterious habits of Phileas Fogg, his lonely ways and his sudden departure. It seemed clear that the bet was only an excuse. His only purpose in going round the world was to escape the detectives and make them lose his track.
