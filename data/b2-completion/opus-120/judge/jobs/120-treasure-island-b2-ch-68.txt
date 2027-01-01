@@ -1,0 +1,61 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 6: Captain Silver (7/18)
+
+TEXT:
+"You're doing well, my friend," the doctor said to the man with the bandaged head, "and if anyone ever had a narrow escape, it was you. Your head must be as hard as iron. Well, George, how are you? You're certainly a strange colour. Why, man, your liver is upside down! Did you take that medicine? Did he take that medicine, men?"
+
+"Yes, sir, he took it, sure enough," answered Morgan.
+
+"Because, you see, I am now the mutineers' doctor, or prison doctor, as I prefer to call it," said Dr. Livesey in his most pleasant way. "So I make it a point of honour not to lose a man who belongs to King George, God bless him, and to the gallows."
+
+The criminals looked at each other, but they accepted this sharp reminder that they would be hanged and said nothing.
+
+"Dick doesn't feel well, sir," said one.
+
+"Doesn't he?" replied the doctor. "Well, step up here, Dick, and let me see your tongue. No, I would be surprised if he did feel well! The man's tongue is enough to frighten the French. Another fever."
+
+"Ah, there," said Morgan, "that came of spoiling Bibles."
+
+"That came of being complete donkeys," answered the doctor sharply, "and of not having enough sense to know good air from poison, and dry land from a dirty, unhealthy swamp. It's only an opinion, of course, but I think you'll all suffer badly before you get that malaria out of your bodies. Camp in a swamp, would you? Silver, I'm surprised at you. On the whole, you're less of a fool than many, but you don't seem to have the most basic idea of the rules of health."
+
+He gave them all their medicine, and they took it so humbly that it was really laughable. They were more like poor schoolchildren than mutineers and pirates with blood on their hands.
+
+"Well," he added, "that's done for today. And now I would like to have a talk with that boy, please." And he nodded carelessly in my direction.
+
+George Merry was at the door, spitting and coughing over some medicine that tasted bad. But at the doctor's first words he swung round with a deep red face, cried "No!" and swore.
+
+Silver struck the barrel with his open hand.
+
+"Silence!" he roared, and he looked around him just like a lion. "Doctor," he went on in his usual voice, "I was thinking of that, since I know you're fond of the boy. We're all humbly grateful for your kindness. As you see, we trust you, and we take your medicines like so much rum. And I believe I've found a way that will suit everyone. Hawkins, will you give me your word of honour as a young gentleman, for you are a young gentleman, although you were born poor, that you won't run away?"
+
+I gave the promise readily.
+
+"Then, doctor," said Silver, "you just step outside that stockade fence. Once you're there, I'll bring the boy down on the inside, and I think you can talk through the posts. Good day to you, sir, and all our respects to the squire and Captain Smollett."
+
+Only Silver's black looks had held back the men's anger, and it broke out as soon as the doctor had left the house. They openly accused Silver of playing a double game. They said that he was trying to make a separate peace for himself, and that he was sacrificing the interests of his partners and victims. In one word, they accused him of exactly what he was doing. It seemed so obvious to me that I could not imagine how he would turn away their anger. But he was twice the man the others were, and his victory of the night before had given him great power over their minds. He called them every kind of fool, and said that I had to talk to the doctor. He waved the map in their faces and asked if they could afford to break the agreement on the very day they were going to hunt for treasure.
+
+"No, by thunder!" he cried. "It's us who must break the agreement, when the time comes. Until then I'll fool that doctor, even if I have to clean his boots with brandy."
+
+And then he ordered them to light the fire, and walked out on his crutch with his hand on my shoulder. He left them in confusion, silenced by his flood of words rather than persuaded.
+
+"Slow, lad, slow," he said. "They might turn on us in a moment if they saw us hurry."
+
+So we walked very slowly across the sand to where the doctor was waiting for us on the other side of the stockade. As soon as we were near enough to talk easily, Silver stopped.
+
+"You'll make a note of this too, doctor," he said, "and the boy will tell you how I saved his life, and how they tried to remove me as captain for it, you can be sure of that. Doctor, when a man is taking risks like mine, and gambling with the last breath in his body, perhaps you wouldn't think it too much to give him one good word? Please remember that it's not only my life now, it's that boy's as well. Speak kindly to me, doctor, and give me a bit of hope to go on with, for the sake of mercy."

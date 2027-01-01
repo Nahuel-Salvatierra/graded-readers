@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 5: My Sea Adventure (5/14)
+
+TEXT:
+It was full daylight when I woke and found myself being tossed by the waves at the south-west end of Treasure Island. The sun was up, but it was still hidden from me behind the great hill called the Spy-glass, which on this side came down almost to the sea in frightening cliffs.
+
+Haulbowline Head and Mizzenmast Hill were very close to me. The hill was bare and dark, and the head, a high point of land, had cliffs forty or fifty feet high, with great piles of fallen rock below. I was hardly a quarter of a mile out to sea, and my first thought was to paddle in and land.
+
+I soon gave up that idea. The waves were breaking and roaring among the fallen rocks, and every second there was another loud crash and another heavy shower of water. If I went nearer, I would be thrown to my death on the rough shore, or I would use up my strength trying in vain to climb the steep cliffs.
+
+And that was not all. I saw huge, wet, shining monsters, like soft snails of unbelievable size. They were crawling together on flat rocks or dropping into the sea with loud crashes. There were forty to sixty of them together, and the rocks echoed with their barking.
+
+I have since learned that they were sea lions and completely harmless. But the sight of them, added to the difficult shore and the high waves, was more than enough to turn me against that landing place. I would rather starve at sea than face such dangers.
+
+Meanwhile I had a better chance in front of me, or so I supposed. North of Haulbowline Head the coast runs inward for a long way, and at low tide it leaves a long piece of yellow sand uncovered. North of that again there is another point of land, marked on the map as Cape of the Woods. It was covered in tall green pines that came down to the edge of the sea.
+
+I remembered what Silver had said about the current that runs north along the whole west coast of Treasure Island. I could see from my position that it was already carrying me. So I preferred to leave Haulbowline Head behind me and save my strength to try to land on the Cape of the Woods, which looked kinder.
+
+The sea was rising and falling in great, smooth waves. The wind blew steadily and gently from the south, in the same direction as the current, so the waves did not break.
+
+If it had been different, I would have died long before. As it was, it is surprising how easily and safely my light little boat could ride the sea. Often, as I lay in the bottom with only one eye above the side, I would see the big blue top of a wave rising close above me. But the coracle would only jump a little, dance as if on springs, and go down on the other side as lightly as a bird.
+
+After a while I began to grow very bold, and I sat up to try my skill at paddling. But even a small movement of weight makes a coracle behave very differently. I had hardly moved when the boat stopped her gentle dance. She ran straight down a slope of water so steep that it made my head turn, and drove her nose deep into the side of the next wave, throwing up water.
+
+I was soaked and terrified, and I fell back at once into my old position. Then the coracle seemed to recover her senses and carried me through the waves as softly as before. It was plain that I must not interfere with her. But if I could not change her direction in any way, what hope did I have of reaching land?
+
+I began to be horribly frightened, but I still managed to think clearly. First, moving very carefully, I slowly emptied the water out of the coracle with my sea cap. Then I put my eye above the side once more and began to study how she managed to slip so quietly through the great waves.
+
+From the shore or from a ship, each wave looks like a big, smooth, shining mountain. But I found that it was really just like a line of hills on dry land, full of high points, smooth places and valleys. The coracle, left to herself, turned from side to side and found her way through these lower parts. She avoided the steep slopes and the high, falling tops of the waves.
+
+"Well, now," I thought to myself, "it is plain that I must lie where I am and not disturb the balance. But it is also plain that I can put the paddle over the side and, from time to time, in smooth places, give her a push or two towards land." I did it at once. I lay there on my elbows in a most uncomfortable position, and now and again I gave a weak push or two to turn her towards the shore.
+
+It was very tiring and slow work, but I could see that I was getting closer. As we came near the Cape of the Woods, I saw that I would certainly miss that point, but I had still moved some hundred yards to the east. I was, in fact, close in. I could see the cool green tops of the trees moving together in the breeze, and I felt sure that I would reach the next point of land without fail.

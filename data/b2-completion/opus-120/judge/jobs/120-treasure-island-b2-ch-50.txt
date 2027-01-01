@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 5: My Sea Adventure (3/14)
+
+TEXT:
+I sat down to wait for darkness and ate a large meal of biscuit. It was the perfect night for my purpose. The fog now covered the whole sky. As the last daylight faded, complete blackness settled on Treasure Island. At last I put the coracle, Ben Gunn's small, light boat, on my shoulder and felt my way out of the hollow where I had eaten. By then only two points could be seen in the whole anchorage.
+
+One was the great fire on shore, where the defeated pirates lay drinking in the marsh. The other was only a soft patch of light in the darkness, and it showed where the ship was anchored. She had swung round with the ebb, the tide going out, and her front was now towards me. The only lights on board were in the cabin. What I saw was just the strong light from the back window, shining on the fog.
+
+The tide had already been going out for some time. I had to cross a wide area of wet, soft sand, where I sank several times above the ankle, before I came to the edge of the water. I walked a little way in and, with some strength and skill, set my coracle upright on the surface.
+
+The Ebb Tide Runs
+
+The coracle, as I learned very well before I had finished with her, was a very safe boat for a person of my height and weight. She floated lightly and did well in the waves, but she was the most difficult, uneven little boat to control. Whatever you did, she always went sideways more than any other way, and turning round and round was what she did best. Even Ben Gunn himself has admitted that she was "strange to handle until you knew her ways."
+
+I certainly did not know her ways. She turned in every direction except the one I wanted. Most of the time we were sideways, and I am sure I would never have reached the ship without the tide. Luckily, however I paddled, the tide was still carrying me down, and there lay the Hispaniola right in my path. I could hardly miss her.
+
+First she appeared before me like a spot of something even blacker than the darkness. Then her masts and body began to take shape. The further I went, the faster the tide ran, and the next moment, as it seemed, I was beside her hawser, the thick rope that held her to the anchor, and had taken hold of it.
+
+The hawser was as tight as the string of a bow, because the current was pulling the ship so strongly. All round her, in the blackness, the water bubbled and talked like a little mountain stream. One cut with my sailor's knife, and the Hispaniola would go rushing away down the tide.
+
+So far, so good. But then I remembered that a tight hawser, if it is suddenly cut, is as dangerous as a kicking horse. If I were foolish enough to cut the Hispaniola from her anchor, it was ten to one that the coracle and I would be knocked right out of the water.
+
+This stopped me completely, and if luck had not helped me again, I would have had to give up my plan. But the light winds from the south-east and south had moved round to the south-west after dark. While I was thinking, a breath of wind came, caught the Hispaniola, and pushed her up against the current. To my great joy, I felt the hawser loosen in my hand, and for a second my hand went under water.
+
+With that I made up my mind. I took out my knife, opened it with my teeth, and cut one thin rope of the hawser after another, until only two were holding the ship. Then I lay quiet, waiting to cut these last two when a breath of wind loosened the hawser once more.
+
+All this time I had heard loud voices from the cabin. But to tell the truth, my mind had been so full of other thoughts that I had hardly listened. Now, when I had nothing else to do, I began to pay more attention.
+
+I recognised one voice. It belonged to the coxswain, the sailor who steered, Israel Hands, who had been Flint's gunner in former days. The other was, of course, my friend with the red nightcap. Both men were clearly drunk, and they were still drinking. Even while I was listening, one of them, with a drunken cry, opened the back window and threw out something that I guessed was an empty bottle. But they were not only drunk; they were plainly very angry. Curses flew like hail, and every now and then there was such an explosion of anger that I was sure it would end in a fight. But each time the quarrel passed, and the voices grew lower for a while, until the next crisis came and also passed without result.
+
+On shore, I could see the great camp fire burning warmly through the trees. Someone was singing a dull, slow old sailor's song. His voice dropped and shook at the end of every verse, and the song seemed to have no end except the singer's patience. I had heard it more than once on the voyage, and I remembered that it told of a ship that went to sea with seventy-five men, and of only one who was still alive.

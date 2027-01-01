@@ -1,0 +1,57 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 1: The Old Buccaneer (6/14)
+
+TEXT:
+At about noon I stopped at the captain's door with some cool drinks and medicines. He was lying almost as we had left him, only a little higher, and he seemed both weak and excited.
+
+"Jim," he said, "you're the only one here who's worth anything, and you know I've always been good to you. Every month I've given you a silver fourpenny for yourself. And now you see, mate, I'm very weak, and everyone has left me. Jim, you'll bring me one little cup of rum now, won't you, mate?"
+
+"The doctor -" I began.
+
+But he interrupted me and cursed the doctor, in a weak voice but with all his heart. "Doctors are all fools," he said, "and that doctor there, what does he know about seafaring men? I've been in places as hot as fire, with my mates dropping dead of yellow fever all round, and the land moving like the sea with earthquakes. What does the doctor know of lands like that? And I lived on rum, I tell you. It's been food and drink to me, and like a wife too. If I can't have my rum now, I'm a poor old wreck. My death will be your fault, Jim, and that fool of a doctor's." And he went on cursing for a while.
+
+"Look, Jim, how my fingers shake," he continued in a begging voice. "I can't keep them still. I haven't had a drop this whole day. If I don't have some rum, Jim, I'll start seeing horrible things. I've seen some already. I saw old Flint quite clearly in the corner there, behind you. I'm a man who has lived a rough life, and if the horrors come, I'll make terrible trouble. Your doctor himself said one glass wouldn't hurt me. I'll give you a golden guinea, a good gold coin, for one cup, Jim."
+
+He was growing more and more excited. This worried me because my father was very ill that day and needed quiet. Besides, the doctor's words, which he had repeated, made me feel safer. But I was rather offended that he offered me money.
+
+"I don't want any of your money," I said, "except what you owe my father. I'll get you one glass, and no more."
+
+When I brought it to him, he seized it greedily and drank it all.
+
+"Yes, yes," he said, "that's a bit better, sure enough. And now, mate, did that doctor say how long I was to lie here in this old bed?"
+
+"A week at least," I said.
+
+"Thunder!" he cried. "A week! I can't do that. They'd give me the black spot by then. Those fools are looking for me at this very moment. They couldn't keep their own share, and they want to take what belongs to another man. Is that the way a seaman should behave, I want to know? But I'm a careful man. I never wasted my good money, or lost it either, and I'll trick them again. I'm not afraid of them. I'll set sail, mate, and fool them again."
+
+As he spoke, he had got up with great difficulty. He held my shoulder so tightly that I almost cried out, and his legs moved like dead weights. His words were brave, but his voice was sadly weak. When he was sitting on the edge of the bed, he stopped.
+
+"That doctor's finished me," he said quietly. "My ears are singing. Lay me back."
+
+Before I could help much, he had fallen back, and he lay silent for a while.
+
+"Jim," he said at last, "you saw that seafaring man today?"
+
+"Black Dog?" I asked.
+
+"Ah! Black Dog," he said. "He's a bad one, but there are worse men who sent him. Now, if I can't get away, and they give me the black spot, remember, it's my old sea-chest they're after. You get on a horse. You can ride, can't you? Well, then, you get on a horse and go to - well, yes, I will! - to that damned fool of a doctor. Tell him to call everyone together, magistrates and all that. He can catch them here at the Admiral Benbow, all old Flint's crew, man and boy, all of them that are left. I was first mate, I was, old Flint's first mate, his second in command, and I'm the only one who knows the place. He gave it to me at Savannah, when he lay dying, just as if I was dying now, you see. But don't tell anyone unless they give me the black spot, or unless you see that Black Dog again, or a seafaring man with one leg, Jim. Him above all."
+
+"But what is the black spot, captain?" I asked.
+
+"That's a summons, mate, an order you must obey. I'll tell you more if they do that. But you keep your eyes open, Jim, and I'll share equally with you, upon my honour."

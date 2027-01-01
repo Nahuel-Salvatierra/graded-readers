@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 1: The Old Buccaneer (9/14)
+
+TEXT:
+They say that fear passes easily from one person to another, but an argument can also make people much braver. So when everyone had spoken, my mother made them a speech. She would not, she said, lose money that belonged to her fatherless boy.
+
+"If none of the rest of you dare," she said, "Jim and I dare. We will go back the way we came, and small thanks to you big, heavy, cowardly men. We'll have that chest open, even if we die for it. And please lend me that bag, Mrs. Crossley, to bring back the money that is ours by law."
+
+Of course I said I would go with my mother, and of course they all cried out that we were mad, but even then not one man would go with us. They would only give me a loaded pistol in case we were attacked, and promise to have horses ready in case we were followed on our return. Meanwhile one boy would ride ahead to the doctor's house to find armed help.
+
+My heart was beating hard when the two of us set out in the cold night on this dangerous adventure. A full moon was beginning to rise and shone red through the top of the fog. This made us hurry more, because it was plain that before we came out again, all would be as bright as day, and anyone watching would see us leave. We moved along the hedges, silently and quickly, and we did not see or hear anything to increase our fear. At last, to our relief, the door of the Admiral Benbow closed behind us.
+
+I locked it at once, and we stood for a moment in the dark, breathing hard, alone in the house with the dead captain's body. Then my mother got a candle from the bar and, holding each other's hands, we went into the parlour. He lay as we had left him, on his back, with his eyes open and one arm stretched out.
+
+"Pull down the blind, Jim," whispered my mother. "They might come and watch outside. And now," she said when I had done so, "we have to get the key off that, and who is going to touch it, I should like to know!" She almost sobbed as she said the words.
+
+I went down on my knees at once. On the floor close to his hand there was a little round piece of paper, blackened on one side. I could not doubt that this was the black spot. I picked it up and found this short message on the other side, in very good, clear writing: "You have till ten tonight."
+
+"He had till ten, Mother," I said, and just as I said it, our old clock began to strike. This sudden noise gave us a terrible shock, but the news was good, for it was only six.
+
+"Now, Jim," she said, "that key."
+
+I felt in his pockets, one after another. They held only a few small coins, a thimble, some thread and big needles, a piece of tobacco bitten at the end, his knife with the crooked handle, a pocket compass, and a box for lighting fires. I began to lose hope.
+
+"Perhaps it's round his neck," suggested my mother.
+
+Fighting a strong feeling of disgust, I tore open his shirt at the neck. There, sure enough, we found the key, hanging on a piece of dirty string, which I cut with his own knife. This filled us with hope, and we hurried upstairs to the little room where he had slept so long, and where his box had always stood.
+
+On the outside it was like any other seaman's chest. The letter "B" was burned on the top with a hot iron, and the corners were rather broken, as if by long, rough use.
+
+"Give me the key," said my mother. Though the lock was very stiff, she turned it and threw back the lid in a moment.
+
+A strong smell of tobacco and tar rose from inside, but we could see nothing on the top except a suit of very good clothes, carefully brushed and folded. They had never been worn, my mother said. Under that was a mixture of things: a quadrant, which sailors use to find their position, a tin cup, several sticks of tobacco, two pairs of very handsome pistols, a bar of silver, an old Spanish watch and some other small objects of little value, mostly foreign. There were also a pair of compasses made with brass, and five or six curious West Indian shells. I have often wondered since then why he carried these shells with him in his wandering, guilty and hunted life.
+
+So far only the silver and the small objects had any value, and neither was of use to us. Underneath there was an old boat-cloak, white with sea salt from many harbours. My mother pulled it up impatiently, and there in front of us lay the last things in the chest. One was a bundle tied up in oilcloth, a cloth that keeps out water, and it looked like papers. The other was a canvas bag that gave out the sound of gold when we touched it.
+
+"I'll show these criminals that I'm an honest woman," said my mother. "I'll have what I am owed, and not a penny more. Hold Mrs. Crossley's bag." And she began to count the amount of the captain's bill from the sailor's bag into the one that I was holding.

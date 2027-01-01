@@ -1,0 +1,25 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 6: Captain Silver (18/18)
+
+TEXT:
+All of us had a large share of the treasure and used it wisely or foolishly, according to our characters. Captain Smollett has now retired from the sea. Gray saved his money, and he suddenly wanted to rise in the world. So he studied his profession, and he is now mate, the officer below the captain, and part owner of a fine sailing ship. He is married too, and has children. As for Ben Gunn, he got a thousand pounds, which he spent or lost in three weeks. In fact it was nineteen days, for he was back begging on the twentieth. Then he was given a job as a gatekeeper, exactly as he had feared on the island. He is still alive. The country boys like him very much, though they also laugh at him, and he is a well-known singer in church on Sundays and holy days.
+
+Of Silver we have heard no more. That terrible sailor with one leg has at last gone completely out of my life. But I suppose he met his old Black wife, and perhaps he still lives in comfort with her and Captain Flint, his parrot. I suppose we should hope so, for his chances of comfort in another world are very small.
+
+The silver bars and the weapons still lie, as far as I know, where Flint buried them, and I will certainly leave them there. Nothing could ever drag me back to that cursed island. In my worst dreams I hear the waves crashing on its coasts, or I sit up suddenly in bed with the sharp voice of Captain Flint still ringing in my ears: "Pieces of eight! Pieces of eight!"

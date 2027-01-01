@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 2: The Sea-cook (13/13)
+
+TEXT:
+"You were no more a fool than I was, sir," replied the captain. "Before a crew rebels, there are always signs. Any man with eyes in his head can see the trouble coming and do something about it. But this crew," he added, "beats me."
+
+"Captain," said the doctor, "if you will allow me, that is Silver's work. He is a very remarkable man."
+
+"He would look remarkably good hanging from a rope, sir," replied the captain. "But this is only talk, and it leads nowhere. I see three or four points, and with Mr. Trelawney's permission, I'll name them."
+
+"You are the captain, sir. It is for you to speak," said Mr. Trelawney grandly.
+
+"First point," began Mr. Smollett. "We must go on, because we can't turn back. If I gave the order to turn the ship around, they would attack us at once. Second point, we have time, at least until this treasure is found. Third point, some of the men are loyal. Now, sir, we will have to fight sooner or later. I suggest that we act first, and attack one fine day when they least expect it. I suppose we can count on your own servants from home, Mr. Trelawney?"
+
+"As much as on myself," declared the squire.
+
+"That's three," the captain counted. "With us, that makes seven, including Hawkins here. Now, what about the honest sailors?"
+
+"They are most likely Trelawney's own men," said the doctor, "the ones he found for himself before he met Silver."
+
+"No," replied the squire. "Israel Hands was one of mine."
+
+"I did think I could trust Hands," added the captain.
+
+"And to think that they're all Englishmen!" cried the squire. "Sir, I almost want to blow up the ship!"
+
+"Well, gentlemen," said the captain, "the best that I can say is not much. We must wait, if you please, and watch carefully. It's hard on a man, I know. It would be pleasanter to start the fight. But nothing else can be done until we know who is with us. Wait, and hope for a good chance: that's my view."
+
+"Jim here," said the doctor, "can help us more than anyone. The men are not shy with him, and Jim is a boy who notices things."
+
+"Hawkins, I put enormous trust in you," added the squire.
+
+I began to feel quite desperate at this, because I felt completely helpless. And yet, by a strange series of events, it was through me that safety came. In the meantime, whatever we said, we could trust only seven of the twenty-six people on board. One of these seven was a boy, so the grown men on our side were six against their nineteen.

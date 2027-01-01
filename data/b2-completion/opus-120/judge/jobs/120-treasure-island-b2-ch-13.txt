@@ -1,0 +1,65 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 1: The Old Buccaneer (12/14)
+
+TEXT:
+The rider tried to save him, but he could not. Pew went down with a cry that rang high into the night, and the horse's four feet struck him and passed over him. He fell on his side, then gently rolled on to his face and moved no more.
+
+I jumped to my feet and called to the riders. They were already stopping, horrified at the accident, and I soon saw who they were. One, far behind the rest, was the boy who had gone from the village to Dr. Livesey's. The rest were revenue officers, the king's men who fight smuggling. He had met them on the way, and had been clever enough to come back with them at once. Their chief, Supervisor Dance, had heard of the lugger, the small sailing ship in Kitt's Hole, and so had set out that night in our direction. That saved our lives.
+
+Pew was completely dead. As for my mother, we carried her up to the village, and a little cold water and smelling salts soon woke her. She was no worse for her terror, though she still complained about the rest of the money. Meanwhile the supervisor rode on, as fast as he could, to Kitt's Hole. But his men had to get down and feel their way through the little valley, leading and sometimes supporting their horses, and always afraid of a surprise attack. So it was no surprise that when they arrived, the lugger was already moving, though still close to land.
+
+Mr. Dance called out to the ship. A voice answered, telling him to keep out of the moonlight or he would be shot, and at the same time a bullet flew close by his arm. Soon after, the lugger went round the point of land and disappeared. Mr. Dance stood there, as he said, "like a fish out of water," and all he could do was to send a man to B---- to warn the cutter, the officers' fast ship.
+
+"And that," he said, "is almost useless. They've got away, and that's the end of it. Only," he added, "I'm glad I stepped on Master Pew's toes," for by this time he had heard my story.
+
+I went back with him to the Admiral Benbow, and you cannot imagine a house so badly broken up. These men had even thrown down the clock in their wild search for my mother and me. Nothing had actually been taken except the captain's money-bag and a little silver from our money drawer, but I could see at once that we were ruined. Mr. Dance could not understand it at all.
+
+"They got the money, you say? Well, then, Hawkins, what on earth were they looking for? More money, I suppose?"
+
+"No, sir, not money, I think," I replied. "In fact, sir, I believe I have the thing in my breast pocket, and to tell you the truth, I would like to put it somewhere safe."
+
+"Of course, boy, quite right," he said. "I'll take it, if you like."
+
+"I thought perhaps Dr. Livesey -" I began.
+
+"Perfectly right," he interrupted very cheerfully, "perfectly right. He's a gentleman and a magistrate. And now I think of it, I might as well ride there myself and report to him or the squire. Master Pew's dead, after all. I'm not sorry, but he's dead, you see, and people will use it against an officer of the king if they can. Now, Hawkins, if you like, I'll take you along."
+
+I thanked him warmly for the offer, and we walked back to the village, where the horses were. By the time I had told my mother my plan, they were all ready to ride.
+
+"Dogger," said Mr. Dance, "you have a good horse. Take this boy up behind you."
+
+As soon as I was up, holding on to Dogger's belt, the supervisor gave the word, and the party set off at a quick trot on the road to Dr. Livesey's house.
+
+The Captain's Papers
+
+We rode hard all the way until we stopped at Dr. Livesey's door. The front of the house was all dark.
+
+Mr. Dance told me to jump down and knock, and Dogger let me use his stirrup to climb down. The maid opened the door almost at once.
+
+"Is Dr. Livesey in?" I asked.
+
+No, she said. He had come home in the afternoon, but had gone up to the hall, the squire's great house, to have dinner and spend the evening with him.
+
+"So that's where we'll go, boys," said Mr. Dance.
+
+This time, as the distance was short, I did not ride, but ran beside Dogger's horse, holding the stirrup strap. We went to the park gates and up the long, leafless, moonlit drive, to where the white line of the hall buildings stood among great old gardens. Here Mr. Dance got down, took me with him, and was let into the house at once.
+
+The servant led us down a passage with mats on the floor and into a great library at the end. It was full of bookcases, with stone heads of famous men on top of them. There the squire and Dr. Livesey sat, with pipes in their hands, on either side of a bright fire.
+
+I had never seen the squire so close. He was a tall man, over six feet high, and broad too. He had an honest, rough face, made red and lined by his long travels. His eyebrows were very black and moved easily, and this gave him a look of some temper, not a bad one, you would say, but quick and proud.

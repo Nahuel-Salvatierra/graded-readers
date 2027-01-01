@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 3: My Shore Adventure (2/7)
+
+TEXT:
+And it was not only we, the people of the cabin, who saw the danger. Long John was working hard, going from group to group and giving plenty of good advice, and no man could have set a better example. He was even more willing and polite than usual, and he was all smiles to everyone. If an order was given, John was on his crutch in an instant, with the most cheerful "Aye, aye, sir!" in the world. When there was nothing else to do, he sang one song after another, as if to hide the anger of the rest.
+
+Of all the gloomy things about that gloomy afternoon, this obvious worry on the part of Long John seemed the worst.
+
+We held a meeting in the cabin.
+
+"Sir," said the captain, "if I risk another order, the whole crew will attack us at once. You see, sir, this is the situation. I get a rude answer, don't I? Well, if I answer back, they'll be fighting us in two seconds. If I don't, Silver will see that there's a reason for it, and our secret will be out. Now, there's only one man we can rely on."
+
+"And who is that?" asked the squire.
+
+"Silver, sir," replied the captain. "He wants to quieten things down as much as you and I do. This is only a bit of bad temper. He'd soon talk them out of it if he had the chance, and I propose to give him the chance. Let's allow the men an afternoon ashore. If they all go, we'll keep the ship and fight from it. If none of them go, well then, we'll hold the cabin, and may God defend the right. If some go, mark my words, sir, Silver will bring them back on board as gentle as lambs."
+
+So it was decided. Loaded pistols were given to all the men we were sure of. We told Hunter, Joyce and Redruth our secret, and they received the news with less surprise and more courage than we had expected. Then the captain went on deck and spoke to the crew.
+
+"My lads," he said, "we've had a hot day, and we're all tired and in a bad mood. A trip ashore won't hurt anybody. The boats are still in the water. You can take them, and as many as like may go ashore for the afternoon. I'll fire a gun half an hour before sunset."
+
+I believe the silly fellows thought they would fall over treasure as soon as they landed. They all stopped sulking in a moment and gave a cheer. It echoed from a faraway hill, and sent the birds flying and screaming round the harbour once more.
+
+The captain was too clever to stay in the way. He disappeared in a moment and left Silver to arrange the party, and I think it was just as well. If he had been on deck, he could no longer even have pretended not to understand the situation. It was as plain as day. Silver was the real captain, and he had a very rebellious crew. I was soon to see proof that there were honest sailors on board, but they must have been very stupid fellows. Or rather, I suppose the truth was this. The bad example of the leaders had affected all the men, some more and some less. But a few, who were mainly good fellows, could not be led or pushed any further. It is one thing to be lazy and avoid work. It is quite another to take a ship and murder a number of innocent men.
+
+At last, however, the party was ready. Six men were to stay on board, and the other thirteen, including Silver, began to get into the boats.
+
+It was then that I had the first of the mad ideas that did so much to save our lives. If Silver left six men behind, it was plain that our side could not take the ship and fight from it. And since only six were left, it was equally plain that the cabin party did not need my help for the moment. I decided at once to go ashore. In a second I had slipped over the side and curled up in the front of the nearest boat, and almost at the same moment it moved off.
+
+No one took any notice of me, except the man who was rowing at the front. "Is that you, Jim?" he said. "Keep your head down." But Silver, from the other boat, looked across sharply and called out to ask if it was me. From that moment I began to regret what I had done.
+
+The two crews raced for the beach. But my boat had started first, and it was both lighter and better rowed, so it shot far ahead of the other. Its front ran in among the trees on the shore. I caught a branch, swung myself out, and ran into the nearest bushes while Silver and the rest were still a hundred yards behind.
+
+"Jim, Jim!" I heard him shouting.
+
+But, as you may suppose, I paid no attention. Jumping, bending low and pushing through the bushes, I ran straight ahead until I could run no longer.
+
+The First Blow
+
+I was so pleased at having escaped from Long John that I began to enjoy myself, and I looked around with some interest at the strange land that I was in.

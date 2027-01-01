@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 5: My Sea Adventure (12/14)
+
+TEXT:
+"Jim," he said, "I think we're both stuck, you and I, and we'll have to make an agreement. I'd have had you if the ship hadn't jumped like that. But I never have any luck, and it seems I'll have to surrender. That comes hard, you see, for an experienced seaman to a ship's boy like you, Jim."
+
+I was drinking in his words and smiling away, very pleased with myself, when, in an instant, his right hand went back over his shoulder. Something sang through the air like an arrow. I felt a blow and then a sharp pain, and there I was, pinned to the mast by the shoulder. In the terrible pain and surprise of the moment, both my pistols went off. I can hardly say that I meant to fire, and I am sure I did not aim. Both pistols fell out of my hands, but they did not fall alone. With a choked cry, Hands let go of the ropes and fell head first into the water.
+
+"Pieces of Eight"
+
+Because the ship was leaning so much, the masts hung far out over the water, and from my seat high on the mast I had nothing below me but the surface of the bay. Hands had not climbed so far. He was therefore nearer to the ship, and he fell between me and its side. He rose once to the surface in a cloud of foam and blood, and then sank again for good. When the water became still, I could see him lying in a heap on the clean, bright sand in the shadow of the ship. A fish or two shot past his body. Sometimes, when the water trembled, he seemed to move a little, as if he were trying to rise. But he was certainly dead, both shot and drowned. He was food for fish in the very place where he had planned to kill me.
+
+As soon as I was sure of this, I began to feel sick, faint and terrified. The hot blood was running over my back and chest. The dagger, where it had pinned my shoulder to the mast, seemed to burn like a hot iron. Yet it was not so much this real pain that troubled me, for I thought I could bear that without complaint. It was the horror of falling from the mast into that still green water, beside the body of Hands.
+
+I held on with both hands until my nails ached, and I shut my eyes as if to hide the danger. Little by little my mind cleared, my heart beat more normally, and I was in control of myself once more.
+
+My first thought was to pull out the dagger. But either it was stuck too hard or my courage failed me, and I gave up with a violent shudder. Strangely enough, that shudder did the work. The knife, in fact, had come as near as possible to missing me altogether. It held me by only a small piece of skin, and the shudder tore this away. The blood ran down faster, to be sure, but I was free again, held to the mast only by my coat and shirt.
+
+I pulled these loose with a sudden jerk, and then got back to the deck by the ropes on the right side. I was so shaken that nothing in the world would have made me go again onto the ropes on the left, which hung over the water and from which Israel had just fallen.
+
+I went below and did what I could for my wound. It hurt a good deal and still bled freely, but it was neither deep nor dangerous, and it did not trouble me much when I used my arm. Then I looked around me. As the ship was now, in a sense, my own, I began to think of clearing it of its last passenger, the dead man, O'Brien.
+
+He had been thrown, as I have said, against the ship's side. He lay there like some horrible, awkward puppet, as large as life, but very different from life in colour and beauty. In that position I could easily deal with him, and after so many terrible adventures I had lost almost all my fear of the dead. I took him by the waist as if he had been a sack of grain and, with one good push, threw him over the side. He went in with a loud splash, and the red cap came off and stayed floating on the surface. As soon as the water grew calm, I could see him and Israel lying side by side, both seeming to move as the water trembled. O'Brien, though still quite a young man, was very bald. There he lay, with that bald head across the knees of the man who had killed him, and the quick fish swimming to and fro over both of them.
+
+I was now alone on the ship, and the tide had just turned. The sun was so near setting that the shadow of the pines on the western shore already reached right across the anchorage and fell in patterns on the deck. The evening wind had risen. Although the hill with the two peaks on the east kept most of it away, the ropes had begun to sing a little softly, and the loose sails to shake to and fro.

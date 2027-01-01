@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 5: My Sea Adventure (9/14)
+
+TEXT:
+The wind, which was doing just what we wanted, now moved round to the west. This made it even easier to run from the north-east corner of the island to the mouth of North Inlet. But we had no means of anchoring, and we dared not beach the ship until the tide had risen a good deal further, so we had time to fill. Hands told me how to make the ship stay almost still. After many attempts I succeeded, and we both sat in silence over another meal.
+
+"Captain," he said at last, with that same uncomfortable smile, "here's my old shipmate, O'Brien. Suppose you threw him into the sea? I'm not particular as a rule, and I don't blame myself for finishing him off. But I don't think he's very pretty to look at now, do you?"
+
+"I'm not strong enough, and I don't like the job. He can stay there, as far as I'm concerned," I said.
+
+"This is an unlucky ship, this Hispaniola, Jim," he went on, blinking. "A great many men have been killed in her. A lot of poor seamen are dead and gone since you and I set out from Bristol. I never saw such rotten luck. Take O'Brien here. He's dead, isn't he? Well, I'm no scholar, and you're a lad who can read and do sums. So, to put it simply, do you think a dead man is dead for good, or does he come alive again?"
+
+"You can kill the body, Mr. Hands, but not the spirit. You must know that already," I replied. "O'Brien there is in another world, and may be watching us."
+
+"Ah!" he said. "Well, that's unfortunate. It seems that killing people is a waste of time. Still, spirits don't count for much, from what I've seen. I'll take my chance with the spirits, Jim. And now that you've spoken freely, I'd be grateful if you'd step down into that cabin and get me a... well, a... shiver my timbers! I can't think of the name of it. Well, get me a bottle of wine, Jim. This brandy's too strong for my head."
+
+Now, the way Hands hesitated seemed unnatural, and I did not believe for a moment that he preferred wine to brandy. The whole story was an excuse. He wanted me to leave the deck; that much was plain. But I could not imagine why. His eyes never met mine. They kept wandering to and fro, up and down, now looking at the sky, now glancing quickly at the dead O'Brien. All the time he kept smiling and putting out his tongue in the most guilty, embarrassed way, so that a child could have seen that he was planning some trick. I answered quickly, however, because I saw where my advantage lay. With a man as stupid as this, I could easily hide my suspicions to the end.
+
+"Some wine?" I said. "Far better. Will you have white or red?"
+
+"Well, I think it's about the same to me, shipmate," he replied. "If it's strong, and there's plenty of it, what's the difference?"
+
+"All right," I answered. "I'll bring you port, Mr. Hands. But I'll have to search for it."
+
+With that I hurried down the stairs, making all the noise I could. Then I slipped off my shoes, ran quietly along the passage below the deck, climbed the ladder at the front of the ship, and put my head out of the opening there. I knew he would not expect to see me in that place, but I was as careful as possible. And certainly the worst of my suspicions proved true.
+
+He had risen to his hands and knees. His leg clearly hurt him sharply when he moved, for I could hear him hold back a groan, yet he dragged himself across the deck at a good speed. In half a minute he had reached the left side of the ship. There, out of a coil of rope, he took a long knife, or rather a short dagger, stained with blood right up to the handle. He looked at it for a moment, pushing out his lower jaw, and tried the point on his hand. Then he quickly hid it inside his jacket and went back to his old place against the ship's side.
+
+This was all I needed to know. Israel could move about, and he was now armed. If he had taken so much trouble to get rid of me, it was plain that I was meant to be the victim. What he would do afterwards was, of course, more than I could say. He might try to crawl right across the island from North Inlet to the camp among the swamps. Or he might fire Long Tom, the ship's big gun, hoping that his own friends would be the first to come and help him.
+
+Yet I felt sure that I could trust him on one point, because there we both wanted the same thing, and that was what to do with the schooner. We both wanted her to be run ashore safely in a sheltered place, so that, when the time came, she could be got off again with as little work and danger as possible. Until that was done, I believed that he would certainly let me live.
+
+While I was thinking the matter over, I had not been standing still. I had crept back to the cabin, slipped into my shoes again, and picked up the first bottle of wine I touched. Now, with this as my excuse, I appeared on deck again.

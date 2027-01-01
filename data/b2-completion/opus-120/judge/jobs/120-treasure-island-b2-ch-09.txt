@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 1: The Old Buccaneer (8/14)
+
+TEXT:
+The poor captain looked up, and in one moment the effect of the rum left him and he was completely sober. His face did not show terror so much as a deadly sickness. He moved as if to stand up, but I do not believe he had enough strength left in his body.
+
+"Now, Bill, sit where you are," said the beggar. "I can't see, but I can hear a finger move. Business is business. Hold out your left hand. Boy, take his left hand by the wrist and bring it near to my right."
+
+We both obeyed him exactly. I saw him pass something from the hand that held his stick into the palm of the captain's hand, which closed on it instantly.
+
+"And now that's done," said the blind man. At these words he suddenly let go of me and, moving with unbelievable skill and speed, jumped out of the parlour and into the road. I still stood without moving, and I could hear his stick go tap-tap-tapping into the distance.
+
+It was some time before the captain or I seemed to understand what had happened. At last, at about the same moment, I let go of his wrist, which I was still holding, and he pulled in his hand and looked quickly into the palm.
+
+"Ten o'clock!" he cried. "Six hours. We'll beat them yet," and he jumped to his feet.
+
+But as he did so, he lost his balance and put his hand to his throat. He stood swaying for a moment, and then, with a strange sound, fell face down to the floor.
+
+I ran to him at once, calling to my mother. But it was no use hurrying. The captain had died from a sudden, violent stroke. It is a strange thing to understand, because I had certainly never liked the man, though lately I had begun to pity him. But as soon as I saw that he was dead, I burst into tears. It was the second death I had known, and the sorrow of the first was still fresh in my heart.
+
+The Sea-chest
+
+Of course, I immediately told my mother all that I knew, and perhaps I should have told her long before. We saw at once that we were in a difficult and dangerous position. Some of the man's money, if he had any, was certainly owed to us. But it was not likely that our captain's shipmates would give up any of it to pay the dead man's debts, above all the two I had seen, Black Dog and the blind beggar. The captain had ordered me to ride at once for Dr. Livesey, but that would have left my mother alone and unprotected, so I could not think of it.
+
+Indeed, it seemed impossible for either of us to stay much longer in the house. The coals falling in the kitchen fire, and even the ticking of the clock, filled us with fear. We seemed to hear footsteps coming near from every side. The dead body of the captain lay on the parlour floor, and I thought of that hateful blind beggar, who might be close by and ready to return. There were moments when I nearly jumped out of my skin with terror. We had to decide something quickly, and at last we thought of going out together to look for help in the nearby village. We did so at once. Without even putting on our hats, we ran out into the growing darkness and the frosty fog.
+
+The village was only a few hundred yards away, though out of sight, on the other side of the next cove. What encouraged me greatly was that it lay in the opposite direction from the one the blind man had come from, and where he had probably returned. We were not many minutes on the road, though we sometimes stopped to hold each other and listen. But there was no unusual sound, nothing but the low noise of the small waves and the cries of the birds in the wood.
+
+The candles were already lit when we reached the village, and I shall never forget how much it cheered me to see the yellow light in doors and windows. But that, as it turned out, was the best help we were likely to get there. You would have thought the men would be ashamed of themselves, but nobody would agree to return with us to the Admiral Benbow. The more we told them of our troubles, the more they all, men, women and children, stayed close to the safety of their houses.
+
+The name of Captain Flint was strange to me, but some people there knew it well enough, and it filled them with terror. Besides, some men who had been working in the fields on the far side of the Admiral Benbow remembered seeing several strangers on the road. They had thought these were smugglers, men who bring in goods secretly, and had run away. At least one man had seen a lugger, a small sailing ship, in the place we called Kitt's Hole. In fact, any companion of the captain's was enough to frighten them to death. In short, several people were quite willing to ride to Dr. Livesey's house, which lay in another direction, but not one would help us to defend the inn.

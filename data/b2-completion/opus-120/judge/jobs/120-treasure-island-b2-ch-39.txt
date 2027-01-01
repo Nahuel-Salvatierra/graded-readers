@@ -1,0 +1,61 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 4: The Stockade (4/12)
+
+TEXT:
+In the meantime we had been moving at a good speed for such an overloaded boat, and only a little water had come in. Thirty or forty more strokes of the oars would bring us to the beach, because the falling tide had already uncovered a narrow line of sand below the trees. We no longer had to fear the pirates' boat, which was already hidden from us by the little point of land. The tide, which had so cruelly delayed us, was now helping us by delaying our attackers. The one danger was the cannon.
+
+"If I dared," said the captain, "I'd stop and shoot another man."
+
+But it was plain that they would let nothing delay their shot. They had not even looked at their fallen companion, though he was not dead, and I could see him trying to crawl away.
+
+"Ready!" cried the squire.
+
+"Stop!" cried the captain, as quick as an echo.
+
+And he and Redruth pulled backwards so hard that the back of the boat went right under the water. At the same instant we heard the cannon. This was the first shot that Jim heard, because the sound of the squire's shot had not reached him. Not one of us knew exactly where the ball passed. I think it went over our heads, and its wind may have helped to cause our disaster.
+
+In any case, the back of the boat sank, quite gently, in three feet of water. The captain and I were left on our feet, facing each other. The other three fell right in, head first, and came up again wet through and blowing out water.
+
+So far there was no great harm. No lives were lost, and we could walk ashore safely through the water. But all our supplies were at the bottom, and to make things worse, only two guns out of five could still be used. I had taken mine from my knees and held it over my head, without thinking. As for the captain, he had carried his over his shoulder on a strap and, like a wise man, he had kept the firing part at the top. The other three had gone down with the boat.
+
+To add to our worry, we heard voices already coming near us in the woods along the shore. We were in danger of being cut off from the stockade, when we were only half able to fight. And we had another fear. If six men attacked Hunter and Joyce, would they have the good sense and courage to stand firm? Hunter was steady; we knew that. About Joyce we were doubtful. He was a pleasant, polite servant, good at brushing one's clothes, but not completely suited to war.
+
+With all this in our minds, we went ashore through the water as fast as we could. We left behind us the poor little boat and a good half of all our powder and food.
+
+Narrative Continued by the Doctor: End of the First Day's Fighting
+
+We hurried through the narrow wood between us and the stockade. At every step the voices of the pirates sounded nearer. Soon we could hear their feet as they ran, and the branches breaking as they pushed through the bushes.
+
+I began to see that we would have a serious fight, and I checked that my gun was ready to fire.
+
+"Captain," I said, "Trelawney is the best shot. Give him your gun. His own is useless."
+
+They exchanged guns. Trelawney had been silent and cool since the trouble began. He stopped for a moment to make sure that the gun was ready for use. At the same time, I noticed that Gray had no weapon, and I handed him my cutlass, a short, heavy sword. It did all our hearts good to see him spit in his hand, look fierce, and swing the blade through the air until it sang. Every line of his body showed that our new man would be useful.
+
+Forty steps further on, we came to the edge of the wood and saw the stockade in front of us. We reached the fence at about the middle of the south side. Almost at the same time, seven mutineers appeared at the south-western corner, shouting loudly, with Job Anderson, the boatswain, at their head.
+
+They stopped as if they were surprised. Before they recovered, the squire and I had time to fire, and so did Hunter and Joyce from the log house. The four shots did not come quite together, but they did the job. One of the enemy actually fell, and the rest, without hesitating, turned and ran in among the trees.
+
+After we had loaded our guns again, we walked down the outside of the fence to look at the fallen enemy. He was quite dead, shot through the heart.
+
+We were beginning to celebrate our success. But just at that moment a pistol fired in the bushes, and a bullet whistled close past my ear. Poor Tom Redruth stumbled and fell full length on the ground. The squire and I fired back, but with nothing to aim at, we probably only wasted powder. Then we loaded again and turned our attention to poor Tom.
+
+The captain and Gray were already examining him, and I saw at once that there was no hope.
+
+I believe that our quick reply had driven the mutineers away once more, because no one stopped us when we lifted the poor old gamekeeper over the fence and carried him, groaning and bleeding, into the log house.

@@ -1,0 +1,91 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 2: The Sea-cook (5/13)
+
+TEXT:
+"Of course he may," said the squire. "Take your hat, Hawkins, and we'll see the ship."
+
+Powder and Arms
+
+The Hispaniola lay some way out. Our boat passed under the carved figures on the fronts of many other ships and round behind them. Their anchor ropes sometimes scraped the bottom of our boat and sometimes swung above us. At last we stepped on board, and were met and saluted by the mate, Mr. Arrow, a brown old sailor with earrings and slightly crossed eyes. He and the squire were very friendly, but I soon noticed that things were not the same between Mr. Trelawney and the captain.
+
+The captain was a sharp-looking man who seemed angry with everything on board. He soon told us why, for we were hardly in the cabin when a sailor followed us.
+
+"Captain Smollett, sir, is asking to speak with you," he said.
+
+"I am always at the captain's orders. Show him in," said the squire.
+
+The captain, who was close behind his messenger, entered at once and shut the door behind him.
+
+"Well, Captain Smollett, what have you to say? All is well, I hope; everything in order and ready for sea?"
+
+"Well, sir," said the captain, "I believe it's better to speak plainly, even if I offend you. I don't like this voyage; I don't like the men; and I don't like my officer. That's short and clear."
+
+"Perhaps, sir, you don't like the ship?" asked the squire, clearly very angry.
+
+"I haven't seen her tested, sir," said the captain. "She seems a good, quick ship; I can't say more."
+
+"Possibly, sir, you don't like your employer, either?" said the squire.
+
+But here Dr. Livesey interrupted.
+
+"Wait a moment," he said, "wait a moment. Questions like that only produce bad feeling. The captain has said too much or too little, and I need him to explain his words. You say you don't like this voyage. Now, why?"
+
+"I was hired, sir, on what we call sealed orders: I was to sail this ship wherever that gentleman told me, and ask no more," said the captain. "So far, so good. But now I find that every ordinary sailor on board knows more than I do. I don't call that fair, now, do you?"
+
+"No," said Dr. Livesey, "I don't."
+
+"Next," said the captain, "I learn that we are going after treasure, and I hear it from my own men, mind you. Now, treasure is dangerous work. I never like treasure voyages, above all when they are secret and when (forgive me, Mr. Trelawney) the secret has been told to the parrot."
+
+"Silver's parrot?" asked the squire.
+
+"It's just an expression," said the captain. "I mean that someone has talked too much. I believe neither of you gentlemen knows what you are doing. But I'll tell you how I see it: life or death, and very close."
+
+"That is all clear, and, I dare say, true enough," replied Dr. Livesey. "We are taking the risk, but we are not as ignorant as you believe. Next, you say you don't like the crew. Are they not good seamen?"
+
+"I don't like them, sir," answered Captain Smollett. "And I think I should have chosen my own men, if you speak of that."
+
+"Perhaps you should," replied the doctor. "Perhaps my friend should have taken you with him, but if he insulted you, he did not mean to. And you don't like Mr. Arrow?"
+
+"I don't, sir. I believe he's a good seaman, but he's too friendly with the crew to be a good officer. A mate should keep to himself. He shouldn't drink with the ordinary sailors!"
+
+"Do you mean he drinks too much?" cried the squire.
+
+"No, sir," replied the captain, "only that he's too familiar with them."
+
+"Well, now, to put it briefly, captain?" asked the doctor. "Tell us what you want."
+
+"Well, gentlemen, are you determined to go on this voyage?"
+
+"Absolutely determined," answered the squire.
+
+"Very good," said the captain. "You've listened patiently to things that I could not prove, so hear a few words more. They are putting the gunpowder and the weapons in the storage space at the front of the ship. Now, you have a good place under the cabin. Why not put them there? First point. Then, you are bringing four of your own people, and I'm told that some of them are to sleep at the front. Why not give them the beds here beside the cabin? Second point."
+
+"Any more?" asked Mr. Trelawney.
+
+"One more," said the captain. "There's been too much talking already."
+
+"Far too much," agreed the doctor.
+
+"I'll tell you what I've heard myself," continued Captain Smollett: "that you have a map of an island, with crosses on it to show where the treasure is, and that the island lies--" And then he named the latitude and longitude exactly.
+
+"I never told that," cried the squire, "to anyone!"
+
+"The men know it, sir," answered the captain.
+
+"Livesey, that must have been you or Hawkins," cried the squire.

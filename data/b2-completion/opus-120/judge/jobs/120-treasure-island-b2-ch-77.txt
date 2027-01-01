@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 6: Captain Silver (16/18)
+
+TEXT:
+What a supper I had that night, with all my friends around me! And what a meal it was, with Ben Gunn's salted goat, some special foods and a bottle of old wine from the Hispaniola. Never, I am sure, were people happier. And there was Silver, sitting back almost out of the firelight, but eating with a good appetite. He was quick to jump up when anything was wanted, and he even joined quietly in our laughter. He was the same smooth, polite, eager-to-please seaman as on the voyage out.
+
+And Last
+
+The next morning we started work early. We had to carry this great mass of gold nearly a mile by land to the beach, and from there three miles by boat to the Hispaniola. It was a big job for so few workers. The three men who were still free on the island did not worry us much. One guard on the shoulder of the hill was enough to protect us from any sudden attack, and besides, we thought that they had had more than enough of fighting.
+
+So the work went on quickly. Gray and Ben Gunn came and went with the boat, while the others piled treasure on the beach. Two of the gold bars, tied to the end of a rope, were a good load for a grown man, and he was glad to walk slowly with it. As I was not much use at carrying, I was kept busy all day in the cave, packing the coins into bread bags.
+
+It was a strange collection. Like Billy Bones's money, it had coins of many kinds, but it was so much larger and more varied that I think I never enjoyed anything more than sorting them. There were English, French, Spanish and Portuguese coins, with the pictures of all the kings of Europe for the last hundred years. There were Georges and Louises, doubloons, double guineas, moidores and sequins. There were strange Eastern pieces, stamped with what looked like bits of string or spider's web. There were round pieces, square pieces, and pieces with a hole in the middle, as if to wear round your neck. I think nearly every kind of money in the world must have been there. As for their number, I am sure they were like autumn leaves, so that my back ached with bending and my fingers with sorting them.
+
+Day after day this work went on. Every evening a fortune had been put on board, but another fortune was waiting for the next day. In all this time we heard nothing of the three surviving mutineers.
+
+At last, I think on the third night, the doctor and I were walking on the shoulder of the hill, above the low lands of the island. Out of the thick darkness below, the wind brought us a noise that was something between screaming and singing. We heard it only for a moment, and then the silence returned.
+
+"Heaven forgive them," said the doctor. "It's the mutineers!"
+
+"All drunk, sir," said the voice of Silver from behind us.
+
+Silver, I should say, was allowed to go about completely freely. Although we were cold to him every day, he seemed to see himself once more as a friendly servant with special rights. Indeed, it was remarkable how well he accepted these insults, and how politely and tirelessly he kept trying to make everyone like him. Yet I think nobody treated him better than a dog, except Ben Gunn and me. Ben was still terribly afraid of his old quartermaster, the officer he had once served under. I really had something to thank him for, although I suppose I also had reason to think even worse of him than anybody else did, for I had seen him planning a new betrayal on the plateau. So the doctor answered him quite roughly.
+
+"Drunk or out of their minds with fever," he said.
+
+"You're right, sir," replied Silver, "and it makes very little difference which, to you and me."
+
+"I suppose you would hardly ask me to call you a kind man," answered the doctor with scorn, "so my feelings may surprise you, Master Silver. I am almost certain that at least one of them is ill with fever. If I were sure that they were out of their minds, I would leave this camp and take them my help as a doctor, whatever the danger to my own body."
+
+"Excuse me, sir, but you would be very wrong," said Silver. "You would lose your precious life, you can be sure of that. I'm on your side now, completely, and I wouldn't like to see our party weakened, and certainly not by losing you, since I know what I owe you. But those men down there couldn't keep their word, no, not even if they wanted to. And what's more, they couldn't believe that you could keep yours."
+
+"No," said the doctor. "You're the man to keep your word, we know that."

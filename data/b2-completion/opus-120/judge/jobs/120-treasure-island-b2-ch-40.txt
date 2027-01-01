@@ -1,0 +1,73 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 4: The Stockade (5/12)
+
+TEXT:
+Poor old fellow! From the very beginning of our troubles he had not said one word of surprise, complaint or fear, or even of agreement. And now we had laid him down in the log house to die. He had stayed bravely behind his mattress in the passage of the ship. He had followed every order silently, firmly and well. He was the oldest of our party by twenty years. And now it was this gloomy, useful old servant who was to die.
+
+The squire dropped down on his knees beside him and kissed his hand, crying like a child.
+
+"Am I going, doctor?" Tom asked.
+
+"Tom, my man," I said, "you're going home."
+
+"I wish I'd had a shot at them with the gun first," he replied.
+
+"Tom," said the squire, "say you forgive me, won't you?"
+
+"Would that be respectful, from me to you, squire?" was the answer. "But let it be so, amen!"
+
+After a silence, he said somebody might read a prayer. "It's the custom, sir," he added, as if to excuse himself. And not long after, without another word, he died.
+
+I had noticed that the captain's chest and pockets were surprisingly fat. In the meantime he had taken out a great many different things: the British flag, a Bible, some strong rope, a pen, ink, the log book, which is the ship's diary, and pounds of tobacco. Inside the fence he had found a long fir tree that had been cut down and cleared of its branches. With Hunter's help he had set it up at the corner of the log house, where the trunks crossed. Then he had climbed on the roof and raised the flag with his own hands.
+
+This seemed to make him feel much better. He went back inside and began to count the supplies as if nothing else existed. But he was watching Tom all the same, and as soon as it was over, he came forward with another flag and spread it respectfully on the body.
+
+"Don't be so sad, sir," he said, shaking the squire's hand. "All is well with him. There's no need to fear for a sailor who's been shot while doing his duty to his captain and the ship's owner. The Church may not teach it that way, but it's a fact."
+
+Then he pulled me to one side.
+
+"Dr. Livesey," he said, "in how many weeks do you and the squire expect the other ship, the one that will look for us?"
+
+I told him that it was a question not of weeks but of months. If we were not back by the end of August, Blandly would send to find us, neither sooner nor later. "You can calculate for yourself," I said.
+
+"Why, yes," replied the captain, scratching his head. "And even if God is very generous, sir, I'd say we're in a difficult position."
+
+"What do you mean?" I asked.
+
+"It's a pity, sir, that we lost that second load. That's what I mean," replied the captain. "We have enough powder and bullets. But we're short of food, very short. So short, Dr. Livesey, that perhaps we're just as well without that extra mouth."
+
+And he pointed to the dead body under the flag.
+
+Just then, with a roar and a whistle, a cannonball passed high above the roof of the log house and fell far beyond us in the wood.
+
+"Oho!" said the captain. "Fire away! You've got little enough powder already, my lads."
+
+At the second try, the aim was better. The ball came down inside the stockade and threw up a cloud of sand, but it did no more damage.
+
+"Captain," said the squire, "they can't see the house at all from the ship. They must be aiming at the flag. Wouldn't it be wiser to take it in?"
+
+"Take down my flag!" cried the captain. "No, sir, not I." And as soon as he had said the words, I think we all agreed with him. It was not only a true seaman's good feeling. It was also clever, for it showed our enemies that we did not care about their cannon.
+
+All evening they kept firing. Ball after ball flew over us, or fell short, or threw up the sand inside the fence. But they had to fire so high that each ball buried itself in the soft sand and could not bounce. One came in through the roof and went out through the floor, but we soon got used to that rough game, and it worried us no more than cricket.
+
+"There is one good thing about this," said the captain. "The wood in front of us is probably clear. The tide has been going out for a good while, and our supplies should be uncovered. I need volunteers to bring in some pork."
+
+Gray and Hunter were the first to come forward. Well armed, they slipped out of the stockade, but it was useless. The mutineers were bolder than we imagined, or they trusted Israel's skill with the cannon more. Four or five of them were busy carrying our supplies out through the water to one of their boats. It lay close by, held steady against the current with an oar or two. Silver was in command, sitting at the back. And every man now had a musket, a long gun, from some secret store of their own.
+
+The captain sat down to write his log book, and here is how it began:

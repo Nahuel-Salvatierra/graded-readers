@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 1: The Old Buccaneer (5/14)
+
+TEXT:
+Then suddenly there was a great burst of swearing and other noises. The chair and table fell over together, steel hit steel, and then came a cry of pain. The next moment I saw Black Dog running for his life and the captain close behind him. Both had their cutlasses in their hands, and blood was pouring from Black Dog's left shoulder. Just at the door, the captain aimed one last tremendous blow at him. It would certainly have cut him in two if it had not hit our big Admiral Benbow sign. You can still see the mark on the lower side of the frame today.
+
+That blow was the last of the battle. Once he was out on the road, Black Dog, in spite of his wound, ran wonderfully fast, and disappeared over the edge of the hill in half a minute. The captain stood staring at the sign like a confused man. Then he passed his hand over his eyes several times, and at last turned back into the house.
+
+"Jim," he said, "rum." As he spoke, he swayed a little, and put one hand against the wall to stop himself from falling.
+
+"Are you hurt?" I cried.
+
+"Rum," he repeated. "I must get away from here. Rum! Rum!"
+
+I ran to fetch it, but I was shaking after all that had happened, and I broke one glass and had trouble with the tap of the barrel. While I was still getting in my own way, I heard a loud fall in the parlour. I ran in and saw the captain lying flat on the floor. At the same moment my mother, frightened by the cries and fighting, came running downstairs to help me. Together we raised his head. He was breathing very loudly and hard, but his eyes were closed and his face was a horrible colour.
+
+"Oh dear, oh dear," cried my mother, "what a disgrace for the house! And your poor father is sick!"
+
+We had no idea what to do to help the captain. We were sure that he had received a deadly wound in the fight with the stranger. I got the rum and tried to put it down his throat, but his teeth were tightly shut and his jaws were as strong as iron. It was a happy relief for us when the door opened and Dr. Livesey came in, on his visit to my father.
+
+"Oh, doctor," we cried, "what shall we do? Where is he wounded?"
+
+"Wounded? Nonsense!" said the doctor. "He is no more wounded than you or I. The man has had a stroke, a sudden illness of the brain, as I warned him. Now, Mrs. Hawkins, run upstairs to your husband and, if possible, tell him nothing about it. For my part, I must do my best to save this fellow's completely worthless life. Jim, get me a basin."
+
+When I came back with the basin, the doctor had already torn open the captain's sleeve, and we could see his great strong arm. It was tattooed in several places. "Here's luck," "A fair wind," and "Billy Bones his fancy" were written very neatly and clearly on the lower part of the arm. Up near the shoulder there was a picture of a man hanging from a gallows, the wooden frame used for hanging criminals. I thought it was done in a very lively way.
+
+"That picture may show his future," said the doctor, touching it with his finger. "And now, Master Billy Bones, if that is your name, we'll have a look at the colour of your blood. Jim," he said, "are you afraid of blood?"
+
+"No, sir," I said.
+
+"Well, then," he said, "you hold the basin." And with that he took his small doctor's knife and opened a vein.
+
+He took a great deal of blood before the captain opened his eyes and looked around weakly. First he recognized the doctor, and clearly frowned. Then he saw me and looked relieved. But suddenly his colour changed, and he tried to raise himself, crying, "Where's Black Dog?"
+
+"There is no Black Dog here," said the doctor, "except your own bad temper. You have been drinking rum, and you have had a stroke, exactly as I told you. I have just, very much against my will, pulled you out of the grave. Now, Mr. Bones -"
+
+"That's not my name," he interrupted.
+
+"I don't care," replied the doctor. "It's the name of a pirate I know of, and I use it for you because it is short. What I have to say to you is this. One glass of rum won't kill you, but if you take one, you'll take another and another. I'm certain that if you don't stop at once, you'll die. Do you understand that? You'll die, and go to your own place, like the man in the Bible. Come, now, make an effort. I'll help you to your bed for once."
+
+Together, with much trouble, we managed to get him upstairs and laid him on his bed. His head fell back on the pillow as if he were almost fainting.
+
+"Now, remember," said the doctor, "I have done my duty by warning you. For you, rum means death."
+
+And with that he went off to see my father, and took me with him by the arm.
+
+"This is nothing," he said as soon as he had closed the door. "I have taken enough blood to keep him quiet for a while. He should lie where he is for a week. That is the best thing for him and for you. But another stroke would kill him."

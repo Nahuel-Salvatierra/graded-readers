@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 5: My Sea Adventure (14/14)
+
+TEXT:
+I stopped, with much wonder in my heart, and perhaps a little terror too. It had not been our habit to build great fires. Indeed, by the captain's orders, we were rather careful with firewood. I began to fear that something had gone wrong while I was away.
+
+I crept round by the eastern end, keeping close in the shadow. At a good place, where the darkness was thickest, I climbed over the stockade, the high wooden fence.
+
+To be even safer, I got down on my hands and knees and crawled, without a sound, towards the corner of the house. As I came nearer, my heart suddenly felt much lighter. Snoring is not a pleasant noise, and I have often complained of it at other times. But just then it was like music to hear my friends snoring together, so loud and peaceful in their sleep. Even the beautiful cry of the night watch at sea, "All's well," never sounded more comforting to me.
+
+Meanwhile, one thing was certain: they kept a terribly bad watch. If Silver and his lads had been creeping in on them now, not one of them would have lived to see the morning. That was the result, I thought, of having the captain wounded. Again I blamed myself sharply for leaving them in that danger, with so few men to stand guard.
+
+By this time I had reached the door, and I stood up. All was dark inside, and I could see nothing. I could hear the steady noise of the snorers. There was also a small sound now and then, a fluttering or pecking, that I could not explain at all.
+
+With my arms in front of me, I walked steadily in. I would lie down in my own place, I thought with a silent laugh, and enjoy their faces when they found me in the morning.
+
+My foot struck something soft. It was a sleeper's leg, and he turned and groaned, but did not wake.
+
+And then, all of a sudden, a high voice broke out of the darkness:
+
+"Pieces of eight! Pieces of eight! Pieces of eight! Pieces of eight! Pieces of eight!" and so on, without pause or change, like the noise of a tiny machine.
+
+It was Silver's green parrot, Captain Flint! It was she whom I had heard pecking at a piece of bark. Keeping better watch than any human being, she was announcing my arrival with the same few tiresome words.
+
+I had no time to recover. At the parrot's sharp cry, the sleepers woke and jumped up. With a great curse, the voice of Silver cried, "Who goes there?"
+
+I turned to run, struck hard against one person, jumped back, and ran straight into the arms of a second, who closed them and held me tight.
+
+"Bring a torch, Dick," said Silver, when I was safely caught.
+
+And one of the men left the log house and soon came back with a burning piece of wood.

@@ -1,0 +1,67 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 2: The Sea-cook (6/13)
+
+TEXT:
+"It doesn't much matter who it was," replied the doctor. And I could see that neither he nor the captain paid much attention to Mr. Trelawney's denials. Nor did I, as he talked so carelessly. Yet in this case I believe he was right, and that nobody had told where the island was.
+
+"Well, gentlemen," continued the captain, "I don't know who has this map, but I insist on one thing: it must be kept secret even from me and Mr. Arrow. Otherwise I would ask you to let me resign."
+
+"I see," said the doctor. "You want us to keep this matter quiet and to turn the back part of the ship into a kind of fort, defended by my friend's own people, with all the weapons and powder on board. In other words, you fear a mutiny: that the crew will rise against us."
+
+"Sir," said Captain Smollett, "I don't mean to offend you, but you have no right to put words into my mouth. No captain, sir, would be right to go to sea at all if he had enough reason to say that. As for Mr. Arrow, I believe he is completely honest. Some of the men are the same; all of them may be, for all I know. But I am responsible for the ship's safety and for the life of every man on board. I see things going, as I think, not quite right. And I ask you to take certain precautions or let me give up my post. That's all."
+
+"Captain Smollett," began the doctor with a smile, "did you ever hear the fable of the mountain that made a great noise and only produced a mouse? Excuse me, but you remind me of it. When you came in here, I'd bet my wig that you meant to ask for more than this."
+
+"Doctor," said the captain, "you are clever. When I came in here I meant to lose my job. I didn't think that Mr. Trelawney would listen to a word."
+
+"And I wouldn't have," cried the squire. "If Livesey had not been here, I would have sent you to the devil. As it is, I have listened to you. I will do as you wish, but I think the worse of you for it."
+
+"That's as you please, sir," said the captain. "You'll find that I do my duty."
+
+And with that he left us.
+
+"Trelawney," said the doctor, "to my surprise, I believe you have got two honest men on board: that man and John Silver."
+
+"Silver, if you like," cried the squire, "but as for that unbearable fraud, I think his behaviour unmanly, unsailorly, and completely un-English."
+
+"Well," said the doctor, "we shall see."
+
+When we came on deck, the men were already taking out the weapons and powder, singing "yo-ho" as they worked, while the captain and Mr. Arrow stood by and gave directions.
+
+I liked the new arrangement very much. The whole schooner had been changed inside. Six sleeping places had been made in what had been the back part of the main hold. Only a narrow passage on the left side joined these cabins to the galley, the ship's kitchen, and to the crew's quarters at the front. At first the captain, Mr. Arrow, Hunter, Joyce, the doctor and the squire were to have these six places. Now Redruth and I were to get two of them. Mr. Arrow and the captain were to sleep on deck in the companion, the shelter over the cabin stairs, which had been made much wider on each side. It was still very low, of course, but there was room to hang two hammocks, and even the mate seemed pleased. Perhaps even he had doubts about the crew. But that is only a guess, for, as you will hear, we did not have his opinion for long.
+
+We were all hard at work, moving the powder and the beds, when the last one or two men, and Long John with them, arrived in a boat from the shore.
+
+The cook came up the side as cleverly as a monkey, and as soon as he saw what was happening he said, "Hello, mates! What's this?"
+
+"We're moving the powder, Jack," answered one.
+
+"Why, by heaven," cried Long John, "if we do that, we'll miss the morning tide!"
+
+"My orders!" said the captain shortly. "You may go below, my man. The crew will want supper."
+
+"Aye, aye, sir," answered the cook, and touching his forehead in salute, he disappeared at once towards his galley.
+
+"That's a good man, captain," said the doctor.
+
+"Very likely, sir," replied Captain Smollett. "Careful with that, men, careful," he went on, to the fellows who were moving the powder. Then he suddenly saw me examining the long brass gun in the middle of the ship. "Here, you, ship's boy," he cried, "get away from that! Off you go to the cook and get some work."
+
+And then, as I was hurrying off, I heard him say, quite loudly, to the doctor, "I'll have no favourites on my ship."
+
+I quite agreed with the squire, and hated the captain deeply.

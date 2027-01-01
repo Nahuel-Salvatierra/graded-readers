@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 3: My Shore Adventure (5/7)
+
+TEXT:
+All this time, as I say, I was still running. Without noticing it, I had come near the foot of the little hill with the two peaks. In this part of the island the live oaks grew further apart, and they looked more like forest trees in their shape and size. Among them stood a few pines, some fifty feet high and some nearer seventy. The air, too, smelt fresher than down beside the marsh.
+
+And here a new alarm made me stop, with my heart beating hard.
+
+The Man of the Island
+
+The side of the hill was steep and stony here. Suddenly some small stones broke loose and fell, rattling and jumping through the trees. I turned my eyes that way without thinking, and I saw a figure leap very quickly behind the trunk of a pine. I could not tell at all what it was, whether a bear or a man or a monkey. It seemed dark and hairy; I knew nothing more. But the terror of this new sight stopped me where I was.
+
+Now, it seemed, my way was blocked on both sides. Behind me were the murderers, and in front of me was this unknown thing in hiding. Immediately I began to prefer the dangers that I knew to those that I did not know. Silver himself seemed less terrible than this creature of the woods. I turned round and began to walk back towards the boats, looking sharply behind me over my shoulder.
+
+Instantly the figure appeared again. It ran round me in a wide circle and began to cut off my way. I was tired, but even if I had been as fresh as when I got up, I could see that it was useless to race against such an enemy. The creature moved from trunk to trunk as quickly as a deer. It ran on two legs like a man, but it was unlike any man that I had ever seen, for it bent almost double as it ran. Yet it was a man. I could no longer doubt that.
+
+I began to remember what I had heard of cannibals, people who eat human flesh, and I very nearly called for help. But the simple fact that he was a man, however wild, had made me a little calmer, and my fear of Silver began to return. So I stood still and tried to think of some way to escape. As I was thinking, I suddenly remembered my pistol. As soon as I knew that I was not defenceless, my courage came back. I turned firmly towards this man of the island and walked quickly up to him.
+
+By this time he was hidden behind another tree trunk. But he must have been watching me closely, because as soon as I began to move towards him he appeared again and took a step to meet me. Then he hesitated, moved back, and came forward again. At last, to my surprise and confusion, he threw himself on his knees and held out his joined hands, as if he was begging for mercy.
+
+At that I stopped once more.
+
+"Who are you?" I asked.
+
+"Ben Gunn," he answered, and his voice sounded rough and awkward, like a rusty lock. "I'm poor Ben Gunn, I am, and I haven't spoken with a Christian these three years."
+
+I could now see that he was a white man like myself, and that he even had a pleasant face. Wherever his skin showed, it was burnt by the sun. Even his lips were black, and his pale eyes looked quite surprising in such a dark face. Of all the beggars that I had seen or imagined, he was the most ragged. He was dressed in torn pieces of old sail and old sailors' cloth. This extraordinary collection was held together by all kinds of different things: metal buttons, bits of stick, and loops of sticky rope. Around his waist he wore an old leather belt with a metal buckle, and this was the only strong thing in all his clothing.
+
+"Three years!" I cried. "Were you shipwrecked?"
+
+"No, friend," he said. "Marooned."
+
+I had heard the word. I knew that it meant a horrible kind of punishment, common enough among pirates. They put the guilty man ashore with a little gunpowder and a few bullets, and leave him behind on some empty and distant island.
+
+"Marooned three years ago," he continued, "and I've lived on goats since then, and berries, and oysters. Wherever a man is, I say, a man can look after himself. But, friend, my heart aches for Christian food. You don't happen to have a piece of cheese with you, now? No? Well, many a long night I've dreamed of cheese, toasted mostly, and then I woke up again, and here I was."
+
+"If I can ever get on board again," I said, "you shall have as much cheese as you can carry."
+
+All this time he had been feeling the cloth of my jacket, stroking my hands and looking at my boots. Whenever he was not speaking, he showed a childish pleasure at being with another human being. But at my last words he looked up, surprised and a little sly.
+
+"If you can ever get on board again, you say?" he repeated. "Why, now, who's going to stop you?"
+
+"Not you, I know," was my reply.
+
+"And you're right," he cried. "Now you, what do you call yourself, friend?"
+
+"Jim," I told him.

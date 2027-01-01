@@ -1,0 +1,73 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 6: Captain Silver (4/18)
+
+TEXT:
+He poured some cognac from the barrel into a small tin cup.
+
+"Will you taste it, friend?" he asked. When I had refused, he said, "Well, I'll take a drink myself, Jim. I need one, for there's trouble coming. And talking of trouble, why did that doctor give me the map, Jim?"
+
+My face showed such honest surprise that he saw there was no need for more questions.
+
+"Ah, well, he did, though," he said. "And there's something behind that, no doubt. Surely there's something behind it, Jim, bad or good."
+
+And he took another swallow of the brandy, shaking his great fair head like a man who expects the worst.
+
+The Black Spot Again
+
+The pirates' council had lasted some time when one of them came back into the house. He made the same salute, which seemed to me a mocking one, and asked to borrow the torch for a moment. Silver agreed in a word or two, and the man went out again, leaving us together in the dark.
+
+"There's a storm coming, Jim," said Silver, who by this time was speaking to me in quite a friendly and familiar way.
+
+I turned to the nearest loophole, one of the small holes for shooting through, and looked out. The great fire now gave so little light that I understood why these plotters wanted a torch. They were gathered in a group about half-way down the slope to the stockade fence. One held the light. Another was on his knees in the middle, and I saw the blade of an open knife in his hand, shining with changing colours in the moonlight and torchlight. The rest were all bending a little, as if they were watching what he did. I could just see that he had a book in his hand as well as a knife. I was still wondering how they had got such an unlikely thing, when the kneeling man stood up again and the whole group began to move towards the house.
+
+"Here they come," I said, and I went back to my old place, for I felt too proud to let them find me watching them.
+
+"Well, let them come, lad, let them come," said Silver cheerfully. "I still have something left to fight with."
+
+The door opened, and the five men, standing close together just inside, pushed one of their number forward. At any other time it would have been funny to see how slowly he came. He hesitated at every step, but he held his closed right hand out in front of him.
+
+"Come up, lad," cried Silver. "I won't eat you. Hand it over, you fool. I know the rules, I do. I won't hurt a messenger."
+
+Encouraged by this, the pirate stepped forward more quickly. He passed something from his hand to Silver's, and then slipped back to his companions even faster.
+
+Silver looked at what he had been given.
+
+"The black spot! I thought so," he remarked. "Now, where did you get the paper? Why, hello! Look here, now, this isn't lucky! You've gone and cut this out of a Bible. What fool has cut a Bible?"
+
+"Ah, there!" said Morgan. "There! What did I say? No good will come of that, I said."
+
+"Well, you've settled your own fate now, among you," Silver continued. "You'll all hang now, I suppose. What soft-headed fool had a Bible?"
+
+"It was Dick," said one.
+
+"Dick, was it? Then Dick can start praying," said Silver. "He's had his share of luck, has Dick, and you can be sure of that."
+
+But here the tall man with the yellow eyes interrupted.
+
+"Stop that talk, John Silver," he said. "This crew has given you the black spot in full council, as is our duty. Now just turn it over, as is your duty, and see what's written there. Then you can talk."
+
+"Thank you, George," replied Silver. "You were always quick at business, and you know the rules by heart, George, as I'm pleased to see. Well, what is it, anyway? Ah! 'Removed', that's it, is it? Very prettily written, to be sure; like print, I swear. Is it your handwriting, George? Why, you were getting to be quite a leading man in this crew. You'll be captain next, I shouldn't wonder. Just lend me that torch again, will you? This pipe isn't burning well."
+
+"Come, now," said George, "you won't fool this crew any more. You think you're a funny man, but you're finished now, and perhaps you'll step down off that barrel and help us vote."
+
+"I thought you said you knew the rules," answered Silver with scorn. "At least, if you don't, I do. And I'll wait here, and I'm still your captain, remember, until you state your complaints and I reply. In the meantime, your black spot isn't worth a biscuit. After that, we'll see."
+
+"Oh," replied George, "don't you worry about that. We're all playing fair, we are. First, you've made a mess of this voyage, and you'd be a bold man to deny it. Second, you let the enemy out of this trap for nothing. Why did they want to get out? I don't know, but it's pretty plain they wanted it. Third, you wouldn't let us attack them as they marched away. Oh, we see through you, John Silver. You want to play a double game, that's what's wrong with you. And then, fourth, there's this boy."
+
+"Is that all?" asked Silver quietly.

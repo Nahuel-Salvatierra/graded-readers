@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 6: Captain Silver (15/18)
+
+TEXT:
+The doctor had got this secret out of Ben Gunn on the afternoon of the attack. The next morning he saw that the ship had gone from the anchorage. So he had gone to Silver and given him the map, which was now useless, and the food, for Ben Gunn's cave was full of goat meat that Ben had salted himself. He had given anything and everything for the chance to move safely from the stockade to the hill with two points. There they would be away from malaria and could guard the money.
+
+"As for you, Jim," he said, "it made me very sad, but I did what I thought best for those who had done their duty. And if you were not one of these, whose fault was it?"
+
+That morning he had learned that I would be there when the mutineers met the horrible disappointment he had prepared for them. So he had run all the way to the cave and left the squire to guard the captain. Then, with Gray and Ben Gunn, he had set out across the island to be ready beside the pine. Soon, however, he saw that our party was ahead of him, and Ben Gunn, who was a fast runner, was sent in front to do his best alone. It had then occurred to Ben to use the superstitions of his old shipmates. He was so successful that Gray and the doctor came up in time and were already hidden before the treasure hunters arrived.
+
+"Ah," said Silver, "it was lucky for me that I had Hawkins here. You would have let old John be cut to pieces, doctor, and never given it a thought."
+
+"Not a thought," replied Dr. Livesey cheerfully.
+
+By this time we had reached the rowing boats. The doctor destroyed one of them with the pickaxe, and then we all got into the other and set out to go round by sea to North Inlet.
+
+This was a journey of eight or nine miles. Silver was almost dead with tiredness, but he had to row like the rest of us, and we were soon moving quickly over a smooth sea. Before long we passed out of the narrow channel and went round the south-east corner of the island. Four days earlier, we had pulled the Hispaniola round it with our boats.
+
+As we passed the hill with two points, we could see the black mouth of Ben Gunn's cave and someone standing by it, leaning on a musket. It was the squire. We waved a handkerchief and gave him three cheers, and Silver shouted as loudly as anyone.
+
+Three miles further on, just inside the mouth of North Inlet, what should we meet but the Hispaniola, sailing about by herself! The last high tide had lifted her off the beach. With much wind, or a strong current as in the southern anchorage, we would never have found her again, or she would have been stuck on land beyond help. As it was, little was wrong except the ruined mainsail. We dropped another anchor in nine feet of water. Then we all rowed back to Rum Cove, the nearest point to Ben Gunn's treasure house. From there Gray returned alone with the boat to the Hispaniola, where he was to spend the night on guard.
+
+A gentle slope went up from the beach to the entrance of the cave. At the top, the squire met us. He was warm and kind to me, and said nothing of my running away, either to blame or to praise me. But when Silver greeted him politely, his face turned rather red.
+
+"John Silver," he said, "you're a huge villain and a liar, a monstrous liar, sir. I am told that I must not take you to court. Well, then, I will not. But the dead men, sir, hang around your neck like heavy stones."
+
+"Thank you kindly, sir," replied Long John, greeting him again.
+
+"Don't you dare to thank me!" cried the squire. "I am failing badly in my duty. Stand back."
+
+And then we all entered the cave. It was a large, airy place, with a little spring and a pool of clear water under hanging ferns. The floor was sand. Captain Smollett lay in front of a big fire. In a far corner, where the firelight hardly reached, I saw great piles of coins and square stacks of gold bars. That was Flint's treasure. We had come so far for it, and it had already cost the lives of seventeen men from the Hispaniola. Perhaps no man alive could tell how many it had cost to collect. What blood and sorrow there had been, what good ships sunk, and what brave men forced to walk off a plank into the sea with their eyes covered! What gunfire, what shame and lies and cruelty! Yet three men on that island, Silver, old Morgan and Ben Gunn, had each taken part in these crimes, and each had hoped in vain for a share of the reward.
+
+"Come in, Jim," said the captain. "You're a good boy in your way, Jim, but I don't think you and I will go to sea again. You're too much of a born favourite for me. Is that you, John Silver? What brings you here, man?"
+
+"I've come back to my duty, sir," answered Silver.
+
+"Ah!" said the captain, and that was all he said.

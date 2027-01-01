@@ -1,0 +1,69 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 3: My Shore Adventure (6/7)
+
+TEXT:
+"Jim, Jim," he said, seeming quite pleased. "Well, now, Jim, I've lived such a rough life that you'd be ashamed to hear of it. Now, to look at me, you wouldn't think I had a religious mother, would you?" he asked.
+
+"Well, no, not especially," I answered.
+
+"Ah, well," he said, "but I had, a remarkably religious one. And I was a polite, religious boy. I could say my church lessons so fast that you couldn't tell one word from another. And this is what it came to, Jim. It began with playing games for money on the blessed gravestones! That's how it began, but it went further than that. My mother told me so. She said it would all happen, the good woman! But it was God who put me here. I've thought it all out on this lonely island, and I've gone back to religion. You won't catch me drinking so much rum now. Just a tiny drop for luck, of course, the first chance I have. I'll be good, and I can see how. And, Jim," he added, looking all round and lowering his voice to a whisper, "I'm rich."
+
+I now felt sure that the poor fellow had gone mad from living alone. I suppose my face showed it, because he repeated hotly: "Rich! Rich, I say! And I'll tell you what. I'll make a man of you, Jim. Ah, Jim, you'll thank your lucky stars that you were the first to find me!"
+
+Then suddenly his face became dark. He held my hand more tightly and raised a threatening finger in front of my eyes.
+
+"Now, Jim, tell me the truth. That isn't Flint's ship?" he asked.
+
+I began to believe, happily, that I had found a friend, and I answered him at once.
+
+"It's not Flint's ship, and Flint is dead. But I'll tell you the truth, as you ask me. Some of Flint's men are on board, which is bad luck for the rest of us."
+
+"Not a man with one leg?" he gasped.
+
+"Silver?" I asked.
+
+"Ah, Silver!" he said. "That was his name."
+
+"He's the cook, and the leader of them too."
+
+He was still holding my wrist, and he twisted it hard.
+
+"If Long John sent you," he said, "I'm as good as dead, and I know it. But what about you? Where do you think you'd be?"
+
+I made up my mind in a moment, and told him the whole story of our voyage and the danger we were in. He listened with the greatest interest, and when I had finished, he patted me on the head.
+
+"You're a good lad, Jim," he said, "and you're all tied up in a knot, aren't you? Well, just put your trust in Ben Gunn. Ben Gunn's the man to do it. Now, do you think your squire would be a generous man if someone helped him, since he's tied up in a knot, as you say?"
+
+I told him that the squire was the most generous of men.
+
+"Yes, but you see," replied Ben Gunn, "I don't mean giving me a gate to look after, and a servant's uniform, and things like that. That's not what I want, Jim. What I mean is, would he be likely to give me, say, one thousand pounds, out of money that's as good as mine already?"
+
+"I'm sure he would," I said. "The plan was always that every man would have a share."
+
+"And a passage home?" he added, with a very clever look.
+
+"Why," I cried, "the squire's a gentleman. And besides, if we got rid of the others, we'd need you to help us sail the ship home."
+
+"Ah," he said, "so you would." And he seemed relieved.
+
+"Now, I'll tell you something," he went on. "I'll tell you this much, and no more. I was in Flint's ship when he buried the treasure, he and six others, six strong seamen. They were ashore for nearly a week, and we were sailing to and fro near the island in the old Walrus. One fine day the signal went up, and here came Flint by himself in a little boat, with a blue scarf tied round his head. The sun was rising, and he looked as white as death at the front of his boat. But there he was, you understand, and the six were all dead. Dead and buried. How he did it, not a man on board could work out. It was fighting, murder and sudden death, at least, and him against six! Billy Bones was the mate, the captain's second man. Long John was the quartermaster, another of the ship's officers. They asked him where the treasure was. 'Ah,' he says, 'you can go ashore, if you like, and stay there,' he says. 'But as for the ship, she's going off to hunt for more, by thunder!' That's what he said.
+
+"Well, three years ago I was in another ship, and we saw this island. 'Boys,' I said, 'here's Flint's treasure. Let's land and find it.' The captain didn't like that, but my shipmates all agreed, and we landed. They looked for it for twelve days, and every day they spoke worse to me, until one fine morning they all went back on board. 'As for you, Benjamin Gunn,' they say, 'here's a gun, and a spade, and a pickaxe. You can stay here and find Flint's money for yourself,' they say.
+
+"Well, Jim, I've been here three years, without one bite of Christian food from that day to this. But now, look here, look at me. Do I look like a common sailor? No, you say. And I wasn't one, either, I say."

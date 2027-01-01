@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 5: My Sea Adventure (8/14)
+
+TEXT:
+Searching about, I found a bottle with some brandy left for Hands. For myself I found some biscuit, some pickled fruit, a great bunch of raisins and a piece of cheese. I carried these up on deck and put my own food behind the rudder, well out of Hands's reach. Then I went forward to the water barrel and had a good, deep drink. Only then did I give Hands the brandy.
+
+He must have drunk a whole glass before he took the bottle from his mouth.
+
+"Yes, by thunder," he said, "I needed some of that!"
+
+I had already sat down in my own corner and begun to eat.
+
+"Are you badly hurt?" I asked him.
+
+He grunted, or rather, I might say, he barked.
+
+"If that doctor were aboard," he said, "I'd be right enough in no time. But I never have any luck, you see, and that's what's the matter with me. As for that fool, he's good and dead," he added, pointing to the man with the red cap. "He was no seaman anyway. And where might you have come from?"
+
+"Well," I said, "I've come aboard to take possession of this ship, Mr. Hands. Please regard me as your captain until further notice."
+
+He gave me a sour look but said nothing. Some of the colour had come back into his cheeks, though he still looked very sick, and he still slid and sank down as the ship rolled about.
+
+"By the way," I continued, "I can't have this flag, Mr. Hands. With your permission, I'll take it down. Better no flag than this one."
+
+Avoiding the boom again, I ran to the flag ropes, pulled down their cursed black flag, and threw it into the sea.
+
+"God save the king!" I said, waving my cap. "And that's the end of Captain Silver!"
+
+He watched me closely and slyly, his chin still on his chest.
+
+"I suppose," he said at last, "I suppose, Captain Hawkins, you'll want to get ashore now. Why don't we talk?"
+
+"Why, yes," I said, "with all my heart, Mr. Hands. Go on." And I went back to my meal with a good appetite.
+
+"This man," he began, nodding weakly at the body, "O'Brien was his name, an Irishman through and through. This man and I put the sails up, meaning to sail her back. Well, he's dead now, as dead as can be, and I don't see who's going to sail this ship. Unless I give you some advice, you aren't the man to do it, as far as I can tell. Now, look here. You give me food and drink, and an old scarf or handkerchief to tie up my wound, and I'll tell you how to sail her. That's fair all round, I think."
+
+"I'll tell you one thing," I said. "I'm not going back to Captain Kidd's anchorage. I mean to get into North Inlet and run her quietly onto the beach there."
+
+"Of course you do!" he cried. "I'm not such a terrible fool after all. I can see, can't I? I've taken my chance and I've lost, and you have the advantage of me. North Inlet? Why, I have no choice! I'd help you sail her up to Execution Dock, where they hang pirates, by thunder! So I would."
+
+Well, it seemed to me that there was some sense in this, and we made our bargain at once. In three minutes I had the Hispaniola sailing easily before the wind along the coast of Treasure Island. I had good hopes of passing the northern point before noon and sailing down again as far as North Inlet before high water. There we might beach her safely and wait until the falling tide let us land.
+
+Then I tied the tiller, the bar that steers the ship, and went below to my own chest, where I got a soft silk handkerchief of my mother's. With this, and with my help, Hands tied up the great bleeding knife wound in his thigh. After he had eaten a little and had another swallow or two of the brandy, he clearly began to improve. He sat up straighter, spoke louder and more clearly, and seemed in every way another man.
+
+The wind served us very well. We flew before it like a bird, with the coast rushing by and the view changing every minute. Soon we were past the high lands and sailing beside low, sandy country with a few small pines. Soon we had passed that too, and had turned the corner of the rocky hill at the northern end of the island.
+
+I was delighted with my new command, and pleased with the bright, sunny weather and the changing views of the coast. I now had plenty of water and good things to eat. My conscience, which had troubled me badly for leaving my friends, was quieted by the great prize I had won. I think I would have had nothing left to wish for, except for Hands's eyes, which followed me mockingly about the deck, and the strange smile that was always on his face. It was a smile with some pain and weakness in it, the smile of a worn-out old man. But there was also a little mockery in it, and a shadow of treachery, as he cunningly watched, and watched, and watched me at my work.

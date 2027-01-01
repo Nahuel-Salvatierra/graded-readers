@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 5: My Sea Adventure (13/14)
+
+TEXT:
+I began to see that the ship was in danger. I quickly let the jibs, the small front sails, fall to the deck, but the mainsail was harder to deal with. When the schooner tipped over, the boom, the long pole at the bottom of this sail, had of course swung out over the side. Its end and a foot or two of sail were even hanging under water. I thought this even more dangerous, yet it was pulling so hard that I was half afraid to touch it. At last I got my knife and cut the ropes that held it up. Its top dropped at once, and a great loose piece floated wide on the water. However hard I pulled, it would come down no further, so that was all I could do. For the rest, the Hispaniola must trust to luck, like me.
+
+By this time the whole anchorage was in shadow. The last rays of the sun, I remember, fell through an opening in the wood and shone as bright as jewels on the flowers that covered the wreck. It was getting cold. The tide was running quickly out to sea, and the schooner was settling more and more on her side.
+
+I climbed forward and looked over. The water seemed shallow enough. Holding the cut anchor rope in both hands for safety, I let myself drop softly over the side. The water hardly reached my waist, and the sand was firm and covered with ripple marks. I walked ashore in great spirits, leaving the Hispaniola on her side, with her mainsail spread wide on the surface of the bay. At about the same time the sun went down completely, and the wind whistled low in the half-dark among the moving pines.
+
+At last I was off the sea, and I had not come back with empty hands. There lay the schooner, free of pirates at last, and ready for our own men to board and sail again. I wanted nothing more than to get home to the stockade, our small fort with its high wooden fence, and boast of what I had done. Perhaps I would be blamed a little for running off. But winning back the Hispaniola was a perfect answer, and I hoped that even Captain Smollett would admit I had not wasted my time.
+
+With these thoughts, and in excellent spirits, I set off for the block house, the strong log house inside the stockade, and my companions. I remembered that the most easterly of the rivers which run into Captain Kidd's anchorage came from the hill with two peaks on my left. I turned that way, to cross the stream while it was small. The wood was fairly open, and by keeping to the lower slopes I had soon turned the corner of that hill. Not long after, I walked through the stream, which came half-way to my knees.
+
+This brought me near the place where I had met Ben Gunn, the man who had been left on the island. I walked more carefully now, watching every side. It was almost completely dark. When I could see between the two peaks, I noticed an unsteady glow against the sky. I supposed that the man of the island was cooking his supper there over a roaring fire. And yet I wondered, in my heart, that he should be so careless. For if I could see this light, might not Silver himself see it too, from his camp on the shore among the marshes?
+
+Little by little the night grew blacker. I could hardly find my way even roughly towards the stockade. The double hill behind me and the Spy-glass, the hill on my right, grew fainter and fainter. The stars were few and pale, and on the low ground I kept tripping among bushes and rolling into sandy holes.
+
+Suddenly a kind of brightness fell around me. I looked up. Pale moonlight had touched the top of the Spy-glass, and soon after I saw something broad and silver moving low down behind the trees. I knew then that the moon had risen.
+
+With this to help me, I passed quickly over the rest of my journey. Sometimes walking and sometimes running, I came impatiently near to the stockade. Yet, as I entered the wood that lies in front of it, I was sensible enough to slow down and go a little carefully. It would have been a poor end to my adventures to be shot by my own friends by mistake.
+
+The moon was climbing higher and higher, and its light began to fall here and there through the more open parts of the wood. Then, right in front of me, a glow of a different colour appeared among the trees. It was red and hot, and sometimes a little darker, like the last burning pieces of a bonfire.
+
+I simply could not think what it might be.
+
+At last I came right to the edge of the clearing. The western end was already bright with moonlight. The rest, and the block house itself, still lay in black shadow, crossed by long silver lines of light. On the other side of the house an immense fire had burned down to clear, glowing coals. It gave a steady red light, very different from the soft, pale light of the moon. Nobody was moving, and there was no sound except the noises of the wind.

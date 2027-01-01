@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 4: The Stockade (12/12)
+
+TEXT:
+I took a cutlass, a short heavy sword, from the pile. Someone who was taking another at the same time cut me across the fingers, but I hardly felt it. I ran out of the door into the clear sunlight. Someone was close behind me, I did not know who. Right in front, the doctor was chasing his attacker down the hill. Just as I saw him, he broke through the man's defence and knocked him flat on his back with a great cut across the face.
+
+"Round the house, lads! Round the house!" cried the captain, and even in all that noise I noticed a change in his voice.
+
+I obeyed without thinking, turned east, and ran round the corner of the house with my cutlass raised. The next moment I was face to face with Anderson. He roared aloud, and his sword went up above his head, flashing in the sunlight. I had no time to be afraid. Before the blow could fall, I jumped quickly to one side, lost my footing in the soft sand, and rolled head first down the slope.
+
+When I had first run out of the door, the other mutineers had already been climbing the stockade to finish us. One man in a red nightcap, with his cutlass in his mouth, had even reached the top and thrown one leg across. When I got to my feet again, nothing had changed. The man with the red nightcap was still halfway over, and another was still just showing his head above the fence. Yet in that short moment the fight was over and the victory was ours.
+
+Gray, following close behind me, had cut down the big boatswain, Anderson, before he had time to recover from his last blow. Another man had been shot at a loophole as he was firing into the house. He now lay in great pain, with the pistol still smoking in his hand. The doctor, as I had seen, had finished a third with one blow. Of the four who had climbed the stockade, only one was left. He had dropped his cutlass and was now climbing out again in fear of his life.
+
+"Fire! Fire from the house!" cried the doctor. "And you, lads, get back inside."
+
+But nobody listened to his words, and no shot was fired. The last attacker escaped and disappeared with the rest into the wood. In three seconds nothing was left of the attacking party except the five who had fallen, four inside the stockade and one outside.
+
+The doctor, Gray and I ran for shelter at full speed. The pirates who were still alive would soon be back where they had left their muskets, and at any moment the shooting might begin again.
+
+By this time some of the smoke had left the house, and we saw at once the price we had paid for victory. Hunter lay senseless beside his loophole. Joyce lay beside his, shot through the head, never to move again. Right in the centre, the squire was holding up the captain, and one was as pale as the other.
+
+"The captain's wounded," said Mr. Trelawney.
+
+"Have they run?" asked Mr. Smollett.
+
+"All who could, you may be sure," replied the doctor, "but there are five of them who will never run again."
+
+"Five!" cried the captain. "Come, that's better. Five of theirs against three of ours leaves us four to nine. Those are better chances than we had at the start. We were seven to nineteen then, or thought we were, and that's just as hard to bear."
+
+The mutineers were soon only eight in number, for the man Mr. Trelawney had shot on board the schooner died of his wound that same evening. But of course, the loyal party did not know this until later.

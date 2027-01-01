@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 6: Captain Silver (17/18)
+
+TEXT:
+Well, that was almost the last news we had of the three pirates. Only once did we hear a gunshot, very far away, and we supposed that they were hunting. We held a meeting and decided that we must leave them on the island. Ben Gunn, I must say, was delighted, and Gray strongly agreed. We left them a good supply of gunpowder and bullets, most of the salt goat, a few medicines and other necessary things: tools, clothing, a spare sail and a little rope. At the doctor's special wish, we also left a generous present of tobacco.
+
+That was almost the last thing we did on the island. Before that, we had loaded the treasure, enough water and the rest of the goat meat in case of trouble. At last, one fine morning, we pulled up the anchor, which was about all that we had the strength to do, and sailed out of North Inlet. We were flying the same flag that the captain had flown and fought under at the stockade.
+
+The three men must have been watching us more closely than we thought, as we soon learned. In the narrow channel we had to sail very near the southern point, and there we saw all three of them. They were kneeling together on a narrow strip of sand, with their arms raised, begging us for help. I think it hurt all our hearts to leave them in that miserable state. But we could not risk another mutiny, and it would have been a cruel sort of kindness to take them home to be hanged. The doctor called to them and told them about the supplies we had left, and where to find them. But they kept calling us by name and begging us, for God's sake, to have mercy and not leave them to die in such a place.
+
+At last they saw that the ship was still sailing on and would soon be too far away to hear them. One of them, I do not know which, jumped up with a rough cry, raised his musket and sent a shot whistling over Silver's head and through the mainsail.
+
+After that, we stayed down behind the ship's sides. When I next looked out, the men had disappeared from the strip of sand, and the sand itself was almost out of sight in the growing distance. That, at least, was the end of that. Before noon, to my great joy, the highest rock of Treasure Island had sunk below the blue line of the sea.
+
+We were so short of men that everyone on board had to help. Only the captain lay on a mattress at the back of the ship and gave his orders, for though he was much better, he still needed quiet. We sailed for the nearest port in Spanish America, because we could not risk the voyage home without new sailors. Even so, with winds that kept changing and a couple of strong storms, we were all worn out before we reached it.
+
+It was just at sunset when we dropped anchor in a most beautiful bay, almost closed in by land. At once we were surrounded by small boats full of Black people, Mexican Indians and people of mixed race, who were selling fruit and vegetables and offering to dive for coins. The many cheerful faces, especially those of the Black people, the taste of the tropical fruit and, above all, the lights of the town were a charming change from our dark and bloody time on the island. The doctor and the squire took me ashore with them to spend the early part of the night. There they met the captain of an English warship, began to talk with him and went on board his ship. In short, they had such a pleasant time that day was breaking when we came back to the Hispaniola.
+
+Ben Gunn was alone on deck, and as soon as we came on board he began to make a confession, twisting his body in a strange way. Silver was gone. Ben had helped him to escape in a small boat some hours before. He now promised us that he had done so only to save our lives, which would surely have been lost if "that man with the one leg had stayed on board." But this was not all. The sea cook had not left empty-handed. He had secretly cut through a wall inside the ship and taken one of the bags of coins, worth perhaps three or four hundred guineas, to help him on his further travels.
+
+I think we were all pleased to be rid of him so cheaply.
+
+Well, to make a long story short, we took a few new sailors on board and had a good voyage home. The Hispaniola reached Bristol just as Mr. Blandly was beginning to think of preparing a second ship to follow us. Only five of the men who had sailed out came back with her. "Drink and the devil had done for the rest," as the song says, and it was terribly true. To be sure, we were not in quite such a bad state as that other ship they sang about, which put to sea with seventy-five men and had only one of them left alive.

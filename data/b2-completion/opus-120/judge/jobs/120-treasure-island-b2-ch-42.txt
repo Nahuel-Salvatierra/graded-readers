@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 4: The Stockade (7/12)
+
+TEXT:
+At last I thought I might go back towards the stockade, the high wooden fence around our friends' house. I was quite far down the low strip of sand that closes the anchorage on the east side and joins Skeleton Island when the tide is half out. As I stood up, I saw a single rock further along the strip, rising from among low bushes. It was quite high and unusually white. I thought that this might be the white rock Ben Gunn had spoken of. Some day we might need a boat, and I would know where to look for one.
+
+Then I went along the edge of the woods until I reached the back of the stockade, the side facing the shore. Soon the loyal party gave me a warm welcome.
+
+I quickly told my story and began to look around me. The roof, walls and floor of the log house were made of rough pine trunks. In several places the floor was a foot or a foot and a half above the sand. There was a porch at the door, and under it the little spring came up into a rather strange basin. It was a great iron ship's kettle, a huge cooking pot, with the bottom knocked out. It had been sunk deep in the sand.
+
+Little was left except the frame of the house, but in one corner there was a flat stone to serve as a fireplace, and an old rusty iron basket to hold the fire.
+
+The trees on the sides of the little hill and everywhere inside the stockade had been cut down to build the house. We could see from the stumps what a fine, tall wood had been destroyed. After that, most of the soil had been washed away or buried in sand. Only where the little stream ran down from the kettle were there still green moss, ferns and small bushes. Very close around the stockade, too close for defence, they said, the forest still grew high and thick. On the land side it was all fir, but towards the sea there were many oaks too.
+
+The cold evening breeze whistled through every crack in the rough building and covered the floor with a constant rain of fine sand. There was sand in our eyes, sand in our teeth and sand in our suppers. Sand danced in the spring at the bottom of the kettle, just like porridge beginning to boil. Our chimney was a square hole in the roof. Only a little of the smoke found its way out, and the rest moved around the house and kept us coughing and wiping our eyes.
+
+Besides this, Gray, the new man, had his face in a bandage because he had been cut while breaking away from the mutineers. And poor old Tom Redruth, still not buried, lay by the wall, stiff and dead, under the British flag.
+
+If we had been allowed to sit and do nothing, we would all have become miserable, but Captain Smollett was never the man for that. He called everyone before him and divided us into two groups to take turns on duty. The doctor, Gray and I were in one, and the squire, Hunter and Joyce were in the other. Although we were all tired, two men were sent out for firewood, and two more had to dig a grave for Redruth. The doctor was made cook, and I was put on guard at the door. The captain himself went from one to another, keeping up our spirits and helping wherever he was needed.
+
+From time to time the doctor came to the door for a little air and to rest his eyes, which were sore from the smoke. Whenever he did so, he had a word for me.
+
+"That man Smollett," he said once, "is a better man than I am. And when I say that, it means a lot, Jim."
+
+Another time he came and was silent for a while. Then he put his head on one side and looked at me.
+
+"Is this Ben Gunn a real man?" he asked.
+
+"I do not know, sir," I said. "I am not very sure whether he's sane."
+
+"If there's any doubt about it, he is," replied the doctor. "A man who has spent three years biting his nails on a desert island, Jim, can't expect to seem as sane as you or me. It isn't human nature. Was it cheese you said he wanted?"
+
+"Yes, sir, cheese," I answered.
+
+"Well, Jim," he said, "see how useful it is to enjoy good food. You've seen my snuff-box, haven't you, the little box for tobacco powder? But you've never seen me take snuff. The reason is that I carry a piece of Parmesan cheese in it, a very nourishing cheese made in Italy. Well, that's for Ben Gunn!"
+
+Before we ate supper, we buried old Tom in the sand and stood round him for a while in the breeze with our hats off. Plenty of firewood had been brought in, but not enough for the captain. He shook his head and told us we "must get back to this tomorrow with more energy." Then, when we had eaten our pork and each had a good strong glass of brandy and water, the three leaders met in a corner to discuss our chances.

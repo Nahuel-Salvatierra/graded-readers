@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 1: The Old Buccaneer (2/14)
+
+TEXT:
+But though I was so frightened by the idea of the seafaring man with one leg, I was far less afraid of the captain himself than anybody else who knew him. There were nights when he drank much more rum and water than he could manage. Then he would sometimes sit and sing his wicked, wild old sea songs and take no notice of anybody. But sometimes he ordered drinks for everyone, and forced all the trembling company to listen to his stories or to sing with him. Often I have heard the house shaking with "Yo-ho-ho, and a bottle of rum." All the neighbours joined in, in fear of their lives, each singing louder than the others to avoid his anger.
+
+At such times he was a terrible bully. He would hit the table with his hand to make everyone silent. He would become wildly angry at a question, or sometimes because nobody asked one, which meant to him that nobody was following his story. And he would not allow anyone to leave the inn until he had drunk himself sleepy and gone unsteadily off to bed.
+
+His stories were what frightened people worst of all. They were dreadful stories about hanging, and storms at sea, and "walking the plank", when prisoners were made to walk off a board into the sea. He told of wild deeds and wild places in the Caribbean. By his own account, he must have lived his life among some of the wickedest men who ever sailed. The language he used shocked our plain country people almost as much as the crimes that he described.
+
+My father was always saying that the inn would be ruined. People would soon stop coming, he said, if they were bullied and silenced there, and then sent shaking to their beds. But I really believe the captain's presence did us good. People were frightened at the time, but afterwards they rather liked it, as an excitement in a quiet country life. Some younger men even pretended to admire him. They called him a "true sea-dog" and a "real old salt", names for an old sailor, and said that such men made England feared at sea.
+
+In one way, indeed, he seemed likely to ruin us. He stayed week after week, and at last month after month, so that all his money had been used up long ago. Still my father never found the courage to insist on having more. If he ever mentioned it, the captain blew through his nose so loudly that it was almost a roar, and stared my poor father out of the room. I have seen my father twisting his hands in distress after such a refusal. I am sure that the worry and terror he lived in did much to bring on his early and unhappy death.
+
+All the time he lived with us, the captain changed nothing in his dress, except that he bought some stockings from a travelling seller. When one side of his hat fell down, he let it hang from that day on, though it was a great nuisance in the wind. I remember his coat, which he mended himself upstairs in his room, and which, before the end, was nothing but patches. He never wrote or received a letter. He never spoke with anyone but the neighbours, and mostly with them only when he was drunk on rum. None of us had ever seen the great sea-chest open.
+
+Only once did anyone stand up to him. That was towards the end, when my poor father was already very ill with the disease that killed him. Dr. Livesey came late one afternoon to see his patient, and ate a little dinner that my mother gave him. Then he went into the parlour to smoke a pipe until his horse was brought from the village, because we had no stable at the old Benbow.
+
+I followed him in, and I remember how different the doctor was from the others. He was neat and bright, with snow-white powder on his hair, black eyes and pleasant manners. The country people were awkward, and most different of all was that dirty, heavy, red-eyed pirate of ours, who sat very drunk on rum, with his arms on the table. Suddenly he - the captain, that is - began to sing his endless song:
+
+"Fifteen men on the dead man's chest - Yo-ho-ho, and a bottle of rum! Drink and the devil had done for the rest - Yo-ho-ho, and a bottle of rum!"

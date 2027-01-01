@@ -1,0 +1,59 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 2: The Sea-cook (12/13)
+
+TEXT:
+"Yes, sir," said Silver, "this is the place, to be sure, and it's very nicely drawn. Who could have done that, I wonder? The pirates were too ignorant, I suppose. Aye, here it is: 'Capt. Kidd's Anchorage.' That's just the name my shipmate called it. There's a strong current that runs along the south, and then away north up the west coast. You were right, sir," he said, "to sail closer to the wind and keep to this side of the island. At least, you were if you meant to go in and clean the ship's bottom, and there's no better place for that in these waters."
+
+"Thank you, my man," said Captain Smollett. "I'll ask you later on to give us some help. You may go."
+
+I was surprised at how calmly John admitted that he knew the island, and I confess I was half frightened when I saw him coming nearer to me. He did not know, of course, that I had overheard his secret meeting from the apple barrel. But by this time I felt such horror at his cruelty, his lies and his power that I could hardly hide a shiver when he laid his hand on my arm.
+
+"Ah," he said, "this is a sweet spot, this island, a sweet spot for a lad to go ashore on. You'll swim, and you'll climb trees, and you'll hunt goats, you will. And you'll get up on those hills like a goat yourself. Why, it makes me young again. I was going to forget my wooden leg, I was. It's a pleasant thing to be young and have ten toes, you can be sure of that. When you want to go and explore a bit, just ask old John, and he'll prepare a snack for you to take along."
+
+And he slapped me on the shoulder in the friendliest way, limped off towards the front of the ship, and went below.
+
+Captain Smollett, the squire and Dr. Livesey were talking together on the officers' part of the deck. I was anxious to tell them my story, but I did not dare to interrupt them openly. While I was still looking for a good excuse, Dr. Livesey called me to his side. He had left his pipe below, and as he could not live without tobacco, he had meant to send me for it. But as soon as I was near enough to speak without being overheard, I said at once, "Doctor, let me speak. Get the captain and the squire down to the cabin, and then find some excuse to send for me. I have terrible news."
+
+The doctor's face changed a little, but the next moment he had control of himself.
+
+"Thank you, Jim," he said, quite loudly, "that was all I wanted to know," as if he had asked me a question.
+
+And with that he turned round and went back to the other two. They spoke together for a little. None of them jumped, or raised his voice, or even whistled, but it was clear that Dr. Livesey had passed on my request. The next thing I heard was the captain giving an order to Job Anderson, and the whistle called the whole crew on deck.
+
+"My lads," said Captain Smollett, "I have a word to say to you. This land that we have seen is the place we have been sailing for. Mr. Trelawney is a very generous gentleman, as we all know, and he has just asked me a question or two. I was able to tell him that every man on board had done his duty, everywhere on the ship, and that I never ask to see it done better. So he and I and the doctor are going below to the cabin to drink YOUR health and luck, and you'll be given grog, rum and water, to drink OUR health and luck. I'll tell you what I think of this: I think it's generous. And if you think as I do, you'll give a good sea cheer for the gentleman who does it."
+
+The cheer followed, as was to be expected. But it was so loud and hearty that I could hardly believe these same men were planning to kill us.
+
+"One more cheer for Captain Smollett," cried Long John, when it had died away.
+
+And this was also given with energy.
+
+After that the three gentlemen went below, and soon afterwards a message came that Jim Hawkins was wanted in the cabin.
+
+I found all three sitting round the table, with a bottle of Spanish wine and some raisins. The doctor was smoking hard, with his wig on his lap, and I knew that was a sign that he was worried. The window at the back of the ship was open, for it was a warm night, and you could see the moon shining on the water behind us.
+
+"Now, Hawkins," said the squire, "you have something to say. Speak up."
+
+I did as I was told, and as briefly as I could, I gave them all the details of Silver's conversation. Nobody interrupted me until I had finished. None of the three moved, but they watched my face from first to last.
+
+"Jim," said Dr. Livesey, "take a seat."
+
+And they made me sit down at the table beside them, poured me a glass of wine, and filled my hands with raisins. Then all three, one after the other, and each with a bow, drank to my good health and thanked me for my luck and courage.
+
+"Now, captain," said the squire, "you were right, and I was wrong. I admit I am a fool, and I await your orders."

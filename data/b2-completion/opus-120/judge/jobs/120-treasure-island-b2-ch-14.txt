@@ -1,0 +1,67 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 1: The Old Buccaneer (13/14)
+
+TEXT:
+"Come in, Mr. Dance," said the squire, in the grand voice of a great man being kind.
+
+"Good evening, Dance," said the doctor with a nod. "And good evening to you, friend Jim. What good wind brings you here?"
+
+The supervisor stood up straight and stiff and told his story like a school lesson. The two gentlemen leaned forward and looked at each other, and forgot to smoke in their surprise. When they heard how my mother went back to the inn, Dr. Livesey slapped his leg with pleasure, and the squire cried "Bravo!" and broke his long pipe against the fireplace. Long before the story was finished, Mr. Trelawney (that, you will remember, was the squire's name) had got up from his seat and was walking quickly about the room. The doctor, as if to hear better, had taken off his powdered wig, and looked very strange indeed with his own short black hair.
+
+At last Mr. Dance finished the story.
+
+"Mr. Dance," said the squire, "you are a very noble fellow. And as for riding down that wicked, terrible criminal, I think it was a good deed, sir, like stepping on a cockroach. This boy Hawkins is a fine fellow, I see. Hawkins, will you ring that bell? Mr. Dance must have some beer."
+
+"And so, Jim," said the doctor, "you have the thing that they were looking for, have you?"
+
+"Here it is, sir," I said, and gave him the oilcloth packet.
+
+The doctor looked it all over, as if he could hardly wait to open it, but instead he put it quietly in his coat pocket.
+
+"Squire," he said, "when Dance has had his beer he must, of course, go back to the king's work. But Jim Hawkins will sleep at my house, and with your permission, I suggest we bring in the cold pie for his supper."
+
+"As you wish, Livesey," said the squire. "Hawkins has earned something better than cold pie."
+
+So a big pigeon pie was brought in and put on a side table, and I ate a large supper, for I was extremely hungry. Meanwhile Mr. Dance was praised again and at last sent away.
+
+"And now, squire," said the doctor.
+
+"And now, Livesey," said the squire at the same moment.
+
+"One at a time, one at a time," laughed Dr. Livesey. "You have heard of this Flint, I suppose?"
+
+"Heard of him!" cried the squire. "Heard of him, you say! He was the most bloodthirsty pirate that ever sailed. Blackbeard was a child compared to Flint. The Spaniards were so tremendously afraid of him that, I tell you, sir, I was sometimes proud he was an Englishman. I've seen his sails with my own eyes, off Trinidad, and the cowardly drunk of a captain that I sailed with turned back. Turned back, sir, into Port of Spain!"
+
+"Well, I've heard of him myself, in England," said the doctor. "But the question is, did he have money?"
+
+"Money!" cried the squire. "Have you heard the story? What did these criminals want but money? What do they care about but money? What would they risk their worthless lives for but money?"
+
+"We shall soon know that," replied the doctor. "But you are so excited and noisy that I cannot get a word in. What I want to know is this. Suppose that I have here in my pocket some clue to where Flint buried his treasure. Will that treasure amount to much?"
+
+"Amount, sir!" cried the squire. "It will amount to this. If we have the clue you talk about, I'll prepare a ship in Bristol dock, and take you and Hawkins here along, and I'll have that treasure if I have to search for a year."
+
+"Very well," said the doctor. "Now, then, if Jim agrees, we'll open the packet," and he laid it in front of him on the table.
+
+The bundle was sewn together, and the doctor had to take out his instrument case and cut the thread with his medical scissors. It contained two things, a book and a sealed paper.
+
+"First of all we'll try the book," said the doctor.
+
+The squire and I were both looking over his shoulder as he opened it, for Dr. Livesey had kindly called me from the side table, where I had been eating, to enjoy the search. On the first page there were only a few bits of writing, such as a man might make to pass the time or to practise. One was the same as the words on the captain's arm, "Billy Bones his fancy." Then there was "Mr. W. Bones, mate," "No more rum," "Off Palm Key he got itt," and other pieces, mostly single words without clear meaning. I could not help wondering who it was that had "got itt," and what "itt" was. A knife in his back, very probably.
+
+"There's not much to learn there," said Dr. Livesey as he turned the page.

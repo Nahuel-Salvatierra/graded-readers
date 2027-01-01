@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 6: Captain Silver (14/18)
+
+TEXT:
+There was no time left for him to answer. With curses and cries, the pirates began to jump into the hole, one after another, and to dig with their fingers, throwing the boards aside. Morgan found a piece of gold. He held it up with a stream of curses. It was a two-guinea coin, and it went from hand to hand among them for a quarter of a minute.
+
+"Two guineas!" roared Merry, shaking it at Silver. "That's your seven hundred thousand pounds, is it? You're the man for bargains, aren't you? You're the one who never spoiled anything, you stupid wooden-headed sailor!"
+
+"Dig away, boys," said Silver, with the coolest disrespect. "You'll find some nuts for pigs, I shouldn't wonder."
+
+"Nuts for pigs!" repeated Merry in a scream. "Mates, do you hear that? I tell you now, that man there knew it all along. Look at his face, and you'll see it written there."
+
+"Ah, Merry," said Silver, "trying to be captain again? You're an ambitious lad, to be sure."
+
+But this time everyone was completely on Merry's side. They began to climb out of the hole, throwing furious looks behind them. I noticed one thing that looked good for us: they all got out on the side opposite Silver.
+
+Well, there we stood, two on one side and five on the other, with the hole between us, and nobody brave enough to strike the first blow. Silver never moved. He watched them, standing very straight on his crutch, and he looked as calm as I ever saw him. He was brave, and no mistake.
+
+At last Merry seemed to think that a speech might help.
+
+"Mates," he said, "there are two of them alone there. One's the old cripple who brought us all here and led us into this mess. The other's that boy, and I mean to have his heart. Now, mates..."
+
+He was raising his arm and his voice, and he clearly meant to lead an attack. But just then, crack! crack! crack! Three musket shots flashed out of the bushes. Merry fell head first into the hole. The man with the bandage spun round like a child's toy and fell on his side, where he lay dead, but still moving slightly. The other three turned and ran as fast as they could.
+
+Before you could blink, Long John had fired two shots from a pistol into Merry, who was still struggling. As the dying man turned up his eyes at him in his last pain, Silver said, "George, I think I've settled you."
+
+At the same moment the doctor, Gray and Ben Gunn joined us from among the nutmeg trees, with their long guns smoking.
+
+"Forward!" cried the doctor. "As fast as you can, my lads. We must keep them away from the boats."
+
+And we set off at great speed, sometimes pushing through bushes that came up to our chests.
+
+I tell you, Silver was anxious to keep up with us. He jumped along on his crutch until his chest was ready to burst. No healthy man ever did harder work, and the doctor thinks so too. Even so, he was already thirty yards behind us and could hardly breathe when we reached the top of the slope.
+
+"Doctor," he called, "look there! No hurry!"
+
+Sure enough, there was no hurry. In a more open part of the plateau, we could see the three survivors still running in the same direction in which they had started, straight for Mizzenmast Hill. We were already between them and the boats. So we four sat down to rest, while Long John, wiping his face, came slowly up to us.
+
+"Thank you kindly, doctor," he said. "You came just in time, I guess, for me and Hawkins. And so it's you, Ben Gunn!" he added. "Well, you're a nice one, to be sure."
+
+"I'm Ben Gunn, I am," replied the lonely man of the island, twisting like an eel with embarrassment. "And," he added after a long pause, "how are you, Mr. Silver? Pretty well, thank you, you say."
+
+"Ben, Ben," said Silver softly, "to think that you've beaten me!"
+
+The doctor sent Gray back for one of the pickaxes that the mutineers had left. Then, as we walked slowly downhill to where the boats were lying, he told us in a few words what had happened. It was a story that interested Silver deeply, and half-crazy Ben Gunn was the hero from beginning to end.
+
+In his long, lonely walks around the island, Ben had found the skeleton, and it was he who had taken everything from it. He had found the treasure and dug it up, and it was the handle of his pickaxe that lay broken in the hole. He had carried the treasure on his back, in many tiring journeys, from the foot of the tall pine to a cave he had on the hill with two points at the north-east corner of the island. There it had lain safely since two months before the Hispaniola arrived.

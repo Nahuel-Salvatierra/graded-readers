@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 5: My Sea Adventure (6/14)
+
+TEXT:
+It was high time, for I was now beginning to suffer terribly from thirst. The sun burned above me, and its light was thrown back a thousand times by the waves. The sea water fell and dried on me and covered my lips with salt. All this together made my throat burn and my head ache. The sight of the trees so near had almost made me sick with longing, but the current soon carried me past the point. Then, as the next piece of sea opened before me, I saw something that completely changed my thoughts.
+
+Right in front of me, less than half a mile away, I saw the Hispaniola under sail. I was sure, of course, that I would be caught. But I needed water so badly that I hardly knew whether to be glad or sorry. Long before I had decided, I was so surprised that I could do nothing but stare and wonder.
+
+The Hispaniola had up her mainsail, the biggest sail, and two jibs, the small sails at the front. The beautiful white cloth shone in the sun like snow or silver. When I first saw her, all her sails were full. She was heading about north-west, and I supposed that the men on board were going round the island on their way back to the anchorage. Soon she began to turn more and more to the west, so I thought they had seen me and were coming to chase me. At last, however, she turned straight into the wind, stopped, and stood there helpless for a while with her sails shaking.
+
+"Clumsy fellows," I said. "They must still be as drunk as owls." And I thought how Captain Smollett would have made them jump to work.
+
+Meanwhile the schooner slowly turned away until her sails filled again on the other side. She sailed fast for a minute or so, and stopped once more, facing straight into the wind. This happened again and again. Back and forth, up and down, north, south, east and west, the Hispaniola sailed in sudden rushes, and each rush ended as it had begun, with her sails flapping uselessly. It became plain to me that nobody was steering. If so, where were the men? Either they were dead drunk or they had left her, I thought. Perhaps if I could get on board, I might return the ship to her captain.
+
+The current was carrying the coracle and the schooner south at the same speed. As for the schooner's sailing, it was so wild and irregular, and she stood still so long each time, that she certainly gained nothing, and perhaps even lost ground. If only I dared to sit up and paddle, I was sure that I could catch her. The plan had a feeling of adventure that excited me, and the thought of the water barrel on deck, near the front stairs, doubled my growing courage.
+
+I sat up, and almost at once another cloud of water welcomed me. But this time I did not give up. With all my strength and care, I began to paddle after the Hispaniola. Once so much water came in that I had to stop and empty the boat, with my heart beating like a bird's wings. But little by little I learned how to do it, and I guided my coracle among the waves, with only now and then a blow on her front and some foam in my face.
+
+I was now gaining quickly on the schooner. I could see the brass shining on the tiller, the handle used to steer, as it banged about, and still nobody appeared on her decks. I had to suppose that she was deserted. If not, the men were lying drunk below, where I might perhaps lock them in and do what I liked with the ship.
+
+For some time she had been doing the worst thing possible for me: standing still. She pointed almost straight south, though of course she kept turning from side to side. Each time she turned away, her sails partly filled and at once brought her round to face the wind again. This was bad for me because, helpless as she looked, with her sails cracking like cannon and the ropes and pulleys banging on the deck, she still kept moving away from me. The current carried her, and the wind also pushed her sideways a great deal.
+
+But now, at last, I had my chance. For some seconds the breeze became very weak. The current slowly turned the Hispaniola round until her back end faced me. The cabin window was still wide open, and the lamp over the table was still burning in the daylight. The mainsail hung down like a flag without wind. Except for the current, she was completely still.
+
+For the last little while I had even been losing ground, but now I paddled twice as hard and began once more to catch up with her.
+
+I was less than a hundred yards from her when the wind suddenly came again. It filled her sails from the left side, and she was off again, leaning over and flying across the water like a swallow.
+
+My first feeling was despair, but my second was joy. Round she came, until her side was towards me. Still she came round, until she had covered a half, then two thirds, and then three quarters of the distance between us. I could see the waves boiling white under her front. She looked immensely tall to me from my low place in the coracle.

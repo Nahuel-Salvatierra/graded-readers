@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 6: Captain Silver (1/18)
+
+TEXT:
+In the Enemy's Camp
+
+The red light of the torch filled the inside of the block house and showed me that my worst fears had come true. The pirates had the house and the stores. There was the barrel of cognac, and there were the pork and bread, as before. But what made my horror ten times greater was that there was no sign of any prisoner. I could only suppose that all my friends had died, and it hurt me deeply that I had not been there to die with them.
+
+There were six of the pirates in all. Not another man was left alive. Five of them were on their feet, with red, swollen faces, suddenly woken from their first drunken sleep. The sixth had only raised himself on his elbow. He was deadly pale, and the blood-stained bandage round his head showed that he had recently been wounded, and even more recently cared for. I remembered the man who had been shot in the great attack and had run back into the woods, and I had no doubt that this was the same man.
+
+The parrot sat cleaning her feathers on Long John's shoulder. Silver himself, I thought, looked a little paler and more serious than I was used to. He still wore the fine suit in which he had come to talk with us, but it was in a very bad state, covered with clay and torn by the sharp bushes of the wood.
+
+"So," he said, "here's Jim Hawkins, shiver my timbers! Just dropped in, eh? Well, come, I call that friendly."
+
+And with that he sat down on the brandy barrel and began to fill a pipe.
+
+"Lend me the torch, Dick," he said. Then, when his pipe was well lit, he added, "That'll do, lad. Stick the light in the wood heap. And you, gentlemen, sit down! You needn't stand up for Mr. Hawkins. He'll excuse you, you can be sure of that. And so, Jim," he went on, pressing down the tobacco, "here you are, and quite a pleasant surprise for poor old John. I saw you were clever when I first set eyes on you, but this is completely beyond me."
+
+To all this, as you may well suppose, I made no answer. They had put me with my back against the wall. I stood there looking Silver in the face, bravely enough, I hope, as far as anyone could see, but with black despair in my heart.
+
+Silver smoked his pipe very calmly for a moment and then went on again.
+
+"Now, you see, Jim, since you are here," he said, "I'll tell you what I think. I've always liked you as a lad of spirit, and the picture of myself when I was young and handsome. I always wanted you to join us and take your share, and die a gentleman, and now, my lad, you've got to. Captain Smollett's a fine seaman, as I'd admit any day, but hard on discipline. 'Duty is duty,' he says, and he's right. Just you keep away from the captain. The doctor himself has turned dead against you. 'Ungrateful scamp' was what he said. And the long and the short of the story is this: you can't go back to your own people, for they won't have you. So unless you start a third ship's company all by yourself, which might be lonely, you'll have to join Captain Silver."
+
+So far, so good. My friends, then, were still alive. I partly believed what Silver said, that they were angry with me for leaving them. Yet I was more relieved than upset by what I heard.
+
+"I won't say anything about your being in our hands," Silver continued, "though there you are, and no mistake. I'm all for reasoning. I never saw any good come from threats. If you like the work, well, you'll join. And if you don't, Jim, why, you're free to answer no, free and welcome, shipmate. And if any seaman alive can say fairer than that, shiver my sides!"
+
+"Must I answer, then?" I asked, in a very shaky voice. Through all this mocking talk, I could feel the threat of death that hung over me. My cheeks burned, and my heart beat painfully in my chest.
+
+"Lad," said Silver, "nobody's pressing you. Think about where you stand. None of us will hurry you, mate. Time passes so pleasantly in your company, you see."
+
+"Well," I said, growing a little bolder, "if I have to choose, I say I have a right to know what's what, and why you're here, and where my friends are."
+
+"What's what?" repeated one of the pirates in a deep growl. "Ah, he'd be a lucky man who knew that!"

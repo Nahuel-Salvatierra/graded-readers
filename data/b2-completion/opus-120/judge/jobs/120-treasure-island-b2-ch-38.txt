@@ -1,0 +1,75 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 4: The Stockade (3/12)
+
+TEXT:
+In the second place, the tide was now going out. A strong, rippling current was running west through the harbour, and then south and out to sea, down the narrow passage by which we had entered in the morning. Even the ripples were a danger to our overloaded boat. But worse, we were being carried away from our proper landing place behind the point. If we let the current take us, we would come ashore beside the other boats, where the pirates might appear at any moment.
+
+"I can't keep the boat pointed at the stockade, sir," I said to the captain. I was steering, while he and Redruth, who were both fresh, were rowing. "The tide keeps pushing it away. Could you row a little harder?"
+
+"Not without filling the boat with water," he said. "You must steer against the current, sir, if you please, and keep on until you see that you're winning."
+
+I tried, but the tide kept carrying us west until I had pointed the boat directly east, almost at a right angle to the way we ought to go.
+
+"We'll never get ashore at this rate," I said.
+
+"If it's the only course we can follow, sir, we must follow it," replied the captain. "We must keep going against the current. You see, sir," he went on, "if it once carries us past the landing place, it's hard to say where we would get ashore, and the other boats might attack us too. But this way, the current must get weaker, and then we can go back along the shore."
+
+"The current's weaker already, sir," said the man Gray, who was sitting in the front of the boat. "You needn't steer against it so hard."
+
+"Thank you, my man," I said, as if nothing had happened, for we had all quietly decided to treat him as one of us.
+
+Suddenly the captain spoke again, and his voice seemed a little changed.
+
+"The gun!" he said.
+
+"I've thought of that," I said, for I was sure he meant an attack on the stockade with the ship's cannon. "They could never get the gun ashore, and if they did, they could never pull it through the woods."
+
+"Look behind you, doctor," replied the captain.
+
+We had completely forgotten the big cannon on the ship. There, to our horror, were the five villains, taking off its "jacket", as they called its strong cover. At the same moment I remembered that we had left behind the cannonballs and the powder for the gun. One blow with an axe would give it all to the evil men on board.
+
+"Israel was Flint's gunner," said Gray in a rough voice.
+
+Whatever the risk, we pointed the boat straight at the landing place. By this time we were well out of the strongest current. Although we had to row gently, I could keep the boat steady towards our goal. But unluckily this course turned our long side, and not our back, to the Hispaniola, and made us a target as big as a barn door.
+
+I could hear, as well as see, that red-faced drunkard Israel Hands drop a cannonball heavily on the deck.
+
+"Who's the best shot?" asked the captain.
+
+"Mr. Trelawney, by far," I said.
+
+"Mr. Trelawney, will you please shoot one of these men for me, sir? Hands, if possible," said the captain.
+
+Trelawney was as cool as steel. He checked the powder in his gun.
+
+"Now," cried the captain, "be careful with that gun, sir, or you'll fill the boat with water. Everyone, be ready to balance the boat when he aims."
+
+The squire raised his gun, the rowing stopped, and we leaned to the other side so neatly that not a drop of water came in.
+
+By this time the men had turned the cannon round towards us. Hands was standing at its mouth with the long pole that pushes the ball in, so he was the easiest to hit. However, we had no luck. Just as Trelawney fired, Hands bent down. The bullet whistled over him, and it was one of the other four who fell.
+
+His cry was echoed not only by his companions on board but by many voices from the shore. I looked that way and saw the other pirates running out from among the trees and hurrying into the boats.
+
+"Here come the boats, sir," I said.
+
+"Row hard, then," cried the captain. "It doesn't matter now if we fill the boat with water. If we can't get ashore, it's all over."
+
+"They're only using one of the boats, sir," I added. "The men from the other are most likely going round by the shore to cut us off."
+
+"They'll have a hot run, sir," replied the captain. "Sailors are no good on land, you know. I'm not worried about them. I'm worried about the cannonballs. It's as easy as a children's game! Even a lady's maid couldn't miss us. Tell us, squire, when you see them light the gun, and we'll stop the boat with our oars."

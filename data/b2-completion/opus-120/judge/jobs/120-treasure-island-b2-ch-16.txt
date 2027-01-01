@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 2: The Sea-cook (1/13)
+
+TEXT:
+I Go to Bristol
+
+It took longer than the squire had imagined before we were ready to sail, and none of our first plans could be carried out as we intended. Even Dr. Livesey's plan of keeping me beside him failed. The doctor had to go to London to find another physician to look after his patients, and the squire was hard at work in Bristol. I lived on at the hall, almost a prisoner, in the care of old Redruth, the gamekeeper. But I was full of dreams of the sea and delightful thoughts of strange islands and adventures. I spent hours at a time thinking about the map, whose details I remembered well. Sitting by the fire in the housekeeper's room, I approached that island in my imagination from every possible direction. I explored every part of it. I climbed a thousand times to the tall hill they call the Spy-glass, and from the top I enjoyed the most wonderful and changing views. Sometimes the island was full of savages, whom we fought, and sometimes full of dangerous animals that hunted us. But nothing I imagined was as strange and tragic as our real adventures.
+
+So the weeks passed, until one fine day a letter came addressed to Dr. Livesey, with this note added: "To be opened, if he is away, by Tom Redruth or young Hawkins." We obeyed this order and found the following important news. Or rather, I found it, for the gamekeeper was bad at reading anything that was not printed.
+
+Old Anchor Inn, Bristol, March 1, 17--.
+
+Dear Livesey,--As I do not know whether you are at the hall or still in London, I am sending a copy of this letter to both places.
+
+The ship is bought and equipped. She lies at anchor, ready for sea. You never imagined a sweeter schooner, a fast ship with two masts. A child could sail her. Two hundred tons; name, HISPANIOLA.
+
+I got her through my old friend Blandly, who has been surprisingly helpful from beginning to end. The excellent fellow worked like a slave for me, and so, I may say, did everyone in Bristol, as soon as they heard about the port we were sailing for--treasure, I mean.
+
+"Redruth," I said, interrupting the letter, "Dr. Livesey will not like that. The squire has been talking, after all."
+
+"Well, who has a better right?" growled the gamekeeper. "It would be a strange thing if the squire couldn't talk because of Dr. Livesey, I should think."
+
+At that I gave up making comments and read straight on:
+
+Blandly himself found the HISPANIOLA, and by very clever management got her for almost nothing. There are some men in Bristol who are terribly prejudiced against Blandly. They even declare that this honest creature would do anything for money, that the HISPANIOLA belonged to him, and that he sold her to me at a ridiculously high price. These are obvious lies. None of them dare, however, to deny that she is a good ship.
+
+So far there had been no problems. The workpeople were annoyingly slow, to be sure, but time cured that. It was the crew that troubled me.
+
+I wanted exactly twenty men, in case we met natives, pirates or the hateful French. I had terrible trouble finding even half a dozen, until remarkable luck brought me the very man I needed.
+
+I was standing on the dock when, quite by accident, I began to talk to him. I found that he was an old sailor who kept a tavern and knew all the seamen in Bristol. He had lost his health on land, and wanted a good job as a cook so that he could go to sea again. He had limped down there that morning, he said, to smell the salt air.
+
+I was deeply moved, as you would have been, and out of pure pity I hired him immediately as ship's cook. He is called Long John Silver, and he has lost a leg. But I thought that was a point in his favour, since he lost it serving his country under the great Admiral Hawke. He has no pension, Livesey. Imagine what a terrible age we live in!
+
+Well, sir, I thought I had only found a cook, but I had discovered a whole crew. In a few days Silver and I together found a company of the toughest old sailors you can imagine. They are not pretty, but their faces show that nothing can break their spirit. I declare we could fight a warship.
+
+Long John even got rid of two of the six or seven men I had already hired. He quickly showed me that they were just the sort of useless, inexperienced sailors we had to fear in an important adventure.

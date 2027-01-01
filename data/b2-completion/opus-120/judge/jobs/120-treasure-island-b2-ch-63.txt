@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 6: Captain Silver (2/18)
+
+TEXT:
+"Perhaps you'll keep your mouth shut until you're spoken to, my friend," cried Silver fiercely to this speaker. And then, in his first friendly voice, he replied to me. "Yesterday morning, Mr. Hawkins," he said, "during the short watch, down came Doctor Livesey with a white flag to talk. He says, 'Captain Silver, you're betrayed. The ship's gone.' Well, maybe we'd been having a drink, and a song to help it along. I won't say no. At least, none of us had looked out. We looked out, and by thunder, the old ship was gone! I never saw a pack of fools look more foolish, and I looked the most foolish of all. 'Well,' says the doctor, 'let's bargain.' We bargained, he and I, and here we are. We've got the stores, the brandy, the block house, the firewood you were thoughtful enough to cut, and, in a way of speaking, the whole blessed boat from top to bottom. As for them, they've walked off. I don't know where they are."
+
+He smoked quietly at his pipe again.
+
+"And in case you think," he went on, "that you were included in the agreement, here's the last word that was said. 'How many of you are leaving?' I asked. 'Four,' he said, 'four, and one of us wounded. As for that boy, I don't know where he is, confound him, and I don't much care. We're about sick of him.' Those were his words."
+
+"Is that all?" I asked.
+
+"Well, it's all that you're going to hear, my son," answered Silver.
+
+"And now I am to choose?"
+
+"And now you are to choose, and you can be sure of that," said Silver.
+
+"Well," I said, "I'm no fool, and I know pretty well what to expect. Let the worst happen; I don't much care. I've seen too many people die since I met you. But there are one or two things I have to tell you." By this time I was quite excited. "And the first is this. Here you are, in a bad way: ship lost, treasure lost, men lost, your whole business ruined. And if you want to know who did it, it was I! I was in the apple barrel the night we first saw land, and I heard you, John, and you, Dick Johnson, and Hands, who is now at the bottom of the sea. Before the hour was out I had told every word you said. And as for the schooner, it was I who cut her anchor rope. It was I who killed the men you had aboard her, and it was I who took her where you'll never see her again, not one of you. I'm the one who can laugh. I've been ahead of you in this business from the first. I'm no more afraid of you than I am of a fly. Kill me, if you please, or let me live. But I'll say one thing, and no more. If you let me live, the past is forgotten, and when you fellows are in court for piracy, I'll save you all I can. It is for you to choose. Kill one more and do yourselves no good, or let me live and keep a witness to save you from hanging."
+
+I stopped, for, I tell you, I was out of breath. To my surprise, not a man of them moved. They all sat staring at me like so many sheep. And while they were still staring, I spoke again. "And now, Mr. Silver," I said, "I believe you're the best man here. If the worst happens, please let the doctor know how I took it."
+
+"I'll keep it in mind," said Silver, in such a strange voice that I could not decide whether he was laughing at my request or was impressed by my courage.
+
+"I can add one thing to that," cried the old seaman with the dark brown face. This was Morgan, whom I had seen in Long John's public house on the Bristol docks. "It was this boy who knew Black Dog."
+
+"Well, and see here," added Silver. "I can add another thing to that, by thunder! For it was this same boy who got the map from Billy Bones by a trick. From first to last, Jim Hawkins has been our ruin!"
+
+"Then here goes!" said Morgan with a curse.
+
+And he jumped up like a man of twenty, drawing his knife.
+
+"Stop there!" cried Silver. "Who are you, Tom Morgan? Maybe you thought you were captain here. By the powers, I'll teach you better! Cross me, and you'll go where many a good man has gone before you, from first to last, these thirty years. Some were hanged from the mast, shiver my timbers, and some went over the side, and all of them fed the fishes. No man ever looked me between the eyes and saw a good day afterwards, Tom Morgan, you can be sure of that."
+
+Morgan stopped, but a rough murmur rose from the others.
+
+"Tom's right," said one.
+
+"I've been bullied long enough by one man," added another. "I'll be hanged if I'll be bullied by you, John Silver."

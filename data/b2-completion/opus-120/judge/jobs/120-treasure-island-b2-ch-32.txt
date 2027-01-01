@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 3: My Shore Adventure (4/7)
+
+TEXT:
+And then, all of a sudden, a noise interrupted him. I had found one of the honest sailors, and now, at that same moment, came news of another. Far away in the marsh there was a sudden sound like a cry of anger, then another just after it, and then one horrible, long scream. The rocks of the Spy-glass echoed it many times. All the marsh birds rose again together in a great rush of wings and darkened the sky. That death cry went on ringing in my head long after silence had returned. By then, only the birds coming down and the distant waves disturbed the sleepy afternoon.
+
+Tom had jumped at the sound like a frightened horse, but Silver had not moved an eye. He stood where he was, resting lightly on his crutch, and watched Tom like a snake that is about to attack.
+
+"John!" said the sailor, stretching out his hand.
+
+"Hands off!" cried Silver. He jumped back a yard, as quickly and safely, it seemed to me, as a trained gymnast.
+
+"Hands off, if you like, John Silver," said the other. "Only a guilty conscience can make you afraid of me. But in heaven's name, tell me, what was that?"
+
+"That?" replied Silver. He was still smiling, but he was more careful than ever. His eye was as small as the point of a pin in his big face, but it shone like a tiny piece of glass. "That? Oh, I suppose that'll be Alan."
+
+And at this, poor Tom answered like a hero.
+
+"Alan!" he cried. "Then may he rest in peace, for he was a true seaman! And as for you, John Silver, you've long been a friend of mine, but you're my friend no more. If I die like a dog, I'll die doing my duty. You've killed Alan, have you? Kill me too, if you can. But I'm not afraid to stand against you."
+
+And with that, this brave fellow turned his back on the cook and began to walk towards the beach. But he did not get far. With a cry, John took hold of the branch of a tree, pulled the crutch from under his arm, and threw it through the air like a spear. It struck poor Tom point first, with terrible force, right between the shoulders in the middle of his back. His hands flew up, he gave a sort of gasp, and he fell.
+
+No one could ever tell whether he was injured much or little. To judge from the sound, his back was probably broken on the spot. But he was given no time to recover. Silver was as quick as a monkey, even without his leg or his crutch. The next moment he was on top of Tom, and had twice pushed his knife, up to the handle, into that defenceless body. From my hiding place I could hear him breathing hard as he struck.
+
+I do not know exactly what it is to faint. But I do know that for a little while the whole world disappeared in a turning mist. Silver, the birds and the tall top of the Spy-glass went round and round and upside down before my eyes. All kinds of bells rang in my ears, and distant voices shouted.
+
+When I came to myself again, the monster was standing ready, with his crutch under his arm and his hat on his head. Just in front of him Tom lay still on the grass. But the murderer paid him no attention at all, and was cleaning the blood from his knife with a handful of grass. Everything else was unchanged. The sun was still shining without mercy on the steaming marsh and the tall top of the mountain. I could hardly believe that a murder had really been done, and that a man's life had been cruelly ended before my eyes only a moment ago.
+
+But now John put his hand into his pocket, took out a whistle, and blew several different notes on it that rang far across the hot air. Of course, I could not tell what the signal meant, but it woke my fears at once. More men would be coming. I might be discovered. They had already killed two of the honest men. After Tom and Alan, might I not be next?
+
+Immediately I began to get out of there. I crawled back, as quickly and silently as I could, to the more open part of the wood. As I did so, I could hear the old pirate and his companions calling to each other, and this sound of danger made me move faster. As soon as I was out of the thick bushes, I ran as I had never run before. I hardly cared which way I went, as long as it led me away from the murderers. And as I ran, my fear grew and grew until it became a kind of madness.
+
+Indeed, could anyone be more completely lost than I was? When the gun fired, how would I dare to go down to the boats among those devils, with the blood of their crime still fresh on them? Wouldn't the first of them who saw me break my neck like a bird's? Wouldn't my absence itself show them that I was frightened, and therefore that I knew too much? It was all over, I thought. Goodbye to the Hispaniola! Goodbye to the squire, the doctor and the captain! Nothing was left for me but to die of hunger, or to die at the hands of the mutineers, the rebel sailors.

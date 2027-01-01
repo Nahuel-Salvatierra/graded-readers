@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 6: Captain Silver (10/18)
+
+TEXT:
+The other men carried different loads. Some had picks and shovels, for these had been the very first things they brought ashore from the Hispaniola. Others had pork, bread and brandy for the midday meal. I noticed that all the food came from our supplies, and I could see that Silver had told the truth the night before. If he had not made a bargain with the doctor, he and his mutineers, left without the ship, would have had to live on clear water and whatever they could hunt. They would not have liked the water much, and a sailor is not usually a good shot. Besides, when they were so short of food, they probably did not have much gunpowder either.
+
+Well, with this equipment we all set out, even the man with the broken head, who should certainly have stayed in the shade. We walked in a loose line, one after another, to the beach, where the two small rowing boats were waiting for us. Even these showed signs of the pirates' drunken foolishness. One had a broken seat, and both were muddy and had water in the bottom. We were to take both with us for safety. So we divided ourselves between them and set off across the calm water of the anchorage.
+
+As we rowed, there was some discussion about the map. The red cross was, of course, far too large to be a guide, and the words of the note on the back, as you will hear, were not completely clear. The reader may remember that they said this:
+
+Tall tree, Spy-glass shoulder, bearing a point to the N. of N.N.E. Skeleton Island E.S.E. and by E. Ten feet.
+
+So a tall tree was the main mark. Now, right in front of us, the anchorage ended at a plateau, a high flat area of land, from two to three hundred feet high. To the north it joined the sloping southern shoulder of the hill called the Spy-glass. To the south it rose again into the rough, rocky hill called the Mizzenmast. The top of the plateau was covered with pine trees of different heights. Here and there, a tree of a different kind rose forty or fifty feet above its neighbours. Which of these was Captain Flint's "tall tree" could only be decided on the spot, with the help of the compass.
+
+Yet, although this was true, every man in the boats had picked a favourite tree of his own before we were halfway across. Only Long John shrugged his shoulders and told them to wait until they were there.
+
+We rowed gently, as Silver ordered, so that the men would not get tired too soon. After quite a long trip, we landed at the mouth of the second river, the one that runs down a wooded valley of the Spy-glass. From there we turned left and began to climb the slope towards the plateau.
+
+At first, heavy, muddy ground and thick marsh plants slowed us down a great deal. But little by little the hill became steeper and stony under our feet, and the trees grew further apart. We were now coming to a very pleasant part of the island. Strong-smelling yellow broom and many flowering bushes had almost taken the place of grass. Groups of green nutmeg trees stood here and there among the red trunks and wide shadows of the pines, and the spicy smell of the first mixed with the scent of the others. Besides, the air was fresh and moving, and under the burning sun this was wonderfully refreshing.
+
+The men spread out in the shape of a fan, shouting and jumping about. Silver and I followed near the centre, a good way behind the rest. I was tied to my rope, and he struggled through the sliding stones, breathing heavily. From time to time, indeed, I had to give him a hand, or he would have lost his balance and fallen backwards down the hill.
+
+We had gone on like this for about half a mile and were coming near the edge of the plateau when the man furthest to the left began to cry out, as if in terror. He shouted again and again, and the others began to run towards him.
+
+"He can't have found the treasure," said old Morgan, hurrying past us from the right, "because that's right at the top."
+
+Indeed, when we also reached the spot, we found that it was something very different. At the foot of quite a big pine lay a human skeleton, with a few torn pieces of clothing on it. A green climbing plant had grown around it and had even partly lifted some of the smaller bones. I believe that every heart turned cold for a moment.
+
+"He was a seaman," said George Merry, who was braver than the rest and had gone up close to examine the rags of clothing. "At least, this is good sailor's cloth."
+
+"Yes, yes," said Silver, "very likely. You wouldn't expect to find a bishop here, I think. But what sort of a way is that for bones to lie? It isn't natural."

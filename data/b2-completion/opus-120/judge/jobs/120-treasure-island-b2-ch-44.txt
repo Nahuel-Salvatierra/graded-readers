@@ -1,0 +1,59 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Part 4: The Stockade (9/12)
+
+TEXT:
+Silver had terribly hard work climbing the little hill. The slope was steep, the tree stumps were close together and the sand was soft, so he and his crutch were as helpless as a ship that cannot turn. But he kept at it bravely and in silence. At last he stood before the captain and greeted him in the finest style. He was wearing his best clothes. A huge blue coat, covered with brass buttons, hung down to his knees, and a fine hat with lace was set on the back of his head.
+
+"Here you are, my man," said the captain, raising his head. "You had better sit down."
+
+"Aren't you going to let me inside, Captain?" complained Long John. "It's a very cold morning, sir, to sit outside on the sand."
+
+"Why, Silver," said the captain, "if you had chosen to be an honest man, you might have been sitting in your ship's kitchen. It's your own fault. Either you're my ship's cook, and then you were treated well, or you're Captain Silver, a common mutineer and pirate, and then you can go and hang!"
+
+"Well, well, Captain," replied the cook, sitting down on the sand as he was told, "you'll have to help me up again, that's all. You have a sweet, pretty place here. Ah, there's Jim! A very good morning to you, Jim. Doctor, my respects. Why, there you all are together like a happy family, so to speak."
+
+"If you have anything to say, my man, you'd better say it," said the captain.
+
+"Right you are, Captain Smollett," replied Silver. "Duty is duty, to be sure. Well now, that was a clever trick of yours last night. I don't deny it. One of you is pretty good with a heavy wooden bar. And I won't deny that some of my people were shaken. Maybe all were; maybe I was myself; maybe that's why I'm here to talk terms. But mark my words, Captain, it won't work twice, by thunder! We'll put men on guard and drink a little less rum. Maybe you think we were all drunk. But I tell you I was sober. I was only dead tired, and if I'd woken a second sooner, I'd have caught you in the act. He wasn't dead when I got to him, not he."
+
+"Well?" said Captain Smollett, as cool as can be.
+
+Everything Silver said was a mystery to him, but you would never have guessed it from his voice. As for me, I began to have an idea. Ben Gunn's last words came back to my mind. I began to suppose that he had visited the pirates while they all lay drunk round their fire. I worked out with joy that we had only fourteen enemies to deal with.
+
+"Well, here it is," said Silver. "We want that treasure, and we'll have it. That's our side! You would like to save your lives, I suppose, and that's yours. You have a map, haven't you?"
+
+"Perhaps," replied the captain.
+
+"Oh, well, you have, I know that," replied Long John. "You needn't be so short with a man. It does no good at all, you can be sure of that. What I mean is, we want your map. Now, I never meant you any harm myself."
+
+"That won't work with me, my man," interrupted the captain. "We know exactly what you meant to do, and we don't care, because now, you see, you can't do it."
+
+And the captain looked at him calmly and began to fill a pipe.
+
+"If Abe Gray--" Silver burst out.
+
+"Stop there!" cried Mr. Smollett. "Gray told me nothing, and I asked him nothing. What's more, I would rather see you and him and this whole island blown out of the water first. So that's what I think about that, my man."
+
+This little show of temper seemed to calm Silver. He had been growing angry, but now he controlled himself.
+
+"Very likely," he said. "It's not for me to say what gentlemen might think right or wrong. And since you are about to smoke a pipe, Captain, I'll take the liberty of doing the same."
+
+And he filled a pipe and lit it. The two men sat smoking in silence for quite a while. Sometimes they looked each other in the face, sometimes they pressed down their tobacco, and sometimes they leaned forward to spit. It was as good as a play to watch them.
+
+"Now," Silver went on, "here it is. You give us the map to find the treasure, and you stop shooting poor sailors and breaking their heads while they're asleep. Do that, and we'll offer you a choice. You can come aboard with us, once the treasure is loaded, and I'll swear, on my word of honour, to put you safely ashore somewhere. Or perhaps you won't like that, as some of my men are rough and have old grudges for hard treatment. Then you can stay here. We'll divide the food with you, man for man, and I'll swear, as before, to speak to the first ship I see and send it here to pick you up. Now, you'll admit that's good talk. You couldn't hope for a better offer. And I hope," he said, raising his voice, "that all the men in this log house will think over my words, for what I say to one, I say to all."
