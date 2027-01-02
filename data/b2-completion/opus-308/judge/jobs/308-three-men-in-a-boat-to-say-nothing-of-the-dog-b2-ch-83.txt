@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIX (4/4)
+
+TEXT:
+Nobody spoke. We looked at one another, and each one seemed to see his own mean and guilty thoughts in the faces of the others. In silence, we pulled out the travelling bag and checked it. We looked up the river and down the river. There was nobody in sight!
+
+Twenty minutes later, three figures, followed by a dog that looked ashamed, might have been seen moving quietly and secretly from the boat-house at the Swan towards the railway station. Their clothes, which were neither neat nor showy, were as follows:
+
+Black leather shoes, dirty; light suit for boating, very dirty; brown felt hat, in very bad shape; raincoat, very wet; umbrella.
+
+We had deceived the boatman at Pangbourne. We had not been brave enough to tell him that we were running away from the rain. We had left the boat, and everything in it, in his care, and told him that it must be ready for us at nine the next morning. If, we said, if anything unexpected should happen to prevent our return, we would write to him.
+
+We reached Paddington station at seven, and drove straight to the restaurant I have mentioned before, where we had a light meal. We left Montmorency there, together with suggestions for a supper to be ready at half past ten, and then went on to Leicester Square.
+
+We attracted a good deal of attention at the Alhambra theatre. When we arrived at the ticket office, a man told us roughly to go round to Castle Street, and informed us that we were half an hour late.
+
+With some difficulty we persuaded the man that we were not "the world-famous contortionists from the Himalaya Mountains", who bent their bodies into strange shapes, and he took our money and let us pass.
+
+Inside we were a still greater success. People followed our fine brown faces and our colourful clothes round the place with admiring looks. Every eye was on us.
+
+It was a proud moment for us all.
+
+We left soon after the first ballet, and made our way back to the restaurant, where supper was already waiting for us.
+
+I must confess that I enjoyed that supper. For about ten days we seemed to have been living, more or less, on nothing but cold meat, cake, and bread and jam. It had been simple, healthy food, but there had been nothing exciting about it. Now the smell of Burgundy wine and French sauces, and the sight of clean napkins and long loaves, were very welcome to our stomachs.
+
+For a while we sat up straight, held our knives and forks firmly, and ate and drank in silence. Then the time came when we leaned back in our chairs and worked slowly and carelessly. We stretched out our legs under the table, let our napkins fall to the floor without noticing, and found time to study the smoky ceiling more carefully than before. We rested our glasses at arm's length on the table, and felt good, and thoughtful, and forgiving.
+
+Then Harris, who was sitting next to the window, pulled back the curtain and looked out on the street.
+
+It shone darkly in the wet. The weak light of the lamps shook with each gust of wind, and the rain splashed steadily into the puddles and ran down the pipes into the streams at the side of the road. A few people, wet through, hurried past, bent low under their dripping umbrellas, and the women held up their skirts.
+
+"Well," said Harris, as he reached out his hand for his glass, "we have had a pleasant trip, and I thank old Father Thames for it with all my heart. But I think we did well to give it up when we did. Here's to Three Men well out of a Boat!"
+
+And Montmorency, standing on his back legs at the window and looking out into the night, gave a short bark of firm agreement with the toast.
+
+A note on the lock-keepers I called pleasant: I should say they were pleasant, because the Conservancy, which manages the river, seems lately to have become a society for giving jobs to idiots. Many of the new lock-keepers, especially on the more crowded parts of the river, are excitable, nervous old men, quite unfit for the work.
+
+A note on the restaurant: it is an excellent, little-known place, with one of the best-cooked and cheapest little French dinners or suppers I know of, and an excellent bottle of Beaune wine, for three shillings and sixpence. I am not going to be idiot enough to advertise it.

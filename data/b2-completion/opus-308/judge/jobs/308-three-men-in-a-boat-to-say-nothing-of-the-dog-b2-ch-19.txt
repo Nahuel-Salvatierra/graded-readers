@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter V (2/4)
+
+TEXT:
+And we laughed quietly to think how wet they were going to get. We came back and stirred the fire, and got our books, and arranged our collection of seaweed and shells. By twelve o'clock, with the sun pouring into the room, the heat became hard to bear, and we wondered when those heavy showers and occasional thunderstorms were going to begin.
+
+"Ah! They'll come in the afternoon, you'll find," we said to each other. "Oh, won't those people get wet! What fun!"
+
+At one o'clock, the landlady would come in to ask if we weren't going out, as it seemed such a lovely day.
+
+"No, no," we replied, with a knowing laugh, "not us. We don't mean to get wet. No, no."
+
+And when the afternoon was nearly gone, and there was still no sign of rain, we tried to cheer ourselves up. The rain would come down all at once, we thought, just when the people were going home, far from any shelter, and they would get wetter than ever. But not a drop ever fell. It was a grand day to the end, with a lovely night after it.
+
+The next morning we would read that it was going to be a "warm, fine day; much heat". We would dress ourselves in thin, light things and go out. Half an hour after we had started, it would begin to rain hard, and a bitterly cold wind would start to blow, and both would continue steadily for the whole day. We would come home with colds and rheumatism all over us, and go to bed.
+
+The weather is a thing that is completely beyond me. I can never understand it. The barometer, the instrument that should tell you the coming weather, is as misleading as the newspaper forecast.
+
+There was one hanging up in a hotel in Oxford where I was staying last spring. When I got there, it was pointing to "set fair", which means steady good weather. It was simply pouring with rain outside, and had been all day, and I couldn't quite understand it. I tapped the barometer, and it jumped up and pointed to "very dry". The hotel servant who cleaned the boots stopped as he was passing, and said he expected it meant tomorrow. I suggested that it was thinking of the week before last, but he thought not.
+
+I tapped it again the next morning, and it went up still higher, and the rain came down faster than ever. On Wednesday I went and hit it again. The pointer went round towards "set fair", "very dry" and "much heat", until it was stopped by the peg and couldn't go any further. It tried its best, but the instrument was built so that it couldn't promise fine weather any harder than it did without breaking itself. It clearly wanted to go on, and forecast drought, and sunstroke, and hot desert winds, but the peg prevented it, and it had to be content with the merely ordinary "very dry".
+
+Meanwhile, the rain came down in a steady flood, and the lower part of the town was under water, because the river had overflowed.
+
+The servant said it was clear that we were going to have a long period of grand weather some time. He read out a poem printed over the top of this wise machine. It said that weather promised long before would last long, and that weather with short notice would soon pass.
+
+The fine weather never came that summer. I expect that machine must have been talking about the following spring.
+
+Then there are those new barometers, the long straight ones. I can never make any sense of those. There is one side for 10 a.m. yesterday, and one side for 10 a.m. today, but you can't always get there as early as ten, you know. It rises or falls for rain and fine, with much or less wind, and one end is "Nly" and the other "Ely". (What has the town of Ely got to do with it?) And if you tap it, it doesn't tell you anything. And you've got to correct it to sea level, and change it to Fahrenheit, and even then I don't know the answer.
+
+But who wants to be told the weather in advance? It is bad enough when it comes, without the misery of knowing about it beforehand. The prophet we like is the old man we meet on a particularly gloomy morning, when we particularly want it to be fine. He looks round the sky with a particularly knowing eye, and says:
+
+"Oh no, sir, I think it will clear up all right."
+
+"Ah, he knows," we say, as we wish him good morning and start off. "It's wonderful how these old fellows can tell!"
+
+And we feel an affection for that man which is not at all reduced by the fact that it does not clear up, but continues to rain steadily all day.
+
+"Ah, well," we feel, "he did his best."
+
+For the man who promises us bad weather, on the other hand, we have only bitter thoughts of revenge.
+
+"Going to clear up?" we shout cheerfully, as we pass.
+
+"Well, no, sir. I'm afraid it's settled in for the day," he replies, shaking his head.
+
+"Stupid old fool!" we mutter. "What does he know about it?" And, if he proves to be right, we come back feeling still more angry with him, and with a vague idea that, somehow or other, he has had something to do with it.

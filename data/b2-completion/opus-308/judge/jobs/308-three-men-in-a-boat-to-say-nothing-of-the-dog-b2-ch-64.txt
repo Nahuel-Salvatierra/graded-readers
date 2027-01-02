@@ -1,0 +1,59 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIV (4/5)
+
+TEXT:
+Harris was in a bad mood after supper. I think it must have been the stew that had upset him, as he is not used to rich living. So George and I left him in the boat, and decided to go for a wander round Henley. He said he would have a glass of whisky and a pipe, and get things ready for the night. We were to shout when we returned, and he would row over from the island and fetch us.
+
+"Don't go to sleep, old man," we said as we started.
+
+"Not much fear of that while I've got this stew inside me," he grunted, as he rowed back to the island.
+
+Henley was getting ready for the boat races, and was full of noise and activity. We met a good number of men we knew about the town, and in their pleasant company the time passed rather quickly. It was nearly eleven o'clock before we set off on our four-mile walk home, as we had learned to call our little boat by this time.
+
+It was a miserable night, rather cold, with a thin rain falling. We walked heavily through the dark, silent fields, talking low to each other, and wondering if we were going the right way or not. We thought of the cosy boat, with the bright light shining through the canvas cover, and of Harris and Montmorency and the whisky, and wished that we were there.
+
+We imagined ourselves inside, tired and a little hungry. We pictured the gloomy river and the shapeless trees, and under them, like a giant glow-worm, our dear old boat, so snug and warm and cheerful. We could see ourselves at supper there, eating cold meat and passing each other thick pieces of bread. We could hear the cheerful noise of our knives, and the laughing voices filling the boat and flowing out into the night. And we hurried on to make the picture come true.
+
+At last we reached the path along the river, and that made us happy. Before this, we had not been sure whether we were walking towards the river or away from it, and when you are tired and want to go to bed, doubts like that worry you. We passed Shiplake as the clock was striking a quarter to twelve, and then George said thoughtfully:
+
+"You don't happen to remember which of the islands it was, do you?"
+
+"No," I replied, beginning to grow thoughtful too, "I don't. How many are there?"
+
+"Only four," answered George. "It will be all right, if he's awake."
+
+"And if not?" I asked, but we decided not to think about that.
+
+We shouted when we came opposite the first island, but there was no answer. So we went to the second and tried there, with the same result.
+
+"Oh! I remember now," said George. "It was the third one."
+
+And we ran on hopefully to the third one, and shouted.
+
+No answer!
+
+The matter was becoming serious. It was now past midnight. The hotels at Shiplake and Henley would be completely full, and we could not go round waking people up in their houses in the middle of the night, to ask if they had rooms to let! George suggested walking back to Henley and hitting a policeman, and so getting a night's lodging in the police station. But then there was the thought, "Suppose he only hits us back and refuses to lock us up!"
+
+We could not spend the whole night fighting policemen. Besides, we did not want to go too far and get six months in prison.
+
+In despair, we tried what seemed in the darkness to be the fourth island, but had no better success. The rain was coming down fast now, and clearly meant to last. We were wet to the skin, and cold and miserable. We began to wonder whether there were more than four islands, or whether we were near the islands at all. Perhaps we were a mile or more from where we ought to be, or in the wrong part of the river altogether. Everything looked so strange and different in the darkness. We began to understand the sufferings of the lost children in the old story.
+
+Just when we had given up all hope... Yes, I know that is always the time when things happen in novels and tales, but I can't help it. I decided, when I began to write this book, that I would be strictly truthful in all things. And so I will be, even if I have to use tired old phrases to do it.
+
+It was just when we had given up all hope, and so I must say so. Just when we had given up all hope, then, I suddenly noticed a strange, ghostly sort of light, a little way below us, shining weakly among the trees on the opposite bank. For a moment I thought of ghosts. The next moment I realised that it was our boat, and I sent such a yell across the water that the night seemed to shake in its bed.

@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XI (2/5)
+
+TEXT:
+But he could not get to sleep. He had never felt more awake in his life. So he lit the lamp, got out the chessboard, and played a game of chess against himself. But even that did not cheer him up. It seemed slow somehow, so he gave up chess and tried to read. He did not seem able to take any interest in reading either, so he put on his coat again and went out for a walk.
+
+It was horribly lonely and gloomy. All the policemen he met looked at him with open suspicion, turned their lanterns on him, and followed him about. In the end he began to feel as if he really had done something wrong. He started creeping down the side streets, and hiding in dark doorways when he heard the heavy steps of a policeman coming near.
+
+Of course, this only made the police trust him less than ever. They would pull him out and ask him what he was doing there. He answered, "Nothing," he had just come out for a little walk (it was then four o'clock in the morning), but they did not seem to believe him. Two policemen in ordinary clothes came home with him to see if he really did live where he had said. They saw him go in with his key, and then they stood opposite and watched the house.
+
+When he got inside, he thought he would light the fire and make himself some breakfast, just to pass the time. But whatever he picked up, from a bucket of coal to a teaspoon, he dropped it or fell over it. He made so much noise that he was terrified that it would wake Mrs. G. up. She would think it was burglars, and open the window and call "Police!" Then these two detectives would rush in, put handcuffs on him, and march him off to the police court.
+
+By this time he was terribly nervous. He pictured the trial: he was trying to explain the facts to the jury, and nobody believed him. He was sentenced to twenty years in prison with hard labour, and his mother died of a broken heart. So he gave up trying to get breakfast, wrapped himself in his overcoat, and sat in the armchair till Mrs. G. came down at half past seven.
+
+He said he had never got up too early since that morning. It had been such a warning to him.
+
+While George was telling me this true story, we had been sitting wrapped up tightly in our blankets. When he finished it, I started the job of waking Harris up with a scull (a light oar). The third push did it. He turned over on his other side, and said he would be down in a minute, and that he would wear his lace-up boots. We soon let him know where he was, with the help of the hitcher (a long pole with a hook). He sat up suddenly, and Montmorency, who had been sleeping the deep sleep of the innocent right in the middle of Harris's chest, was sent flying across the boat.
+
+Then we pulled up the canvas cover, and all four of us put our heads out over the side of the boat, looked down at the water, and shivered. The idea, the night before, had been that we should get up early in the morning, throw off our blankets, push back the canvas, and jump into the river with a happy shout. Then we would enjoy a long, delicious swim. Somehow, now that the morning had come, the idea seemed less attractive. The water looked damp and chilly, and the wind felt cold.
+
+"Well, who's going to be first in?" said Harris at last.
+
+Nobody rushed to be first. George settled the matter, as far as he was concerned, by going back into the boat and pulling on his socks. Montmorency gave a howl that he could not hold back, as if just thinking of it had filled him with horror. Harris said it would be so difficult to get into the boat again, and he went back and looked for his trousers.
+
+I did not quite like to give in, though I did not like the idea of jumping in. There might be dangerous branches under the water, or weeds, I thought. Instead, I would go down to the edge and just throw the water over myself. So I took a towel, crept out on to the bank, and slowly made my way along the branch of a tree that hung down into the water.
+
+It was bitterly cold. The wind cut like a knife. I thought I would not throw the water over myself after all. I would go back into the boat and dress. I turned to do so, and, as I turned, the silly branch broke. The towel and I went in together with a tremendous splash, and I was out in the middle of the river, with a gallon of Thames water inside me, before I knew what had happened.
+
+"Good heavens! Old J.'s gone in," I heard Harris say, as I came up to the surface, blowing out water. "I didn't think he'd have the courage to do it. Did you?"
+
+"Is it all right?" George called out.
+
+"Lovely," I called back, coughing up water. "You are fools not to come in. I wouldn't have missed this for anything. Why won't you try it? It only needs a little determination."
+
+But I could not persuade them.

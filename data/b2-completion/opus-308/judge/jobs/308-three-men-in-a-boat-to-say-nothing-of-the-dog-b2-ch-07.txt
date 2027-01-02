@@ -1,0 +1,65 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter II (2/3)
+
+TEXT:
+It is evening. You are wet through, there are a good two inches of water in the boat, and all your things are damp. You find a place on the bank that is not quite so wet as the other places you have seen, and you land and drag out the tent, and two of you begin to put it up.
+
+It is soaked and heavy, and it blows about, and falls down on you, and sticks to your head and makes you mad. The rain is pouring steadily down all the time. It is difficult enough to put up a tent in dry weather. In wet weather, it is almost impossible. It seems to you that the other man, instead of helping you, is simply playing the fool. Just when your side is beautifully fixed, he gives it a pull from his end, and spoils it all.
+
+"Here! What are you doing?" you call out.
+
+"What are you doing?" he answers. "Let go, can't you?"
+
+"Don't pull it! You've got it all wrong, you stupid ass!" you shout.
+
+"No, I haven't," he yells back. "Let go your side!"
+
+"I tell you you've got it all wrong!" you roar, wishing that you could get at him, and you give your ropes a pull that brings all his pegs out of the ground.
+
+"Ah, the silly idiot!" you hear him say to himself. Then comes a violent pull, and away goes your side. You put down your hammer and start to go round and tell him what you think about the whole business. At the same time, he starts round in the same direction to come and explain his views to you. And you follow each other round and round, swearing, until the tent falls down in a heap. You look at each other across its ruins, and both cry out angrily, at the same moment:
+
+"There you are! What did I tell you?"
+
+Meanwhile the third man has been emptying the water out of the boat. He has spilled it down his sleeve, and has been cursing steadily to himself for the last ten minutes. Now he wants to know what on earth you're playing at, and why the blasted tent isn't up yet.
+
+At last, somehow or other, it does get up, and you bring your things on land. It is hopeless to try to make a wood fire, so you light the small spirit stove, and crowd round that.
+
+Rainwater is the main food at supper. The bread is two-thirds rainwater, the beefsteak pie is extremely rich in it, and the jam, and the butter, and the salt, and the coffee have all joined with it to make soup.
+
+After supper, you find that your tobacco is damp, and you cannot smoke. Luckily you have a bottle of the stuff that cheers you up and makes you drunk, if you take enough of it, and this gives you back enough interest in life to make you go to bed.
+
+There you dream that an elephant has suddenly sat down on your chest, and that a volcano has exploded and thrown you down to the bottom of the sea, with the elephant still sleeping peacefully on top of you. You wake up and understand that something terrible really has happened. Your first idea is that the end of the world has come. Then you think that this cannot be, and that it is thieves and murderers, or else fire, and you express this opinion in the usual way. No help comes, however, and all you know is that thousands of people are kicking you, and you cannot breathe.
+
+Somebody else seems to be in trouble, too. You can hear his weak cries coming from underneath your bed. You decide that, if you must die, you will at least fight hard first. You struggle wildly, hitting out with your arms and legs, and yelling loudly, and at last something gives way, and you find your head in the fresh air. Two feet away, you can just see a half-dressed criminal, waiting to kill you. You are preparing to fight him to the death, when you slowly begin to realise that it's Jim.
+
+"Oh, it's you, is it?" he says, recognising you at the same moment.
+
+"Yes," you answer, rubbing your eyes. "What's happened?"
+
+"The silly tent's blown down, I think," he says. "Where's Bill?"
+
+Then you both shout for "Bill!" and the ground beneath you moves and shakes, and the voice that you heard before replies from under the ruins:
+
+"Get off my head, can't you?"
+
+And Bill struggles out, a muddy wreck who has been walked on. He is in an unnecessarily aggressive mood, as he clearly believes that the whole thing has been done on purpose.
+
+In the morning none of the three of you can speak, because you have all caught bad colds in the night. You also feel very quarrelsome, and you swear at each other in rough whispers during the whole of breakfast.
+
+We therefore decided that we would sleep outdoors on fine nights, and go to hotels, inns and pubs, like respectable people, when it was wet, or when we wanted a change.

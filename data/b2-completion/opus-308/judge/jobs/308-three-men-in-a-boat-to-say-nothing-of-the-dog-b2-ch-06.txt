@@ -1,0 +1,57 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter II (1/3)
+
+TEXT:
+We pulled out the maps, and discussed plans.
+
+We arranged to start on the following Saturday from Kingston. Harris and I would go down in the morning, and take the boat up to Chertsey. George would meet us there, because he would not be able to leave the City, London's business centre, till the afternoon. (George goes to sleep at a bank from ten to four each day, except Saturdays, when they wake him up and put him outside at two.)
+
+Should we "camp out" or sleep at inns?
+
+George and I were for camping out. We said it would be so wild and free, like the life of men in ancient times.
+
+Slowly the last golden light of the dead sun fades from the cold, sad clouds. The birds have stopped singing, like silent, unhappy children. Only the sad cry of one water bird and the rough voice of another break the deep quiet around the river, where the dying day breathes her last breath.
+
+From the dark woods on both sides of the river come the grey shadows, like the ghostly army of Night. Without a sound, they chase away the last of the light, and pass unseen over the moving river grass. And Night, upon her dark throne, folds her black wings above the world, and rules in silence from her ghostly palace, lit by the pale stars.
+
+Then we take our little boat into some quiet corner, and put up the tent, and cook and eat our simple supper. Then we fill and light our big pipes, and talk pleasantly in low, musical voices. When we stop talking, we hear the river playing round the boat. It tells strange old tales and secrets, and softly sings the old child's song that it has sung for so many thousand years. It will sing it for many thousand years to come, before its voice grows rough and old. We have learnt to love the river's changing face, and we have so often rested on its soft waters. So we think, somehow, that we understand its song, though we could not tell you the story in mere words.
+
+And we sit there, beside the river, while the moon, who loves it too, bends down to kiss it like a sister, and throws her silver arms around it. We watch it as it flows, always singing, always whispering, out to meet its king, the sea. At last our voices die away in silence, and our pipes go out. We are common, everyday young men, but we feel strangely full of thoughts, half sad, half sweet, and do not want to speak. Then we laugh, and stand up, and knock the ashes from our pipes, and say "Good night".
+
+The sound of the water and the trees sends us to sleep beneath the great, still stars, and we dream that the world is young again. She is as sweet as she used to be, before centuries of worry had lined her lovely face, and before the sins and foolishness of her children had made her loving heart old. She is as sweet as in those far-off days when, as a new mother, she held us, her children, in her arms. That was before the tricks of civilization had drawn us away from her, and before cruel, false people had made us ashamed of the simple life we led with her, and of the simple, noble home where mankind was born so many thousands of years ago.
+
+Harris said:
+
+"How about when it rained?"
+
+You can never excite Harris. There is no poetry about Harris, no wild longing for what he cannot have. Harris never "weeps, he knows not why". If Harris's eyes fill with tears, you can be sure it is because Harris has been eating raw onions, or has put too much hot sauce on his meat.
+
+If you were to stand at night by the seashore with Harris, and say:
+
+"Listen! Do you not hear? Is it only the mermaids singing deep below the waves? Or is it sad spirits, singing for the white bodies of the drowned, held by seaweed?"
+
+Harris would take you by the arm, and say:
+
+"I know what it is, old man. You've caught a cold. Now, you come along with me. I know a place round the corner here, where you can get a drop of the finest Scotch whisky you ever tasted. It'll put you right in no time."
+
+Harris always does know a place round the corner where you can get something wonderful to drink. I believe that if you met Harris up in Paradise (supposing such a thing were likely), he would immediately greet you with:
+
+"So glad you've come, old fellow. I've found a nice place round the corner here, where you can get some really first-class nectar, the drink of the gods."
+
+This time, however, his practical view of camping out was a very useful warning. Camping out in rainy weather is not pleasant.

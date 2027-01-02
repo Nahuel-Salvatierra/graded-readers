@@ -1,0 +1,57 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IV (3/5)
+
+TEXT:
+The hotel bill came to fifteen guineas, nearly sixteen pounds. My friend added everything up, and found that the cheeses had cost him eight shillings and sixpence a pound. He said he dearly loved a bit of cheese, but he could not afford it, so he decided to get rid of them. He threw them into the canal, but had to fish them out again, as the men on the canal boats complained. They said it made them feel quite faint. After that, one dark night, he left them in the local mortuary, where dead bodies were kept. But the coroner, who examines sudden deaths, found them, and made a terrible fuss.
+
+He said it was a plot to take away his living by waking up the dead bodies.
+
+My friend got rid of them, at last, by taking them down to a seaside town, and burying them on the beach. It made the place quite famous. Visitors said they had never noticed before how strong the air was, and people with weak chests and lung disease used to crowd there for years afterwards.
+
+So, although I am fond of cheese, I believe that George was right in refusing to take any.
+
+"We shan't want any tea," said George (Harris's face fell at this), "but we'll have a good, big, splendid meal at seven: dinner, tea and supper in one."
+
+Harris grew more cheerful. George suggested meat and fruit pies, cold meat, tomatoes, fruit and salad. For drink, we took some wonderful sticky mixture of Harris's, which you mixed with water and called lemonade, plenty of tea, and a bottle of whisky, in case, as George said, the boat turned over.
+
+It seemed to me that George talked too much about the boat turning over. It seemed to me the wrong spirit in which to begin the trip.
+
+But I'm glad we took the whisky.
+
+We didn't take beer or wine. They are a mistake up the river. They make you feel sleepy and heavy. A glass in the evening, when you are walking lazily round the town and looking at the girls, is all right. But don't drink when the sun is burning down on your head, and you've got hard work to do.
+
+Before we parted that evening, we made a pretty long list of the things to take. The next day, Friday, we got them all together, and met in the evening to pack. We got a big leather bag for the clothes, and a couple of large baskets for the food and the cooking things. We moved the table up against the window, put everything in a pile in the middle of the floor, and sat round and looked at it.
+
+I said I'd pack.
+
+I am rather proud of my packing. Packing is one of those many things that I feel I know more about than any other person living. (It surprises me myself, sometimes, how many of these subjects there are.) I made this fact clear to George and Harris, and told them that they had better leave the whole matter entirely to me. They accepted the suggestion so quickly that it was almost strange. George lit a pipe and spread himself over the armchair, and Harris put his legs on the table and lit a cigar.
+
+This was hardly what I intended. What I had meant, of course, was that I should be the boss, and that Harris and George should do little jobs under my orders. I would push them aside every now and then with, "Oh, you...!" "Here, let me do it." "There you are, simple enough!" I would really be teaching them, as you might say. It annoyed me that they took it in the way they did. Nothing annoys me more than seeing other people sitting about doing nothing when I'm working.
+
+I once lived with a man who used to make me mad that way. He would lie on the sofa and watch me doing things for hours, following me round the room with his eyes, wherever I went. He said it did him real good to watch me at work. He said it made him feel that life was not an idle dream to be yawned through, but a noble task, full of duty and hard work. He said he often wondered how he had managed before he met me, without anybody to look at while they worked.
+
+Now, I'm not like that. I can't sit still and see another man working like a slave. I want to get up and direct him, and walk round with my hands in my pockets, and tell him what to do. It is my energetic nature. I can't help it.
+
+However, I did not say anything, but started the packing. It was a longer job than I had expected, but I got the bag finished at last, and I sat on it and fastened the straps.
+
+"Aren't you going to put the boots in?" said Harris.
+
+And I looked round, and found I had forgotten them. That's just like Harris. He couldn't have said a word until I'd got the bag shut and fastened, of course. And George laughed, one of those annoying, senseless, wide-mouthed laughs of his. They do make me so angry.
+
+I opened the bag and packed the boots in. Then, just as I was going to close it, a horrible idea came to me. Had I packed my toothbrush? I don't know how it is, but I never do know whether I've packed my toothbrush.

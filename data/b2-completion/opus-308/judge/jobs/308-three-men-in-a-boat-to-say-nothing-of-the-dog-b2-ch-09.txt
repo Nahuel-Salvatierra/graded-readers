@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter III (1/4)
+
+TEXT:
+So, on the following evening, we met again to discuss and arrange our plans. Harris said:
+
+"Now, the first thing to settle is what to take with us. Now, you get a bit of paper and write down, J., and you get the grocery catalogue, George, and somebody give me a bit of pencil, and then I'll make out a list."
+
+That's Harris all over. He is so ready to take the whole weight of everything himself, and put it on the backs of other people.
+
+He always reminds me of my poor Uncle Podger. You never saw such excitement all over a house, in all your life, as when my Uncle Podger decided to do a job. A picture would have come home from the frame-maker's, and be standing in the dining-room, waiting to be put up. Aunt Podger would ask what was to be done with it, and Uncle Podger would say:
+
+"Oh, you leave that to me. Don't you, any of you, worry yourselves about that. I'll do all that."
+
+And then he would take off his coat, and begin. He would send the girl out to buy sixpence worth of nails, and then one of the boys after her to tell her what size to get. From that, he would gradually go on until he had the whole house working.
+
+"Now you go and get me my hammer, Will," he would shout, "and you bring me the ruler, Tom. I shall want the step-ladder, and I had better have a kitchen chair, too. And, Jim! You run round to Mr. Goggles, and tell him, 'Pa's kind regards, and he hopes your leg's better, and will you lend him your spirit-level?' (That's the tool that shows if a thing is straight.) And don't you go, Maria, because I shall want somebody to hold the light for me. And when the girl comes back, she must go out again for a bit of picture cord. And Tom! Where's Tom? Tom, you come here. I shall want you to hand me up the picture."
+
+And then he would lift up the picture, and drop it, and it would come out of the frame, and he would try to save the glass, and cut himself. Then he would jump round the room, looking for his handkerchief. He could not find his handkerchief, because it was in the pocket of the coat he had taken off, and he did not know where he had put the coat. So everyone in the house had to stop looking for his tools, and start looking for his coat, while he danced round and got in their way.
+
+"Doesn't anybody in the whole house know where my coat is? I never met such a lot in all my life, upon my word I didn't. Six of you! And you can't find a coat that I put down not five minutes ago! Well, of all the..."
+
+Then he'd get up, and find that he had been sitting on it, and would call out:
+
+"Oh, you can give it up! I've found it myself now. I might just as well ask the cat to find anything as expect you people to find it."
+
+Half an hour would be spent in tying up his finger, and a new glass would be got, and the tools, and the ladder, and the chair, and the candle would be brought. Then he would have another try, with the whole family, including the girl and the cleaning woman, standing round in a half-circle, ready to help. Two people would have to hold the chair, and a third would help him up on it, and hold him there, and a fourth would hand him a nail, and a fifth would pass him up the hammer, and he would take hold of the nail, and drop it.
+
+"There!" he would say, in a hurt voice. "Now the nail's gone."
+
+And we would all have to go down on our knees and search for it, while he stood on the chair, and complained, and wanted to know if he was to be kept there all evening.
+
+The nail would be found at last, but by that time he would have lost the hammer.
+
+"Where's the hammer? What did I do with the hammer? Great heavens! Seven of you, standing there with your mouths open, and you don't know what I did with the hammer!"
+
+We would find the hammer for him, and then he would have lost the mark he had made on the wall, where the nail was to go in. Each of us had to get up on the chair, beside him, and see if we could find it. We would each discover it in a different place, and he would call us all fools, one after another, and tell us to get down. And he would take the ruler, and measure again, and find that he wanted half of thirty-one and three-eighths inches from the corner, and would try to do it in his head, and go mad.
+
+And we would all try to do it in our heads, and all get different results, and laugh at one another. And in the general noise, the original number would be forgotten, and Uncle Podger would have to measure it again.

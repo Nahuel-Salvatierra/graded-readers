@@ -1,0 +1,61 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter I (3/4)
+
+TEXT:
+I agreed with George, and suggested that we should look for some quiet, old-world place, far from the crowds. There we could dream away a sunny week in sleepy lanes. It would be some half-forgotten corner, hidden by the fairies, where the noise of the nineteenth century would sound weak and far away.
+
+Harris said he thought it would be very dull. He said he knew the sort of place I meant. Everybody went to bed at eight o'clock, you couldn't get a sports newspaper at any price, and you had to walk ten miles to buy your tobacco.
+
+"No," said Harris, "if you want rest and change, you can't beat a sea trip."
+
+I objected to the sea trip strongly. A sea trip does you good when you are going to have a couple of months of it, but, for a week, it is wicked.
+
+You start on Monday with the firm idea that you are going to enjoy yourself. You wave a cheerful goodbye to the boys on shore, light your biggest pipe, and walk proudly about the deck as if you were Captain Cook, Sir Francis Drake and Christopher Columbus all in one. On Tuesday, you wish you hadn't come. On Wednesday, Thursday and Friday, you wish you were dead. On Saturday, you are able to swallow a little beef soup, and to sit up on deck, and to answer with a weak, sweet smile when kind people ask you how you feel now. On Sunday, you begin to walk about again, and eat solid food. And on Monday morning, as you stand at the side of the ship with your bag and umbrella in your hand, waiting to step ashore, you begin to like it very much.
+
+I remember that my brother-in-law once went on a short sea trip for his health. He bought a return ticket from London to Liverpool, and when he got to Liverpool, the only thing he wanted was to sell the return half of that ticket.
+
+I am told that it was offered round the town at a huge reduction. In the end it was sold for eighteen pence to a sick-looking young man whose doctors had just advised him to go to the seaside and take exercise.
+
+"Seaside!" said my brother-in-law, pressing the ticket lovingly into his hand. "Why, you'll have enough to last you a lifetime. And as for exercise, why, you'll get more exercise sitting down on that ship than you would turning somersaults on dry land!"
+
+My brother-in-law himself came back by train. He said the North-Western Railway was healthy enough for him.
+
+Another man I knew went on a week's voyage round the coast. Before they started, the steward (the ship's waiter) asked him whether he would pay for each meal as he had it, or for all of them beforehand.
+
+The steward recommended the second plan, as it would be so much cheaper. He said they would feed him for the whole week for two pounds five shillings. For breakfast, he said, there would be fish, followed by grilled meat. Lunch was at one, and had four courses. Dinner was at six: soup, fish, a small meat dish, a large piece of roast meat, chicken, salad, sweets, cheese and dessert. And there would be a light meat supper at ten.
+
+My friend thought he would accept the two-pound-five offer (he is a big eater), and he did so.
+
+Lunch came just as they were passing Sheerness. He didn't feel as hungry as he had thought he would, so he contented himself with a bit of boiled beef, and some strawberries and cream. He thought a good deal during the afternoon. At one time it seemed to him that he had been eating nothing but boiled beef for weeks, and at other times it seemed that he must have been living on strawberries and cream for years.
+
+Neither the beef nor the strawberries and cream seemed happy, either. They seemed rather discontented.
+
+At six, they came and told him dinner was ready. The news did not excite him at all, but he felt that he had to use up some of that two pounds five, so he held on to ropes and things and went down. A pleasant smell of onions and hot ham, mixed with fried fish and green vegetables, met him at the bottom of the ladder. Then the steward came up with an oily smile, and said:
+
+"What can I get you, sir?"
+
+"Get me out of this," was the weak reply.
+
+And they ran him up on deck quickly, and propped him up on the side away from the wind, and left him.
+
+For the next four days he lived a simple and innocent life on thin captain's biscuits (I mean that the biscuits were thin, not the captain) and soda water. Towards Saturday, however, he became bolder, and tried weak tea and dry toast, and on Monday he was filling himself with chicken soup. He left the ship on Tuesday, and as it steamed away from the landing place he looked after it with regret.
+
+"There she goes," he said, "there she goes, with two pounds' worth of food on board that belongs to me, and that I haven't had."
+
+He said that if they had given him another day he thought he could have put it right.

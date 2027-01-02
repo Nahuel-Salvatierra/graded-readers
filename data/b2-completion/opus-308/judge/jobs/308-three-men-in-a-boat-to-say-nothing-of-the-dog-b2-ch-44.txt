@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter X (4/4)
+
+TEXT:
+It was a glorious night. The moon had gone down and left the quiet earth alone with the stars. We, the earth's children, were asleep. In the silence, it seemed as if the stars were talking with her, their sister. They were speaking of great mysteries, in voices too deep for the ears of human children to hear.
+
+These strange stars, so cold and so clear, fill us with wonder and a little fear. We are like small children who have walked by mistake into the dark temple of a god. They have been taught to worship this god, but they do not know him. They stand under the great roof, where every sound echoes, and look along the shadowy hall. Then they look up, half hoping and half afraid to see some terrible vision above them.
+
+And yet the night seems so full of comfort and strength. In its great presence, our small sorrows creep away, ashamed. The day has been full of worry and trouble. Our hearts have been full of evil and bitter thoughts, and the world has seemed hard and unfair to us. Then Night, like a great loving mother, gently lays her hand on our hot forehead. She turns our little faces, wet with tears, up to hers, and smiles. She does not speak, but we know what she would say. We lay our hot cheek against her breast, and the pain is gone.
+
+Sometimes our pain is very deep and real, and we stand silent before her, because there are no words for our pain, only a low cry. Night's heart is full of pity for us. She cannot take away our pain, but she takes our hand in hers. The little world grows very small and very far away beneath us as she carries us on her dark wings. For a moment we pass into a Presence even greater than her own. In the wonderful light of that great Presence, all human life lies like an open book before us, and we know that Pain and Sorrow are only the angels of God.
+
+Only those who have suffered greatly can look at that wonderful light. When they return, they may not speak of it, or tell the mystery they know.
+
+Once upon a time, some good knights were riding through a strange country. Their path went past a deep wood, where thick, strong thorn bushes tore the flesh of anyone who got lost there. The leaves of the trees were very dark and thick, so no ray of light came through the branches to make the sad place brighter.
+
+As they passed that dark wood, one of the knights lost his companions. He wandered far away and did not come back to them. They were full of grief, and rode on without him, mourning him as if he were dead.
+
+At last they reached the beautiful castle that was the end of their journey, and they stayed there for many days and enjoyed themselves. One night they were sitting comfortably around the fire in the great hall, drinking together as friends, when the companion they had lost came in and greeted them. His clothes were torn, like a beggar's, and he had many terrible wounds on his body, but his face was shining with deep joy.
+
+They asked him what had happened to him. He told them how he had lost his way in the dark wood, and had wandered for many days and nights, until, torn and bleeding, he had lain down to die.
+
+Then, when he was close to death, a noble young woman came to him through the cruel darkness. She took him by the hand and led him along winding paths that no man knew. At last a light appeared in the darkness of the wood. Beside it, the light of day was like a little lamp beside the sun. In that wonderful light, our tired knight saw a vision, as if in a dream. It was so glorious and so beautiful that he forgot his bleeding wounds. He stood there as if under a spell, with a joy as deep as the sea, whose depth no man can tell.
+
+Then the vision disappeared. The knight knelt on the ground and thanked the good saint who had led him into that sad wood, so that he had seen the vision that was hidden there.
+
+The name of the dark forest was Sorrow; but of the vision that the good knight saw there, we may not speak.

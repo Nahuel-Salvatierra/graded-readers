@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XVII (1/4)
+
+TEXT:
+We stayed two days at Streatley, and got our clothes washed. We had tried washing them ourselves, in the river, with George in charge, and it had been a failure. Indeed, it had been more than a failure, because we were worse off after we had washed our clothes than we were before. Before we washed them, they had been very, very dirty, it is true, but we could just wear them. After we had washed them, well, the river between Reading and Henley was much cleaner than it was before. During that wash, we collected all the dirt in the river between Reading and Henley, and worked it into our clothes.
+
+The washerwoman at Streatley said she felt she owed it to herself to charge us just three times the usual prices for that wash. She said it had not been like washing. It had been more like digging.
+
+We paid the bill without a word of complaint.
+
+The area around Streatley and Goring is a great fishing centre. There is some excellent fishing here. The river is full of pike, roach, dace, gudgeon and eels, and you can sit and fish for them all day.
+
+Some people do. They never catch them. I never knew anybody catch anything on the upper Thames, except tiny fish called minnows, and dead cats. But that, of course, has nothing to do with fishing! The local fishing guide does not say a word about catching anything. All it says is that the place is "a good station for fishing", and, from what I have seen of the area, I am quite ready to agree.
+
+There is no place in the world where you can get more fishing, or where you can fish for a longer time. Some fishermen come here and fish for a day, and others stop and fish for a month. You can stay and fish for a year, if you want to. It will be all the same.
+
+The Angler's Guide to the Thames, a book for fishermen, says that "jack and perch are also to be had about here", but there the Guide is wrong. Jack and perch may be about there. Indeed, I know for a fact that they are. You can see them there in large groups when you are out for a walk along the banks. They come and stand half out of the water with their mouths open for biscuits. And if you go for a swim, they crowd round, and get in your way, and annoy you. But they are not to be "had" with a bit of worm on the end of a hook, nor with anything like it. Not they!
+
+I am not a good fisherman myself. At one time I gave the subject a lot of attention, and I thought I was getting on fairly well. But the experienced men told me that I should never be any real good at it, and advised me to give it up. They said that I threw the line extremely neatly, that I seemed to have plenty of common sense for the thing, and that I was quite lazy enough by nature. But they were sure I should never make a fisherman. I did not have enough imagination.
+
+They said that I might be satisfactory as a poet, or a writer of cheap thrillers, or a reporter, or anything of that kind. But to win any position as a Thames fisherman, they said, I would need a livelier imagination and more power of invention than I seemed to possess.
+
+Some people think that, to be a good fisherman, you only need to be able to tell lies easily and without going red. This is a mistake. A simple, plain lie is useless. Any beginner can manage that. You know the experienced fisherman by his small details, by the little touches that make a story seem probable, and by his general air of being careful, almost too careful, to tell the exact truth.
+
+Anybody can come in and say, "Oh, I caught fifteen dozen perch yesterday evening," or "Last Monday I caught a gudgeon that weighed eighteen pounds and measured three feet from the nose to the tail."
+
+There is no art and no skill in that sort of thing. It shows courage, but that is all.
+
+No, your really skilled fisherman would be ashamed to tell a lie in that way. His method is worth studying.
+
+He comes in quietly with his hat on, takes the most comfortable chair, lights his pipe, and begins to smoke in silence. He lets the young men boast for a while. Then, when there is a moment's silence, he takes the pipe out of his mouth, knocks the ashes out against the bars of the fireplace, and remarks:
+
+"Well, I made a catch on Tuesday evening that it's not much good my telling anybody about."
+
+"Oh! Why's that?" they ask.
+
+"Because I don't expect anybody would believe me if I did," replies the old fellow calmly, without even a touch of bitterness in his voice. He fills his pipe again, and asks the landlord to bring him three measures of Scotch whisky, cold.
+
+There is a pause after this, as nobody feels sure enough of himself to contradict the old gentleman. So he has to go on by himself without any encouragement.

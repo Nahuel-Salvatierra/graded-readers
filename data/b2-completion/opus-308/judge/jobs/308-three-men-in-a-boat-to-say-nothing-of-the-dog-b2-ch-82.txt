@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIX (3/4)
+
+TEXT:
+And that reminded Harris of a friend of his, who had been in the Volunteers, a group of part-time soldiers. He had slept in a tent one wet night down at Aldershot, "on just such another night as this," said Harris, and he had woken up in the morning unable to walk properly for the rest of his life. Harris said he would introduce us both to the man when we got back to town. It would make our hearts bleed to see him.
+
+This naturally led to some pleasant chat about back pain, fevers, chills, lung diseases and bronchitis. Harris said how very awkward it would be if one of us became seriously ill in the night, as we were so far away from a doctor.
+
+After this conversation, we seemed to want something cheerful. In a weak moment I suggested that George should get out his banjo, and see if he could not give us a comic song.
+
+I will say for George that we did not have to ask him twice. There was no nonsense about having left his music at home, or anything of that sort. He at once pulled out his instrument, and began to play "Two Lovely Black Eyes".
+
+Until that evening I had always thought "Two Lovely Black Eyes" rather an ordinary tune. The deep sadness that George found in it quite surprised me.
+
+As the sad music went on, Harris and I felt a growing desire to throw our arms round each other's necks and cry. But with a great effort we kept back our tears, and listened to the wild, sorrowful tune in silence.
+
+When the chorus came we even made a desperate effort to be merry. We filled our glasses again and joined in. Harris led, in a voice trembling with emotion, and George and I followed a few words behind:
+
+"Two lovely black eyes; Oh! what a surprise! Only for telling a man he was wrong, Two..."
+
+There we broke down. George played so very sadly on that "two" that, in our low spirits, we could not bear it. Harris sobbed like a little child, and the dog howled until I thought his heart or his jaw must surely break.
+
+George wanted to go on with another verse. He thought that when he had got a little more into the tune, and could play it more freely, it might not seem so sad. The majority, however, was against the experiment.
+
+As there was nothing else to do, we went to bed. That is, we undressed, and turned from side to side at the bottom of the boat for some three or four hours. After that, we managed to get a little broken sleep until five in the morning, when we all got up and had breakfast.
+
+The second day was exactly like the first. The rain continued to pour down, and we sat under the canvas, wrapped up in our raincoats, and drifted slowly down the river.
+
+One of us (I forget which one now, but I rather think it was myself) made a few weak attempts during the morning to bring back the old gipsy nonsense about being children of Nature and enjoying the wet. But it was not at all popular. There was a line in the song, "I care not for the rain, not I!" It was so painfully clear that each of us felt just like that about the rain that there seemed no need to sing it.
+
+On one point we all agreed. Whatever happened, we would go through with this job to the bitter end. We had come out for two weeks' enjoyment on the river, and two weeks' enjoyment on the river we meant to have. If it killed us, well, that would be a sad thing for our friends and relations, but it could not be helped. We felt that to give in to the weather, in a climate such as ours, would set a terrible example.
+
+"It's only two days more," said Harris, "and we are young and strong. We may get over it all right, after all."
+
+At about four o'clock we began to discuss our plans for the evening. We were a little past Goring then, and we decided to paddle on to Pangbourne, and stay there for the night.
+
+"Another jolly evening!" said George quietly.
+
+We sat and thought about what lay ahead. We should be in Pangbourne by five. We should finish dinner at, say, half past six. After that we could walk about the village in the pouring rain until bedtime, or we could sit in a badly lit bar and read the almanac, a book of dates and weather.
+
+"Why, the Alhambra would be almost more lively," said Harris. He was speaking of the London theatre, and he put his head outside the cover for a moment to look at the sky.
+
+"With a little supper at a certain restaurant to follow," I added, half without thinking.
+
+"Yes, it's almost a pity we've made up our minds to stay with this boat," answered Harris. Then there was silence for a while.
+
+"If we hadn't made up our minds to catch our certain deaths in this stupid old coffin," remarked George, with a look of deep hatred at the boat, "it might be worth mentioning that there's a train that leaves Pangbourne, I know, soon after five. It would just get us to town in comfortable time to have a chop, and then go on to the place you mentioned afterwards."

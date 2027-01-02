@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter III (2/4)
+
+TEXT:
+He would use a bit of string this time. At the most important moment, the old fool would be leaning far over the side of the chair, trying to reach a point three inches beyond what he could possibly reach. Then the string would slip, and down he would slide on to the piano. His head and body would strike all the notes at the same time, so suddenly that the musical effect was really fine.
+
+And Aunt Maria would say that she would not allow the children to stand round and hear such language.
+
+At last, Uncle Podger would get the spot fixed again, and put the point of the nail on it with his left hand, and take the hammer in his right hand. And, with the first blow, he would smash his thumb, and drop the hammer, with a yell, on somebody's toes.
+
+Aunt Maria would gently remark that, next time Uncle Podger was going to hammer a nail into the wall, she hoped he'd let her know in time, so that she could arrange to go and spend a week with her mother while it was being done.
+
+"Oh, you women! You make such a fuss over everything," Uncle Podger would reply, picking himself up. "Why, I like doing a little job of this sort."
+
+And then he would have another try. At the second blow, the nail would go right through the plaster, and half the hammer after it, and Uncle Podger would be thrown against the wall, almost hard enough to flatten his nose.
+
+Then we had to find the ruler and the string again, and a new hole was made. About midnight, the picture would be up, very crooked and likely to fall. The wall for yards round would look as if someone had gone over it with a garden rake, and everybody would be exhausted and miserable, except Uncle Podger.
+
+"There you are," he would say, stepping heavily off the chair on to the cleaning woman's sore toes, and looking with obvious pride at the mess he had made. "Why, some people would have paid a man to do a little thing like that!"
+
+Harris will be just that sort of man when he grows up, I know, and I told him so. I said I could not allow him to take so much work upon himself. I said:
+
+"No. You get the paper, and the pencil, and the catalogue, and George can write down, and I'll do the work."
+
+The first list we made had to be thrown away. We had written down the things that we could not possibly do without, but it was clear that a boat big enough to carry them could not travel on the upper Thames. So we tore the list up, and looked at one another!
+
+George said:
+
+"You know, we are going about this in the wrong way altogether. We must not think of the things we could do with, but only of the things that we can't do without."
+
+George is really quite sensible at times. You'd be surprised. I call that true wisdom, not only about our trip, but about our journey up the river of life in general. On that voyage, how many people load their boat with foolish things until it is always in danger of sinking! They think these things are necessary for the pleasure and comfort of the trip, but they are really only useless rubbish.
+
+They fill the poor little boat high with fine clothes and big houses, with useless servants, and with a crowd of fashionable friends who do not care twopence for them, and whom they do not care a penny for. They bring expensive parties that nobody enjoys, formal manners and fashions, pretence and showing off. And they bring the heaviest, maddest rubbish of all: the fear of what the neighbours will think! They bring luxuries that only make them sick, pleasures that bore them, and an empty show of wealth. It is like the iron crown that criminals once had to wear, which cut and hurt the aching head beneath it.
+
+It is rubbish, man, all rubbish! Throw it out of the boat. It makes the boat so heavy to pull that you nearly faint as you row. It makes it so dangerous to control that you are never free from worry, and never get a moment's rest to be lazy and dream. You have no time to watch the shadows passing lightly over the shallow water, or the bright sunlight dancing on the waves. You have no time for the great trees looking down at their own reflection, or the green and golden woods, or the white and yellow lilies, or the dark, waving river grasses, or the blue forget-me-nots.
+
+Throw the rubbish out, man! Let your boat of life be light, and carry only what you need: a simple home and simple pleasures, one or two friends who deserve the name, someone to love and someone to love you, a cat, a dog, and a pipe or two, enough to eat and enough to wear, and a little more than enough to drink, for thirst is a dangerous thing.

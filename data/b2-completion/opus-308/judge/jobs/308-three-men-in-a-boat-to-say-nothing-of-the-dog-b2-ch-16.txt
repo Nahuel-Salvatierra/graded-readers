@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IV (4/5)
+
+TEXT:
+My toothbrush haunts me when I'm travelling, and it makes my life a misery. I dream that I haven't packed it, and I wake up in a cold sweat, get out of bed and hunt for it. Then, in the morning, I pack it before I have used it. I have to unpack again to get it, and it is always the last thing I take out of the bag. Then I repack and forget it, and I have to rush upstairs for it at the last moment and carry it to the railway station wrapped in my handkerchief.
+
+Of course, I had to take every single thing out now, and, of course, I could not find it. I threw my things about until they looked like the chaos before the world was created. Of course, I found George's and Harris's toothbrushes eighteen times over, but I couldn't find my own. I put the things back one by one, and held everything up and shook it. Then I found it inside a boot. I repacked once more.
+
+When I had finished, George asked if the soap was in. I said I didn't care at all whether the soap was in or not. I slammed the bag shut and fastened the straps, and then found that I had packed my tobacco pouch in it, and had to open it again. It was finally shut at 10.05 p.m., and then there were still the hampers to do. These were the big baskets for our food. Harris said that we would want to start in less than twelve hours' time, and thought that he and George had better do the rest. I agreed and sat down, and they had a go.
+
+They began cheerfully, clearly intending to show me how to do it. I only waited. When George is hanged, Harris will be the worst packer in this world. I looked at the piles of plates and cups, and kettles, and bottles and jars, and pies, and stoves, and cakes, and tomatoes, and so on, and felt that things would soon become exciting.
+
+They did. George and Harris started by breaking a cup. That was the first thing they did. They did that just to show you what they could do, and to get you interested.
+
+Then Harris packed the strawberry jam on top of a tomato and squashed it, and they had to pick out the tomato with a teaspoon.
+
+And then it was George's turn, and he stepped on the butter. I didn't say anything, but I came over and sat on the edge of the table and watched them. I felt that this annoyed them more than anything I could have said. It made them nervous and excited. They stepped on things, and put things behind them, and then couldn't find them when they wanted them. They packed the pies at the bottom, and put heavy things on top, and smashed the pies in.
+
+They spilled salt over everything, and as for the butter! I never in my whole life saw two men do more with one shilling and twopence worth of butter than they did. After George had got it off his slipper, they tried to put it in the kettle. It wouldn't go in, and the part that was in wouldn't come out. They did scrape it out at last, and put it down on a chair. Harris sat on it, and it stuck to him, and they went looking for it all over the room.
+
+"I swear I put it down on that chair," said George, staring at the empty seat.
+
+"I saw you do it myself, not a minute ago," said Harris.
+
+Then they started round the room again looking for it, and then they met again in the centre and stared at one another.
+
+"It's the most extraordinary thing I ever heard of," said George.
+
+"So mysterious!" said Harris.
+
+Then George got round behind Harris and saw it.
+
+"Why, here it is all the time," he exclaimed angrily.
+
+"Where?" cried Harris, spinning round.
+
+"Stand still, can't you!" roared George, flying after him.
+
+And they got it off, and packed it in the teapot.
+
+Montmorency was in the middle of it all, of course. Montmorency's ambition in life is to get in the way and be sworn at. If he can push himself in anywhere where he is particularly not wanted, and be a perfect nuisance, and make people mad, and have things thrown at his head, then he feels his day has not been wasted.
+
+His highest aim is to make somebody fall over him and curse him steadily for an hour. When he has succeeded in this, he becomes so proud of himself that nobody can bear him.
+
+He came and sat down on things just when they were about to be packed. He also firmly believed that, whenever Harris or George reached out a hand for anything, it was his cold, damp nose that they wanted. He put his leg into the jam, and he attacked the teaspoons. He pretended that the lemons were rats, and got into the hamper and killed three of them before Harris could hit him with the frying pan.
+
+Harris said I encouraged him. I didn't encourage him. A dog like that doesn't need any encouragement. It's the natural wickedness that he was born with that makes him do things like that.

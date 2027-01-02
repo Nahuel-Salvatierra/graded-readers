@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XVIII (1/3)
+
+TEXT:
+We left Streatley early the next morning, rowed up to Culham, and slept under the canvas cover in the backwater there, a quiet side stream of the river.
+
+The river is not very interesting between Streatley and Wallingford. After Cleve there are six and a half miles without a lock. Locks are the places with gates where boats are raised or lowered from one level to another. I believe this is the longest stretch without one anywhere above Teddington, and the Oxford Club use it to test their teams of eight rowers.
+
+But however pleasant this may be for serious rowers, a man who is only there for pleasure is sorry to find no locks.
+
+For myself, I am fond of locks. They are a pleasant change from the dull work of rowing. I like sitting in the boat and slowly rising out of the cool depths to new parts of the river and fresh views. I also like sinking down, as if out of the world. Then you wait while the dark gates creak, and the narrow line of daylight between them grows wider until the lovely, smiling river lies full before you. And you push your little boat out of its short imprisonment on to the welcoming water once again.
+
+They are pretty little spots, these locks. The fat old lock-keeper, or his cheerful-looking wife, or his bright-eyed daughter, are pleasant people to chat with as you pass. You meet other boats there, and exchange river gossip. Without its flower-covered locks, the Thames would not be the fairyland it is.
+
+Talking of locks reminds me of an accident that George and I very nearly had one summer's morning at Hampton Court.
+
+It was a glorious day, and the lock was crowded. As often happens up the river, a photographer who hoped to sell us copies was taking a picture of us all as we lay on the rising water.
+
+I did not understand what was going on at first. I was, therefore, extremely surprised to see George hurriedly smooth out his trousers, mess up his hair, and put his cap on the back of his head in a bold, careless way. Then, with an expression that was both friendly and sad, he sat down in a graceful position, and tried to hide his feet.
+
+My first idea was that he had suddenly seen some girl he knew, and I looked about to see who it was. Everybody in the lock seemed to have suddenly turned to wood. They were all standing or sitting about in the strangest and most curious positions I have ever seen outside a picture on a Japanese fan. All the girls were smiling. Oh, they did look so sweet! And all the young men were frowning, and looking stern and noble.
+
+And then, at last, I saw the truth, and I wondered if I should be in time. Ours was the first boat, and I thought it would be unkind of me to spoil the man's picture.
+
+So I turned round quickly and took up a position in the front of the boat. There I leaned with careless grace on the hitcher, our long pole with a hook, in a way that suggested speed and strength. I arranged my hair with a curl over the forehead, and put a look of gentle sadness on my face. I mixed it with a touch of bitter wisdom, which I am told suits me.
+
+As we stood waiting for the great moment, I heard someone behind call out:
+
+"Hi! Look at your nose."
+
+I could not turn round to see what was the matter, and whose nose it was that had to be looked at. I took a quick look sideways at George's nose. It was all right. At least, there was nothing wrong with it that could be changed. I looked down at my own, and that seemed to be as good as could be expected, too.
+
+"Look at your nose, you stupid ass!" came the same voice again, louder.
+
+And then another voice cried:
+
+"Push your nose out, can't you, you, you two with the dog!"
+
+Neither George nor I dared to turn round. The man's hand was on the cap of the camera, and the picture might be taken at any moment. Was it us they were calling to? What was the matter with our noses? Why did we have to push them out?
+
+But now the whole lock started shouting, and a very loud, deep voice from the back cried:
+
+"Look at your boat, sir, you in the red and black caps! It's your two dead bodies that will be in that photo, if you aren't quick."
+
+We looked then, and saw that the nose of our boat had got stuck under the woodwork of the lock, while the water coming in was rising all round it and tipping it up. In another moment we would be over. As quick as thought, we each seized an oar and hit the side of the lock hard with the thick end. This freed the boat, and threw us flat on our backs.
+
+We did not come out well in that photograph, George and I. Of course, with our usual luck, the man started his miserable machine at the exact moment when we were both lying on our backs, with a wild expression of "Where am I? And what is it?" on our faces, and our four feet waving madly in the air.

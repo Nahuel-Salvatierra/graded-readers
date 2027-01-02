@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XI (3/5)
+
+TEXT:
+Rather an amusing thing happened while I was dressing that morning. I was very cold when I got back into the boat and, in my hurry to get my shirt on, I accidentally dropped it into the water. It made me terribly angry, especially as George burst out laughing. I could not see anything to laugh at, and I told George so, and he only laughed the more. I never saw a man laugh so much. At last I quite lost my temper with him, and told him what a mad, brainless idiot he was; but he only laughed louder. And then, just as I was pulling the shirt out, I noticed that it was not my shirt at all, but George's, which I had mistaken for mine. Then, for the first time, I saw how funny the thing was, and I began to laugh. The more I looked from George's wet shirt to George, who was roaring with laughter, the more it amused me. I laughed so much that I had to let the shirt fall back into the water again.
+
+"Aren't you - you - going to get it out?" said George, between his shouts of laughter.
+
+I could not answer him at all for a while, because I was laughing so much. But at last I managed to say:
+
+"It isn't my shirt - it's yours!"
+
+I never saw a man's face change from cheerful to severe so suddenly in all my life.
+
+"What!" he yelled, jumping up. "You silly fool! Why can't you be more careful? Why on earth don't you go and dress on the bank? You're not fit to be in a boat, you're not. Give me the hitcher." (That was our long pole with a hook.)
+
+I tried to make him see how funny it was, but he could not. George is very slow at seeing a joke sometimes.
+
+Harris suggested that we should have scrambled eggs for breakfast. He said he would cook them. It seemed, from what he said, that he was very good at scrambled eggs. He often made them at picnics and on yachts. He was quite famous for them. We understood from him that people who had once tasted his scrambled eggs never cared for any other food afterwards. When they could not get them, they grew weak and died.
+
+It made us hungry to hear him talk about them. We handed him the stove and the frying pan, and all the eggs that had not broken and run over everything in the food basket, and begged him to begin.
+
+He had some trouble in breaking the eggs. Or rather, the trouble was not so much in breaking them as in getting them into the frying pan afterwards, keeping them off his trousers, and stopping them from running up his sleeve. But at last he got about half a dozen into the pan, and then he sat down on his heels beside the stove and pushed them about with a fork.
+
+It seemed to be tiring, painful work, as far as George and I could judge. Whenever he went near the pan he burned himself. Then he would drop everything and dance round the stove, shaking his fingers and cursing. Indeed, every time George and I looked round at him, he was doing this. We thought at first that it was a necessary part of the cooking.
+
+We did not know what scrambled eggs were, and we imagined that it must be some Red Indian or Sandwich Islands dish that needed dances and magic words to be cooked properly. Montmorency went and put his nose over the pan once, and the hot fat jumped up and burned him, and then he began dancing and cursing. Altogether it was one of the most interesting and exciting operations I have ever seen. George and I were both quite sorry when it was over.
+
+The result was not quite the success that Harris had expected. There seemed so little to show for all that work. Six eggs had gone into the frying pan, and all that came out was a teaspoonful of something burnt and unpleasant.
+
+Harris said it was the fault of the frying pan. He thought it would have gone better if we had had a large fish pan and a gas stove. We decided not to try the dish again until we had those things with us.
+
+By the time we had finished breakfast, the sun was stronger and the wind had dropped, and it was as lovely a morning as anyone could wish for. There was little in sight to remind us of the nineteenth century. As we looked out at the river in the morning sunlight, we could almost imagine that the centuries between us and that famous June morning of 1215 had been pulled aside like a curtain. We could imagine that we were the sons of English farmers, in rough home-made cloth, with long knives at our belts. We were waiting there to see the writing of that great page of history. Its meaning was to be explained to the common people some four hundred years later by a man called Oliver Cromwell, who had studied it deeply.

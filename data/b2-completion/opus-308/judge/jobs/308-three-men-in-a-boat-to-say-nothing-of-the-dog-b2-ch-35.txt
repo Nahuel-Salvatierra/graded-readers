@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VIII (5/5)
+
+TEXT:
+There are also some famous tombs in the church, and I was afraid I should never get Harris past them. But he didn't seem to think of them, and we went on. Above the bridge the river bends a great deal. This makes it look pretty, but it is annoying when you are pulling or rowing a boat, and it causes arguments between the man who is pulling and the man who is steering.
+
+You pass Oatlands Park on the right bank here. It is a famous old place. Henry VIII stole it from someone or other, I forget whom now, and lived in it. In the park there is a grotto, a kind of cave, which you can pay to see. It is supposed to be wonderful, but I cannot see much in it. The late Duchess of York, who lived at Oatlands, was very fond of dogs, and kept a huge number. She had a special graveyard made to bury them in when they died. There they lie, about fifty of them, each with a tombstone over it, and some words in its memory.
+
+Well, I dare say they deserve it quite as much as the average Christian does.
+
+At "Corway Stakes", the first bend above Walton Bridge, there was a battle between Caesar and Cassivelaunus. Cassivelaunus had prepared the river for Caesar by planting it full of stakes, or sharp posts (and had, no doubt, put up a notice board). But Caesar crossed in spite of this. You couldn't keep Caesar away from that river. He is the sort of man we need round the backwaters now.
+
+Halliford and Shepperton are both pretty little spots by the river, but there is nothing remarkable about either of them. There is a tomb in Shepperton churchyard, however, with a poem on it, and I was nervous that Harris would want to get out and waste time there. I saw him looking hungrily at the landing place. So, with a clever movement, I managed to knock his cap into the water. In the excitement of getting it back, and his anger at my clumsiness, he forgot all about his beloved graves.
+
+At Weybridge, the Wey, the Bourne and the Basingstoke Canal all enter the Thames together. (The Wey is a pretty little stream, which small boats can use up to Guildford. I have always been meaning to explore it, and never have.) The lock, with its gates for raising and lowering boats, is just opposite the town. The first thing we saw there was George's bright jacket on one of the lock gates. Looking more closely, we found that George was inside it.
+
+Montmorency began to bark furiously, I shrieked, Harris roared; George waved his hat, and yelled back. The lock-keeper rushed out with a tool for pulling people out of the water, thinking somebody had fallen in. He seemed annoyed that no one had.
+
+George had rather a strange parcel in his hand, covered in waterproof cloth. It was round and flat at one end, with a long straight handle sticking out of it.
+
+"What's that?" said Harris. "A frying pan?"
+
+"No," said George, with a strange, wild look in his eyes. "They are very fashionable this season; everybody has got one up the river. It's a banjo."
+
+"I never knew you played the banjo!" cried Harris and I together.
+
+"Not exactly," replied George, "but it's very easy, they tell me; and I've got the instruction book!"

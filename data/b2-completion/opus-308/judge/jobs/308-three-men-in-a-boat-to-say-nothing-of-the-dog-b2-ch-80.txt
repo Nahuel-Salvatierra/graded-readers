@@ -1,0 +1,57 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIX (1/4)
+
+TEXT:
+We spent two very pleasant days at Oxford. There are plenty of dogs in the town of Oxford. Montmorency had eleven fights on the first day, and fourteen on the second, and evidently thought he had got to heaven.
+
+Some people are naturally too weak, or too lazy, whichever it may be, to enjoy rowing up the river. They often get a boat at Oxford, and row down. For people with energy, however, the journey up the river is certainly better. It does not seem good to be always going with the current. There is more satisfaction in straightening your back, and fighting against it, and winning your way forward in spite of it. At least, so I feel, when Harris and George are rowing and I am steering.
+
+To those who do think of starting from Oxford, I would say, take your own boat, unless, of course, you can take someone else's without any possible danger of being found out. The boats that you can hire on the Thames above Marlow are, as a rule, very good boats. They let in fairly little water, and as long as you handle them with care, they rarely come to pieces, or sink. There are places in them to sit down on, and they have everything necessary, or nearly everything, to enable you to row them and steer them.
+
+But they are not beautiful. The boat you hire up the river above Marlow is not the sort of boat in which you can show off and behave as if you were someone important. The hired up-river boat very soon puts a stop to any nonsense of that sort. That is its chief, and one may say its only, good point.
+
+The man in the hired up-river boat is modest and shy. He likes to keep on the shady side, under the trees, and to do most of his travelling early in the morning or late at night, when there are not many people about on the river to look at him.
+
+When the man in the hired up-river boat sees anyone he knows, he gets out on to the bank, and hides behind a tree.
+
+One summer I was in a group that hired an up-river boat for a few days' trip. None of us had ever seen the hired up-river boat before, and we did not know what it was when we did see it.
+
+We had written to ask for a double sculling skiff, a light boat for two rowers. When we went down with our bags to the yard, and gave our names, the man said:
+
+"Oh, yes, you're the party that wrote for a double sculling skiff. It's all right. Jim, bring round The Pride of the Thames."
+
+The boy went, and came back five minutes afterwards, struggling with a very ancient piece of wood. It looked as though it had recently been dug out of somewhere, and dug out carelessly, so that it had been damaged for no good reason.
+
+My own idea, when I first saw the object, was that it was something left behind by the Romans. I do not know what it was part of, possibly a coffin.
+
+There are many Roman remains near the upper Thames, and my guess seemed to me a very probable one. But one of us, a serious young man who knows a little about rocks and fossils, laughed at my Roman theory. He said it was clear to the weakest mind that the thing the boy had found was the fossil of a whale. (He seemed sorry that he could not honestly say that my mind was even as good as that.) And he pointed out various signs which proved that it must be from the time before the Ice Age.
+
+To settle the argument, we asked the boy. We told him not to be afraid, but to speak the plain truth. Was it the fossil of a whale from before the time of Adam, or was it an early Roman coffin?
+
+The boy said it was The Pride of the Thames.
+
+At first we thought this a very funny answer from the boy, and somebody gave him twopence as a reward for his quick wit. But when he kept up the joke, as we thought, too long, we got annoyed with him.
+
+"Come, come, my lad!" said our captain sharply. "Don't let us have any nonsense. You take your mother's washing-tub home again, and bring us a boat."
+
+The boat-builder himself came up then. He gave us his word, as a practical man, that the thing really was a boat. It was, in fact, the boat, the "double sculling skiff" chosen to take us on our trip down the river.
+
+We complained a good deal. We thought he might, at least, have had it painted white or covered with tar, or had something done to it, so that people could tell it from a piece of a wreck. But he could not see any fault in it.
+
+He even seemed offended at our remarks. He said he had picked out the best boat he had for us, and he thought we might have been more grateful.

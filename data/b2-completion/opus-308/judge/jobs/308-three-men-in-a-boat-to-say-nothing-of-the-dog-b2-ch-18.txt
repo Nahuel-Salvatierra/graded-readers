@@ -1,0 +1,77 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter V (1/4)
+
+TEXT:
+It was Mrs. Poppets who woke me up next morning.
+
+She said:
+
+"Do you know that it's nearly nine o'clock, sir?"
+
+"Nine what?" I cried, sitting up suddenly.
+
+"Nine o'clock," she replied, through the keyhole. "I thought you were oversleeping."
+
+I woke Harris, and told him. He said:
+
+"I thought you wanted to get up at six?"
+
+"So I did," I answered. "Why didn't you wake me?"
+
+"How could I wake you, when you didn't wake me?" he replied. "Now we won't get on the water till after twelve. I wonder why you take the trouble to get up at all."
+
+"Um," I replied, "it's lucky for you that I do. If I hadn't woken you, you'd have lain there for the whole fortnight."
+
+We growled at one another like this for the next few minutes, until we were interrupted by a loud, defiant snore from George. It reminded us that he existed, for the first time since we had been called. There he lay, the man who had wanted to know what time he should wake us. He was on his back, with his mouth wide open and his knees sticking up.
+
+I am sure I don't know why, but the sight of another man asleep in bed when I am up makes me furious. It seems to me so shocking to see the precious hours of a man's life, the priceless moments that will never come back to him again, being wasted in mere animal sleep.
+
+There was George, throwing away the priceless gift of time in terrible laziness. His valuable life was passing away from him, unused, and one day he would have to answer for every second of it. He might have been up, filling himself with eggs and bacon, annoying the dog, or flirting with the servant girl. Instead he was lying there, knowing nothing, in a sleep that was bad for his soul.
+
+It was a terrible thought. Harris and I seemed to be struck by it at the same moment. We decided to save him, and this noble purpose made us forget our own quarrel. We rushed across and pulled the bedclothes off him. Harris hit him with a slipper, I shouted in his ear, and he awoke.
+
+"Whassamatter?" he remarked, sitting up.
+
+"Get up, you fat-headed lump!" roared Harris. "It's quarter to ten."
+
+"What!" he screamed, jumping out of bed into the bath. "Who on earth put this thing here?"
+
+We told him he must have been a fool not to see the bath.
+
+We finished dressing. Then we remembered that we had packed the toothbrushes and the brush and comb. (That toothbrush of mine will be the death of me, I know.) We had to go downstairs and fish them out of the bag. And when we had done that, George wanted the shaving things. We told him that he would have to go without shaving that morning, as we weren't going to unpack that bag again for him, or for anyone like him.
+
+He said:
+
+"Don't be absurd. How can I go into the City like this?"
+
+It was certainly rather hard on the City, London's business district, but what did we care for human suffering? As Harris said, in his common, vulgar way, the City would just have to put up with it.
+
+We went downstairs to breakfast. Montmorency had invited two other dogs to come and say goodbye to him, and they were passing the time by fighting on the doorstep. We calmed them with an umbrella, and sat down to chops and cold beef.
+
+Harris said:
+
+"The great thing is to make a good breakfast," and he started with a couple of chops. He said that he would take these while they were hot, as the beef could wait.
+
+George got hold of the newspaper, and read out to us the deaths in boating accidents, and the weather forecast. The forecast promised "rain, cold, wet to fine" (whatever unusually horrible kind of weather that may be), "occasional local thunderstorms, east wind, with general low pressure over the Midland Counties (London and Channel). Barometer falling."
+
+I do think that, of all the silly, irritating nonsense that we suffer from, this "weather forecast" fraud is about the most annoying. It "forecasts" exactly what happened yesterday or the day before, and exactly the opposite of what is going to happen today.
+
+I remember a holiday of mine, late one autumn, that was completely ruined because we paid attention to the weather report in the local newspaper. "Heavy showers, with thunderstorms, may be expected today," it would say on Monday. So we would give up our picnic, and stay indoors all day, waiting for the rain. And people would pass the house, going off in carriages and coaches, as jolly and merry as could be, with the sun shining and not a cloud to be seen.
+
+"Ah!" we said, as we stood looking out at them through the window, "won't they come home soaked!"

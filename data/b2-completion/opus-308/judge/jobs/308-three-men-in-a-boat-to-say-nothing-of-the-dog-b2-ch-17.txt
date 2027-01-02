@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IV (5/5)
+
+TEXT:
+The packing was done at 12.50. Harris sat on the big food basket and said he hoped nothing would be found broken. George said that if anything was broken, it was broken, and this thought seemed to comfort him. He also said he was ready for bed. We were all ready for bed. Harris was to sleep with us that night, and we went upstairs.
+
+We tossed a coin for beds, and Harris had to sleep with me. He said:
+
+"Do you prefer the inside or the outside, J.?"
+
+I said I generally preferred to sleep inside a bed.
+
+Harris said that was an old joke.
+
+George said:
+
+"What time shall I wake you fellows?"
+
+Harris said:
+
+"Seven."
+
+I said:
+
+"No, six," because I wanted to write some letters.
+
+Harris and I argued about it a little, but at last we met in the middle and said half past six.
+
+"Wake us at 6.30, George," we said.
+
+George did not answer, and we found that he had been asleep for some time. So we put the bath where he would fall into it when he got out of bed in the morning, and went to bed ourselves.

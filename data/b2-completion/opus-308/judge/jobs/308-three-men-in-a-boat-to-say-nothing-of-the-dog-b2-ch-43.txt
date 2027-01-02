@@ -1,0 +1,79 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter X (3/4)
+
+TEXT:
+Before supper, Harris would have answered in his most unpleasant voice. He would have said that a fellow could hardly help stepping on some bit of George's foot, if he had to move about at all within ten yards of him. He would have suggested that George ought never to come into an ordinary-sized boat with feet that length, and advised him to hang them over the side. But now he only said, "Oh, I'm so sorry, old chap; I hope I haven't hurt you."
+
+And George said, "Not at all," and that it was his own fault; and Harris said no, it was his.
+
+It was quite sweet to hear them.
+
+We lit our pipes, and sat looking out on the quiet night, and talked.
+
+George asked why we could not always be like this, away from the world, with its sin and temptation, leading quiet, peaceful lives, and doing good. I said it was the sort of thing I had often wished for myself. We discussed whether we could go away, we four, to some convenient, well-equipped desert island, and live there in the woods.
+
+Harris said that the danger about desert islands, as far as he had heard, was that they were so damp. But George said no, not if they had proper drains.
+
+And then we started talking about drains, and that reminded George of a very funny thing that happened to his father once. He said his father was travelling with another fellow through Wales, and one night they stopped at a little inn. There were some other fellows there, and they joined them, and spent the evening with them.
+
+They had a very jolly evening, and sat up late, and by the time they came to go to bed, they were slightly jolly, too. (This was when George's father was a very young man.) George's father and his friend were to sleep in the same room, but in different beds. They took the candle, and went up. When they got into the room, the candle fell against the wall and went out, and they had to undress and find their beds in the dark. They thought they were getting into separate beds. But, without knowing it, they both climbed into the same one. One got in with his head at the top, and the other crawled in from the opposite end, and lay with his feet on the pillow.
+
+There was silence for a moment, and then George's father said:
+
+"Joe!"
+
+"What's the matter, Tom?" replied Joe's voice from the other end of the bed.
+
+"Why, there's a man in my bed," said George's father. "Here are his feet on my pillow."
+
+"Well, it's an extraordinary thing, Tom," answered the other, "but I'll be damned if there isn't a man in my bed, too!"
+
+"What are you going to do?" asked George's father.
+
+"Well, I'm going to throw him out," replied Joe.
+
+"So am I," said George's father bravely.
+
+There was a short struggle, followed by two heavy bumps on the floor, and then a rather sad voice said:
+
+"I say, Tom!"
+
+"Yes!"
+
+"How have you got on?"
+
+"Well, to tell you the truth, my man's thrown me out."
+
+"So has mine! I say, I don't think much of this inn, do you?"
+
+"What was the name of that inn?" said Harris.
+
+"The Pig and Whistle," said George. "Why?"
+
+"Ah, no, then it isn't the same," replied Harris.
+
+"What do you mean?" asked George.
+
+"Why, it's so curious," murmured Harris, "but exactly the same thing happened to my father once at a country inn. I've often heard him tell the story. I thought it might have been the same inn."
+
+We went to bed at ten that night, and I thought I would sleep well, being tired, but I didn't. Usually, I undress and put my head on the pillow, and then somebody bangs at the door, and says it is half-past eight. But tonight everything seemed against me. It was all new, and the boat was hard, and I had no room to stretch (I was lying with my feet under one seat, and my head on another). Then there was the sound of the water round the boat, and the wind in the branches. All this kept me restless and awake.
+
+I did get to sleep for a few hours. Then some part of the boat kept sticking into my back. It seemed to have grown up in the night, for it certainly was not there when we started, and it had disappeared by the morning. I slept through it for a while, dreaming that I had swallowed a sovereign, a gold coin, and that some people were cutting a hole in my back with a sharp tool to try to get it out. I thought it very unkind of them. I told them I would owe them the money, and they would have it at the end of the month. But they would not agree, and said it would be much better if they had it then, because otherwise there would be so much interest to pay. I got quite angry with them after a bit, and told them what I thought of them. Then they gave the tool such a painful twist that I woke up.
+
+The boat seemed short of air, and my head ached, so I thought I would step out into the cool night. I put on what clothes I could find about, some of my own, and some of George's and Harris's, and crept under the canvas on to the bank.

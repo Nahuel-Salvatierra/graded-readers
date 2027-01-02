@@ -1,0 +1,57 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XV (4/6)
+
+TEXT:
+Plain, practical rowing, the kind that just moves the boat along, is not a very difficult art to learn, but it takes a good deal of practice before a man feels comfortable when rowing past girls. It is keeping time with the other rower that worries a youngster. "It's very funny," he says, as he frees his oars from yours for the twentieth time in five minutes. "I can get on all right when I'm by myself!"
+
+It is very amusing to see two beginners try to keep time with one another. Bow, the man at the front of the boat, finds it impossible to keep up with stroke, the man who sets the speed, because stroke rows in such an extraordinary way. Stroke is extremely angry at this. He explains that for the last ten minutes he has been trying to adapt his method to bow's limited ability. Then bow, in turn, is insulted. He asks stroke not to trouble his head about him, but to concentrate on rowing in a sensible way.
+
+"Or shall I take stroke?" he adds, clearly thinking that this would put the whole matter right at once.
+
+They splash along for another hundred yards, still without much success, and then stroke suddenly sees the whole secret of their trouble.
+
+"I'll tell you what it is. You've got my oars," he cries, turning to bow. "Pass yours over."
+
+"Well, do you know, I've been wondering why I couldn't get on with these," answers bow, looking much happier, and helping most willingly with the exchange. "Now we shall be all right."
+
+But they are not, not even then. Stroke now has to stretch his arms nearly out of his shoulders to reach his oars, while bow's pair hit him violently in the chest at the end of every stroke. So they change back again, and decide that the boatman has given them completely the wrong set. And as they both say bad things about this man, they become quite friendly and sympathetic.
+
+George said he had often longed to try punting for a change. A punt is a long flat boat that you push along with a pole. Punting is not as easy as it looks. As in rowing, you soon learn how to move and handle the boat, but it takes long practice before you can do this with dignity and without getting the water all up your sleeve.
+
+One young man I knew had a very sad accident the first time he went punting. He had been getting on so well that he had grown too sure of himself. He was walking up and down the punt, working his pole with a careless grace that was quite wonderful to watch. He would march up to the front of the punt, plant his pole, and then run along right to the other end, just like an old punter. Oh! It was grand.
+
+And it would all have gone on being grand, if he had not unfortunately, while looking round to enjoy the scenery, taken just one step more than was necessary, and walked off the punt altogether. The pole was firmly fixed in the mud, and he was left holding on to it while the punt floated away. It was not a dignified position for him. A rude boy on the bank immediately yelled to a friend who was behind him to "hurry up and see a real monkey on a stick."
+
+I could not go to help him because, as bad luck would have it, we had not taken care to bring a spare pole with us. I could only sit and look at him. I shall never forget his expression as the pole slowly sank with him. There was so much thought in it.
+
+I watched him go gently down into the water, and saw him climb out, sad and wet. He looked so ridiculous that I could not help laughing, and I went on for some time. Then I suddenly realised that I really had very little to laugh at. Here was I, alone in a punt, without a pole, floating helplessly down the middle of the river, possibly towards a weir, a low dam where the water falls dangerously.
+
+I began to feel very angry with my friend for having stepped off the boat and gone away like that. He might, at least, have left me the pole.
+
+I floated on for about a quarter of a mile, and then I saw a fishing punt tied up in the middle of the river, with two old fishermen sitting in it. They saw me coming straight towards them, and called out to me to keep out of their way.
+
+"I can't," I shouted back.
+
+"But you aren't trying," they answered.
+
+I explained the matter to them when I got nearer, and they caught me and lent me a pole. The weir was just fifty yards below. I am glad they happened to be there.
+
+The first time I went punting, I was with three other fellows, who were going to show me how to do it. We could not all start together, so I said I would go down first and get out the punt. Then I could move about and practise a bit until they came.
+
+I could not get a punt that afternoon, as they were all taken. So I had nothing else to do but sit down on the bank, watch the river, and wait for my friends.

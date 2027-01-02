@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XVIII (2/3)
+
+TEXT:
+Our feet were certainly the main subject of that photograph. Indeed, very little else could be seen. They filled the front of the picture completely. Behind them, you could see small parts of the other boats and of the scenery. But everything and everybody else in the lock looked so small and unimportant compared with our feet that all the other people felt quite ashamed of themselves, and refused to buy the picture.
+
+The owner of one steam launch, a boat with an engine, had ordered six copies, but he cancelled the order when he saw the negative. He said he would take them if anybody could show him his launch, but nobody could. It was somewhere behind George's right foot.
+
+There was a good deal of bad feeling over the business. The photographer thought we ought to take a dozen copies each, as about nine-tenths of the photo was us, but we refused. We said we did not mind being photographed full-length, but we preferred to be the right way up.
+
+Wallingford, six miles above Streatley, is a very ancient town, and has played an active part in the making of English history. It was a rough town built of mud in the time of the Britons, who lived there until the Roman armies drove them out. The Romans replaced their clay walls with mighty ones of their own. Time has not yet removed every sign of these, because those ancient builders knew their work so well.
+
+But Time, though it stopped at Roman walls, soon turned the Romans themselves to dust. In later years, savage Saxons and huge Danes fought on this ground, until the Normans came.
+
+It was a town with strong defensive walls up to the time of the war between King and Parliament. Then Fairfax's army surrounded it in a long and bitter siege. It fell at last, and then the walls were pulled down.
+
+From Wallingford up to Dorchester the country near the river has more hills, and becomes more varied and attractive. Dorchester stands half a mile from the river. If you have a small boat, you can reach it by going up the River Thame, but the best way is to leave the river at Day's Lock, and take a walk across the fields. Dorchester is a delightfully peaceful old place, lying still, silent and sleepy.
+
+Dorchester, like Wallingford, was a city in ancient British times. It was then called Caer Doren, "the city on the water". Later the Romans made a great camp here, and the defensive walls around it now seem like low, even hills. In Saxon days it was the capital of Wessex. It is very old, and it was once very strong and great. Now it sits apart from the busy world, and sleeps and dreams.
+
+Clifton Hampden is a wonderfully pretty village, old-fashioned, peaceful and full of delicate flowers, and the river scenery round it is rich and beautiful. If you stay the night on land at Clifton, you cannot do better than go to the Barley Mow. It is, I should say, without exception, the most charming and old-world inn up the river. It stands on the right of the bridge, quite away from the village. With its low, pointed roof of straw and its windows of small, crossed panes, it looks like something in a story-book. Inside, it is even more once-upon-a-time-like.
+
+It would not be a good place for the heroine of a modern novel to stay at. The heroine of a modern novel is always "divinely tall", and she is always "drawing herself up to her full height". At the Barley Mow she would hit her head on the ceiling each time she did this.
+
+It would also be a bad house for a drunken man to stay at. There are too many surprises, with unexpected steps down into this room and up into that one. As for getting upstairs to his bedroom, or ever finding his bed when he got up there, both would be quite impossible for him.
+
+We were up early the next morning, as we wanted to be in Oxford by the afternoon. It is surprising how early one can get up when camping out. When you are lying wrapped in a rug on the boards of a boat, with a travelling bag for a pillow, you do not want "just another five minutes" nearly as much as you do in a soft feather bed. We had finished breakfast, and were through Clifton Lock, by half past eight.
+
+From Clifton to Culham the river banks are flat, dull and uninteresting. But after you get through Culham Lock, the coldest and deepest lock on the river, the scenery improves.
+
+At Abingdon, the river passes by the streets. Abingdon is a typical small country town: quiet, extremely respectable, clean, and terribly dull. It is proud of being old, but it seems doubtful whether it can compare in this with Wallingford and Dorchester. A famous abbey stood here once, and within what is left of its holy walls they brew beer nowadays.

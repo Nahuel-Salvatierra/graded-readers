@@ -1,0 +1,65 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIII (3/6)
+
+TEXT:
+Such is the nature of fox terriers, and so I do not blame Montmorency for his habit of quarrelling with cats. But he wished he had not given way to it that morning.
+
+We were, as I have said, returning from a swim. Half-way up the High Street a cat ran out from one of the houses in front of us, and began to trot across the road. Montmorency gave a cry of joy. It was the cry of a stern soldier who has his enemy in his power, the sort of cry Cromwell might have given when the Scots came down the hill. Then he flew after the cat.
+
+His victim was a large black tom cat. I never saw a larger cat, nor one that looked less respectable. It had lost half its tail, one of its ears, and quite a large part of its nose. It was a long, strong-looking animal, and it seemed calm and contented.
+
+Montmorency went for that poor cat at twenty miles an hour, but the cat did not hurry. It did not seem to know that its life was in danger. It trotted quietly on until its would-be murderer was within a yard of it. Then it turned round, sat down in the middle of the road, and looked at Montmorency with a gentle, questioning expression that said:
+
+"Yes! You want me?"
+
+Montmorency does not lack courage, but there was something about the look of that cat that might have frozen the heart of the bravest dog. He stopped suddenly, and looked back at the cat.
+
+Neither spoke, but it was easy to imagine the conversation between them:
+
+"Can I do anything for you?" said the cat.
+
+"No - no, thanks," said Montmorency.
+
+"Don't be afraid to speak, if you really want anything, you know," said the cat.
+
+"Oh, no - not at all - certainly - don't you trouble," said Montmorency, moving backwards down the High Street. "I - I am afraid I've made a mistake. I thought I knew you. Sorry I disturbed you."
+
+"Not at all. Quite a pleasure," said the cat. "Are you sure you don't want anything, now?"
+
+"Not at all, thanks - not at all - very kind of you," said Montmorency, still moving backwards. "Good morning."
+
+"Good morning," said the cat.
+
+Then the cat got up and trotted on. Montmorency put what he calls his tail carefully between his legs, came back to us, and took up an unimportant position at the back.
+
+To this day, if you say the word "Cats!" to Montmorency, you can see him shrink, and he looks up at you sadly, as if to say:
+
+"Please don't."
+
+After breakfast we bought food for three days. George said we ought to take vegetables, because it was unhealthy not to eat them. He said they were easy to cook, and he would see to that. So we got ten pounds of potatoes, a bushel of peas (a very large basketful), and a few cabbages. We got a beefsteak pie, a couple of gooseberry tarts, and a leg of mutton from the hotel. In the town we found fruit, cakes, bread and butter, jam, bacon and eggs, and other things.
+
+I consider our departure from Marlow one of our greatest successes. It was dignified and impressive, without being showy. At every shop we had insisted that the things should be sent with us there and then. We did not want any of that "Yes, sir, I will send them off at once. The boy will be down there before you are, sir!" Then you wait about at the landing place, and go back to the shop twice to quarrel. We waited while the basket was packed, and took the boy with us.
+
+We went to a good many shops, and followed this rule at each one. So, by the time we had finished, we had as fine a collection of boys with baskets behind us as anyone could wish for. Our final march down the middle of the High Street to the river must have been one of the grandest sights that Marlow had seen for a long time.
+
+The order of the procession was as follows:
+
+Montmorency, carrying a stick. Two rough-looking street dogs, friends of Montmorency's. George, carrying coats and blankets, and smoking a short pipe. Harris, trying to walk gracefully, while carrying an overfull travelling bag in one hand and a bottle of lime juice in the other. The greengrocer's boy and the baker's boy, with baskets. The hotel servant, carrying the food basket. The cake shop boy, with basket. The grocer's boy, with basket. A long-haired dog. The cheese shop boy, with basket. A man who did small jobs, carrying a bag. This man's best friend, with his hands in his pockets, smoking a short clay pipe. The fruit shop boy, with basket. Myself, carrying three hats and a pair of boots, and trying to look as if I didn't know it. Six small boys, and four stray dogs.
+
+When we got down to the landing place, the boatman said:

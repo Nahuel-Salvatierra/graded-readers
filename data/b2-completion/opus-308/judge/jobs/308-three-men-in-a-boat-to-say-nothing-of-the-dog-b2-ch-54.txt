@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XII (5/5)
+
+TEXT:
+We stopped in the backwater, a quiet side branch of the river, just below Cookham, and had tea. When we were through the lock, it was evening. Quite a strong wind had started to blow, and, to our surprise, it was helping us. As a rule on the river, the wind is always against you, whichever way you go. It is against you in the morning, and you row a long distance, thinking how easy it will be to come back with the sail. Then, after tea, the wind turns round, and you have to row hard against it all the way home.
+
+When you forget to take the sail at all, then the wind is always on your side, both ways. But there! This world is only a test, and man was born to have troubles.
+
+This evening, however, there had clearly been a mistake, and the wind had been put at our backs instead of in our faces. We kept very quiet about it, and got the sail up quickly before anyone up there found out. Then we lay about the boat in thoughtful positions. The sail filled with wind, pulled hard, and complained at the mast, and the boat flew.
+
+I steered.
+
+I know of no more thrilling feeling than sailing. It is the nearest that man has come to flying yet, except in dreams. The wings of the rushing wind seem to be carrying you on, you do not know where. You are no longer a slow, weak creature of earth, creeping along the ground. You are a part of Nature! Your heart is beating against hers! Her glorious arms are round you, lifting you up against her heart! Your spirit is one with hers, and your body grows light! The voices of the air are singing to you. The earth seems far away and little. The clouds, so close above your head, are your brothers, and you stretch out your arms to them.
+
+We had the river to ourselves, except for one fishing punt, a long flat boat, that we could see far in the distance. It was tied up in the middle of the river, and three fishermen sat on it. We flew over the water, and passed the wooded banks, and no one spoke.
+
+I was steering.
+
+As we came nearer, we could see that the three men who were fishing seemed old and serious. They sat on three chairs in the punt, and watched their lines closely. The red sunset threw a mysterious light on the water, touched the tall woods with fire, and turned the piled-up clouds to gold. It was an hour of deep magic, of wild hope and longing. The little sail stood out against the purple sky. The evening lay around us, wrapping the world in shadows of many colours; and, behind us, crept the night.
+
+We seemed like knights in some old legend, sailing across a mysterious lake into the unknown kingdom of evening, towards the great land of the sunset.
+
+We did not go into the kingdom of evening. We went straight into that punt, where those three old men were fishing. We did not know what had happened at first, because the sail hid the view. But from the kind of language that rose up on the evening air, we understood that we had come near some human beings, and that they were annoyed and unhappy.
+
+Harris let the sail down, and then we saw what had happened. We had knocked those three old gentlemen off their chairs into one big heap at the bottom of the boat. Now they were slowly and painfully separating themselves from each other, and picking fish off themselves. As they worked, they cursed us. These were not quick, ordinary curses, but long, carefully planned, complete ones. They took in the whole of our lives, and went away into the distant future, and included all our relatives, and covered everything connected with us. They were good, solid curses.
+
+Harris told them they ought to be grateful for a little excitement, after sitting there fishing all day. He also said that he was shocked and sad to hear men of their age lose their tempers like that.
+
+But it did not do any good.
+
+George said he would steer after that. He said that nobody ought to expect a mind like mine to waste itself on steering boats. It would be better to let an ordinary human being look after that boat, before we all got drowned. So he took the steering lines, and brought us up to Marlow.
+
+And at Marlow we left the boat by the bridge, and went and stayed the night at the "Crown."

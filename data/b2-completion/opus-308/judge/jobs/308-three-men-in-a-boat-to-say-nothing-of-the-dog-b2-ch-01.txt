@@ -1,0 +1,27 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Title Page and Preface
+
+TEXT:
+"Three Men in a Boat (To Say Nothing of the Dog)" was written by Jerome K. Jerome, the author of "Idle Thoughts of an Idle Fellow" and "Stage Land". It was published in Bristol and London in 1889, with pictures by A. Frederics.
+
+The chief beauty of this book is not its literary style, or the amount of useful information in it, but its simple truthfulness. Its pages are a record of events that really happened. All I have done is to add some colour to them, and I have made no extra charge for this. George, Harris and Montmorency are not poetic ideals. They are creatures of flesh and blood, especially George, who weighs about twelve stone (76 kilos).
+
+Other books may show deeper thought and a better knowledge of human nature. Other books may be as original and as big. But for hopeless truthfulness that no doctor could cure, nothing yet discovered can beat it. This, more than all its other charms, will surely make the book precious to the serious reader, and will give more weight to the lesson that the story teaches.
+
+London, August 1889.

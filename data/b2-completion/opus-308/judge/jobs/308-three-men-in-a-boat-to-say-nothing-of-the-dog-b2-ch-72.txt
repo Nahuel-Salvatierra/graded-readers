@@ -1,0 +1,59 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XVI
+
+TEXT:
+We came in sight of Reading at about eleven. The river is dirty and gloomy here, and nobody stays long in the area. The town itself is a famous old place, which goes back to the distant days of King Ethelred. At that time the Danes anchored their warships in the River Kennet, and set out from Reading to destroy all the land of Wessex. Here Ethelred and his brother Alfred fought and defeated them. Ethelred did the praying and Alfred did the fighting.
+
+In later years, Reading seems to have been seen as a convenient place to run to when life was becoming unpleasant in London. Parliament generally rushed off to Reading whenever there was a plague at Westminster. In 1625 the Law did the same, and all the courts were held at Reading. It must have been worth having a mere ordinary plague now and then in London, to get rid of both the lawyers and the Parliament.
+
+During the war between Parliament and the King, the Earl of Essex surrounded Reading with his army and attacked it. A quarter of a century later, the Prince of Orange defeated King James's troops there.
+
+Henry I is buried at Reading, in the Benedictine abbey that he started there. You can still see its ruins. In this same abbey, the great John of Gaunt was married to the Lady Blanche.
+
+At Reading lock, one of the gates where boats are raised or lowered, we met a steam launch, a fast boat with an engine. It belonged to some friends of mine, and they pulled us up the river to within about a mile of Streatley. It is delightful to be pulled along by a launch. I prefer it myself to rowing. The trip would have been more delightful still without a lot of miserable small boats that were continually getting in the way of our launch. To avoid hitting them, we had to slow down and stop all the time. It is really most annoying, the way these rowing boats get in the way of one's launch. Something ought to be done to stop it.
+
+And they are so terribly rude about it, too. You can whistle until your boiler nearly bursts before they will trouble themselves to hurry. If I had my way, I would have one or two of them run down now and then, just to teach them all a lesson.
+
+The river becomes very lovely from a little above Reading. The railway rather spoils it near Tilehurst, but from Mapledurham up to Streatley it is glorious. A little above Mapledurham lock you pass Hardwick House, where Charles I played bowls. The area around Pangbourne, where the charming little Swan Inn stands, must be as familiar to people who often visit art exhibitions as it is to those who live there.
+
+My friends' launch let us go just below the grotto, a kind of cave, and then Harris tried to claim that it was my turn to row. This seemed to me most unreasonable. We had arranged in the morning that I should bring the boat up to three miles above Reading. Well, here we were, ten miles above Reading! Surely it was now their turn again.
+
+However, I could not make either George or Harris see the matter in the right way, so, to avoid an argument, I took the sculls, the pair of light oars. I had not been rowing for more than a minute or so when George noticed something black floating on the water, and we went up to it. George leaned over as we came near, and took hold of it. Then he drew back with a cry, and his face was white.
+
+It was the dead body of a woman. It lay very lightly on the water, and the face was sweet and calm. It was not a beautiful face. It was too thin and tired, and looked old before its time. But it was a gentle, lovable face, although it showed the marks of hunger and poverty. It had that look of restful peace that sometimes comes to the faces of the sick when at last the pain has left them.
+
+Fortunately for us, some men on the bank had seen the body too, and now took charge of it. We had no wish to be kept waiting about in the courts that examine sudden deaths.
+
+We found out the woman's story afterwards. Of course it was the same old, common tragedy. She had loved and been deceived, or had deceived herself. Anyhow, she had sinned, as some of us do now and then, and her family and friends, naturally shocked and angry, had closed their doors against her.
+
+She was left to fight the world alone, with the heavy weight of her shame, and she had sunk lower and lower. For a while she had kept both herself and the child on twelve shillings a week, which she earned by twelve hours of hard, dull work a day. She paid six shillings of it for the child, and kept her own body and soul together on the rest.
+
+Six shillings a week does not keep body and soul together very firmly. They want to get away from each other when there is only such a weak bond between them. One day, I suppose, she had seen all the pain and dull sameness of her life more clearly than usual, and it had frightened her. She had made one last appeal to her friends, but they were cold, respectable people, and they did not listen to the voice of a woman who had done wrong. Then she had gone to see her child. She had held it in her arms and kissed it in a tired, dull sort of way, without showing any particular emotion. She had put into its hand a penny box of chocolate that she had bought for it, and had left it. Afterwards, with her last few shillings, she had taken a ticket and come down to Goring.
+
+It seemed that the bitterest thoughts of her life must have been connected with the woods along the river and the bright green meadows around Goring. But women, strangely, hold close the knife that hurts them. Perhaps, among the bitterness, there were also sunny memories of her sweetest hours, spent on that deep, shaded water where the great trees bend their branches down so low.
+
+She had wandered about the woods by the edge of the river all day. Then, when evening fell and the grey light spread over the water, she stretched out her arms to the silent river that had known her sorrow and her joy. And the old river had taken her gently into its arms, had let her rest her tired head, and had quieted the pain.
+
+So she had sinned in everything, in living and in dying. God help her! And all other sinners too, if there are any more.
+
+Goring on the left bank and Streatley on the right are both charming places to stay at for a few days. The stretches of river down to Pangbourne invite you to a sunny sail or to a row by moonlight, and the country round about is full of beauty. We had intended to push on to Wallingford that day, but the sweet, smiling face of the river here tempted us to stay for a while. So we left our boat at the bridge, went up into Streatley, and had lunch at the Bull, much to Montmorency's satisfaction.
+
+They say that the hills on each side of the river here once joined and formed a wall across what is now the Thames, and that the river then ended there, above Goring, in one huge lake. I am not in a position to say whether this is true or false. I simply offer it.
+
+Streatley is an ancient place. Like most riverside towns and villages, it goes back to British and Saxon times. Goring is not nearly such a pretty little place to stop at as Streatley, if you have the choice. But it is pleasant enough in its way, and it is nearer the railway, in case you want to slip off without paying your hotel bill.

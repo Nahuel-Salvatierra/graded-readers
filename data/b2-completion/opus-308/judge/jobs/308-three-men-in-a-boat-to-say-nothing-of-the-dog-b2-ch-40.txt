@@ -1,0 +1,31 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IX (5/5)
+
+TEXT:
+I do not usually admire the sound of a concertina, a small kind of accordion. But, oh, how beautiful the music seemed to us both then! It was far, far more beautiful than the voice of Orpheus or the music of Apollo, or anything of that sort, could have been. In our state of mind, heavenly music would only have upset us even more. If we had heard a deeply moving tune, correctly played, we would have taken it as a warning from the spirits, and given up all hope. But this was "He's got 'em on", coming in sudden jumps, and with accidental changes, out of a breathless old accordion. There was something very human and comforting about it.
+
+The sweet sounds came nearer, and soon the boat they came from lay beside us.
+
+In it was a party of simple, noisy young country men and women, out for a moonlight sail. (There was not any moon, but that was not their fault.) I never saw more attractive, lovable people in all my life. I called to them, and asked if they could tell me the way to Wallingford Lock. I explained that I had been looking for it for the last two hours.
+
+"Wallingford Lock!" they answered. "Bless you, sir, that's been gone for over a year. There isn't any Wallingford Lock now, sir. You're close to Cleeve now. Well, I never! Here's a gentleman been looking for Wallingford Lock, Bill!"
+
+I had never thought of that. I wanted to throw my arms round all their necks and bless them. But the river was running too strongly just there to allow this, so I had to be satisfied with mere cold words of thanks.
+
+We thanked them over and over again, and we said it was a lovely night, and we wished them a pleasant trip. I think I invited them all to come and spend a week with me, and my cousin said her mother would be so pleased to see them. And we sang the soldiers' chorus out of Faust, and got home in time for supper, after all.

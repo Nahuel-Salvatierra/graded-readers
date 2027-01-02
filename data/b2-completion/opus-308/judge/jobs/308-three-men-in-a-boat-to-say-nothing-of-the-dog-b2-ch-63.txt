@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIV (3/5)
+
+TEXT:
+"What do you want to play like that for when he is howling?" Harris would answer, catching the boot. "You leave him alone. He can't help howling. He's got a musical ear, and your playing makes him howl."
+
+So George decided to stop studying the banjo until he reached home. But he did not get much opportunity even there. Mrs. P. used to come up and say she was very sorry. She herself liked to hear him, but the lady upstairs was in a very delicate condition, and the doctor was afraid it might harm the child.
+
+Then George tried taking it out with him late at night, and practising round the square. But the people who lived there complained to the police about it. One night men were set to watch for him, and he was captured. The evidence against him was very clear, and he was ordered by the court to keep the peace for six months.
+
+He seemed to lose interest in the business after that. When the six months had passed, he did make one or two weak efforts to take up the work again. But there was always the same coldness, the same lack of sympathy from the world, to fight against. After a while he lost all hope. He advertised the instrument for sale at a very low price, "as the owner has no further use for it," and learned card tricks instead.
+
+It must be discouraging work, learning a musical instrument. You would think that Society, for its own sake, would do all it could to help a man to learn the art. But it doesn't!
+
+I once knew a young fellow who was studying to play the bagpipes, and you would be surprised at the amount of opposition he had to fight. Why, even the members of his own family did not give him what you could call active encouragement. His father was completely against the business from the beginning, and spoke quite unkindly on the subject.
+
+My friend used to get up early in the morning to practise, but he had to give that plan up because of his sister. She was rather religious, and she said it seemed such an awful thing to begin the day like that.
+
+So he sat up at night instead, and played after the family had gone to bed. But that did not do, because it gave the house such a bad name. People going home late would stop outside to listen. The next morning, they would tell the whole town that a terrible murder had been committed at Mr. Jefferson's the night before. They would describe how they had heard the victim's screams and the murderer's brutal curses, followed by the prayer for mercy, and the last dying sounds of the corpse.
+
+So they let him practise in the daytime, in the back kitchen with all the doors shut. But in spite of this, his more successful parts could generally be heard in the sitting room, and would move his mother almost to tears.
+
+She said it reminded her of her poor father. (He had been swallowed by a shark, poor man, while swimming off the coast of New Guinea. What the connection was, she could not explain.)
+
+Then they built a little place for him at the bottom of the garden, about a quarter of a mile from the house, and made him take the machine down there when he wanted to work it. Sometimes a visitor would come to the house who knew nothing of the matter, and they would forget to tell him about it and warn him. He would go out for a walk round the garden, and suddenly hear those bagpipes, without being prepared for it or knowing what it was. If he was a man of strong mind, it only gave him fits. But a person of ordinary intelligence was usually driven mad.
+
+I must admit that there is something very sad about the first efforts of a beginner on the bagpipes. I have felt that myself when listening to my young friend. They seem to be a difficult instrument to play. You have to get enough breath for the whole tune before you start, or at least, that is what I understood from watching Jefferson.
+
+He would begin magnificently with a wild, full note, like a call to battle, that quite excited you. But he would get quieter and quieter as he went on, and the last verse generally broke down in the middle with a cough and a hiss.
+
+You need to be in good health to play the bagpipes.
+
+Young Jefferson only learned to play one tune on those bagpipes, but I never heard anyone complain that he did not know enough tunes. No one at all. This tune was "The Campbells are Coming, Hooray, Hooray!" Or so he said, though his father always insisted that it was "The Blue Bells of Scotland." Nobody seemed quite sure what it was exactly, but they all agreed that it sounded Scottish.
+
+Strangers were allowed three guesses, and most of them guessed a different tune each time.

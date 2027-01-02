@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VIII (1/5)
+
+TEXT:
+We stopped under the willow trees by Kempton Park, and had lunch. It is a pretty little spot: a pleasant, flat piece of grass running along by the water's edge, with willows hanging over it. We had just begun the third course, the bread and jam, when a gentleman with no jacket and a short pipe came along. He wanted to know if we knew that we were trespassing, that is, sitting on private land without permission. We said we had not yet given the matter enough thought to reach a definite conclusion. But if he assured us, on his word as a gentleman, that we were trespassing, we would believe it without further hesitation.
+
+He gave us his word, and we thanked him. But he still stood around, and did not seem satisfied, so we asked him if there was anything else that we could do for him. Harris, who is a friendly sort of person, offered him a bit of bread and jam.
+
+I imagine he belonged to some society whose members swear never to touch bread and jam. He refused it quite rudely, as if he were annoyed at being tempted with it, and he added that it was his duty to throw us off the land.
+
+Harris said that if it was a duty, it ought to be done, and asked the man what he thought was the best way of doing it. Harris is a well-built man of about the largest size, and looks hard and bony. The man looked him up and down, and said he would go and ask his master, and then come back and throw us both into the river.
+
+Of course, we never saw him again, and, of course, all he really wanted was a shilling. There are a number of rough men by the river who earn quite a good income during the summer in this way. They walk slowly about the banks and get money out of weak, foolish people with threats. They claim that the owner has sent them. The right thing to do is to offer your name and address. Then, if the owner really has anything to do with the matter, he can take you to court, and prove what damage you have done to his land by sitting down on a bit of it. But most people are so extremely lazy and timid that they prefer to encourage the trick by giving in to it, when they could end it by being a little firm.
+
+Where the owners really are to blame, the public ought to be told about them. The selfishness of the riverside landowner grows with every year. If these men had their way, they would close the River Thames altogether. They actually do this along the smaller streams that join it, and in the backwaters, the quiet side branches of the river. They drive posts into the bed of the stream, and pull chains across from bank to bank, and nail huge notice boards on every tree. The sight of those notice boards wakes up every evil instinct in my nature. I want to tear each one down, and hammer it over the head of the man who put it up until I have killed him. Then I would bury him, and put the board up over the grave as a tombstone.
+
+I mentioned these feelings to Harris, and he said his were worse than that. He said he not only wanted to kill the man who had ordered the board to be put up. He would also like to kill the whole of his family and all his friends and relations, and then burn down his house. This seemed to me to be going too far, and I said so to Harris; but he answered:
+
+"Not at all. It would serve them all right, and I'd go and sing comic songs on the ruins."
+
+I was upset to hear Harris talk in this bloodthirsty way. We should never allow our instinct for justice to turn into a simple desire for revenge. It took me a long time to make Harris take a more Christian view of the subject, but I succeeded at last. He promised me that he would at least spare the friends and relations, and would not sing comic songs on the ruins.
+
+You have never heard Harris sing a comic song, or you would understand what a service I had done for mankind. It is one of Harris's fixed ideas that he can sing a comic song. Those of his friends who have heard him try have a fixed idea too: that he can't, that he never will be able to, and that he ought not to be allowed to try.
+
+When Harris is at a party, and is asked to sing, he replies, "Well, I can only sing a comic song, you know." He says it in a tone that suggests that his singing of that, however, is a thing that you ought to hear once, and then die.
+
+"Oh, that is nice," says the hostess. "Do sing one, Mr. Harris." And Harris gets up and walks to the piano, with the bright, cheerful smile of a generous man who is just about to give somebody something.
+
+"Now, silence, please, everybody," says the hostess, turning round. "Mr. Harris is going to sing a comic song!"
