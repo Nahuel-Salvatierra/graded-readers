@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Ii. A Nautical Education. (2/4)
+
+TEXT:
+A fine huge breath of wind passed over the schooner. She leaned to it at once, the water roaring along her side, but she kept her course. Wilbur fell thoughtful again, never more keenly observant.
+
+"She must turn soon," he muttered uneasily, "if she's going to head up toward Vallejo." His heart sank with a sudden fear. A nervousness he could not overcome seized him. The Bertha Millner held stubbornly to her course. Within fifty yards of the Presidio came the command again:
+
+"Stand by to turn."
+
+Once more, her bow dancing, her ropes rattling, her sails flapping noisily, the schooner came about. Anxiously Wilbur watched the bowsprit as it circled like a hand on a clock face, watching where it would now point. It wavered, moved, rose, fell, then settled easily, pointing toward Lime Point. Wilbur felt a sudden coldness at his heart.
+
+"This isn't going to be so much fun," he muttered between his teeth. The schooner was not bound up the bay for Alviso, nor to Vallejo for grain. The track toward Lime Point could mean only one thing. The wind was freshening from the northwest, the outgoing tide rushing out to meet the ocean like a mill race, at every moment the Golden Gate opened out wider, and within two minutes after the last turn the Bertha Millner leaned to a great gust that had come booming in between the headlands, straight from the open Pacific.
+
+"Stand by to turn."
+
+As before, one of the Chinese sailors stood by the sail rope of the jib.
+
+"Draw your jib."
+
+The jib filled. The schooner came about on the left-hand course; Lime Point fell away behind them. The huge ocean swells began to come in, and as she rose and bowed to the first of these it was exactly as though the Bertha Millner were making a bow to the great gray ocean, now for the first time in full sight on her right side.
+
+The schooner was working out to sea through the Middle Channel. Once clear of the Golden Gate, she headed over toward the Cliff House, then on the next turn cleared Point Bonita. The sea began building up in deadly earnest—they were about to cross the bar. Everything was closed and fastened down, the deck drains were under water, and the holes in the bow spouted like fountains after every plunge. Once the captain ordered all men aloft, just in time to escape a gigantic dull green wave that broke like a waterfall over the schooner's bow, covering the decks knee-deep in a moment.
+
+The wind blew violent and cold, the spray flying like icy shot. Without a pause the Bertha Millner rolled and plunged and heaved and sank. Wilbur was soaked to the skin and sore in every joint, from being thrown from rail to mast and from mast to rail again. The ropes sang like harp strings, the schooner's bow crushed down into the heaving water with a hissing like that of steam, pulleys rattled, the captain bellowed his orders, rope ends whipped the hollow deck until it sounded like a drum. The crossing of the bar was one long half-hour of confusion and harsh sound.
+
+When they were across the bar, the captain ordered the cook to give the men their food.
+
+"Get forward, sonny," he added, fixing Wilbur with his eye. "Get forward. This is the set meal, understand?"
+
+Wilbur crawled forward on the rolling deck, holding on now to a mast, now to a belaying pin, now to a stay, watching his chance and going on between the wild plunges of the schooner.
+
+He went down the forward hatch. The Chinese sailors were already there, sitting on the edges of their bunks. On the floor, at the bottom of the ladder, incense sticks were burning in an old tomato can.
+
+Charlie brought in supper—stewed beef and pork in a bread pan and a wooden container—and the Chinese sailors ate in silence with their sheath knives and from tin plates. A liquid that only distantly resembled coffee was served. Wilbur learned afterward to know the stuff as Black Jack, and to know that it was made from barley and sweetened with molasses. A single smoking lamp swung with the swinging of the schooner over the center of the group, and long afterward Wilbur could remember the grim scene—the incense sticks, the bread pan full of pieces of meat, the horrible close and oily smell, and the circle of silent, busy Chinese men, each sitting on his bunk edge, eating stewed pork and holding his cup of Black Jack between his feet against the rolling of the boat.
+
+Wilbur looked fearfully at the mess in the pan, recalling the chocolate and stuffed olives that had been his last lunch.
+
+"Well," he muttered, clenching his teeth, "I've got to come to it sooner or later." His penknife was in the pocket of his waistcoat, underneath his oilskin coat. He opened the big blade, speared a cube of pork, and put it on his tin plate. He ate it slowly and with savage determination. But the Black Jack was more than he could bear.

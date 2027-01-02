@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Ix, The Capture Of Hoang (7/8)
+
+TEXT:
+It was Moran, but Moran as Wilbur had never seen her before. Her eyes were burning under her thick frown like fire under a bush. Her arms were bare to the elbow, and her heavy ropes of hair were flying and twisting around her in every direction. With a voice made hoarse by shouting, she sang, or rather chanted, in her long-forgotten Norse language, pieces of old sagas, words and sentences that meant nothing even to herself. The fury of battle had lifted her into a kind of wild madness. She was beside herself with excitement. Once more she had gone back to the Vikings and sea-raiders of the tenth century. She was Brunhilde again, a shield-maiden, a Valkyrie, a Berserker and the daughter of Berserkers, and like them she fought in a real frenzy, seeing nothing, hearing nothing, every sense raised to the highest point, every force doubled, unable to feel pain, deaf to all reason.
+
+With her dagger raised, she rushed at Wilbur, never once stopping her chant. Wilbur shouted a warning to her as she came on. He was more puzzled than he could say, and this wild attack shocked him back to a clear sense of himself.
+
+"Moran! Moran!" he called. "What is it—you're wrong! It's I. It's Wilbur—your mate, can't you see?"
+
+Moran could not see. She was blind to friend or enemy, just as she was deaf to reason, and she struck at him with all the strength of her arm. But there was no skill in her fighting now. Wilbur dropped his own knife and gripped her right wrist. She closed with him at once, clutching at his throat with her one free hand. When he felt her strength—doubled and tripled by the fury of her madness—Wilbur knew that, however easily he had beaten his enemy a moment before, he was now fighting for his life.
+
+At first Wilbur only struggled to keep her away from him, to stop her from using her dagger. He tried not to hurt her. But because of the spirits he had drunk before the attack, because of the excitement of the attack itself, and because the brute in him had suddenly been set free a moment before, the whole affair grew dim and unclear in his mind. He stopped seeing things in their true size. His new strength was proud to match itself against another strength that was its equal. He fought with Moran—not as he would fight with a woman or a man, or with anything human, for that matter. He fought with her as against some force without a name that he had to conquer—that he absolutely had to conquer if he wished to live. When she struck, he struck blow for blow, force for force, his strength against hers, proud of that strange contest, though he never once forgot that this last enemy was the girl he loved. It was not Moran whom he fought. It was her force, her determination, her will, her splendid independence, that he set himself to conquer.
+
+She had already dropped or thrown away the dagger, and their battle had become a contest of pure physical strength between them. It was now a question of who would master the other. Twice she had forced Wilbur down to his knees, the heel of her hand on his face, his head pushed back between his shoulders, and twice he had torn himself free and risen to his feet again, breathing hard, bleeding even, but with his teeth set and all his determination at its highest point. Once he saw his chance and hit her squarely between the eyes, where her frown was tightly knotted, hoping to stun her and end the fight once and for all. But the blow did not seem to affect her at all. By this time he saw that her Berserker rage had cleared itself, as fermenting wine clears itself, and that she now knew whom she was fighting. He seemed now to understand the thing that had been impossible to understand, and to share her joy in measuring her strength against his. And yet he knew that the fight was deadly serious, and that more than life was at stake. Moran despised a weak man.
+
+For a moment, as they moved apart, she stood back, breathing hard and rolling up her sleeve. Then, as she started forward again, Wilbur met her halfway. He caught her around the neck and under the arm, gripping her left wrist with his right hand behind her. Then, using every bit of strength he still had, he pushed her down and away from him, until at last, using his hip as a turning point, he swung her off her feet, threw her flat on her back, and held her there, one knee on her chest, his hands closed like a vise on her wrists.
+
+Then suddenly Moran gave up. She relaxed in his grip all in a second and, to his great surprise, suddenly smiled.
+
+"Ho! mate," she exclaimed, "that was a hard one, but I'm beaten—you're stronger than I thought."
+
+Wilbur let her go and rose to his feet.
+
+"Here," she continued, "give me your hand. I'm as weak as a kitten." As Wilbur helped her to her feet, she put her hand to her forehead, where his knuckles had left their mark, and frowned at him, but not in an unfriendly way.

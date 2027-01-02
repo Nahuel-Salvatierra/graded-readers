@@ -9,56 +9,52 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 78,
+    "approvalPct": 80,
     "verdict": "pass",
-    "passesUsed": 2,
+    "passesUsed": 1,
     "sentenceNotes": [
       {
         "index": 0,
         "ok": false,
-        "issue": "'belaying-pin' is a low-frequency nautical term likely unknown at B2; the sentence is also a bit long with a dash and a list.",
-        "quote": "use a rock or a belaying-pin, or something that won't hurt—not your fist, mate",
-        "rewriteHint": "Replace 'belaying-pin' with a simpler gloss, e.g. 'a rock or a wooden pin, or anything that won't hurt—not your fist, mate.'"
-      },
-      {
-        "index": 1,
-        "ok": true
+        "issue": "'Belaying-pin' is a rare nautical term.",
+        "quote": "use a rock or a belaying-pin, or something that won't hurt",
+        "rewriteHint": "Use 'a wooden bar from the ship' or 'a stick'."
       },
       {
         "index": 2,
         "ok": false,
-        "issue": "'two-fisted horse of a man' is an unusual idiom/metaphor that may confuse B2 readers.",
+        "issue": "Unusual idiomatic exclamation with 'it' for a person and the image 'horse of a man'.",
         "quote": "What a strong, two-fisted horse of a man it is!",
-        "rewriteHint": "Simplify to something like 'What a strong, powerful man you are!' or 'What a strong man you are—like a horse!'"
+        "rewriteHint": "What a strong man you are, as strong as a horse!"
       },
       {
         "index": 3,
         "ok": true
       },
       {
-        "index": 4,
-        "ok": false,
-        "issue": "Long sentence with repeated 'and' and a parenthetical clause; the structure is tangled.",
-        "quote": "she continued, smiling again and shaking him by the shoulder, \"and, mate, do you know, I love you for it.\"",
-        "rewriteHint": "Split into two sentences: 'She smiled again and shook him by the shoulder. \"And, mate, do you know what? I love you for it.\"'"
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
       }
     ],
     "mustKeep": [
-      "the woman's line about using a rock or belaying-pin instead of a fist",
-      "her admiration for the man's strength",
-      "her admission that she is the weaker of the two",
-      "her confession that she loves him for beating her",
-      "the shoulder-shaking gesture"
+      "Moran asks him not to hit her with his fist next time",
+      "Moran admires Wilbur's strength",
+      "Moran admits he has beaten and conquered her",
+      "Moran calls Wilbur 'mate'",
+      "Moran says she loves him for it"
     ],
     "doNot": [
-      "do not lengthen sentences that are already clear",
-      "avoid adding new plot events",
-      "keep the informal, direct dialogue tone",
-      "do not remove the nautical reference entirely, but clarify it"
+      "do not lengthen sentences that are already fine",
+      "do not change Moran's direct, sailor-like voice",
+      "do not add new figurative language"
     ],
-    "summary": "The passage is short and mostly readable at B2, with clear dialogue and a simple plot beat (a woman admits defeat and declares love). The main issues are a few nautical/idiomatic terms ('belaying-pin', 'two-fisted horse of a man', 'mate') and one long, comma-heavy sentence with a repeated 'and' that could be smoothed. Keep the dialogue voice and the emotional turn; simplify only the unclear vocabulary and the tangled sentence.",
-    "checkedAt": "2027-01-02T02:00:48.930Z",
-    "judgeModel": "deepseek-chat",
+    "summary": "Short, clear dialogue at B2. Only two small points could be eased: the nautical word 'belaying-pin' and the unusual exclamation 'What a strong, two-fisted horse of a man it is!'. Leave the rest unchanged.",
+    "checkedAt": "2027-01-02T04:01:49.761Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

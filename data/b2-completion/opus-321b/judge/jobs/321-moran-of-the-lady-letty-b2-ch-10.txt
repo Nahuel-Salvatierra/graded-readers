@@ -1,0 +1,65 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Iii. The Lady Letty (2/5)
+
+TEXT:
+Kitchell watched the first few strokes doubtfully, and then with growing interest. He saw how far Wilbur reached forward, how strongly he pushed with his legs, and how smoothly he moved back for the next stroke. The dory cut through the water like a motorboat, and she hardly slowed down between strokes.
+
+"I'm a bit out of practice just now," remarked Wilbur, "and I'm used to a seat that slides, but I guess it'll do."
+
+Kitchell looked at this human machine, who had once been No. 5 in the Yale boat, and then at the water hissing past the bow. "My God!" he said quietly. He spat over the side and thoughtfully sucked the tobacco from his mustache.
+
+"I remarked," he said, "that you had brains, my son."
+
+A few minutes later the captain was standing in the bow of the dory. He looked by turns at the surface of the ocean and back at the lookout on the schooner's mast. Suddenly he gave a cry.
+
+"Steady! Pull in your oars. Quiet now, quiet, you damn fools! We're right on top of them. Four, by God, and as big as dining tables!"
+
+They pulled in the oars, and the dory slowed down. "Get out your paddles, sit on the edge of the boat, and paddle gently." The men obeyed. The captain's voice dropped to a whisper. His back was toward them, and he made signs with one free hand. Wilbur looked out over the water from his seat on the edge. About sixty yards ahead, just under the surface, he could see a round, greenish shape like a patch of floating seaweed.
+
+"Gently on the right," whispered the captain under his elbow. "Go ahead on the left. Gently, all of you. Steady, steady."
+
+It began to feel like an exciting little play in the middle of the ocean. Wilbur was excited in spite of himself. He even had time to think that this life was not so bad after all. It was as much fun as hunting deer. The dory moved forward inch by inch. Kitchell's whisper was so weak that they could hardly hear it: "Steady, all of you. Steady. Stead--"
+
+He suddenly threw himself forward with the gaff and shouted aloud: "I've got him! Grab his back flippers, you fools! Grab them quick, and don't let go! Have you got him there, Charlie? If he gets away, you swine, I'll cut you open with the gaff! Pull now, pull! There, there, so. Keep away from his jaws. Strike me, he's a big one! I thought he was going to get away. He saw me just as I swung the gaff, and he pulled his head down."
+
+Over the side and roughly into the boat fell the great green turtle, scratching, beating about and blowing like a steam engine. His wet green shell was three feet across. The hook of the gaff was stuck firmly in his body, just under the front flipper. His head and neck came out from under the shell like a snake, but they were as wrinkled as an old man's. He waved his head around, and his jaws snapped. Kitchell pushed him away with a paddle. The turtle stretched out his neck, caught the piece of wood in his jaws, and bit it in two at once.
+
+"I told you so! I told you to keep away from his mouth. What if that had been your leg, eh? Hello, what's that?"
+
+A long shout came faintly across the water from the schooner. Kitchell stood up in the dory and shaded his eyes with his hat.
+
+"What's the matter with them now?" he murmured, uneasy like any captain who is away from his ship. "I should have left Charlie on board, or you, son. Who's doing that yelling? I can't see."
+
+"Up in the crow's nest," exclaimed Wilbur. "It's Jim. See, he's waving his arms."
+
+"Well, what's he waving his damn fool arms for?" growled Kitchell. He was angry because something was happening that he did not understand.
+
+"There, he's shouting again. Listen. I can't make out what he's yelling."
+
+"He'll yell in a different way when I get hold of him. I'll twist that fool's head until he has to walk backward to see where he's going. What's he waving his arms for? Why's he yelling like a damn crazy bird? What's he saying, Charlie?"
+
+"Jim's calling out a lot, but I can't tell. Maybe he's saying, come back quickly."
+
+"We'll see. Oars out, men, and row! Now, son, put a little of that Yale strength into it."
+
+In the crow's nest Jim still yelled and waved like a madman, while the dory went quickly back toward the schooner. Kitchell was wild with anger.
+
+"Oh," he murmured softly through his closed teeth, "just let me get my two hands on you once, you screaming yellow bird, and believe me, you'll dance. Shut up!" he roared. "Shut up, you crazy bird! Aren't we coming as fast as we can?"
+
+The dory bumped against the schooner's side, and the captain was over the rail in a flash. The men were all in the bow, looking and pointing to the west. Jim slid down the rope steps, bursting with his news. Before his feet had touched the deck, Kitchell kicked him back up into the ropes, swearing furiously.

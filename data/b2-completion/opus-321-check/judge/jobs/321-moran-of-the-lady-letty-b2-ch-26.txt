@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Vi. A Sea Mystery (4/4)
+
+TEXT:
+Suddenly Wilbur raised his voice in a great shout:
+
+“Boat ahoy!”
+
+There was no answer; the noise of oars grew fainter. Moran came running out of her cabin, pulling on her coat as she ran.
+
+“What is it—what is it?”
+
+“A boat, I think, right off the schooner here. Hark—there—did you hear the oars?”
+
+“You’re right; call the crew, get the small boat over, we’ll follow that boat. Hello, forward there, Charlie, all hands, get up!”
+
+Then Wilbur and Moran found themselves looking into each other’s eyes. At once something—perhaps the unusual silence of the schooner—told them there would be no answer. The two ran forward: Moran swung herself into the front hatch, and without using the ladder dropped to the deck below. In an instant her voice came up the hatch:
+
+“The bunks are empty—they’re gone—they’ve abandoned us.” She came up the ladder again.
+
+“Look,” said Wilbur, as she reached the deck. “The small boat is gone; they’ve taken it. It was our only boat; we can’t get ashore.”
+
+“Cowardly, superstitious rats, I should have expected this. They would rather be cut to pieces than stay longer on board this boat—they and their Feng shui.”
+
+When morning came the deserters could be seen camped on the shore, near the small boat pulled up on the beach. What they intended to do could not be guessed. Full of all kinds of nameless Eastern superstitions, it was clear that the Chinamen preferred any risk of fortune to remaining longer on the schooner.
+
+“Well, can we get along without them?” said Wilbur. “Can we two sail the schooner back to port ourselves?”
+
+“We’ll try it, anyway, mate,” said Moran; “we might get her into San Diego, anyhow.”
+
+The Chinamen had left plenty of food on board, and Moran cooked breakfast. Fortunately, by eight o’clock a very light westerly breeze came up. Moran and Wilbur untied the ropes that held the sails and set the front and main sails.
+
+Wilbur was busy at the posts at the front of the ship, preparing to cast loose from the seaweed, and Moran had taken her place at the wheel, when suddenly she exclaimed:
+
+“Sail ho!—and in God’s name what kind of a sail do you call it?”
+
+In fact a strange-looking ship had just appeared at the entrance of Magdalena Bay.

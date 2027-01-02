@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Xii. New Conditions (1/4)
+
+TEXT:
+The winter season at the Hotel del Coronado had been unusually lively that year, and the young lady who wrote the society news in diary form for one of the San Francisco weekly papers had written at great length about the hotel's "unbroken succession of festivities." She had also noted that "prominent among the newest arrivals" had been Mr. Nat Ridgeway, of San Francisco, who had brought down from the city, aboard his elegant and richly fitted yacht Petrel, a cheerful party made up largely of the season's debutantes. Among those mentioned in that group was Miss Josie Herrick, whose lavender coming-out tea at the beginning of the season was still a subject of talk among the gossips—and all the rest of it.
+
+The Petrel had been in the harbor only a few days, and on this evening a dance was given at the hotel in honor of her arrival. It was to be a cotillon, and Nat Ridgeway was going to lead it with Josie Herrick. There had been a coaching party to Tia Juana that day, and Miss Herrick had returned to the hotel only in time to dress. By half past nine she came out from the process—which had involved her mother, her younger sister, her maid, and one of the hotel chambermaids—a dainty, tightly corseted little figure, all tulle, white satin, and high-piled hair. She carried Marechal Niel roses, ordered by wire from Monterey. And about an hour later, when Ridgeway gave the nod to the waiting musicians and swung her off to the beat of a two-step, there was not a more graceful little figure on the floor of the wonderful round ballroom of the Coronado Hotel.
+
+The cotillon was a great success. The ensigns and younger officers of the monitor—at that time anchored off the hotel—attended in uniform. And enough of the members of what was known in San Francisco as the "dancing set" were present to give the affair the necessary spirit. Even Jerry Haight, who belonged more clearly to the "country-club set," and who had spent the early part of that winter shooting elk in Oregon, was among the "rovers," who grouped themselves about the drafty doorways and tried to look unconcerned each time Ridgeway gave the signal for a "break."
+
+The figures had gone around the hall once. The "first set" was out again, and as Ridgeway guided Miss Herrick past the "rovers" she looked over the line of white shirt fronts, searching for Jerry Haight.
+
+"Do you see Mr. Haight?" she asked Ridgeway. "I wanted to choose him for this break. I owe him two already, and he'll never forgive me if I overlook him now."
+
+Jerry Haight had gone to the hotel office for a few moments' rest and a cigarette, and was nowhere in sight. But when the set broke, and Miss Herrick, giving up hope of Jerry, had started out to choose one of the younger ensigns, she suddenly bumped against him as he pushed his way eagerly across the floor toward the musicians' platform.
+
+"Oh!" she cried, "Mr. Haight, you've missed your chance—I've been looking for you."
+
+But Jerry did not hear. He seemed very excited. He crossed the floor, almost running, and went up on the platform where the musicians were wandering softly through the turns of "La Paloma," and brought them to a sudden silence.
+
+"Here, I say, Haight!" exclaimed Ridgeway, who was nearby, "you can't break up my figure like that."
+
+"Give me a call there on the bugle," said Haight quickly to the cornet player. "Anything to make them keep quiet a moment."
+
+The cornet player sounded a couple of notes, and the cotillon paused in the very act of the break. The shuffling of feet grew still, and the conversation stopped. A diamond brooch had been found, no doubt, or some supper announcement was to be made. But Jerry Haight, with a great sweep of his arm, the forgotten cigarette between his fingers, shouted out breathlessly:
+
+"Ross Wilbur is out in the office of the hotel!"
+
+There was a moment's silence, and then a great shout. Wilbur found! Ross Wilbur come back from the dead! Ross Wilbur, hunted for and followed without success from Buenos Ayres in the south to the Aleutian Islands in the north. Ross Wilbur, the puzzle of every detective office on the coast, the subject of a thousand theories, whose name had appeared in the headlines of every newspaper west of the Mississippi. Ross Wilbur, seen at a fashionable tea and at his club one afternoon, then suddenly wiped out from the world of men, swallowed up by the unknown, with not so much as a button left behind. Ross Wilbur the suicide, Ross Wilbur the murdered man, Ross Wilbur the victim of a band of kidnappers, the hero of some dreadful story that was never to be told, the mystery, the legend—look, he was there! Back from the unknown, dropped from the clouds, thrown up again from the depths of the earth—a true god from the machine who in a single instant was to untangle all the unexplained complications of those past winter months.

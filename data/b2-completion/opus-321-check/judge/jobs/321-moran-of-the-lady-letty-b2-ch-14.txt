@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Iv. Moran (1/9)
+
+TEXT:
+Meanwhile Charlie had brought the Bertha Millner close enough to hail the bark, and had stopped her there. Kitchell ordered Wilbur to return to the schooner and bring over a couple of axes.
+
+"We'll have to knock holes all through the cabin house, and break in the skylights, and let the gas escape before we can do anything. Take the kid over and give him whiskey; then come back and help."
+
+Wilbur had a good deal of trouble getting into the small boat from the deck of the rolling abandoned ship with his dazed and almost helpless charge. Even as he slid down the rope into the little boat and helped the girl to follow, he saw two dull brownish-green shadows moving just under the water, not ten feet away, and he knew that he was being quietly watched. The Chinese sailors at the oars, with that unusual lack of curiosity that marked them, did not look a second time at the survivor of the Lady Letty's disaster. To them she was clearly only an ordinary sailor. However, Wilbur examined her with great interest as she sat in the stern of the boat, sullen, half defiant, half confused, and unable to speak.
+
+She was not pretty. She was too tall for that—quite as tall as Wilbur himself—and her bones were too large. Her face was red, and there was a cold blue light in her eyes. Her eyelashes and eyebrows, and the almost invisible fine hair at the edge of her cheek when she turned against the light, were blond almost to whiteness. What beauty she had was of the fine, hardy Northern type. Her hands were red and hard, and even under the coarse sleeve of the oilskin coat one could guess that her arms were large and powerful. She was rough, no doubt, in mind as well as in body, but her roughness, so Wilbur guessed, would prove to be the roughness of a primitive character rather than of a ruined one.
+
+One thing he saw clearly during the few moments of the small boat's trip between the bark and the schooner: the fact that his charge was a woman must be kept from Captain Kitchell. Wilbur knew his man by now. It could be done. Kitchell and he would take the Lady Letty into the nearest port as soon as possible. The deception would have to last only a day or two.
+
+He left the girl on board the schooner and returned to the abandoned ship with the axes. He found Kitchell on the cabin house, just back from a quick look around the prize.
+
+"She's a beauty," shouted the Captain, as Wilbur came aboard. "I've been having a look around. She's brand-new. See the date on the top of the capstan? Christiania is her home port—she was built there. But it's her papers I'm after. Then we'll know where we stand. How's the kid?"
+
+"She's all right," answered Wilbur, before he could collect his thoughts. But the Captain thought he meant the Bertha.
+
+"I mean the kid we found in the wheel-box. He doesn't count in our salvage. The bark has been abandoned as plain as paint. If I thought he stood in our way," and Kitchell's jaw stuck out, "I'd shut him in the cabin with the old man for a while, until he died. Now then, son, the first thing to do is to chop openings in this cabin house."
+
+"Wait—we can do better than that," said Wilbur, holding back Kitchell's impatient anger. "Slide the big skylight off. It's loose already."
+
+A couple of the schooner's crew were ordered aboard the Lady Letty, and the skylight was removed. At first the rush of gas was terrible, but little by little it grew less, and at the end of half an hour Kitchell could wait no longer.
+
+"Come on!" he cried, catching up an axe. "To hell with the difference." All the man's instincts for plunder were awake and shouting. He had become like a wolf that smells its prey—like a hyena nosing around a dead body.
+
+"Lord!" he gasped, "to think that everything we see, everything we find, is ours!"
+
+Wilbur himself was not far behind him in eagerness. Somewhere deep in the heart of every Anglo-Saxon lies the hunting instinct of his Viking ancestors—an instinct that a thousand years of respectable life and paying taxes have not quite succeeded in removing.
+
+A flight of six steps, bound with brass and marked with the double L of the bark's monogram, led them down into a kind of entrance hall. From that hall a door opened directly into the main cabin. They entered.

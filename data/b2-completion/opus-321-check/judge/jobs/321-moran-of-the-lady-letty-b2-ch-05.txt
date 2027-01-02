@@ -1,0 +1,67 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Ii. A Nautical Education. (1/4)
+
+TEXT:
+In the next few moments, while the little vessel was being got under way, and while the Ridgeways' Petrel gleamed off into the blue distance, Wilbur made certain observations.
+
+The name of the boat on which he found himself was the Bertha Millner. She was a two-mast, 28-ton keel schooner, 40 feet long, carrying a large spread of sail—mainsail, foresail, jib, flying jib, two topsails, and a staysail. She was very dirty and smelled terribly of some kind of rancid oil. Her crew were Chinese; there was no mate. But the cook—himself a Chinese man—who appeared from time to time at the door of the kitchen, a potato masher in his hand, seemed to have some sort of authority over the sailors. He acted in a way as a go-between for the captain and the crew, sometimes interpreting the captain's orders, and occasionally giving one of his own.
+
+Wilbur heard the captain address him as Charlie. He spoke broken English fairly well. Of the rest of the crew—the five Chinese sailors—Wilbur could make nothing. They never spoke, neither to Captain Kitchell, to Charlie, nor to each other; and for all the notice they took of Wilbur he might easily have been a sack of sand. Wilbur felt that his arrival on the Bertha Millner was, by its very nature, an extraordinary event; but the complete indifference of these brown-suited men, the blankness of their flat, heavy faces, the dullness of their slanting, fishlike eyes that never met his own or even wandered in his direction, was strange and disturbing. In what strange venture was he now to be involved? Toward what unknown danger was this new current carrying him, this current that had so suddenly snatched him from the solid ground of his accustomed life?
+
+He told himself grimly that he was to have a free cruise up the bay, perhaps as far as Alviso; perhaps the Bertha Millner would even make the circuit of the bay before returning to San Francisco. He might be gone a week. Wilbur could already see the large headlines of the daily papers the next morning, reporting the disappearance of "One of Society's Most Popular Members."
+
+"That's well, your throat halyards. Here, Lily of the Valley, give a couple of pulls on your peak halyard rope."
+
+Wilbur stared at the captain helplessly.
+
+"You don't understand, hey?" inquired Charlie from the kitchen. "Pull this rope, understand?"
+
+Wilbur tugged at the rope the cook indicated.
+
+"That's well, your peak halyard rope," chanted Captain Kitchell.
+
+Wilbur made the rope fast. The mainsail was set, and hung slapping and flapping in the wind. Next the foresail was set in much the same manner, and Wilbur was ordered to "go out on the jib boom and untie the ropes that hold the jib." He went out as best he could and untied the ropes—he knew barely enough of yachting to understand an order here and there—and by the time he was back on the forward deck the Chinese sailors were at the jib rope and hoisting away.
+
+"That's well, your jib ropes."
+
+The Bertha Millner turned and swung to the wind, pulling at her anchor.
+
+"Man your windlass."
+
+Wilbur and the crew jumped once more to the brakes.
+
+"Brake down, heave your anchor up to the bow."
+
+The anchor chain, already tight, shook and then rattled through the holes in the bow as the sailors rose and fell at the brakes. The anchor came up, dripping gray mud. A northwest wind filled the schooner's sails, and a strong outgoing tide caught her underneath.
+
+"We're off," muttered Wilbur, as the Bertha Millner leaned to the first gust.
+
+But evidently the schooner was not bound up the bay.
+
+"Must be Vallejo or Benicia, then," guessed Wilbur, as the sails grew tighter and the water rippled ever louder under the schooner's bow. "Maybe they're going after hay or wheat."
+
+The schooner was sailing in a zigzag, headed directly for Meiggs's Wharf. She came in closer and closer, so close that Wilbur could hear the talk of the fishermen sitting on the wooden edges of the wharf. He had just made up his mind that they were going to land there, when—
+
+"Stand by to turn," came the harsh bark of the captain, who had taken the wheel. The sails slapped furiously as the schooner came about. Then the Bertha Millner caught the wind again and leaned over quietly and contentedly to her work. The next turn brought the schooner close under Alcatraz. The sea became heavier, the breeze grew stiff and smelled of the open ocean. Out beyond them to the west opened the Golden Gate, a bleak view of gray-green water roughened with whitecaps.
+
+"Stand by to turn."
+
+Once again, as the rudder went hard over, the Bertha Millner fretted and danced and shook her sails, calling impatiently for the wind, complaining at its absence like a child robbed of a toy. Then again she caught the northwest wind in her tight sails and settled quietly down on the new course, her bowsprit pointing straight toward the Presidio.
+
+"We'll turn again soon," Wilbur told himself, "and head over toward the Contra Costa shore."

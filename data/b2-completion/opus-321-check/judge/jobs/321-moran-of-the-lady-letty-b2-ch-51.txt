@@ -1,0 +1,85 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Xii. New Conditions (3/4)
+
+TEXT:
+Later on, in Ridgeway's room, Wilbur told his story again in more detail to Ridgeway and Jerry. All but one part of it. He could not make up his mind to speak to them—these society men, clubmen, and city-bred fellows—of Moran. How he was going to order his life from now on—his life, which he felt would be empty of interest without her—he did not know. That was a question for later thought.
+
+"We'll give another cotillon!" exclaimed Ridgeway. "Up in the city—give it for you, Ross, and you'll lead. It'll be the event of the season!"
+
+Wilbur made a sound of contempt. "I've finished with that sort of foolishness," he answered.
+
+"Nonsense. Why, think, we'll have it in your honor. Every fashionable girl in town will come, and you'll be the star of—"
+
+"You don't seem to understand!" cried Wilbur impatiently. "Do you think there's any fun in that for me now? Why, man, I've fought—fought with a naked dagger, fought with a Chinese sailor who snapped at me like an ape—and you talk to me of dancing and parties and dance favors! It wouldn't do some of you people a bit of harm if you were kidnapped and forced onto a ship yourselves. That sort of life, if it doesn't do anything else, knocks a big piece of seriousness into you. You fellows make me sick," he went on strongly. "As though there wasn't anything else to do but lead cotillons and invent new figures!"
+
+"Well, what do you plan to do?" asked Nat Ridgeway. "Where are you going now—back to Magdalena Bay?"
+
+"No."
+
+"Where, then?"
+
+Wilbur struck the table with his fist.
+
+"Cuba!" he cried. "I've got a fine little schooner out in the bay here, and I've got a hundred thousand dollars' worth of loot aboard her. I've tried beach-combing for a while, and now I'll try illegal fighting for a cause. It may be a crazy idea, but it's better than dancing. I'd rather lead an expedition than a dance, and you can think about that, Nathaniel Ridgeway."
+
+Jerry looked at him as he stood there before them in the filthy, strong-smelling shirt and jeans, the ragged boots, and the mass of hair and tangled beard, and remembered the Wilbur he used to know—the Wilbur of the carefully creased trousers, the satin scarves, and fancy waistcoats.
+
+"You're a different sort of man than when you went away, Ross," said Jerry.
+
+"Right you are," answered Wilbur.
+
+"But I will risk a prophecy," continued Jerry, looking keenly at him.
+
+"Ross, you are a born-and-bred city man. It's in your blood and in your bones. I'll give you three years for this new idea of yours to wear itself out. You think just now you're going to spend the rest of your life as an amateur pirate. In three years, at the most, you'll be using your 'loot,' as you call it, or the interest on it, to pay your taxes and your tailor, your church seat and your club dues, and you'll be what the biographers call 'a respectable member of the community.'"
+
+"Did you ever kill a man, Jerry?" asked Wilbur. "No? Well, you kill one some day—kill him in a fair fight, give and take—and see how it makes you feel, and what effect it has on you, and then come back and talk to me."
+
+It was long after midnight. Wilbur rose.
+
+"We'll ring for a boy," said Ridgeway, "and get you a room. I can fit you out with enough clothes in the morning."
+
+Wilbur stared in some surprise, and then said:
+
+"Why, I've got the schooner to look after. I can't leave those Chinese sailors alone all night."
+
+"You don't mean to say you're going on board at this time in the morning?"
+
+"Of course!"
+
+"Why—but—but you'll catch your death of cold."
+
+Wilbur stared at Ridgeway, then nodded helplessly, and, scratching his head, said, half aloud:
+
+"No, what's the use? I can't make them understand. Good night. I'll see you in the morning."
+
+"We'll all come out and visit you on your yacht," Ridgeway called after him, but Wilbur did not hear.
+
+When Wilbur whistled, Jim came in with the small boat and took him out to the schooner. Moran met him as he came over the side.
+
+"I took the watch myself tonight and let the boy go to bed," she said. "How is it ashore, mate?"
+
+"We've come back to the world of little things, Moran," said Wilbur. "But we'll leave here in the morning and get back to the places where things are real."
+
+"And that's good news, mate."
+
+"Let's get up here on the quarterdeck," added Wilbur. "I've something to propose to you."
+
+Moran laid an arm across his shoulder, and the two walked toward the back of the ship. For half an hour Wilbur talked to her earnestly about his new idea of illegal fighting for a cause. And as he told her of the war he grew more excited about the subject, his face glowing, his eyes shining. Suddenly, however, he broke off.
+
+"But no!" he exclaimed. "You don't understand, Moran. How can you—you're foreign-born. It's no affair of yours!"

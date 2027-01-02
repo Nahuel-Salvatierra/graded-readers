@@ -11,7 +11,7 @@
     "targetLevel": "b2",
     "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 2,
+    "passesUsed": 1,
     "sentenceNotes": [
       {
         "index": 0,
@@ -23,122 +23,71 @@
       },
       {
         "index": 2,
-        "ok": true
+        "ok": false,
+        "issue": "'Custom House regulation' is specialised.",
+        "quote": "it's a Custom House regulation that no Chinese sailor can take a boat",
+        "rewriteHint": "there is a government rule that no Chinese sailor can take a boat"
       },
       {
         "index": 3,
-        "ok": true
+        "ok": false,
+        "issue": "'knockout drop' is slang.",
+        "quote": "put a knockout drop into your Manhattan cocktail",
+        "rewriteHint": "put a sleeping drug into your drink"
       },
       {
         "index": 4,
-        "ok": true
+        "ok": false,
+        "issue": "Long list comes before the verb, so the structure is hard.",
+        "quote": "a chest or two, and a bright picture cut from the advertisement of a ballet—that was",
+        "rewriteHint": "Say first that the room had very little furniture, then list it."
       },
       {
         "index": 5,
-        "ok": true
+        "ok": false,
+        "issue": "Long sentence with embedded clause about the drug.",
+        "quote": "a metal pin on which some brown and sticky stuff boiled and hissed",
+        "rewriteHint": "Split it: Charlie held a metal pin over a lamp. On it, something brown and sticky was boiling."
       },
       {
         "index": 6,
-        "ok": true
+        "ok": false,
+        "issue": "'blissful contentment' is advanced.",
+        "quote": "a long breath of almost blissful contentment",
+        "rewriteHint": "a long, very happy sigh"
       },
       {
         "index": 7,
-        "ok": true
+        "ok": false,
+        "issue": "Very long sentence with 'now to... and now to' structure.",
+        "quote": "while his glance wandered now to the dirty cabin",
+        "rewriteHint": "Split it: He looked around the dirty cabin and at Charlie. Then he looked at the card in his hand."
       },
       {
         "index": 8,
         "ok": true
-      },
-      {
-        "index": 9,
-        "ok": true
-      },
-      {
-        "index": 10,
-        "ok": true
-      },
-      {
-        "index": 11,
-        "ok": true
-      },
-      {
-        "index": 12,
-        "ok": true
-      },
-      {
-        "index": 13,
-        "ok": true
-      },
-      {
-        "index": 14,
-        "ok": true
-      },
-      {
-        "index": 15,
-        "ok": true
-      },
-      {
-        "index": 16,
-        "ok": true
-      },
-      {
-        "index": 17,
-        "ok": true
-      },
-      {
-        "index": 18,
-        "ok": true
-      },
-      {
-        "index": 19,
-        "ok": true
-      },
-      {
-        "index": 20,
-        "ok": true
-      },
-      {
-        "index": 21,
-        "ok": true
-      },
-      {
-        "index": 22,
-        "ok": true
-      },
-      {
-        "index": 23,
-        "ok": true
-      },
-      {
-        "index": 24,
-        "ok": true
       }
     ],
     "mustKeep": [
-      "Wilbur",
-      "Kitchell",
-      "Charlie",
-      "the Bertha Millner",
-      "the Six Chinese Companies of Chinatown in San Francisco",
-      "the shark-liver oil business disguised as cod-liver oil",
-      "the Custom House regulation about Chinese sailors",
-      "Jim drugging Wilbur's Manhattan cocktail",
-      "Wilbur's kidnapping",
-      "the cabin description",
-      "the opium-smoking scene",
-      "the calling card with 'First waltz—Jo.'"
+      "Wilbur demands an explanation",
+      "The ship belongs to one of the Six Chinese Companies; Charlie is a shareholder",
+      "They fish for sharks off Cape San Lucas and sell the liver oil as cod-liver oil",
+      "Kitchell is needed because of a Custom House rule",
+      "Jim drugged Wilbur's Manhattan cocktail: he was kidnapped",
+      "Wilbur's bunk in the cabin with Kitchell and Charlie",
+      "Charlie smokes a drug pipe and falls nearly unconscious",
+      "It is nine o'clock",
+      "Wilbur looks at his card reading 'First waltz—Jo.'"
     ],
     "doNot": [
-      "do not lengthen sentences that are already clear",
-      "no idioms or slang beyond what is needed",
-      "no poetic metaphors",
-      "do not change the plot order",
-      "do not add new characters or events",
-      "keep dialogue natural and direct"
+      "Do not lengthen OK sentences",
+      "Do not remove the final card and 'First waltz—Jo.'",
+      "Do not add new idioms or metaphors",
+      "Do not change plot facts"
     ],
-    "summary": "The text is largely appropriate for B2: vocabulary is mostly accessible, sentences are varied but manageable, and the plot is clear. A few sentences are long or contain slightly advanced/archaic phrasing (e.g., 'made out', 'sunk back', 'sprawled', 'blissful contentment', 'hacked wooden table') that could be simplified for smoother B2 reading. Leave the dialogue and plot beats intact; only lightly simplify the densest descriptive sentences.",
-    "checkedAt": "2027-01-02T02:00:41.872Z",
-    "judgeModel": "deepseek-chat",
+    "summary": "This text is largely suitable for B2: dialogue and events are clear. Only a few points are harder: the Custom House regulation, the long cabin description, the drug-smoking sentence and the long final sentence. Adjust just those and leave everything else as it is.",
+    "checkedAt": "2027-01-02T04:01:49.702Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

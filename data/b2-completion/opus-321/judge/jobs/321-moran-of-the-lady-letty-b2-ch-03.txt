@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Introduction (3/4)
+
+TEXT:
+"What did you say?" he asked, speaking each word very slowly and carefully. Then he noticed that he and his companion were no longer in the bar, but in a little room behind it. He felt as if he had become two people. One Ross Wilbur could not make his hands go where he wanted them. He said one word when he thought another, and his legs felt as heavy as lead below the knee. The other Ross Wilbur was awake and perfectly clear-headed. This one stood to one side and watched the first make a fool of himself. He had no power to help him, and did not even want to.
+
+This second Wilbur heard the man in the shining sweater say:
+
+"Well, I think you're drunk, old man. Wait a bit and we'll have some fun."
+
+"Can't have got... return... exceptionally... and the round table... pull out hairs with two clam shells," said the first Wilbur, who was too confused to make sense. The clear-headed Wilbur said to himself, "You're not drunk, Ross Wilbur, that's certain. What could they have put in your cocktail?"
+
+The man in the shining sweater stamped twice on the floor. A trap-door, a door in the floor, suddenly opened under Wilbur's feet. The clear-headed part of him saw water below. His elbow hit the floor as he went down, and he fell feet first into a rowing boat. He had time to notice two men at the oars. Between the wooden posts that held up the house, he also saw the bay and, for a moment, the Contra Costa shore. He was not at all surprised at what had happened. He decided that it would be a good idea to lie down in the boat and go to sleep.
+
+Suddenly his mind began to clear, though he could not tell how long he had been in the boat. He quickly understood what was around him. He saw the blue waters of the bay. He was standing on the deck of a schooner, a sailing ship with two or more masts, and the rowing boat was beside it. An enormous man with a big, round, red face was arguing with his friend in the sweater, which no longer shone.
+
+"What do you call this?" shouted the red-faced man. "I want trained sailors. I can't work this boat with dancing teachers, can I? We don't exactly hold dances on my deck. If we aren't careful, we'll step on this thing and break it. It shouldn't be allowed out without its mother."
+
+"Nonsense!" shouted the man in the brown sweater. "I tell you he's one of the best sailors in the harbor. If he isn't, we'll give back the money. Come on, Captain Kitchell. Too many people saw us getting away as it was, and we don't usually do this work in the daytime. Will you sign or not? Here's the advance note for his pay. I must get out of sight, or the patrol boat will be after me."
+
+"I'll sign this once," the other man said angrily, and he wrote his name on the note. "But if this useless fellow isn't as good as you say, he'll come back as cargo. And when we come back, I'll visit my dear friend Jim and give him a really nice time. You can be sure of that, Billy Trim."
+
+The man in the brown sweater put the note in his pocket, climbed down into the boat and rowed off.
+
+Wilbur stood in the middle of the schooner, which was anchored well away from Fisherman's Wharf. Near the front, a Chinese man in brown work clothes was mixing paint. Wilbur realized that he was still wearing his high hat and long coat. But his stick was gone, and one gray glove was torn open as far as the button. The enormous red-faced man stood in front of him. There was a strong smell of old fat or oil. Over by Alcatraz, a ferry-boat blew its whistle as it came in to land.
+
+By now Wilbur could think clearly and control himself, but he still did not understand the situation.
+
+"Get to the front of the ship," ordered the big man.
+
+Wilbur stood up straight, angry at once. "Look here," he began, "what's the meaning of this? I know I've been drugged and badly treated. I demand to be put ashore. Do you understand that?"
+
+"Angel child," said the big man in a false, tearful voice. "Oh, you lily of the valley, you bright morning star. I'm really sorry that your servant can't come along, but we'll put your piano in the storeroom. It truly hurts me to see you put your lily-white feet on this rough, dirty deck. We'll have a fine carpet down by tomorrow, my dear. Yah!" he suddenly shouted, as his anger broke out. "Get to the front, do you hear! I'm captain of this old tub, and that's all you need to know for a long time. I usually tell a man that only once, but I'll make an exception because I love you so much, angel child. Now then, move!"
+
+Wilbur did not move. He was completely puzzled. Nothing in his life had prepared him for this situation.
+
+"Look here," he began, "I..."

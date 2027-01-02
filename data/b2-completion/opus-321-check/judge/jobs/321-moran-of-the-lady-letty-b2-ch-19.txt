@@ -1,0 +1,71 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Iv. Moran (6/9)
+
+TEXT:
+"Shanghaied? You? Now, that is really good. And what are you going to do now?"
+
+"What are you going to do?"
+
+"Signal the first home-bound vessel and be taken into Frisco. I've my insurance to collect (Wilbur had given her the Letty's papers) and the disaster to report."
+
+"Well, I'm not keen on shark hunting myself," said Wilbur. But Moran showed no interest in his plans.
+
+However, they soon found that they were not going to be allowed to signal. At noon the same day the schooner sighted a steamship's smoke on the horizon, and began to come up with her rapidly. Moran immediately tied on the flag, upside down, and ran it up to the peak as a distress signal.
+
+Charlie, who was at the wheel, spoke a sentence in Chinese, and one of the crew drew his knife across the ropes and brought the distress signal down to the deck. Moran turned on Charlie with an oath, her brows knitted.
+
+"No! No!" sang Charlie, closing his eyes and wagging his head. "No! Too much lost time; no can stop. You come down to the cabin. You and the second boss (this was Wilbur) have a talk."
+
+The odd group gathered around Kitchell's table—the clubman, the half-masculine girl in men's clothes, and the Chinaman. The meeting was an angry one. Wilbur and Moran insisted that they be put aboard the steamship. Charlie refused with calm stubbornness.
+
+"I had a talk with the China boys last night. The China boys are very afraid. They cannot stop for the steamship. They are very afraid of too much talk. No stop. Go fish now. Go fish quickly. Lost a lot of time. Go fish. I do not know how to sail the boat. The China boys do not know how to sail the boat. I think you know (and he pointed to Moran). I think you know this bay very well. The second boss does not know how to sail the boat, but he knows many other things."
+
+"And we're to stay on board your old tub and navigate her for you?" shouted Moran, her face blazing.
+
+Charlie nodded pleasantly. "I think yes."
+
+"And when we get back to port," exclaimed Wilbur, "you think, perhaps, I—we—won't make it interesting for you?"
+
+Charlie smiled.
+
+"I think the Six Company is very rich."
+
+"Well, get along," ordered Moran, as though the schooner were her property, "and we'll talk it over."
+
+"The China boys like you very much," said Charlie to Moran, as he went out. "You know how to sail the boat all right. They want you for captain. But," he added, suddenly dropping his pleasant calm as though he wore a mask, and for an instant allowing the wicked, dangerous Cantonese to come to the surface, "the China boys do not like funny business, understand?" Then with the smile of a clever diplomat he disappeared.
+
+Moran and Wilbur were helpless for the present. They were only two against seven Chinamen. They must stay on board, if the Chinese crew wished it; and if they were to stay, it was a matter of their own personal safety that the Bertha Millner should be properly navigated.
+
+"I'll captain her," concluded Moran, sullenly, at the end of their talk. "You must act as mate, Mr. Wilbur. And don't get any mistaken idea into your head that, because I'm a young girl and alone, you are going to run things your way. I don't like funny business any better than Charlie."
+
+"Look here," said Wilbur, complaining, "don't think I'm altogether a villain. I think you're a ripping fine girl. You're different from any kind of girl I ever met, of course, but you, by jingo, you're—you're splendid. There in the squall last evening, when you stood at the wheel, with your hair—"
+
+"Oh, drop that!" said the girl, contemptuously, and went up on deck. Wilbur followed, scratching an ear.
+
+Charlie was called aft and their decision announced. Moran would navigate the Bertha Millner, and she and Wilbur would take turns on watch. Charlie promised that he would answer for the obedience of the men.
+
+Their first concern now was to set their course for Magdalena Bay. Moran and Wilbur looked over Kitchell's charts and logbook, but the girl threw them aside with contempt.
+
+"He's been sailing by dead reckoning, guessing the position from speed and direction, and his navigation is nonsense. Why, a cabin boy would know better. And, to end with, the chronometer has run down. I'll have to get Greenwich time by taking the height of a star tonight, and figure out our longitude. Did you bring off our sextant?"
+
+Wilbur shook his head. "Only the papers," he said.
+
+"There's only an old black quadrant here," said Moran, "but it will have to do."
+
+That night, lying flat on her back on the deck with a quadrant to her eye, she measured a star and brought it down to the horizon, and sat up under the smoking lamp in the cabin nearly the whole night, calculating and calculating until she had filled the four sides of the log slate with her figures. However, by daylight she had obtained the correct Greenwich time and worked out the schooner's longitude.

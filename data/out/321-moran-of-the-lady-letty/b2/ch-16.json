@@ -18,17 +18,23 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 82,
+    "approvalPct": 73,
     "verdict": "pass",
-    "passesUsed": 2,
+    "passesUsed": 1,
     "sentenceNotes": [
       {
         "index": 0,
-        "ok": true
+        "ok": false,
+        "issue": "'No heirs to put in a claim' with fragment and 'so help me'.",
+        "quote": "here's the will, so help me",
+        "rewriteHint": "and here is the will!"
       },
       {
         "index": 1,
-        "ok": true
+        "ok": false,
+        "issue": "Legal phrasing.",
+        "quote": "the confirmation of the wife's death and the clearly stated gift",
+        "rewriteHint": "It showed that the wife was dead and clearly gave the ship to Moran."
       },
       {
         "index": 2,
@@ -36,15 +42,24 @@
       },
       {
         "index": 3,
-        "ok": true
+        "ok": false,
+        "issue": "Inverted structure.",
+        "quote": "Mine she is, and mine she stays",
+        "rewriteHint": "She is mine, and she will stay mine"
       },
       {
         "index": 4,
-        "ok": true
+        "ok": false,
+        "issue": "Long sentence with no main verb.",
+        "quote": "The two inseparable companions, father and daughter, sailors both",
+        "rewriteHint": "He imagined them: a father and daughter, both sailors, always together. The Lady Letty was their dream."
       },
       {
         "index": 5,
-        "ok": true
+        "ok": false,
+        "issue": "Very long list without a main verb.",
+        "quote": "the panic terror of the crew and their desertion of the bark",
+        "rewriteHint": "Split it: The coal became hot. The frightened crew left the ship. Father and daughter tried to bring it in alone."
       },
       {
         "index": 6,
@@ -52,101 +67,55 @@
       },
       {
         "index": 7,
-        "ok": true
+        "ok": false,
+        "issue": "'that would never do' is idiomatic.",
+        "quote": "But on second thought that would never do.",
+        "rewriteHint": "But then he decided that this was a very bad idea."
       },
       {
         "index": 8,
-        "ok": true
+        "ok": false,
+        "issue": "'setting aside the question of' is formal.",
+        "quote": "setting aside the question of Moran's sex",
+        "rewriteHint": "even if Moran were not a woman"
       },
       {
         "index": 9,
-        "ok": true
+        "ok": false,
+        "issue": "'far gone in whiskey' is idiomatic.",
+        "quote": "Kitchell, far gone in whiskey, stood on the cabin house",
+        "rewriteHint": "Kitchell, who was very drunk, stood on the cabin house"
       },
       {
         "index": 10,
-        "ok": true
-      },
-      {
-        "index": 11,
-        "ok": true
-      },
-      {
-        "index": 12,
-        "ok": true
-      },
-      {
-        "index": 13,
-        "ok": true
-      },
-      {
-        "index": 14,
-        "ok": true
-      },
-      {
-        "index": 15,
-        "ok": true
-      },
-      {
-        "index": 16,
-        "ok": true
-      },
-      {
-        "index": 17,
-        "ok": true
-      },
-      {
-        "index": 18,
-        "ok": true
-      },
-      {
-        "index": 19,
-        "ok": true
-      },
-      {
-        "index": 20,
-        "ok": true
-      },
-      {
-        "index": 21,
-        "ok": true
-      },
-      {
-        "index": 22,
-        "ok": true
-      },
-      {
-        "index": 23,
-        "ok": true
-      },
-      {
-        "index": 24,
-        "ok": true
+        "ok": false,
+        "issue": "Nautical command used for a burial.",
+        "quote": "Stand by to let her go.",
+        "rewriteHint": "Get ready to drop the body."
       }
     ],
     "mustKeep": [
-      "Kitchell",
-      "Wilbur",
-      "Moran",
-      "Captain Sternersen",
-      "the will",
-      "the Lady Letty",
-      "the photograph",
-      "the burial at sea",
-      "Kitchell throwing the will overboard",
-      "Wilbur's realization that Moran is the heir",
-      "Kitchell's drunkenness"
+      "Photograph of S. Moran Sternersen, died 1867",
+      "The will leaves the Lady Letty to daughter Moran",
+      "Kitchell throws the will into the sea",
+      "Wilbur realises the survivor is Moran, the heir",
+      "So the bark was not abandoned and no salvage is due",
+      "Wilbur decides Kitchell must not learn the truth",
+      "Kitchell hides the papers and drinks heavily",
+      "'Kitchell, Wilbur and Company, beach-combers'",
+      "Captain Sternersen's body is wrapped in sail cloth with the distress flags for burial",
+      "Moran is not in sight",
+      "Kitchell suddenly changes"
     ],
     "doNot": [
-      "do not lengthen sentences that are already clear",
-      "do not add new plot details",
-      "do not remove character names",
-      "do not change the order of events",
-      "avoid idioms and complex metaphors",
-      "keep dialogue natural but simple"
+      "Do not lengthen OK sentences",
+      "Do not change names or legal facts of the will",
+      "Do not add new idioms",
+      "Do not change the order of events"
     ],
-    "summary": "The text is generally suitable for B2 readers, with clear narrative and manageable vocabulary. A few sentences are slightly complex or contain minor ambiguities (e.g., 'the heating of the coal', 'the situation arranged itself in his imagination', 'the habits of his ordinary life returned'). These can be simplified or clarified without changing the plot. Leave most sentences as they are; do not lengthen or over-explain already clear passages.",
-    "checkedAt": "2027-01-02T02:01:00.226Z",
-    "judgeModel": "deepseek-chat",
+    "summary": "The plot and most sentences are clear for B2. Difficulties are a few legal and formal phrases, verbless or inverted sentences, sailor oaths and some long reflective sentences about Wilbur's dilemma. Simplify those and leave the rest alone.",
+    "checkedAt": "2027-01-02T04:01:49.715Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

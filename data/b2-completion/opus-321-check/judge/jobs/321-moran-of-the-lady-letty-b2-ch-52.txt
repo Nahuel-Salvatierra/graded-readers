@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Xii. New Conditions (4/4)
+
+TEXT:
+"Mate! Mate!" cried Moran, her hands on his shoulders. "It is you who don't understand—don't understand me. Don't you know—can't you see? Your people are my people now. I'm happy only in your happiness. You were right—the best happiness is the happiness one shares. And your sorrows belong to me, just as I belong to you, dear. Your enemies are mine, and your quarrels are my quarrels." She drew his head quickly toward her and kissed him.
+
+In the morning the two had made up their minds to a certain vague plan of action. To get away—anywhere—was their one aim. Moran was by nature unfit for civilization, and the love of adventure and the desire for action had suddenly come alive in Wilbur's blood and could not be resisted. They would go up to San Francisco, sell their "loot," prepare the "Bertha Millner" as a filibuster ship, and put to sea again. They had discussed whether it was wise to sail around Cape Horn in so small a ship as the "Bertha Millner," but Moran had settled that at once.
+
+"I've got to know her pretty well," she told Wilbur. "She's as sound as a nut. Only let's get away from this place."
+
+But toward ten o'clock on the morning after their arrival off Coronado, and just as they were preparing to leave, Hoang touched Wilbur's elbow.
+
+"See that little steam-boat; it come quickly."
+
+In fact, a little steam-launch was rapidly approaching the schooner. In another moment she was alongside. Jerry, Nat Ridgeway, Josie Herrick, and an elderly woman, whom Wilbur barely knew as Miss Herrick's married sister, were aboard.
+
+"We've come out to see your yacht!" cried Miss Herrick to Wilbur as the launch bumped along the stern of the schooner. "Can we come aboard?" She looked very pretty in her crisp pink blouse, her white duck skirt, and white kid shoes, her sailor hat tilted at a barely noticeable angle. The men were in white flannels and smart yachting suits. "Can we come aboard?" she repeated.
+
+Wilbur gasped and stared. "Good Lord!" he muttered. "Oh, come along," he added, desperately.
+
+The party came over the side.
+
+"Oh, my!" said Miss Herrick blankly, stopping short.
+
+The decks, masts, and rails of the schooner were shiny with a black coating of dirt and grease; the sails were gray with dirt; a choking smell of oil and tar, of cooking and of opium, of Chinese incense and drying fish, filled all the air. In the middle of the ship, Hoang and Jim, bare to the waist, their long braids looped around their necks to be out of the way, were putting away the dory and exchanging high, short words. Miss Herrick's sister had not come aboard. The three visitors—Jerry, Ridgeway, and Josie—stood nervously close together, their elbows held in, as if to avoid contact with the dirt around them, their spotless white outing clothes standing out sharply against the dirt and disorder of the schooner.
+
+"Oh, my!" repeated Miss Herrick in dismay, half closing her eyes. "To think of what you must have been through! I thought you had some kind of yacht. I had no idea it would be like this." And as she spoke, Moran came suddenly upon the group from behind the foresail, and paused in sudden surprise, her thumbs in her belt.
+
+She still wore men's clothes and boots that reached to her knees. The heavy blue woolen shirt was open at the throat, the sleeves rolled halfway up her large white arms. In her belt she carried her Scandinavian dagger without a handle. She wore no hat, as usual, and her heavy, sweet-smelling ropes of rye-colored hair fell over her shoulders and breast to far below her belt.
+
+Miss Herrick started sharply, and Moran turned a questioning look upon Wilbur. Wilbur gathered his courage.
+
+"Miss Herrick," he said, "this is Moran—Moran Sternersen."
+
+Moran took a step forward, holding out her hand. Josie, completely confused, put her tightly gloved fingers into the hard, rough palm, looking up nervously into Moran's face.
+
+"I'm sure," she said weakly, almost breathlessly, "I—I'm sure I'm very pleased to meet Miss Sternersen."
+
+It was long before the picture left Wilbur's imagination. Josie Herrick, small, dressed in white, fresh from her maid's care; and Moran, a sea wanderer and daughter of a hundred Vikings, standing tall above her, in boots and belt, gravely holding Josie's hand in her own huge fist.

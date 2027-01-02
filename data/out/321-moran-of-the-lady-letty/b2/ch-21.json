@@ -18,9 +18,9 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 82,
+    "approvalPct": 77,
     "verdict": "pass",
-    "passesUsed": 2,
+    "passesUsed": 1,
     "sentenceNotes": [
       {
         "index": 0,
@@ -28,7 +28,10 @@
       },
       {
         "index": 1,
-        "ok": true
+        "ok": false,
+        "issue": "Long sentence with several actions and a colour change that is hard to picture.",
+        "quote": "watched the white fish-meat turn to a silvery green as it sank among the seaweed",
+        "rewriteHint": "Split it: Wilbur threw a line overboard. He watched the white meat look silver-green as it sank."
       },
       {
         "index": 2,
@@ -40,7 +43,10 @@
       },
       {
         "index": 4,
-        "ok": true
+        "ok": false,
+        "issue": "'Man-eater' with an inserted measurement interrupts the sentence.",
+        "quote": "the great man-eater, twelve feet from nose to tail, circled slowly",
+        "rewriteHint": "The huge shark was twelve feet long. It circled the bait slowly two or three times."
       },
       {
         "index": 5,
@@ -49,17 +55,23 @@
       {
         "index": 6,
         "ok": false,
-        "issue": "Idiomatic phrase 'as good as caught' may be unclear to B2 learners.",
-        "quote": "He’s as good as caught",
-        "rewriteHint": "Use a simpler phrase such as 'He is almost caught' or 'We have him now.'"
+        "issue": "Several linked verbs and a difficult pronoun reference make the sentence heavy.",
+        "quote": "jerked and swung their bodies and threw them against each other",
+        "rewriteHint": "The shark pulled so hard that they kept bumping into each other."
       },
       {
         "index": 7,
-        "ok": true
+        "ok": false,
+        "issue": "'Heave all' and 'chant' are specialised.",
+        "quote": "she began the chant that sailors use when they haul on ropes",
+        "rewriteHint": "She began to sing the song sailors use when they pull ropes."
       },
       {
         "index": 8,
-        "ok": true
+        "ok": false,
+        "issue": "The comparison with a steamship's wake is hard.",
+        "quote": "until it boiled like the wake of a steamship",
+        "rewriteHint": "The fins hit the water until it turned white with foam."
       },
       {
         "index": 9,
@@ -67,97 +79,39 @@
       },
       {
         "index": 10,
-        "ok": true
+        "ok": false,
+        "issue": "Very long chain of clauses describing the whole evening routine.",
+        "quote": "Charlie disappeared into the kitchen, supper was cooked and eaten on deck",
+        "rewriteHint": "Split into three sentences: supper, the lights and the opium, and the end of the day."
       },
       {
         "index": 11,
         "ok": true
-      },
-      {
-        "index": 12,
-        "ok": true
-      },
-      {
-        "index": 13,
-        "ok": true
-      },
-      {
-        "index": 14,
-        "ok": true
-      },
-      {
-        "index": 15,
-        "ok": true
-      },
-      {
-        "index": 16,
-        "ok": true
-      },
-      {
-        "index": 17,
-        "ok": false,
-        "issue": "Idiomatic expression 'too good for him' may be ambiguous.",
-        "quote": "Cutting him open is too good for him.",
-        "rewriteHint": "Rephrase as 'Cutting him open is too kind for a creature like that' or 'He deserves worse than being cut open.'"
-      },
-      {
-        "index": 18,
-        "ok": false,
-        "issue": "Phrase 'settled to the real work' is slightly idiomatic and could be clearer.",
-        "quote": "the crew settled to the real work of the trip",
-        "rewriteHint": "Use 'the crew began the real work of the trip' or 'the crew got down to the real work.'"
-      },
-      {
-        "index": 19,
-        "ok": true
-      },
-      {
-        "index": 20,
-        "ok": true
-      },
-      {
-        "index": 21,
-        "ok": true
-      },
-      {
-        "index": 22,
-        "ok": true
-      },
-      {
-        "index": 23,
-        "ok": true
-      },
-      {
-        "index": 24,
-        "ok": true
       }
     ],
     "mustKeep": [
-      "Wilbur",
       "Moran",
+      "Wilbur",
       "Charlie",
       "Jim",
-      "the Bertha",
-      "Magdalena Bay",
-      "the first shark caught on the second morning",
-      "the pilot-fish swimming beside the shark",
-      "Moran's chant while hauling the rope",
-      "Charlie cutting open the shark and removing the liver",
-      "the deck tubs of shark-liver oil",
-      "Moran suggesting they take the small boat ashore for water",
-      "Wilbur realizing Lower California is Mexico"
+      "The Bertha arrives in Magdalena Bay",
+      "Wilbur catches the first shark",
+      "Moran helps Wilbur pull the shark in",
+      "Charlie cuts out the shark's liver",
+      "Wilbur calls it brutal business and Moran disagrees",
+      "The crew melts the livers into oil",
+      "Wilbur grows tired of the work",
+      "Moran proposes going ashore in Mexico to get water"
     ],
     "doNot": [
-      "do not lengthen sentences that are already clear at B2",
-      "avoid idioms and slang that may confuse learners",
-      "do not remove the nautical action or dialogue",
-      "do not add new plot events",
-      "keep the historical/racial terminology as written; do not modernize it",
-      "do not over-explain vocabulary inside the narrative"
+      "Do not rewrite sentences that are already clear",
+      "Do not lengthen sentences",
+      "Do not add new events",
+      "Keep the dialogue short and direct"
     ],
-    "summary": "The text is well suited to B2 graded reading: vocabulary is mostly concrete and nautical, sentences are varied but clear, and the plot is easy to follow. A few sentences are long or contain slightly literary/idiomatic phrasing (e.g., 'as good as caught', 'too good for him', 'break the monotony', 'settled to the real work') that could be simplified or split for smoother B2 comprehension. Leave the vivid shark-hunting action and dialogue intact; do not lengthen sentences that already read well.",
-    "checkedAt": "2027-01-02T02:00:40.619Z",
-    "judgeModel": "deepseek-chat",
+    "summary": "The chapter is a clear, concrete action narrative suited to B2, with natural dialogue. A few sentences are very long or list many actions, and some sailing and fishing words need context. Only split the longest sentences and simplify a few images; leave the rest alone.",
+    "checkedAt": "2027-01-02T04:01:49.735Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

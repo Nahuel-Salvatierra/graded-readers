@@ -1,0 +1,69 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Vi. A Sea Mystery (1/4)
+
+TEXT:
+In spite of his best efforts at self-control, Wilbur felt a slow, cold grip at his heart. That sickening, unnatural lifting of the schooner out of the glassy water, at a time when there was not enough wind even to wrinkle the surface, sent a feeling very like horror through his whole body.
+
+Again he looked over the side, down into the sea thick with seaweed. Nothing—not a breath of air was moving. The gray light that came down from the stars showed not a break on the surface of Magdalena Bay. On shore, nothing moved.
+
+“Quiet there, forward,” called Moran to the high-voiced Chinese crew.
+
+The silence that followed was complete. Everyone on board listened carefully. Water dripped like the ticking of a clock from the Bertha Millner’s stern, which had sunk almost to the rail when the bow rose. There was no other sound.
+
+“Strange,” muttered Moran, her brows drawing together.
+
+Charlie broke the silence with a cry: “No likee, no likee!” he shouted at the top of his voice.
+
+The man had suddenly turned green; Wilbur could see the shine of his eyes, wide like those of a frightened cat. As he, Moran, and Wilbur stood in the middle of the schooner, staring at each other, the smell of burning incense came to them. Forward, the crew were already burning incense sticks at the front of the ship, bowing their foreheads to the deck.
+
+Moran went forward, kicked them to their feet, and threw their incense sticks into the sea.
+
+“Feng shui! Feng shui!” they exclaimed in low, frightened voices. “The Feng shui no likee we.”
+
+Low in the east the horizon began to darken against the sky. It was early morning. A watch was set, the Chinamen were sent below, and until daybreak, when Charlie began to make a clatter of tins in the kitchen as he prepared breakfast, Wilbur walked around the schooner, looking, listening, and waiting again for that slow, horrifying lift. But the rest of the night passed without incident.
+
+After breakfast, the strangely mixed group—Charlie, Moran, and Wilbur—held another meeting in the cabin. They decided to move the schooner to the other side of the bay.
+
+“Feng shui in this place, no likee we,” announced Charlie.
+
+“Feng shui, who are they?”
+
+Charlie immediately became confused on this subject, and Moran and Wilbur could only guess that the Feng shui were the local spirits that watched over that part of Magdalena Bay. In any case, there were clearly no more sharks to be caught in that fishing ground; so the sails were set, and by noon the Bertha Millner was tied to the seaweed on the opposite side of the inlet, about half a mile from the shore.
+
+Sharks were plentiful here, and the fishing went on again as before. Some of these sharks were hauled aboard, stunned by a blow on the nose, and their fins cut off. The Chinamen packed these fins away in separate small barrels. In time they would be sent to China.
+
+Two or three days passed. The crew kept steadily at their work. Nothing more happened to disturb the monotony of the burning days and silent nights; the schooner sat as easily on the unbroken water as if she were built down to the bottom. Soon the night watch was stopped. During these days the three officers ate very well. Turtles were plentiful, and with their steaks and soups, the fried abalones, the sea-fish, the really delicious shark-fins, and the quail that Charlie and Wilbur trapped along the shore, the three had nothing to wish for in the way of special food.
+
+The shore was completely empty, and so was the country behind it—an unbroken wilderness of sand and dry bushes. Half a dozen times, Wilbur, tired of doing nothing aboard the schooner, walked the entire circuit of the bay from point to point. Standing on one of those points and looking out to the west, the Pacific seemed as empty of life as the land. Never a ship cut those waters, never a sail broke the edge of the horizon, never a thin line of smoke marked the sky where it whitened to meet the sea. Everything was empty—vast, unspeakably lonely—and trembling with heat.
+
+Another week passed. Charlie began to complain that the sharks were growing scarce again.
+
+“I think soon him go away, once more.”
+
+That same night, Wilbur, lying in his hammock, was awakened by a touch on his arm. He woke to see Moran beside him on the deck.
+
+“Did you hear anything?” she said in a low voice, looking at him under her frown.
+
+“No! no!” he exclaimed, getting up and reaching for his woven sandals. “Did you?”
+
+“I thought so—something. Did you feel anything?”
+
+“I’ve been asleep. I haven’t noticed anything. Is it beginning again?”
+
+“The schooner lifted again, just now, very gently. I happened to be awake, or I wouldn’t have noticed it.” They were talking in low voices, as people usually do when they speak in the dark.

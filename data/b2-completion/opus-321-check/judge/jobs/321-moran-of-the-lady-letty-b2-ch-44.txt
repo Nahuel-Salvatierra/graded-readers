@@ -1,0 +1,71 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Xi. A Change In Leaders (1/5)
+
+TEXT:
+"Well," exclaimed Wilbur at last, the excitement of the fight coming back to him. "We have plenty to do yet. Come on, Moran."
+
+It was no longer Moran who took the lead—who was the leader. The short fight on the shore had changed all that. It was Wilbur who was now the master. It was Wilbur who was aggressive. He had known what it meant to kill. He was no longer afraid of anything, no longer hesitating. He had felt a sudden fourfold increase of all his strength, both moral and physical.
+
+All that was strong and manly and brutal in him seemed to harden in the moment after he had seen the beach-comber fall limply on the sand under the last strong knife-blow. A sense of triumph, of unlimited self-confidence, leaped up inside him, so that he shouted aloud in a very excess of excitement. He snatched up a heavy cutting-in spade that had been dropped in the fight near the burning cabin, tossed it high into the air, and caught it again as it came down, like any joyful savage.
+
+"Come on!" he cried to Moran. "Where have the beach-combers gone? I'm going to get one more before this is over."
+
+The two passed out of the smoke and reached the other side of the burning cabin just in time to see the end of the struggle. The whole affair had not taken more than a quarter of an hour. In the end the beach-combers had been beaten. Four had fled into the empty land of sand and sage that lay behind the shore, and they had not been followed. A fifth had been almost cut through the back of the leg by one of the Bertha's Chinese sailors, and had given himself up. A sixth, squealing and shrieking like a wildcat, had been taken prisoner. And Wilbur himself had killed the seventh.
+
+As Wilbur and Moran came around the cabin they saw the Bertha Millner's Chinese sailors in a group, not far from the water's edge, gathered again after the fight. They were breathing hard and bloody, some of them bare to the waist, their weapons still in their hands. Here and there was a bandaged arm or head. But their number was complete—or no, was it complete?
+
+"There ought to be one more," said Wilbur, hurrying forward anxiously.
+
+As the two came up, the sailors moved apart, and Wilbur saw one of them lying frighteningly still on the trampled sand, his head resting on a rolled-up shirt.
+
+"It's Charlie!" exclaimed Moran.
+
+"Where is he hurt?" cried Wilbur to the group of sailors. "Jim!—where's Jim? Where is he hurt, Jim?"
+
+Jim, the only member of the crew besides Charlie who could understand or speak English, answered:
+
+"A beach-comber found a pistol, your pistol. Charlie fought hard. Then, when he was not looking, one beach-comber came up behind him and shot Charlie in the side. Do you understand?"
+
+"Did he kill him? Is he dead?"
+
+"No. I think he will die very soon. He does not know anything now. He is the same as asleep. Very soon he will sleep for good, I think."
+
+There was little blood to be seen when Wilbur gently unwrapped the torn sleeve of a shirt that had been used as a bandage. Just under the armpit was the mark of the bullet—a small hole already closed, half hidden under a clot or two of blood. The sailor lay quite unconscious, his eyes wide open, drawing a faint, quick breath at irregular times.
+
+"What do you think, mate?" asked Moran in a low voice.
+
+"I think the bullet has gone through his lungs," answered Wilbur, frowning with distress and worry. "Poor old Charlie!"
+
+Moran went down on one knee and put a finger on the slim, hard wrist, yellow as old ivory.
+
+"Charlie," she called—"Charlie, here, don't you know me? Wake up, old chap! It's Moran. You're not hurt so very badly, are you?"
+
+Charlie's eyes closed and opened a couple of times.
+
+"I cannot tell," he answered weakly. "It hurts very much." Then he began to cough.
+
+Wilbur drew a sigh of relief. "He's all right!" he exclaimed.
+
+"Yes, I think he's all right," agreed Moran.
+
+"The first thing to do now is to get him aboard the schooner," said Wilbur. "We'll take him right across in the beach-combers' small boat here. By Jove!" he exclaimed suddenly. "The ambergris—I'd forgotten all about it." His heart sank. In the terrible confusion of that morning's work, all thought of the stolen goods had been forgotten. Had the battle been for nothing, after all? As soon as the beach-combers knew that an attack was planned, it would have been an easy matter for them to hide the ambergris—even to destroy it.
+
+In two steps Wilbur had reached the beach-combers' small boat and was feeling about in the little covered space at the front. Then he gave a great shout of satisfaction. The "stuff" was there, all of it, though the mass had been cut into quarters. Three parts of it were packed in tea boxes, and the fourth was still tied up in the hammock netting.
+
+"We've got it!" he cried to Moran, who had followed him. "We've got it, Moran! Over $100,000. We're rich—rich as thieves, you and I. Oh, it was worth fighting for, after all, wasn't it? Now we'll get out of here—now we'll sail for home."

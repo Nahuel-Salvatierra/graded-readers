@@ -22,21 +22,30 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 82,
+    "approvalPct": 73,
     "verdict": "pass",
-    "passesUsed": 2,
+    "passesUsed": 1,
     "sentenceNotes": [
       {
         "index": 0,
-        "ok": true
+        "ok": false,
+        "issue": "Old exclamation 'Pshaw'.",
+        "quote": "Pshaw!” she exclaimed, with a half-laugh",
+        "rewriteHint": "'Oh, that's nothing!' she said, half laughing."
       },
       {
         "index": 1,
-        "ok": true
+        "ok": false,
+        "issue": "Technical repair words 'stern-post' and 'lamp-wick'.",
+        "quote": "nailing the plank back into place and filling the seams with lamp-wick",
+        "rewriteHint": "They nailed the plank back and filled the small gaps with cotton string."
       },
       {
         "index": 2,
-        "ok": true
+        "ok": false,
+        "issue": "Sailing punishment is obscure.",
+        "quote": "you’d be dragged under the keel",
+        "rewriteHint": "'If you got what you deserved, you would be badly punished.'"
       },
       {
         "index": 3,
@@ -44,86 +53,48 @@
       },
       {
         "index": 4,
-        "ok": true
+        "ok": false,
+        "issue": "Long sentence with several ideas.",
+        "quote": "from this very indifference Wilbur guessed that it was precisely because of the beach-combers",
+        "rewriteHint": "Charlie did not even look. So Wilbur guessed that he was afraid of the beach-combers and wanted to make a deal."
       },
       {
         "index": 5,
-        "ok": true
+        "ok": false,
+        "issue": "Slang 'a blue funk'.",
+        "quote": "you’ve got a blue funk because those Kai-gingh beach-combers",
+        "rewriteHint": "'You're terrified because those Kai-gingh beach-combers have come into the bay.'"
       },
       {
         "index": 6,
-        "ok": true
+        "ok": false,
+        "issue": "'Coolies' is an offensive, dated term.",
+        "quote": "a crew of coolies",
+        "rewriteHint": "'a Chinese crew'"
       },
       {
         "index": 7,
-        "ok": true
+        "ok": false,
+        "issue": "Idioms 'plain work' and 'dirty weather'.",
+        "quote": "In this kind of weather it’s plain work, but suppose we have dirty weather?",
+        "rewriteHint": "'It is easy in good weather, but what if there is a storm?'"
       },
       {
         "index": 8,
-        "ok": true
+        "ok": false,
+        "issue": "Idiom 'it goes against the grain'.",
+        "quote": "Good God! it goes against the grain!",
+        "rewriteHint": "'I hate it!'"
       },
       {
         "index": 9,
-        "ok": true
+        "ok": false,
+        "issue": "'Kelp' and 'offshore' may be unfamiliar.",
+        "quote": "the junk tied up to the kelp offshore",
+        "rewriteHint": "the junk tied to the seaweed near the shore"
       },
       {
         "index": 10,
-        "ok": true
-      },
-      {
-        "index": 11,
-        "ok": true
-      },
-      {
-        "index": 12,
-        "ok": true
-      },
-      {
-        "index": 13,
-        "ok": true
-      },
-      {
-        "index": 14,
-        "ok": true
-      },
-      {
-        "index": 15,
-        "ok": true
-      },
-      {
-        "index": 16,
-        "ok": true
-      },
-      {
-        "index": 17,
-        "ok": true
-      },
-      {
-        "index": 18,
-        "ok": true
-      },
-      {
-        "index": 19,
-        "ok": true
-      },
-      {
-        "index": 20,
-        "ok": true
-      },
-      {
-        "index": 21,
-        "ok": true
-      },
-      {
-        "index": 22,
-        "ok": true
-      },
-      {
-        "index": 23,
-        "ok": true
-      },
-      {
-        "index": 24,
         "ok": true
       }
     ],
@@ -131,26 +102,23 @@
       "Moran",
       "Wilbur",
       "Charlie",
-      "schooner",
-      "San Francisco",
-      "beach-combers",
-      "junk",
-      "liver pills",
-      "thousand dollars",
-      "high tide",
-      "bacon",
-      "tobacco"
+      "Kitchell",
+      "A loose plank is repaired by noon",
+      "Charlie comes to buy bacon, tobacco and liver pills",
+      "Moran knows he is afraid of the beach-combers",
+      "Moran asks a thousand dollars to take them to San Francisco",
+      "The beach-combers take water and hold the ambergris",
+      "At night something is wrong on the junk"
     ],
     "doNot": [
-      "do not lengthen sentences that are already clear",
-      "avoid archaic or overly formal expressions",
-      "do not add new plot elements",
-      "keep dialogue natural and conversational",
-      "do not simplify character names or key terms"
+      "Do not lengthen sentences that are already fine",
+      "No slang or rare idioms",
+      "Keep the bargaining dialogue",
+      "Do not add new events"
     ],
-    "summary": "The text is generally suitable for B2 learners, with clear dialogue and manageable vocabulary. A few sentences contain complex structures or dated expressions that may need simplification. The plot and character interactions are engaging and appropriate. Rewriters should focus on clarifying a handful of sentences without altering the overall tone or content.",
-    "checkedAt": "2027-01-02T02:06:57.551Z",
-    "judgeModel": "deepseek-chat",
+    "summary": "The chapter is mostly dialogue and clear action that a B2 reader can follow. Several idioms, slang expressions, repair and sailing terms, and a few long sentences are harder. Replace those and keep the clear exchanges as they are.",
+    "checkedAt": "2027-01-02T04:01:49.752Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

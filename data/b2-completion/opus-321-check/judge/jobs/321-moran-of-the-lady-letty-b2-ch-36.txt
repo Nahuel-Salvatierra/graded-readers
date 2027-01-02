@@ -1,0 +1,85 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Ix, The Capture Of Hoang (1/8)
+
+TEXT:
+"What smashed the junk? What wrecked her?" demanded Moran.
+
+The deserting Chinamen huddled around Charlie, drawing close, as if they found comfort in the feel of each other's elbows.
+
+"Can't tell," answered Charlie. "It shook, then lifted up all at once. Later it lifted too much; it smashed all to pieces. Four Chinamen drowned."
+
+"Drown! Did any of them drown?" exclaimed Moran.
+
+"Four drowned," repeated Charlie calmly. "One, three, five, nine, came ashore. The others did not come."
+
+"Where are the ones that came ashore?" asked Wilbur.
+
+Charlie waved a hand back into the night. "They made a camp at the old house."
+
+"That old whaling-camp," prompted Moran. Then to Wilbur: "You remember—about a hundred yards north of the creek?"
+
+Wilbur, Moran, and Charlie had drawn off a little from the Bertha Millner's crew. The latter squatted in a line along the shore—silent, reserved, looking vaguely seaward through the night. Moran spoke again, her frown deepening:
+
+"What makes you think the beach-combers want our schooner?"
+
+"They will catch the schooner for sure! They want a boat to go home. They cannot get one."
+
+"Let's put off tonight—right away," said Wilbur.
+
+"Low tide," answered Moran; "and besides—Charlie, did you see them close? Were you near them?"
+
+"I did not go very close."
+
+"Did they have something with them, tied up in a hammock—something that smelled sweet?"
+
+"Like a joss-stick, for instance?"
+
+"Don't understand; can't tell. They will try to catch the schooner for sure. They are very bad China boys. See Yup China boys, very bad. I belong to Sam Yup. Understand?"
+
+"Ah! the Tongs?"
+
+"Yes. I am Sam Yup. They," and he pointed to the Bertha's crew, "are Sam Yup. All of us are Sam Yup; except them," and he waved a hand toward the beach-combers' camp; "they are See Yup. Understand?"
+
+"It's a Tong quarrel," said Wilbur. "The See Yups and Sam Yups are blood enemies."
+
+Moran fell thoughtful, digging her boot-heel into the sand, her thumbs hooked into her belt, her forehead gathered into a heavy frown. There was a silence.
+
+"One thing," she said, at last; "we can't give up the schooner. They would take our stores as well, and then where are we? Marooned, by Jove! How far do you suppose we are from the nearest town? Three hundred miles wouldn't be a bad guess, and they've got the loot—our ambergris—I'll swear to that. They didn't leave that aboard when the junk sank."
+
+"Look here, Charlie," she said, turning to the Chinaman. "If the beach-combers take the schooner—the Bertha Millner—from us, we'll be left to starve on this beach."
+
+"I think yes."
+
+"How are we going to get home? Are you going to let them do it? Are you going to let them have our schooner?"
+
+"I think they cannot have it."
+
+"Look here," she went on, with sudden energy. "There are only nine of them now, to our eight. We're about even. We can fight those swine. I know we can. If we jumped their camp and rushed them hard, believe me, we could run them into the sea. Mate," she cried, suddenly facing Wilbur, "are you game? Have you got blood in you? Those beach-combers are going to attack us tomorrow, before high tide—that's flat. There's going to be a fight anyway. We can't let them have the schooner. It's starvation for us if we do.
+
+"They mean to make a dash for the Bertha, and we've got to fight them off. If there's any attacking to be done, I propose to do it! I propose we jump their camp before it gets light—now—tonight—right away—run in on them there, take them by surprise, do for one or two of them if we have to, and get that ambergris. Then cut back to the schooner, raise our sails, and wait for the tide to float us off. We can do it—I know we can. Mate, will you back me up?"
+
+"Back you up? You bet I'll back you up, Moran. But—" Wilbur hesitated. "We could fight them so much more to advantage from the deck of the schooner. Why not wait for them aboard? We could have our sails up, anyhow, and we could keep the beach-combers off till the tide rose high enough to drive them back. Why not do that?"
+
+"I think it is best to wait on the boat," agreed Charlie.
+
+"Yes; why not, Moran?"
+
+"Because," shouted the girl, "they've got our loot. I don't propose to be robbed of $150,000 if I can help it."
+
+"What's that?" demanded Charlie. "A hundred and fifty thousand you have got?"

@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Iii. The Lady Letty (1/5)
+
+TEXT:
+Another day passed, then two. Before Wilbur knew it he had settled himself into his new life, and he woke one morning to the realization that he was positively enjoying himself. Daily the weather grew warmer. On the fifth day out from San Francisco it was actually hot. The pitch grew soft in the Bertha Millner's deck seams, and the masts sweated resin. The Chinese sailors went about the decks wearing only their work trousers and blouses. Kitchell had long since abandoned his coat and vest. Wilbur's oilskins became unbearable, and he was at last forced to trade his pocketknife to Charlie for a suit of work clothes and woven sandals, such as the Chinese sailors wore—and odd enough he looked in them.
+
+The captain instructed him in steering, and even promised to show him the use of the sextant and how to take a sun observation in the rough, short, and easy coastal style of navigation. Furthermore, he showed him how to read the log and the manner of keeping the dead reckoning—that is, calculating the ship's position from her course and speed.
+
+During most of his watches Wilbur was engaged in painting the inside of the cabin, the door panels, the door frames, and the few scattered moldings; and toward the middle of the first week out, when the Bertha Millner was at the latitude of Point Conception, he and three Chinese sailors, under Kitchell's directions, put rope steps on the forward rigging and fixed the lookout barrel on the foremast. The next morning, during Charlie's watch on deck, a Chinese sailor was sent up into the lookout barrel, and from that time on there was always a lookout kept from the masthead.
+
+More than once Wilbur looked around him at the empty, shining deep blue of the ocean, wondering why a lookout was necessary, and finally expressed his curiosity to Kitchell. The captain had now taken not a little to Wilbur; at first for the sake of a white man's company, and afterward because he began to place a certain vague trust in Wilbur's judgment. Kitchell had remarked that he had brains.
+
+"Well, you see, son," Kitchell had explained to Wilbur, "officially we are after shark-liver oil—and so we are; but also we are ready for any chance that turns up; ready for any game, from wrecking to fraud against a ship's owners. Strike me, if I haven't thought of sinking this old dishpan for her insurance. There's regular trade, son, to be done in ships, and then there's pickings and pickings and pickings. Lord, the ocean is rich with pickings. Do you know there's millions made out of the waste and refuse of a big city? How about an ocean's waste? Just think about that idea a moment. And as for a lookout, let me tell you, son, cast your eye out there," and he swept the sea with a forearm. "Nothing, hey? So it looks. But let me tell you, son, there isn't any place on the whole earth where you're likely to run into so many things—unexpected things—as at sea. When you're clear of land, remember this rule: 'A million to one on the unexpected.'"
+
+The next day fell almost dead calm. The strong, healthy northwest wind that had blown them out of the Golden Gate had faded to a light breeze, and the schooner rolled lazily southward with the easy indifference of a grazing ox. At noon, just after dinner, a few light puffs of wind wrinkled the milky-blue whiteness of the glassy surface, and the water once more began to talk beneath the bowsprit. It was very hot. The sun hung silently like a spinning brass disc over the mainmast. On the forward deck the Chinese sailors were asleep or smoking opium. It was Charlie's watch. Kitchell dozed in his hammock in the shadow of the mainsail rope. Wilbur was below working with his paint pot about the cabin. The stillness was complete. It was the stillness of the summer sea at high noon.
+
+The lookout in the barrel broke the quiet.
+
+"Hy-yah, hy-yah!" he cried, leaning from the barrel and calling through a cupped hand. "Hy-yah, one, two, plenty, many turtles on top of the water; hy-yah, turtles."
+
+"Hello, hello!" cried the captain, rolling from his hammock. "Turtle? Where away?"
+
+"I think about a quarter mile, maybe, four turtles, on the windward bow."
+
+"Turtle, hey? Down with your wheel, Jim, haul your jib to windward," he commanded the man at the wheel; then to the men forward: "Get the small boat overboard. Son, Charlie, and you, Wing, jump in. Wake up now, and see that you stay awake."
+
+The small boat was swung over the side, and the men dropped into her and took their places at the oars. "Give way," cried the captain, settling himself in the bow with the hook in his hand. "Hey, Jim!" he shouted to the lookout far above, "hey, show us our course." The lookout nodded, the oars fell, and the small boat shot forward in the direction indicated by the lookout.
+
+"Can you row, son?" asked Kitchell, with sudden suspicion. Wilbur smiled.
+
+"You ask Charlie and Wing to take in their oars and give me a pair." The captain agreed, hesitating.
+
+"Now, what," he said grimly, "now, what do you think you're going to do, sonny?"
+
+"I'm going to show you the Bob Cook stroke we used in our boat in '95, when we beat Harvard," answered Wilbur.

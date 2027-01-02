@@ -1,0 +1,27 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Xiii. Moran Sternersen (3/3)
+
+TEXT:
+Then the memories came faster. He saw the empty, lonely sailing ship, the Lady Letty, leaning over until her deck edge touched the water. He saw the "boy" in the box by the ship's wheel, and Kitchell breaking open the desk in the captain's cabin. He saw Captain Sternersen buried at sea with his false teeth upside down. Then came the sudden, violent storm with Moran at the wheel, and Moran lying on the deck, measuring the height of a star.
+
+He remembered Magdalena Bay, the shark-fishing, and the way the schooner had mysteriously risen and shaken. He saw the beach-combers' junk with its red eyes, and Hoang, naked to the waist, shining with sweat and whale oil. He thought of the ambergris, the race to get the sinking schooner to the beach, and the night he would never forget, when he and Moran camped there together. He remembered Hoang's capture and the horrible filing of his teeth. He saw the beach-combers, silent and watchful behind their sand wall. The man he had killed lay shaking and gasping at his feet, and Moran, wild with battle, rushed at him through the smoke. Charlie lay dying in his hammock on the schooner, ordering a funeral with four horses.
+
+Then came Coronado and the strange scene in the ballroom. Last of all, Josie Herrick, in white clothes and fine leather shoes, gave her hand to Moran, who wore her boots and belt. As always, Moran had no hat. Her sleeves were rolled up above the elbows, and she held out her strong, white arm. Her face was red, her pale blue eyes were serious and watchful, and her heavy yellow braids hung over her shoulder and breast.
+
+Suddenly a strong, cold wind struck from the west, and Wilbur looked up quickly, confused. Low gray clouds were racing overhead. The bay, the narrow channel of the Golden Gate and the ocean outside were all turning white with waves. Below him, huge green waves crashed against the stone base of the fort. The bay seemed to be rushing out to the Pacific. A confused gull flew past, fighting the wind that pushed it out to sea. Clearly the storm was near. Wilbur stood up and saw the Bertha Millner, close to the shore. She was as free as a runaway horse, and the wind and the tide were driving her straight toward the open sea!

@@ -14,87 +14,98 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 85,
+    "approvalPct": 78,
     "verdict": "pass",
-    "passesUsed": 2,
+    "passesUsed": 1,
     "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Technical word 'stern-post'.",
+        "quote": "we’ll have the planks coming loose from the stern-post",
+        "rewriteHint": "'The wood at the back of the ship will start to come apart.'"
+      },
       {
         "index": 2,
         "ok": false,
-        "issue": "Nautical term 'stern-post' may be unfamiliar.",
-        "quote": "planks coming loose from the stern-post",
-        "rewriteHint": "Replace 'stern-post' with 'back part of the ship' or 'stern'."
+        "issue": "Broken English with 'um' is confusing.",
+        "quote": "I think um yes",
+        "rewriteHint": "'I think yes.'"
       },
       {
-        "index": 10,
+        "index": 3,
         "ok": false,
-        "issue": "Dialect 'Him no likee go; him plenty much afraid' is non-standard and may confuse B2 learners.",
-        "quote": "Him no likee go; him plenty much afraid.",
-        "rewriteHint": "Consider adding a brief explanation or simplifying to 'He doesn't want to go; he is very afraid.'"
+        "issue": "Technical words for the rudder parts.",
+        "quote": "we can’t fit the rudder pin in from the deck",
+        "rewriteHint": "'We can't put the metal pin back into the rudder from the deck.'"
       },
       {
-        "index": 12,
+        "index": 4,
         "ok": false,
-        "issue": "Dialect 'Plenty many shark' and 'catch um chop-chop' is non-standard.",
-        "quote": "Plenty many shark... Him afraid shark come back, catch um chop-chop.",
-        "rewriteHint": "Simplify to 'There are many sharks. He is afraid the sharks will come back and attack him.'"
+        "issue": "Non-standard speech and slang 'chop-chop'.",
+        "quote": "Him afraid shark come back, catch um chop-chop.",
+        "rewriteHint": "'He is afraid the shark will come back and catch him quickly.'"
       },
       {
-        "index": 14,
-        "ok": false,
-        "issue": "Nautical term 'fins' in context of hearing them may be unclear.",
-        "quote": "sometimes you can hear their fins",
-        "rewriteHint": "Change to 'sometimes you can hear their fins moving in the water' or 'hear them swimming'."
+        "index": 5,
+        "ok": true
       },
       {
-        "index": 16,
+        "index": 6,
         "ok": false,
-        "issue": "Complex sentence with 'as though speaking the conclusion of his thoughts'.",
-        "quote": "as though speaking the conclusion of his thoughts",
-        "rewriteHint": "Simplify to 'as if he were speaking his thoughts aloud'."
+        "issue": "Very long list in one sentence, with the word 'bark' for a ship.",
+        "quote": "the awful sight of the sinking bark, Moran at the wheel",
+        "rewriteHint": "Split into two or three sentences and use 'ship' instead of 'bark'."
       },
       {
-        "index": 20,
+        "index": 7,
         "ok": false,
-        "issue": "Nautical terms 'deck tubs', 'barrels', 'ropes and gear' may be unfamiliar but context helps.",
-        "quote": "deck tubs and large barrels were stored below and the ropes and gear were cleared away",
-        "rewriteHint": "Consider adding a brief gloss or simplifying to 'the containers and equipment were put away'."
+        "issue": "Inversion and literary phrase.",
+        "quote": "Never before had she appeared more splendid in his eyes",
+        "rewriteHint": "He had never thought she looked more wonderful."
       },
       {
-        "index": 22,
+        "index": 8,
         "ok": false,
-        "issue": "Nautical term 'tow the schooner out with the small boat' may be unclear.",
-        "quote": "tow the schooner out with the small boat",
-        "rewriteHint": "Explain: 'pull the schooner out using the small boat'."
+        "issue": "Simile with a sinking ship is unclear.",
+        "quote": "the new moon, tilted over like a sinking ship",
+        "rewriteHint": "The thin new moon was low in the sky."
       },
       {
-        "index": 24,
+        "index": 9,
         "ok": false,
-        "issue": "Nautical term 'oarlocks' and 'dip of paddles' may be unfamiliar.",
-        "quote": "The creaking of oarlocks and the dip of paddles was unmistakable.",
-        "rewriteHint": "Simplify to 'The sound of oars in their holders and paddles in the water was clear.'"
+        "issue": "'Oars in their locks' is specialised.",
+        "quote": "an occasional crack as of oars in their locks",
+        "rewriteHint": "He sometimes heard a sharp sound, like oars moving in a boat."
       }
     ],
     "mustKeep": [
       "Moran",
-      "Charlie",
       "Wilbur",
-      "Bertha Millner",
-      "San Francisco",
-      "rudder repair",
-      "shark-fishing",
-      "mysterious trembling of the schooner",
-      "night sounds of oars"
+      "Charlie",
+      "Jim",
+      "The Bertha Millner with a damaged rudder",
+      "They decide to go home tomorrow",
+      "Jim is too afraid to go over the side",
+      "Wilbur goes overboard and fits the rudder pin",
+      "Moran praises and thanks Wilbur",
+      "Wilbur reflects on the voyage",
+      "The schooner trembles again at night",
+      "Wilbur hears oars between the schooner and shore"
     ],
     "doNot": [
-      "do not lengthen sentences that are already clear",
-      "avoid adding new idioms or metaphors",
-      "do not change the plot or character names",
-      "keep the dialogue style but ensure it is understandable"
+      "Do not lengthen sentences that are already fine",
+      "Avoid technical sailing words where a simple one works",
+      "Do not explain the mystery",
+      "Keep the dialogue short"
     ],
-    "summary": "The text is generally suitable for B2 learners, with clear narrative and manageable vocabulary. A few sentences contain nautical terms or complex structures that may need simplification. The dialogue with dialect (e.g., 'Him no likee go') is authentic but could confuse learners; consider adding brief context or simplifying. Leave most sentences as they are.",
-    "checkedAt": "2027-01-02T02:00:30.266Z",
-    "judgeModel": "deepseek-chat",
+    "summary": "The dialogue and action are mostly clear and suitable for B2. Charlie's broken English, technical rudder vocabulary and a long recap sentence are the main problems. Simplify those only.",
+    "checkedAt": "2027-01-02T04:01:49.741Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

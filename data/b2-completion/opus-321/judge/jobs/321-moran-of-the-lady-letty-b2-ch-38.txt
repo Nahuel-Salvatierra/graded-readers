@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Ix, The Capture Of Hoang (3/8)
+
+TEXT:
+It was still very dark. The crew of the Bertha Millner stood near their ship, which lay on the beach. Each man was armed with a long spade for cutting up whales, and they watched and listened while the leaders talked. The moon, almost down, was blood red, and it made a bright red line across the smooth, gray bay. The sea was far out and moved quietly along the wet sand. Whenever the talking stopped, there was suddenly complete silence.
+
+Afterward Wilbur could not really explain how it happened. He did not know who moved first, how the action had been planned, or what had led to it. He remembered that people rushed forward and that their feet sounded heavily on the beach. For a moment he fought with a half-naked, brown-skinned man who used his knife, his nails and his teeth. Then there was silence again, except for the sound of their own hard breathing. It had all been very quick, and Wilbur could remember clearly only two moments. In one, the Chinese man who had come with Hoang was running wildly away along the shore. In the other, Hoang himself was thrown into the arms of the Bertha's Chinese crew. Moran's eyes were burning and her thick braids were flying. She shook her fist and shouted as loudly as she could in her deep voice, "We've got you, anyhow!"
+
+They had taken Hoang prisoner. Wilbur did not know exactly whether they had done it by breaking their word. But even if the method was unfair, he could not help feeling pleased and satisfied. A fight was going to follow, and at its very beginning he and his friends had won the first advantage.
+
+As events moved faster and faster, Wilbur noticed a change in Moran. The fighting spirit of her Norse ancestors had clearly awakened in her. She was brutal, without mercy, and wild beyond all control. Now that battle was near, she could think of nothing else, and nothing could hold her back. At times she did not hear Wilbur, or she heard him but did not understand him. It was clear that she could not see well either. Wilbur could no longer think of her as a modern, civilized woman. She was going back to the eighth century, to the time of the Vikings and their fiercest warriors.
+
+"Now you're going to talk," she shouted at Hoang. He sat tied up on the beach, with his back against the great whale skull. "Charlie, ask him if they saved the ambergris when the junk went down. Ask if they've got it now." She meant the valuable material from the whale, which is used to make perfume, and the beach-combers' ship. Charlie asked the question in Chinese. But the beach-comber only looked at them with his cruel, shining eyes and said nothing. Moran closed her fist until her knuckles were white, swung her arm and hit him in the face.
+
+"Now will you talk?" she shouted. Hoang wiped the blood from his face on his shoulder and shut his mouth tightly. He did not answer.
+
+"You will talk before I've finished with you, my friend. Don't make any mistake about that," Moran continued through closed teeth. "Charlie," she added, "is there a file on the schooner?" A file is a rough metal tool for making surfaces smooth.
+
+"I think so, yes. The boss has a file."
+
+"In the tool chest, isn't it?" Charlie nodded, and Moran ordered someone to bring it.
+
+"If we're going to fight that crowd," she said to herself, "we have to know where they've hidden the stuff, and what weapons they've got." She spoke fast, and her voice was thick with excitement and anger. "If they have a rifle or a shotgun, it's going to make a big difference to us. The other fellow escaped and has gone back to warn the rest. Now we'll have to fight, and that's certain."
+
+The Chinese sailor who had been sent to the schooner came back with a long, rather rough file. Moran took it from him.
+
+"Now," she said, standing in front of Hoang, "I'll give you one more chance. Answer me. Did you save the ambergris, you beast, when your junk sank? Where is it now? How many men do you have? What weapons have you got? Do your men have a rifle? Charlie, ask him all that in your language, so that we're sure he understands. Tell him that if he doesn't talk, I'm going to make him suffer."
+
+Charlie asked the questions in Chinese, and he paused after each one. Hoang remained silent.
+
+"I gave you fair warning," shouted Moran angrily, pointing the file at him. "Will you answer?"
+
+"He won't tell you anything," said Charlie.
+
+"Bring a cord here," ordered Moran. The cord was brought. Hoang fought and twisted, but they pushed the end of the file into his mouth. Then they passed the cord over his head and under his chin, and tied his jaws tightly together on the file. About four inches of it stuck out between his lips. Moran took this end and pulled it out between the beach-comber's teeth, and then she pushed it slowly back.

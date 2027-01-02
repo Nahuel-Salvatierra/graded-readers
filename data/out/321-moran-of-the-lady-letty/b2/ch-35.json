@@ -14,47 +14,51 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 88,
+    "approvalPct": 79,
     "verdict": "pass",
-    "passesUsed": 2,
+    "passesUsed": 1,
     "sentenceNotes": [
       {
         "index": 0,
-        "ok": true
+        "ok": false,
+        "issue": "Rare words 'prow' and 'stern' together with a long structure.",
+        "quote": "with its staring red eyes and high stern and prow",
+        "rewriteHint": "with its red eyes and high front and back"
       },
       {
         "index": 1,
-        "ok": false,
-        "issue": "'heaved up bodily' is slightly literary and 'her' for a ship may confuse learners",
-        "quote": "She heaved up bodily out of the water",
-        "rewriteHint": "Use 'The ship rose suddenly out of the water' or 'It lifted high out of the water'."
+        "ok": true
       },
       {
         "index": 2,
-        "ok": true
+        "ok": false,
+        "issue": "Very long sentence with unusual words and a relative clause inside.",
+        "quote": "which, widening from her sides, broke crisply on the sand at Wilbur’s feet",
+        "rewriteHint": "Split it: The boat rose and fell twice. The waves spread out and broke on the sand at Wilbur's feet."
       },
       {
         "index": 3,
-        "ok": true
+        "ok": false,
+        "issue": "Formal words 'commotion ceased abruptly'.",
+        "quote": "Then the commotion ceased abruptly.",
+        "rewriteHint": "Then the noise and movement suddenly stopped."
       },
       {
         "index": 4,
-        "ok": true
+        "ok": false,
+        "issue": "'Oarlocks' and 'grounding' are specialised.",
+        "quote": "by the creak of oarlocks and the sound of a boat grounding in the sand",
+        "rewriteHint": "by the sound of oars and of a boat hitting the sand"
       },
       {
         "index": 5,
-        "ok": true
+        "ok": false,
+        "issue": "Offensive, dated word that learners should not learn.",
+        "quote": "The coolies—the deserters from the Bertha Millner—were there.",
+        "rewriteHint": "The Chinese crew who had left the Bertha Millner were there."
       },
       {
         "index": 6,
-        "ok": true
-      },
-      {
-        "index": 7,
-        "ok": true
-      },
-      {
-        "index": 8,
         "ok": true
       }
     ],
@@ -62,22 +66,21 @@
       "Wilbur",
       "Moran",
       "Charlie",
-      "Kai-gingh",
-      "the Bertha Millner",
-      "the junk wrecking in the bay",
-      "the coolies/deserters coming ashore",
-      "the warning that the junk crew may try to catch the schooner"
+      "The junk with red eyes",
+      "The junk is lifted by something underneath",
+      "Wilbur and Moran go to sleep",
+      "The deserters come ashore in a boat",
+      "Charlie says the junk is smashed and the Kai-gingh want the schooner"
     ],
     "doNot": [
-      "do not lengthen sentences that already read well at B2",
-      "do not remove the nautical setting or ship names",
-      "do not add new plot events",
-      "avoid idioms and poetic metaphors",
-      "keep dialogue short and direct"
+      "Do not explain what lifts the junk",
+      "Do not lengthen sentences",
+      "Keep the suspense",
+      "Do not add new events"
     ],
-    "summary": "The text is well suited to B2 readers: vocabulary is mostly accessible, sentences are varied but not overly complex, and the plot is clear. A few nautical terms (junk, stern, prow, oarlocks, schooner) and one slightly literary construction ('heaved up bodily') may need brief glossing or light simplification, but the passage should be left largely intact.",
-    "checkedAt": "2027-01-02T02:00:58.078Z",
-    "judgeModel": "deepseek-chat",
+    "summary": "A short, clear and tense scene. A few sentences are dense or use rare nautical words, and Charlie's broken English needs light help. Simplify only those.",
+    "checkedAt": "2027-01-02T04:01:49.753Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

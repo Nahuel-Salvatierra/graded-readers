@@ -1,0 +1,29 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Xi. A Change In Leaders (5/5)
+
+TEXT:
+It was the edge of civilization. They were getting back to the world again. Within an hour's ride of the hotel were San Diego, railroads, newspapers, and policemen. Just off the hotel, however, Wilbur could see the shining white hull of a United States warship. With the glass he could make her out to be one of the monitors—the Monterey, in all probability.
+
+After talking with Moran, they decided to go in to land. The report about the people left on the beach could be made to the Monterey, and Charlie's body could be sent to his Tong in San Francisco.
+
+In two hours the schooner was well up, and Wilbur stood by Moran's side at the wheel, watching and studying the familiar look of Coronado Beach.
+
+"It's a great winter resort," he told her. "I was down here with a party two years ago. Nothing has changed. You see that big sort of round wing, Moran, all full of windows? That's the dining room. And there's the bathhouse and the bowling alley. See the people on the beach, and the girls in white duck skirts. And look up there by the veranda—let me take the glass—yes, there's a tally-ho coach. Isn't it strange to get back to this sort of thing after Magdalena Bay and the beach-combers?"
+
+Moran turned the wheel without reply, and gave an order to Jim to loosen the foresheet.

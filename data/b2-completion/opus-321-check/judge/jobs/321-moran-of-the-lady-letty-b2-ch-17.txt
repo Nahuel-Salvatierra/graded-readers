@@ -1,0 +1,54 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Iv. Moran (4/9)
+
+TEXT:
+"Can't bury him without his teeth," he mumbled solemnly. He laid back the canvas and put the teeth back. "The old man would haunt me if I kept his teeth. Strike! Look at that, I put them in upside down. Never mind, upside down, downside up, what difference, all the same with old Bill, hey, old Bill, all the same with you, hey?" Suddenly he began to howl with laughter. "To think of being buried with your teeth upside down. Oh me, but that's a good joke. Stand by to throw old Uncle Bill over—ready, heave, and away she goes." He ran to the side, waving his hat and looking over. "Good-bye, old Bill, bye-bye. There you go, and the signal of distress around you, H. B., 'I'm in need of assistance.' Lord, here come the sharks—look! look! look at them fight! Look at them taking old Bill! 'I'm in need of assistance.' I should say you were, old Bill."
+
+Wilbur looked once over the side at the churning, lashing water, then drew back, sick enough to vomit. But in less than thirty seconds the water was quiet. Not a shark was in sight.
+
+"Get over to the Bertha with those papers, son," ordered Kitchell. "I'll stay here and dig up some more loot. I'll strip this old ship from stern to bow before I leave. I won't leave a copper rivet in her, not a copper rivet, do you hear?" he shouted, his face purple with unnecessary rage.
+
+Wilbur returned to the schooner with the two Chinese sailors, leaving Kitchell alone on the bark. He found the girl sitting by the rudder head almost as he had left her, looking about her with vague, unseeing eyes.
+
+"Your name is Moran, isn't it?" he asked. "Moran Sternersen."
+
+"Yes," she said, after a pause, then looked curiously at a bit of tarred rope on the deck. Nothing more could be got out of her. Wilbur talked to her at length, and tried to make her understand the situation, but it was evident she did not follow. However, at each mention of her name she would answer:
+
+"Yes, yes, I'm Moran."
+
+Wilbur turned away from her, biting his lower lip in confusion.
+
+"Now, what am I going to do?" he muttered. "What a situation! If I tell the Captain, it's all over for the girl. If he didn't kill her, he'd do worse—might do both. If I don't tell him, there goes her birthright, sixty thousand dollars, and she alone in the world. It's begun to go already," he added, listening to the sounds that came from the bark. Kitchell was raging to and fro in the cabin in a drunken fury, axe in hand, smashing glassware, hacking into the woodwork, and singing at the top of his voice:
+
+"As through the drop I go, drop I go,
+As through the drop I go, drop I go,
+As through the drop I go,
+Down to hell that yawns below,
+Twenty dead men all in a row,
+Damn your eyes—"
+
+"That's the kind of man I have to deal with," muttered Wilbur. "It's encouraging, and there's no one to talk to. Not much help in a Chinaman and a crazy girl in a man's oilskins. It's about the biggest situation you ever faced, Ross Wilbur, and you're all alone. What the devil are you going to do?"
+
+He admitted with considerable shame that he could not get the better of Kitchell, either physically or mentally. Kitchell was a more powerful man than he, and cleverer. The Captain was in his element now, and he was the commander. On shore it would have been very different. The city-bred fellow, with a policeman always within call, would have known how to act.
+
+"I simply can't stand by and see that hog plundering everything she's got. What's to be done?"
+
+And suddenly, while the words were still in his mouth, the sun was wiped from the sky like writing from a slate. The horizon blackened and vanished. A long white line of foam whipped across the sea and came on hissing. A hollow note boomed out, boomed, swelled, and grew rapidly to a roar.
+
+An icy chill stabbed the air. Then the squall swooped and struck, and the sky shut down over the troubled ocean like a lid over a boiling pot. The schooner's fore and main sheets, which had not been made fast, came loose at the first gust and began to beat wildly in the wind. The Chinese sailors crouched on the decks, grasping at cleats, stays, and masts. They were helpless—paralyzed with fear. Charlie clung to a stay, one arm over his head, as though dodging a blow. Wilbur gripped the rail with his hands where he stood, his teeth set, his eyes wide, waiting for the schooner to sink. His only thought was that the end could not be far. He had heard of the suddenness of tropical squalls, but this had come with the suddenness of a scene change in a play. The schooner turned broadside to the waves. It was the beginning of the end. Another roll to the low side like the last, and the Pacific would come aboard.

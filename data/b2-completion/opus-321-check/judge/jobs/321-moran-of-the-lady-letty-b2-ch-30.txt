@@ -1,0 +1,65 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Vii. Beach-Combers (4/4)
+
+TEXT:
+“The matter is that she’s taking water,” answered Moran angrily. “She’s opened something below, with all that lifting and dancing and tying up.”
+
+Wilbur ran back to the rear deck.
+
+“This is a bad situation,” he said to Moran. “Those men are coming aboard again. They’re onto something, and, of course, at just this moment she begins to leak.”
+
+“They are after that ambergris,” said Moran between her teeth. “They smelled it, of course—the swine!”
+
+“Ambergris?”
+
+“The stuff we found in the whale. That’s ambergris.”
+
+“Well?”
+
+“Well!” shouted Moran, exasperated. “Do you know that we have found a lump that will weigh close to 250 pounds, and do you know that ambergris is selling in San Francisco at forty dollars an ounce? Do you know that we have picked up nearly 150,000 dollars right out here in the ocean and are in a fair way to lose it all?”
+
+“Can’t we run for it?”
+
+“Run for it in a boat that’s taking water like a sack! Our small boat is gone. Suppose we get clear of the junk, and the Bertha sank? Then what? If we only had our crew aboard; if we were only ten to their dozen—if we were only six—by Jupiter! I’d fight them for it.”
+
+The two enormous red eyes of the junk appeared alongside and stared over into the Bertha’s middle. Hoang and seven of the men climbed aboard.
+
+“What now?” shouted Moran, coming forward to meet them, her frown drawing her flashing eyes together. “Is this ship yours or mine? We’ve done your dirty work for you. I want you off my deck.” Wilbur stood at her side, uncertain what to do, but ready for anything she should attempt.
+
+“I think you catch um something, smell um pretty big,” said Hoang, his sharp glance moving quickly about the schooner.
+
+“I catch um nothing—nothing but plenty bad smell,” said Moran. “No, you don’t!” she exclaimed, putting herself in Hoang’s way as he made for the cabin. The other beach-combers came crowding up; Wilbur even thought he saw one of them loosening his hatchet in his belt.
+
+“This ship’s mine,” cried Moran, backing to the cabin door. Wilbur followed her, and the Chinamen closed in on the pair.
+
+“It’s not much use, Moran,” he muttered. “They’ll rush us in a minute.”
+
+“But the ambergris is mine—is mine,” she answered, never taking her eyes from the men facing them.
+
+“We find um whale,” said Hoang; “you no find whale; him belong to we—everything in um whale belong to we, understand?”
+
+“No, you promised us a third of everything you found.”
+
+Even in the confusion of the moment it occurred to Wilbur that it was quite possible that at least two-thirds of the ambergris did belong to the beach-combers by right of discovery. After all, it was the beach-combers who had found the whale. He could never remember afterward whether or not he said as much to Moran at the time. If he did, she had been deaf to it. A fury of anger and desperation suddenly blazed in her blue eyes. Standing at her side, Wilbur could hear her teeth grinding against each other. She was blind to all danger, moved only by a sense of injustice and unfair treatment.
+
+Hoang spoke a sentence in Cantonese. One of the men jumped forward, and Moran’s fist met him in the face and brought him to his knees. Then came the rush Wilbur had foreseen. He had just time to catch a sight of Moran struggling with Hoang when a little hatchet flashed over his head. He struck out fiercely into the thick of the group—and then opened his eyes to find Moran washing the blood from his hair as he lay on the deck with his head in the hollow of her arm. Everything was quiet. The beach-combers were gone.
+
+“Hello, what—what—what is it?” he asked, springing to his feet, his head swimming and smarting. “We had a fight, didn’t we? Did they hurt you? Oh, I remember; I got a cut over the head—one of their hatchet men. Did they hurt you?”
+
+“They got the prize,” she growled. “Filthy vermin! And just to make everything pleasant, the schooner’s sinking.”

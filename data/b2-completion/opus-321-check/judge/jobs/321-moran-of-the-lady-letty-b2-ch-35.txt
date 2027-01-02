@@ -1,0 +1,27 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Viii. A Run For Land (5/5)
+
+TEXT:
+Wilbur could see the awkward junk, with its staring red eyes and high stern and prow, as distinctly as though it were noon. As he watched, it seemed as if a great wave caught her suddenly underneath. She heaved up bodily out of the water, dropped again with a splash, rose again, and again fell back into her own ripples, which, widening from her sides, broke crisply on the sand at Wilbur's feet.
+
+Then the commotion ceased abruptly. The bay was quiet again. An hour passed, then two. The moon began to set. Moran and Wilbur, tired of watching, had gone back to sleep, when they were startled awake by the creak of oarlocks and the sound of a boat grounding in the sand.
+
+The coolies—the deserters from the Bertha Millner—were there. Charlie came forward.
+
+"Get up! Get up!" he said. "Junk all smash! Kai-gingh come ashore. I think they want to catch the schooner."

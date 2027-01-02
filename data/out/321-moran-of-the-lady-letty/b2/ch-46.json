@@ -14,16 +14,12 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 78,
+    "approvalPct": 79,
     "verdict": "pass",
-    "passesUsed": 2,
+    "passesUsed": 1,
     "sentenceNotes": [
       {
-        "index": 2,
-        "ok": true
-      },
-      {
-        "index": 3,
+        "index": 0,
         "ok": true
       },
       {
@@ -31,144 +27,54 @@
         "ok": true
       },
       {
-        "index": 5,
-        "ok": true
-      },
-      {
-        "index": 6,
-        "ok": false,
-        "issue": "Long sentence with multiple clauses and nautical terms ('rope', 'ledge of rock', 'sail ties', 'hatches') that may be dense for B2.",
-        "quote": "The rope by which she was to be pulled off was run out to the ledge of rock.",
-        "rewriteHint": "Break into shorter sentences: 'They ran a rope from the ship to a rock ledge. This rope would pull the ship off the sand.'"
-      },
-      {
-        "index": 7,
-        "ok": false,
-        "issue": "Complex sentence with several actions and technical terms ('sail ties', 'hatches').",
-        "quote": "The small boat was taken aboard, the sail ties were cast off, and the hatches were closed tight.",
-        "rewriteHint": "Simplify: 'They took the small boat aboard. They untied the sails and closed the hatches tightly.'"
-      },
-      {
-        "index": 8,
-        "ok": false,
-        "issue": "Very long sentence with multiple clauses and nautical vocabulary ('schooner', 'flying jib', 'staysail').",
-        "quote": "At high tide, with all hands pulling on the rope, the schooner was floated off, and under the lightest winds she moved almost too slowly to see away from the land.",
-        "rewriteHint": "Split into two sentences: 'At high tide, everyone pulled the rope, and the schooner floated off. With very light wind, it moved so slowly that it was hard to see it leave the land.'"
-      },
-      {
-        "index": 9,
-        "ok": false,
-        "issue": "Long sentence with several clauses and nautical terms ('flying jib', 'staysail').",
-        "quote": "The flying jib and staysail were set.",
-        "rewriteHint": "Simplify: 'They set the front sails.'"
-      },
-      {
-        "index": 10,
-        "ok": false,
-        "issue": "Complex sentence with multiple clauses and descriptive language.",
-        "quote": "The water behind the schooner began to turn white, the front of the hull sang through the sea, and the Pacific opened out more and more.",
-        "rewriteHint": "Break into shorter sentences: 'The water behind the schooner turned white. The front of the ship moved through the sea. The Pacific Ocean opened out wider and wider.'"
-      },
-      {
-        "index": 11,
-        "ok": true
-      },
-      {
-        "index": 12,
-        "ok": false,
-        "issue": "Long sentence with multiple descriptive clauses and vocabulary like 'vast ring', 'burned by the heat', 'shield of dark blue water', 'beds of seaweed'.",
-        "quote": "The vast ring of yellow sand, burned by the heat, and the still, smooth shield of dark blue water, with its beds of seaweed, had quietly become dear to him.",
-        "rewriteHint": "Simplify: 'The wide ring of yellow sand, hot from the sun, and the calm, dark blue water with its seaweed, had become dear to him.'"
-      },
-      {
-        "index": 13,
-        "ok": true
-      },
-      {
-        "index": 14,
-        "ok": true
-      },
-      {
-        "index": 15,
-        "ok": true
-      },
-      {
-        "index": 16,
-        "ok": false,
-        "issue": "Long sentence with multiple clauses and a metaphor ('haze of brown-gray smoke still hung').",
-        "quote": "And there, last of all, was that spot of black over which a haze of brown-gray smoke still hung, the burned ruins of the old Portuguese whaling cabin, where they had beaten the beach-combers in the fight.",
-        "rewriteHint": "Split into shorter sentences: 'And last, there was a black spot with brown-gray smoke still hanging over it. It was the burned ruins of the old Portuguese whaling cabin, where they had beaten the beach-combers in the fight.'"
-      },
-      {
-        "index": 17,
-        "ok": true
-      },
-      {
         "index": 18,
-        "ok": true
-      },
-      {
-        "index": 19,
-        "ok": true
-      },
-      {
-        "index": 20,
-        "ok": true
-      },
-      {
-        "index": 21,
         "ok": false,
-        "issue": "Long sentence with multiple clauses and a complex structure.",
-        "quote": "It was there that I first knew myself, and knew that, after all, you were a man and I was a woman, and that there was just us—you and I—in the world, and that you loved me and I loved you, and that nothing else was worth thinking of.",
-        "rewriteHint": "Break into shorter sentences: 'It was there that I first understood myself. I knew that you were a man and I was a woman. I knew there was just us—you and I—in the world. I knew you loved me and I loved you, and nothing else mattered.'"
+        "issue": "'Sang through the sea' is a poetic image mixed with nautical terms.",
+        "quote": "the front of the hull sang through the sea",
+        "rewriteHint": "The front of the ship cut quickly through the water, and they could see more and more of the Pacific."
       },
       {
         "index": 22,
-        "ok": true
-      },
-      {
-        "index": 23,
-        "ok": true
+        "ok": false,
+        "issue": "Long sentence with the unusual image 'shield of dark blue water'.",
+        "quote": "the still, smooth shield of dark blue water, with its beds of seaweed",
+        "rewriteHint": "The wide yellow beach and the calm dark blue water had become dear to him."
       },
       {
         "index": 24,
-        "ok": true
-      },
-      {
-        "index": 25,
         "ok": false,
-        "issue": "Long sentence with multiple clauses and emotional language.",
-        "quote": "Oh, you don't know, you haven't a guess how the last two days have changed me.",
-        "rewriteHint": "Simplify: 'Oh, you don't know how much the last two days have changed me.'"
+        "issue": "Negative inversion with a figurative phrase.",
+        "quote": "Hardly an acre of that stretch of beach did not hold the mark",
+        "rewriteHint": "He had walked on almost every part of that beach."
       },
       {
-        "index": 26,
-        "ok": true
+        "index": 37,
+        "ok": false,
+        "issue": "'Tong fight' is a culture-specific term that is not explained.",
+        "quote": "for a Tong fight with Chinese pirates",
+        "rewriteHint": "for a gang fight with Chinese pirates"
       }
     ],
     "mustKeep": [
-      "Wilbur",
-      "Moran",
-      "Jim",
-      "Hoang",
-      "Magdalena Bay",
-      "San Francisco",
-      "Bertha Millner",
-      "beach-combers",
-      "schooner",
-      "departure from Magdalena Bay",
-      "Moran's confession of love"
+      "Jim confirms the beach-combers would kill Hoang",
+      "Moran suggests taking Hoang to San Francisco",
+      "The crew digs out and refloats the Bertha Millner",
+      "The schooner leaves Magdalena Bay and turns north",
+      "Wilbur looks back at the places they shared",
+      "The burned Portuguese whaling cabin where they fought",
+      "Moran says she first knew herself there and that they love each other",
+      "Moran asks Wilbur to be good and true to her",
+      "Moran says she is now just a woman who loves him"
     ],
     "doNot": [
-      "do not lengthen sentences that are already clear",
-      "no idioms or slang",
-      "no poetic metaphors beyond the original",
-      "do not change character names or plot events",
-      "do not add new dialogue or scenes"
+      "do not lengthen sentences that are already fine",
+      "do not add new metaphors",
+      "do not cut Moran's declaration of love",
+      "do not change names or places"
     ],
-    "summary": "The text is generally suitable for B2 learners, with clear narrative and mostly accessible vocabulary. A few sentences are overly long or contain nautical terms that may need simplification or glossing. The emotional dialogue is appropriate but some phrases are slightly complex. Rewriters should preserve the plot and character names, simplify the most complex sentences, and avoid adding new metaphors or idioms.",
-    "checkedAt": "2027-01-02T02:01:45.404Z",
-    "judgeModel": "deepseek-chat",
+    "summary": "Mostly clear B2 narrative and dialogue. The sailing and landscape paragraphs contain several nautical terms and a couple of literary images that could be eased. Leave the dialogue and Moran's emotional speech mostly as it is.",
+    "checkedAt": "2027-01-02T04:01:49.765Z",
+    "judgeModel": "claude-sonnet-5-6",
     "rewriteCount": 1
   }
 }

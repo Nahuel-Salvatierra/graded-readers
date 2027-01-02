@@ -1,0 +1,59 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Viii. A Run For Land (2/5)
+
+TEXT:
+Wilbur fell silent. In that moment he saw Moran's life and character clearly. She avoided men, and women avoided her. She was a strange person, as lonely as the ocean on which she lived, and beautiful in her own way. She was proud, wild and independent, and she did not yet think of herself as a woman. Civilization had not touched or spoiled her. To him she seemed like a warrior woman of the old legends, born in the wrong age and lost in these last years of the nineteenth century. She was as pure as ancient ice. He could easily see why such a girl would think that a man's love could only bring her shame. And yet she COULD love. If not, how had HE been able to love her? Even at that moment, Wilbur wondered how her feelings could be awakened, and what they would be like. How could she wake one morning and find that she was, after all, a woman? For she was Moran, who wandered the seas, whom no man had ever won, and who had no law and no country.
+
+"By God, mate!" she cried suddenly. "The barrels are keeping us up, the empty barrels in the hold. Hoh! We'll reach land yet."
+
+It was true. The large empty barrels in the hold, the storage space below the deck, were meant for oil. The water coming in had pushed them up against the roof of the hold, and now they were helping the ship to float. The schooner could sink no lower. An hour later the Bertha Millner ran onto the shore of Magdalena Bay, at about the time when the tide turned. Her rear deck was under water, her front was high in the air, and she was leaning badly to the right.
+
+Moran jumped over the side into water up to her hips. She walked ashore with a rope and tied it to the huge skull of a whale, which was half buried in the sand there.
+
+Wilbur followed. The schooner had stopped at the southern end of the bay and lay safely on a narrow strip of sand. They could not examine the leak until the water was low the next morning.
+
+"Well, here we are," said Moran, with her thumbs in her belt. "What next? We may be here for two days, or we MAY be here for two years. It all depends on how bad the hole is. Have we only stopped for repairs, or are we shipwrecked? We can't tell until tomorrow morning. Meanwhile, I'm hungry."
+
+Half of the schooner's food was wet through. But when Wilbur examined it, he found that enough was still good. For the present they had nothing to fear.
+
+"There's plenty of water up the creek," he said, "and we can trap all the quail we want. Then there are the fish and the shellfish. Even if all our food were gone, we could manage very well."
+
+The schooner's cabin was full of water and Wilbur's hammock was gone, so the two decided to camp on shore. In that very hot weather it was a pleasure to sleep in the open air.
+
+In very good spirits they sat down to their first meal on land. Moran cooked a supper that was delicious, although there was no coffee. They had brought whiskey from the ship, and they stood up and drank to each other with two large glasses.
+
+"Moran," said Wilbur, "you should have been born a man."
+
+"At all events, mate," she said, "at all events, I'm not a girl."
+
+"NO!" cried Wilbur, as he filled his pipe. "NO, you're just Moran, Moran of the 'Lady Letty.'"
+
+"And I'll stay that, too," she said firmly.
+
+Wilbur thought he had never seen a more beautiful evening. There was no wind at all. It was so quiet that they could hear the blood in their own ears, and this was almost unpleasant. Tiny waves moved softly toward the land. The western sky was full of color, like a huge church window, and the whole ocean shone with pale, changing light. Behind them the horizon was dark purple, with mountain tops above it. After a long while the bright edge of the moon appeared.
+
+Wilbur wore Chinese trousers and a Chinese blouse, with Chinese straw sandals on his bare feet. He sat with his back against the whale's skull and smoked quietly. For a long time neither of them spoke. Then at last Moran said in a low voice:
+
+"No, this is the life I'm made for. In six years I haven't spent three weeks together on land. Now that Eilert is dead" (she always called her father by his first name), "I have no ties, no relatives, not even a friend, and I don't want any."
+
+"But it's such a lonely life," said Wilbur. "That's what I don't understand. Did you ever think that the best happiness is the happiness that we share?"
+
+Moran held one knee in both hands and looked out to sea. She never wore a hat, and the red light after the sunset was turning her pale hair a deep orange-yellow.
+
+"Hoh!" she cried, and her heavy voice was even lower than usual. "Who could understand or share any of my pleasures, or be happy when I'm happy? And besides, I'm happiest when I'm alone. I don't want anyone."

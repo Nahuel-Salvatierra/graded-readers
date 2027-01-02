@@ -1,0 +1,61 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Iv. Moran (3/9)
+
+TEXT:
+"The old man was his own boss," commented Kitchell. "Hello!" he remarked, "look here." A yellowed photograph was in his hand, the picture of a stout, fair-haired woman of about forty, wearing enormous hanging earrings in the style of the early sixties. Below was written: "S. Moran Sternersen, died 1867."
+
+"The old woman is dead," said Kitchell, "so much the better for us. No heirs to put in a claim. And—wait—steady—here's the will, so help me."
+
+The only important items in the will were the confirmation of the wife's death and the clearly stated gift of "the bark known as and sailing under the name of the Lady Letty to my only and beloved daughter, Moran."
+
+"Well," said Wilbur.
+
+The Captain sucked his mustache, then furiously struck the desk with his fist.
+
+"The bark's ours!" There was a certain ring of defiance in his voice. "Damn the will! I'm not so sure about the law, but I'll make sure."
+
+"How?" said Wilbur.
+
+Kitchell threw the will out of the open porthole into the sea.
+
+"That's how," he remarked. "I'm the heir. I found the bark. Mine she is, and mine she stays—yours and mine, that is."
+
+But Wilbur had not even time to fully enjoy the satisfaction that the Captain's words gave him, before an idea suddenly came to him. The girl he had found on board the bark, the red-faced, fair-haired girl of the fine and hardy Northern type—that was the daughter, of course. That was Moran. At once the situation arranged itself in his imagination. The two inseparable companions, father and daughter, sailors both, their lives spent together on shipboard, and the Lady Letty their dream, their ambition, a vessel that at last they could call their own.
+
+Then this disastrous voyage—perhaps the first in their new ship—the heating of the coal, the panic terror of the crew and their desertion of the bark, and the strong determination of the father and daughter to bring the Letty in, to work her into port alone. They had failed. The father had died from the gas. The girl, at least for the moment, was out of her mind from its effects. But the bark had not been abandoned. The owner was on board. Kitchell was wrong. She was no abandoned ship. They could not gain one penny by claiming salvage.
+
+For an instant a wave of bitter disappointment passed over Wilbur as he saw his thirty thousand dollars shrinking to nothing. Then the habits of his ordinary life returned. The law-abiding taxpayer in him was stronger than the pirate, after all. He felt that it was his duty to see that the girl had her rights. Kitchell must be made aware of the situation. He must be told that Moran, the daughter, the Captain's heir, was on board the schooner; that the "kid" found in the wheel-box was a girl. But on second thought that would never do. Above all things, the brute Kitchell must not be shown that a girl was aboard the schooner on which he had absolute command. And, setting aside the question of Moran's sex, Kitchell must not know her even as the dead Captain's heir. There was a difference in the men here, and Wilbur understood it. Kitchell, the law-abiding taxpayer, was a weakling compared with Kitchell, the pirate and beach-comber in sight of his prize.
+
+"Son," said the Captain, making a bundle of all the papers, "take these over to my bunk and hide them under the straw mattress. Wait a bit," he added, as Wilbur started away. "I'll go with you. We'll have to bury the old man."
+
+Throughout the afternoon the Captain had been drinking the whiskey from the bottle found in the cabin. Now he stood up unsteadily, and, raising his glass, exclaimed:
+
+"Sonny, here's to Kitchell, Wilbur and Company, beach-combers, unlimited. What do you say, hey?"
+
+"I only want to be sure that we have a right to the bark," answered Wilbur.
+
+"Right to her—right to her," hiccuped the Captain. "Strike me blind, I'd like to see anyone try to take her away from Alvinza Kitchell now," and he thrust out his chin at Wilbur.
+
+"Well, so much the better, then," said Wilbur, putting the papers in his pocket. The pair went up to the deck.
+
+The burial of Captain Sternersen was a dreadful business. Kitchell, far gone in whiskey, stood on the cabin house giving his orders and drinking from one of the bottles he had brought up with him. He had already searched the dead man's pockets, and had even taken away the boots and the fur-lined cap. Cloths were cut from the rear sail and rolled around the body. Then Kitchell ordered the ropes of the rear mast to be taken down and used as ties to bind the canvas around the corpse. The red and white flags (the distress signals) were still tied to those ropes.
+
+"Leave them on. Leave them on," commanded Kitchell. "Use them as a burial cloth. All ready now. Stand by to let her go."
+
+Wilbur looked over at the schooner and noted with great relief that Moran was not in sight. Suddenly a sharp change took place in the Captain's confused brain.

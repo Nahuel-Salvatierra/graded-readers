@@ -1,0 +1,79 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Viii. A Run For Land (3/5)
+
+TEXT:
+"But," hesitated Wilbur, "one is not always alone. After all, you're a girl, and men, sailors especially, are beasts when it's a question of a woman—an unprotected woman."
+
+"I'm stronger than most men," said Moran simply. "If you, for instance, had been like some men, I should have fought you. It wouldn't have been the first time," she added, smoothing one huge braid between her palms.
+
+Wilbur looked at her with close curiosity. He noticed again, as if for the first time, the rough blue overalls tucked into her shoes; the coarse flannel shirt open at the throat; the belt with its sheath-knife; her arms, big and white and tattooed in sailor fashion; her thick, muscular neck; her red face, with its pale blue eyes and almost massive jaw; and her hair, her heavy, yellow, fragrant hair, that lay over her shoulder and breast, coiling and looping in her lap.
+
+"No," he said, with a long breath, "I don't understand it. I knew you were outside my experience, but I begin to think now that you are outside even my imagination. You are right, you should keep to yourself. You should be alone—your mate isn't made yet. You are splendid just as you are," while under his breath he added, his teeth clenching, "and God! but I love you."
+
+It was growing late, the stars were all out, and the moon was high. Moran yawned:
+
+"Mate, I think I'll go to bed. We'll have to be at that schooner early in the morning, and I have no doubt she'll give us plenty to do." Wilbur hesitated to reply, waiting to take his cue from what she said next. "It's hot enough to sleep where we are," she added, "without going aboard the Bertha, though we might bring a couple of blankets to lie on. This sand's as hard as a plank."
+
+Without answering, Wilbur showed her a couple of blanket-rolls he had brought off while he was unloading part of the stores that afternoon. They took one each and spread them on the sand by the bleached whale's skull. Moran pulled off her boots and stretched herself on her blanket with complete unconcern, her hands clasped under her head. Wilbur rolled up his coat for a pillow and settled himself for the night with an assumed self-possession. There was a long silence. Moran yawned again.
+
+"I pulled the heel off my boot this morning," she said lazily, "and I've been limping all day."
+
+"I noticed it," answered Wilbur. "Kitchell had a new pair aboard somewhere, if they're not spoiled by the water now."
+
+"Yes?" she said indifferently. "We'll look them up in the morning."
+
+Again there was silence.
+
+"I wonder," she began again, staring up into the dark, "if Charlie took that frying-pan off with him when he went?"
+
+"I don't know. He probably did."
+
+"It was the only thing we had to cook abalones in. Remind me to look in the galley tomorrow.... This ground's as hard as nails, for all your blankets.... Well, good-night, mate; I'm going to sleep."
+
+"Good-night, Moran."
+
+Three hours later Wilbur, who had not closed his eyes, sat up and looked at Moran, sleeping quietly, her head in a pale glory of hair; looked at her, and then around him at the silent, deserted land.
+
+"I don't know," he said to himself. "Am I a right-minded man and a thoroughbred, or a fool, or merely a prudent, sensible sort of fellow who values his skin and bones? I'd be glad to put a name to myself." Then, more earnestly, he added: "Do I love her too much, or not enough, or love her the wrong way, or how?" He leaned toward her, so close that he could catch the warmth of her breath and the smell of her neck, warm with sleep. The sleeve of the coarse blue shirt was drawn up, and it seemed to him as if her bare arm, flung out at full length, had some sweet scent of its own. Wilbur drew softly back.
+
+"No," he said to himself decisively; "no, I guess I am a thoroughbred after all." It was only then that he went to sleep.
+
+When he awoke, the sea was pink with the sunrise, and one of the bay heads was all distorted and layered by a mirage. It was hot already. Moran was sitting a few paces from him, braiding her hair.
+
+"Hello, Moran!" he said, rousing up. "How long have you been up?"
+
+"Since before sunrise," she said. "I've had a bath in the cove where the creek runs down. I saw a jack-rabbit."
+
+"Seen anything of Charlie and the others?"
+
+"They've camped on the other side of the bay. But look over there," she added.
+
+The junk had come in overnight, and was about a mile and a half from shore.
+
+"The devil!" exclaimed Wilbur. "What are they after?"
+
+"Fresh water, I guess," said Moran, knotting the end of a braid. "We'd better have breakfast in a hurry, and get to work on the Bertha. The tide is going out fast."
+
+While they breakfasted they kept an eye on the schooner, watching her sides as the water fell slowly away.
+
+"Don't see anything very bad yet," said Wilbur.
+
+"It's somewhere in her stern," remarked Moran.
+
+In an hour's time the Bertha Millner was high and dry, and they could examine her at their leisure. It was Moran who found the leak.

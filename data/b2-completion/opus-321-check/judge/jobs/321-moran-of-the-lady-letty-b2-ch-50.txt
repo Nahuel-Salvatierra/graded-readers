@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Xii. New Conditions (2/4)
+
+TEXT:
+"Here he comes!" shouted Jerry, his eyes caught by a group of men in evening dress and gold lace who came marching down the hall to the ballroom, carrying a strange, untidy figure on their shoulders. "Here he comes—the boys are bringing him in here! Oh!" he cried, turning to the musicians, "can't you play something?—anything! Play as loudly as you can! Ridgeway—Nat, look here! Ross was Yale, you know—Yale '95. Aren't there enough Yale men here to give him the yell?"
+
+Out of all time and tune, but with a force that made up for both, the musicians crashed into a patriotic air. Jerry, standing on a chair that itself was standing on the platform, led half a dozen wild men in the long thunder of the "Brek-kek-kek-kek, co-ex, co-ex."
+
+Around the edges of the hall, excited girls, and chaperons themselves no less excited, were standing up on chairs and benches, tearing their gloves and breaking their fans in their enthusiasm. Every male dancer on the floor—ensigns in their gold-trimmed uniforms and "rovers" in starched and spotless shirt fronts—cheered and cheered and struggled with one another to shake hands with a man whom two of their number, old Yale graduates with memories of athletic victories still in their minds, carried into that ballroom, held high on their shoulders.
+
+And the hero of the occasion, the center of all this enthusiasm—carried as if in triumph into this gathering in evening dress, in white tulle and whiter kid gloves, smelling of delicate sachets and barely noticeable perfumes—was a figure ugly and unkempt beyond description. His hair was long and hanging over his eyes. A thick, uncut beard hid his mouth and chin. He was dressed in a Chinese sailor's shirt and jeans—the jeans pushed into cut and torn boots. The tan and weather marks of nearly half a year in the tropics were spread over his face. A partly healed scar marked one temple and cheekbone. His hands, down to the very fingernails, were gray with dirt. The jeans and shirt and boots were stained with grease, with oil, with pitch, and with all kinds of dirt from an uncared-for ship. And as the dancers of the cotillon pressed around, and a hundred kid-gloved hands reached toward his own palms, there fell from Wilbur's belt onto the waxed floor of the ballroom the knife he had used so grimly in the fight on the beach, the ugly stains still black on the handle.
+
+There was no more cotillon that night. They put him down at last, and in half a dozen sentences Wilbur told them how he had been kidnapped and forced onto a ship. He told them of Magdalena Bay, his fortune in the ambergris, and the fight with the beach-combers.
+
+"You people are going down there for target practice, aren't you?" he said, turning to one of the Monterey's officers in the crowd around him. "Yes? Well, you'll find the Chinese sailors there, on the beach, waiting for you. All but one," he added grimly.
+
+"We left six of them on the beach, but the seventh didn't need to be left. They tried to steal our boat from us, but, by ——, we made it interesting for them!"
+
+"I say, steady, old man!" exclaimed Nat Ridgeway, glancing nervously toward the girls in the surrounding group. "This isn't Magdalena Bay, you know."
+
+And for the first time Wilbur felt a real pain of disappointment and regret as he realized that it was not.
+
+Half an hour later, Ridgeway drew him aside. "I say, Ross, let's get out of here. You can't stand here talking all night. Jerry and you and I will go up to my rooms, and we can talk there in peace. I'll order up three quarts of champagne, and—"
+
+"Oh, forget your champagne!" declared Wilbur. "If you love me, give me real tobacco."
+
+As they were going out of the ballroom, Wilbur caught sight of Josie Herrick and, breaking away from the others, ran over to her.
+
+"Oh!" she cried, breathless. "To think and to think of your coming back after all! No, I don't realize it—I can't. It will take me until morning to find out that you've really come back. I just know now that I'm happier than I ever was in my life before. Oh!" she cried, "do I need to tell you how glad I am? It's just too splendid for words. Do you know, I was thought to be the last person you had ever spoken to while you were alive, and the reporters and all—oh, but we must have such a talk when everything is quiet again! And our dance—we've never had our dance. I've still got your card. Remember the one you wrote for me at the tea—a copy of it was published in all the papers. You are going to be a hero when you get back to San Francisco. Oh, Ross! Ross!" she cried, the tears starting to her eyes, "you've really come back, and you are just as glad as I am, aren't you—glad that you've come back—come back to me?"

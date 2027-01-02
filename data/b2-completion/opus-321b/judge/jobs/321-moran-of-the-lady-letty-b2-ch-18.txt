@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Iv. Moran (5/9)
+
+TEXT:
+"And you call yourselves sailors! Are you going to drown like rats on a board?" A voice that Wilbur did not know rang out like a trumpet through the terrible noise of wind and sea. He turned and saw Moran, the girl of the "Lady Letty." She was standing straight on the back deck, holding the schooner's wheel steady. The confusion of that dreadful moment had left the crew unable to think, but it had brought her mind back. She was herself again. She was wild and splendid in her anger at their weakness and cowardice.
+
+Her heavy eyebrows were drawn together over her burning eyes. Her hat was gone, and her thick yellow hair blew across her face and streamed out in the wind like the northern lights. As she shouted and waved furiously to the men, the loose sleeve of her oilskin coat fell back. Her forearm was strong, round and as white as foam, but her hand and wrist were so brown from the sun that she almost seemed to be wearing a glove. And all the time she went on shouting, furious that the "Bertha's" crew were doing nothing.
+
+"Get ready, men, get ready! Move, now! Tie the staysail rope to the dory's line! Now then, pull your rope free! All clear there! Pass the end to the front, outside the other ropes. Outside, you fools! Tie it to the posts at the bow. Let go of your line. That'll do. So, so. There, she's coming up!"
+
+The dory, the schooner's small rowing boat, had been pulled along behind her, and the waves had filled it with water. Moran's idea was brilliant. She used the heavy, flooded boat as a kind of anchor, and tied it to the schooner's bow instead of to the back. The boat pulled the bow around, so that the "Bertha" faced the waves and could live through the storm. It was a masterpiece of seamanship, planned and carried out in the middle of great danger, and it saved the schooner.
+
+But they had little time to think of themselves. On the bark, the larger ship, the sails were still up. The storm struck the "Lady Letty" from the front, and she leaned over at once. Then the upper parts of her masts broke away with a crash, and for a moment she came back up straight. But her cargo had moved to one side, and nothing could save her. Through the flying water and the rain, Wilbur saw Kitchell for a moment, cutting at the ropes with his axe. Then the "Lady Letty" fell over until her masts lay flat on the water, and a second later she rolled upside down. For a moment they could see her red iron bottom through the mist of blowing foam. Suddenly it sank out of sight. She was gone.
+
+And then, as quickly as it had come, the storm passed. The sun returned, the sky turned blue, and the sea became smooth. The warmth of the tropics closed around the "Bertha Millner," which was once more rolling gently on the ocean.
+
+Nothing was left of the "Lady Letty" or of the drunken captain. Kitchell had gone down with his prize. The Chinese crew of the "Bertha Millner" stood close together at the front, talking wildly, pointing and looking over the sides in confusion.
+
+Wilbur and Moran were left alone on the open Pacific.
+
+When Wilbur came on deck the morning after the bark sank, he was surprised to find the schooner sailing again. He and Charlie had slept in the front of the ship that night, Charlie with the crew and Wilbur in the captain's hammock. They had moved because of a sharp order that Moran had given the evening before.
+
+She had looked straight at Wilbur, frowning, and had spoken in a fine, deep voice that he noticed for the first time. "I sleep at the back, in the cabin," she said shortly. "You and the Chinese man sleep at the front. Understand?"
+
+Wilbur had been planning to do exactly that. As for Charlie and the crew, they now felt an almost superstitious respect for her, because saving the schooner had seemed like a miracle.
+
+Wilbur met her again at breakfast. She was still wearing men's clothes, some of Kitchell's, with boots up to the knee. But now she wore no hat, and her great mass of pale yellow hair was tied in long braids, nearly as thick as a man's arm. Her face was red, which made her pale blue eyes look very striking, and her heavy, sandy eyebrows easily came down in a frown. She ate with her knife. When she had pushed away her plate, Wilbur noticed that she drank half a glass of whiskey and water.
+
+Their conversation was rather dull, for they had nothing in common to talk about. She did not mention her father's death, which she had no doubt known about even before she was rescued. Toward Wilbur she was defiant and suspicious. Only once did she relax.
+
+"How did you come to be on board here with these rat-eaters? You're no sailor," she said suddenly.
+
+"Huh!" laughed Wilbur, without any joy. "Huh! I was shanghaied." He meant that he had been kidnapped to work on the ship.
+
+Moran hit the table with her red fist and shouted with laughter, as deep and clear as a bell.

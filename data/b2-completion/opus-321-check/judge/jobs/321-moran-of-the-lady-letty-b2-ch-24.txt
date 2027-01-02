@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Vi. A Sea Mystery (2/4)
+
+TEXT:
+“There, what’s that?” exclaimed Wilbur under his breath. A gentle shaking, barely noticeable, ran through the schooner. Under his hand, which was holding the rail, Wilbur could feel a faint trembling in her frame. It stopped, began again, and slowly died away.
+
+“Well, what the devil is it?” he muttered impatiently, trying to control the returning feeling of fear.
+
+Moran shook her head, biting her lip.
+
+“It’s beyond me,” she said, frowning. “Can you see anything?” The sky, sea, and land were unbroken stretches of emptiness. There was no breath of wind.
+
+“Listen,” said Moran. Far off toward the land came the faint, sleepy call of a quail, and the high sound of countless crickets; a long ripple washed up the slope of the beach and slid back into the ocean. Wilbur shook his head.
+
+“Don’t hear anything,” he whispered. “Sh—there—she’s trembling again.”
+
+Once more a long but faint shaking ran through the Bertha Millner from bow to stern, and from the bottom of the hull to the top of the mast. There was a barely audible creaking of joints and boards. The oil in the deck tubs trembled. The vibration was so fine and rapid that it tickled the soles of Wilbur’s feet as he stood on the deck.
+
+“I’d give two fingers to know what it all means,” murmured Moran in a low voice. “I’ve been at sea for—” Then suddenly she cried aloud: “Steady all, she’s lifting again!”
+
+The schooner rose slowly under them, this time by the stern. Up she went, up and up, while Wilbur gripped a rope to keep his place and tried to hold down his heart, which seemed to beat against the roof of his mouth.
+
+“God!” cried Moran, her eyes blazing. “This thing is—” The Bertha suddenly came down to an even position, rocking in that glassy sea as if in a strong current. The deck was wet with spilled oil. Far out in the bay the ripples spreading from the schooner blurred the reflections of the stars. The Chinamen crowded up the hatch, talking loudly and in high voices. Again the Bertha Millner lifted and sank, the tubs sliding on the deck, the masts shaking like reeds, the timbers groaning aloud with the strain. In the stern something cracked and smashed. Then the trouble died away, the ripples faded into the ocean, and the schooner settled, quite motionless.
+
+“Look,” said Moran, her face toward the Bertha’s stern. “The rudder is out of its fittings.” It was true—the Bertha Millner’s steering gear was broken loose.
+
+There was no more sleep for anyone on board that night. Wilbur walked the rear deck, sick with a feeling he dared not name. Moran sat by the broken rudder-head, a useless pistol in her hand, swearing under her breath from time to time. Charlie appeared on the rear deck at intervals, looked at Wilbur and Moran with wide-open eyes, and then went away. On the forward deck the crew stuck strips of red paper with mottoes on them to the mast, and filled the air with the smell of their incense sticks.
+
+“If one could only see what it was,” growled Moran between her clenched teeth. “But this—this damned heaving and trembling, it—it’s strange.”
+
+“That’s it, that’s it,” said Wilbur quickly, facing her. “What are we going to do, Moran?”
+
+“Stick it out!” she exclaimed, striking her knee with her fist. “We can’t leave the schooner—I won’t leave her. I’ll stay by this old tub as long as two planks in her hold together. Were you thinking of running away?” She fixed him with her frown.
+
+Wilbur looked at her, sitting upright by the damaged rudder, her head bare, her braids of yellow hair hanging over her chest, sitting there in man’s clothes and man’s boots, the pistol at her side. He shook his head.
+
+“I’m not leaving the Bertha till you do,” he answered; adding: “I’ll stand by you, mate, until we—”
+
+“Feel that?” said Moran, holding up a hand.
+
+A fine, quivering tremble was running through every beam of the schooner, making each rope shake like a harp-string. It passed away; but before either Wilbur or Moran could comment on it, it began again, this time much more clearly. Charlie rushed aft, his long braid of hair flying.
+
+“What make um shake so much?” he shouted. “What for him shake? No savvy, no likee, pretty much very afraid; aie-yah, aie-yah!”
+
+Slowly the schooner rose as though on the top of some huge wave, slowly it settled, and again gradually lifted until Wilbur had to catch at the rail to keep his balance. The shaking grew so strong that their very teeth chattered with it. Below in the cabin they could hear small objects falling from the shelves and table. Then with a sudden drop the Bertha fell back to her level again, the spilled oil pouring from the openings at the sides of the deck, the masts rocking, the water churning and splashing from her sides.
+
+And that was all. There was no sound—nothing was in sight. There was only the frightened trembling of the little schooner and that long, slow rise and lift.

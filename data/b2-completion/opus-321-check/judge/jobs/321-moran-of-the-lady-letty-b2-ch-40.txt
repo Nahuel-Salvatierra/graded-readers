@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Ix, The Capture Of Hoang (5/8)
+
+TEXT:
+Beyond, on the beach, was a flat-bottomed dinghy, unpainted and foul with dirt. But all around the house the sand had been scooped and piled to form a low barricade, and behind this barricade Wilbur saw the beach-combers. There were eight of them. They were alert and ready, their hatchets in their hands. The gaze of each of them was fixed directly upon the sand-break which sheltered the Bertha Millner's officers and crew. They seemed to Wilbur to look him straight in the eye. They neither moved nor spoke. The silence and absolute lack of motion on the part of these small, half-naked Chinamen, with their ape-like faces and twinkling eyes, was ominous.
+
+There could be no longer any doubt that the beach-combers had known of their enemies' movements and were perfectly aware of their presence behind the sand-break. Moran rose to her feet, and Wilbur and Charlie followed her example.
+
+"There's no use hiding," she said; "they know we're here."
+
+Charlie called up the crew. The two parties were ranged face to face. Over the eastern rim of the Pacific the blue whiteness of the early dawn was turning to a dull rose-gold at the heart of the sunrise. The headlands of Magdalena Bay stood black against the pale glow; overhead, the greater stars still shone. The monotonous, faint ripple of the creek was the only sound. It was about 3:30 o'clock.
+
+X. A BATTLE
+
+Wilbur had imagined that the fight would be hardly more than a wild rush down the slope of the beach, a dash over the beach-combers' breastworks of sand, and a brief hand-to-hand struggle around the old cabin. In all accounts he had ever read of such affairs, and in all ideas he had held on the subject, this had always been the case. The two bodies had crashed together like a college rush, there had been five minutes' play of knife and club and gun, a confused whirl of dust and smoke, and all was over before one had time either to think or be afraid. But nothing of the kind happened that morning.
+
+The Bertha Millner's crew, in a long line, Moran at one end, Wilbur at the other, and Charlie in the center, came on toward the beach-combers, step by step. There was little outcry. Each fighter singled out his enemy, and made slowly for him with eyes fixed and weapon ready, regardless of the movements of his mates.
+
+"See any rifles among them, Charlie?" shouted Moran, suddenly breaking the silence.
+
+"No, I think they have none," answered Charlie.
+
+Wilbur took another step forward and cocked his revolver. One of the beach-combers shouted out something in angry dialect, and Charlie instantly responded. All this time the line had been slowly advancing upon the enemy, and Wilbur began to wonder how long that heartbreaking suspense was to continue. This was not at all what he had imagined. Already he was within twenty feet of his man, could see the evil glint of his slanting, small eye, and the shine of his yellow body, naked to the belt. Still foot by foot the forward movement continued. The Chinese on either side had begun exchanging insults; the still, hot air of the tropic dawn was alive with the Cantonese words tossed back and forth like tennis-balls over the low sand rampart. The thing was degenerating into a farce—the Bertha's Chinamen would not fight.
+
+Back there, under the shelter of the schooner, it was all very well to talk, and they had been very brave when they had all flung themselves upon Hoang. Here, face to face with the enemy, the sun striking flashes from their knives and spades, it was a vastly different matter. The thing, to Wilbur's mind, should have been done suddenly if it was to be done at all. The best course now was to return to camp and try some other plan. Charlie shouted a direction to him in broken English that he did not understand, but he answered all right, and moved forward another step so as to be in line with the coolie at his left.
+
+The liquor that he had drunk before starting began suddenly to affect him, yet he knew that his head was still clear. He could not bring himself to run away before them all, but he would have given much to have discovered a good reason for postponing the fight—if fight there was to be.
+
+He remembered the cocked revolver in his hand, and, suddenly raising it, fired point-blank at his man, not fifteen feet away. The hammer snapped on the nipple, but the cartridge did not explode. Wilbur turned to the Chinaman next him in line, exclaiming excitedly:
+
+"Here, say, have you got a knife—something I can fight with? This gun's no good."
+
+There was a shout from Moran:
+
+"Look out, here they come!"
+
+Two of the beach-combers suddenly sprang over the sand breastworks and ran toward Charlie, their knives held low in front of them, ready to rip.
+
+"Shoot! shoot! shoot!" shouted Moran rapidly.

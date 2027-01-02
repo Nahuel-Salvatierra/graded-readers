@@ -1,0 +1,63 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Iii. The Lady Letty (2/5)
+
+TEXT:
+Kitchell gazed doubtfully at the first few strokes, then with growing interest watched the tremendous reach, the powerful drive of the knees, the swing, the easy catch of the water, and the perfect recovery. The small boat was cutting the water like a motor launch, and between strokes there was the least possible loss of speed.
+
+"I'm a bit out of form just now," remarked Wilbur, "and I'm used to the sliding seat; but I guess it'll do." Kitchell glanced at the human machine that had once been Number 5 in the Yale boat, and then at the water hissing from the small boat's bow. "My God!" he said, under his breath. He spat over the bow and sucked the tobacco juice from his mustache, thoughtfully.
+
+"I remarked," he observed, "that you had brains, my son."
+
+A few minutes later the captain, who was standing in the small boat's bow and alternately watching the ocean's surface and looking back to the Chinese sailor standing on the schooner's masthead, uttered an exclamation:
+
+"Steady, take in your oars, quiet now, quiet, you damn fools! We're right on them—four, by God, and as big as dining tables!"
+
+The oars were taken in. The small boat's speed decreased. "Take out your paddles, sit on the side of the boat, and paddle easy." The sailors obeyed. The captain's voice dropped to a whisper. His back was toward them, and he gestured with one free hand. Looking out over the water from his seat on the side of the boat, Wilbur could make out a round, greenish mass like a patch of floating seaweed, just under the surface, some sixty yards ahead.
+
+"Easy starboard," whispered the captain under his elbow. "Go ahead, port; easy all, steady, steady."
+
+The affair began to take on the intensity of a little drama—a little drama of mid-ocean. In spite of himself, Wilbur was excited. He even found occasion to observe that the life was not so bad, after all. This was as good fun as hunting deer. The small boat moved forward by inches. Kitchell's whisper was as faint as a dying infant's: "Steady all, steady, steady—"
+
+He lunged forward sharply with the hook, and shouted aloud: "I got him—grab hold of his back flippers, you fool swabs; grab hold quick—don't you let go—got him there, Charlie? If he gets away, you swine, I'll rip you open with the hook—heave now—heave—there—there—so, stand clear of his jaws. Strike me! He's a whopper. I thought he was going to get away. He saw me just as I swung the hook, and ducked his head."
+
+Over the side, bundled without ceremony into the boat, clawing, thrashing, clattering, and blowing like the exhaust of a small engine, tumbled the great green turtle, his wet green shell three feet from edge to edge, the hook firmly stuck in his body, just under the front flipper. From under his shell stuck out his snakelike head and neck, wrinkled like that of an old man. He was waving his head from side to side, the jaws snapping like a snapped silk handkerchief. Kitchell pushed him away with a paddle. The turtle stretched his neck, and catching the bit of wood in his jaw, bit it in two in a single grip.
+
+"I told you so. I told you to stand clear of his jaws. If that had been your shin now, eh? Hello, what's that?"
+
+Faintly across the water came a long shouting from the schooner. Kitchell stood up in the small boat, shading his eyes with his hat.
+
+"What's the matter with them now?" he muttered, with the uneasiness of a captain away from his ship. "I ought to have left Charlie on board—or you, son. Who's doing that yelling? I can't make out."
+
+"Up in the lookout barrel," exclaimed Wilbur. "It's Jim. See, he's waving his arms."
+
+"Well, why does he wave his damn fool arms?" growled Kitchell, angry because something was going on that he did not understand.
+
+"There, he's shouting again. Listen—I can't make out what he's yelling."
+
+"He'll yell to a different tune when I get my hands on him. I'll twist the head of that swab until he'll have to walk backward to see where he's going. Why does he wave his arms—why does he yell like a damn fool bird? What's he say, Charlie?"
+
+"Jim shout a lot, I can't tell. Maybe—I think he shouts, come back quickly."
+
+"We'll see. Oars out, men, give way. Now, son, put a little of that Yale power in the stroke."
+
+In the lookout barrel Jim still yelled and waved like a man out of his mind, while the small boat returned at a smart speed toward the schooner. Kitchell boiled with fury.
+
+"Oh," he murmured softly through his gritted teeth. "Just let me lay my two hands on you once, you jabbering yellow fool bird. Believe me, you'll dance. Shut up!" he roared. "Shut up, you crazy fool. Aren't we coming as fast as we can?"
+
+The small boat bumped alongside, and the captain was over the rail like quicksilver. The sailors were all in the bow, looking and pointing to the west. Jim slid down the rope ladder, bursting with news he could hardly hold in. Before his feet had touched the deck, Kitchell had kicked him back into the ropes, shouting curses.

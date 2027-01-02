@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Xiii. Moran Sternersen (1/3)
+
+TEXT:
+San Francisco once more! For two days the Bertha Millner had been fighting her way up the coast, against north winds and heavy waves.
+
+Magdalena Bay had been warm, still and sleepy under a golden tropical sun. There they had seen the hot white beach, the strange shapes that the morning heat made in the air, the brilliant sunsets, and the mystery of purple nights full of stars and moonlight. Now all that was gone. Instead there was the strong, healthy noise of the Trades, the steady ocean winds, and the sound of waves breaking toward the land. Endless gray-green waves ran past the schooner without a pause. Most went by silently, but sometimes one broke into white foam, or hit the back of the ship hard and threw icy water over her decks.
+
+It was cold, and at times thick fog hid the whole sea. To the east, a line of bare hills seemed to move slowly south as they sailed by. They passed lighthouses, and lines of smoke on the western horizon showed where steamships were going. Once they passed close to a huge sailing ship, one of those that make the long voyage around Cape Horn. All her sails were up and full of wind, and she rolled slowly and calmly in waves that made the little schooner dance.
+
+At last the Farallones, a group of small islands, appeared over the edge of the ocean to the north. Then came the whistling buoy, which warns ships with its sound, the Seal Rocks, the Heads, and Point Reyes. Then they saw the Golden Gate, the entrance to the bay, with the old red Presidio beside it, and Lime Point with its watching cannon. By noon, just five months after she had left, the Bertha Millner had dropped her anchor in San Francisco Bay, a few hundred yards from the Lifeboat Station. It was a gray, stormy day, with a strong wind and some rain.
+
+Here the schooner was still three or four miles from the city and its docks. But Moran hated the idea of going any closer to civilization. Wilbur himself was glad to avoid public attention for at least one day, because he believed that the Bertha's return was sure to attract it. He also remembered that the little ship was carrying a fortune of $100,000. He decided that nobody along "the Front", as the dock area was called, should know about it until it could be safely brought to land and stored.
+
+For days, and even weeks, Wilbur had looked forward eagerly to coming home. He had imagined himself back in the places he used to visit, in his club, and in the houses on Pacific Avenue where he was a welcome guest. But as soon as the noise of the anchor chain stopped, his feelings changed in a strange way. A new man seemed to have suddenly come to life inside him: the Wilbur who was mate of the Bertha Millner, the Wilbur who belonged to Moran. This new man believed that there was nothing to want in city life. What he wanted was the moving deck of a schooner, the great winds, the huge circle of the ocean, and the horizon that always stayed ahead of his ship. That was what he told himself, and what he believed. What could the city offer him? What amusements? What excitement? He had been thrown out of his smooth, orderly life into the unknown.
+
+He had known romance, and the power of great, simple, primitive feelings. He had sat down to eat with pirates. He had seen wild passions suddenly break free, and he had felt death pass close behind his neck like a quick breath of cold air. City life, his old life, had no charm for him now. Wilbur honestly believed that he had changed to the bottom of his heart. He thought that from now on, like Moran, he would be a sailor and a wanderer, and he saw himself spending the rest of his life with her on their faithful little schooner. The whole round world would be their playground. The earth and the great seas would belong to them, and nobody could stop them. The two of them belonged to each other. Once they were outside the Heads again, they would leave the land of cities and small things behind them, and they would be alone once more, alone in the great world of romance.
+
+About an hour after they arrived, Hoang and the crew were tying up the front sails and lowering the dory, the small boat, over the side. Moran said to Wilbur:
+
+"It's good we came in when we did, mate. The barometer is falling fast, so bad weather is coming, and the wind is getting stronger from the west. We're going to have a storm. The tide will be going out in a little while, and we could never have come in against wind and tide."

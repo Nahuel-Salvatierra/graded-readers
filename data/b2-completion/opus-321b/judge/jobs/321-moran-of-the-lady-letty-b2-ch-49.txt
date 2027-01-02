@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Xii. New Conditions (1/4)
+
+TEXT:
+The winter season at the Hotel del Coronado had been unusually lively that year. The young lady who wrote the society news, in the form of a diary, for a San Francisco weekly paper had said a great deal about the hotel's "endless parties". She had also named Mr. Nat Ridgeway of San Francisco as an important new guest. He had come down from the city on his elegant and expensive yacht, the Petrel, with a cheerful group of friends. Most of them were debutantes, young women who had entered society that season. One of these was Miss Josie Herrick. People were still gossiping about the lavender tea party that had introduced her to society. The report went on and on in this way.
+
+The Petrel had been in the harbor for only a few days, and this evening the hotel was giving a dance in honor of her arrival. It was to be a cotillon, a formal dance in which couples follow a leader and often change partners. Nat Ridgeway was going to lead it with Josie Herrick. A group had gone by coach to Tia Juana that day, and Miss Herrick had returned only just in time to dress. Her mother, her younger sister, her maid and a hotel maid all helped. By 9:30 she was ready, a pretty little figure in a tight corset, all white satin and fine, light cloth, with her hair piled high. She carried yellow roses, ordered by telegraph from Monterey. About an hour later, Ridgeway signaled to the waiting musicians and led her off in a quick two-step. There was no more graceful little figure on the floor of the hotel's splendid round ballroom.
+
+The cotillon was a great success. The young officers of the monitor, the warship that was then anchored near the hotel, came in uniform. There were also enough members of San Francisco's "dancing set" to give the party the energy it needed. Even Jerry Haight was there, although he belonged more to the "country-club set" and had spent the early part of that winter hunting large deer in Oregon. He was one of the "rovers", the men without partners. They stood together around the cold, windy doorways, and tried to look as if they did not care each time Ridgeway gave the signal for a "break", when the ladies could choose new partners.
+
+The dancers had gone around the hall once, and the first group was dancing again. As Ridgeway guided Miss Herrick past the rovers, she looked along the row of white shirts for Jerry Haight.
+
+"Do you see Mr. Haight?" she asked Ridgeway. "I wanted to choose him this time. I owe him two dances already, and he'll never forgive me if I forget him now."
+
+Jerry Haight had gone to the hotel office to rest for a few moments and smoke a cigarette, and she could not see him anywhere. When the break came, Miss Herrick gave up hope of finding him and went to choose one of the young officers. Suddenly she bumped into Jerry, who was pushing his way eagerly across the floor toward the musicians' platform.
+
+"Oh!" she cried. "Mr. Haight, you've missed your chance. I've been looking for you."
+
+But Jerry did not hear. He seemed very excited. He crossed the floor, almost running, and went up on the platform. The musicians were softly playing "La Paloma", and he made them stop at once.
+
+"Hey, Haight!" cried Ridgeway, who was nearby. "You can't spoil my dance like that."
+
+"Play a call there on your horn," Haight said quickly to one of the musicians. "Anything to make them keep quiet a moment."
+
+The man played a couple of notes, and the dancers stopped just as they were changing partners. Feet stopped moving and the conversation died. No doubt someone had found a diamond brooch, or there was some news about supper. But Jerry Haight threw out his arm, with the forgotten cigarette still between his fingers, and shouted breathlessly:
+
+"Ross Wilbur is out in the office of the hotel!"
+
+There was a moment of silence, and then a great shout. Wilbur was found! Ross Wilbur had come back from the dead! People had searched for him without success from Buenos Ayres in the south to the Aleutian Islands in the north. He had puzzled every detective office on the coast, and there were a thousand theories about him. His name had been in the big, frightening headlines of every newspaper west of the Mississippi. One afternoon he had been seen at a fashionable tea and at his club, and then he had suddenly disappeared from the world, without leaving even a button behind. Some said that he had killed himself, some that he had been murdered, and some that kidnappers had taken him. He was the hero of some terrible story that would never be told. He was a mystery and a legend, and now here he was! He had come back from the unknown, as if he had dropped from the clouds or come up out of the earth. Like a god at the end of an old play, he would explain in a single moment all the mysteries of those past winter months.
