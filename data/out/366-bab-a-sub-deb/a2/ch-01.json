@@ -14,12 +14,139 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.795Z",
-    "judgeModel": "provisional",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'A theme is a piece of writing' is unclear; 'theme' here means a school essay, not a topic.",
+        "quote": "A theme is a piece of writing.",
+        "rewriteHint": "Say: 'A theme is a short piece of writing for school. It is like an essay.'"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Narrator is a Sub-Deb at a girls' school",
+      "Theme has Introduction, Body, Conclusion",
+      "Subject: an interesting event of my Christmas holidays",
+      "Narrator's exile was unfair; she asks the Upper House for fair treatment",
+      "Sister Leila is 20 months older",
+      "Tommy Gray lives next door",
+      "Parents raised her strictly; a governess followed her",
+      "Dancing school with unhappy little boys",
+      "School rules: walks, Shakespeare shows, limited magazines, Barbara Armstrong's photograph punishment",
+      "Principal is pleasant; school is excellent but shows little of life",
+      "Punishment: French translation work and bed at nine",
+      "Story begins with worry before December 15 and Christmas party invitations"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear at A2",
+      "No idioms or poetic metaphors",
+      "Do not remove the Dryden and Shakespeare quotations, but explain them simply",
+      "Keep the first-person narrator voice",
+      "Do not add new characters or plot events",
+      "Avoid rare words without a short definition"
+    ],
+    "summary": "The text is mostly simple and readable, but several sentences are too abstract or elliptical for A2 (e.g. 'A theme is a piece of writing', 'Then where are we?', 'I think I should tell them'), and some vocabulary is above level (perspicuity, vivacity, rigor, exprest, governess, sash, butler, athletic coach). Fix these by adding short definitions, splitting long sentences, and replacing rare words with common ones. Keep the narrator's voice, the school setting, the unfair-exile complaint, the sist",
+    "checkedAt": "2027-01-02T02:10:49.745Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

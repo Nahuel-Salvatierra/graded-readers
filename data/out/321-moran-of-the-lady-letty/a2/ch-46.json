@@ -14,12 +14,136 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:56.943Z",
-    "judgeModel": "provisional",
+    "approvalPct": 72,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Vocabulary 'beaten beach-comber' may be unclear; 'beaten' as adjective is not A2.",
+        "quote": "take the beaten beach-comber on board",
+        "rewriteHint": "take the hurt beach-comber on board"
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Idiomatic phrase 'dared look his men in the eye' is above A2.",
+        "quote": "He no longer dared look his men in the eye.",
+        "rewriteHint": "He was afraid to look at his men."
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Wilbur, Moran, Jim, Hoang",
+      "Decision to take the beaten beach-comber to San Francisco",
+      "Preparations to free the Bertha Millner at high tide",
+      "Sailing out of Magdalena Bay",
+      "Wilbur and Moran's private goodbye on deck",
+      "Moran's confession of love and change",
+      "References to the fight and burned whale cabin"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear at A2",
+      "No idioms or poetic metaphors",
+      "Keep dialogue natural but simple",
+      "Do not remove character names or key plot beats",
+      "Avoid complex clauses with multiple ideas"
+    ],
+    "summary": "The text is mostly readable at A2, with clear short sentences and helpful glosses for nautical terms. A few sentences are too complex or use vocabulary above A2 (e.g., 'beaten beach-comber', 'dared look his men in the eye', 'spoke of the wheel', 'of a sudden'). Simplify these while keeping the emotional dialogue and plot beats. Do not lengthen sentences that are already clear.",
+    "checkedAt": "2027-01-02T02:06:00.049Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

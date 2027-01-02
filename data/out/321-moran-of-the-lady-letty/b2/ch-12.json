@@ -9,12 +9,145 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:56.973Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Long sentence with a colon and a four-item list of nautical terms; heavy for B2.",
+        "quote": "the high lookout of the schooner, the sharp salt air, the Chinese sailors grouped far below, the deep blue of the warm ocean, and out there the abandoned ship, rolling her light hull until the lowest line of her side flashed in the sun.",
+        "rewriteHint": "Split into two sentences and simplify: 'It was hard to resist the excitement. The schooner's lookout was high, the air was sharp and salty, the Chinese sailors stood far below, and the ocean was deep blue. Out there the abandoned ship rolled, and the lowest line of her side flashed in the sun.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Dense list of sail names and technical terms; may overload B2 readers.",
+        "quote": "the topsails, the topgallant sails, the lower staysails, and the royals",
+        "rewriteHint": "Simplify to: 'Many of her sails were still set, including the upper and lower sails.' Keep the image of the swinging yards but reduce the technical list."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Technical terms (yards, supports, boom, stern deck) and a repeated 'rolled and rolled and rolled' may be confusing.",
+        "quote": "the yards were swinging back and forth in their supports. The rear sail was pulled up, and its long boom beat uselessly over the stern deck as the bark rolled and rolled and rolled.",
+        "rewriteHint": "Simplify: 'The long poles that held the sails were swinging back and forth. The rear sail was pulled up, and its long wooden pole beat uselessly over the back deck as the ship rolled.'"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Technical terms (mainmast, base, ropes and stays hung slack) and abstract phrasing.",
+        "quote": "The mainmast was moving loosely in its base, and the ropes and stays hung slack.",
+        "rewriteHint": "Simplify: 'The main mast was moving loosely at its base, and the ropes hung loose.'"
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Captain Kitchell (Alvinza Kitchell)",
+      "Wilbur",
+      "Charlie",
+      "the schooner Bertha Millner",
+      "the abandoned bark Lady Letty",
+      "the Six Companies (Kitchell's owners)",
+      "the plan to board the bark and claim salvage money",
+      "the shark fins in the water",
+      "the hissing sound and the damaged deck",
+      "the coal-gas explanation for the abandonment"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "do not remove character names or plot beats",
+      "do not add new events or dialogue",
+      "do not use idioms or poetic metaphors beyond the original",
+      "do not simplify the dialogue's rough, colloquial voice"
+    ],
+    "summary": "The text is well suited to B2: clear narrative, manageable vocabulary, and mostly short-to-medium sentences. A few sentences are long, list-heavy, or contain nautical jargon (topgallant sails, staysails, royals, yards, boom, mainmast) that may overload B2 readers. Fix only those dense sentences by splitting them or simplifying the technical terms; leave the dialogue, character names, and plot beats intact.",
+    "checkedAt": "2027-01-02T02:00:28.528Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

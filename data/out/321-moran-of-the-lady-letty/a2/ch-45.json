@@ -14,12 +14,159 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:56.942Z",
-    "judgeModel": "provisional",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Vocabulary too advanced: 'quarrel' is B1+.",
+        "quote": "I brought Charlie into our quarrel.",
+        "rewriteHint": "Use 'fight' or 'problem': 'I brought Charlie into our fight.'"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Complex phrasing and vocabulary: 'wild girl', 'swore at', 'foolish'.",
+        "quote": "Where was the wild girl of the night before? She swore at him. She called his small doubts about right and wrong foolish.",
+        "rewriteHint": "Simplify: 'Where was the angry girl from last night? She said bad words to him. She said his ideas about right and wrong were stupid.'"
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Idiomatic and complex: 'with no patience', 'took the same chances'.",
+        "quote": "Hoh! he answered with no patience. Charlie will live. Also, I did not force him to do anything. We took the same chances.",
+        "rewriteHint": "Use simpler: 'Hoh! he said angrily. Charlie will live. I did not make him do anything. We took the same risks.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Nautical idiom: 'put to sea', 'catch the tide'.",
+        "quote": "We will put to sea as soon as we can catch the tide.",
+        "rewriteHint": "Say: 'We will leave the shore when the water is high.' or 'We will go to sea when the tide is right.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Vocabulary: 'beach-combers' is explained but still advanced; 'get loose' is idiomatic.",
+        "quote": "He must not get loose on the boat. He must not burn the boat before we get back. I do not plan to take these beach-combers back to San Francisco with us.",
+        "rewriteHint": "Simplify: 'He must not escape on the boat. He must not burn the boat before we return. I do not plan to take these shore men back to San Francisco.'"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Vocabulary: 'ambergris' is glossed but the sentence is long and complex.",
+        "quote": "They put the ambergris again in the small front room. Ambergris is a valuable stuff from whales.",
+        "rewriteHint": "Shorten: 'They put the ambergris in the small front room again. Ambergris is valuable material from whales.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Nautical terms: 'schooner', 'set off'.",
+        "quote": "The boat set off at once for the schooner. A schooner is a sailing ship.",
+        "rewriteHint": "Say: 'The boat left at once for the schooner. A schooner is a sailing ship.'"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Complex: 'wide curve of the beach'.",
+        "quote": "They walked around the wide curve of the beach.",
+        "rewriteHint": "Simplify: 'They walked around the big curve of the beach.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Poetic/metaphorical: 'A hard sun beat on them.'",
+        "quote": "A hard sun beat on them.",
+        "rewriteHint": "Say: 'The sun was very hot on them.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Vocabulary: 'junk' is glossed but sentence is long; 'wrecked' may be B1.",
+        "quote": "Your junk is wrecked. A junk is a Chinese sailing boat.",
+        "rewriteHint": "Simplify: 'Your junk is broken. A junk is a Chinese sailing boat.'"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Complex and long; 'filed down to his gums' is vivid but advanced.",
+        "quote": "Your teeth are filed down to your gums.",
+        "rewriteHint": "Say: 'Your teeth are cut short.' or 'Your teeth are very short.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Idiomatic: 'teach you a lesson', 'get too much', 'by right'.",
+        "quote": "I hope this will teach you a lesson. Do not try to get too much the next time. Be content with what is yours by right.",
+        "rewriteHint": "Simplify: 'I hope you learn from this. Do not try to take too much next time. Be happy with what is yours.'"
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Vocabulary: 'abalone' is glossed but sentence is long.",
+        "quote": "There is plenty of turtle and abalone. Abalone is a sea shell animal.",
+        "rewriteHint": "Shorten: 'There are many turtles and abalone. Abalone is a sea animal with a shell.'"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Complex: 'gun practice', 'call here'.",
+        "quote": "Some American war ships come down to this bay. I believe they come twice a year for gun practice. If we meet any on the way up, we will ask them to call here.",
+        "rewriteHint": "Simplify: 'Some American warships come to this bay. I think they come twice a year to practice shooting. If we meet them, we will ask them to come here.'"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Vocabulary: 'plait' is B1+.",
+        "quote": "He plaited it again.",
+        "rewriteHint": "Say: 'He braided it again.' or 'He tied it again.'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Idiom: 'lose face' is explained but the explanation is a separate sentence; keep but simplify.",
+        "quote": "I lose face, answered Hoang at last. He spoke calmly. To lose face means to lose respect.",
+        "rewriteHint": "Keep but simplify: 'I lose face,' answered Hoang at last. He spoke calmly. 'To lose face' means to lose respect."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Complex: 'ashamed', 'boss'.",
+        "quote": "I am very ashamed. You fight my China boys. You catch me. My boys will not have me for boss.",
+        "rewriteHint": "Simplify: 'I am very ashamed. You fight my Chinese men. You catch me. My men will not want me as boss.'"
+      }
+    ],
+    "mustKeep": [
+      "Moran",
+      "Wilbur",
+      "Charlie",
+      "Hoang",
+      "Jim",
+      "the Bertha",
+      "the prize (ambergris)",
+      "the two prisoners",
+      "the small boat",
+      "the schooner",
+      "Hoang's men",
+      "Hoang loses face"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already A2",
+      "no idioms or slang without explanation",
+      "no poetic metaphors",
+      "avoid nautical jargon unless glossed simply",
+      "keep dialogue natural but simple",
+      "do not add new plot events"
+    ],
+    "summary": "The plot and characters are clear, but several sentences use B1+ vocabulary and complex structures (e.g., 'quarrel', 'put to sea', 'catch the tide', 'beach-combers', 'ambergris', 'schooner', 'junk', 'abalone', 'plait', 'lose face'). Simplify these to A2-level words or short explanations. Keep the dialogue and action beats; do not lengthen sentences that are already simple. Replace idioms and nautical terms with plain English or brief glosses. Ensure each sentence is short and clear for A2 reader",
+    "checkedAt": "2027-01-02T02:00:27.906Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

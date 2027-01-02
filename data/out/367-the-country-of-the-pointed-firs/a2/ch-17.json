@@ -18,12 +18,153 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:29:38.517Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "abstract phrasing 'felt startled in that silence'",
+        "quote": "I felt startled in that silence.",
+        "rewriteHint": "The silence surprised me."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'shy timid air' is slightly literary",
+        "quote": "He had a shy timid air.",
+        "rewriteHint": "He seemed shy and quiet."
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'Before that moment' and 'imagined' repeated; slightly complex",
+        "quote": "Before that moment I imagined a different brother.",
+        "rewriteHint": "Before I met him, I imagined a different brother."
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'rough awkward young man' may be unclear",
+        "quote": "I imagined a rough awkward young man.",
+        "rewriteHint": "I imagined a rough, clumsy young man."
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'the respect due to age' is abstract",
+        "quote": "I needed to give William the respect due to age.",
+        "rewriteHint": "I needed to show William respect because he was old."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'accepted the plain facts' is abstract",
+        "quote": "I accepted the plain facts at that same moment.",
+        "rewriteHint": "At that moment, I accepted the simple truth."
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "William",
+      "Mrs. Todd (Almira Todd)",
+      "the narrator",
+      "William is about sixty, shy, and looks like his mother",
+      "the narrator helps carry the potato basket with a hoe",
+      "they talk about weather and mackerel",
+      "Mrs. Todd greets them and mentions a money account",
+      "William invites the narrator to the rock ledge",
+      "they climb the hill and see wasps' nest and fish-hawk nests",
+      "William gives the narrator linnaea flowers",
+      "they reach the highest point and see the whole island and ocean",
+      "William says there is no other view like this"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "do not add new characters or plot events",
+      "keep vocabulary concrete and common",
+      "do not change the chapter titles"
+    ],
+    "summary": "The text is mostly suitable for A2 graded reading: short sentences, concrete vocabulary, and clear plot. A few sentences use abstract or slightly literary wording (e.g., 'the respect due to age', 'on simple friendly terms', 'the first step into company was the hard one', 'Nothing closed a person in') and should be simplified. Keep names, plot beats, and the simple descriptive sentences as they are; do not lengthen or add complexity.",
+    "checkedAt": "2027-01-02T02:12:20.192Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

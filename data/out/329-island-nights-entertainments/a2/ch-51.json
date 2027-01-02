@@ -18,12 +18,136 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.367Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'leeward' is above A2 even with the gloss; the phrase is confusing.",
+        "quote": "A strong wind blew from the leeward (the side away from the wind).",
+        "rewriteHint": "A strong wind blew from behind them. The wind pushed the boat forward."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Kalamake",
+      "Keola",
+      "Pili's boat",
+      "the Sea of the Dead",
+      "Kalamake growing huge",
+      "Kalamake breaking the boat",
+      "Keola in the sea",
+      "Keola rescued by sailors",
+      "the lantern as the light",
+      "Keola lying to the sailors"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep glosses for hard words",
+      "do not add new plot events",
+      "keep short, simple sentence structure"
+    ],
+    "summary": "The text is mostly good A2 graded reading: short sentences, clear plot, and helpful glosses for hard words. A few sentences are a bit dense or use words above A2 (e.g. 'leeward', 'crushed', 'shame', 'concertina' references). Fix those lightly without changing the story. Leave the many already-simple sentences alone.",
+    "checkedAt": "2027-01-02T02:01:41.983Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

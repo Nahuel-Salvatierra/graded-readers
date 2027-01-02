@@ -14,12 +14,167 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:56.998Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Complex sentence with multiple clauses and a double negative-like structure ('I wouldn't like to feel that I'd got Charlie into our quarrel only to have him killed')",
+        "quote": "I wouldn't like to feel that I'd got Charlie into our quarrel only to have him killed.",
+        "rewriteHint": "I don't want to feel that I brought Charlie into our fight just to get him killed."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Idiomatic phrase 'in no little amazement' may confuse B2 learners",
+        "quote": "Wilbur stared at this new Moran in no little amazement.",
+        "rewriteHint": "Wilbur stared at this new Moran with great surprise."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and 'sworn at' may be slightly complex",
+        "quote": "Where was the reckless, untamed girl of the night before, who had sworn at him and attacked his small worries about right and wrong?",
+        "rewriteHint": "Where was the reckless, wild girl from the night before? She had sworn at him and attacked his small worries about right and wrong."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Sentence is long and contains 'At all events' which is slightly formal",
+        "quote": "At all events, we got what we wanted.",
+        "rewriteHint": "In any case, we got what we wanted."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and 'put to sea' (nautical idiom)",
+        "quote": "We'll get back to the Bertha now and put to sea as soon as we can catch the tide.",
+        "rewriteHint": "We'll get back to the Bertha now and set sail as soon as the tide is right."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Complex sentence with 'if he doesn't get loose on the boat and set it on fire before we can get back' and 'beach-combers' (uncommon term)",
+        "quote": "We've got to have a talk with Hoang, if he doesn't get loose on the boat and set it on fire before we can get back. I don't plan to take these beach-combers back to San Francisco with us.",
+        "rewriteHint": "We need to talk to Hoang, unless he escapes and sets the boat on fire before we return. I don't plan to take these beach-combers back to San Francisco with us."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Passive voice and 'took control and direction' may be slightly abstract",
+        "quote": "It was Wilbur who took control and direction of what happened next, while Moran took his advice and relied on his judgment.",
+        "rewriteHint": "Now Wilbur took control and decided what happened next, while Moran followed his advice and trusted his judgment."
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and 'ambergris' (unfamiliar) and 'covered space at the front'",
+        "quote": "With two Chinese sailors at the oars, and the ambergris packed again into the little covered space at the front, the boat at once set off for the schooner.",
+        "rewriteHint": "Two Chinese sailors rowed, and the ambergris was packed again into the small covered space at the front. The boat set off for the schooner at once."
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Long sentence with 'under the beating of a merciless sun' (poetic) and 'stranded hull'",
+        "quote": "It was only at high noon, under the beating of a merciless sun, that the whole crew of the little schooner gathered again under the shadow of her stranded hull.",
+        "rewriteHint": "It was only at noon, under a merciless sun, that the whole crew gathered again in the shadow of the stranded schooner."
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and 'loot' in quotes",
+        "quote": "As soon as Charlie was lifted aboard, and the ambergris—or, as they spoke of it now, the \"loot\"—was safely stored in the cabin, Wilbur allowed the Chinese sailors three or four hours of rest.",
+        "rewriteHint": "As soon as Charlie was lifted aboard and the ambergris—now called the \"loot\"—was safely stored in the cabin, Wilbur let the Chinese sailors rest for three or four hours."
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "Long sentence with 'neither breakfast nor dinner' and 'exhaustion was greater than their hunger'",
+        "quote": "They had had neither breakfast nor dinner, but their exhaustion was greater than their hunger, and in a few moments all six of them were stretched out asleep on the forward deck in the shadow of the foresail, which had been raised to shelte",
+        "rewriteHint": "They had had no breakfast or dinner, but they were more tired than hungry. In a few moments all six were asleep on the forward deck in the shadow of the foresail, which had been raised to shelter them."
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and 'loosened the ropes around his wrists and ankles'",
+        "quote": "Now we have a talk—do you understand?\" Wilbur told him as he loosened the ropes around his wrists and ankles.",
+        "rewriteHint": "Now we'll talk—do you understand?\" Wilbur told him as he untied the ropes around his wrists and ankles."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Very long sentence with many clauses and 'You woke up the wrong people' (idiom)",
+        "quote": "You woke up the wrong people, Hoang, when you went against this crew.",
+        "rewriteHint": "You chose the wrong people to fight, Hoang, when you went against this crew."
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "Long sentence listing many events; 'cut through the back of the leg' is a bit detailed",
+        "quote": "Four of your men have run away, one is killed, another one we caught and let go, another one has been cut through the back of the leg, and you yourself are our prisoner, with your teeth filed down to your gums.",
+        "rewriteHint": "Four of your men have run away, one is dead, one we caught and let go, one has a cut on the back of his leg, and you are our prisoner, with your teeth filed down to your gums."
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "Idiomatic phrase 'out of your class' may be unclear",
+        "quote": "But when you try to get the better of white people, you are out of your class.",
+        "rewriteHint": "But when you try to get the better of white people, you are out of your league."
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "Long sentence with 'scarcely more than five feet tall' and 'fixed Wilbur with his tiny, shining eyes'",
+        "quote": "The little beach-comber—he was scarcely more than five feet tall—rubbed his sore wrists and fixed Wilbur with his tiny, shining eyes.",
+        "rewriteHint": "The little beach-comber—he was barely five feet tall—rubbed his sore wrists and stared at Wilbur with his tiny, shining eyes."
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and 'You deserve that I should leave you with nothing to eat but your own fists' (odd expression)",
+        "quote": "You deserve that I should leave you with nothing to eat but your own fists.",
+        "rewriteHint": "You deserve to be left with nothing to eat."
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "Long sentence with 'turtle and abalone' (unfamiliar) and 'target practice'",
+        "quote": "I'll leave it here for you—and there's plenty of turtle and abalone to be had if you catch them. Some of the American warships, I believe, come down to this bay for target practice twice a year, and if we meet any on the way north we'll ask",
+        "rewriteHint": "I'll leave it here for you—and there's plenty of turtle and abalone if you catch them. Some American warships come to this bay for target practice twice a year. If we meet any on the way north, we'll ask them to stop here for the people left behind."
+      },
+      {
+        "index": 33,
+        "ok": false,
+        "issue": "Sentence with 'long braid of hair had come loose for half its length' and 'braided it again, blinking his eyes thoughtfully'",
+        "quote": "His long braid of hair had come loose for half its length, and he braided it again, blinking his eyes thoughtfully.",
+        "rewriteHint": "His long braid had come half loose, and he braided it again, blinking thoughtfully."
+      }
+    ],
+    "mustKeep": [
+      "Moran",
+      "Wilbur",
+      "Charlie",
+      "Hoang",
+      "Bertha (schooner)",
+      "ambergris/loot",
+      "prisoners released",
+      "Wilbur takes control",
+      "Hoang tied in cabin",
+      "Wilbur's speech to Hoang",
+      "Hoang says 'I lose face'"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid idioms and poetic metaphors",
+      "keep dialogue natural but simple",
+      "do not change plot events or character names",
+      "do not add new descriptive details"
+    ],
+    "summary": "The text is largely appropriate for B2 learners, with clear narrative and mostly accessible vocabulary. A few sentences are overly complex or contain potentially confusing expressions (e.g., 'in no little amazement', 'out of your class', 'lose face'). Rewriters should simplify these without altering the plot or character voices. Leave the majority of sentences unchanged.",
+    "checkedAt": "2027-01-02T02:01:22.445Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

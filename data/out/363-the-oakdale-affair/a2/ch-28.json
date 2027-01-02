@@ -22,12 +22,135 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T05:35:45.768Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "abstract phrasing 'led the girls into wrong acts'",
+        "quote": "These things led the girls into wrong acts.",
+        "rewriteHint": "These things made the girls do bad things."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Bridge",
+      "the girl",
+      "the boy",
+      "Burton the detective",
+      "Willie Case",
+      "the Squibbs' woods and ravine",
+      "the footprints in the mud (giant foot, small foot, chain marks)",
+      "Willie's book HOW TO BE A DETECTIVE",
+      "the three men arriving in a large car"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep dialogue short and simple",
+      "do not add new plot events",
+      "keep names and place names unchanged"
+    ],
+    "summary": "The text is mostly suitable for A2: short sentences, simple vocabulary, and clear plot. A few sentences are vague or slightly abstract ('wrong acts', 'led the girls into', 'The marks in the mud caused their fear', 'in a firm way') and can be simplified. Leave the clear action sentences and dialogue alone; do not lengthen them.",
+    "checkedAt": "2027-01-02T02:01:49.766Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,147 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.248Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "contradicts the previous sentence about clouds being gone",
+        "quote": "The clouds were gone. A few white clouds still moved in the sky.",
+        "rewriteHint": "Combine into one clear sentence: 'Most of the clouds were gone, but a few white clouds still moved in the sky.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'makes a forest dark' is vague for A2",
+        "quote": "At home the moon makes a forest dark.",
+        "rewriteHint": "'At home, the moon makes the forest dark.' or 'At home, the forest is dark at night.'"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'old' moon is unclear; 'not full' is fine",
+        "quote": "This moon was old. It was not full.",
+        "rewriteHint": "'This moon was not full. It was an old moon.' or simply 'The moon was not full.'"
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'not more white than in life' is confusing",
+        "quote": "His face was not more white than in life.",
+        "rewriteHint": "'His face was not whiter than when he was alive.' or 'His face looked the same as in life.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Case is dead and buried where he died",
+      "Uma is wounded in the shoulder and very afraid of the aitus",
+      "The narrator has pain and fever and waits for morning",
+      "Maea arrives with Mr. Tarleton and a group of Kanakas",
+      "Mr. Tarleton sets the narrator's leg badly, so he limps today",
+      "The narrator, Uma, and Maea sign written statements",
+      "The chiefs go to Papa Randall's house for Case's papers",
+      "The books and will show everything belonged to the Samoa woman",
+      "The narrator bought everything from her at a low price",
+      "Randall died from dynamite while drunk",
+      "Randall's partner stole from white men and was eaten at a corroboree"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep one idea per sentence",
+      "keep the past tense simple",
+      "do not add new plot details",
+      "keep parenthetical glosses short and only where needed"
+    ],
+    "summary": "The text is mostly readable at A2: short sentences, simple past tense, and clear plot. Fix a few confusing or contradictory lines (the moon description, 'not more white than in life', 'He kept the smoking head', 'He spoke badly about Case after death', 'Fish caused Randall's death'), and trim or simplify some parenthetical explanations that interrupt the story. Leave the many already-simple sentences alone; do not lengthen them or add new detail.",
+    "checkedAt": "2027-01-02T02:01:29.565Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

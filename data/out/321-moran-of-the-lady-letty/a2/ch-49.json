@@ -14,12 +14,172 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:56.957Z",
-    "judgeModel": "provisional",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The word 'gay' here means 'lively' but is confusing for A2 learners; 'unusually gay' is not clear.",
+        "quote": "unusually gay that year",
+        "rewriteHint": "Change to 'very lively that year' or 'full of parties that year'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Long sentence with 'at great length' (idiom).",
+        "quote": "She wrote at great length about the hotel.",
+        "rewriteHint": "Change to 'She wrote a lot about the hotel.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'unbroken line of parties' is not A2.",
+        "quote": "an unbroken line of parties",
+        "rewriteHint": "Change to 'there were parties every day' or 'there were many parties'."
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'yacht' is explained, but the sentence is fine; keep the explanation. No change needed.",
+        "quote": "A yacht is a private pleasure boat.",
+        "rewriteHint": "Keep as is; it is a good A2 explanation."
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'at their first season' is unclear for A2.",
+        "quote": "at their first season",
+        "rewriteHint": "Change to 'at their first big party season' or 'new to society'."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'lavender coming-out tea' is a cultural term not explained.",
+        "quote": "lavender coming-out tea",
+        "rewriteHint": "Change to 'a special tea party to introduce her to society' or explain 'coming-out tea' simply."
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'gossips' may be B1; 'spoke of it' is fine but could be simpler.",
+        "quote": "The gossips still spoke of it.",
+        "rewriteHint": "Change to 'People still talked about it.'"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'cotillon' is explained, but 'formal dance with figures' is still complex.",
+        "quote": "a cotillon, a formal dance with figures",
+        "rewriteHint": "Change to 'a cotillon, a special group dance' or 'a formal dance with planned movements'."
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'coach party' may be unclear.",
+        "quote": "a coach party to Tia Juana",
+        "rewriteHint": "Change to 'a group trip by bus to Tia Juana' or 'a group went to Tia Juana by coach'."
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'tight corset', 'light cloth, white satin, and high hair' are detailed and may be B1.",
+        "quote": "in a tight corset. She wore light cloth, white satin, and high hair.",
+        "rewriteHint": "Simplify to 'She wore a tight corset and a white satin dress. Her hair was high.'"
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'Marechal Niel roses' is a specific flower name, not A2.",
+        "quote": "Marechal Niel roses",
+        "rewriteHint": "Change to 'yellow roses' or 'special roses'."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'by wire' is old-fashioned and unclear.",
+        "quote": "ordered them by wire from Monterey",
+        "rewriteHint": "Change to 'ordered them by telegram from Monterey' or 'sent a message to order them from Monterey'."
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "'gave a nod to the waiting musicians' is fine, but 'led her off to the beat of a two-step' is complex.",
+        "quote": "led her off to the beat of a two-step",
+        "rewriteHint": "Change to 'led her to dance a two-step' or 'started dancing a two-step with her'."
+      },
+      {
+        "index": 26,
+        "ok": true
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "'ensigns' and 'monitor' are explained, but the sentence is long.",
+        "quote": "The ensigns and younger officers of the monitor attended in uniform.",
+        "rewriteHint": "Split: 'Young navy officers from the monitor came in uniform. An ensign is a young navy officer. A monitor is a low war ship.'"
+      },
+      {
+        "index": 28,
+        "ok": true
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "'dancing set' may be unclear.",
+        "quote": "members of the San Francisco dancing set",
+        "rewriteHint": "Change to 'people from the San Francisco dance group' or 'dancers from San Francisco'."
+      }
+    ],
+    "mustKeep": [
+      "Hotel del Coronado winter season",
+      "Nat Ridgeway and his yacht Petrel",
+      "Josie Herrick and her lavender coming-out tea",
+      "The cotillon dance",
+      "Jerry Haight",
+      "Ross Wilbur's mysterious disappearance and return",
+      "The announcement in the ballroom",
+      "The search for Wilbur from Buenos Ayres to the Aleutian Islands"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already short and clear.",
+      "No idioms or poetic metaphors.",
+      "Do not add new plot details.",
+      "Keep sentences under about 15 words where possible.",
+      "Use common A2 vocabulary; explain or replace rare words."
+    ],
+    "summary": "The text is mostly understandable at A2, but several sentences use B1+ vocabulary (e.g., 'unbroken line of parties', 'cotillon', 'ensign', 'monitor', 'cornet', 'false trails', 'large titles') and some long, complex sentences. Rewrite these into simpler A2 English with short sentences and common words. Keep the plot, character names, and the key events. Do not change sentences that are already clear and simple.",
+    "checkedAt": "2027-01-02T01:59:59.492Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

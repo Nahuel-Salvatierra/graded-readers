@@ -9,12 +9,157 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:56.967Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Very long sentence with several actions and slightly complex phrasing",
+        "quote": "The captain knocked him down with a blow of one enormous fist on the mouth, and while he was still stretched on the deck, kicked him savagely in the stomach.",
+        "rewriteHint": "Split into two shorter sentences, e.g. 'The captain hit him on the mouth with one enormous fist. While Wilbur was still lying on the deck, the captain kicked him hard in the stomach.'"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Long sentence with three actions and 'ran him forward' is slightly unclear",
+        "quote": "Then he allowed him to rise, caught him by the neck and the loose cloth of his overcoat, and ran him forward to where a hatchway, not two feet across, opened in the deck.",
+        "rewriteHint": "Split and simplify: 'Then he let him stand up. He caught him by the neck and the loose cloth of his overcoat and pushed him forward to a small hatchway in the deck, less than two feet wide.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Long sentence with a list and 'there rained down on his head' is slightly literary",
+        "quote": "there rained down on his head, first an oilskin coat, then a rain hat, a pair of oilskin trousers, woolen socks, and a plug of tobacco",
+        "rewriteHint": "Simplify to: 'things fell down on his head: first an oilskin coat, then a rain hat, oilskin trousers, woolen socks, and a plug of tobacco.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Abstract and slightly complex phrasing",
+        "quote": "It would have been interesting to follow, step by step, the mental process that now took place in Ross Wilbur's brain.",
+        "rewriteHint": "Simplify to: 'It would be interesting to follow, step by step, what was happening in Ross Wilbur's mind.'"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Long sentence with 'even so' and 'smelly dark of the schooner's forward cabin'",
+        "quote": "The time was short enough, but even so, Wilbur changed more than his clothes during the two minutes he was left alone in the smelly dark of the schooner's forward cabin.",
+        "rewriteHint": "Split: 'The time was short. But during those two minutes alone in the smelly dark of the schooner's forward cabin, Wilbur changed more than his clothes.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Long sentence with abstract phrasing",
+        "quote": "Exactly what he made up his mind to do, what mental attitude he decided to adopt, or what new place he chose to stand in, is difficult to say.",
+        "rewriteHint": "Simplify to: 'It is difficult to say exactly what he decided to do, or how he decided to think, or what new position he chose to take.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'at the toe of Kitchell's boot' is an idiom-like phrase",
+        "quote": "He went down the forward hatch at the toe of Kitchell's boot",
+        "rewriteHint": "Simplify to: 'He went down the forward hatch with Kitchell's boot pushing him.'"
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Very long sentence with many descriptive phrases and nautical terms",
+        "quote": "there, not a hundred and fifty yards away, her spotless sails tight, her ropes humming, her clean sides slipping easily through the waves, the water hissing and churning under her bow, clean, gleaming, delicate, and aristocratic, the Ridgew",
+        "rewriteHint": "Split and simplify: 'there, not a hundred and fifty yards away, was the Ridgeways' yacht Petrel. Her sails were tight, her ropes hummed, and her clean sides slipped easily through the waves. She looked clean, gleaming, delicate, and aristocratic, like a living thing.'"
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Ross Wilbur",
+      "Captain Kitchell",
+      "the schooner",
+      "the Ridgeways' yacht Petrel",
+      "Nat Ridgeway",
+      "the Chinese crew",
+      "Wilbur's change into oilskins",
+      "the two-minute deadline",
+      "Wilbur's decision not to swim to the Petrel"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang beyond the captain's existing dialogue",
+      "no poetic metaphors",
+      "keep the captain's dialogue style",
+      "do not add new plot events",
+      "do not change character names"
+    ],
+    "summary": "The text is broadly suitable for B2 graded reading: the plot is clear, the vocabulary is mostly accessible, and the action is easy to follow. A few sentences are too long or contain nautical terms and slightly literary phrasing that may slow B2 learners. Fix those by splitting long sentences and simplifying or glossing nautical vocabulary. Leave the dialogue, the core action, and the character names unchanged; do not rewrite sentences that are already clear.",
+    "checkedAt": "2027-01-02T02:00:50.308Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

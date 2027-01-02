@@ -22,12 +22,70 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 58,
     "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:57.010Z",
-    "judgeModel": "provisional",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Overloaded sentence with a simile, a chain of verbs, and heavy personification ('reached toward her with his countless curling fingers'). Too complex for B2.",
+        "quote": "shot like an arrow through the swirling currents of the Golden Gate, and dipped and bowed and bent to the Pacific that reached toward her with his countless curling fingers",
+        "rewriteHint": "Split into two or three short sentences. Example: 'The schooner moved quickly through the currents of the Golden Gate. It seemed to bow to the Pacific Ocean, which reached toward it like fingers.' Use plain verbs and remove the long participial chain."
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Personification and abstract phrasing ('wild and beating in its mighty joy, its savage delight of possession') are above B2 and unclear.",
+        "quote": "wild and beating in its mighty joy, its savage delight of possession",
+        "rewriteHint": "Replace with a simple description of the sea's movement. Example: 'The sea rose and fell wildly, as if it were happy to take the ship.' Avoid abstract nouns like 'delight of possession'."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Long sentence with dashes, repeated structures, and literary vocabulary ('flying spray', 'face of the great empty water'). Hard to follow at B2.",
+        "quote": "became a shadow in mist and flying spray—a shadow moving upon the face of the great empty water",
+        "rewriteHint": "Break into shorter sentences and use simpler words. Example: 'The little schooner grew smaller in the distance. It became a shadow in the mist and spray. It moved across the wide, empty water.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Inverted word order ('Fainter and fainter she grew'), repeated dashes, and poetic phrasing ('a mere speck upon the western sky') are above B2.",
+        "quote": "Fainter and fainter she grew, vanished, reappeared, was lifted up again—a mere speck upon the western sky",
+        "rewriteHint": "Use normal word order and simpler vocabulary. Example: 'It grew fainter and fainter. It disappeared, appeared again, and was lifted up again. It was only a small dot against the western sky.'"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Repetition and poetic phrasing ('a speck that grew smaller and smaller, then slowly melted away into the gray of the horizon') are slightly above B2.",
+        "quote": "a speck that grew smaller and smaller, then slowly melted away into the gray of the horizon",
+        "rewriteHint": "Simplify: 'The dot grew smaller and smaller, then slowly disappeared into the gray horizon.' Use 'disappeared' instead of 'melted away'."
+      }
+    ],
+    "mustKeep": [
+      "Wilbur",
+      "the schooner",
+      "the Golden Gate",
+      "the Pacific Ocean",
+      "the schooner moving out to sea",
+      "Wilbur watching from a distance",
+      "the schooner growing smaller and disappearing into the horizon"
+    ],
+    "doNot": [
+      "do not add new plot events or characters",
+      "do not lengthen sentences that are already clear",
+      "avoid poetic personification of the ocean",
+      "avoid archaic or literary words above B2",
+      "keep the past narrative tense",
+      "do not remove Wilbur's point of view"
+    ],
+    "summary": "The passage is atmospheric and mostly readable, but several sentences are overloaded with poetic personification, participial chains, and archaic or literary vocabulary (e.g., 'swept by, shot like an arrow', 'his countless curling fingers', 'savage delight of possession', 'fainter and fainter she grew'). These push the text above B2 and make it hard for learners to parse. Fix by breaking long sentences into shorter ones, replacing personification and metaphor with plain description, and using co",
+    "checkedAt": "2027-01-02T02:01:53.821Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

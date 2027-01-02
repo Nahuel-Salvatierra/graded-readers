@@ -14,12 +14,146 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:56.916Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Idiomatic phrase 'in your place' may confuse A2 learners.",
+        "quote": "I would sing more in your place.",
+        "rewriteHint": "Change to: 'If I were you, I would sing more.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'right back side of the ship' is awkward and unclear.",
+        "quote": "He looked out over the right back side of the ship.",
+        "rewriteHint": "Change to: 'He looked out from the back right side of the ship.'"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'right front of the ship' is unclear; 'distance was great' is slightly formal.",
+        "quote": "It was about eight miles off the right front of the ship. The distance was great.",
+        "rewriteHint": "Change to: 'It was about eight miles away, in front and to the right. It was very far away.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Double negative and complex phrasing ('did not fail to ride... on an even line') is too hard for A2.",
+        "quote": "The ship did not fail to ride the waves on an even line.",
+        "rewriteHint": "Change to: 'The ship did not sit straight on the waves. It leaned to one side.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Captain Kitchell",
+      "Wilbur",
+      "Charlie",
+      "the Chinaman/coolie",
+      "the strange ship is a bark in trouble",
+      "Norwegian flag upside down",
+      "H.B. flags mean 'I need help'",
+      "no crew or boats visible",
+      "Kitchell says the ship is a derelict",
+      "salvage money: thirty thousand dollars each",
+      "Wilbur repeats 'Thirty thousand!'"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep dialogue short and direct",
+      "do not add new plot events",
+      "keep nautical terms but gloss them simply"
+    ],
+    "summary": "The text is mostly suitable for A2 graded reading: short sentences, clear dialogue, and simple vocabulary. A few sentences are confusing or use nautical terms that need brief explanation. Fix the unclear sentences and add short glosses for 'bark', 'derelict', and 'salvage' (some already have glosses). Leave the rest alone; do not lengthen or simplify sentences that are already clear.",
+    "checkedAt": "2027-01-02T01:59:34.485Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

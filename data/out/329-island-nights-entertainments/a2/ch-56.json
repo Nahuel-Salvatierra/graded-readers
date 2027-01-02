@@ -26,12 +26,151 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.392Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "vague and repetitive; 'what he did' is unclear",
+        "quote": "He did not know what he did.",
+        "rewriteHint": "Say clearly what happened, e.g. 'He did not understand what he was doing.'"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'The high chief agreed' has no clear referent; readers do not know what he agreed to",
+        "quote": "The high chief agreed.",
+        "rewriteHint": "Make the link clear, e.g. 'The high chief agreed to cut the trees.'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'The axe swung against them' is odd; axes do not swing by themselves without setup",
+        "quote": "The axe swung against them.",
+        "rewriteHint": "Use a simple active sentence, e.g. 'An axe flew through the air and hit them.'"
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'the men no one could see' is confusing; clarify they are invisible",
+        "quote": "The wizards were the men no one could see.",
+        "rewriteHint": "Say 'The wizards were invisible. No one could see them.'"
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'his gift of swelling' is unexplained and confusing at A2",
+        "quote": "his gift of swelling",
+        "rewriteHint": "Explain simply, e.g. 'his magic power to make himself big' or 'his magic power to grow large'."
+      }
+    ],
+    "mustKeep": [
+      "Keola",
+      "Lehua",
+      "Kalamake",
+      "the Isle of Voices",
+      "Molokai",
+      "the wizard trees and the wood",
+      "the tribe cutting the trees",
+      "the invisible wizards fighting the man-eaters",
+      "the mat, leaves, herbs and fire that bring Keola and Lehua home",
+      "the bowl of poi",
+      "the atlas and the distance to the island",
+      "the white missionary and Keola's second wife"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep the short glossary-style definitions of hard words",
+      "keep the simple past tense and short clauses",
+      "do not add new characters or plot events",
+      "do not remove the names of places and people"
+    ],
+    "summary": "The text is mostly clear A2 graded reading: short sentences, simple vocabulary, and helpful glosses for hard words (sorcerer, man-eaters, poi, atlas, warlock, missionary). Fix a few unclear or confusing sentences: the opening 'He did not know what he did' is vague, 'The high chief agreed' has no clear referent, 'The axe swung against them' is grammatically odd, and 'his gift of swelling' is unexplained. Also smooth the repeated 'He was very happy' and clarify 'the men no one could see' (invisibl",
+    "checkedAt": "2027-01-02T02:01:42.674Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

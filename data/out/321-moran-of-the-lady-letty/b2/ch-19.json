@@ -14,12 +14,147 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:56.978Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Nautical term 'home-bound vessel' and 'Frisco' may be unclear.",
+        "quote": "Signal the first home-bound vessel and be taken into Frisco.",
+        "rewriteHint": "Signal the first ship going home and get taken to San Francisco."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Phrase 'come up with her rapidly' is nautical and slightly complex.",
+        "quote": "began to come up with her rapidly",
+        "rewriteHint": "began to catch up with it quickly"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Nautical terms 'tied on the flag, upside down, and ran it up to the peak' may confuse.",
+        "quote": "tied on the flag, upside down, and ran it up to the peak",
+        "rewriteHint": "tied the flag upside down and raised it to the top of the mast"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Idiomatic 'turned on Charlie with an oath' and 'brows knitted' might be unclear.",
+        "quote": "Moran turned on Charlie with an oath, her brows knitted.",
+        "rewriteHint": "Moran turned angrily on Charlie, swearing, with her eyebrows pulled together."
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Moran",
+      "Wilbur",
+      "Charlie",
+      "Bertha Millner",
+      "Magdalena Bay",
+      "distress signal",
+      "Chinese crew",
+      "Moran as captain",
+      "Wilbur as mate",
+      "navigation by dead reckoning",
+      "Greenwich time",
+      "longitude calculation"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid nautical jargon without explanation",
+      "do not change character names or plot events",
+      "do not add new subplots",
+      "keep dialogue natural but not overly colloquial"
+    ],
+    "summary": "The text is generally appropriate for B2 learners, with clear narrative and manageable vocabulary. A few sentences contain nautical jargon or complex phrasing that may need simplification. The plot and character interactions are engaging and suitable. Rewriters should focus on clarifying technical terms and breaking up a few long sentences, while preserving the core story and character dynamics.",
+    "checkedAt": "2027-01-02T02:00:25.021Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

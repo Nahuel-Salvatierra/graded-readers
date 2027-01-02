@@ -9,12 +9,114 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:57.006Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Very long sentence with multiple clauses and poetic descriptions; may overwhelm B2 readers.",
+        "quote": "The warmth, the stillness, the calm, sleepy quiet of Magdalena Bay... were now replaced by...",
+        "rewriteHint": "Break into shorter sentences. For example: 'Magdalena Bay was warm and quiet. Now it was replaced by strong trade winds and breaking waves.' Simplify descriptions."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Complex sentence with many geographical names and poetic phrasing.",
+        "quote": "At last the Farallones appeared over the edge of the ocean to the north; then came the whistling buoy...",
+        "rewriteHint": "Split into two or three sentences. List the landmarks more simply: 'First they saw the Farallones. Then they passed the whistling buoy, Seal Rocks, and the Golden Gate.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and abstract phrasing.",
+        "quote": "He remembered, too, that the little boat carried a fortune of $100,000, and decided that until it could be safely landed and stored it was not desirable that people along the waterfront should know it existed.",
+        "rewriteHint": "Split into two sentences: 'He remembered that the boat carried $100,000. He decided not to land it until it could be stored safely, so people would not know about the money.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Very long sentence with complex syntax and poetic language.",
+        "quote": "The new man that seemed to have suddenly come to life inside him, the Wilbur who was the mate of the 'Bertha Millner,' the Wilbur who belonged to Moran, believed that he could see nothing desirable in city life.",
+        "rewriteHint": "Simplify and shorten: 'A new Wilbur seemed to have come alive inside him. This Wilbur, the mate of the Bertha Millner, belonged to Moran. He believed city life had nothing desirable.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Poetic metaphor and abstract phrasing.",
+        "quote": "He had been thrown off the smooth, spinning circle of well-ordered life out into empty space.",
+        "rewriteHint": "Use simpler language: 'He had been thrown out of his orderly life into empty space.'"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and poetic imagery.",
+        "quote": "He had known romance, and the power of the great, simple, and primitive emotions; he had sat down to eat with pirates; he had seen the fierce, quick rise of uncontrolled passions, and had felt death rush close behind his neck and pass like ",
+        "rewriteHint": "Break into shorter sentences and simplify: 'He had known romance and strong emotions. He had eaten with pirates. He had seen sudden anger and felt death close behind him.'"
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and poetic language.",
+        "quote": "They would have the whole round world as their playground; they held the earth and the great seas as their own; there was no one to stop them or hinder them.",
+        "rewriteHint": "Simplify and split: 'They would have the whole world as their playground. They felt they owned the earth and the seas. No one could stop them.'"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and nautical terms.",
+        "quote": "About an hour after her arrival off the station, while Hoang and the crew were folding the jib and foresail and getting the dory over the side, Moran said to Wilbur:",
+        "rewriteHint": "Split into two sentences: 'About an hour after arriving, Hoang and the crew were folding the sails and getting the dory ready. Moran said to Wilbur:'"
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and nautical terms.",
+        "quote": "It's good we came in when we did, mate; the barometer is falling fast, and the wind is rising from the west; we're going to have a storm; the tide will be going out in a little while, and we never could have come in against wind and tide.",
+        "rewriteHint": "Break into shorter sentences: 'It's good we came in when we did. The barometer is falling fast and the wind is rising from the west. We're going to have a storm. The tide will go out soon, and we could never have come in against wind and tide.'"
+      }
+    ],
+    "mustKeep": [
+      "Bertha Millner",
+      "San Francisco",
+      "Magdalena Bay",
+      "Moran",
+      "Wilbur",
+      "Hoang",
+      "Farallones",
+      "Golden Gate",
+      "Presidio",
+      "Lifeboat Station",
+      "$100,000 fortune",
+      "storm warning"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid poetic metaphors and idioms",
+      "do not change plot events or character names",
+      "keep vocabulary at B2 level",
+      "do not add new details"
+    ],
+    "summary": "The text is largely appropriate for B2 readers, with clear narrative and manageable vocabulary. However, several sentences are overly long and contain complex structures or poetic language that may challenge B2 learners. Rewriters should break up long sentences, simplify metaphors, and clarify references, while preserving the plot, character names, and atmospheric descriptions. Leave already clear sentences unchanged.",
+    "checkedAt": "2027-01-02T02:01:16.565Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

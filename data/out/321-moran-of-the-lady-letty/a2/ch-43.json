@@ -9,12 +9,109 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:56.940Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'belaying-pin' is a rare technical word; the sentence is fine but the term needs a simple gloss",
+        "quote": "use a rock or a belaying-pin",
+        "rewriteHint": "Keep the word but explain it simply, e.g. 'a belaying-pin (a strong pin on a ship)'."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'admiration' is above A2",
+        "quote": "She looked at him with admiration.",
+        "rewriteHint": "Use a simpler word: 'She looked at him and liked what she saw.' or 'She looked at him with respect.'"
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'two-fisted' is an idiom-like compound, not A2",
+        "quote": "What a strong two-fisted man you are.",
+        "rewriteHint": "Say 'What a strong man you are!' or 'You have two strong hands!'"
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'Did I not?' is a slightly awkward tag question for A2",
+        "quote": "Did I not?",
+        "rewriteHint": "Use 'Right?' or 'Yes or no?'"
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'admit' may be above A2",
+        "quote": "I admit it.",
+        "rewriteHint": "Use 'I say it is true.' or 'Yes, it is true.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the woman speaking to the man",
+      "the advice to use a rock or a belaying-pin instead of a fist",
+      "the woman saying she is the weaker of the two",
+      "the woman saying she loves him"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms or slang beyond simple A2 words",
+      "keep the dialogue style and short sentences",
+      "do not add new characters or events"
+    ],
+    "summary": "The text is short and mostly simple, with clear short sentences and a simple plot beat (a woman praises a man after a fight and says she loves him). A few words are above A2 (belaying-pin, two-fisted, admiration, admit) and one sentence is a bit tangled ('Did I not?'). Fix those lightly; leave the rest alone.",
+    "checkedAt": "2027-01-02T01:59:54.072Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

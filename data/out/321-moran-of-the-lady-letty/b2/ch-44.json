@@ -14,12 +14,147 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:56.997Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Complex sentence with multiple clauses and abstract vocabulary ('fourfold increase', 'moral and physical') may be dense for B2.",
+        "quote": "He had felt a sudden fourfold increase of all his strength, both moral and physical.",
+        "rewriteHint": "Simplify to: 'He suddenly felt four times stronger, both in body and in spirit.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Long sentence with poetic/archaic phrasing ('hardened in the moment', 'beach-comber fall limply') and multiple ideas.",
+        "quote": "All that was strong and manly and brutal in him seemed to harden in the moment after he had seen the beach-comber fall limply on the sand under the last strong knife-blow.",
+        "rewriteHint": "Break into shorter sentences: 'He had just seen the beach-comber fall limply on the sand after the last strong knife-blow. In that moment, everything strong, manly, and brutal in him seemed to harden.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Phrase 'in a very excess of excitement' is awkward and slightly archaic.",
+        "quote": "so that he shouted aloud in a very excess of excitement",
+        "rewriteHint": "Change to: 'so that he shouted aloud from sheer excitement.'"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Long sentence with multiple actions and a simile ('like any joyful savage') that may be culturally loaded or unclear.",
+        "quote": "He snatched up a heavy cutting-in spade that had been dropped in the fight near the burning cabin, tossed it high into the air, and caught it again as it came down, like any joyful savage.",
+        "rewriteHint": "Split and simplify: 'He snatched up a heavy cutting-in spade that had been dropped near the burning cabin. He tossed it high into the air and caught it again as it came down, like a joyful savage.'"
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Wilbur",
+      "Moran",
+      "Charlie",
+      "Jim",
+      "beach-combers",
+      "Bertha Millner",
+      "ambergris",
+      "the fight on the shore",
+      "Wilbur's change to leader",
+      "Charlie's gunshot wound",
+      "recovery of the ambergris",
+      "plan to sail home"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid archaic or highly idiomatic expressions",
+      "do not add new plot details",
+      "keep dialogue natural and simple",
+      "do not change character names or key events"
+    ],
+    "summary": "The text is generally suitable for B2 learners, with clear narrative and mostly accessible vocabulary. A few sentences are overly complex or contain slightly archaic/idiomatic phrasing that could be simplified. The plot and character names should be preserved. Rewriters should focus on clarifying a handful of dense sentences without altering the overall style or lengthening already clear passages.",
+    "checkedAt": "2027-01-02T02:01:17.811Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

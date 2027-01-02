@@ -22,12 +22,141 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:57.005Z",
-    "judgeModel": "provisional",
+    "approvalPct": 85,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "The phrase 'made up their minds to a certain vague plan of action' is slightly abstract and could be clearer.",
+        "quote": "made up their minds to a certain vague plan of action",
+        "rewriteHint": "Replace with 'decided on a rough plan' or 'agreed on a simple plan'."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "The sentence is long and the phrase 'the love of adventure and the desire for action had suddenly come alive in Wilbur's blood' is a bit metaphorical.",
+        "quote": "the love of adventure and the desire for action had suddenly come alive in Wilbur's blood",
+        "rewriteHint": "Simplify to 'Wilbur suddenly felt a strong desire for adventure and action'."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Moran",
+      "Wilbur",
+      "Hoang",
+      "Jerry",
+      "Nat Ridgeway",
+      "Josie Herrick",
+      "Miss Herrick's sister",
+      "the Bertha Millner",
+      "the plan to go to San Francisco and sell loot",
+      "the visit of the launch with Jerry, Ridgeway, and Josie",
+      "Moran's appearance in men's clothes",
+      "the contrast between Josie and Moran"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid adding new idioms or metaphors",
+      "do not change character names or plot details",
+      "keep dialogue natural and simple",
+      "do not over-explain cultural references"
+    ],
+    "summary": "The text is generally well-suited for B2 readers, with clear narrative and manageable vocabulary. A few sentences are slightly complex or contain minor grammatical issues (e.g., 'had made up their minds to a certain vague plan of action' is a bit dense; 'the love of adventure and the desire for action had suddenly come alive' is fine but could be simplified). The dialogue and descriptions are appropriate. Leave most sentences as they are; only lightly simplify the noted ones.",
+    "checkedAt": "2027-01-02T02:01:49.007Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

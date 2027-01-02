@@ -18,12 +18,105 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:56.926Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'Horror went through his whole body' is slightly literary/abstract for A2.",
+        "quote": "Horror went through his whole body.",
+        "rewriteHint": "He felt very afraid. His whole body felt cold."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'Her brows came together' is an idiom-like phrase.",
+        "quote": "Her brows came together.",
+        "rewriteHint": "She frowned. Her eyebrows moved together."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'In any case' is a B1 discourse marker.",
+        "quote": "In any case, they could catch no more sharks there.",
+        "rewriteHint": "But they could not catch any more sharks there."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'disturbed' and 'steadily' are slightly above A2.",
+        "quote": "Nothing else disturbed the hot days and silent nights.",
+        "rewriteHint": "Nothing else happened in the hot days and quiet nights. The men worked hard every day."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'sat firmly in place' is a bit abstract.",
+        "quote": "It sat firmly in place.",
+        "rewriteHint": "It did not move."
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'Otherwise I would not notice it' is a conditional structure slightly above A2.",
+        "quote": "Otherwise I would not notice it.",
+        "rewriteHint": "I was awake. If I was asleep, I would not feel it."
+      },
+      {
+        "index": 12,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Wilbur",
+      "Moran",
+      "Charlie",
+      "the Bertha Millner",
+      "Magdalena Bay",
+      "the schooner rising out of still water",
+      "the Chinese workers burning joss sticks and saying 'Feng shui'",
+      "moving the schooner to the other side of the bay",
+      "shark fishing and packing fins for China",
+      "Wilbur's boredom and empty shore",
+      "Moran waking Wilbur at night: the schooner rose again"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already A2-appropriate",
+      "no idioms or poetic metaphors",
+      "keep glosses for unusual words (schooner, kelp, joss sticks, hammock, abalones, quail)",
+      "keep dialogue short and simple",
+      "do not add new plot events",
+      "do not raise vocabulary above A2 without a gloss"
+    ],
+    "summary": "The text is mostly suitable for A2 graded reading: short sentences, simple vocabulary, and helpful glosses for unusual words (schooner, kelp, joss sticks, hammock, abalones, quail). A few sentences are slightly choppy or use words/phrases above A2 (e.g., 'horror went through his whole body', 'brows came together', 'in any case', 'disturbed', 'steadily', 'firmly', 'otherwise'). Fix those lightly without lengthening the many already-fine sentences. Keep the dialogue and the plot beats intact.",
+    "checkedAt": "2027-01-02T01:59:43.719Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

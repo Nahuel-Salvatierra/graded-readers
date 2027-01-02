@@ -14,12 +14,143 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.979Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'walked with a bent body' is unnatural and slightly abstract for A2",
+        "quote": "I walked with a bent body.",
+        "rewriteHint": "I walked with my head down. / I walked slowly and looked at the ground."
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'material' is explained, but the sentence is a bit abstract; keep the explanation simple",
+        "quote": "Material is something used to make a thing.",
+        "rewriteHint": "Material is something you use to make things."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'He saw me as something for plays' is unclear for A2",
+        "quote": "He saw me as something for plays.",
+        "rewriteHint": "He saw me only as a thing for his plays."
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'Now we know that he could never know' is confusing and repetitive",
+        "quote": "Now we know that he could never know.",
+        "rewriteHint": "Now I know that he could never understand me."
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Jane",
+      "Kipling",
+      "the narrator leaving Jane and going outside",
+      "the narrator's sadness and feeling misunderstood by Mother, other people, and 'him'",
+      "the idea that 'he' sees the narrator only as material for plays",
+      "the poem by Kipling",
+      "Jane saying the tickets cost two dollars each",
+      "the narrator running away"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep sentences short and concrete",
+      "do not add new characters or plot events",
+      "keep the first-person past-tense narration"
+    ],
+    "summary": "The text is short, simple, and mostly suitable for A2 readers: short sentences, common vocabulary, and clear ideas. A few sentences are slightly abstract or awkward ('I walked with a bent body', 'He saw me as something for plays', 'Now we know that he could never know') and could be made more concrete and natural. Leave the simple plot sentences and the names Jane and Kipling alone; do not lengthen sentences that already work.",
+    "checkedAt": "2027-01-02T02:02:28.881Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

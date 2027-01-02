@@ -9,12 +9,176 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:56.965Z",
-    "judgeModel": "provisional",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Telegram style with compressed clauses and 'my treat' idiom may confuse B2 readers.",
+        "quote": "Will hit the town on the three o’clock boat. Get seats for the best show going—my treat",
+        "rewriteHint": "Use fuller sentences: 'I will arrive in town on the three o'clock boat. Get seats for the best show in town—I will pay.'"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Idiomatic and unclear: 'a stand of horns' and 'Glory Hallelujah' are not transparent at B2.",
+        "quote": "I’ve got a stand of horns for you, Ross, that are Glory Hallelujah.",
+        "rewriteHint": "Simplify to something like: 'I have some news for you, Ross, and it is wonderful.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Long sentence with several clauses and 'how matters stood' idiom.",
+        "quote": "He decided that it would be best to meet Jerry as he came off the boat and tell him how matters stood.",
+        "rewriteHint": "Split and simplify: 'He decided it was best to meet Jerry when he came off the boat. He would explain the situation to him.'"
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Very long sentence with multiple clauses and 'loaf among the shipping' idiom.",
+        "quote": "Then he resolved, since no one he knew was in the club, and the latest Paris weeklies had not arrived, that it would be amusing to go down to the waterfront and loaf among the shipping until it was time for Jerry’s boat.",
+        "rewriteHint": "Break into two or three shorter sentences and replace 'loaf among the shipping' with 'walk around the docks'."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Extremely long, dense sentence with nautical and trade terms ('Cork for orders', 'whitehall boats', 'net-reel').",
+        "quote": "Wilbur spent an hour along the wharves, watching the great grain ships bound for “Cork for orders” slowly filling themselves with whole harvests of wheat from the San Joaquin Valley",
+        "rewriteHint": "Split into several sentences and explain or simplify terms: 'grain ships waiting for orders', 'small Italian boats', 'like a big wheel'."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Long sentence with 'No quarter of' and 'picturesque' plus complex structure.",
+        "quote": "No quarter of one of the most picturesque cities in the world interested Wilbur more than the waterfront.",
+        "rewriteHint": "Simplify: 'The waterfront was Wilbur's favorite part of this beautiful city.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Dense sentence with many place names and 'seafaring nation'.",
+        "quote": "In the mile or so of shipping that stretched from the docks where the China steamships landed, down past the ferry slips and on to Meiggs’s Wharf, every seafaring nation in the world was represented.",
+        "rewriteHint": "Split and simplify: 'Ships from many countries were docked along the waterfront. They stretched from the China steamship docks past the ferry slips to Meiggs's Wharf.'"
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Long list with 'caulkers' and 'looking—not too earnestly—for jobs' may be too dense.",
+        "quote": "More than once Wilbur had talked to the idlers of the wharves: dock workers out of work, sailors between voyages, caulkers and ship-supply men looking—not too earnestly—for jobs.",
+        "rewriteHint": "Simplify the list and the parenthetical: 'Wilbur had often talked to the idle men on the docks: unemployed dock workers, sailors between trips, and men who repaired ships and supplied them, who were not looking very hard for work.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "Long sentence with 'Barbary Coast cut' and 'passed the time of day' idiom.",
+        "quote": "So on this occasion, when a little, undersized fellow in a dirty brown sweater and clothes of Barbary Coast cut asked him for a match to light his pipe, Wilbur offered a cigar and passed the time of day with him.",
+        "rewriteHint": "Split and simplify: 'On this occasion, a small man in a dirty brown sweater and rough clothes asked him for a match. Wilbur offered him a cigar and talked with him for a while.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Dialect spelling 'an’' and 'Rum an’ gum' may be unclear; also 'took their places at the bar' is fine but the dialect needs normalizing.",
+        "quote": "“Rum an’ gum,” announced the brown sweater, as the two came in and took their places at the bar.",
+        "rewriteHint": "Use standard spelling: 'Rum and gum,' said the man in the brown sweater, as they went in and stood at the bar."
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Long sentence with 'free-lunch counter' and 'opposite the bar' may be dense.",
+        "quote": "While the drinks were being mixed, the brown sweater called Wilbur’s attention to a fighting headdress from the Marquesas that hung on the wall over the free-lunch counter and opposite the bar.",
+        "rewriteHint": "Split: 'While the drinks were being mixed, the man in the brown sweater pointed to a fighting headdress from the Marquesas. It hung on the wall over the free-lunch counter, opposite the bar.'"
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Nautical idiom 'big blocks an’ taut hawse-pipes' is opaque at B2.",
+        "quote": "“Well, mate, here’s big blocks an’ taut hawse-pipes,” said the brown sweater cordially.",
+        "rewriteHint": "Replace with a simple toast: 'Well, mate, here's to good luck,' said the man in the brown sweater warmly."
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Dialect 'Yessir' and 'queer people' may need simplification; 'down there' is clear but dialect spelling is distracting.",
+        "quote": "“Yessir,” he continued, once more facing the Marquesas headdress. “Yessir, they’re queer people down there.”",
+        "rewriteHint": "Use standard spelling: 'Yes, sir,' he continued, facing the Marquesas headdress again. 'Yes, sir, they are strange people down there.'"
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Dialect 'ain’t' and 'y’ understand' plus 'tattooing themselves with Scripture texts' may be too complex.",
+        "quote": "“Yessir, they’re queer people. When they ain’t tattooing themselves with Scripture texts they get from the missionaries, they’re pulling out the hairs all over their bodies with two clam-shells. Hair by hair, y’ understand?”",
+        "rewriteHint": "Simplify and standardize: 'Yes, sir, they are strange people. When they are not tattooing themselves with Bible words from the missionaries, they pull out the hair all over their bodies with two clam shells. Hair by hair, you understand?'"
+      }
+    ],
+    "mustKeep": [
+      "Jerry's telegram inviting Wilbur to the show and the Poodle Dog",
+      "Wilbur's conflict with the Assembly and his dance with Jo Herrick",
+      "Wilbur's decision to meet Jerry at the boat and tell him",
+      "Wilbur's walk along the San Francisco waterfront",
+      "The little man in the brown sweater asking for a match",
+      "The invitation to drinks and Wilbur's hesitation",
+      "The sailors' boarding-house bar and the order of rum and gum",
+      "The Marquesas headdress on the wall",
+      "The brown sweater's story about the Marquesas islanders",
+      "Wilbur's growing dizziness and confusion"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no idioms or slang without explanation",
+      "no poetic metaphors",
+      "keep dialogue natural but remove heavy dialect spellings",
+      "do not add new plot events",
+      "do not change character names or place names"
+    ],
+    "summary": "The chapter is mostly readable at B2, but several sentences are too dense or idiomatic for the level: the long waterfront description, nautical jargon, dialect spellings, and a few compressed clauses. Rewrite those into shorter, clearer B2 sentences while keeping the plot, names, and the 1890s San Francisco atmosphere. Leave the simple dialogue and action sentences alone.",
+    "checkedAt": "2027-01-02T02:00:38.600Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,87 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:56.983Z",
-    "judgeModel": "provisional",
+    "approvalPct": 85,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Nautical term 'stern-post' may be unfamiliar.",
+        "quote": "planks coming loose from the stern-post",
+        "rewriteHint": "Replace 'stern-post' with 'back part of the ship' or 'stern'."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Dialect 'Him no likee go; him plenty much afraid' is non-standard and may confuse B2 learners.",
+        "quote": "Him no likee go; him plenty much afraid.",
+        "rewriteHint": "Consider adding a brief explanation or simplifying to 'He doesn't want to go; he is very afraid.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Dialect 'Plenty many shark' and 'catch um chop-chop' is non-standard.",
+        "quote": "Plenty many shark... Him afraid shark come back, catch um chop-chop.",
+        "rewriteHint": "Simplify to 'There are many sharks. He is afraid the sharks will come back and attack him.'"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Nautical term 'fins' in context of hearing them may be unclear.",
+        "quote": "sometimes you can hear their fins",
+        "rewriteHint": "Change to 'sometimes you can hear their fins moving in the water' or 'hear them swimming'."
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Complex sentence with 'as though speaking the conclusion of his thoughts'.",
+        "quote": "as though speaking the conclusion of his thoughts",
+        "rewriteHint": "Simplify to 'as if he were speaking his thoughts aloud'."
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Nautical terms 'deck tubs', 'barrels', 'ropes and gear' may be unfamiliar but context helps.",
+        "quote": "deck tubs and large barrels were stored below and the ropes and gear were cleared away",
+        "rewriteHint": "Consider adding a brief gloss or simplifying to 'the containers and equipment were put away'."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Nautical term 'tow the schooner out with the small boat' may be unclear.",
+        "quote": "tow the schooner out with the small boat",
+        "rewriteHint": "Explain: 'pull the schooner out using the small boat'."
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Nautical term 'oarlocks' and 'dip of paddles' may be unfamiliar.",
+        "quote": "The creaking of oarlocks and the dip of paddles was unmistakable.",
+        "rewriteHint": "Simplify to 'The sound of oars in their holders and paddles in the water was clear.'"
+      }
+    ],
+    "mustKeep": [
+      "Moran",
+      "Charlie",
+      "Wilbur",
+      "Bertha Millner",
+      "San Francisco",
+      "rudder repair",
+      "shark-fishing",
+      "mysterious trembling of the schooner",
+      "night sounds of oars"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid adding new idioms or metaphors",
+      "do not change the plot or character names",
+      "keep the dialogue style but ensure it is understandable"
+    ],
+    "summary": "The text is generally suitable for B2 learners, with clear narrative and manageable vocabulary. A few sentences contain nautical terms or complex structures that may need simplification. The dialogue with dialect (e.g., 'Him no likee go') is authentic but could confuse learners; consider adding brief context or simplifying. Leave most sentences as they are.",
+    "checkedAt": "2027-01-02T02:00:30.266Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

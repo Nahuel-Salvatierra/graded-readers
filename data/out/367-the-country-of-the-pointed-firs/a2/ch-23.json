@@ -18,12 +18,118 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:29:38.543Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'She wanted it clear in her mind' is abstract and awkward for A2.",
+        "quote": "She wanted it clear in her mind.",
+        "rewriteHint": "She wanted to be sure about it."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'She was some years younger than we are' is old-fashioned and unclear.",
+        "quote": "She was some years younger than we are, too.",
+        "rewriteHint": "She was a few years younger than us."
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'Mother stayed uncertain until the last minute' is vague.",
+        "quote": "Mother stayed uncertain until the last minute.",
+        "rewriteHint": "Mother was not sure until the last minute."
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'I felt that my youth was past' is too abstract for A2.",
+        "quote": "I felt that my youth was past.",
+        "rewriteHint": "I felt old."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'I felt truly discouraged' is a bit advanced and unclear in context.",
+        "quote": "I felt truly discouraged.",
+        "rewriteHint": "I felt very unhappy."
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'Talk needs some root in the past' is a metaphor and too abstract.",
+        "quote": "Talk needs some root in the past.",
+        "rewriteHint": "When you talk, you need to share a past."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'That new friend must be fit to become an old one' is awkward.",
+        "quote": "That new friend must be fit to become an old one.",
+        "rewriteHint": "A new friend can become an old friend."
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'She left it to cool in a proud, open way' is unclear and odd.",
+        "quote": "She left it to cool in a proud, open way.",
+        "rewriteHint": "She left it to cool and looked proud."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'I returned to the subject in a long way' is unclear.",
+        "quote": "I returned to the subject in a long way.",
+        "rewriteHint": "Then I asked about it again, slowly."
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'I said the first wish in my mind' is awkward.",
+        "quote": "I said the first wish in my mind.",
+        "rewriteHint": "I said what I wanted most."
+      },
+      {
+        "index": 12,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Mrs. Fosdick",
+      "Mrs. Todd",
+      "Louisa",
+      "brother John",
+      "Aunt Topham's family",
+      "Lynn and Vermont",
+      "the pink dress and long curls at school",
+      "the family going to sea and the baby born just in time",
+      "Mrs. Fosdick wearing John's jacket and trousers at age eight",
+      "Shell-heap Island",
+      "the Franklin stove and cough drops",
+      "Mrs. Todd's mother and brother William on Green Island"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or old-fashioned expressions",
+      "no poetic or abstract metaphors",
+      "keep the dialogue and speaker names unchanged",
+      "keep simple past tense",
+      "do not add new plot events"
+    ],
+    "summary": "The text is mostly readable at A2: short sentences, simple past tense, everyday vocabulary. A few sentences are vague or slightly abstract (e.g. 'She wanted it clear in her mind', 'Talk needs some root in the past', 'I returned to the subject in a long way') and some phrases are old-fashioned or unclear ('She was some years younger than we are', 'I felt that my youth was past', 'She left it to cool in a proud, open way'). Rewriters should simplify only those unclear sentences, keep the dialogue ",
+    "checkedAt": "2027-01-02T02:04:58.644Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

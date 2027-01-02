@@ -9,12 +9,148 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:56.993Z",
-    "judgeModel": "provisional",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Archaic/poetic phrasing 'hideous rasp' and 'blood cold within him' may be too literary for B2.",
+        "quote": "The hideous rasp of the operation turned Wilbur's blood cold within him.",
+        "rewriteHint": "The terrible scraping sound of the operation made Wilbur feel cold with fear."
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'persistent grind and scrape still assaulted his ears' is somewhat literary.",
+        "quote": "the persistent grind and scrape still assaulted his ears",
+        "rewriteHint": "he could still hear the constant grinding and scraping"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'beach-combers' is a rare nautical term; B2 readers may not know it.",
+        "quote": "the beach-combers come up",
+        "rewriteHint": "the beach men come up (or: the men from the beach come up)"
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Long sentence with 'high-keyed sing-song', 'lisp', and 'Cantonese' may be dense for B2.",
+        "quote": "talking in a high-keyed sing-song, but with a lisp",
+        "rewriteHint": "speaking in a high, sing-song voice with a lisp"
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Very long sentence with multiple clauses and 'Cantonese' translation detail; split for B2 clarity.",
+        "quote": "He told them partly in broken English and partly in Cantonese, which Charlie translated",
+        "rewriteHint": "He spoke partly in broken English and partly in Cantonese. Charlie translated for them."
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "'cutting-in spades' is a specialized whaling term; may confuse B2 readers.",
+        "quote": "We've got the cutting-in spades.",
+        "rewriteHint": "We've got the whaling spades."
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Wilbur, Charlie, Moran, Hoang",
+      "Hoang captured and tied in the Bertha's cabin",
+      "Hoang reveals eight men, no rifle, a shotgun lost with the junk, ambergris in flour-sacks, hatchets and knives",
+      "The party drinks brandy and sets off down the beach",
+      "They circle inland to approach the camp from the sand-dunes",
+      "They crawl to the top of the sand-break and see the roofless driftwood house"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep dialogue natural and short",
+      "do not add new plot details",
+      "do not remove character names"
+    ],
+    "summary": "The passage is mostly readable at B2, but several sentences use archaic or nautical vocabulary (hideous rasp, beach-combers, cutting-in spades, Kai-gingh, coolies, adobe, sage-brush) and some long, complex sentences that may overload B2 learners. Rewrite the most difficult sentences into shorter, clearer B2 English while preserving the plot, character names, and the tense atmosphere. Leave the already clear dialogue and action sentences alone.",
+    "checkedAt": "2027-01-02T02:07:02.122Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

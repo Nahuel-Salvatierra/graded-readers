@@ -22,12 +22,143 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.017Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "'So I lost you' is unclear and odd in English.",
+        "quote": "So I lost you",
+        "rewriteHint": "Change to something clear like: 'So I could not find you,' he said quietly. 'Who is the dishonest man?'"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'I will not say more without that' is confusing.",
+        "quote": "I will not say more without that",
+        "rewriteHint": "Make the condition clear: 'I will not say more unless you believe me.'"
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Carter (Beresford)",
+      "the narrator (Bab, middle name Putnam)",
+      "Adrian, the actor and mill worker",
+      "the play about Adrian and the rich man",
+      "the plan to advertise the play",
+      "the narrator buying a box for ten dollars",
+      "the narrator sneaking out at 7:45 through the cellar",
+      "the narrator's cold and her family at home",
+      "Act One going well and Adrian seeing her in the yellow dress",
+      "Jane Raleigh",
+      "Hannah lending two dollars",
+      "Mother and Sis"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or slang",
+      "no poetic metaphors beyond the existing 'Our eyes spoke' line",
+      "keep the diary/journal voice and first-person narration",
+      "keep the parenthetical glosses for hard words",
+      "do not add new characters or plot events",
+      "keep dialogue short and direct"
+    ],
+    "summary": "The text is mostly readable at A2: short sentences, clear plot, and helpful glosses for harder words (mill, butler, socialism, box, cellar). Fix the few spots where meaning is unclear or the grammar is odd: the opening line 'So I lost you', the 'without that' sentence, the 'I decide something' line, and the 'The truth will come back again' line. Also simplify a few longer or abstract sentences (the 'advertising' explanation, the 'cheap seats' comment, the 'join without an invitation' question). ",
+    "checkedAt": "2027-01-02T02:11:02.425Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

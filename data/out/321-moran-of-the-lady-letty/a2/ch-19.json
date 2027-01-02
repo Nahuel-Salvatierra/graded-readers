@@ -14,12 +14,147 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:56.923Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "Idiom 'turned on Charlie with a curse' and 'brows came together' are not A2-friendly.",
+        "quote": "Moran turned on Charlie with a curse. Her brows came together.",
+        "rewriteHint": "Moran turned to Charlie and swore at him. She frowned angrily."
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'Her clothes and manner were half those of a man' is confusing and not A2.",
+        "quote": "Her clothes and manner were half those of a man.",
+        "rewriteHint": "She wore men's clothes and acted a little like a man."
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'Suddenly he dropped his pleasant calm. His pleasant face changed. For an instant the wicked cruel Cantonese man showed.' is too complex and abstract for A2.",
+        "quote": "For an instant the wicked cruel Cantonese man showed.",
+        "rewriteHint": "For a moment, his face looked cruel and dangerous."
+      }
+    ],
+    "mustKeep": [
+      "Moran",
+      "Wilbur",
+      "Charlie",
+      "the Bertha Millner",
+      "the China boys / coolies",
+      "Moran becomes captain, Wilbur is mate",
+      "they cannot signal the steamship",
+      "Charlie refuses to stop and says the men are afraid",
+      "Moran uses a quadrant to find Greenwich time and longitude",
+      "Kitchell's maps and log book are useless",
+      "the chronometer stopped",
+      "the threat: 'The China boys do not like tricks'"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already short and clear",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep the glossary-style definitions of nautical terms",
+      "keep the dialogue short and direct",
+      "do not add new plot events",
+      "do not change character names",
+      "avoid complex subordinate clauses"
+    ],
+    "summary": "The text is mostly suitable for A2 readers: short sentences, clear plot, and helpful glosses for nautical terms. Fix the few idioms and complex phrases (e.g., 'turned on Charlie with a curse', 'half those of a man', 'dead reckoning' explanation is okay but the sentence around it is a bit dense). Leave the clear dialogue and the glossary-style definitions alone. Do not lengthen sentences that are already short and clear.",
+    "checkedAt": "2027-01-02T01:59:40.942Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

@@ -18,12 +18,163 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:56.962Z",
-    "judgeModel": "provisional",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Fragment; 'wheel box' is unclear for A2.",
+        "quote": "He saw the \"boy\" in the wheel box.",
+        "rewriteHint": "He saw the boy at the ship's wheel."
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Fragment; 'measured the height of a star' is abstract for A2.",
+        "quote": "She measured the height of a star.",
+        "rewriteHint": "She looked at a star and measured its height."
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'lift and shake in a strange way' is a bit complex.",
+        "quote": "He saw the ship lift and shake in a strange way.",
+        "rewriteHint": "He saw the ship go up and shake strangely."
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'beach men's Chinese boat' is confusing.",
+        "quote": "He saw the beach men's Chinese boat.",
+        "rewriteHint": "He saw the Chinese boat of the beach men."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'staring red eyes' may be unclear.",
+        "quote": "It had staring red eyes.",
+        "rewriteHint": "It had big red eyes."
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "'whale oil' may be new vocabulary.",
+        "quote": "Sweat and whale oil shone on him.",
+        "rewriteHint": "Sweat and oil shone on him."
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "'ambergris' is above A2.",
+        "quote": "He saw the ambergris.",
+        "rewriteHint": "He saw the ambergris. (ambergris = a special thing from a whale)"
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Long and complex phrase 'race to put the sinking ship on the beach'.",
+        "quote": "He saw the race to put the sinking ship on the beach.",
+        "rewriteHint": "He saw them race to put the sinking ship on the beach."
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'metal tool' is okay, but sentence is a bit long.",
+        "quote": "He saw men cut Hoang's teeth with a metal tool.",
+        "rewriteHint": "He saw men cut Hoang's teeth with a metal tool."
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Wilbur sees a fast series of pictures",
+      "Lady Letty is empty and alone in the waves",
+      "Captain Sternersen is buried at sea",
+      "Moran stands at the wheel in the storm",
+      "Magdalena Bay and shark fishing",
+      "Hoang is taken prisoner and his teeth are cut",
+      "Wilbur remembers the Chinese man he killed",
+      "Moran becomes a wild fighter",
+      "Charlie dies and wants four horses for his funeral",
+      "Josie Herrick in white clothes gives her hand to Moran",
+      "A cold wind and storm come from the west",
+      "The Bertha Millner runs free toward the open sea"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear and simple",
+      "No idioms or poetic metaphors",
+      "Keep the fast picture-list style",
+      "Use only common A2 vocabulary",
+      "Do not add new plot events",
+      "Keep sentences short and clear"
+    ],
+    "summary": "The text is mostly short sentences, but many sentences are fragments and some vocabulary is above A2 (e.g., 'ambergris', 'tide', 'confused gull', 'wheel box', 'hanging bed'). Fix fragments into complete simple sentences, replace rare words with common A2 words or short explanations, and keep the fast list-like dream sequence. Do not lengthen sentences that are already clear and simple.",
+    "checkedAt": "2027-01-02T02:00:05.711Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

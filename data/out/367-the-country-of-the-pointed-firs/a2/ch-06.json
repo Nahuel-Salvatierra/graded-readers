@@ -9,12 +9,148 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:29:38.507Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Idiomatic/poetic phrasing ('stole even a short minute') is not A2.",
+        "quote": "Nothing there stole even a short minute.",
+        "rewriteHint": "Rewrite as: 'Nothing there took even a short minute.' or 'Time passed slowly there.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Abstract phrasing 'Only a great hurry could bring her there' is slightly unclear for A2.",
+        "quote": "Only a great hurry could bring her there.",
+        "rewriteHint": "Rewrite as: 'She only came there if she was in a big hurry.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'The sheep bell moved away in a hurry' is odd; bells do not hurry.",
+        "quote": "The sheep bell moved away in a hurry.",
+        "rewriteHint": "Rewrite as: 'The sheep bell moved away quickly.'"
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "'That high seat put him in a student's lower place' is abstract and awkward.",
+        "quote": "That high seat put him in a student's lower place.",
+        "rewriteHint": "Rewrite as: 'My high seat made him look like a student below me.'"
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "'His pleasure was simple and open' is abstract for A2.",
+        "quote": "His pleasure was simple and open.",
+        "rewriteHint": "Rewrite as: 'He looked happy and open.'"
+      },
+      {
+        "index": 24,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Narrator (teacher) working at her desk in the coast town",
+      "Captain Littlepage arrives at the door and is invited in",
+      "Captain sits in the chair by the window; narrator sits behind the teacher's desk",
+      "Captain quotes Paradise Lost and praises Shakespeare",
+      "Narrator remembers Mrs. Todd's warning about the captain's spells",
+      "Description of the captain's thin face, careful clothes, and hopping steps",
+      "Talk about Mrs. Begg's death and her easy last moments",
+      "Captain says people will know the truth while they still live",
+      "Captain says he was a shipmaster for forty-three years and is over eighty",
+      "Captain mentions prejudice against him and a great discovery"
+    ],
+    "doNot": [
+      "Do not lengthen sentences that are already clear A2",
+      "No idioms or poetic metaphors",
+      "Do not add new plot details or characters",
+      "Keep sentences short and vocabulary common",
+      "Do not change character names or the order of events"
+    ],
+    "summary": "The text is mostly suitable for A2 graded reading: short sentences, simple vocabulary, and clear plot. A few sentences are abstract or slightly awkward (e.g., 'Nothing there stole even a short minute', 'His pleasure was simple and open', 'I told my inner self to stay careful', 'A red color came into his thin cheeks'). Rewriters should simplify these into plain A2 English without changing the story. Leave the many already-simple sentences alone; do not lengthen them or add new details.",
+    "checkedAt": "2027-01-02T02:03:32.957Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

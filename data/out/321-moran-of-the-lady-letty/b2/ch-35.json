@@ -14,12 +14,70 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:56.990Z",
-    "judgeModel": "provisional",
+    "approvalPct": 88,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'heaved up bodily' is slightly literary and 'her' for a ship may confuse learners",
+        "quote": "She heaved up bodily out of the water",
+        "rewriteHint": "Use 'The ship rose suddenly out of the water' or 'It lifted high out of the water'."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Wilbur",
+      "Moran",
+      "Charlie",
+      "Kai-gingh",
+      "the Bertha Millner",
+      "the junk wrecking in the bay",
+      "the coolies/deserters coming ashore",
+      "the warning that the junk crew may try to catch the schooner"
+    ],
+    "doNot": [
+      "do not lengthen sentences that already read well at B2",
+      "do not remove the nautical setting or ship names",
+      "do not add new plot events",
+      "avoid idioms and poetic metaphors",
+      "keep dialogue short and direct"
+    ],
+    "summary": "The text is well suited to B2 readers: vocabulary is mostly accessible, sentences are varied but not overly complex, and the plot is clear. A few nautical terms (junk, stern, prow, oarlocks, schooner) and one slightly literary construction ('heaved up bodily') may need brief glossing or light simplification, but the passage should be left largely intact.",
+    "checkedAt": "2027-01-02T02:00:58.078Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

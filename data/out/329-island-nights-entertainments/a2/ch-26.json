@@ -14,12 +14,160 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.213Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'The bush is wild land with trees' is an unclear definition for A2 readers.",
+        "quote": "The bush is wild land with trees.",
+        "rewriteHint": "The bush is wild land with many trees and plants."
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'I must do my plan at once' is slightly unnatural and vague.",
+        "quote": "I must do my plan at once.",
+        "rewriteHint": "I must start my plan now."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'More trouble still waited for me' is a bit literary.",
+        "quote": "More trouble still waited for me.",
+        "rewriteHint": "But there was more trouble for me."
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'I thought someone took my store' is unclear; readers may not know what 'took my store' means.",
+        "quote": "I thought someone took my store.",
+        "rewriteHint": "I thought someone took my things from the store."
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Repeated 'I thought' sentences are choppy and the meaning is unclear.",
+        "quote": "I thought they already took Uma.",
+        "rewriteHint": "I thought they already took Uma away."
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'He did not smoke a small European cigarette' is awkward and negative-heavy.",
+        "quote": "He did not smoke a small European cigarette.",
+        "rewriteHint": "He did not smoke a small European cigarette or a large native cigarette."
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "'A man can smoke that for a long time' is unclear because 'that' has no clear referent.",
+        "quote": "A man can smoke that for a long time.",
+        "rewriteHint": "A man can smoke a pipe for a long time."
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'His pipe can be broken. Then he can smoke it.' is confusing.",
+        "quote": "His pipe can be broken. Then he can smoke it.",
+        "rewriteHint": "A pipe can break. Then a man cannot smoke it."
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": true
+      },
+      {
+        "index": 26,
+        "ok": true
+      },
+      {
+        "index": 27,
+        "ok": true
+      },
+      {
+        "index": 28,
+        "ok": true
+      },
+      {
+        "index": 29,
+        "ok": true
+      },
+      {
+        "index": 30,
+        "ok": true
+      },
+      {
+        "index": 31,
+        "ok": true
+      },
+      {
+        "index": 32,
+        "ok": true
+      },
+      {
+        "index": 33,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the narrator (Vilivili)",
+      "Uma",
+      "Case",
+      "Maea",
+      "Ese",
+      "the narrator's promise to let the man go",
+      "the two men with guns at the door",
+      "Maea smoking the narrator's Mexican cigar",
+      "Maea bringing his copra business to the narrator",
+      "the plan to shoot Case first",
+      "the Tyrolean harp / devil-singing talk",
+      "the offer to bring a Bible and the question about going up to the place in the day"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep the short glossary-style explanations of difficult words",
+      "keep names and plot order unchanged",
+      "avoid new complex clauses or passive structures",
+      "do not add new characters or events"
+    ],
+    "summary": "The text is mostly readable at A2: short sentences, simple past tense, and helpful glosses for words like copra, verandah, credit, interpreter, banjo. Fix a few spots: the 'bush' explanation is confusing, some sentences are choppy or unclear ('I thought someone took my store'), and a few lines are slightly abstract ('He acted against the whole village'). Keep the plot, names, and the glossary-style explanations; do not lengthen sentences that already work.",
+    "checkedAt": "2027-01-02T02:01:25.613Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

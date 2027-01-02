@@ -9,12 +9,148 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:57.010Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Repetitive and slightly confusing with multiple dashes and repeated phrases.",
+        "quote": "She broke away after I'd started to tell you—to tell you—to tell you—your girl there on board—It was horrible!",
+        "rewriteHint": "Simplify to: 'She broke away after I started to tell you. Your girl is on board. It was horrible!'"
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "Long sentence with multiple clauses and dashes, could be split for clarity.",
+        "quote": "All right! No; they've killed her—somebody—the coolies, I think—stabbed her with a knife! I went out to ask you people to come into the station to have supper with me—",
+        "rewriteHint": "Split into shorter sentences: 'No, she's not all right. They've killed her—somebody, maybe the coolies—stabbed her with a knife! I went out to ask you people to come to the station for supper—'"
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Run-on sentence with many clauses and dashes; hard to follow.",
+        "quote": "Wait—to have supper with me, and I found her there on the cabin floor. She was still breathing. I carried her up on deck—there was nobody else aboard. I carried her up and laid her on the deck—and she died there. Just now I came after you t",
+        "rewriteHint": "Break into shorter sentences: 'Wait—I went to have supper with you, and I found her on the cabin floor. She was still breathing. I carried her up on deck—there was nobody else aboard. I laid her on the deck, and she died there. Just now I came to tell you, and—'"
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "Very long sentence with poetic imagery and multiple clauses; may overwhelm B2 readers.",
+        "quote": "And the schooner in a world of flying spray, white foam, and driving sea mist, her ropes humming, her bow cutting the water, the flag at her peak stretched stiff in the gale, came up into the narrow passage of the Golden Gate, riding high u",
+        "rewriteHint": "Split into two sentences and simplify: 'The schooner came up into the narrow passage of the Golden Gate, riding high on the outgoing tide. She was surrounded by flying spray, white foam, and sea mist. Her ropes hummed, her bow cut the water, and the flag at her peak was stiff in the gale.'"
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Complex sentence with multiple clauses and poetic language ('like a horse without a bit', 'as to her pasture').",
+        "quote": "Like a horse without a bit, all control shaken off, she ran free toward the ocean as to her pasture.",
+        "rewriteHint": "Simplify: 'She ran free toward the ocean like a horse without a bit, all control gone.'"
+      }
+    ],
+    "mustKeep": [
+      "Wilbur",
+      "Moran",
+      "Hodgson",
+      "schooner Bertha Millner",
+      "Moran stabbed and left on deck",
+      "schooner drifting out to sea",
+      "Wilbur watches from old fort",
+      "Wilbur says goodbye and lets her go",
+      "Golden Gate",
+      "ocean calling for Moran"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "avoid archaic or highly poetic metaphors",
+      "do not add new plot events",
+      "keep dialogue natural but not overly colloquial",
+      "do not simplify key emotional moments excessively"
+    ],
+    "summary": "The text is largely suitable for B2 readers, with clear dialogue and a manageable narrative arc. However, several sentences are overly long or contain poetic/archaic constructions that may challenge B2 learners. Simplify the most complex descriptive passages and break up long sentences, but preserve the emotional tone and key plot details. Leave the dialogue mostly as is, as it is already accessible.",
+    "checkedAt": "2027-01-02T02:01:32.597Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,210 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
+    "approvalPct": 68,
     "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:56.937Z",
-    "judgeModel": "provisional",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Unnatural phrasing 'watched the talk of the leaders'",
+        "quote": "The men watched the talk of the leaders.",
+        "rewriteHint": "Change to 'The men watched the leaders talk.'"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "Awkward 'They listened.' after 'watched the talk'",
+        "quote": "They listened.",
+        "rewriteHint": "Combine with previous: 'The men watched and listened to the leaders.'"
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "Complex sentence with 'cutting-in spade' and 'whale meat'",
+        "quote": "Each man held a long cutting-in spade. Those are long tools for cutting whale meat.",
+        "rewriteHint": "Simplify to 'Each man held a long spade. A spade is a tool for cutting whale meat.'"
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "Redundant 'long' and 'sharp' after previous sentence",
+        "quote": "The spades were long and sharp.",
+        "rewriteHint": "Remove or merge: 'The spades were sharp.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "Poetic phrasing 'Its light lay in long red lines'",
+        "quote": "Its light lay in long red lines on the gray, smooth bay.",
+        "rewriteHint": "Simplify to 'Its red light made long lines on the gray, smooth bay.'"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Abstract 'In the quiet moments of the talk'",
+        "quote": "In the quiet moments of the talk, a great silence filled the air.",
+        "rewriteHint": "Change to 'When the leaders stopped talking, a great silence filled the air.'"
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Vague 'It came fast.'",
+        "quote": "It came fast.",
+        "rewriteHint": "Clarify: 'The silence came fast.'"
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "Complex question 'How did it happen? Who made the first move? How did they plan the action? What came before it?'",
+        "quote": "How did it happen? Who made the first move? How did they plan the action? What came before it?",
+        "rewriteHint": "Simplify to 'How did it happen? Who moved first? What was the plan?'"
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "Unclear 'He remembered that much.'",
+        "quote": "He remembered that much.",
+        "rewriteHint": "Change to 'He remembered only that.'"
+      },
+      {
+        "index": 16,
+        "ok": false,
+        "issue": "Unnatural 'Feet hit the hard beach with a dull sound.'",
+        "quote": "Feet hit the hard beach with a dull sound.",
+        "rewriteHint": "Change to 'Their feet hit the hard beach with a dull sound.'"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "Vague 'Then came a short fight.'",
+        "quote": "Then came a short fight.",
+        "rewriteHint": "Change to 'Then there was a short fight.'"
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "Complex 'half-naked brown man'",
+        "quote": "He fought a half-naked brown man.",
+        "rewriteHint": "Simplify to 'He fought a man with no shirt.'"
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "Repetitive 'He used his nails. He used his teeth.'",
+        "quote": "He used his nails. He used his teeth.",
+        "rewriteHint": "Combine: 'He used his nails and his teeth.'"
+      },
+      {
+        "index": 20,
+        "ok": false,
+        "issue": "Unclear 'Then the silence came again.'",
+        "quote": "Then the silence came again.",
+        "rewriteHint": "Change to 'Then it was quiet again.'"
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "Complex 'Only their heavy breathing broke it.'",
+        "quote": "Only their heavy breathing broke it.",
+        "rewriteHint": "Simplify to 'Only their heavy breathing could be heard.'"
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "Complex 'In that fast fight Wilbur could remember only two short moments.'",
+        "quote": "In that fast fight Wilbur could remember only two short moments.",
+        "rewriteHint": "Change to 'Wilbur remembered only two things from the fast fight.'"
+      },
+      {
+        "index": 23,
+        "ok": false,
+        "issue": "Unclear 'Hoang's companion ran along the shore.'",
+        "quote": "Hoang's companion ran along the shore.",
+        "rewriteHint": "Change to 'Hoang's friend ran along the shore.'"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "Redundant 'He ran very fast.'",
+        "quote": "He ran very fast.",
+        "rewriteHint": "Remove or combine: 'He ran very fast along the shore.'"
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "Complex 'fell into the arms of the Bertha's Chinese workers'",
+        "quote": "Hoang himself fell into the arms of the Bertha's Chinese workers.",
+        "rewriteHint": "Simplify to 'The Chinese workers on the Bertha caught Hoang.'"
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "Unclear 'Moran stood there.'",
+        "quote": "Moran stood there.",
+        "rewriteHint": "Change to 'Moran was there.'"
+      },
+      {
+        "index": 27,
+        "ok": false,
+        "issue": "Poetic 'Her eyes were bright. Her thick braids flew.'",
+        "quote": "Her eyes were bright. Her thick braids flew.",
+        "rewriteHint": "Simplify to 'Her eyes were bright, and her thick braids moved in the wind.'"
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "Unclear 'She shook her fist.'",
+        "quote": "She shook her fist.",
+        "rewriteHint": "Change to 'She shook her fist at him.'"
+      },
+      {
+        "index": 29,
+        "ok": false,
+        "issue": "Complex 'She shouted with her deep voice.'",
+        "quote": "She shouted with her deep voice.",
+        "rewriteHint": "Simplify to 'She shouted in a deep voice.'"
+      },
+      {
+        "index": 30,
+        "ok": false,
+        "issue": "Idiomatic 'We have you, anyway!'",
+        "quote": "We have you, anyway!",
+        "rewriteHint": "Change to 'We caught you!'"
+      },
+      {
+        "index": 31,
+        "ok": false,
+        "issue": "Complex 'They took Hoang as a prisoner.'",
+        "quote": "They took Hoang as a prisoner.",
+        "rewriteHint": "Simplify to 'They captured Hoang.'"
+      }
+    ],
+    "mustKeep": [
+      "Wilbur",
+      "Moran",
+      "Hoang",
+      "Charlie",
+      "Bertha Millner",
+      "the capture of Hoang on the beach",
+      "Moran's violent questioning about the ambergris",
+      "the file used to torture Hoang",
+      "the mention of Vikings",
+      "the escaped companion who went to warn the others"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear and short",
+      "do not use idioms or poetic metaphors",
+      "do not add new plot details",
+      "do not remove the violent interrogation scene",
+      "do not change character names",
+      "do not use complex verb tenses beyond A2",
+      "do not replace simple words with more difficult synonyms"
+    ],
+    "summary": "The text is mostly clear and suitable for A2, but several sentences are too complex, use difficult vocabulary (e.g., 'cutting-in spade', 'ambergris', 'beach-comber', 'schooner'), or have awkward phrasing. Rewrite those sentences with simpler words and shorter structures. Keep the plot, character names, and the violent interrogation scene, but avoid adding new details or lengthening sentences that are already fine.",
+    "checkedAt": "2027-01-02T02:00:33.855Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

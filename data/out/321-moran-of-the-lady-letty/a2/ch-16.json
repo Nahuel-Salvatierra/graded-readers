@@ -14,12 +14,170 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
+    "approvalPct": 62,
     "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:56.920Z",
-    "judgeModel": "provisional",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'fair-haired' and 'hanging earrings' are slightly hard; 'of about forty' is fine but can be simpler.",
+        "quote": "a heavy, fair-haired woman of about forty",
+        "rewriteHint": "a big woman with light hair, about forty years old"
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'The style was from the early sixties' is vague for A2 readers.",
+        "quote": "The style was from the early sixties.",
+        "rewriteHint": "The photo was old, from about 1960."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "'heirs' and 'talk against us' are hard.",
+        "quote": "No heirs will talk against us.",
+        "rewriteHint": "No family members will speak against us."
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'Steady, all of you' is an idiom.",
+        "quote": "Steady, all of you.",
+        "rewriteHint": "Wait, everyone. Be quiet."
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'I swear it' is fine but 'swear' may need context; keep simple.",
+        "quote": "I swear it.",
+        "rewriteHint": "I promise. It is true."
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'bark' (a type of ship) is unknown at A2 and appears many times.",
+        "quote": "It clearly gave the bark to the daughter.",
+        "rewriteHint": "It clearly gave the ship to the daughter."
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'bark' again; 'beloved' is a bit high.",
+        "quote": "It gave the bark to his only and beloved daughter, Moran.",
+        "rewriteHint": "It gave the ship to his only daughter, Moran. He loved her very much."
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "'sucked his mustache' is odd and unclear.",
+        "quote": "The Captain sucked his mustache.",
+        "rewriteHint": "The Captain bit his mustache."
+      },
+      {
+        "index": 15,
+        "ok": false,
+        "issue": "'His voice carried a challenge' is abstract.",
+        "quote": "His voice carried a challenge.",
+        "rewriteHint": "His voice was angry and strong."
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'red-faced, fair-haired girl of the strong northern type' is too complex.",
+        "quote": "She was the red-faced, fair-haired girl of the strong northern type.",
+        "rewriteHint": "She was the girl with a red face and light hair. She looked strong, like a girl from the north."
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'derelict' and 'salvage' are too hard.",
+        "quote": "She was not a derelict. They could not gain one penny from salvage.",
+        "rewriteHint": "The ship was not empty. They could not get any money for saving it."
+      }
+    ],
+    "mustKeep": [
+      "Kitchell",
+      "Wilbur",
+      "Captain (Alvinza Kitchell)",
+      "Moran / S. Moran Sternersen",
+      "the ship Lady Letty (called 'the bark')",
+      "the yellow photograph of the woman",
+      "the will giving the ship to the daughter Moran",
+      "Kitchell throws the will into the sea",
+      "Wilbur realizes Moran is the girl on the schooner and the Captain's heir",
+      "Wilbur decides to protect Moran and hide the papers",
+      "the burial of Captain Sternersen at sea",
+      "Kitchell's drinking and greed"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep the dialogue short and direct",
+      "do not add new plot events",
+      "keep the past tense narrative",
+      "do not remove the legal explanations (heir, will) but keep them simple"
+    ],
+    "summary": "The plot is clear and most sentences are short enough for A2, but several lines use nautical or legal vocabulary that is too hard (bark, derelict, salvage, beach-combers, law-abiding taxpayer, straw mattress, fur-lined cap, hiccupped, unsteadily) and a few sentences are too compressed or abstract (the 'difference in the men' paragraph, 'His voice carried a challenge', 'the honest man in him was stronger than the sea thief'). Fix those by simplifying words and splitting long sentences. Leave the ",
+    "checkedAt": "2027-01-02T01:59:39.087Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

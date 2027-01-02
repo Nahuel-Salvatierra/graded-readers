@@ -18,12 +18,143 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:56.926Z",
-    "judgeModel": "provisional",
+    "approvalPct": 72,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'under his breath' is an idiom and may be unclear at A2",
+        "quote": "under his breath",
+        "rewriteHint": "Use 'in a very quiet voice' or 'very quietly'."
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": false,
+        "issue": "'died away' is a phrasal idiom",
+        "quote": "slowly died away",
+        "rewriteHint": "Use 'slowly stopped' or 'slowly became weaker and stopped'."
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'frown' may be unfamiliar at A2",
+        "quote": "with a frown",
+        "rewriteHint": "Use 'with an angry face' or 'and looked angry'."
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Wilbur",
+      "Moran",
+      "Charlie",
+      "the Bertha Millner",
+      "the mysterious shaking and rising of the ship",
+      "the broken rudder",
+      "Moran's decision to stay with the ship",
+      "Wilbur's promise to stay with Moran",
+      "the Chinese workers and their red paper and incense",
+      "the fear and confusion of the crew"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep sentences short and direct",
+      "do not add new plot events",
+      "do not remove the glossary-style explanations of ship words",
+      "avoid complex clauses with multiple ideas"
+    ],
+    "summary": "The text is mostly readable at A2: short sentences, clear plot, and helpful glosses (schooner, rudder, joss sticks). Fix the few harder spots: 'died away', 'frown', 'groaned under the strain', 'joss sticks' explanation wording, and some awkward 'said that' constructions. Keep the names, the mystery shaking, the broken rudder, and Moran's decision to stay. Do not lengthen sentences that are already clear.",
+    "checkedAt": "2027-01-02T02:14:15.584Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

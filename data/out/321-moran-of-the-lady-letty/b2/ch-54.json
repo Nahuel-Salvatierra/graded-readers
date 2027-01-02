@@ -14,12 +14,150 @@
   ],
   "cefrCheck": {
     "targetLevel": "b2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2027-01-02T00:59:57.007Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "Very long opening speech with several clauses and a rhetorical question; hard to follow at B2.",
+        "quote": "I can't even begin to act until I have some clothes for the shore. What do you suppose they would do to me if I appeared on Kearney Street in this outfit?",
+        "rewriteHint": "Split into shorter sentences: 'I can't do anything until I have some clothes for the shore. What would people do if I walked down Kearney Street in this outfit?'"
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Dense list of hill names and stacked clauses in one sentence.",
+        "quote": "Already she had begun to feel uneasy at the distant sight of the city of San Francisco, Nob, Telegraph, Russian, and Rincon hills, all crowded with buildings and cut with streets",
+        "rewriteHint": "Simplify: 'She already felt uneasy when she saw San Francisco in the distance. The hills were crowded with buildings and cut by streets.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": false,
+        "issue": "Long sentence with several subordinate clauses about telegraph news and public fame.",
+        "quote": "from the captain's talk he understood that the news of his return had long since been sent by telegraph from Coronado, and that it would be impossible to avoid a short period of public fame",
+        "rewriteHint": "Split: 'From the captain's talk, he understood that news of his return had already been sent by telegraph from Coronado. He realized he could not avoid a short period of public fame.'"
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "Long sentence with abstract phrasing ('consistent, natural, and fitted her surroundings') and a complex question.",
+        "quote": "Moran in Magdalena Bay was consistent, natural, and fitted her surroundings. But how—how was Wilbur to explain her to San Francisco",
+        "rewriteHint": "Simplify: 'In Magdalena Bay, Moran made sense. She belonged there. But how could Wilbur explain her to San Francisco?'"
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "Very long sentence with multiple clauses about club men and dinner invitations.",
+        "quote": "how could his behavior seem anything but ridiculous to the men of his club and to the women whose dinner invitations he used to receive?",
+        "rewriteHint": "Split and simplify: 'How could his behavior seem anything but ridiculous to the men at his club? And to the women who used to invite him to dinner?'"
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Wilbur",
+      "Moran",
+      "Captain Kitchell",
+      "Hodgson",
+      "Langley & Michaels",
+      "the schooner 'Bertha'",
+      "the ambergris business",
+      "Moran's distrust of the city and houses",
+      "Hodgson's 'sulphur-bottoms' explanation",
+      "Wilbur's worry about explaining Moran to San Francisco society",
+      "Wilbur's walk to Fort Mason and review of the past six months"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at B2",
+      "no idioms or slang beyond what is already present",
+      "no poetic metaphors added",
+      "keep Moran's rough, direct speech style",
+      "do not remove nautical terms, only gloss or simplify surrounding clauses",
+      "do not change plot order or add new events"
+    ],
+    "summary": "The text is broadly suitable for B2 graded reading: vocabulary is mostly accessible and the plot is clear. A few sentences are long and syntactically dense (especially Wilbur's opening speech and the sentence about his club and dinner invitations), and a handful of nautical/archaic terms (windlass, dory, frock coat, junk, prize-money) may need brief glossing. Fix only the flagged sentences by splitting them and simplifying clauses; leave the rest of the narrative, dialogue, and character voice i",
+    "checkedAt": "2027-01-02T02:01:03.950Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }
