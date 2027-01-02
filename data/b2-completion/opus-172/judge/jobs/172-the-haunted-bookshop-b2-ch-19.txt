@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter III: Titania Arrives (2/7)
+
+TEXT:
+On the Return of a Book Lent to a Friend
+
+I give humble and hearty thanks for the safe return of this book. It has survived the dangers of my friend's bookcase, and of the bookcases of my friend's friends, and now it comes back to me in reasonably good condition.
+
+I give humble and hearty thanks that my friend did not give this book to his baby as a toy, or use it as an ashtray for his burning cigar, or let his big dog chew it.
+
+When I lent this book I considered it lost. I had accepted the bitterness of a long separation, and I never thought to look at its pages again.
+
+But now that my book has come back to me, I am full of joy! Bring the best leather, and let us give the book a new cover and set it on the shelf of honour. For this book of mine was lent, and is returned again.
+
+Soon, therefore, I may return some of the books that I myself have borrowed.
+
+"There!" he thought. "That will teach her the first rule of good behaviour with books."
+
+When these pictures and the text were on the walls, he began to think about the books for the bedside shelf.
+
+This is a question that can be discussed in the finest detail. Some experts believe that the proper books for a guest room are the kind that will send you quickly and painlessly to sleep. They advise The Wealth of Nations, Rome under the Caesars, The Statesman's Year Book, certain novels of Henry James, and The Letters of Queen Victoria (in three volumes). They argue, quite reasonably, that late at night nobody can read such books for more than a few minutes at a time, and that they offer useful bits of information.
+
+Other experts recommend short stories and funny anecdotes for bedtime, quick and sparkling things that may keep you awake for a while but will make your sleep all the sweeter in the end. They even approve of ghost stories and frightening tales. This kind of reading includes O. Henry, Bret Harte, Ambrose Bierce, W. W. Jacobs, de Maupassant, and possibly even On a Slow Train Through Arkansaw. That is a terrible old favourite of the railway bookstalls, and its author, Mr. Thomas W. Jackson, has said of it, "It will sell forever, and a thousand years afterward."
+
+Mr. Jackson made another attack on human intelligence, called I'm From Texas, You Can't Steer Me. Of this one he said, "It is like a hard-boiled egg, you can't beat it." There are others, with forgotten titles, which he said would blow sorrow away like dynamite. Nothing used to annoy Mifflin more than to have someone come in and ask for these works. His brother-in-law, Andrew McGill, the writer, once gave him On a Slow Train Through Arkansaw for Christmas, just to annoy him. It had a splendid gold-decorated cover of soft grey leather. For Andrew's next birthday, Roger took his revenge with two volumes of Brann the Iconoclast, bound in what one writer calls "embossed toadskin." But that is not part of this story.
+
+Roger spent the delightful hours of the morning considering what to put on Miss Titania's bookshelf. Several times Helen called him to come down and look after the shop. But he was sitting on the floor, not noticing that his legs had lost all feeling, and studying the books he had carried upstairs for a final choice.
+
+"It will be a great privilege," he said to himself, "to have a young mind to experiment with. Now my wife, delightful creature though she is, was, well, distinctly mature when I had the good fortune to meet her. I have never been able to supervise her mind properly. But this Chapman girl will come to us knowing nothing about books. Her father said she had been to a fashionable school, and that surely guarantees that her mind has never begun to grow. I will test her, without her knowing it, by the books I put here for her. When I see which of them she responds to, I will know how to go on. It might be worth while to shut the shop one day a week in order to give her some short talks on literature. Delightful! Let me see, a little series of talks on the development of the English novel, beginning with Tom Jones. Hm, that would hardly be suitable! Well, I have always longed to be a teacher, and this looks like a chance to begin. We might invite some of the neighbours to send in their children once a week, and start a little school. Who knows, I may yet be the great literary critic of Brooklyn."
+
+In his mind he suddenly saw the newspapers of the future: "This remarkable student of literature, who hides his brilliant gifts under the modest life of a second-hand bookseller, is now recognized as the--"
+
+"Roger!" called Mrs. Mifflin from downstairs. "Customer! Someone wants to know if you keep old numbers of Foamy Stories."

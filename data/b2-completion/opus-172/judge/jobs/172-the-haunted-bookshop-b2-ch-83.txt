@@ -1,0 +1,71 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XV: Mr. Chapman Waves His Wand (5/5)
+
+TEXT:
+Roger and Helen looked at each other, and at Mr. Chapman. In a flash Roger saw one of his dearest dreams coming true. Titania, also surprised, jumped from her chair and ran to kiss her father, crying, "Oh, Daddy, you ARE a darling!"
+
+Roger stood up solemnly and gave Mr. Chapman his hand.
+
+"My dear sir," he said, "Miss Titania has found the right word. You are an honour to human nature, sir, and I hope you'll never live to regret it. This is the happiest moment of my life."
+
+"Then that's settled," said Mr. Chapman. "We'll go over the details later. Now there's another thing on my mind. Perhaps I shouldn't talk about business here, but this is a kind of family party. Mr. Gilbert, it's my duty to inform you that I intend to take my advertising away from the Grey-Matter Agency."
+
+Aubrey's heart sank. He had feared a disaster of this kind from the first. Naturally a practical business man would not trust such a large account to a firm whose young men ran about like secret service agents, hunting for spies, listening in alleys, and calling people pro-German. Business, Aubrey said to himself, is built upon Confidence, and what confidence could Mr. Chapman have in such wild and romantic behaviour? Still, he felt that he had done nothing to be ashamed of.
+
+"I'm sorry, sir," he said. "We have tried to give you good service. I promise you that I've spent by far the larger part of my time at the office working on plans for your campaigns."
+
+He could not bear to look at Titania, ashamed that she should see him humbled like this.
+
+"That's exactly it," said Mr. Chapman. "I don't want just the larger part of your time. I want all of it. I want you to accept the position of assistant advertising manager of the Daintybits Corporation."
+
+They all cheered, and for the third time that evening Aubrey had stronger feelings than any good advertising man is used to. He tried to say how delighted he was, and then added:
+
+"I think it's my turn to propose a toast. Let us drink to Mr. and Mrs. Mifflin, and their Haunted Bookshop, the place where I first--I first----"
+
+His courage failed him, and he ended, "First learned the meaning of literature."
+
+"Shall we move to the study?" said Helen. "We have so many delightful things to talk over, and I know Roger wants to tell you all about the improvements he is planning for the shop."
+
+Aubrey waited to be last, and we may guess that Titania did not drop her handkerchief only by accident. The others had already crossed the hall into the sitting room.
+
+Their eyes met, and Aubrey felt himself drowning in her steady, honest gaze. To be so near her, and alone, was such happiness that it hurt. The rest of the world seemed to disappear and leave them standing in that little island of light, where the tablecloth shone under the lamp.
+
+In his hand he held the precious book tightly. Out of all the thousand things he thought, there was only one he dared to say.
+
+"Will you write my name in it?"
+
+"I'd love to," she said, a little shakily, for her own heart was beating in a way that strangely alarmed her.
+
+He gave her his pen, and she sat down at the table. She wrote quickly:
+
+For Aubrey Gilbert From Titania Chapman With much gr
+
+She stopped.
+
+"Oh," she said quickly. "Do I have to finish it now?"
+
+She looked up at him, with the lamplight shining on her lively face. Aubrey felt strangely stupid, and was thinking only of the little golden shine of her eyelashes. This time her eyes were the first to turn away.
+
+"You see," she said, with a funny little shake in her voice, "I might want to change the words." And she ran from the room.
+
+As she entered the study, her father was speaking. "You know," he said, "I'm rather glad she wants to stay in the book business."
+
+Roger looked up at her. "Well," he said, "I believe it's good for her! You know, the beauty of living in a place like this is that you get so deep in the books that you aren't tempted to worry about anything else. The people in books become more real to you than anyone in actual life."
+
+Titania, sitting on the arm of Mrs. Mifflin's chair, took Helen's hand without the others noticing. They smiled at each other secretly.

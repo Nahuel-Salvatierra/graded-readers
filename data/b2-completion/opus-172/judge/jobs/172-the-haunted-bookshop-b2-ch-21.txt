@@ -1,0 +1,43 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter III: Titania Arrives (4/7)
+
+TEXT:
+He looked at the shelf with pride. "Not bad," he said to himself. "I'll just add this Leonard Merrick, Whispers about Women, to amuse her. I bet that title will start her guessing. Helen will say I ought to have included the Bible, but I'll leave it out on purpose, just to see whether the girl misses it."
+
+With typical male curiosity he pulled out the drawers to see what his wife had put in them. He was pleased to find a little cotton bag of lavender in each, giving off a quiet, sweet smell. "Very nice," he remarked. "Very nice indeed! About the only thing missing is an ashtray. If Miss Titania is as modern as some of them, that'll be the first thing she'll ask for. And maybe a copy of Ezra Pound's poems. I do hope she's not what Helen calls a bolshevixen, a lady revolutionary."
+
+There was nothing revolutionary about the shining limousine that stopped at the corner of Gissing and Swinburne streets early that afternoon. A chauffeur in green uniform opened the door and lifted out a suitcase of beautiful brown leather. Then he respectfully gave his hand to the lovely young lady who stepped out from the deep, lilac-coloured seats.
+
+"Where do you want me to carry the bag, miss?"
+
+"This is the bitter parting," replied Miss Titania. "I don't want you to know my address, Edwards. Some of my mad friends might get it out of you, and I don't want them coming down and bothering me. I am going to be very busy with literature. I'll walk the rest of the way."
+
+Edwards saluted with a grin, for he worshipped this unusual young heiress, and returned to his wheel.
+
+"There's one thing I want you to do for me," said Titania. "Call up my father and tell him I've started work."
+
+"Yes, miss," said Edwards, who would have driven the limousine into a government truck if she had ordered it.
+
+Miss Chapman's small gloved hand went into an interesting purse that was fastened to her wrist with a bright little chain. She drew out a nickel, a five-cent coin, and handed it gravely to her driver. It was typical of her that it was a very bright and attractive nickel. He saluted just as gravely, and the car turned round in a dignified way and went swiftly off down Thackeray Boulevard.
+
+Titania made sure that Edwards was out of sight. Then she turned up Gissing Street, walking easily and looking carefully at everything. A small boy cried, "Carry your bag, lady?" She was about to agree, but then she remembered that she now worked for ten dollars a week, and waved him away. Our readers would have a right to complain if we did not try to describe the young lady, and we will use her short walk along Gissing Street for this purpose.
+
+Imagine someone who walked behind her as far as Clemens Place. He would have seen that her warm tweed clothes were perfectly cut, and that light brown cloth covers protected her small brown boots. He would have seen that she was both slender and full of energy, and that she wore a splendid grey-brown fur on her shoulders. The word "chinchilla," the name of a very costly fur, would certainly have come into his mind. If he were the father of a family, he might also have thought for a moment of all the cheques that somebody had signed. If he had turned off at Clemens Place, his general impression would have been "expensive, but worth the expense."
+
+It is more likely, however, that this student of life would have continued along Gissing Street to the next corner, which was Hazlitt Street. He would take his chance to pass the lady on the pavement, with a secret look to the side. If he were wise, he would pass her on the right, because her hat was tilted and he could see more of her face from there. He would catch sight of a cheek and chin of the kind that is rightly called adorable, and of hair that seemed to hold sunlight even on the dullest day. He would even see a small platinum wrist watch, which could be forgiven for beating a little fast in such an exciting position. Among the greyish furs he would notice a bunch of violets. They were the kind that never flower in the rough springtime, but wait for November and the shop windows of Fifth Avenue.

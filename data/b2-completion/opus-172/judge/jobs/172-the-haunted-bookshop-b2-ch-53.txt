@@ -1,0 +1,55 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IX: Again the Narrative is Retarded (2/3)
+
+TEXT:
+The Haunted Bookshop
+
+163 Gissing Street, Brooklyn, November 30, 1918.
+
+My dear Andrew:
+
+It is shameful that I have not thanked you sooner for the yearly barrel of cider, which has given us even more pleasure than usual. This autumn I have found it hard to keep up with my own thoughts, and I've written no letters at all. Like everyone else, I am thinking constantly of this new peace that has so wonderfully come to us. I trust we may have statesmen who will be able to use it for the good of humanity. I wish there could be an international peace conference of booksellers. You will smile at this, but I truly believe that the future happiness of the world depends in no small way on them and on the librarians. I wonder what a German bookseller is like?
+
+I've been reading The Education of Henry Adams, and I wish he had lived long enough to give us his thoughts on the War. I fear it would have knocked him down. He thought that this is not a world that sensitive and timid people can look at "without a shudder." What would he have said of the four years of killing that we have watched with sick hearts?
+
+You remember my favourite poem, old George Herbert's Church Porch. He advises us to be alone sometimes, to greet ourselves, and to see what our soul is wearing. We should dare to look inside our own hearts, as if into a chest, and turn over what we find there.
+
+Well, I've been turning over my thoughts a good deal. Sadness, I suppose, is the curse of people who think; but I confess that my soul is very uneasy these days! The sudden and amazing change in human affairs is more dramatic than anything in history, and already people seem to accept it as something ordinary. My great fear is that humanity will forget the terrible sufferings of the war, which have never been told. I am hoping and praying that men like the war reporter Philip Gibbs may tell us what they really saw.
+
+You will not agree with what I am about to say, for I know you are a stubborn Republican; but I am thankful that Wilson is going to the Peace Conference. I've been thinking over one of my favourite books, which lies beside me as I write. It is Cromwell's Letters and Speeches, edited by Carlyle, with what Carlyle amusingly calls "Elucidations," or explanations. (Carlyle is not very good at explaining anything!) I have heard somewhere that this is one of Wilson's favourite books, and indeed there is much of Cromwell in him. With what stern, religious energy he took up the sword when at last it was forced into his hand! And I think that what he will say to the Peace Conference will sound very like what old Oliver Cromwell used to say to Parliament in 1657 and 1658. Cromwell told them that if they wanted a healthy peace, with no worm inside it, they must build it on justice and right.
+
+What makes Wilson so annoying to people who do not think is that he works only by reason, not by passion. Kipling has some famous lines which say that a man will very rarely follow the logic of a fact right to its end and then act on it. That is true of most men, but not of Wilson. This time, I think, Reason is going to win. I feel the whole world moving in that direction.
+
+It's amusing to think of old Woodrow, a kind of mixture of Cromwell and the poet Wordsworth, going over to do his part on the diplomats' battlefield. What I'm waiting for is the day when he returns to private life and writes a book about it. There's a real job for a man who might reasonably be rather tired in body and soul! When that book comes out I'll spend the rest of my life selling it. I ask for nothing better! Speaking of Wordsworth, I've often wondered whether Woodrow has some poems hidden among his papers! I've always imagined that he may have written poems in secret.
+
+And by the way, you needn't make fun of me for being so fond of George Herbert. Do you realize that two of the best-known sayings in our language come from his pen? One asks whether you want to eat your cake and have it too. The other tells us to dare to be true, because nothing can need a lie, and a fault that hides behind a lie becomes two faults.
+
+Forgive this boring sermon! My mind has been so shaken this autumn that I am in a strange state, sad and joyful at the same time. You know how much I live in and for books. Well, I have a curious feeling that great books are coming out of this confusion of human hopes and pain. Perhaps there will be one book in which the troubled soul of humanity will speak out as it never has before. The Bible, you know, is rather a disappointment: it has never done for humanity what it should have done. I wonder why? Walt Whitman is going to do a great deal, but he is not quite what I mean. There is something coming. I don't know just what!
+
+I thank God I am a bookseller, dealing in the dreams, beauties and strange treasures of humanity, and not just a seller of ordinary goods. But how helpless we all are when we try to tell what goes on inside us! I found something about this in one of Lafcadio Hearn's letters the other day, and I marked it for you. He describes a poem by Baudelaire about an albatross, a great sea bird. Like the poet's soul, it is magnificent in the free blue sky. But on the deck of a ship it is ugly, clumsy and helpless, and the sailors tease it with their tobacco pipes.
+
+You can imagine what evenings I have here among my shelves, now that the long dark nights have come! Of course, until ten o'clock, when I shut up shop, I am constantly interrupted. It has happened during this letter, once to sell a copy of Helen's Babies and once to sell The Ballad of Reading Gaol, so you can see how different my customers' tastes are! But later on, after we have had our evening cocoa and Helen has gone to bed, I wander about the place, reading a little of this and that, and making my head spin with ideas. How clear and bright the mind is in those late hours, when all the small rubbish of the day has gone! Sometimes I seem to be sailing very close to Beauty or Truth, and to hear the waves on that shining shore. Then tiredness or prejudice, like a wind from the land, carries me away again.
+
+Have you ever come across Andreyev's Confessions of a Little Man During Great Days? It is one of the honest books of the War. At the end the Little Man says that his anger has left him and his sadness has returned. He cannot curse or judge anyone, because everyone is equally unfortunate. People everywhere are suffering and holding out their hands to each other, and when those hands touch, the great answer will come. So he holds out his own hand and cries, "Come, let us join hands! I love you, I love you!"
+
+And of course, as soon as you begin to feel like that, someone comes along and picks your pocket. I suppose we must teach ourselves to be too proud to mind having our pockets picked!
+
+Did it ever occur to you that the world is really governed by books? The course of this country in the War, for instance, has been largely decided by the books Wilson has read since he first began to think! How interesting it would be to have a list of the principal books he has read since the War began.
+
+Here's something I'm just copying out to put up on my notice board for my customers to think about. It was written by Charles Sorley, a young Englishman who was killed in France in 1915. He was only twenty years old--

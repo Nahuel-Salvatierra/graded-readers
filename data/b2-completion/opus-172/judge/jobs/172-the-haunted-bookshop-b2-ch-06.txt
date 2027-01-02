@@ -1,0 +1,31 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter I: The Haunted Bookshop (5/8)
+
+TEXT:
+People pay very little attention to what they are told unless they already know something about it. The young man had never heard of any of these books prescribed by the book doctor. He was about to open the door when Mifflin appeared at his side.
+
+"Look here," Mifflin said, with a funny touch of embarrassment. "I was very interested by our talk. I'm all alone this evening, because my wife is away on holiday. Won't you stay and have supper with me? I was just looking up some new recipes when you came in."
+
+The other man was both surprised and pleased by this unusual invitation.
+
+"That's very good of you," he said. "Are you sure I won't disturb you?"
+
+"Not at all!" cried the bookseller. "I hate eating alone, and I was hoping someone would drop in. I always try to have a guest for supper when my wife is away. I have to stay at home, you see, to keep an eye on the shop. We have no servant, and I do the cooking myself. It's great fun. Now light your pipe and make yourself comfortable for a few minutes while I get things ready. Come back to my private room."
+
+On a table of books at the front of the shop, Mifflin put a large card that said:

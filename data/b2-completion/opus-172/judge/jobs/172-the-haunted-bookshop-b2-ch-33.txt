@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter V: Aubrey Walks Part Way Home--and Rides The Rest of the Way (3/4)
+
+TEXT:
+In the exact centre of the bridge something calmed his mood. He stopped and leaned against the railing to admire the splendid scene. It was late, almost midnight, but in the tall black buildings of Manhattan a few lights were still shining. They made an odd, irregular pattern, like the few holes in a raffle board, the kind that the elevator boy shows you around Hallowe'en when you can win a turkey. A cloud of golden light hung over the merry streets uptown, and he could see the red light on the Metropolitan Tower signal a quarter to the hour.
+
+Under the bridge a tug, a small, strong boat, went puffing by. Its side lamps drew red and green lines across the water. One of the great Staten Island ferries moved calmly down to St. George, past the Statue of Liberty in her soft robe of light. It was carrying people home from the theatre, tired and blinking under the harsh electric lamps. Overhead the night was a superb arch of clear, frosty air, full of stars. Blue sparks crackled along the wires as the streetcars groaned over the bridge.
+
+Aubrey looked at all this without noticing the details. He liked to think about deep questions, and he was trying to comfort himself. Miss Titania's brilliance made him feel small, but after all, he thought, she was the product of the science he worshipped: Advertising. Her sweet presence, the soft power of her eyes, even the delightful bit of thin cotton at her wrist: did his chosen art not deserve the credit for them all? In a corner of the Grey-Matter office he had thought hard about words, page design and styles of type that would catch people's attention. Had he not helped, in this way, to give her wealth and grace, though she did not know it?
+
+He was fiercely tormenting himself with her loveliness, and she seemed to him a symbol of the mysterious power of publicity. It was Advertising that had done this. It had allowed Mr. Chapman, a shy and funny little person, to surround this girl with all the best things of civilization, and to care for her until she shone upon the earth like a morning star! Advertising had clothed her, fed her, sent her to school and put a roof over her head. In a sense she was the finest advertisement of her father's career.
+
+Her innocent perfection seemed to mock him, just like the bright electric sign which he knew was flashing the words "Chapman Prunes" above the crowded pavements of Times Square. He groaned to think that his own careful work had helped to put this girl so high that he could hardly dare approach her.
+
+He would never have approached her again, for any reason, if his thoughts had not been so intense. They had made him grip the railing of the bridge, without knowing it, with strong and angry hands. For at that moment a sack was thrown over his head from behind and someone seized him violently by the legs. The intention was obvious: to lift him over the railing. His grip, which the attacker had not expected, delayed this just long enough to save him.
+
+The fury of the attack swept him off his feet. He fell sideways against the barrier and had the good luck to seize his enemy by the leg. It was useless to cry out with the sack over his head, but he held on furiously to the leg, and he and his attacker rolled together on the footway. Aubrey was a powerful man, and even after such a surprise he could probably have won. But as he wrestled desperately and tried to get rid of the sack, a crashing blow fell on his head and half stunned him.
+
+He lay stretched out, unable for the moment to fight. Yet he was conscious enough to expect, with a strange curiosity, the dizzy feeling of a fall through the air into the icy water of the East River. Hands seized him. Then, without moving, he heard a shout, the sound of feet running on the boards, and other footsteps hurrying away at top speed. In a moment the sack was torn from his head, and a friendly passer-by was kneeling beside him.
+
+"Say, are you all right?" the man asked anxiously. "Gee, those guys nearly got you."
+
+For a moment Aubrey was too faint and dizzy to speak. His head was numb, and he felt certain that several inches of it had been smashed in. He put up his hand weakly and was surprised to find that his skull was much the same shape as usual. The stranger supported him against his knee and wiped away a thin line of blood with his handkerchief.
+
+"Say, old man, I thought you were finished," he said with sympathy. "I saw those fellows jump on you. Too bad they got away. Dirty work, I'd call it."
+
+Aubrey swallowed the night air and sat up. The bridge rocked under him. Against the starry sky he could see the Woolworth Building bending and dancing like a tree in a storm. He felt very sick.
+
+"I'm very grateful to you," he said with difficulty. "I'll be all right in a minute."

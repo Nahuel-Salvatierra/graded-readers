@@ -1,0 +1,61 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XI: Titania Tries Reading in Bed (2/5)
+
+TEXT:
+He left the lodging house quickly, afraid of being seen from the bookshop. He was very eager to learn if everything was all right, but he did not want the Mifflins to know he was living just opposite. He hurried across the street and found that the Milwaukee Lunch, where he had eaten the night before, was open. He went in and enjoyed a breakfast of grapefruit, ham and eggs, coffee, and doughnuts. Then he lit a pipe and sat by the window, wondering what to do next. "It's damned confusing," he said to himself. "I may lose either way. If I don't do anything, something may happen to the girl. If I interfere too soon, she'll be angry with me. I wish I knew what Weintraub and that chef are planning."
+
+The lunchroom was almost empty, and in two chairs near him the owner and his assistant were sitting talking. Aubrey was suddenly struck by what they said.
+
+"Say, this bookseller guy must have got rich."
+
+"Who, Mifflin?"
+
+"Yes. Did you see that car in front of his place this morning?"
+
+"No."
+
+"Believe me, it was some car."
+
+"He must have hired it, eh? Where did he go?"
+
+"I didn't see. I just saw the car standing in front of the door."
+
+"Say, did you see that fine-looking lady he's got working for him?"
+
+"I sure did. What's he doing, taking her out for a pleasure ride?"
+
+"I wouldn't be surprised. I wouldn't blame him----"
+
+Aubrey gave no sign of having heard, but got up and left the lunchroom. Had the girl been kidnapped while he overslept? He burned with shame to think how badly he had failed as her knight and protector. His first idea was to face Weintraub and force him to explain his connection with the bookshop. His next thought was to telephone Mr. Chapman and warn him of what had been going on. Then he decided that it would be useless to do either before he really knew what had happened. He made up his mind to get into the bookshop itself and uncover its dark secret.
+
+He walked quickly round to the alley at the back, and looked up at the rooms where the family lived. Two windows on the second floor stood slightly open, but he could see no signs of life. The back gate was still unlocked, and he walked boldly into the yard.
+
+The little yard was peaceful in the pale winter sunlight. Along one fence ran a line of bushes and plants, their roots wrapped in straw. The ground was uneven, and the grass was dry, yellow and covered with a little frost. The kitchen door stood at the top of some steps. Below it was a small shelter covered with grape vines, with a wooden bench where Roger used to smoke his pipe on summer evenings. At the back of this shelter was the cellar door. Aubrey tried it, and found it locked.
+
+He was in no mood to worry about small matters. He was determined to solve the mystery of the bookshop. To the right of the door was a low window, level with the brick pavement. Through the dusty glass he could see that it was fastened only by a hook on the inside. He kicked his heel through the glass. As the pieces fell onto the cellar floor, he heard a low growl. He undid the hook, lifted the frame of the broken window, and looked in. There was Bock, with his head on one side as if asking a question. A deep growl came from inside him.
+
+Aubrey was a little discouraged, but he said cheerfully, "Hello, Bock! Good old man! Well, well, nice old fellow!" To his surprise, Bock recognized him as a friend and wagged his tail slightly, but still continued to growl.
+
+"I wish dogs didn't care so much about good manners," thought Aubrey. "Now if I went in by the front door, Bock wouldn't say anything. He's only annoyed because he sees me coming in this way. Well, I'll have to take a chance."
+
+He put his legs in through the window, carefully holding up the frame with its sharp pieces of glass. Nobody will ever know how strongly Bock was tempted by those legs. But he was an old dog, and years of kindness had weakened his fighting instincts. Also, he remembered Aubrey perfectly well, and the smell of his trousers did not seem at all hostile. So he was satisfied with a small growl of protest. He was an Irish terrier, but there was nothing of the Irish rebel about him.
+
+Aubrey dropped to the floor and patted the dog, thankful for his good luck. He looked around the cellar as if he expected to find some hidden horror, but he saw nothing more terrible than several cases of beer bottles. He started quietly up the cellar stairs, and Bock, clearly full of natural curiosity, stayed close behind him.
+
+"Look here," thought Aubrey. "I don't want the dog following me all through the house. If I touch anything he'll probably take a bite out of my leg."

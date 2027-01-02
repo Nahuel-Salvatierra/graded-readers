@@ -1,0 +1,79 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIII: The Battle of Ludlow Street (3/5)
+
+TEXT:
+Even Aubrey, following him again, could see that Roger was angry.
+
+"Something has upset him," he thought. "I wonder what he's annoyed about?"
+
+They crossed Broad Street and Roger started off down Chestnut. Aubrey saw the bookseller stop in a doorway to light his pipe, and stopped some yards behind him to look up at the statue of William Penn on the City Hall. It was a windy day, and at that moment the wind pulled off his hat and sent it rolling down Broad Street. He ran half a block before he caught it. When he got back to Chestnut, Roger had disappeared. He hurried down Chestnut Street, bumping into people in his eagerness, but at Thirteenth he stopped in despair. Nowhere could he see a sign of the little bookseller. He asked the policeman at that corner, but learned nothing. He searched the block and up and down Juniper Street without success. It was eleven o'clock, and the streets were crowded.
+
+He cursed the book business in both halves of the world, cursed himself, and cursed Philadelphia. Then he went into a tobacco shop and bought a packet of cigarettes.
+
+For an hour he walked up and down Chestnut Street, on both sides, thinking he might possibly meet Roger. At the end of this time he found himself in front of a newspaper office, and remembered that an old friend of his wrote editorials there. He went in, and took the elevator up.
+
+He found his friend in a small dirty room, surrounded by a sea of papers, smoking a pipe with his feet on the table. They greeted each other joyfully.
+
+"Well, look who's here!" cried the journalist, who loved to joke. "Tamburlaine the Great himself! What brings you to this distant place?"
+
+Aubrey grinned at the use of his old college nickname.
+
+"I've come to lunch with you, and borrow enough money to get home with."
+
+"On Monday?" cried the other. "When we don't get paid here until Tuesday? No, don't say that!"
+
+They had lunch together at a quiet Italian restaurant, and Aubrey briefly told the story of his adventures in the past few days. When he had finished, the newspaper man smoked thoughtfully.
+
+"I'd like to see the girl," he said. "Tambo, your story sounds sincere. It is full of sound and fury, but, unlike the tale in Shakespeare, it means something. You say your man is a second-hand bookseller?"
+
+"Yes."
+
+"Then I know where you'll find him."
+
+"Nonsense!"
+
+"It's worth trying. Go up to Leary's, 9 South Ninth. It's right on this street. I'll show you."
+
+"Let's go," said Aubrey at once.
+
+"Not only that," said the other, "but I'll lend you my last five dollars. Not for your sake, but for the girl's. Just mention my name to her, will you?
+
+"Right up the block," he pointed as they reached Chestnut Street. "No, I won't come with you. Wilson's speaking to Congress today, and there's big news coming over the wire. So long, old man. Invite me to the wedding!"
+
+Aubrey had no idea what Leary's was, and rather expected it to be a bar of some sort. When he reached the place, however, he saw why his friend thought Roger might be there. No book lover could pass this famous second-hand bookstore, just as no woman could go by a wedding party without trying to see the bride. It was a gray day, and a sharp wind blew down the street. Even so, the counters on the pavement were lined with people turning over untidy piles of books. Inside, he could see long white shelves, and books of many colours stretching far away to the back of the building.
+
+He went in eagerly, and looked about. The shop was comfortably busy, with a number of people looking through the books. They seemed normal enough from behind, but in their eyes he saw the wild, searching gleam of people who are mad about books. Here and there stood members of the staff. Their faces had the calm, wise look that Aubrey expected from second-hand booksellers--all except Mifflin.
+
+He walked along the narrow aisles, looking carefully at the crowd of happy searchers. He went down to the educational department in the basement, and up to the medical books in the gallery. He even went back to the sections of Drama and Pennsylvania History on the raised floor at the back. There was no trace of Roger.
+
+At a desk under the stairs he saw a thin, kind-looking, scholarly bookman, who was studying a huge catalogue. An idea struck him.
+
+"Have you a copy of Carlyle's Letters and Speeches of Oliver Cromwell?" he asked.
+
+The other looked up.
+
+"I'm afraid we haven't," he said. "Another gentleman was in here asking for it just a few minutes ago."
+
+"Good God!" cried Aubrey. "Did he get it?"
+
+This excitement did not surprise the bookseller, who was used to the strange ways of people hunting for special editions.
+
+"No," he said. "We didn't have a copy. We haven't seen one for a long time."
+
+"Was he a little bald man with a red beard and bright blue eyes?" asked Aubrey in a rough voice.

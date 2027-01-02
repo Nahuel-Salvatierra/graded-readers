@@ -1,0 +1,73 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter I: The Haunted Bookshop (2/8)
+
+TEXT:
+Parnassus at Home
+
+R. and H. Mifflin
+
+Booklovers welcome!
+
+This shop is haunted
+
+He stumbled down the three steps that led into this home of literature, turned down his overcoat collar, and looked around.
+
+It was very different from the bookshops he usually went to. Two floors of the old house had been made into one. The lower space was divided into small areas with shelves on three sides. Above, a gallery ran round the wall and carried books up to the ceiling. The air was full of the delightful smell of old paper and leather, mixed with a strong smell of tobacco. In front of him he found a large notice in a frame:
+
+This shop is haunted by the crowded ghosts of all great literature. We sell no fakes or rubbish. Lovers of books are welcome, and no assistants will chatter in your ear. Please smoke, but don't drop ash!
+
+Look around as long as you like. Prices of all books are clearly marked. If you want to ask questions, you will find the owner where the tobacco smoke is thickest. We pay cash for books. We have what you want, though you may not know you want it.
+
+A badly fed reading mind is a serious thing.
+
+Let us prescribe for you.
+
+By R. and H. Mifflin, Owners.
+
+The shop was warm, comfortable and rather dark. Here and there, electric lamps with green shades threw bright cones of yellow light into the sleepy darkness. Tobacco smoke was everywhere, and it turned and floated under the glass lampshades. The visitor walked down a narrow passage between the small areas. Some of them were completely dark, but in others, where lamps were shining, he could see a table and chairs. In one corner, under a sign that said "Essays", an elderly gentleman was reading. The sharp electric light showed a look of wild joy on his face. But there was no smoke around him, so the newcomer decided that he was not the owner.
+
+As the young man came near the back of the shop, the whole place seemed more and more fantastic. He could hear the rain beating on a glass roof window far above. Otherwise the place was completely silent. The only living things in it seemed to be the turning circles of smoke and the bright face of the essay reader. It was like a secret temple with strange ceremonies. The young man's throat felt tight, half from nerves and half from tobacco. Above him, shelves and shelves of books rose into the darkness near the roof. He saw a table with a roll of brown paper and some string, clearly for wrapping what people bought, but there was no sign of an assistant.
+
+"This place may really be haunted," he thought, "perhaps by the happy soul of Sir Walter Raleigh, the great friend of tobacco, but it seems not by the owners."
+
+As his eyes searched the blue, smoky distances of the shop, they were caught by a bright circle that shone strangely, like an egg. It was round and white, and it gleamed under a hanging lamp like a bright island in a sea of tobacco smoke. He came closer and found that it was a bald head.
+
+This head, he then saw, belonged to a small man with sharp eyes. The man sat leaning back in a turning chair, in a corner that seemed to be the control centre of the business. The large desk in front of him was piled high with all sorts of books, tins of tobacco, newspaper cuttings and letters. An ancient typewriter, which looked rather like an old keyboard instrument, was half buried in written pages. The little bald man was smoking a corn-cob pipe and reading a cookbook.
+
+"Excuse me," said the visitor pleasantly. "Is this the owner?"
+
+Mr. Roger Mifflin, the owner of "Parnassus at Home", looked up. The visitor saw that he had keen blue eyes, a short red beard, and the air of a man who was both able and original.
+
+"It is," said Mr. Mifflin. "Is there anything I can do for you?"
+
+"My name is Aubrey Gilbert," said the young man. "I represent the Grey-Matter Advertising Agency. I want to discuss why you should let us handle your advertising. We would prepare lively texts for you and place them in newspapers and magazines with many readers. Now the war's over, you ought to prepare a useful campaign for bigger business."
+
+The bookseller's face shone with pleasure. He put down his cookbook, blew out a growing cloud of smoke, and looked up brightly.
+
+"My dear fellow," he said, "I don't do any advertising."
+
+"Impossible!" cried the other, as shocked as if he had heard something quite indecent.
+
+"Not in the sense you mean. The advertising that helps me most is done for me by the liveliest writers in the business."
+
+"I suppose you mean Whitewash and Gilt?" said Mr. Gilbert, a little sadly.
+
+"Not at all. The people who are doing my advertising are Stevenson, Browning, Conrad and Company."
+
+"Dear me," said the man from Grey-Matter. "I don't know that agency at all. Still, I doubt if their texts have more energy than ours."

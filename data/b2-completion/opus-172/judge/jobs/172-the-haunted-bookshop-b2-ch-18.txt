@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter III: Titania Arrives (1/7)
+
+TEXT:
+The first pipe after breakfast is an important ceremony for experienced smokers, and Roger lit his as he stood at the bottom of the stairs. He blew out a great cloud of strong blue smoke and ran up, thinking eagerly of the pleasant task before him. He was going to arrange the little spare room for the new employee. Then, at the top of the steps, he found that his pipe had already gone out. "What with filling my pipe and emptying it, lighting it and relighting it," he thought, "I don't seem to get much time for the serious business of life. Come to think of it, smoking, making dishes dirty and washing them, talking and listening to other people talk, take up most of life anyway."
+
+This theory rather pleased him, so he ran downstairs again to tell it to Mrs. Mifflin.
+
+"Go along and get that room fixed up," she said, "and don't try to sell me any of your false theories so early in the morning. Housewives have no time for philosophy after breakfast."
+
+Roger thoroughly enjoyed preparing the guest room for the new assistant. It was a small room at the back of the second storey. It opened on to a narrow passage, and a door at the end of this led to the gallery of the bookshop. Two small windows looked out over the modest roofs of that part of Brooklyn. Those roofs hide so many brave hearts, so many baby carriages, so many cups of bad coffee, and so many boxes of the Chapman prunes.
+
+"By the way," he called downstairs, "we'd better have some of the prunes for supper tonight, just as a compliment to Miss Chapman."
+
+Mrs. Mifflin was amused, but she said nothing.
+
+Roger put up the freshly ironed curtains that Mrs. Mifflin had given him. Over the plain roofs his bright eye could just see the bay and the huge ferries that link Staten Island with civilization. "Just a touch of romance in the view," he thought to himself. "It will be enough to remind a bored young girl that life is exciting."
+
+Helen Mifflin ran the house, so the room was, of course, in perfect order for any guest. But Roger had offered to arrange it in a way that, he thought, would have a good influence on the young person who was going to live there, and who had been led in the wrong direction. He was an idealist who could not be cured, and he took his responsibility as landlord and employer of Mr. Chapman's daughter quite seriously. No young soul was going to have a better chance to grow.
+
+Beside the bed was a bookshelf with a reading lamp. The question for Roger was which books and pictures would be the best teachers for this one young listener. To Mrs. Mifflin's secret amusement, he had taken down the picture of Sir Galahad, the perfect young knight. He had once hung it there because, he said, if Sir Galahad were living today he would be a bookseller. "We don't want her dreaming about young Galahads," he had remarked at breakfast. "That leads to marrying too early. What I want to do is put up one or two good pictures of real men who were delightful in their day. Then all the young men she is likely to see now will seem dull and greedy beside them. She will become disgusted with the young men of today, and there will be some chance of her really putting her mind on the book business."
+
+So he had spent some time going through a box where he kept photos and drawings of authors. The publishers' "publicity men" were always sending him these in large numbers. After some thought he rejected promising pictures of Harold Bell Wright and Stephen Leacock, and chose Shelley, Anthony Trollope, Robert Louis Stevenson and Robert Burns. Then, after thinking further, he decided that neither Shelley nor Burns would quite do for a young girl's room. He put them aside and chose a portrait of Samuel Butler instead. To these he added a framed text that he was very fond of and had hung over his own desk. He had once cut it out of a copy of Life, and it gave him much pleasure. It says this:

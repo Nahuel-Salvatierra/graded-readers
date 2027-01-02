@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VI: Titania Learns the Business (7/7)
+
+TEXT:
+The bookseller might have gone on talking for ever, but at this moment Helen appeared from the kitchen.
+
+"Good gracious, Roger!" she exclaimed. "I've heard your voice going on for I don't know how long. What are you doing, giving the poor child a public lecture? You must want to frighten her out of the book business."
+
+Roger looked a little ashamed. "My dear," he said, "I was only explaining a few principles of the art of bookselling----"
+
+"It was very interesting, honestly it was," said Titania brightly. Mrs. Mifflin, in a blue checked apron, her plump arms covered in flour, gave her a wink, or as near to a wink as a woman ever manages. (Ask any man who has a wife.)
+
+"Whenever Mr. Mifflin feels very low about the business," she said, "he turns to those beautiful ideas. He knows that only a church minister has a worse job, and he tries bravely to hide it from himself."
+
+"I think it's too bad to tell my secrets in front of Miss Titania," said Roger, smiling, so Titania saw that this was only a family joke.
+
+"Really and truly," she protested, "I'm having a lovely time. I've been learning all about Professor Latimer, who wrote The Handle of Europe, and all sorts of things." She had mixed up two books. "I've been afraid every minute that some customer would come in and interrupt us."
+
+"No fear of that," said Helen. "There aren't many in the early morning." She went back to her kitchen.
+
+"Well, Miss Titania," Roger continued, "you see what I'm trying to say. I want to give people an entirely new idea about bookshops. The grain of glory that I hope will cure both my fever and my lack of energy is my idea of the bookstore as a power station that sends out truth and beauty. Books are not completely dead things. They are as alive as the dragon's teeth in the old story: plant them, and they may spring up as armed men. What about Bernhardi, the German general who wrote about war? Some of my Corn Cob friends tell me books are just goods to be sold. Nonsense!"
+
+"I haven't read much of Bernard Shaw," said Titania.
+
+"Did you ever notice how books follow you and hunt you down? They are like the hound in Francis Thompson's poem. They know whom they want! Look at that book The Education of Henry Adams! Just watch how it's hunting down thinking people this winter. And The Four Horsemen: you can see it racing through the blood of everyone who reads. It's very strange to watch a real book at work. It follows you and follows you and drives you into a corner and makes you read it.
+
+"There's an odd old book that's been chasing me for years, called The Life and Opinions of John Buncle, Esq. I've tried to escape it, but every now and then it puts up its head somewhere. It'll get me some day, and I'll be forced to read it. Ten Thousand a Year followed me the same way until I gave in. Words can't describe how clever some books are. You'll think you've escaped. Then one day some innocent-looking customer will come in and begin to talk, and you'll know that the book sent him, though he doesn't.
+
+"There's an old sea-captain who drops in here now and then. He's like Captain Marryat's sea stories turned into a living man. He has me under a kind of spell. I know I shall have to read Marryat's Peter Simple before I die, just because he loves it so. That's why I call this place the Haunted Bookshop. It's haunted by the ghosts of the books I haven't read. Poor restless spirits, they walk and walk around me. There's only one way to give a book's ghost peace, and that is to read it."
+
+"I know what you mean," said Titania. "I haven't read much Bernard Shaw, but I feel I shall have to. He meets me wherever I turn, and bullies me. And I know lots of people who are simply terrified of H. G. Wells. Every time one of his books comes out, and that's pretty often, they're in a perfect panic until they've read it."
+
+Roger laughed quietly. "Some have even rushed to order the New Republic magazine for that very purpose."
+
+"But speaking of the Haunted Bookshop, what's your special interest in that Oliver Cromwell book?"
+
+"Oh, I'm glad you mentioned it," said Roger. "I must put it back in its place on the shelf." He ran back to his den to get it, and just then the bell rang loudly at the door. A customer came in, and the one-sided conversation was over for now.

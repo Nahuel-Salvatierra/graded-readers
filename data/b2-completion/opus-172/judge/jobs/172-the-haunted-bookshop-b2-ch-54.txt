@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IX: Again the Narrative is Retarded (3/3)
+
+TEXT:
+To Germany
+
+The poet tells the Germans that both peoples are blind. Neither side planned the other's pain; they stand in each other's way, fail to understand, and hate. When peace comes, they may see each other truly, shake hands warmly and laugh at the old pain, but until then there is only storm and darkness.
+
+Isn't that noble? You see what I am searching for, without finding the words. I want some way of thinking about the War that will make it seem, to future ages, something that made humanity cleaner. It must not be only a blackness of ashes and tortured bodies, and of men shot to pieces in fields of blood and dirt. Out of such terrible ruin men must rise to some new idea of how nations can live as neighbours.
+
+I hear many people say they are afraid that Germany won't be punished enough for her crime. But how can anyone invent a punishment for such an enormous picture of sorrow? I think she has already punished herself horribly, and will continue to do so. My prayer is that what we have gone through will shock the world into understanding again that life is holy--all life, animal as well as human. Don't you find that a visit to a zoo can make you feel humble and amazed, with all that strange variety of living energy?
+
+What is it that we find in every form of life? Desire of some sort, some unexplained power that drives even the smallest insect on its strange travels. You must have watched some tiny red spider on a fence, hurrying along. Why, and where to? Who knows? And when you come to man, what a confusion of hungers and sudden wishes keeps pushing him through his odd daily tasks! And in every human heart you find some sorrow, some disappointment, some hidden pain.
+
+I often think of Lafcadio Hearn's story of his Japanese cook. Hearn was talking of the Japanese habit of not showing their feelings on their faces. His cook was a smiling, healthy, pleasant-looking young man whose face was always cheerful. Then one day, by chance, Hearn looked through a hole in the wall and saw his cook alone. His face was not the same face. It was thin and tired, and showed strange lines made by old hardships or sufferings. Hearn thought to himself, "He will look just like that when he is dead." He went into the kitchen to see him, and instantly the cook was completely changed, young and happy again. Hearn never saw that face of trouble again; but he knew the man wore it when he was alone.
+
+Don't you think that story has a lesson for the whole human race? Have you ever met a man without wondering what sorrows he hides from the world, and how much he suffers because he has done so much less than he dreamed of? Behind every smiling face, is there not some secret look of pain?
+
+Henry Adams says it in few words. He says the human mind appears suddenly, without explanation, out of some unknown emptiness that we cannot imagine. It passes half its known life in the confusion of sleep. Even when it is awake, it suffers from its own faults, from disease, from age, from the influence of others, and from the demands of nature. It doubts its own senses and trusts only in instruments and averages. After sixty years or so of growing surprise, the mind wakes to find itself looking into the emptiness of death. And, as Adams says, even the best manners can only ask the mind to say that it is pleased by this performance. If it were really satisfied, that would prove it was the mind of an idiot!
+
+I hope that you will write and tell me which way your own thoughts are moving. For my part, I feel that amazing things are about to happen. Long ago I turned to books as the only lasting comfort. They are the one perfect achievement of the human race. It makes me sad to think that I shall have to die with thousands of books unread that would have given me pure and noble happiness. I will tell you a secret. I have never read King Lear, and I have avoided it on purpose. If I were ever very ill, I would only need to say to myself, "You can't die yet, you haven't read Lear." That would make me well again, I know it would.
+
+You see, books are the answer to all our puzzles! Henry Adams is furious because he cannot understand the universe. The best he can do is to suggest a "law of acceleration." This seems to mean that Nature is hurrying man along faster and faster, so that he will either solve all her problems or else die of fever in the effort. But Adams gives such an honest and delightful picture of a mind struggling helplessly with its questions that we forget the struggle is useless. Man cannot be defeated, because he can make even his helplessness so entertaining. He seems to say of God, "Even though He kills me, I will still make fun of Him!"
+
+Yes, books are man's greatest victory, for they collect all his other victories and pass them on. Walter de la Mare imagines how an angel from heaven must smile, without understanding, at a poor human lost in a story. The reader sits still in his chair, glasses on his nose and feet close together like a merman's tail, and only his strange eyes move in his old, tired face.
+
+Well, I've been writing away all this time and haven't given you any news at all. Helen came back the other day from a visit to Boston, where she enjoyed herself greatly. Tonight she has gone out to the movies with Miss Titania Chapman, a charming young lady who is in our care. We have taken her in to learn bookselling. It's an odd idea, done at the request of her father, Mr. Chapman, the owner of Chapman's Daintybits, which you see advertised everywhere. He is a great booklover, and is very eager for his daughter to become one too. So you can imagine my joy at having a pupil of my own to preach books at!
+
+It will also allow me to get away from the shop a little more. I had a telephone call from Philadelphia this afternoon, asking me to go over there on Monday evening and estimate the value of a private collection that is to be sold. I was rather flattered, because I can't imagine how they got hold of my name.
+
+Forgive this long, confused letter. How did you like Erewhon? It's nearly closing time and I must do the day's accounts.
+
+Yours ever,
+
+Roger Mifflin.

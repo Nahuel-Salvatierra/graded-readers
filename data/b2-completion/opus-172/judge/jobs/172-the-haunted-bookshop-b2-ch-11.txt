@@ -1,0 +1,53 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter II: The Corn Cob Club (2/8)
+
+TEXT:
+"What is it, old man?" said Roger. "Do you want something to read in bed?" He turned on the light in that corner. Everything looked normal. Then he noticed a book that stuck out an inch or so beyond the straight line of the others. Roger had a fixed habit of keeping all his books in a flat row on the shelves. Almost every evening at closing time he ran his hand along their backs to push in any that careless visitors had left out of line. He put out a hand to push the book into place. Then he stopped.
+
+"Strange again," he thought. "Carlyle's Oliver Cromwell! I looked for that book last night and couldn't find it, when that professor fellow was here. Maybe I'm tired and can't see straight. I'll go to bed."
+
+The next day was an important one. It was Thanksgiving Day, and the November meeting of the Corn Cob Club was planned for that evening. Mrs. Mifflin had also promised to get home from Boston in time to bake a chocolate cake for the booksellers. Her brother, Andrew McGill, sent down a barrel of cider from the Sabine Farm every autumn. People said that some members came to every meeting more for the chocolate cake and the cider than for the talk about books.
+
+Roger spent the morning doing a little housecleaning before his wife's return. He was slightly ashamed to find how many crumbs and bits of tobacco ash had collected on the dining-room carpet. He cooked himself a simple lunch of lamb chops and baked potatoes, and was pleased by a clever saying about food that came into his mind. "It's not the food you dream about that matters," he said to himself. "It's the food that walks right in and becomes a member of the family." He felt that this needed a little polishing, but that there was the beginning of a good joke in it. Ideas often came to him when he ate alone.
+
+After this, he was busy washing the dishes at the sink. Suddenly he was surprised to feel two very capable arms around him, and a pink cotton apron was thrown over his head. "Mifflin," said his wife, "how many times have I told you to put on an apron when you wash up!"
+
+They greeted each other with the warm, loving simplicity of people who are happily married in middle age. Helen Mifflin was a large, healthy woman, full of good sense and good humour, well fed both in mind and body. She kissed Roger's bald head, tied the apron round his tiny body, and sat down on a kitchen chair to watch him finish drying the china. Her cheeks were cool and red from the sharp air. Her face had the calm, satisfied look of people who have stayed in the comfortable city of Boston.
+
+"Well, my dear," said Roger, "this makes it a real Thanksgiving. You look as round and full of good things as The Home Book of Verse."
+
+"I've had a wonderful time," she said, stroking Bock. He stood at her knee, breathing in the familiar and mysterious smell by which dogs recognize their human friends. "I haven't even heard of a book for three weeks. I did stop in at the Old Angle Book Shop yesterday, just to say hello to Joe Jillings. He says all booksellers are crazy, but that you are the craziest of them all. He wants to know if you've lost all your money yet."
+
+Roger's grey-blue eyes shone with amusement. He hung up a cup in the china cupboard and lit his pipe before replying.
+
+"What did you say?"
+
+"I said that our shop was haunted, and that the usual rules of the trade did not apply to it."
+
+"Good for you! And what did Joe say to that?"
+
+"'Haunted by crazy people!'"
+
+"Well," said Roger, "when literature goes bankrupt, I'm willing to go with it. Not till then. But by the way, we're going to be haunted by a beautiful young lady pretty soon. Do you remember I told you that Mr. Chapman wants to send his daughter to work in the shop? Well, here's a letter I had from him this morning."
+
+He searched in his pocket and took out the following letter, which Mrs. Mifflin read:
+
+Dear Mr. Mifflin,
+
+I am so delighted that you and Mrs. Mifflin are willing to try the experiment of taking my daughter as an apprentice, to learn your trade. Titania is really a very charming girl, and if only we can get some of the "finishing school" nonsense out of her head, she will make a fine woman. She has had one disadvantage, which was my fault, not hers. She was brought up, or rather brought down, by being given everything she ever wanted. For her own good, and for the good of her future husband, if she should have one, I want her to learn a little about earning a living. She is nearly nineteen, and I told her that if she would try the bookshop job for a while, I would take her to Europe for a year afterwards.

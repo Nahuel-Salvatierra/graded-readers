@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VI: Titania Learns the Business (3/7)
+
+TEXT:
+Roger laughed quietly. "I hope you don't think I only care for serious literature," he said. "As a customer said to me once, without meaning to be funny, 'I like both the Iliad and the Argosy.'" The Argosy was a popular story magazine. "The only thing I can't stand is literature that is dishonestly made too sweet on purpose. You soon get sick of sweets, whether you find them in the Roman writer Marcus Aurelius or in our own Doctor Crane. It's odd: Doc Crane's remarks are just as true as Lord Bacon's. So why does the Doctor put me to sleep in a paragraph, while my Lord's essays keep me awake all night?"
+
+Titania did not know these philosophers, so she did what women typically do: she kept to the subject she knew about. Some people wrongly say that this way of thinking misses the point. But a woman's mind jumps like a grasshopper; a man's walks slowly like an ant.
+
+"I see there's a new Mable book coming," she said. "It's called That's Me All Over Mable, and the man at the newspaper stand at the Octagon says he expects to sell a thousand copies."
+
+"Well, that tells us something," said Roger. "People have a deep need to be amused, and I'm sure I don't blame them. I'm afraid I haven't read Dere Mable. If it's really amusing, I'm glad they read it. I suspect it isn't a very great book, because a Philadelphia schoolgirl has written a reply to it called Dere Bill, which is said to be as good as the original. Now you can hardly imagine a modern young girl from Philadelphia writing a good companion to Bacon's Essays. But never mind, if the book's amusing, it has its place.
+
+"The human desire for innocent fun is a sad thing, when you think about it. It shows how terribly hard life has become. One of the most meaningful things I know is the silence in a theatre on a Saturday afternoon. Everyone is breathless, hopeful and full of love. The house goes dark, and the stage lights make the bottom of the curtain shine. The people who come late walk over your feet to their seats----"
+
+"Isn't it an adorable moment!" cried Titania.
+
+"Yes, it is," said Roger, "but it makes me sad to see what rubbish is given to that eager audience most of the time. There they all are, wanting to be thrilled and moved. They deliberately enter that wonderful, rare mood when an artist can shape them like clay. And Lord! What miserable imitations of joy and sorrow they are given! Day after day I see people streaming into theatres and movies, and I know that more than half the time they are searching blindly. They think they are satisfied, when in truth they are fed on empty husks, the dry outer shells of the grain. And the sad part is that if you let yourself think husks are enough, you'll have no appetite left for the real grain."
+
+Titania wondered, in a slight panic, whether she had been satisfied with husks. She remembered how much she had enjoyed a Dorothy Gish film a few evenings before. "But," she dared to say, "you said people want to be amused. And if they laugh and look happy, surely they're amused?"
+
+"They only think they are!" cried Mifflin. "They think they're amused because they don't know what real amusement is! Laughter and prayer are the two noblest habits of man; they make us different from the animals. To laugh at cheap jokes is as low as to pray to cheap gods. To laugh at Fatty Arbuckle in the movies is to lower the human spirit."
+
+Titania thought the conversation was getting rather deep for her, but she had the firm logic of every healthy girl. She said:
+
+"But a joke that seems cheap to you doesn't seem cheap to the person who laughs at it, or he wouldn't laugh."
+
+Her face brightened as a new idea came to her:
+
+"The wooden image that a savage prays to may seem cheap to you, but it's the best god he knows, and it's all right for him to pray to it."

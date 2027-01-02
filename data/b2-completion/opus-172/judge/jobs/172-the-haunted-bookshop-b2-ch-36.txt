@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VI: Titania Learns the Business (2/7)
+
+TEXT:
+"Of course, a bookseller has to know all kinds of little facts, and they will only come to you gradually," he said. "For example, you must know the difference between Philo Gubb and Philip Gibbs, or between Mrs. Wilson Woodrow and Mrs. Woodrow Wilson. Don't be frightened by all the ads you see for a book called 'Bell and Wing', because no one was ever heard to ask for a copy. That's one of the reasons why I tell Mr. Gilbert I don't believe in advertising. Someone may ask you who wrote The Winning of the Best, and you'll have to know it wasn't Colonel Roosevelt but Mr. Ralph Waldo Trine.
+
+"The beauty of being a bookseller is that you don't have to be a literary critic: all you have to do with books is enjoy them. A literary critic is the kind of fellow who will tell you that Wordsworth's Happy Warrior is a poem of 85 lines made of only two sentences, one of 26 lines and one of 59. What does it matter if Wordsworth wrote sentences almost as long as those of Walt Whitman or Mr. Will H. Hays, if only he wrote a great poem? Literary critics are strange creatures. There's Professor Phelps of Yale, for instance. He publishes a book in 1918 and calls it The Advance of English Poetry in the Twentieth Century. In my opinion, a book with that title shouldn't be published until 2018.
+
+"Then somebody will ask you for a book of poems about a typewriter. In time you'll learn that they want Stevenson's Underwoods, because Underwood is also a make of typewriter. Yes, it's a complicated life. Never argue with customers. Just give them the book they ought to have, even if they don't know they want it."
+
+They went outside the front door, and Roger lit his pipe. In the little area in front of the shop windows large empty boxes stood on wooden supports. "The first thing I always do----" he said.
+
+"The first thing you'll both do is catch a terrible cold," said Helen over his shoulder. "Titania, you run and get your fur. Roger, go and find your cap. With your bald head, you ought to know better!"
+
+When they returned to the front door, Titania's blue eyes were sparkling above the soft fur round her neck.
+
+"I admire your taste in furs," said Roger. "That is just the colour of tobacco smoke." He blew a little smoke against it to prove this. He felt very talkative, as most older men do when a delightful young girl seems ready to listen.
+
+"What an adorable little place," said Titania, looking round at the bookshop's own piece of pavement, which was lower than the street. "You could put tables out here and serve tea in summer."
+
+"The first thing every morning," continued Roger, "I put out the ten-cent books in these boxes. I take them in at night and store them in these bins. When it rains, I push out an awning, a cloth roof, and that's very good business. Someone is sure to take shelter under it and spend the time looking over the books. A really heavy shower is often worth fifty or sixty cents. Once a week I change the books out here. This week I've got mostly fiction. That's the sort of thing that comes in without end. A good deal of it's rubbish, but it has its use."
+
+"Aren't they rather dirty?" said Titania doubtfully. She was looking at some little blue Rollo books for children, covered with the dust of generations. "Would you mind if I dusted them a bit?"
+
+"It's almost unheard of in the second-hand trade," said Roger, "but it might make them look better."
+
+Titania borrowed a duster from Helen and began to clean the dirty boxes, while Roger chatted away happily. Bock, who had already noticed the change, sat on the doorstep as if he were part of the conversation. People walking by on Gissing Street that morning wondered who the bookseller's charming assistant might be. "I wish I could find a maid like that," thought a wealthy Brooklyn housewife on her way to market. "I must ring her up some day and find out how much she gets."
+
+Roger brought out armfuls of books while Titania dusted.
+
+"One of the reasons I'm awfully glad you've come here to help me," he said, "is that I'll be able to get out more. I've been so tied to the shop that I haven't had a chance to look around, buy up libraries, make offers for collections, and all that. My stock is getting a bit low. If you just wait for what comes in, you don't get much of the really good stuff."
+
+Titania was polishing a copy of The Late Mrs. Null. "It must be wonderful to have read so many books," she said. "I'm afraid I'm not a very deep reader, but at any rate Dad has taught me to respect good books. When my friends come to the house, he asks them what they've been reading. He gets so mad, because the only thing they seem to know about is Dere Mable."

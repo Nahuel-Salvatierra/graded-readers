@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter I: The Haunted Bookshop (4/8)
+
+TEXT:
+The little bookseller's bald head shone in the light of the bulb above the wrapping table. His eyes were bright and serious, and his short red beard stood out like wire. He wore an old, torn brown jacket with two buttons missing.
+
+A bit of a fanatic, thought the customer, but a very entertaining one. "Well, sir," he said, "I am very grateful to you. I'll come again. Good night." And he started towards the door.
+
+As he came near the front of the shop, Mr. Mifflin switched on a group of lights that hung high up. The young man found himself beside a large notice board. It was covered with newspaper cuttings, announcements, printed letters, and little notes written on cards in small, neat handwriting. This one caught his eye:
+
+Prescription
+
+If your mind needs an energy food, try "Trivia" by Logan Pearsall Smith.
+
+If your mind needs a breath of strong, clean air from hilltops and flowery valleys, try "The Story of My Heart" by Richard Jefferies.
+
+If your mind needs a strengthening medicine of iron and wine, and a good rough shaking, try Samuel Butler's "Notebooks" or "The Man Who Was Thursday" by Chesterton.
+
+If you need everything Irish, and a return to wild, careless silliness, try "The Demi-Gods" by James Stephens. It is a better book than one deserves or expects.
+
+It's a good thing to turn your mind upside down now and then, like an hourglass, to let the sand run the other way.
+
+Anyone who loves the English language can have a lot of fun with a Latin dictionary.
+
+Roger Mifflin.

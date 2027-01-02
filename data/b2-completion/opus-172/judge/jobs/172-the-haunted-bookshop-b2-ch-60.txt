@@ -1,0 +1,67 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XI: Titania Tries Reading in Bed (3/5)
+
+TEXT:
+He unlocked the door into the yard. Bock, like any Irish terrier, wanted to get into the open air, and he ran outside. Aubrey quickly closed the door again. Bock's face appeared at the broken window, looking in with such a funny expression of angry surprise that Aubrey almost laughed. "There, old man," he said, "it's all right. I'm just going to look around a bit."
+
+He went up the stairs on tiptoe and found himself in the kitchen. All was quiet, except for an alarm clock that ticked in an uneven hurry. Pots of geraniums stood on the window sill. The fire in the stove had been carefully looked after, and it gave out a gentle warmth. He passed through the pantry, a dark little storeroom, into the dining room. Still there was no sign of anything wrong. A pot of white heather stood on the table, and a corncob pipe lay on the sideboard. "This is the most innocent-looking kidnapper's den I ever heard of," he thought. "Any film director would be ashamed not to provide a better stage set."
+
+At that moment he heard footsteps above him. They were strangely soft, quiet footsteps. At once he was on his guard. Now he would know the worst.
+
+A window upstairs was thrown open. "Bock, what are you doing in the yard?" called a voice. It was a very clear, commanding voice that somehow made him think of the thin ringing of a fine drinking glass. It was Titania.
+
+He stood there in horror. Then he heard a door open, and steps on the stairs. Good heavens, the girl must not find him here. What would she think? He jumped back into the pantry and hid in a corner. He heard her reach the bottom of the stairs. There was a door from the hall into the kitchen, so she did not need to pass through the pantry, he thought. He heard her enter the kitchen.
+
+In his anxiety he bent down low beneath the sink, and his foot touched a large tin tray that was leaning against the wall. It fell over with a terrible crash.
+
+"Bock!" said Titania sharply. "What are you doing?"
+
+Aubrey was wondering miserably whether he ought to bark like a dog, but it was too late to do anything. The pantry door opened, and Titania looked in.
+
+They stared at each other for several seconds, both full of horror. Even in his shame, hiding under a shelf in the corner, Aubrey knew that he had never seen such a beautiful sight. Titania wore a blue kimono and a strange, delicate lace cap that puzzled him. Her dark hair, with its touches of gold, came down over her shoulders in two thick braids. Her blue eyes were full of surprise and alarm, which rapidly changed into anger.
+
+"Mr. Gilbert!" she cried. For a moment he thought she was going to laugh. Then a new expression came into her face. Without another word she turned and ran upstairs. A door banged, and was locked. A window was quickly closed. Again all was silent.
+
+Almost unable to think for shame, he got up from his uncomfortable position. What on earth was he to do? How could he explain? He stood by the pantry sink, painfully unable to decide. Should he creep out of the house? No, he couldn't do that without trying to explain. And he was still sure that some strange danger hung about this place. He must warn Titania, no matter how embarrassing it was. If only she hadn't been wearing a kimono, how much easier it would have been!
+
+He stepped out into the hall and stood at the bottom of the stairs, full of doubt. After waiting some time in silence he cleared his throat and called out:
+
+"Miss Chapman!"
+
+There was no answer, but he heard light, quick movements above.
+
+"Miss Chapman!" he called again.
+
+He heard the door open, and clear, cold words came down to him. This time he thought of a thin glass with ice in it.
+
+"Mr. Gilbert!"
+
+"Yes?" he said miserably.
+
+"Will you please call me a taxi?"
+
+Something in the calm, commanding tone annoyed him. After all, he had acted with good intentions.
+
+"With pleasure," he said, "but not until I have told you something. It's very important. I'm terribly sorry for frightening you, but it's really very urgent."
+
+There was a short silence. Then she said:
+
+"Brooklyn's a strange place. Wait a few minutes, please."
+
+Aubrey stood there, moving his fingers over the pattern on the wallpaper without thinking. He suddenly had a great desire to smoke a pipe, but he felt that it would hardly be good manners in this situation.

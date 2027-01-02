@@ -1,0 +1,33 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter V: Aubrey Walks Part Way Home--and Rides The Rest of the Way (1/4)
+
+TEXT:
+It was a cold, clear night when Mr. Aubrey Gilbert left the Haunted Bookshop and set out to walk home. He did not really think about the choice. He simply felt that it would be pleasant to walk back to Manhattan. The noise of the subway would only break into his dreams.
+
+If anyone had asked Aubrey about the chapters of Somebody's Luggage which the bookseller had read aloud, he would probably have failed the test badly. His mind was running along freely and happily, like a stream going down a hill. As O. Henry says in one of his most delightful stories, the man was calm and decent on the outside, but inside he was full of sudden surprises. It would be too much to say that Aubrey was thinking about Miss Chapman, because that would suggest clear and careful reasoning. He was not thinking: his thoughts were doing it all for him. They pulled him along as the moon pulls the tides. His will was like a poor lost swimmer who struggled against the current, made little progress, and was almost ready to be carried out to sea.
+
+He stopped for a moment at Weintraub's drug store, on the corner of Gissing Street and Wordsworth Avenue, to buy some cigarettes. They are always a comfort to a troubled heart.
+
+It was the usual old-fashioned pharmacy of those parts of Brooklyn. In the windows, tall red, green and blue vases of liquid threw spots of coloured light onto the pavement. On the glass were white china letters, some of them missing: "H. We traub, Deut che Apotheker", which is German for "German pharmacist". Inside were the customary shelves of labelled jars, and glass cases holding cigars, doubtful medicines and small things for washing and grooming. In one corner stood a very old revolving bookcase, left there long ago by the Tabard Inn Library, a company that lent books.
+
+The shop was empty, but a bell buzzed sharply as he opened the door. He could hear voices in a back room. While he waited idly for the druggist to appear, Aubrey looked kindly over the dusty books in the turning case. There were the usual copies of The Man on the Box, A Girl of the Limberlost and The Houseboat on the Styx. The Divine Fire, very dirty, leaned against Heart Throbs.
+
+These Tabard Inn bookcases can still be found in drug stores far from the centre of town, and people who know them know that the books have not been changed for many years. So Aubrey was all the more surprised by what he found when he turned the case round. Pushed in tightly between two other books was the empty cover of a book, which had been torn away from its pages. He glanced at the lettering on the back. It said:
+
+Carlyle ----

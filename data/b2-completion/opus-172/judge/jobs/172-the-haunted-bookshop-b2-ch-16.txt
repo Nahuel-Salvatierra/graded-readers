@@ -1,0 +1,23 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter II: The Corn Cob Club (7/8)
+
+TEXT:
+Fruehling: Did you ever think about what I call sideways advertising? By that I mean advertising that helps your rival rather than yourself. Take an example. On Sixth Avenue there is a lovely but rather expensive food shop. Every sweet and tasty thing you can imagine is displayed in the brightly lit window. Just looking at that window makes you hungry. You decide to have something to eat. But do you get it there? Certainly not! You go a little farther down the street and get it at a cheap place like the Automat or the Crystal Lunch. The first man pays the cost of that beautiful food display, and the other man gets the benefit of it. It's the same in my business. I'm in a factory district, where people can't afford any but the best books. (Meredith will agree with me that only the wealthy can afford the bad ones.) They read the book advertisements in the papers and magazines, from Meredith's shop and others, and then they come to me to buy the books. I believe in advertising, but I believe in letting someone else pay for it.
+
+Mifflin: I guess perhaps I can afford to go on profiting from Meredith's advertisements. I hadn't thought of that. But I think I shall put a little notice in one of the papers some day, just a little card saying

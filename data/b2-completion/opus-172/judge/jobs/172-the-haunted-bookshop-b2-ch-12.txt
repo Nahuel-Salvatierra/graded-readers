@@ -1,0 +1,27 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter II: The Corn Cob Club (3/8)
+
+TEXT:
+As I explained to you, I want her to think she is really earning her living. Of course I don't want the daily work to be too hard for her, but I do want her to learn what it means to face life alone. Please pay her ten dollars a week as a beginner, and take the cost of her meals and room from that. I will pay you twenty dollars a week, privately, for taking care of her and for the friendly eye that you and Mrs. Mifflin will keep on her. I'm coming to the Corn Cob meeting tomorrow night, and we can settle everything then.
+
+Luckily, she is very fond of books, and I think she is really looking forward to the adventure. Yesterday I heard her telling a friend that she was going to do some "literary work" this winter. That's the kind of nonsense I want her to outgrow. When I hear her say that she's got a job in a bookstore, I'll know she's cured.
+
+Yours sincerely,
+
+George Chapman.

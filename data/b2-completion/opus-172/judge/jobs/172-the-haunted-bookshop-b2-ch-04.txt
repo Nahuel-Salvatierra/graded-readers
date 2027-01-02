@@ -1,0 +1,45 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter I: The Haunted Bookshop (3/8)
+
+TEXT:
+"I don't think you understand me. I mean that my advertising is done by the books I sell. If I sell a man a book by Stevenson or Conrad, a book that delights or terrifies him, that man and that book become my living advertisements."
+
+"But nobody believes in that word-of-mouth advertising any more," said Gilbert. "You can't get Distribution that way. You've got to keep your trademark in front of the public."
+
+"By the bones of Tauchnitz, the great publisher!" cried Mifflin. "Look here, you wouldn't go to a doctor, a medical specialist, and tell him he ought to advertise in papers and magazines? A doctor is advertised by the bodies he cures. My business is advertised by the minds I wake up. And let me tell you that the book business is different from other trades. People don't know they want books. Just by looking at you, I can see that your mind is ill from lack of books, but you are happily unaware of it! People don't go to a bookseller until some serious mental accident or disease shows them their danger. Then they come here. If I advertised, it would be about as useful as telling people who feel perfectly well that they ought to go to the doctor.
+
+"Do you know why people are reading more books now than ever before? Because the terrible disaster of the war has made them realize that their minds are ill. The world was suffering from all sorts of mental fevers, pains and disorders, and never knew it. Now our mental pains are only too clear. We are all reading, hungrily and hurriedly. Now that the trouble is over, we are trying to find out what was the matter with our minds."
+
+The little bookseller was standing up now, and his visitor watched him with a mixture of amusement and alarm.
+
+"You know," said Mifflin, "I am interested that you thought it worth while to come in here. It makes me even more certain that the book business has an amazing future. But that future is not only a matter of organizing it as a trade. We must give it the dignity of a profession. It is little use to laugh at the public for wanting badly made books, false books, untrue books. Doctor, cure yourself first! Let the bookseller learn to know and respect good books, and he will teach the customer. The hunger for good books is more general and stronger than you would ever dream. But in a way people still do not notice it. They need books, but they don't know they need them. Generally they are not aware that the books they need exist."
+
+"Why wouldn't advertising be the way to let them know?" asked the young man, rather cleverly.
+
+"My dear fellow, I understand the value of advertising. But in my own case it would be useless. I am not a seller of goods. I am a specialist in finding the right book for each human need. Between ourselves, no book is simply 'good' in itself. A book is 'good' only when it satisfies some human hunger or corrects some human mistake. A book that is good for me would very likely be rubbish for you. My pleasure is to prescribe books for any patients who drop in here and are willing to tell me their symptoms. Some people have let their power to read decay so far that I can only examine the dead body. But most can still be treated. Nobody is so grateful as the man to whom you have given just the book his soul needed, without his knowing it. No advertisement on earth is as powerful as a grateful customer.
+
+"I will tell you another reason why I don't advertise," he continued. "These days everyone keeps his trademark in front of the public, as you call it. So not advertising is the most original and surprising way to attract attention. It was the fact that I do not advertise that brought you here. And everyone who comes here thinks he has discovered the place himself. He tells his friends about the madhouse for books that is run by a madman, and they come here in turn to see it."
+
+"I should like to come here again myself and look around," said the advertising agent. "I should like you to prescribe for me."
+
+"The first thing you need is to learn a sense of pity. The world has been printing books for 450 years, and yet gunpowder still reaches more people. Never mind! Printer's ink is the more powerful explosive, and it will win. Yes, I have a few of the good books here. There are only about 30,000 really important books in the world. I suppose about 5,000 of them were written in English, and 5,000 more have been translated."
+
+"Are you open in the evenings?"
+
+"Until ten o'clock. A great many of my best customers work all day and can only visit bookshops at night. The real book lovers, you know, are generally among the poorer classes. A man with a passion for books has little time or patience to grow rich by cheating others."

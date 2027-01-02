@@ -1,0 +1,35 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XII: Aubrey Determines to give Service that's Different (2/5)
+
+TEXT:
+As we have explained before, the drug store stood at the corner of Gissing Street and Wordsworth Avenue, just where the Elevated railway turns in a long curve. This curve brought the iron frame of the railway out over the back roof of the building, and Aubrey had noticed this the day before. The front of the drug store had three storeys, but the back part had only two, with a flat roof. Two windows looked out on this roof. Weintraub's back yard opened onto the alley, but Aubrey found that the gate was locked. The fence would not be hard to climb, but he hesitated to go in such a direct way.
+
+He went up the stairs of the "L" station, as people called the Elevated, on the near side. He paid a nickel and passed through the gate onto the platform. He waited until a train had just left and the long, windy platform was empty. Then he dropped onto the narrow path that runs beside the track. He had to walk carefully, for the electric third rail was very near, but he kept to the outer side of the path and had no trouble. Every fifteen feet or so an iron beam ran out sideways from the track and rested on a post that stood in the street below. The fourth of these beams hung over the back corner of Weintraub's house, and he crawled carefully along it. People were passing on the pavement underneath, and he was very much afraid of being discovered. But he reached the end of the beam safely. From here a drop of about twelve feet would bring him onto Weintraub's back roof. For a moment he thought that, once he was down there, he could not return the same way. However, he decided to risk it. Where he was, sitting on the beam with his legs hanging down on each side, he was in serious danger of attracting attention.
+
+He would have given a great deal, just then, to have his overcoat with him. He could have lowered it first and jumped onto it, to make his fall quieter. He took off his coat and carefully dropped it on the corner of the roof. Then he wisely waited until a train passed overhead and its roar covered all other sounds. He lowered himself as far as he could, hanging by his hands, and let go.
+
+For some minutes he lay flat on the tin roof, and during that time several worrying ideas came to him. If he really expected to get into Weintraub's house, why had he not planned it more carefully? Why, for instance, had he not tried to find out how many people lived there? Why had he not asked a friend to call Weintraub to the telephone at a certain moment, so that he had a better chance of getting in unnoticed? And what did he expect to see or do if he got inside the house? He found no answer to any of these questions.
+
+It was unpleasantly cold, and he was glad to put his coat on again. The small revolver was still in his hip pocket. Another thought came to him: he should have worn tennis shoes. However, it was some comfort to know that he had rubber heels under him, of a brand advertised all over the nation. He crawled quietly up to one of the windows. It was closed, and the room inside was dark. A blind was pulled most of the way down, leaving a gap of about four inches. Looking carefully over the sill, he could see a brightly lit door and a passage farther inside the house.
+
+"One thing I've got to look out for," he thought, "is children. There must be some--who ever heard of a German without children? If I wake them, they'll scream. This room is very likely a nursery, as it's on the southeastern side. Also, the window is shut tight, which is probably the German idea of how to air a bedroom."
+
+His guess may not have been a bad one, for when his eyes got used to the darkness of the room, he thought he could see two small beds. He then crawled over to the other window. Here the blind was pulled right down to the bottom. He tried the window very carefully, and found it locked. Not knowing quite what to do, he returned to the first window, and lay there looking in. The sill was a little above the roof, so he had to raise himself on his hands to see inside, and this position was very tiring. Also, the tin roof often made a noise when he moved. He lay for some time, shivering in the cold, and wondering whether it would be safe to light a pipe.
+
+"There's another thing I'd better look out for," he thought, "and that's a dog. Who ever heard of a German without a dachshund?"

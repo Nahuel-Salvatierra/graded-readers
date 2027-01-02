@@ -1,0 +1,33 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: To the Booksellers
+
+TEXT:
+Most worthy booksellers, please know that this little book is dedicated to you with affection and respect.
+
+You can all see the faults in the way it is written. When I began, I only hoped to say something more about the adventures of Roger Mifflin. Some of you have been kind enough to praise what he did in my earlier book, "Parnassus on Wheels". But then Miss Titania Chapman came along, my young advertising man fell in love with her, and the two of them rather took over the story.
+
+I think I should explain one passage in Chapter VIII, about the delightful talent of Mr. Sidney Drew. It was written before the sad death of that charming artist. But it was sincere praise, sincerely meant, so I have seen no reason to remove it.
+
+Chapters I, II, III and VI first appeared in The Bookman. I thank the editor of that excellent magazine for allowing me to print them again.
+
+Roger is now going to have ten travelling bookshops, called Parnassuses, on the road, so I dare to think that some of you may meet them. If you do, I hope you will find that these new travellers of the Parnassus on Wheels Corporation are true to the old and honourable traditions of our noble profession.
+
+Christopher Morley
+
+Philadelphia, April 28, 1919

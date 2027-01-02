@@ -1,0 +1,49 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VIII: Aubrey Goes to the Movies, and Wishes he Knew More German (2/5)
+
+TEXT:
+They went into Weintraub's drug store. Aubrey was enchanted to be so near Miss Chapman, but he noticed that the druggist looked at him rather strangely. He was a man who noticed things, and he also saw something else. Mrs. Mifflin was buying a box of powdered alum, a common household chemical, and when Weintraub wrote a label for it, he used a pale violet ink.
+
+At the glass ticket box in front of the theatre Aubrey insisted on buying the tickets.
+
+"We came out right after supper," said Titania as they entered, "so as to get in before the crowd."
+
+It is not so easy, however, to get ahead of Brooklyn movie fans. They had to stand for several minutes in a packed entrance hall while a stern young man held the crowd back with a velvet rope. Aubrey felt a delightful need to protect Titania from being pushed and knocked. Without her knowing it, he held his arm behind her like an iron bar to stop the eager people who were pressing forward. A low groan ran through the crowd when they saw the great Tarzan film begin on the screen, and realized they were missing something. At last, however, the three got past the rope and found seats near the front, at one side. From this angle the moving pictures looked strangely twisted, but Aubrey did not mind.
+
+"Isn't it lucky I got here when I did," whispered Titania. "Mr. Mifflin has just had a telephone call from Philadelphia. They want him to go over on Monday and estimate the value of a library that's going to be sold. So I'll be able to look after the shop for him while he's gone."
+
+"Is that so?" said Aubrey. "Well, now, I've got to be in Brooklyn on Monday, on business. Maybe Mrs. Mifflin would let me come in and buy some books from you."
+
+"Customers always welcome," said Mrs. Mifflin.
+
+"I've taken a fancy to that Cromwell book," said Aubrey. "What do you suppose Mr. Mifflin would sell it for?"
+
+"I think that book must be valuable," said Titania. "Somebody came in this afternoon and wanted to buy it, but Mr. Mifflin wouldn't part with it. He says it's one of his favourites. Gracious, what a weird film this is!"
+
+The wild nonsense of Tarzan went on, full of exaggerated passion, but Aubrey found that the strong man of the jungle was almost too much like himself. Was not he, too, he thought innocently, a poor Tarzan of the advertising jungle? Was he not lost among the elephants and alligators of business, and longing for this lovely girl who had suddenly appeared before him and whom he could never win? He took a dangerous look sideways at her face, and saw the light of the screen dancing in tiny points in her eyes. He even knew so little that he imagined she was not aware of his look. And then the lights went up.
+
+"What nonsense, wasn't it?" said Titania. "I'm so glad it's over! I was quite afraid one of those elephants would walk off the screen and step on us."
+
+"I never can understand," said Helen, "why they don't film some of the really good books. Think of Frank Stockton's stories, how delightful that would be. Can't you imagine Mr. and Mrs. Drew playing in Rudder Grange!"
+
+"Thank goodness!" said Titania. "Since I entered the book business, that's the first time anybody's mentioned a book that I've read. Yes--do you remember when Pomona and Jonas visit a hospital for the insane on their honeymoon? Do you know, you and Mr. Mifflin remind me a little of Mr. and Mrs. Drew."
+
+Helen and Aubrey laughed quietly at the innocent way in which one idea had led her to the other. Then the organ began to play "O How I Hate To Get Up in the Morning," and the always delightful Mr. and Mrs. Drew appeared on the screen in one of their comedies of home life. Movie lovers may well say that a new age of the screen began on the day when those two amusing actors brought their healthy, human talent to the camera.
+
+Aubrey felt a calm and private pleasure in watching them from a seat beside Titania. He knew that the breakfast room on the screen was only some thin boards put up in a film studio as big as a barn. But in his excited imagination it was a house in some perfect, peaceful suburb, where a kind fate had arranged for him and Titania to live together. Young men have a bold imagination. Probably no young Orlando ever sat beside his Rosalind, like the lovers in Shakespeare's play, without dreaming that he was married to her. People say that men die a thousand deaths in their minds before they really die. In the same way, young men surely marry a thousand times before they go to the City Hall for a license.

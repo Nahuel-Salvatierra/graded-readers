@@ -1,0 +1,39 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VII: Aubrey Takes Lodgings (2/5)
+
+TEXT:
+"I wonder why this book brings bad luck," he thought. "It's an odd thing, the way that fellow followed me last night. Then I found this in the drug store, and then I got that hit on the head. I wonder if that neighbourhood is a safe place for a girl to work in?"
+
+He walked up and down the room, forgetting the pain in his head.
+
+"Maybe I ought to tell the police about this business," he thought. "It looks wrong to me. But I'd love to work the thing out on my own. Old man Chapman would think the world of me if I saved that girl from anything... I've heard of gangs of kidnappers... No, I don't like the look of things one little bit. I think that bookseller is half crazy, anyway. He doesn't believe in advertising! The idea of Chapman trusting his daughter in a place like that----"
+
+He could not resist the thought of being a brave knight for something more personal and romantic than an advertising client. "I'll go quietly over to Brooklyn as soon as it gets dark this evening," he said to himself. "I ought to be able to get a room somewhere along that street. From there I can watch that bookshop without being seen, and find out what's haunting it. I've got that little old .22 gun of mine that I used to use up at camp. I'll take it along. I'd like to know more about Weintraub's drug store, too. I didn't like Herr Weintraub's face, not at all. To tell the truth, I had no idea old man Carlyle would get mixed up in anything as interesting as this."
+
+Packing a bag gave him a romantic thrill. He put in pyjamas, hairbrushes, a toothbrush and toothpaste. ("What an ad it would be for the Chinese Paste people," he thought, "if they knew I was taking a tube of their stuff on this adventure!") He added his .22 revolver, a small green box of bullets of the size used for shooting squirrels, a volume of O. Henry, a safety razor and the things that go with it, and a pad of writing paper. As he counted it all, he told himself that at least six of these articles were advertised all over the nation.
+
+He locked his bag, dressed, and went downstairs for lunch. After lunch he lay down for a rest, as his head was still very painful. But he was not able to sleep. The thought of Titania Chapman's blue eyes and brave little figure kept him awake. He could not lose the strong feeling that she was in some danger. Again and again he looked at his watch, angry that the dark was so slow to come. At half-past four he set off for the subway. Half-way down Thirty-third Street a thought struck him. He returned to his room, got a pair of opera glasses out of his trunk, and put them in his bag.
+
+It was blue twilight when he reached Gissing Street. The block between Wordsworth Avenue and Hazlitt Street is unusual. On one side, the side where the Haunted Bookshop stands, most of the old brownstone houses have been replaced by small, bright, lively shops. Weintraub's drug store stands at the corner of Wordsworth Avenue, where the L swings round in a high, roaring curve. Below it, on the western side, a row of shining windows lights up the evening.
+
+There are delicatessen shops with their tempting mixture of cooked meats, dried fruits, cheeses and bright jars of preserves. There are small dressmakers' shops, with wax figures of ladies with full chests and careful hairstyles. There are lunchrooms with the day's menu typed and stuck on the window. In a French shop chickens turn and hiss in front of a tall oven of red coals. There are shops for flowers, tobacco and fruit, and a Greek candy-shop with a long soda counter, shining with marble, coloured glass lamps and metal tanks of hot chocolate. There is a stationery shop, now full of Christmas cards, toys and calendars. It also has those odd little books in soft leather, by Kipling, Oscar Wilde, Omar Khayyam and others, that appear every year toward Christmas time.
+
+Such modest and cheerful shops make the western pavement of Gissing Street a jolly place when the lights are lit. All of them were decorated for Christmas, and the Christmas magazines, which had just come out, brightened the newsstands with their glowing covers. Parts of this section of Brooklyn feel very French. It is easy to imagine that you are in a smaller Paris street, among shopkeepers and other ordinary people.
+
+In the middle of this charming, busy block stands the Haunted Bookshop. Aubrey could see its lit windows and the great masses of books on the shelves inside. He was strongly tempted to enter, but he felt a little shy, and he also wanted to act in secret. It gave him a private thrill to think of watching the bookshop when nobody suspected it. He felt like a man walking on the borders of adventure.

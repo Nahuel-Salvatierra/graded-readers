@@ -1,0 +1,51 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VIII: Aubrey Goes to the Movies, and Wishes he Knew More German (1/5)
+
+TEXT:
+A few doors from the bookshop was a small lunchroom named after the great city of Milwaukee. It was one of those pleasant places where the customer buys his food at the counter and eats it in a chair with a flat arm. Aubrey got a bowl of soup, a cup of coffee, beef stew, and bran muffins, and took them to an empty seat by the window. He ate with one eye on the street. From his corner he could watch the piece of pavement in front of Mifflin's shop. Halfway through the stew he saw Roger come out and begin to remove the books from the boxes.
+
+After supper he lit one of his "mild but they satisfy" cigarettes and sat in the comfortable warmth of a nearby radiator. A large black cat lay stretched out on the next chair. There was a pleasant noise of heavy dishes from the counter as a few customers came in and ordered their food. Aubrey began to relax. Gissing Street was bright, orderly and busy on this Saturday evening. Surely it was ridiculous to imagine dark crimes around a second-hand bookshop in Brooklyn. The revolver felt absurdly large and uncomfortable in his hip pocket.
+
+How different things look after a little hot supper! Even the most determined idealist or murderer had better write his poems or plan his crimes before the evening meal. After it, the mind grows sleepy and gentle, and wants only to be amused. Even Milton would hardly have had the inhuman strength to sit down to write Paradise Lost right after supper. Aubrey began to wonder if his unpleasant suspicions had been exaggerated. He thought how delightful it would be to stop at the bookshop and ask Titania to go to the movies with him.
+
+Thought has a curious magic! The idea was still bright in his mind when he saw Titania and Mrs. Mifflin come out of the bookshop and walk quickly past the lunchroom. They were talking and laughing happily. Titania's face, shining with youth and life, seemed to him more "attention-compelling" than any printed page he had ever seen. He admired her face as if it were the design of an advertisement. "Just enough 'white space,'" he thought, "to make her eyes the 'centre of interest.' Her features aren't like this modern heavy type, packed close together," he said to himself, still thinking like a printer. "They're more like an old French italic, light and sloping, with a little space between the lines. Old man Chapman's a pretty good maker of type, you have to admit it."
+
+He smiled at this idea, seized his hat and coat, and rushed out of the lunchroom.
+
+Mrs. Mifflin and Titania had stopped a few yards up the street, and were looking at some smart little hats in a window. Aubrey hurried across the street, ran up to the next corner, crossed back again, and walked down the eastern pavement. In this way he would meet them as though he were coming from the subway. He felt more excited than King Albert of Belgium returning to Brussels after the war. He saw them coming, chatting together in the delightful way of women who are out to enjoy themselves. Helen seemed much younger in Titania's company. "A lining of soft silk taffeta and an embroidered slip-on," she was saying.
+
+Aubrey walked up to them with an excellent show of surprise.
+
+"Well, I never!" said Mrs. Mifflin. "Here's Mr. Gilbert. Were you coming to see Roger?" she added, rather enjoying the young man's difficulty.
+
+Titania shook hands warmly. Aubrey studied her face as desperately as a printer looking for mistakes, but he saw no sign that she was annoyed at seeing him again so soon.
+
+"Why," he said rather weakly, "I was coming to see you all. I--I wondered how you were getting along."
+
+Mrs. Mifflin took pity on him. "We've left Mr. Mifflin to look after the shop," she said. "He's busy with some of his old customer friends. Why don't you come with us to the movies?"
+
+"Yes, do," said Titania. "It's Mr. and Mrs. Sidney Drew, you know how adorable they are!"
+
+No one needs to be told how quickly Aubrey agreed. Politeness required him to walk on the outer side of the pavement, and this duty was also a pleasure, because it placed him next to Titania.
+
+"Well, how do you like bookselling?" he asked.
+
+"Oh, it's the greatest fun!" she cried. "But it'll take me ever so long to learn about all the books. People ask such questions! A woman came in this afternoon looking for a copy of Blase Tales. How was I to know she wanted The Blazed Trail?"
+
+"You'll get used to that," said Mrs. Mifflin. "Just a minute, people, I want to stop in at the drug store."

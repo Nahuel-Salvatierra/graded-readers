@@ -1,0 +1,47 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XI: Titania Tries Reading in Bed (1/5)
+
+TEXT:
+Aubrey, sitting at his window with the opera glasses, soon realized that he was terribly tired. Even the heroes of romance can be defeated by tiredness, the strongest enemy of everyone who acts and dreams. He had had a long day, and the night before he had been hit on the head. Only the frosty air from the open window kept him awake at all. He was half asleep when he heard footsteps coming down the opposite side of the street.
+
+He had forced himself awake several times before, only to watch some harmless people walk by in the peaceful Brooklyn night, but this time it was what he was looking for. The man walked very quietly, in a way that was both careful and confident. He stopped under the lamp by the bookshop door, and the glasses gave Aubrey a close view of him. It was Weintraub, the druggist.
+
+The front of the bookshop was now completely dark, except for a curious little light down below the level of the pavement. This puzzled Aubrey, but he pointed his glasses at the door of the shop. He saw Weintraub pull a key out of his pocket, put it very carefully into the lock, and open the door without a sound. Leaving the door slightly open behind him, the druggist slipped into the shop.
+
+"What devil's business is this?" thought Aubrey angrily. "The swine even has a key of his own. There's no doubt about it. He and Mifflin are working together on this job."
+
+For a moment he was not sure what to do. Should he run downstairs and across the street? Then, as he hesitated, he saw a pale beam of light in the front left-hand corner of the shop. Through the glasses he could see the yellow circle of a flashlight on dim shelves of books. He saw Weintraub pull a volume out of the bookcase, and the light disappeared. A moment later the man appeared again in the doorway, closed the door behind him carefully and silently, and went off up the street quietly and quickly. It was all over in a minute. Two yellow shapes shone for a minute or two below the door. Aubrey now saw that they were the cellar windows. Then they disappeared too, and everything was dark and calm. In the trembling light of the street lamps he could see the bookseller's white sign: "This shop is haunted."
+
+Aubrey sat back in his chair. "Well," he said to himself, "that guy certainly gave his shop the right name. I can't understand this. I do believe it's only some book-stealing game after all. I wonder if he and Weintraub make false first editions, or play some trick like that? I'd give a lot to know what it's all about."
+
+He stayed by the window, watching and listening, but no sound broke the silence of Gissing Street. In the distance he could sometimes hear the Elevated trains, high above the street, going round the curve on Wordsworth Avenue. He wondered whether he ought to go over and break into the shop to see if all was well. But, like every healthy young man, he hated the idea of looking foolish. Little by little, tiredness made his fears weaker. The bells of distant churches struck two o'clock. He threw off his clothes and climbed into bed.
+
+It was ten o'clock on Sunday morning when he woke up. A broad band of sunlight cut the room in half, and the thin white curtain at the window moved like a flag. Aubrey cried out when he saw his watch. He suddenly felt that he had failed in his duty. What had been happening across the street?
+
+He looked out at the bookshop. Gissing Street was bright and respectable in the cool, quiet morning. Mifflin's house showed no sign of life. It was just as he had last seen it, except that broad green blinds had been pulled down inside the big front windows. It was now impossible to look through into the book-filled spaces between the shelves.
+
+Aubrey put on his overcoat, as he had no dressing gown, and went to look for a bathtub. He found the bathroom on his floor locked, and heard someone splashing inside without any hurry. "Damn Mrs. J. F. Smith," he said. He was about to go down to the floor below, feeling shy about his bare feet and pyjama legs. But when he looked over the stair rail he saw Mrs. Schiller and her treasured dog busy with some household job. The dog, a pug, saw his pyjama legs and began to bark. Aubrey went back, annoyed at losing his cold bath. He shaved and dressed quickly.
+
+On his way downstairs he met Mrs. Schiller. He thought that she looked at him with disapproval.
+
+"A gentleman called to see you last night, sir," she said. "He said he was very sorry to miss you."
+
+"I was rather late getting in," said Aubrey. "Did he leave his name?"
+
+"No, he said he'd see you some other time. He woke the whole house up by falling downstairs," she added sourly.

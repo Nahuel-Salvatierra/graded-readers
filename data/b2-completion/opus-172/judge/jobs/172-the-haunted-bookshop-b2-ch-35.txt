@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter VI: Titania Learns the Business (1/7)
+
+TEXT:
+Although he went to bed late, Roger Mifflin was quick to get up. Only the very young enjoy lying in bed in the morning. People who are getting near fifty feel how quickly life runs past, and have no wish to waste it among the blankets.
+
+The bookseller's mornings were brisk and always the same. He was generally woken at about half-past seven by the noisy bell that hung on a spring at the foot of the stairs. This meant that Becky had arrived, the old cleaning woman who came each morning to sweep the shop and clean the floors for the day's customers. Roger, in his old bright red dressing gown, would hurry down to let her in. At the same time he picked up the milk bottles and the bag of bread rolls. Becky then fixed the front door wide open, opened the small upper windows, and began to beat out the dust and tobacco smoke.
+
+Meanwhile Roger would take the milk and rolls back to the kitchen and say good morning to Bock. Bock would come out of his literary kennel and stretch out his front legs in a friendly bow. He did this partly to be polite, and partly to straighten his back after lying curled up all night. Then Roger would let him out into the back yard for a run, and stand on the kitchen steps to breathe the fresh morning air.
+
+This Saturday morning was clear and cold. Roger could see the plain backs of the houses along Whittier Street, as uneven as the lines of a modern poem, and he enjoyed this view of human life. Thin lines of smoke were rising from the chimneys. A baker's wagon, running late, was bumping down the alley. Sheets and pillows were already in the bedroom windows to get sun and air. Brooklyn, that admirable district of homes and large breakfasts, begins the day in a cheerful, smiling spirit.
+
+Bock smelled and dug about in the small yard as though the earth had some delightful new flavour, although he knew every inch of it by heart. Roger watched him with the amused, tender and slightly superior feeling that one always has toward a happy dog. Perhaps the German God felt the same, like a patient father, when he watched his noisy Hohenzollerns, the German royal family.
+
+The cold air began to get through his dressing gown, and Roger returned to the kitchen, his small, lively face bright with energy. He opened the air vents of the stove, set a kettle on to boil, and went down to bring the furnace back to life. As he came upstairs for his bath, Mrs. Mifflin was coming down, fresh and cheerful in a stiff, clean morning apron. Roger hummed a tune as he picked up the hairpins on the bedroom floor, and wondered why women are always supposed to be tidier than men.
+
+Titania was awake early. She smiled at the mysterious portrait of the writer Samuel Butler, looked at the row of books over her bed, and dressed rapidly. She ran downstairs, eager to begin her life as a bookseller. Her first impression of the Haunted Bookshop had been that it was darker and dustier than it needed to be. Mrs. Mifflin refused to let her help with breakfast, except to put out the salt. So she ran down Gissing Street to a little flower shop she had noticed the afternoon before. There she spent at least a week's pay on chrysanthemums and a large pot of white heather. She was placing these around when Roger found her.
+
+"Bless my soul!" he said. "How are you going to live on your wages if you do that sort of thing? Pay-day doesn't come until next Friday!"
+
+"Just one big treat," she said cheerfully. "I thought it would be fun to brighten the place up a bit. Think how pleased your floorwalker will be when he comes in!" She meant the man who watches over the staff in a large store.
+
+"Dear me," said Roger. "I hope you don't really think we have floorwalkers in the second-hand book business."
+
+After breakfast he began to teach his new employee the routine of the shop. As he explained how his shelves were arranged, he talked without stopping.

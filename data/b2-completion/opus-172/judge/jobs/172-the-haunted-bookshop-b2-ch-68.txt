@@ -1,0 +1,37 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIII: The Battle of Ludlow Street (1/5)
+
+TEXT:
+Aubrey forced himself to wake at six o'clock the next morning, by sheer strength of will and with the help of the clock inside his mind. Few young men have ever paid a more sincere tribute to a charming girl. For this young man took sleep seriously and enjoyed it with all his heart. To him it was almost a religious duty. As a minor poet has said, he "made sleep a career."
+
+But he did not know what train Roger might be taking, and he was determined not to miss him. By a quarter after six he was sitting in the Milwaukee Lunch with a cup of coffee and a plate of chopped corned beef and potatoes. This restaurant is never closed. Its sign says:
+
+Open from Now Till the Judgment Day. Tables for Ladies.
+
+People who are not used to getting up early often feel a gentle sadness, and in this mood he thought fondly of Titania, so near and yet so far away. He had plenty of time for these dreams, for it was ten past seven before Roger appeared, hurrying toward the subway. Aubrey followed at a safe distance, taking care not to be seen.
+
+The bookseller and the man following him both got on the eight o'clock train at the Pennsylvania Station, but in very different moods. To Roger, this trip was pure fun. He had been tied to the bookshop for so long that a day out seemed too good to be true. He bought two cigars, an unusual luxury, and let the morning paper lie unread on his knees as the train ran noisily over the Hackensack marshes. He was very proud that he had been asked to value the Oldham library. Mr. Oldham was a very distinguished collector, a wealthy Philadelphia merchant. Experts all over the world envied him his fine books and papers by Johnson, Lamb, Keats and Blake.
+
+Roger knew very well that many better-known dealers would have jumped at the chance to examine the collection and earn the fee. The message had reached him by long-distance telephone. It said that Mr. Oldham had decided to sell his collection by auction. First, however, he wanted an expert to tell him what prices his items should bring in the present market. Roger did not know much about recent events in the world of rare books and manuscripts. So he spent most of the trip looking through some catalogues of recent sales, with notes in them, which Mr. Chapman had lent him.
+
+"This invitation," he said to himself, "proves what I have always said: in any kind of work, the artist will in the end be valued above the mere tradesman. Somehow or other Mr. Oldham has heard that I am not only a seller of old books but a lover of them. He prefers to have me go over his treasures with him, rather than one of those men who sell these things as if they were so much candle fat."
+
+Aubrey's mood was very different from that of the happy bookseller. In the first place, Roger was sitting in the smoking car. Aubrey did not dare to enter the same car in case he was seen, so he had to do without his pipe. He took the front seat in the second car. When he looked now and then through the glass doors, he could see Roger's bald head surrounded by the smoke of a cheap cigar. Secondly, he had hoped to see Weintraub on the same train. He had waited at the train gate until the last moment, but the German had not appeared. From Weintraub's words the night before, he had decided that the druggist and the bookseller were going on this business together. Apparently he was mistaken. He bit his nails, looked angrily at the passing fields, and turned over many unhappy ideas in his mind. There was another problem too: he did not have enough money with him to pay his fare back to New York. He would have to borrow from someone in Philadelphia or send a telegram to his office for money. When he began this series of adventures, he had not expected it to be so expensive.
+
+The train arrived at Broad Street station at ten o'clock, and Aubrey followed the bookseller through the busy station and round the City Hall square. Mifflin seemed to know his way, but the Grey-Matter man did not know Philadelphia well. He was quite surprised by the impressive view down South Broad Street. He was also annoyed that people pushed against him on the crowded pavement as though they did not know he had just come from New York.

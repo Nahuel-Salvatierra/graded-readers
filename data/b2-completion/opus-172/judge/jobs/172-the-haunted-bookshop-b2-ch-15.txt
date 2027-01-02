@@ -1,0 +1,41 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter II: The Corn Cob Club (6/8)
+
+TEXT:
+Quincy: I think you forget that those of us who sell mainly new books are in the power of the publishers. We have to stock the new stuff, and a large part of it is always rubbish. Goodness knows why it is rubbish, because most of the bad books don't sell.
+
+Mifflin: Ah, that is a mystery indeed! But I can give you a fair reason. First, there isn't enough good stuff to go round. Second, publishers are ignorant, and many of them honestly don't know a good book when they see it. They are simply careless in choosing what they will publish. A big medicine factory spends huge sums of money on testing the chemicals that go into its medicines. A well-known jam maker does the same to gather and choose the fruit for the jam. And yet they tell me that the most important department of a publishing business, which collects and tests new manuscripts, gets the least attention and the lowest pay. I knew a man who read manuscripts for one publishing house. He was a child just out of college who didn't know a book from a student club badge. If a jam factory employs a trained chemist, why isn't it worth a publisher's while to employ an expert who can analyse books? There are some of them. Look at the fellow who runs the Pacific Monthly's book business, for example! He knows a thing or two.
+
+Chapman: I think perhaps you exaggerate the value of those trained experts. They often only pretend to know. We had one once at our factory, and as far as I could see, he never thought we were doing good business except when we were losing money.
+
+Mifflin: As far as I have been able to see, making money is the easiest thing in the world. All you have to do is make an honest product, something that the public needs. Then you have to let people know that you have it, and teach them that they need it. They will break down your front door because they are so eager to get it. But suppose you begin to cheat them. Suppose you sell them books built like an apartment house, all marble in front and all brick behind. Then you're cutting your own throat, or rather cutting your own pocket, which is the same thing.
+
+Meredith: I think Mifflin's right. You know the kind of place our shop is: a real Fifth Avenue store, all glass front and marble columns, shining in the soft lighting like a wood under a full moon. We sell hundreds of dollars' worth of nonsense every day because people ask for it, but I tell you we don't like doing it. In our shop we often laugh at the book-buying public and call them fools. But they really want good books, and the poor souls don't know how to get them. Still, there is a little truth in what Jerry says. I get ten times more satisfaction from selling a copy of Newton's The Amenities of Book-Collecting than from selling a copy of, well, Tarzan. But it's bad business to force your own private tastes on your customers. All you can do is guide them gently, when you get a chance, towards the books that matter.
+
+Quincy: You remind me of something that happened in our book department the other day. A fashionable young girl came in and said she had forgotten the name of the book she wanted, but it was something about a young man who had been brought up by the monks. I had no idea. I tried The Cloister and the Hearth, and Monastery Bells, and Legends of the Monastic Orders, and so on, but her face was blank. Then one of the salesgirls overheard us talking, and she guessed it immediately. Of course it was Tarzan, who was brought up by apes.
+
+Mifflin: You poor fool, that was your chance to introduce her to Kipling's Mowgli and his monkey people.
+
+Quincy: True. I didn't think of it.
+
+Mifflin: I'd like to hear what you fellows think about advertising. There was a young man in here the other day from an advertising agency, trying to get me to put some advertisements in the papers. Have you found that it pays?
+
+Fruehling: It always pays somebody. The only question is, does it pay the man who pays for the advertisement?
+
+Meredith: What do you mean?

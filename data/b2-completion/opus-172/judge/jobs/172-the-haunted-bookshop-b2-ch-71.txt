@@ -1,0 +1,69 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIII: The Battle of Ludlow Street (4/5)
+
+TEXT:
+"Yes, Mr. Mifflin of Brooklyn. Do you know him?"
+
+"I should say I do!" cried Aubrey. "Where has he gone? I've been hunting him all over town, the scoundrel!"
+
+The bookseller, a gentle man, had seen too many strange customers to be shocked by this violence.
+
+"He was here a moment ago," he said softly, and looked with mild interest at the excited young advertising man. "I expect you'll find him just outside, in Ludlow Street."
+
+"Where's that?"
+
+The tall man (I see no reason not to name him: he was Philip Warner) explained. Ludlow Street was the narrow alley that runs along one side of Leary's and then turns sharply behind the shop. Along this side of the store there are shelves of books under a sloping roof. Here Leary's displays its poorest stock, the ten-cent books: odd, dirty old volumes that call to the hearts of gentle book hunters. Beside these historic shelves many troubled people have come as near to happiness as they are ever likely to get. For happiness, as the mathematicians might say, lies on a curve: we come closer and closer, but never quite touch it. The regular visitors jokingly call themselves The Ludlow Street Business Men's Association. At their annual dinners the members describe their happiest book discoveries of the year. Charles Lamb or Eugene Field would have been proud to lead those dinners.
+
+Aubrey rushed out of the shop and looked down the alley. Half a dozen Ludlow Street Business Men were searching among the shelves. Then, at the far end, he saw Roger, with his small face deep in an open book. Aubrey walked up to him quickly.
+
+"Well," he said angrily, "here you are!"
+
+Roger looked up good-humouredly. Lost in his favourite hobby, he had apparently forgotten where he was.
+
+"Hullo!" he said. "What are you doing in Brooklyn? Look here, here's a copy of Tooke's Pantheon----"
+
+"What's the idea?" cried Aubrey harshly. "Are you trying to fool me? What are you and Weintraub plotting up here in Philadelphia?"
+
+Roger's mind came back to Ludlow Street. He looked with some surprise at the young man's red face. Then he put the book back on the shelf, taking care to remember its place. He also remembered his disappointment of that morning, and it annoyed him.
+
+"What are you talking about?" he said. "What the devil has it got to do with you?"
+
+"I'll make it my business," said Aubrey, and shook his fist in the bookseller's face. "I've been following you, you scoundrel, and I want to know what kind of game you're playing."
+
+A spot of red spread on Roger's cheeks. He seemed a quiet man, but he had a fighting spirit and a quick fist.
+
+"By the bones of Charles Lamb!" he said. "Young man, your manners need mending. If you're looking for display advertising, I'll put one on each of your eyes."
+
+Aubrey had expected to find a guilty man shaking with fear. This bold answer made him so furious that he lost control.
+
+"You damned little bolshevik," he said, "if you were my size I'd give you a beating. Tell me what you and your pro-German friends are up to, or I'll put the police on you!"
+
+Roger's body went stiff. His beard seemed to stand on end, and his blue eyes shone with anger.
+
+"You rude dog," he said quietly, "come round the corner where these people can't see us, and I'll give you some private lessons."
+
+He led the way round the corner of the alley. In this narrow passage, between blank walls, they stood face to face.
+
+"In the name of Gutenberg," said Roger, calling on the great printer as his patron saint, "explain yourself or I'll hit you."
+
+"Who's he?" said Aubrey with contempt. "Another one of your Huns?"
+
+At that instant he received a sharp blow on the chin. It would have been much harder, but Roger misjudged his step on the uneven stones. He hardly reached the face of his opponent, who was many inches taller.
+
+Aubrey forgot his decision not to hit a smaller man. Calling on his own patron saints, the Associated Advertising Clubs of the World, he hit the bookseller hard in the chest and knocked him halfway across the alley.

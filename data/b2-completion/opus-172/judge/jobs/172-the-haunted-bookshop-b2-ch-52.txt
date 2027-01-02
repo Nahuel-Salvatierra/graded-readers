@@ -1,0 +1,35 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter IX: Again the Narrative is Retarded (1/3)
+
+TEXT:
+Roger had spent a quiet evening in the bookshop. Sitting at his desk in a cloud of tobacco smoke, he had honestly intended to work on the twelfth chapter of his great book on bookselling. This chapter was to be a speech, which was, alas, completely imaginary. Its title was "Address Delivered by a Bookseller on Receiving the Honorary Degree of Doctor of Letters from a Leading University." The subject offered so many attractive possibilities that Roger's mind always wandered from the paper into happy visions of the scene. He loved to imagine every flattering detail of that fine ceremony, when bookselling would at last be properly recognized as one of the learned professions.
+
+He could see the great hall, filled with educated people: men with noble faces like the writer Emerson, and ladies whispering behind their programmes. He could see the university official, the proctor or dean or whatever he is (Roger was a little doubtful), speaking the grand words of presentation:
+
+A man who, at all times, has forgotten private profit for the public good; who has worked with fiery and self-sacrificing energy to teach the love of good books to countless thousands; to whom, and to whose colleagues, in this world where all human things pass away, we largely owe the growth of literary taste; in honouring whom we seek to honour the noble and modest profession which he represents so well----
+
+Then he could see the modest bookseller, with cold, damp hands and feet, lost inside his university gown and hood, and nervously playing with his square cap. Ushers pulled him forward, and he walked unsteadily, red in the face, towards the chancellor, provost, president, or whoever it might be who hands out the diploma.
+
+Then, in Roger's vision, the honoured bookseller turned to the waiting audience, giving his long gown a skilful backward kick, as ladies do on the stage. Without any hesitation or embarrassment, and with graceful jokes in the right places, he gave the learned and easy talk on the delights of books that he had often dreamed of. Then came the reception: the famous scholars crowding round, the plates of little cakes, the cups of tea that nobody drank. The ladies were saying excitedly, "Now there's something I want to ask you. Why are there so many statues to generals, admirals, parsons, doctors, statesmen, scientists, artists, and authors, but no statues to booksellers?"
+
+Thinking of this brilliant scene always led Roger into fantastic dreams. Some years before, he had travelled the country roads, selling books from a van pulled by a fat white horse. Ever since then he had secretly hoped to start a Parnassus on Wheels Corporation one day. It would own a large number of these vans and send them out to country places where bookstores are unknown. He loved to imagine a great map of New York State, with a coloured pin to show where each travelling Parnassus was every day. He dreamed of himself sitting in some huge central warehouse of second-hand books, studying his map like a general. He would send out cases of books, like ammunition, to the various bases where his vans would fill their shelves again.
+
+His idea was that most of his travelling salesmen could be college professors, parsons, and newspaper men, who were tired of their thankless work and would welcome a chance to get out on the road. He hoped that he might interest Mr. Chapman in this splendid plan. He had a vision of the day when shares in the Parnassus on Wheels Corporation would pay good profits, and serious investors would be eager to buy them.
+
+These thoughts turned his mind to his brother-in-law Andrew McGill, the author of several charming books on the joys of country life, who lives at the Sabine Farm in a green Connecticut valley. The original Parnassus was now kept in Andrew's barn. It was a strange old blue wagon in which Roger had lived, travelled and sold books over several thousand miles of country roads before his marriage. Peg, his fat white horse, lived there too. Roger remembered that he owed Andrew a letter. He put aside his notes for the bookseller's university speech, and began to write:

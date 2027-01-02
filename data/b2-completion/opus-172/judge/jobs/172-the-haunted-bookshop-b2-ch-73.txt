@@ -1,0 +1,81 @@
+You are a strict CEFR B2 English reading grader for Spanish-speaking learners.
+Return ONLY valid JSON with this shape:
+{"approvalPct":0-100,"verdict":"pass"|"fail"|"needs_rewrite","summary":"string","mustKeep":["names/plot beats to preserve"],"doNot":["global rewrite constraints"],"sentenceNotes":[{"index":0,"ok":true,"issue":"optional","quote":"optional short excerpt","rewriteHint":"optional concrete fix"}]}
+Rules:
+- Judge whether the TEXT matches CEFR B2 (vocabulary, sentence complexity, clarity).
+- Each sentence must make sense in an B2 learning context.
+- approvalPct is overall fitness for B2 graded reading.
+- Use verdict "pass" if approvalPct >= 70, "needs_rewrite" if fixable, "fail" if badly wrong.
+- Include sentenceNotes for problematic sentences (and a sample of good ones if few issues). Max 25 notes.
+- For ok:false notes, ALWAYS include quote (short excerpt from the sentence) and rewriteHint (what to change into simpler B2 English).
+- For ok:true notes, omit issue/quote/rewriteHint.
+- Do not invent problems for sentences that are already fine at B2.
+- mustKeep: character names and core plot beats that a rewriter must preserve (max 12).
+- doNot: short global constraints such as "do not lengthen OK sentences", "no idioms", "no poetic metaphors" (max 8).
+- summary must tell a rewriter what to fix and what to leave alone.
+
+Target level: B2
+Chapter title: Chapter XIV: The "Cromwell" Makes its Last Appearance (1/6)
+
+TEXT:
+"You complete idiot," said Roger, half an hour later. "Why didn't you tell me all this sooner? Good Lord, man, there's some devil's work going on!"
+
+"How was I to know you knew nothing about it?" said Aubrey impatiently. "You'll agree that everything pointed against you? When I saw that guy go into the shop with his own key, what could I think except that you were working with him? Good heavens, man, are you so lost in your old books that you don't see what's going on round you?"
+
+"What time did you say that was?" said Roger shortly.
+
+"One o'clock Sunday morning."
+
+Roger thought for a minute. "Yes, I was in the cellar with Bock," he said. "Bock barked, and I thought it was rats. That fellow must have copied the shape of the lock and made himself a key. He's been in the shop hundreds of times, and could easily do it. That explains the disappearing Cromwell. But WHY? What's the idea?"
+
+"For the love of heaven," said Aubrey, "let's get back to Brooklyn as soon as we can. God only knows what may have happened. What a fool I was, to go away and leave those women all alone. It was complete madness!"
+
+"My dear fellow," said Roger, "I was the fool, to be drawn away by a false telephone call. Judging by what you say, Weintraub must have arranged that too."
+
+Aubrey looked at his watch. "Just after three," he said.
+
+"We can't get a train till four," said Roger. "That means we can't get back to Gissing Street until nearly seven."
+
+"Call them up," said Aubrey.
+
+They were still in the private office at the back of Leary's. Roger was well known in the shop, so he did not hesitate to use the telephone. He picked it up.
+
+"Long Distance, please," he said. "Hullo? I want to get Brooklyn, Wordsworth 1617-W."
+
+They spent an unpleasant twenty-five minutes waiting for the connection. Roger went out to talk with Warner, while Aubrey worried angrily in the back office. He could not sit still. He walked up and down the little room, pulling his watch out of his pocket every few minutes. He felt dull and sick with a fear he could not explain. He remembered the hateful buzz of that voice on the telephone: "Gissing Street is not healthy for you." He remembered the fight on the Bridge, the whispering in the alley, and the evil face of the druggist behind his counter. All these events seemed like a wild, impossible nightmare, yet they frightened him. "If only I were in Brooklyn," he groaned, "it wouldn't be so bad. But to be over here, a hundred miles away, in another cursed bookshop, while that girl may be in trouble! Gosh!" he muttered. "If I get through this business all right, I'll stay away from bookshops for the rest of my life!"
+
+The telephone rang, and Aubrey waved wildly to Roger, who was outside, talking.
+
+"Answer it, you fool!" said Roger. "We'll lose the connection!"
+
+"No," said Aubrey. "If Titania hears my voice she'll ring off. She's angry with me."
+
+Roger ran to the telephone. "Hullo, hullo?" he said, irritably. "Hullo, is that Wordsworth----? Yes, I'm calling Brooklyn. Hullo!"
+
+Aubrey, leaning over Roger's shoulder, could hear a clicking noise, and then, unbelievably clear, a thin, silver, distant voice. How well he knew it! It seemed to fill the air all round him. He could hear every syllable. Hot sweat broke out on his forehead and on the palms of his hands.
+
+"Hullo," said Roger. "Is that Mifflin's Bookshop?"
+
+"Yes," said Titania. "Is that you, Mr. Mifflin? Where are you?"
+
+"In Philadelphia," said Roger. "Tell me, is everything all right?"
+
+"Everything's fine," said Titania. "I'm selling loads of books. Mrs. Mifflin's gone out to do some shopping."
+
+Aubrey shook when he heard the tiny, light voice, like birdsong, or like little bells on some distant star. He could imagine her standing at the phone in the back of the shadowy bookshop. He seemed to see her as if through the wrong end of a telescope, very small and very perfect. How brave and lovely she was!
+
+"When are you coming home?" she was saying.
+
+"About seven o'clock," said Roger. "Listen, is everything absolutely O.K.?"
+
+"Why, yes," said Titania. "I've been having lots of fun. I went down just now and put some coal on the furnace. Oh, yes. Mr. Weintraub came in a little while ago and left a suitcase of books. He said you wouldn't mind. A friend of his is going to call for them this afternoon."
+
+"Wait a moment," said Roger, and put his hand over the mouthpiece. "She says Weintraub left a suitcase of books there for somebody to collect. What do you make of that?"
+
+"For the love of God, tell her not to touch those books."
+
+"Hullo?" said Roger. Aubrey, leaning over him, noticed drops of sweat round the little bookseller's bald head.
+
+"Hullo?" replied Titania's fairy-like voice at once.
+
+"Did you open the suitcase?"
