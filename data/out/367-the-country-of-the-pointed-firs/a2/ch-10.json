@@ -18,12 +18,137 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.677Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Very short and vague; 'He said this' is unclear without context.",
+        "quote": "He said this.",
+        "rewriteHint": "Combine with the next sentence or say 'Captain Littlepage said this.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Captain Littlepage",
+      "Gaffett",
+      "the ship trapped in ice",
+      "the warm current",
+      "the town not on any map",
+      "the gray figures",
+      "the waiting place between this world and the next",
+      "the men leaving in the boat",
+      "the officers wanting to go home",
+      "the men getting orders not to talk"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear",
+      "no idioms",
+      "no poetic metaphors",
+      "keep glosses for difficult words",
+      "do not add new plot details",
+      "keep dialogue tags simple"
+    ],
+    "summary": "The text is mostly suitable for A2 graded reading: vocabulary is simple, sentences are short, and difficult words are glossed. A few sentences are choppy or slightly unclear (e.g., 'He said this.'), and some phrases like 'the place was not for the living' are a bit abstract. Rewriters should smooth these without lengthening already-fine sentences. Keep the plot beats and character names.",
+    "checkedAt": "2027-01-02T02:03:43.554Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

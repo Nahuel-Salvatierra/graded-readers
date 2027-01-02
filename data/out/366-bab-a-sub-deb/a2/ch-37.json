@@ -18,12 +18,146 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.975Z",
-    "judgeModel": "provisional",
+    "approvalPct": 88,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'him' is unclear; the reader may not know who 'him' is.",
+        "quote": "I still cared about him.",
+        "rewriteHint": "Name or describe the man simply, e.g. 'I still cared about the man from the bath-house.'"
+      },
+      {
+        "index": 9,
+        "ok": false,
+        "issue": "'This was a new play by him!' is vague and the exclamation may confuse A2 readers.",
+        "quote": "This was a new play by him!",
+        "rewriteHint": "Say clearly: 'It was a new play by the same man.'"
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'his words' is unclear without a clear referent.",
+        "quote": "I thought about his words again.",
+        "rewriteHint": "Use a simple referent: 'I thought about the man's words again.'"
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": false,
+        "issue": "'I could not finish that thought' is slightly abstract for A2.",
+        "quote": "I could not finish that thought.",
+        "rewriteHint": "Use simpler wording: 'I stopped thinking about it.'"
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Jane Raleigh",
+      "the narrator (Bab)",
+      "the matinee in late September before returning to school",
+      "the program",
+      "the new play by the man the narrator cares about",
+      "the narrator's memory of his voice at the bath-house door",
+      "the curtain going up",
+      "the bath-house on stage",
+      "the girl on stage who looks like the narrator and holds many keys",
+      "the girl's line asking to help"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep sentences short and direct",
+      "do not add new plot events",
+      "keep the bath-house and stage details simple and concrete",
+      "do not change character names"
+    ],
+    "summary": "The text is simple and mostly suitable for A2 graded reading: short sentences, clear vocabulary, and helpful definitions of 'matinee', 'program', and 'curtain'. A few sentences are vague or slightly confusing because pronouns and references are unclear (e.g., 'him', 'his words', 'that thought'). Fix those references with simple, explicit wording. Do not lengthen or simplify sentences that are already clear.",
+    "checkedAt": "2027-01-02T02:03:01.353Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

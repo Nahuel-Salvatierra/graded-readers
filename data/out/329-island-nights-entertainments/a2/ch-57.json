@@ -18,12 +18,137 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.394Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "The sentence is an unclear fragment and does not make sense alone.",
+        "quote": "He said, \"However.\"",
+        "rewriteHint": "Change it to a clear sentence, for example: 'He said, \"But listen to my advice.\"'"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "This instruction is confusing and does not fit the story text.",
+        "quote": "Please pronounce the word pappa in this way through the whole book.",
+        "rewriteHint": "Remove it, or replace it with a simple note such as: 'The word pappa is a name in this book.'"
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Kalamake",
+      "Keola",
+      "Lehua",
+      "false money",
+      "advice to give money to lepers and the missionary fund",
+      "warning to the police at Honolulu",
+      "nobody heard of Kalamake again",
+      "questions about whether Kalamake was killed or still on the Isle of Voices"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms",
+      "no poetic metaphors",
+      "keep the glossary-style explanations simple",
+      "do not add new plot events"
+    ],
+    "summary": "The text is mostly simple and clear for A2 readers, with short sentences and useful glosses. Fix the unclear opening fragment 'He said, \"However.\"' and the odd pronunciation instruction about 'pappa,' which does not fit the story. Keep the plot beats about Kalamake, Keola, Lehua, the false money, the advice, and the ending questions. Do not lengthen the already simple sentences or add idioms.",
+    "checkedAt": "2027-01-02T02:01:44.902Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

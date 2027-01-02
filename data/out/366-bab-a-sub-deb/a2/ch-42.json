@@ -22,12 +22,150 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:47.997Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'foolish about him' is vague and slightly idiomatic for A2",
+        "quote": "I was not foolish about him",
+        "rewriteHint": "I did not think silly things about him."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'only human' is an idiom",
+        "quote": "I also knew he was only human",
+        "rewriteHint": "I also knew he was just a normal person."
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'high, good character' is abstract for A2",
+        "quote": "Every part of his face showed a high, good character",
+        "rewriteHint": "His face showed that he was a good man."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": false,
+        "issue": "abstract and ironic; hard for A2",
+        "quote": "Life came to you very suddenly",
+        "rewriteHint": "Your life changed very fast."
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "'the real things of life' is abstract",
+        "quote": "She would not talk about the real things of life with me",
+        "rewriteHint": "She would not talk to me about real life."
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "the narrator (a schoolgirl writing a diary)",
+      "Mother",
+      "the picture of the man with one eye hidden by the printer",
+      "the narrator drawing in the other eye",
+      "Jane the housemaid",
+      "the amethyst pin sold for two dollars",
+      "the frame shop clerk who loves the play",
+      "Mr. Egleston the actor",
+      "the play is a failure",
+      "Page Beresford",
+      "Hannah refusing to lend money"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already simple",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep the diary/journal voice",
+      "keep short sentences short",
+      "do not add new characters or events"
+    ],
+    "summary": "The text is mostly readable at A2: short sentences, simple vocabulary, and clear plot. A few sentences are too abstract or idiomatic for A2 (e.g., 'I was not foolish about him', 'Life came to you very suddenly', 'I stay true'). Fix those by making them concrete and simple. Leave the many already-simple sentences alone; do not lengthen them. Keep the diary voice and the key plot beats.",
+    "checkedAt": "2027-01-02T02:03:56.416Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

@@ -14,12 +14,145 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T05:35:45.734Z",
-    "judgeModel": "provisional",
+    "approvalPct": 72,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": false,
+        "issue": "unclear meaning; 'for now' is vague and the link to the next lines is confusing",
+        "quote": "This is about all of Oakdale for now.",
+        "rewriteHint": "Rewrite as a clear statement, e.g. 'This is all about Oakdale for now.' or 'That is all about Oakdale for now.'"
+      },
+      {
+        "index": 1,
+        "ok": true
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": false,
+        "issue": "'breast' is unusual and slightly above A2 for a pocket area",
+        "quote": "pressed hard against the breast of the Oskaloosa Kid",
+        "rewriteHint": "Use 'chest': 'pressed hard against the chest of the Oskaloosa Kid.'"
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'dressing table' and 'boudoir' are above A2 even with the gloss",
+        "quote": "Abigail Prim's dressing table. The table stood in her boudoir (a private bedroom).",
+        "rewriteHint": "Simplify: 'He took the pistol from Abigail Prim's table in her private room.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Oskaloosa Kid",
+      "Dopey Charlie",
+      "The General",
+      "The Sky Pilot",
+      "Abigail Prim",
+      "the knife attack in the barn",
+      "the pistol in the Kid's pocket saves him",
+      "Charlie is only cut, not killed",
+      "the Kid runs south with the stolen money",
+      "the gang chases him",
+      "the storm and the fork in the road"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep the short, simple sentence style",
+      "do not add new characters or events",
+      "keep the glosses for difficult words",
+      "do not change the plot order"
+    ],
+    "summary": "The text is mostly readable at A2: short sentences, clear action, and helpful glosses for harder words (boudoir, automatic pistol, detective, fork). Fix the few spots where meaning is unclear or vocabulary is above A2: the opening lines about Oakdale are confusing, 'breast' is odd for a pocket, 'sank to the dirt floor' and 'smooth road' are slightly off, and 'boudoir'/'dressing table' can be simplified. Leave the clear action sentences and the plot order alone; do not lengthen sentences that alr",
+    "checkedAt": "2027-01-02T02:01:48.360Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

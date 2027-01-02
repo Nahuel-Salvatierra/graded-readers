@@ -14,12 +14,156 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.327Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "'too worried to see this' is confusing and unclear who sees what",
+        "quote": "Kokua was too worried to see this.",
+        "rewriteHint": "Kokua was very worried. She did not notice his serious face."
+      },
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "'Her words shook' is unnatural and unclear",
+        "quote": "Her words shook.",
+        "rewriteHint": "Her voice shook."
+      },
+      {
+        "index": 4,
+        "ok": false,
+        "issue": "'The chest jumped on the floor' is confusing; chests do not jump",
+        "quote": "The chest jumped on the floor.",
+        "rewriteHint": "He dropped the chest on the floor. Or: The chest fell on the floor."
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": false,
+        "issue": "'A lot of sweat ran on his face' is awkward",
+        "quote": "A lot of sweat ran on his face.",
+        "rewriteHint": "There was a lot of sweat on his face."
+      },
+      {
+        "index": 8,
+        "ok": false,
+        "issue": "'He laughed a little in a quiet way' is wordy",
+        "quote": "He laughed a little in a quiet way.",
+        "rewriteHint": "He laughed quietly."
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'I asked only for a kind word!' is slightly unclear in context",
+        "quote": "I asked only for a kind word!",
+        "rewriteHint": "I only wanted a kind word from you!"
+      },
+      {
+        "index": 12,
+        "ok": false,
+        "issue": "'The money was only some small coins' is awkward",
+        "quote": "The money was only some small coins.",
+        "rewriteHint": "He had only a few small coins."
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      },
+      {
+        "index": 25,
+        "ok": true
+      },
+      {
+        "index": 26,
+        "ok": true
+      },
+      {
+        "index": 27,
+        "ok": true
+      },
+      {
+        "index": 28,
+        "ok": false,
+        "issue": "'The bottle left the story' is a metaphor and may confuse A2 readers",
+        "quote": "The bottle left the story.",
+        "rewriteHint": "The bottle was gone from the story now. Or: That was the end of the bottle in this story."
+      }
+    ],
+    "mustKeep": [
+      "Keawe",
+      "Kokua",
+      "the boatswain",
+      "the bottle",
+      "the bottle must always sell for less money",
+      "Kokua bought the bottle",
+      "Keawe asks the boatswain to get the bottle for two centimes",
+      "the boatswain refuses to sell it for one coin",
+      "the boatswain keeps the bottle and leaves"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep dialogue short and direct",
+      "do not add new plot events",
+      "keep the explanation of 'boatswain' and 'centimes' simple"
+    ],
+    "summary": "The text is mostly clear A2 reading with short sentences and simple vocabulary. A few sentences are confusing or too compressed (e.g., 'Kokua was too worried to see this,' 'The chest jumped on the floor,' 'The bottle left the story'), and some dialogue tags are awkward. Fix those for clarity without changing the plot. Keep the names, the bottle law, and the boatswain's refusal. Do not lengthen sentences that are already clear.",
+    "checkedAt": "2027-01-02T02:01:58.373Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

@@ -18,12 +18,145 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.037Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "The plan repeats 'throw him out' and is confusing about who does what.",
+        "quote": "They must refuse him a job. They must also throw him out. He must make a lot of trouble. Then they will throw him out.",
+        "rewriteHint": "Make the order clear and simple: 'First, they must refuse him a job. Then he must make trouble. Then they will throw him out of the place.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": true
+      },
+      {
+        "index": 11,
+        "ok": true
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "The question and Carter's answer do not connect clearly; 'My play is not failing' seems to answer a different question.",
+        "quote": "Who will throw him out? ... That is a strange thing to say! My play is not failing.",
+        "rewriteHint": "Add a short bridge so the reader understands Carter's reaction, e.g. 'He looked surprised. \"Why do you ask that? My play is not failing.\"'"
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": false,
+        "issue": "'We never had a Welcome mat' is abrupt and its point is unclear at A2.",
+        "quote": "We never had a \"Welcome\" mat.",
+        "rewriteHint": "Add a short explanation: 'We never had a \"Welcome\" mat. So he was angry about nothing.'"
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Bab (the diary writer)",
+      "Adrian",
+      "Carter",
+      "Egleston",
+      "Sis (Bab's sister)",
+      "Leila",
+      "Beresford",
+      "Tanney",
+      "Father",
+      "the plan to get Adrian a job and make trouble for publicity",
+      "Father's anger about Beresford and Sis's marriage",
+      "the nose argument between Bab and Father"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or slang without a short gloss",
+      "no poetic or abstract metaphors",
+      "keep the diary format and first-person voice",
+      "keep the parenthetical glosses for hard words",
+      "do not add new characters or plot events"
+    ],
+    "summary": "The text is mostly readable at A2: short sentences, clear dialogue, and helpful glosses for harder words (mat, bruises, unions, Allies, cigars, pug, Roman nose). Fix the few spots where meaning is unclear or the logic is confusing: the repeated 'throw him out' plan, the unclear 'Who will throw him out?' exchange, the abrupt 'We never had a Welcome mat', and the abstract 'Our love makes life hard...' paragraph. Keep the names, the diary voice, and the family conflict as they are; do not lengthen ",
+    "checkedAt": "2027-01-02T02:02:36.126Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

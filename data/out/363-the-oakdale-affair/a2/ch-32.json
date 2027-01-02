@@ -18,12 +18,145 @@
   ],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T05:35:45.793Z",
-    "judgeModel": "provisional",
+    "approvalPct": 82,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 0,
+        "ok": true
+      },
+      {
+        "index": 1,
+        "ok": false,
+        "issue": "Vague and slightly abstract meaning",
+        "quote": "The shape of the hole was easy to understand",
+        "rewriteHint": "Say what is meant simply, e.g. 'The hole was a simple shape. It was easy to see what it was for.'"
+      },
+      {
+        "index": 2,
+        "ok": true
+      },
+      {
+        "index": 3,
+        "ok": true
+      },
+      {
+        "index": 4,
+        "ok": true
+      },
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 6,
+        "ok": true
+      },
+      {
+        "index": 7,
+        "ok": true
+      },
+      {
+        "index": 8,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 10,
+        "ok": false,
+        "issue": "'not well educated' is abstract and odd here",
+        "quote": "The watcher was not well educated",
+        "rewriteHint": "Use simpler, concrete wording, e.g. 'The watcher could not read or write well.' or 'The watcher was a simple person.'"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "'careful and clever' is vague for A2",
+        "quote": "The watcher looked careful and clever",
+        "rewriteHint": "Make it concrete, e.g. 'The watcher looked quiet and smart. He watched everything.'"
+      },
+      {
+        "index": 12,
+        "ok": true
+      },
+      {
+        "index": 13,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": true
+      },
+      {
+        "index": 15,
+        "ok": true
+      },
+      {
+        "index": 16,
+        "ok": true
+      },
+      {
+        "index": 17,
+        "ok": true
+      },
+      {
+        "index": 18,
+        "ok": true
+      },
+      {
+        "index": 19,
+        "ok": true
+      },
+      {
+        "index": 20,
+        "ok": true
+      },
+      {
+        "index": 21,
+        "ok": true
+      },
+      {
+        "index": 22,
+        "ok": true
+      },
+      {
+        "index": 23,
+        "ok": true
+      },
+      {
+        "index": 24,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Bridge",
+      "Willie Case",
+      "Reginald Paynter",
+      "Old man Baggs",
+      "Abigail Prim",
+      "The Oskaloosie Kid",
+      "Oakdale",
+      "the digging girl making a grave in the forest",
+      "the three watchers hiding in the bushes",
+      "the girl catching Willie Case with a knife",
+      "Willie's claim that he is a detective following a murderer",
+      "the news of two murders and Abigail Prim missing"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or slang",
+      "no poetic metaphors",
+      "keep the glosses for hard words (quilt, grave, hovel, clearing, thicket)",
+      "keep short, simple sentence structure",
+      "do not add new plot details"
+    ],
+    "summary": "The text is mostly clear A2 reading: short sentences, simple vocabulary, and helpful glosses for harder words (quilt, grave, hovel, clearing, thicket). Fix a few spots where meaning is vague or slightly advanced: 'The shape of the hole was easy to understand' is unclear; 'The watcher was not well educated' is an odd, abstract statement; 'The watcher looked careful and clever' is vague; 'Ornaments of gold coins hung from her ears' is a bit dense; 'He had a chance to tell news' is awkward; and 'He",
+    "checkedAt": "2027-01-02T02:03:01.583Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

@@ -9,12 +9,162 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:25:48.305Z",
-    "judgeModel": "provisional",
+    "approvalPct": 72,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 2,
+        "ok": false,
+        "issue": "Unclear meaning: 'Each person left the other' is confusing.",
+        "quote": "Each person left the other.",
+        "rewriteHint": "Say: 'They stayed away from each other.' or 'They did not talk to each other.'"
+      },
+      {
+        "index": 11,
+        "ok": false,
+        "issue": "Dialogue is unclear and the speaker is hard to follow.",
+        "quote": "I would die so that you, at least, can be happy.",
+        "rewriteHint": "Add a clear speaker tag: 'Kokua said, \"I would die so that you can be happy.\"'"
+      },
+      {
+        "index": 17,
+        "ok": false,
+        "issue": "The quoted speech is confusing without a clear speaker.",
+        "quote": "Then you married poor Kokua. God knows what is wrong with her.",
+        "rewriteHint": "Make it clear that Kokua is speaking: 'Kokua said, \"Then you married poor Kokua. God knows what is wrong with her.\"'"
+      },
+      {
+        "index": 24,
+        "ok": false,
+        "issue": "'He sees you' is unclear and the pronouns are confusing.",
+        "quote": "He sees you.",
+        "rewriteHint": "Say: 'I still see you.' or 'I can still see you.'"
+      },
+      {
+        "index": 34,
+        "ok": false,
+        "issue": "'You can die a hundred times' may be confusing as a metaphor.",
+        "quote": "You can die a hundred times",
+        "rewriteHint": "Say: 'You can die many times' or 'Even if you die many times.'"
+      },
+      {
+        "index": 39,
+        "ok": false,
+        "issue": "'I am not a common girl' is a bit abstract.",
+        "quote": "I am not a common girl.",
+        "rewriteHint": "Say: 'I am not a simple girl.' or 'I went to a good school.'"
+      },
+      {
+        "index": 43,
+        "ok": false,
+        "issue": "'That is only a little better' is unclear in context.",
+        "quote": "That is only a little better.",
+        "rewriteHint": "Say: 'That is only a little better than a cent.' or 'That is still not good.'"
+      },
+      {
+        "index": 47,
+        "ok": false,
+        "issue": "'Two of us can work on the sale' is unclear.",
+        "quote": "Two of us can work on the sale.",
+        "rewriteHint": "Say: 'We can sell it together.' or 'We can both help with the sale.'"
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "'Gift of God!' is an idiom-like phrase and may be unclear.",
+        "quote": "Gift of God!",
+        "rewriteHint": "Say: 'You are a gift from God!' or 'Thank God for you!'"
+      },
+      {
+        "index": 51,
+        "ok": false,
+        "issue": "The sentence is long and the logic is unclear.",
+        "quote": "I cannot think that God will punish me. I want something so good.",
+        "rewriteHint": "Split and simplify: 'I do not think God will punish me. I want something good.'"
+      },
+      {
+        "index": 55,
+        "ok": false,
+        "issue": "'Who will believe in the bottle?' is unclear in context.",
+        "quote": "Who will believe in the bottle?",
+        "rewriteHint": "Say: 'Who will believe the story of the bottle?' or 'Who will believe us about the bottle?'"
+      },
+      {
+        "index": 59,
+        "ok": true
+      },
+      {
+        "index": 60,
+        "ok": true
+      },
+      {
+        "index": 61,
+        "ok": true
+      },
+      {
+        "index": 62,
+        "ok": true
+      },
+      {
+        "index": 63,
+        "ok": true
+      },
+      {
+        "index": 64,
+        "ok": true
+      },
+      {
+        "index": 65,
+        "ok": true
+      },
+      {
+        "index": 66,
+        "ok": true
+      },
+      {
+        "index": 67,
+        "ok": true
+      },
+      {
+        "index": 68,
+        "ok": true
+      },
+      {
+        "index": 69,
+        "ok": true
+      },
+      {
+        "index": 70,
+        "ok": true
+      },
+      {
+        "index": 71,
+        "ok": true
+      }
+    ],
+    "mustKeep": [
+      "Kokua",
+      "Keawe",
+      "Bright House",
+      "the bottle",
+      "the secret of the bottle",
+      "Kokua's plan to go to Tahiti and the French islands",
+      "the small coins: farthing, centime",
+      "Keawe's fear of hell",
+      "Kokua's love and promise to save Keawe"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep dialogue simple and direct",
+      "do not add new plot events",
+      "keep names and coin names unchanged",
+      "use short sentences and common words"
+    ],
+    "summary": "The text is mostly readable at A2: short sentences, simple vocabulary, and a clear emotional story. A few lines are confusing or too compressed (e.g., 'Each person left the other', 'He sees you', 'Two of us can work on the sale'), and some dialogue is hard to follow without clearer speaker tags. Fix those unclear lines with simpler wording and clearer references. Leave the short, clear sentences and the main plot beats alone; do not lengthen good sentences or add new detail.",
+    "checkedAt": "2027-01-02T02:02:46.022Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }

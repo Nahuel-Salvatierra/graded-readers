@@ -9,12 +9,133 @@
   "glosses": [],
   "cefrCheck": {
     "targetLevel": "a2",
-    "approvalPct": 50,
-    "verdict": "needs_rewrite",
-    "passesUsed": 1,
-    "summary": "Grok Task rewrite; awaiting DeepSeek CEFR judge.",
-    "checkedAt": "2026-12-26T06:29:38.502Z",
-    "judgeModel": "provisional",
+    "approvalPct": 78,
+    "verdict": "pass",
+    "passesUsed": 2,
+    "sentenceNotes": [
+      {
+        "index": 5,
+        "ok": true
+      },
+      {
+        "index": 9,
+        "ok": true
+      },
+      {
+        "index": 14,
+        "ok": false,
+        "issue": "abstract phrasing",
+        "quote": "She never accepted the constant sound of the sea.",
+        "rewriteHint": "She never liked the sound of the sea. It was always there."
+      },
+      {
+        "index": 21,
+        "ok": false,
+        "issue": "unclear meaning",
+        "quote": "They knew the best of trouble.",
+        "rewriteHint": "They knew good times and bad times together."
+      },
+      {
+        "index": 22,
+        "ok": false,
+        "issue": "unclear meaning",
+        "quote": "They knew the worst of it too.",
+        "rewriteHint": "They also knew very hard times."
+      },
+      {
+        "index": 25,
+        "ok": false,
+        "issue": "awkward phrasing",
+        "quote": "Her large body showed sorrow.",
+        "rewriteHint": "She looked very sad."
+      },
+      {
+        "index": 26,
+        "ok": false,
+        "issue": "unclear meaning",
+        "quote": "That slow pace held the people behind her.",
+        "rewriteHint": "She walked so slowly that the people behind her had to slow down too."
+      },
+      {
+        "index": 30,
+        "ok": true
+      },
+      {
+        "index": 38,
+        "ok": false,
+        "issue": "unclear meaning",
+        "quote": "She kept him among her secrets.",
+        "rewriteHint": "She did not tell anyone much about him."
+      },
+      {
+        "index": 44,
+        "ok": false,
+        "issue": "slightly abstract",
+        "quote": "She treated the plant as a magic charm.",
+        "rewriteHint": "She used the plant like a magic charm."
+      },
+      {
+        "index": 50,
+        "ok": false,
+        "issue": "unclear meaning",
+        "quote": "She tried to keep the old captain's quicker pace.",
+        "rewriteHint": "She tried to walk as fast as the old captain."
+      },
+      {
+        "index": 56,
+        "ok": false,
+        "issue": "abstract phrasing",
+        "quote": "The people there had no power against that wide view.",
+        "rewriteHint": "The people looked very small next to the wide sea."
+      },
+      {
+        "index": 67,
+        "ok": false,
+        "issue": "unclear meaning",
+        "quote": "I forgot that world with no clear plan.",
+        "rewriteHint": "I forgot about the outside world for a while."
+      },
+      {
+        "index": 72,
+        "ok": false,
+        "issue": "unclear meaning",
+        "quote": "My sentences missed the lovely summer sounds.",
+        "rewriteHint": "I could not write well because of the summer sounds."
+      },
+      {
+        "index": 74,
+        "ok": true
+      },
+      {
+        "index": 78,
+        "ok": false,
+        "issue": "slightly abstract",
+        "quote": "Maybe my Sunday dress caused this sad feeling.",
+        "rewriteHint": "Maybe my Sunday dress made me feel sad."
+      }
+    ],
+    "mustKeep": [
+      "narrator at the schoolhouse window",
+      "funeral procession for Mrs. Begg",
+      "Mrs. Todd walking in the procession",
+      "Captain Littlepage, thin and bent, with a stick",
+      "Mari Harris, the captain's housekeeper",
+      "the garden plant and slugs",
+      "the bay, islands, and wide sea view",
+      "the bees and the ink on the teacher's desk",
+      "the narrator's feeling of not belonging to Dunnet Landing"
+    ],
+    "doNot": [
+      "do not lengthen sentences that are already clear at A2",
+      "no idioms or poetic metaphors",
+      "keep sentences short and concrete",
+      "do not add new plot details",
+      "keep names and place names unchanged",
+      "avoid abstract emotional phrasing where a simple word works"
+    ],
+    "summary": "The text is mostly readable at A2: short sentences, concrete vocabulary, and clear plot. A few sentences are vague or slightly abstract (e.g., 'They knew the best of trouble', 'Her large body showed sorrow', 'I forgot that world with no clear plan', 'My sentences missed the lovely summer sounds'). Rewrite only those for clarity and simpler wording. Leave the many already-simple sentences alone; do not lengthen them or add new detail.",
+    "checkedAt": "2027-01-02T02:09:16.944Z",
+    "judgeModel": "deepseek-chat",
     "rewriteCount": 1
   }
 }
