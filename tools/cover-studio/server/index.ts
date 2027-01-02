@@ -9,7 +9,7 @@ import sharp from "sharp";
 import { createServer as createViteServer } from "vite";
 import { buildCoverPrompt } from "./prompt.js";
 import { createReviewRouter } from "./review.js";
-import { loadPoetryGutenbergIds } from "../../../scripts/lib/catalog.js";
+import { loadHiddenGutenbergIds } from "../../../scripts/lib/catalog.js";
 import {
   ensureStudioDir,
   newGenerationId,
@@ -80,7 +80,7 @@ type BookListItem = BookMetaLite & {
 };
 
 async function listBooks(): Promise<BookListItem[]> {
-  const poetryIds = await loadPoetryGutenbergIds();
+  const hiddenIds = await loadHiddenGutenbergIds();
   const entries = await fs.readdir(OUT, { withFileTypes: true });
   const books: BookListItem[] = [];
   for (const ent of entries) {
@@ -88,7 +88,7 @@ async function listBooks(): Promise<BookListItem[]> {
     try {
       const raw = await fs.readFile(path.join(OUT, ent.name, "meta.json"), "utf8");
       const meta = JSON.parse(raw) as BookMetaLite;
-      if (meta.gutenbergId != null && poetryIds.has(meta.gutenbergId)) continue;
+      if (meta.gutenbergId != null && hiddenIds.has(meta.gutenbergId)) continue;
       const manifest = await readManifest(REPO_ROOT, meta.slug);
       const hasCover =
         meta.gutenbergId != null &&

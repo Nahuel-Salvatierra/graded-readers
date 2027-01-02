@@ -3,7 +3,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 import type { BookMeta, CefrCheck, Chapter, Manifest, ManifestEntry } from "../schemas/content.js";
 import { buildChapterGlosses } from "./lib/build-glosses.js";
-import { loadPoetryGutenbergIds } from "./lib/catalog.js";
+import { loadHiddenGutenbergIds } from "./lib/catalog.js";
 import { getCompleteLevels } from "./lib/completeness.js";
 import { loadEnvFile } from "./lib/env.js";
 import { ensureDir, readJson, sleep, writeJson } from "./lib/fs.js";
@@ -537,13 +537,13 @@ async function main(): Promise<void> {
     : ((await readJson<number[]>(path.join(STATE_DIR, "queue.json"))) ?? []);
   const manifest = await readJson<Manifest>(MANIFEST_PATH);
   const dirs = await fs.readdir(OUT);
-  const poetry = await loadPoetryGutenbergIds();
+  const hidden = await loadHiddenGutenbergIds();
   await log(`START model=${MODEL} skipJudge=${SKIP_JUDGE} books=${ids.join(",")}`);
   try {
     for (const id of ids) {
       const entry = manifest?.entries.find((e) => e.gutenbergId === id);
       const slug = dirs.find((d) => d.startsWith(`${id}-`));
-      if (!entry || !slug || poetry.has(id) || isPoetryBook(entry.subjects)) continue;
+      if (!entry || !slug || hidden.has(id) || isPoetryBook(entry.subjects)) continue;
       await processBook(entry, slug);
     }
     await log("QUEUE FINISHED");

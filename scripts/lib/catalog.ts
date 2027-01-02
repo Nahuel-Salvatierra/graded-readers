@@ -6,7 +6,7 @@ import {
   getPublishableLevels,
 } from "./distribution-ready.js";
 import { readJson, writeJson } from "./fs.js";
-import { isPoetryBook, isPoetryGenres, mapBookGenres, type GenreId } from "./genres.js";
+import { isPoetryBook, mapBookGenres, type GenreId } from "./genres.js";
 import { APP_COVERS, FILTERED_CATALOG_PATH, OUT } from "./paths.js";
 
 type FilteredBook = {
@@ -56,8 +56,16 @@ async function loadGenreIndex(): Promise<Map<number, GenreId[]>> {
   return index;
 }
 
-export async function loadPoetryGutenbergIds(): Promise<Set<number>> {
-  const ids = new Set<number>();
+/** Books the owner removed by hand. They stay in data/out but must not appear in any app or list. */
+const REMOVED_GUTENBERG_IDS: readonly number[] = [
+  31, // drama
+  97, // duplicate edition of 201
+  281, // open letter
+];
+
+/** Books that no app, list or queue may show: not prose fiction, or removed by hand. */
+export async function loadHiddenGutenbergIds(): Promise<Set<number>> {
+  const ids = new Set<number>(REMOVED_GUTENBERG_IDS);
   const filtered = await readJson<FilteredCatalog>(FILTERED_CATALOG_PATH);
   if (!filtered?.books) return ids;
   for (const book of filtered.books) {
@@ -76,6 +84,7 @@ export async function buildCatalogEntries(
   threshold = 70,
 ): Promise<CatalogEntry[]> {
   const genreIndex = await loadGenreIndex();
+  const hiddenIds = await loadHiddenGutenbergIds();
   const entries = await fs.readdir(OUT, { withFileTypes: true });
   const books: CatalogEntry[] = [];
   for (const ent of entries) {
@@ -93,13 +102,13 @@ export async function buildCatalogEntries(
     if (levels.length === 0) continue;
 
     const gutenbergId = meta.gutenbergId;
+    if (gutenbergId != null && hiddenIds.has(gutenbergId)) continue;
     const coverPath =
       gutenbergId != null ? await coverPathForId(gutenbergId) : undefined;
     const genres =
       gutenbergId != null
         ? (genreIndex.get(gutenbergId) ?? ["other"])
         : ["other"];
-    if (isPoetryGenres(genres)) continue;
 
     books.push({
       slug: meta.slug,

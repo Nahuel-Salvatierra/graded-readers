@@ -6,7 +6,7 @@
 import fs from "node:fs/promises";
 import path from "node:path";
 import type { BookMeta } from "../schemas/content.js";
-import { loadPoetryGutenbergIds, rebuildCatalog } from "./lib/catalog.js";
+import { loadHiddenGutenbergIds, rebuildCatalog } from "./lib/catalog.js";
 import {
   bookIsDistributionReady,
   getPublishableLevels,
@@ -42,7 +42,7 @@ async function clearPublishedBooks(): Promise<void> {
 
 async function publishBook(
   slug: string,
-  poetryIds: Set<number>,
+  hiddenIds: Set<number>,
 ): Promise<boolean> {
   if (slug === "pilot") return false;
   const from = path.join(OUT, slug);
@@ -51,7 +51,7 @@ async function publishBook(
 
   const meta = await readJson<BookMeta>(path.join(from, "meta.json"));
   if (!meta) return false;
-  if (meta.gutenbergId != null && poetryIds.has(meta.gutenbergId)) return false;
+  if (meta.gutenbergId != null && hiddenIds.has(meta.gutenbergId)) return false;
 
   const { levels, chapterCounts } = await getPublishableLevels(
     from,
@@ -91,12 +91,12 @@ async function main(): Promise<void> {
   await rebuildCatalog(THRESHOLD);
   await clearPublishedBooks();
 
-  const poetryIds = await loadPoetryGutenbergIds();
+  const hiddenIds = await loadHiddenGutenbergIds();
   const entries = await fs.readdir(OUT, { withFileTypes: true });
   let published = 0;
   for (const entry of entries) {
     if (!entry.isDirectory()) continue;
-    if (await publishBook(entry.name, poetryIds)) published += 1;
+    if (await publishBook(entry.name, hiddenIds)) published += 1;
   }
 
   // Rebuild again so coverPath reflects files under public/covers/
